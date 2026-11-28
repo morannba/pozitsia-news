@@ -5,7 +5,9 @@ import hashlib
 import html
 import json
 import re
+import shutil
 import ssl
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -23,7 +25,7 @@ TEMPLATES = ROOT / "templates"
 LOGS = ROOT / "logs"
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36 PozitsiaBot/1.0")
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 for d in (RAW, DRAFTS, STORIES, ANALYSES, REJECTED, LOGS):
     d.mkdir(parents=True, exist_ok=True)
@@ -64,6 +66,27 @@ def log(*parts):
 
 
 def http_get(url, timeout=20, max_bytes=3_000_000):
+    """Fetch text. Falls back to the system curl, which handles redirects (308),
+    TLS 1.3-only servers and odd gzip better than the old macOS Python."""
+    try:
+        return _urllib_get(url, timeout, max_bytes)
+    except Exception as first:  # noqa: BLE001
+        if not shutil.which("curl"):
+            raise
+        r = subprocess.run(["curl", "-sSL", "--compressed", "--max-time", str(timeout), "-A", UA,
+                            "-H", "Accept-Language: he,en;q=0.8", "--fail", url],
+                           capture_output=True, timeout=timeout + 5)
+        if r.returncode != 0 or not r.stdout:
+            raise first
+        for enc in ("utf-8", "windows-1255"):
+            try:
+                return r.stdout.decode(enc)
+            except UnicodeDecodeError:
+                continue
+        return r.stdout.decode("utf-8", "replace")
+
+
+def _urllib_get(url, timeout, max_bytes):
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Accept": "text/html,application/rss+xml,application/xml;q=0.9,*/*;q=0.8",

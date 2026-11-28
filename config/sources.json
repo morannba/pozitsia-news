@@ -4,7 +4,7 @@
     {"id": "ynet",     "name": "ynet",        "label": "yn", "color": "#E8242E", "lean": "center", "feeds": ["https://www.ynet.co.il/Integration/StoryRss2.xml"]},
     {"id": "n12",      "name": "N12",         "label": "12", "color": "#0A58CA", "lean": "center", "feeds": ["https://rcs.mako.co.il/rss/31750a2610f26110VgnVCM1000005201000aRCRD.xml"]},
     {"id": "walla",    "name": "וואלה",       "label": "וו", "color": "#F26522", "lean": "center", "feeds": ["https://rss.walla.co.il/feed/1"]},
-    {"id": "maariv",   "name": "מעריב",       "label": "מע", "color": "#003087", "lean": "center", "feeds": ["https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot"]},
+    {"id": "maariv",   "name": "מעריב",       "label": "מע", "color": "#003087", "lean": "center", "feeds": ["https://www.maariv.co.il/rss/rssfeedsmivzakichadashot"]},
     {"id": "haaretz",  "name": "הארץ",        "label": "הא", "color": "#1a1a1a", "lean": "left",   "feeds": ["https://www.haaretz.co.il/srv/htz---all-articles"]},
     {"id": "davar",    "name": "דבר",         "label": "דב", "color": "#B3261E", "lean": "left",   "feeds": ["https://www.davar1.co.il/feed/"]},
     {"id": "mekomit",  "name": "שיחה מקומית", "label": "שמ", "color": "#7B1FA2", "lean": "left",   "feeds": ["https://www.mekomit.co.il/feed/"]},
@@ -16,7 +16,7 @@
   ],
   "institutes": [
     {"id": "inss",  "name": "INSS",  "full": "המכון למחקרי ביטחון לאומי", "feeds": ["https://www.inss.org.il/he/feed/"]},
-    {"id": "rusi",  "name": "RUSI",  "full": "Royal United Services Institute", "feeds": ["https://rusi.org/rss.xml"]},
+    {"id": "rusi",  "name": "RUSI",  "full": "Royal United Services Institute", "feeds": ["https://www.rusi.org/rss/latest-publications.xml", "https://www.rusi.org/rss/latest-commentary.xml"]},
     {"id": "csis",  "name": "CSIS",  "full": "Center for Strategic and International Studies", "feeds": ["https://www.csis.org/analysis/feed"]},
     {"id": "winep", "name": "WINEP", "full": "Washington Institute for Near East Policy", "feeds": ["https://www.washingtoninstitute.org/rss.xml"]},
     {"id": "jiss",  "name": "JISS",  "full": "המכון הירושלמי לאסטרטגיה וביטחון", "feeds": ["https://jiss.org.il/feed/"]},
