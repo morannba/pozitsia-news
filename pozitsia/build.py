@@ -224,8 +224,8 @@ def render_story(s, srcs):
             continue
         cards.append(f"""<div class="source-card"><div class="source-badge" style="background:{src['color']}">{esc(src['label'])}</div>
 <div class="source-main"><div class="source-top"><span class="source-name">{esc(src['name'])}</span><span class="lean {src['lean']}">{LEAN_HE[src['lean']]}</span>{f'<span class="source-writer">{esc(x["author"])}</span>' if x.get('author') else ''}</div>
-<div class="source-headline">{esc(x['title'])}</div>{f'<div class="source-angle">{esc(x["angle"])}</div>' if x.get('angle') else ''}
-<a class="source-link" href="{esc(x['link'])}" target="_blank" rel="noopener nofollow">לכתבה המלאה ב{esc(src['name'])} ←</a></div></div>""")
+<div class="source-headline">{esc(x['title'])}</div>{f'<div class="note" dir="ltr" style="text-align:right">{esc(x["title_orig"])}</div>' if x.get('title_orig') else ''}{f'<div class="source-angle">{esc(x["angle"])}</div>' if x.get('angle') else ''}
+<a class="source-link" href="{esc(x['link'])}" target="_blank" rel="noopener nofollow">לכתבה המלאה ב{esc(src['name'])}{' (באנגלית)' if x.get('lang') == 'en' else ''} ←</a></div></div>""")
     img = s.get("_img", "")
     credit = ""
     if img and s.get("image"):
@@ -381,7 +381,7 @@ def render_about():
     inst = "".join(f'<li><b>{esc(i["name"])}</b>, {esc(i["full"])}</li>' for i in srcs.get("institutes", []))
     return head("איך זה עובד | פוזיציה", "איך פוזיציה בוחרת סיפורים, מסכמת אותם ומחשבת את פס הנטייה.", "/about.html") + nav("about") + f"""
 <main id="main" class="text-page"><h1>איך פוזיציה עובדת</h1>
-<p>כל בוקר אנחנו אוספים את הכתבות האחרונות מכלי התקשורת המרכזיים בישראל, ומחפשים את האירועים שהכי הרבה כלי תקשורת, משני צידי המפה, מדווחים עליהם.</p>
+<p>כל בוקר אנחנו אוספים את הכתבות האחרונות מכלי התקשורת המרכזיים בישראל ומכלי תקשורת בינלאומיים באנגלית (שמתורגמות לעברית), ומחפשים את האירועים שהכי הרבה כלי תקשורת, משני צידי המפה, מדווחים עליהם.</p>
 <h2>מה יש בכל סיפור</h2><ul>
 <li><b>סיכום עובדתי</b> של מה שקרה, רק עובדות שמופיעות ברוב הכתבות.</li>
 <li><b>איך השמאל ואיך הימין מציגים</b> את האירוע, על סמך הכתבות של המקורות מכל צד.</li>
@@ -389,7 +389,7 @@ def render_about():
 <li><b>קישור לכל כתבה</b> במקור. אנחנו לא מעתיקים כתבות, רק מסכמים ומפנים.</li></ul>
 <h2>פס הנטייה</h2><p>הפס מראה כמה מהמקורות שסיקרו את הסיפור נוטים שמאלה, למרכז או ימינה. הוא נספר אוטומטית לפי הטבלה למטה, ולא לפי ניחוש של מודל. כשסיפור מסוקר רק בצד אחד של המפה, מופיע סימון ⚠.</p>
 <h2>בינה מלאכותית ובדיקה אנושית</h2><p>הסיכומים נכתבים בעזרת מודל בינה מלאכותית, וכל סיפור נבדק ומאושר לפני פרסום. אם מצאתם טעות, נשמח לתיקון.</p>
-<h2 id="sources">המקורות ונטייתם</h2><p>הנטייה היא הערכה כללית של הקו המערכתי של כלי התקשורת, לא של כל כתב או כתבה.</p>
+<h2 id="sources">המקורות ונטייתם</h2><p>הנטייה היא הערכה כללית של הקו המערכתי של כלי התקשורת, לא של כל כתב או כתבה. אצל כלי התקשורת הבינלאומיים, הנטייה מתייחסת לקו שלהם בסיקור ישראל והמזרח התיכון.</p>
 <table class="src"><tr><th>מקור</th><th>נטייה</th></tr>{rows}</table>
 <h2>תמונת מצב שבועית</h2><p>פעם בשבוע אנחנו משווים בין פרסומים של מכוני מחקר על נושא אחד:</p><ul>{inst}</ul>
 </main>""" + footer()

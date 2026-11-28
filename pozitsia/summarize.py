@@ -48,6 +48,7 @@ SYSTEM = ("אתה עורך חדשות ניטרלי ומדויק של אתר 'פ�
           "אתה לא ממציא עובדות: כל טענה חייבת להופיע באחת הכתבות. אתה לא מביע עמדה.")
 
 PROMPT = """הנה כתבות מכלי תקשורת שונים על אותו אירוע. ליד כל מקור כתובה הנטייה שלו (שמאל / מרכז / ימין).
+חלק מהכתבות באנגלית (מכלי תקשורת בינלאומיים). כתוב הכול בעברית בלבד, ושמות באיות המקובל בעיתונות הישראלית.
 
 {articles}
 
@@ -75,7 +76,7 @@ def build_prompt(articles):
         s = srcs.get(a["source"], {})
         blocks.append(
             f"[{i}] מקור: {s.get('name', a['source'])} (נטייה: {LEAN_HE.get(s.get('lean'), 'מרכז')})\n"
-            f"כותרת: {a['title']}\n"
+            f"כותרת: {a.get('title_orig') or a['title']}\n"
             f"תוכן: {(a.get('text') or a.get('summary') or '')[:1400]}")
     return PROMPT.format(articles="\n\n".join(blocks))
 
@@ -134,6 +135,8 @@ def make_story(cluster):
         "sources": [{
             "source": a["source"],
             "title": a["title"],
+            "title_orig": a.get("title_orig", ""),
+            "lang": a.get("lang", "he"),
             "link": a["link"],
             "author": a.get("author", ""),
             "published": a.get("published"),

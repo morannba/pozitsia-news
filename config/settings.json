@@ -5,10 +5,11 @@
   "ollama_url": "http://localhost:11434",
   "model": "gemma3:12b",
   "num_ctx": 8192,
-  "stories_per_day": 5,
-  "min_sources_per_story": 3,
+  "stories_per_day": 20,
+  "min_sources_per_story": 2,
   "hours_back": 30,
   "image_mode": "source",
   "review_port": 8765,
-  "git_push": true
+  "git_push": true,
+  "max_english_items": 160
 }

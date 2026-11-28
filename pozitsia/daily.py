@@ -11,6 +11,7 @@ from .common import DRAFTS, STORIES, die, load_json, log, save_json, settings
 from .fetch import fetch_all, print_report
 from .llm import ping
 from .summarize import make_story
+from .translate import translate_items
 
 
 def recent_titles(days=2):
@@ -43,6 +44,7 @@ def main():
 
     items, report = fetch_all("sources")
     print_report(report)
+    items = translate_items(items)
     log(f"daily: {len(items)} recent articles")
     clusters = pick_stories(items, cfg.get("stories_per_day", 5), cfg.get("min_sources_per_story", 3),
                             skip_titles=recent_titles())

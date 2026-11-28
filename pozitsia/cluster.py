@@ -133,7 +133,7 @@ def pick_stories(items, n, min_sources, skip_titles=()):
     log(f"cluster: {len(clusters)} groups, {len(cands)} with {min_sources}+ outlets")
     skip_vecs = vectorize([{"title": t} for t in skip_titles]) if skip_titles else []
     chosen = []
-    for c in cands[: n * 4]:
+    for c in cands[: n * 2 + 10]:
         if len(chosen) >= n:
             break
         if skip_vecs:

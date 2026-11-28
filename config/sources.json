@@ -1,5 +1,5 @@
 {
-  "_note": "lean = left | center | right. This is an editorial judgment of each outlet's general line, shown publicly on the methodology page. Edit freely.",
+  "_note": "lean = left | center | right. This is an editorial judgment of each outlet's general line, shown publicly on the methodology page. Edit freely. Sources with \"lang\": \"en\" are translated to Hebrew by the local model. For English outlets the lean is their general line on Israel and the Middle East.",
   "sources": [
     {
       "id": "ynet",
@@ -118,6 +118,108 @@
       "lean": "right",
       "feeds": [
         "https://www.srugim.co.il/feed"
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "label": "BBC",
+      "color": "#BB1919",
+      "lean": "center",
+      "lang": "en",
+      "feeds": [
+        "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+        "https://feeds.bbci.co.uk/news/world/rss.xml"
+      ]
+    },
+    {
+      "id": "toi",
+      "name": "Times of Israel",
+      "label": "TOI",
+      "color": "#1F5FA8",
+      "lean": "center",
+      "lang": "en",
+      "feeds": [
+        "https://www.timesofisrael.com/feed/"
+      ]
+    },
+    {
+      "id": "dw",
+      "name": "DW",
+      "label": "DW",
+      "color": "#05B2FC",
+      "lean": "center",
+      "lang": "en",
+      "feeds": [
+        "https://rss.dw.com/rdf/rss-en-world"
+      ]
+    },
+    {
+      "id": "sky",
+      "name": "Sky News",
+      "label": "SKY",
+      "color": "#D30A0A",
+      "lean": "center",
+      "lang": "en",
+      "feeds": [
+        "https://feeds.skynews.com/feeds/rss/world.xml"
+      ]
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "label": "G",
+      "color": "#052962",
+      "lean": "left",
+      "lang": "en",
+      "feeds": [
+        "https://www.theguardian.com/world/middleeast/rss",
+        "https://www.theguardian.com/world/rss"
+      ]
+    },
+    {
+      "id": "nyt",
+      "name": "New York Times",
+      "label": "NYT",
+      "color": "#121212",
+      "lean": "left",
+      "lang": "en",
+      "feeds": [
+        "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
+        "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+      ]
+    },
+    {
+      "id": "jpost",
+      "name": "Jerusalem Post",
+      "label": "JP",
+      "color": "#0A3D7A",
+      "lean": "right",
+      "lang": "en",
+      "feeds": [
+        "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"
+      ]
+    },
+    {
+      "id": "fox",
+      "name": "Fox News",
+      "label": "FOX",
+      "color": "#003366",
+      "lean": "right",
+      "lang": "en",
+      "feeds": [
+        "https://moxie.foxnews.com/google-publisher/world.xml"
+      ]
+    },
+    {
+      "id": "nypost",
+      "name": "New York Post",
+      "label": "NYP",
+      "color": "#C8102E",
+      "lean": "right",
+      "lang": "en",
+      "feeds": [
+        "https://nypost.com/world-news/feed/"
       ]
     }
   ],
