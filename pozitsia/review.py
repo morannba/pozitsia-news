@@ -7,6 +7,7 @@ checked ones (moves them to data/, rebuilds the site, git commit + push).
 """
 import datetime as dt
 import json
+import os
 import subprocess
 import threading
 import urllib.parse
@@ -99,7 +100,8 @@ def git_publish(n):
             ["git", "push"]]
     out = []
     for c in cmds:
-        r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True)
+        r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True, timeout=120,
+                           env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
         out.append(f"$ {' '.join(c)}\n{(r.stdout + r.stderr).strip()}")
         if r.returncode != 0 and c[1] != "commit":
             raise RuntimeError("\n".join(out))
