@@ -16,6 +16,7 @@ MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 ATOM = "{http://www.w3.org/2005/Atom}"
 CONTENT = "{http://purl.org/rss/1.0/modules/content/}"
 DC = "{http://purl.org/dc/elements/1.1/}"
+RSS1 = "{http://purl.org/rss/1.0/}"
 IMG_RE = re.compile(r"""<img[^>]+src=["']([^"']+)["']""", re.I)
 
 
@@ -59,11 +60,11 @@ def parse_feed(xml_text):
     xml_text = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)", "&amp;", xml_text)
     root = ET.fromstring(xml_text)
     items = []
-    for it in root.iter("item"):
-        raw_desc = _text(it, "description", CONTENT + "encoded")
+    for it in list(root.iter("item")) + list(root.iter(RSS1 + "item")):
+        raw_desc = _text(it, "description", CONTENT + "encoded", RSS1 + "description")
         items.append({
-            "title": strip_html(_text(it, "title")),
-            "link": _text(it, "link", "guid"),
+            "title": strip_html(_text(it, "title", RSS1 + "title")),
+            "link": _text(it, "link", "guid", RSS1 + "link"),
             "summary": strip_html(raw_desc)[:800],
             "published": _parse_date(_text(it, "pubDate", DC + "date")),
             "author": strip_html(_text(it, DC + "creator", "author")),
