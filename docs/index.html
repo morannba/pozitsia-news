@@ -102,13 +102,33 @@
 </div></a>
 <a class="archive-item" href="/archive.html" style="text-align:center;color:var(--brand)">לכל הסיפורים בארכיון ←</a></div>
 <aside class="sidebar-col"><div class="sidebar-block"><div class="col-label"><span class="col-label-text">⚡ מחלוקות השבוע</span><div class="col-label-line"></div></div>
-<div class="side-list"><a href="/story/2026-11-28-us-air-force-cyber-attack.html">האקרים פרצו למערכת מחשוב של חיל האוויר האמריקני: מה היקף הנזק?<small>היום · 4 מקורות</small></a><a href="/story/2026-11-28-nir-oz-bibis-house-dispute.html">קיבוץ ניר עוז: מחלוקת סביב גורל בית משפחת ביבס<small>היום · 4 מקורות</small></a><a href="/machloket.html" style="color:var(--left)">לכל המחלוקות ←</a></div></div><div class="sidebar-block"><a class="side-card" href="/about.html"><div class="side-inner"><span class="side-type">איך זה עובד</span>
+<div class="side-list"><a href="/story/2026-11-28-us-air-force-cyber-attack.html">האקרים פרצו למערכת מחשוב של חיל האוויר האמריקני: מה היקף הנזק?<small>היום · 4 מקורות</small></a><a href="/story/2026-11-28-nir-oz-bibis-house-dispute.html">קיבוץ ניר עוז: מחלוקת סביב גורל בית משפחת ביבס<small>היום · 4 מקורות</small></a><a href="/machloket.html" style="color:var(--left)">לכל המחלוקות ←</a></div></div><div class="sidebar-block"><a class="side-card door" href="#" data-door="briefing" data-door-title="5 הסיפורים של היום, משני הצדדים, בוואטסאפ"><div class="side-inner"><span class="side-type">תדריך בוקר <span class="soon">בקרוב</span></span><div class="side-title">5 הסיפורים של היום, משני הצדדים, בוואטסאפ</div><div class="side-summary">כל בוקר ב-07:00, דקה קריאה. בלי ספאם.</div><span class="side-cta">להצטרפות ←</span></div></a></div><div class="sidebar-block"><a class="side-card door" href="#" data-door="bubble" data-door-title="הבועה שלי"><div class="side-inner"><span class="side-type">כלי אישי <span class="soon">בקרוב</span></span><div class="side-title">הבועה שלי</div><div class="side-summary">בודקים מאילו מקורות אתם מקבלים חדשות, ומה אתם מפספסים מהצד השני.</div><span class="side-cta">לבדיקה ←</span></div></a></div><div class="sidebar-block"><a class="side-card" href="/about.html"><div class="side-inner"><span class="side-type">איך זה עובד</span>
 <div class="side-summary">כל סיפור נאסף מכמה כלי תקשורת, ימין, מרכז ושמאל. אנחנו מראים מה מוסכם, איפה המחלוקת, ומקשרים לכל כתבה.</div>
 <span class="side-cta">על השיטה ←</span></div></a></div></aside></main><footer class="site">
 פוזיציה מסכמת סיפורים מכמה כלי תקשורת כדי להציג את התמונה המלאה. הסיכומים נכתבים בעזרת בינה מלאכותית ונבדקים לפני פרסום.<br>
 <a href="/about.html">איך זה עובד</a>·<a href="/about.html#sources">המקורות ונטייתם</a>·<a href="/rss.xml">RSS</a>
 <br>© 2026 פוזיציה
 </footer>
+<div id="door" class="door-modal" hidden role="dialog" aria-modal="true" aria-labelledby="door-t"><div class="door-box">
+<button type="button" class="door-x" aria-label="סגירה">✕</button>
+<div class="door-badge">בבנייה</div><h3 id="door-t"></h3>
+<p>אנחנו בונים את זה עכשיו. רוצים לקבל את זה ראשונים?</p><button type="button" id="door-want">אני רוצה את זה</button>
+<p class="door-thanks" hidden>תודה! רשמנו שזה מעניין אתכם.</p></div></div>
+<script>(function(){
+var C={"action": "", "email": "", "feature": ""},m=document.getElementById('door'),cur='';
+function ev(n){if(window.gtag)gtag('event',n,{door:cur,page_path:location.pathname});}
+function done(){m.querySelectorAll('form,#door-want').forEach(function(e){e.hidden=true});m.querySelector('.door-thanks').hidden=false;}
+document.querySelectorAll('[data-door]').forEach(function(a){a.addEventListener('click',function(e){
+ e.preventDefault();cur=a.dataset.door;m.querySelector('#door-t').textContent=a.dataset.doorTitle;
+ m.querySelectorAll('form,#door-want').forEach(function(x){x.hidden=false});m.querySelector('.door-thanks').hidden=true;
+ m.hidden=false;ev('fake_door_click');});});
+m.querySelector('.door-x').onclick=function(){m.hidden=true};
+m.addEventListener('click',function(e){if(e.target===m)m.hidden=true});
+var w=document.getElementById('door-want');if(w)w.onclick=function(){ev('fake_door_want');done();};
+var f=document.getElementById('door-form');if(f)f.onsubmit=function(e){e.preventDefault();
+ var d=new FormData();d.append(C.email,f.email.value);if(C.feature)d.append(C.feature,cur);
+ fetch(C.action,{method:'POST',mode:'no-cors',body:d}).catch(function(){});ev('fake_door_signup');done();};
+})();</script>
 <script>
 document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
  var u=location.href,t=document.title;

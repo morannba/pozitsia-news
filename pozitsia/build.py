@@ -131,12 +131,64 @@ def nav(active=""):
             f'{link("/about.html", "איך זה עובד", "about")}</div></nav>')
 
 
+# "Fake door" tests: buttons for features that don't exist yet, to measure real demand
+# (GA4 events fake_door_click / fake_door_want / fake_door_signup, param door=<key>).
+DOORS = {
+    "omissions": ("ניתוח מעמיק", "מה כל צד השמיט?",
+                  "הפרטים שהופיעו רק בצד אחד של המפה, והעובדות שכל צד בחר לא לספר.", "לניתוח המלא"),
+    "bubble": ("כלי אישי", "הבועה שלי",
+               "בודקים מאילו מקורות אתם מקבלים חדשות, ומה אתם מפספסים מהצד השני.", "לבדיקה"),
+    "briefing": ("תדריך בוקר", "5 הסיפורים של היום, משני הצדדים, בוואטסאפ",
+                 "כל בוקר ב-07:00, דקה קריאה. בלי ספאם.", "להצטרפות"),
+}
+
+
+def door_card(key, red=False):
+    kind, title, desc, cta = DOORS[key]
+    return (f'<a class="side-card door{" red" if red else ""}" href="#" data-door="{key}" data-door-title="{esc(title)}">'
+            f'<div class="side-inner"><span class="side-type">{kind} <span class="soon">בקרוב</span></span>'
+            f'<div class="side-title">{esc(title)}</div><div class="side-summary">{esc(desc)}</div>'
+            f'<span class="side-cta">{cta} ←</span></div></a>')
+
+
+def door_modal():
+    wl = settings().get("waitlist_form") or {}
+    if wl.get("action") and wl.get("email_field"):
+        body = (f'<form id="door-form"><input type="email" name="email" required placeholder="המייל שלכם" dir="ltr">'
+                f'<button type="submit">עדכנו אותי ראשונים</button></form>')
+    else:
+        body = '<button type="button" id="door-want">אני רוצה את זה</button>'
+    cfg = json.dumps({"action": wl.get("action", ""), "email": wl.get("email_field", ""),
+                      "feature": wl.get("feature_field", "")})
+    return f"""<div id="door" class="door-modal" hidden role="dialog" aria-modal="true" aria-labelledby="door-t"><div class="door-box">
+<button type="button" class="door-x" aria-label="סגירה">✕</button>
+<div class="door-badge">בבנייה</div><h3 id="door-t"></h3>
+<p>אנחנו בונים את זה עכשיו. רוצים לקבל את זה ראשונים?</p>{body}
+<p class="door-thanks" hidden>תודה! רשמנו שזה מעניין אתכם.</p></div></div>
+<script>(function(){{
+var C={cfg},m=document.getElementById('door'),cur='';
+function ev(n){{if(window.gtag)gtag('event',n,{{door:cur,page_path:location.pathname}});}}
+function done(){{m.querySelectorAll('form,#door-want').forEach(function(e){{e.hidden=true}});m.querySelector('.door-thanks').hidden=false;}}
+document.querySelectorAll('[data-door]').forEach(function(a){{a.addEventListener('click',function(e){{
+ e.preventDefault();cur=a.dataset.door;m.querySelector('#door-t').textContent=a.dataset.doorTitle;
+ m.querySelectorAll('form,#door-want').forEach(function(x){{x.hidden=false}});m.querySelector('.door-thanks').hidden=true;
+ m.hidden=false;ev('fake_door_click');}});}});
+m.querySelector('.door-x').onclick=function(){{m.hidden=true}};
+m.addEventListener('click',function(e){{if(e.target===m)m.hidden=true}});
+var w=document.getElementById('door-want');if(w)w.onclick=function(){{ev('fake_door_want');done();}};
+var f=document.getElementById('door-form');if(f)f.onsubmit=function(e){{e.preventDefault();
+ var d=new FormData();d.append(C.email,f.email.value);if(C.feature)d.append(C.feature,cur);
+ fetch(C.action,{{method:'POST',mode:'no-cors',body:d}}).catch(function(){{}});ev('fake_door_signup');done();}};
+}})();</script>"""
+
+
 def footer():
     return f"""<footer class="site">
 פוזיציה מסכמת סיפורים מכמה כלי תקשורת כדי להציג את התמונה המלאה. הסיכומים נכתבים בעזרת בינה מלאכותית ונבדקים לפני פרסום.<br>
 <a href="/about.html">איך זה עובד</a>·<a href="/about.html#sources">המקורות ונטייתם</a>·<a href="/rss.xml">RSS</a>
 <br>© {dt.date.today().year} פוזיציה
 </footer>
+{door_modal()}
 <script>
 document.querySelectorAll('[data-share]').forEach(function(b){{b.addEventListener('click',function(){{
  var u=location.href,t=document.title;
@@ -253,6 +305,7 @@ def render_story(s, srcs):
 <h2 class="sources-label">כיסוי לפי מקור</h2>
 {''.join(cards)}
 <p class="note" style="margin-top:14px">הסיכום נכתב בעזרת בינה מלאכותית על סמך הכתבות המקושרות ונבדק לפני פרסום. הנטייה של כל מקור היא הערכה כללית של הקו המערכתי שלו, <a href="/about.html#sources">כאן מפורט איך היא נקבעה</a>.</p>
+<div style="margin-top:18px">{door_card("omissions", red=True)}</div>
 </article>
 <aside class="sidebar">
 <div class="card"><h3 class="sidebar-title">פרטי כיסוי</h3>
@@ -265,6 +318,7 @@ def render_story(s, srcs):
 <button data-share>שיתוף / העתקת קישור</button>
 <a href="https://wa.me/?text={esc(s['title'])}%20{settings()['site_url']}{url_story(s)}" target="_blank" rel="noopener">וואטסאפ</a></div></div>
 <a class="side-card red" href="/machloket.html"><div class="side-inner"><span class="side-type">⚡ מחלוקות השבוע</span><div class="side-title">הסיפורים שהשמאל והימין רואים הכי אחרת</div><span class="side-cta">לרשימה ←</span></div></a>
+<div style="margin-top:16px">{door_card("briefing")}</div>
 </aside></div></main>
 <script>
 document.querySelectorAll('.tab').forEach(function(t){{t.addEventListener('click',function(){{
@@ -294,6 +348,7 @@ def sidebar(stories, analyses):
                         for s in dis[:4])
         out.append(f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">⚡ מחלוקות השבוע</span><div class="col-label-line"></div></div>
 <div class="side-list">{items}<a href="/machloket.html" style="color:var(--left)">לכל המחלוקות ←</a></div></div>""")
+    out.append(f'<div class="sidebar-block">{door_card("briefing")}</div><div class="sidebar-block">{door_card("bubble")}</div>')
     out.append("""<div class="sidebar-block"><a class="side-card" href="/about.html"><div class="side-inner"><span class="side-type">איך זה עובד</span>
 <div class="side-summary">כל סיפור נאסף מכמה כלי תקשורת, ימין, מרכז ושמאל. אנחנו מראים מה מוסכם, איפה המחלוקת, ומקשרים לכל כתבה.</div>
 <span class="side-cta">על השיטה ←</span></div></a></div>""")

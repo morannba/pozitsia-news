@@ -187,3 +187,17 @@ footer.site a { color: #777; margin: 0 6px; }
   .an-title { font-size: 25px; }
   nav.top { padding: 0 16px; } .nav-links { gap: 12px; }
 }
+
+/* fake-door tests */
+.door .soon { background: #FFF4D6; color: #8A6100; font-size: 10px; padding: 1px 7px; border-radius: 20px; margin-right: 6px; letter-spacing: 0; }
+.door-modal { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; z-index: 1000; padding: 16px; }
+.door-modal[hidden] { display: none; }
+.door-box { background: #fff; border-radius: 16px; max-width: 400px; width: 100%; padding: 26px 24px 22px; position: relative; text-align: center; box-shadow: 0 10px 40px rgba(0,0,0,.2); }
+.door-box h3 { font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 22px; margin: 10px 0 8px; line-height: 1.35; }
+.door-box p { font-size: 14px; color: #5A5850; line-height: 1.6; margin: 0 0 14px; }
+.door-badge { display: inline-block; font-size: 11px; font-weight: 700; color: #8A6100; background: #FFF4D6; padding: 3px 10px; border-radius: 20px; }
+.door-x { position: absolute; top: 10px; left: 12px; background: none; border: 0; font-size: 18px; color: #999; cursor: pointer; }
+.door-box input { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; padding: 11px 12px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 10px; }
+.door-box button[type=submit], #door-want { width: 100%; background: var(--brand); color: #fff; border: 0; font: inherit; font-weight: 700; font-size: 15px; padding: 12px; border-radius: 8px; cursor: pointer; }
+.door-box [hidden] { display: none !important; }
+.door-thanks { color: var(--ok) !important; font-weight: 600; margin-top: 6px !important; }
