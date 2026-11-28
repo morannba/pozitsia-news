@@ -1,0 +1,424 @@
+"""Render the static site into docs/ from approved stories and analyses.
+
+    python3 -m pozitsia.build
+"""
+import datetime as dt
+import json
+import shutil
+import subprocess
+from pathlib import Path
+
+from .common import (ANALYSES, ROOT, SITE, STORIES, TEMPLATES, esc, heb_date, http_get_bytes, load_json, log,
+                     settings, sources_by_id, sources_config)
+
+LEAN_HE = {"left": "נוטה שמאל", "center": "מרכז", "right": "נוטה ימין"}
+DAYS_HE = ["שני", "שלישי", "רביעי", "חמישי", "שישי", "שבת", "ראשון"]
+
+
+# ---------- helpers ----------
+
+def load_all(folder):
+    docs = [load_json(p) for p in sorted(folder.glob("*.json"))]
+    return sorted([d for d in docs if d], key=lambda d: (d.get("date", ""), d.get("created", "")), reverse=True)
+
+
+def url_story(s):
+    return f"/story/{s['id']}.html"
+
+
+def url_analysis(a):
+    return f"/analysis/{a['id']}.html"
+
+
+def ensure_image(story):
+    """Download the source image once into docs/img (resized with macOS sips when available)."""
+    img = story.get("image") or {}
+    if not img.get("url") or settings().get("image_mode", "source") == "none":
+        return ""
+    if img["url"].startswith("/"):
+        return img["url"]
+    local = SITE / "img" / f"{story['id']}.jpg"
+    if local.exists():
+        return f"/img/{local.name}"
+    try:
+        data, ctype = http_get_bytes(img["url"])
+        if not ctype.startswith("image/"):
+            raise ValueError(ctype)
+        local.parent.mkdir(parents=True, exist_ok=True)
+        local.write_bytes(data)
+        if shutil.which("sips"):
+            subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "78", "-Z", "1400",
+                            str(local), "--out", str(local)], capture_output=True, check=False)
+        return f"/img/{local.name}"
+    except Exception as e:  # noqa: BLE001
+        log("build: image download failed, hotlinking:", type(e).__name__, img["url"][:80])
+        return img["url"]
+
+
+def bias_bar(b, labels=True, big=False):
+    style = ' style="height:6px"' if big else ""
+    bar = (f'<div class="bias-bar"{style}>'
+           f'<div class="bar-l" style="width:{b["l"]}%"></div><div class="bar-c" style="width:{b["c"]}%"></div>'
+           f'<div class="bar-r" style="width:{b["r"]}%"></div></div>')
+    if not labels:
+        return bar
+    lab = "".join([
+        f'<span class="l">שמאל {b["l"]}%</span>' if b["l"] else "<span></span>",
+        f'<span class="c">מרכז {b["c"]}%</span>' if b["c"] else "<span></span>",
+        f'<span class="r">ימין {b["r"]}%</span>' if b["r"] else "<span></span>",
+    ])
+    return bar + f'<div class="bias-labels">{lab}</div>'
+
+
+def blindspot(b):
+    c = b["count"]
+    if c["left"] and not c["right"]:
+        return '<span class="blind">⚠ סוקר רק בצד שמאל ובמרכז</span>'
+    if c["right"] and not c["left"]:
+        return '<span class="blind">⚠ סוקר רק בצד ימין ובמרכז</span>'
+    return ""
+
+
+def pills(sources, srcs, limit=6):
+    out = "".join(f'<div class="source-pill" style="background:{srcs[x["source"]]["color"]}" '
+                  f'title="{esc(srcs[x["source"]]["name"])}">{esc(srcs[x["source"]]["label"])}</div>'
+                  for x in sources[:limit] if x["source"] in srcs)
+    return out + f'<span class="source-count">{len(sources)} מקורות</span>'
+
+
+def head(title, desc, path, image="", kind="website", extra=""):
+    cfg = settings()
+    base = cfg["site_url"].rstrip("/")
+    full_img = image if image.startswith("http") else (base + image if image else base + "/assets/og-default.png")
+    ga = cfg.get("ga4_id")
+    ga_tag = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>'
+              f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+              f"gtag('js',new Date());gtag('config','{ga}');</script>") if ga else ""
+    return f"""<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{base}{path}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{esc(full_img)}">
+<meta property="og:url" content="{base}{path}">
+<meta property="og:type" content="{kind}">
+<meta property="og:site_name" content="{esc(cfg['site_name'])}">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="פוזיציה" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+{ga_tag}
+{extra}
+</head>
+<body>
+<a href="#main" class="skip-link">דלג לתוכן</a>
+"""
+
+
+def nav(active=""):
+    def link(href, text, key):
+        return f'<a class="nav-link{" on" if active == key else ""}" href="{href}">{text}</a>'
+    return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span></a>'
+            f'<div class="nav-links">{link("/machloket.html", "מחלוקות השבוע", "dis")}'
+            f'{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
+            f'{link("/about.html", "איך זה עובד", "about")}</div></nav>')
+
+
+def footer():
+    return f"""<footer class="site">
+פוזיציה מסכמת סיפורים מכמה כלי תקשורת כדי להציג את התמונה המלאה. הסיכומים נכתבים בעזרת בינה מלאכותית ונבדקים לפני פרסום.<br>
+<a href="/about.html">איך זה עובד</a>·<a href="/about.html#sources">המקורות ונטייתם</a>·<a href="/rss.xml">RSS</a>
+<br>© {dt.date.today().year} פוזיציה
+</footer>
+<script>
+document.querySelectorAll('[data-share]').forEach(function(b){{b.addEventListener('click',function(){{
+ var u=location.href,t=document.title;
+ if(navigator.share){{navigator.share({{title:t,url:u}}).catch(function(){{}});}}
+ else{{navigator.clipboard.writeText(u);b.textContent='הקישור הועתק';}}
+}});}});
+</script>
+</body></html>"""
+
+
+def write(path, text):
+    p = SITE / path.lstrip("/")
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(text, encoding="utf-8")
+
+
+def time_label(s):
+    d = dt.date.fromisoformat(s["date"])
+    diff = (dt.date.today() - d).days
+    if diff == 0:
+        return "היום"
+    if diff == 1:
+        return "אתמול"
+    return heb_date(d)
+
+
+# ---------- page renderers ----------
+
+def story_card(s, srcs, lead=False):
+    img = s.get("_img", "")
+    pic = (f'<img class="card-image" src="{esc(img)}" alt="" loading="lazy">' if img else
+           '<div class="card-noimg"></div>')
+    return f"""<a class="story-card{' lead' if lead else ''}" href="{url_story(s)}">{pic}
+<div class="card-body">
+ <div class="card-meta"><span class="card-tag">{esc(s['tag'])}</span><span class="card-dot"></span><span class="card-time">{time_label(s)}</span>{blindspot(s['bias'])}</div>
+ <h2 class="card-title">{esc(s['title'])}</h2>
+ <div class="card-summary">{esc(s['summary_center'])}</div>
+ <div class="card-footer"><div class="bias-wrap">{bias_bar(s['bias'])}</div><div class="source-pills">{pills(s['sources'], srcs)}</div></div>
+</div></a>"""
+
+
+def render_story(s, srcs):
+    b = s["bias"]
+    tabs = [("center", "מרכז", s["summary_center"])]
+    if s.get("summary_left"):
+        tabs.append(("left", "איך השמאל מציג", s["summary_left"]))
+    if s.get("summary_right"):
+        tabs.append(("right", "איך הימין מציג", s["summary_right"]))
+    tab_btns = "".join(f'<button class="tab{" active" if i == 0 else ""}" data-t="{k}" role="tab">{lbl}</button>'
+                       for i, (k, lbl, _) in enumerate(tabs))
+    tab_body = "".join(f'<div id="tab-{k}" class="tab-content{" active" if i == 0 else ""}" role="tabpanel">{esc(txt)}</div>'
+                       for i, (k, _, txt) in enumerate(tabs))
+    cards = []
+    for x in s["sources"]:
+        src = srcs.get(x["source"])
+        if not src:
+            continue
+        cards.append(f"""<div class="source-card"><div class="source-badge" style="background:{src['color']}">{esc(src['label'])}</div>
+<div class="source-main"><div class="source-top"><span class="source-name">{esc(src['name'])}</span><span class="lean {src['lean']}">{LEAN_HE[src['lean']]}</span>{f'<span class="source-writer">{esc(x["author"])}</span>' if x.get('author') else ''}</div>
+<div class="source-headline">{esc(x['title'])}</div>{f'<div class="source-angle">{esc(x["angle"])}</div>' if x.get('angle') else ''}
+<a class="source-link" href="{esc(x['link'])}" target="_blank" rel="noopener nofollow">לכתבה המלאה ב{esc(src['name'])} ←</a></div></div>""")
+    img = s.get("_img", "")
+    credit = ""
+    if img and s.get("image"):
+        credit = (f'<div class="credit">תמונה: <a href="{esc(s["image"]["credit_link"])}" target="_blank" rel="noopener nofollow">'
+                  f'{esc(s["image"]["credit"])}</a></div>')
+    c = b["count"]
+    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": s["title"],
+          "description": s["summary_center"], "datePublished": s["date"], "inLanguage": "he",
+          "url": settings()["site_url"] + url_story(s),
+          "publisher": {"@type": "Organization", "name": "פוזיציה", "url": settings()["site_url"]},
+          "citation": [x["link"] for x in s["sources"]]}
+    if img:
+        ld["image"] = img if img.startswith("http") else settings()["site_url"] + img
+    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    return head(f"{s['title']} | פוזיציה", s["summary_center"][:155], url_story(s), img, "article", extra) + nav() + f"""
+<div class="breadcrumb-bar"><ol class="breadcrumb"><li><a href="/">פוזיציה</a></li><li>{esc(s['tag'].split('·')[0].strip())}</li><li>{esc(s['title'][:50])}</li></ol></div>
+<div class="hero">{f'<img src="{esc(img)}" alt="">' if img else ''}{credit}
+<div class="hero-overlay"><div class="hero-inner"><div class="hero-date">{heb_date(s['date'])} · {esc(s['tag'])}</div><h1 class="hero-title">{esc(s['title'])}</h1></div></div></div>
+<main id="main"><div class="page"><article>
+<div class="card first"><div class="summary-top"><span class="label">סיכום</span><div class="tabs" role="tablist">{tab_btns}</div></div>{tab_body}</div>
+<div class="card bias-row"><span class="bias-stat">{len(s['sources'])} מקורות</span><div class="bias-wrap">{bias_bar(b, big=True)}</div></div>
+{f'<div class="card" style="padding:10px 16px">{blindspot(b)}</div>' if blindspot(b) else ''}
+<div class="card consensus"><div><div class="c-ok">✓ משותף לכל המקורות</div><div class="c-text">{esc(s['common'])}</div></div>
+<div><div class="c-no">✕ נקודת המחלוקת</div><div class="c-text">{esc(s['dispute'])}</div></div></div>
+<h2 class="sources-label">כיסוי לפי מקור</h2>
+{''.join(cards)}
+<p class="note" style="margin-top:14px">הסיכום נכתב בעזרת בינה מלאכותית על סמך הכתבות המקושרות ונבדק לפני פרסום. הנטייה של כל מקור היא הערכה כללית של הקו המערכתי שלו, <a href="/about.html#sources">כאן מפורט איך היא נקבעה</a>.</p>
+</article>
+<aside class="sidebar">
+<div class="card"><h3 class="sidebar-title">פרטי כיסוי</h3>
+<div class="coverage-row"><span>סה"כ מקורות</span><b>{len(s['sources'])}</b></div>
+<div class="coverage-row"><span>נוטים שמאל</span><b style="color:var(--left)">{c['left']}</b></div>
+<div class="coverage-row"><span>מרכז</span><b style="color:#999">{c['center']}</b></div>
+<div class="coverage-row"><span>נוטים ימין</span><b style="color:var(--right)">{c['right']}</b></div>
+<div class="coverage-row"><span>פורסם</span><b>{dt.date.fromisoformat(s['date']):%d.%m.%Y}</b></div></div>
+<div class="card"><h3 class="sidebar-title">שתפו</h3><div class="share">
+<button data-share>שיתוף / העתקת קישור</button>
+<a href="https://wa.me/?text={esc(s['title'])}%20{settings()['site_url']}{url_story(s)}" target="_blank" rel="noopener">וואטסאפ</a></div></div>
+<a class="side-card red" href="/machloket.html"><div class="side-inner"><span class="side-type">⚡ מחלוקות השבוע</span><div class="side-title">הסיפורים שהשמאל והימין רואים הכי אחרת</div><span class="side-cta">לרשימה ←</span></div></a>
+</aside></div></main>
+<script>
+document.querySelectorAll('.tab').forEach(function(t){{t.addEventListener('click',function(){{
+ document.querySelectorAll('.tab,.tab-content').forEach(function(e){{e.classList.remove('active')}});
+ t.classList.add('active');document.getElementById('tab-'+t.dataset.t).classList.add('active');}});}});
+</script>""" + footer()
+
+
+def disagreements(stories, days=7):
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    week = [s for s in stories if s["date"] >= cutoff and s.get("summary_left") and s.get("summary_right")]
+    return sorted(week, key=lambda s: (s.get("disagreement", 0), len(s["sources"])), reverse=True)[:7]
+
+
+def sidebar(stories, analyses):
+    out = []
+    if analyses:
+        a = analyses[0]
+        tags = "".join(f'<span class="pill">{esc(x["name"])}</span>' for x in {x["name"]: x for x in a["sources"]}.values())
+        out.append(f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">🧠 תמונת מצב</span><div class="col-label-line"></div></div>
+<a class="side-card" href="{url_analysis(a)}"><div class="side-inner"><span class="side-type">ניתוח גיאופוליטי · שבועי</span>
+<div class="side-title">{esc(a['title'])}</div><div class="side-summary">{esc(a['intro'][:220])}</div>
+<div class="pills">{tags}</div><span class="side-cta">לניתוח המלא ←</span></div></a></div>""")
+    dis = disagreements(stories)
+    if dis:
+        items = "".join(f'<a href="{url_story(s)}">{esc(s["title"])}<small>{time_label(s)} · {len(s["sources"])} מקורות</small></a>'
+                        for s in dis[:4])
+        out.append(f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">⚡ מחלוקות השבוע</span><div class="col-label-line"></div></div>
+<div class="side-list">{items}<a href="/machloket.html" style="color:var(--left)">לכל המחלוקות ←</a></div></div>""")
+    out.append("""<div class="sidebar-block"><a class="side-card" href="/about.html"><div class="side-inner"><span class="side-type">איך זה עובד</span>
+<div class="side-summary">כל סיפור נאסף מכמה כלי תקשורת, ימין, מרכז ושמאל. אנחנו מראים מה מוסכם, איפה המחלוקת, ומקשרים לכל כתבה.</div>
+<span class="side-cta">על השיטה ←</span></div></a></div>""")
+    return "".join(out)
+
+
+def render_home(stories, analyses, srcs):
+    today = dt.date.today()
+    date_bar = f"יום {DAYS_HE[today.weekday()]}, {heb_date(today)}"
+    feed = "".join(story_card(s, srcs, lead=(i == 0)) for i, s in enumerate(stories[:30]))
+    if not feed:
+        feed = '<p class="note">הסיפורים הראשונים יעלו בקרוב.</p>'
+    desc = "חדשות ישראל מכל הצדדים: כל סיפור מסוכם מכמה כלי תקשורת, עם מה שמוסכם, נקודת המחלוקת ואיך השמאל והימין מציגים אותו."
+    return head("פוזיציה | הבינו את החדשות, מכל הצדדים", desc, "/") + nav() + f"""
+<div class="date-bar">{date_bar}</div>
+<div class="hero-message"><h1 class="hero-h1">הבינו את החדשות. לא רק תקראו אותן.</h1>
+<p class="hero-sub">כל סיפור נאסף ממספר כלי תקשורת, מסוכם בצורה ברורה ומציג איך כל צד רואה אותו, כדי שתבינו מהר מה באמת קרה.</p></div>
+<main id="main" class="page-layout"><div class="feed-col"><div class="col-label"><span class="col-label-text">הסיפורים של היום</span><div class="col-label-line"></div></div>{feed}
+<a class="archive-item" href="/archive.html" style="text-align:center;color:var(--brand)">לכל הסיפורים בארכיון ←</a></div>
+<aside class="sidebar-col">{sidebar(stories, analyses)}</aside></main>""" + footer()
+
+
+def render_machloket(stories):
+    dis = disagreements(stories)
+    blocks = []
+    for i, s in enumerate(dis, 1):
+        meter = "".join(f'<i class="{"on" if k < round(s.get("disagreement", 0) / 2) else ""}"></i>' for k in range(5))
+        blocks.append(f"""<div class="dis-item"><div class="dis-head"><div class="dis-rank">#{i} · {esc(s['tag'])} · {time_label(s)}</div>
+<h2 class="dis-title"><a href="{url_story(s)}">{esc(s['title'])}</a></h2><div class="note">רמת מחלוקת <span class="meter">{meter}</span> · {len(s['sources'])} מקורות</div></div>
+<div class="vs"><div><div class="side-l">איך השמאל מציג</div>{esc(s['summary_left'])}</div><div><div class="side-r">איך הימין מציג</div>{esc(s['summary_right'])}</div></div>
+<div class="dis-foot"><b>נקודת המחלוקת:</b> {esc(s['dispute'])}</div></div>""")
+    body = "".join(blocks) or '<p class="note">עדיין אין מספיק סיפורים השבוע עם כיסוי משני הצדדים.</p>'
+    desc = "הסיפורים של השבוע שבהם השמאל והימין בתקשורת הישראלית מספרים הכי אחרת, זה לצד זה."
+    return head("מחלוקות השבוע | פוזיציה", desc, "/machloket.html") + nav("dis") + f"""
+<main id="main" class="text-page" style="max-width:900px"><h1>⚡ מחלוקות השבוע</h1>
+<p>אותו אירוע, שני סיפורים. אלה הסיפורים של השבוע האחרון שבהם הפער בין איך שהשמאל ואיך שהימין מציגים אותם הוא הגדול ביותר.</p>
+<div class="share" style="margin:10px 0 22px"><button data-share>שיתוף הרשימה</button></div>{body}</main>""" + footer()
+
+
+def render_analysis(a):
+    views = "".join(f"""<div class="card view"><h3>{esc(x['name'])}</h3><div class="full">{esc(x['full'])}</div>
+<p style="font-size:15px;line-height:1.7">{esc(x['view'])}</p><a class="source-link" href="{esc(x['link'])}" target="_blank" rel="noopener nofollow">{esc(x['title'])} ←</a></div>"""
+                    for x in a["sources"])
+    kp = "".join(f"<li>{esc(p)}</li>" for p in a.get("key_points", []))
+    names = " · ".join(dict.fromkeys(x["name"] for x in a["sources"]))
+    return head(f"{a['title']} | תמונת מצב — פוזיציה", a["intro"][:155], url_analysis(a), kind="article") + nav("an") + f"""
+<main id="main" class="an-wrap"><div class="an-type">🧠 תמונת מצב · {heb_date(a['date'])} · מבוסס על {esc(names)}</div>
+<h1 class="an-title">{esc(a['title'])}</h1><p class="an-intro">{esc(a['intro'])}</p>
+<div class="card"><div class="label" style="margin-bottom:6px">הבינו הכל תוך דקה</div><ol class="kp">{kp}</ol></div>
+<h2 class="sources-label" style="margin-top:22px">מה אומר כל מכון</h2>{views}
+<div class="bottom"><b>השורה התחתונה</b>{esc(a['bottom_line'])}</div>
+<p class="note" style="margin-top:14px">הניתוח נכתב בעזרת בינה מלאכותית על סמך הפרסומים המקושרים ונבדק לפני פרסום.</p>
+<div class="share" style="margin-top:14px"><button data-share>שיתוף</button></div></main>""" + footer()
+
+
+def render_analysis_index(analyses):
+    items = "".join(f'<a class="archive-item" href="{url_analysis(a)}">{esc(a["title"])}<br><span class="note">{heb_date(a["date"])}</span></a>'
+                    for a in analyses) or '<p class="note">הניתוח הראשון יעלה השבוע.</p>'
+    return head("תמונת מצב | פוזיציה", "ניתוחים שבועיים שמשווים בין מכוני מחקר מובילים.", "/analysis/") + nav("an") + \
+        f'<main id="main" class="text-page"><h1>🧠 תמונת מצב</h1><p>פעם בשבוע: נושא אחד, כמה מכוני מחקר, ואיפה הם חלוקים.</p>{items}</main>' + footer()
+
+
+def render_archive(stories):
+    out, last = [], None
+    for s in stories:
+        if s["date"] != last:
+            out.append(f'<div class="archive-day">{heb_date(s["date"])}</div>')
+            last = s["date"]
+        out.append(f'<a class="archive-item" href="{url_story(s)}">{esc(s["title"])}</a>')
+    return head("ארכיון | פוזיציה", "כל הסיפורים שפורסמו בפוזיציה.", "/archive.html") + nav("arc") + \
+        f'<main id="main" class="text-page"><h1>ארכיון</h1>{"".join(out)}</main>' + footer()
+
+
+def render_about():
+    srcs = sources_config()
+    rows = "".join(f'<tr><td>{esc(s["name"])}</td><td><span class="lean {s["lean"]}">{LEAN_HE[s["lean"]]}</span></td></tr>'
+                   for s in srcs["sources"])
+    inst = "".join(f'<li><b>{esc(i["name"])}</b>, {esc(i["full"])}</li>' for i in srcs.get("institutes", []))
+    return head("איך זה עובד | פוזיציה", "איך פוזיציה בוחרת סיפורים, מסכמת אותם ומחשבת את פס הנטייה.", "/about.html") + nav("about") + f"""
+<main id="main" class="text-page"><h1>איך פוזיציה עובדת</h1>
+<p>כל בוקר אנחנו אוספים את הכתבות האחרונות מכלי התקשורת המרכזיים בישראל, ומחפשים את האירועים שהכי הרבה כלי תקשורת, משני צידי המפה, מדווחים עליהם.</p>
+<h2>מה יש בכל סיפור</h2><ul>
+<li><b>סיכום עובדתי</b> של מה שקרה, רק עובדות שמופיעות ברוב הכתבות.</li>
+<li><b>איך השמאל ואיך הימין מציגים</b> את האירוע, על סמך הכתבות של המקורות מכל צד.</li>
+<li><b>מה מוסכם ומה במחלוקת</b> בין המקורות.</li>
+<li><b>קישור לכל כתבה</b> במקור. אנחנו לא מעתיקים כתבות, רק מסכמים ומפנים.</li></ul>
+<h2>פס הנטייה</h2><p>הפס מראה כמה מהמקורות שסיקרו את הסיפור נוטים שמאלה, למרכז או ימינה. הוא נספר אוטומטית לפי הטבלה למטה, ולא לפי ניחוש של מודל. כשסיפור מסוקר רק בצד אחד של המפה, מופיע סימון ⚠.</p>
+<h2>בינה מלאכותית ובדיקה אנושית</h2><p>הסיכומים נכתבים בעזרת מודל בינה מלאכותית, וכל סיפור נבדק ומאושר לפני פרסום. אם מצאתם טעות, נשמח לתיקון.</p>
+<h2 id="sources">המקורות ונטייתם</h2><p>הנטייה היא הערכה כללית של הקו המערכתי של כלי התקשורת, לא של כל כתב או כתבה.</p>
+<table class="src"><tr><th>מקור</th><th>נטייה</th></tr>{rows}</table>
+<h2>תמונת מצב שבועית</h2><p>פעם בשבוע אנחנו משווים בין פרסומים של מכוני מחקר על נושא אחד:</p><ul>{inst}</ul>
+</main>""" + footer()
+
+
+def render_rss(stories):
+    base = settings()["site_url"]
+    items = "".join(f"<item><title>{esc(s['title'])}</title><link>{base}{url_story(s)}</link><guid>{base}{url_story(s)}</guid>"
+                    f"<pubDate>{dt.datetime.fromisoformat(s['date']):%a, %d %b %Y} 07:00:00 +0200</pubDate>"
+                    f"<description>{esc(s['summary_center'])}</description></item>" for s in stories[:40])
+    return (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>פוזיציה</title><link>{base}/</link>'
+            f'<description>חדשות ישראל מכל הצדדים</description><language>he</language>{items}</channel></rss>')
+
+
+def render_sitemap(paths):
+    base = settings()["site_url"]
+    urls = "".join(f"<url><loc>{base}{p}</loc><lastmod>{d}</lastmod></url>" for p, d in paths)
+    return f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>'
+
+
+# ---------- main ----------
+
+def main():
+    srcs = sources_by_id()
+    stories = [s for s in load_all(STORIES) if s.get("type") == "story"]
+    analyses = load_all(ANALYSES)
+    SITE.mkdir(exist_ok=True)
+
+    legacy = ROOT / "legacy"
+    if legacy.exists():
+        shutil.copytree(legacy, SITE, dirs_exist_ok=True)
+    (SITE / "assets").mkdir(exist_ok=True)
+    shutil.copy(TEMPLATES / "style.css", SITE / "assets" / "style.css")
+    for extra in ("og-default.png", "favicon.ico"):
+        if (TEMPLATES / extra).exists():
+            shutil.copy(TEMPLATES / extra, SITE / ("assets/" + extra if extra.endswith("png") else extra))
+
+    for s in stories:
+        s["_img"] = ensure_image(s)
+        write(url_story(s), render_story(s, srcs))
+    for a in analyses:
+        write(url_analysis(a), render_analysis(a))
+
+    today = dt.date.today().isoformat()
+    write("/index.html", render_home(stories, analyses, srcs))
+    write("/machloket.html", render_machloket(stories))
+    write("/analysis/index.html", render_analysis_index(analyses))
+    write("/archive.html", render_archive(stories))
+    write("/about.html", render_about())
+    write("/rss.xml", render_rss(stories))
+    write("/home.html", '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/">'
+                        '<link rel="canonical" href="/"><title>פוזיציה</title>')
+    write("/404.html", head("הדף לא נמצא | פוזיציה", "", "/404.html") + nav() +
+          '<main id="main" class="text-page"><h1>הדף לא נמצא</h1><p><a href="/">לעמוד הבית ←</a></p></main>' + footer())
+    paths = [("/", today), ("/machloket.html", today), ("/analysis/", today), ("/archive.html", today), ("/about.html", today)]
+    paths += [(url_story(s), s["date"]) for s in stories] + [(url_analysis(a), a["date"]) for a in analyses]
+    if legacy.exists():
+        paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]
+    write("/sitemap.xml", render_sitemap(paths))
+    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {settings()['site_url']}/sitemap.xml\n")
+    write("/CNAME", settings()["site_url"].split("//")[1] + "\n")
+    write("/.nojekyll", "")
+    log(f"build: {len(stories)} stories, {len(analyses)} analyses -> docs/")
+
+
+if __name__ == "__main__":
+    main()

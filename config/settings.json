@@ -1,0 +1,14 @@
+{
+  "site_url": "https://pozitsia.co.il",
+  "site_name": "פוזיציה",
+  "ga4_id": "G-E6NLBK0TDS",
+  "ollama_url": "http://localhost:11434",
+  "model": "gemma3:12b",
+  "num_ctx": 16384,
+  "stories_per_day": 5,
+  "min_sources_per_story": 3,
+  "hours_back": 30,
+  "image_mode": "source",
+  "review_port": 8765,
+  "git_push": true
+}

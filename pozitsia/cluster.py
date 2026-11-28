@@ -1,0 +1,163 @@
+"""Group articles from different outlets that report the same event.
+
+Step 1 (fast, no model): TF-IDF similarity on Hebrew words, greedy clustering.
+Step 2 (local model): for the strongest candidate clusters, gemma confirms which
+headlines really describe the same event and rates how newsworthy it is.
+"""
+import math
+import re
+from collections import Counter, defaultdict
+
+from .common import log, sources_by_id
+from .llm import generate_json
+
+WORD_RE = re.compile(r"[֐-׿a-zA-Z0-9\"']{2,}")
+PREFIX = "והבלמשכ"
+STOP = set("""
+של את על עם זה זו זאת הוא היא הם הן אני אנחנו אתם לא כי גם אם או אבל רק כל יותר
+אחרי לפני בין כך כמו מה מי איך למה היום אתמול מחר עוד כבר יש אין היה היתה היו יהיה
+אחד אחת שני שתי שלושה ביום בשנת לאחר תוך ללא נגד בעקבות אל עד אך כדי בו בה בהם להם לו לה
+הזה הזאת האלה אלה מול פי ידי אחר אחרת שלו שלה שלהם צפו וידאו תיעוד בלעדי עדכון חדשות כתבה
+""".split())
+
+
+def tokens(text):
+    out = []
+    for w in WORD_RE.findall(text or ""):
+        w = w.strip("\"'").lower()
+        if len(w) < 2 or w in STOP:
+            continue
+        out.append(w)
+        if len(w) >= 4 and w[0] in PREFIX:
+            w2 = w[1:]
+            if len(w2) >= 4 and w2[0] in PREFIX and w2[1:] not in STOP:
+                out.append(w2[1:])
+            if w2 not in STOP:
+                out.append(w2)
+    return out
+
+
+def vectorize(items):
+    docs = []
+    for it in items:
+        c = Counter()
+        for t in tokens(it["title"]):
+            c[t] += 2
+        for t in tokens(it.get("summary", "")[:300]):
+            c[t] += 1
+        docs.append(c)
+    df = Counter()
+    for c in docs:
+        df.update(c.keys())
+    n = len(docs) or 1
+    vecs = []
+    for c in docs:
+        v = {t: w * math.log(1 + n / df[t]) for t, w in c.items() if n < 50 or df[t] <= n * 0.25}
+        norm = math.sqrt(sum(x * x for x in v.values())) or 1.0
+        vecs.append({t: x / norm for t, x in v.items()})
+    return vecs
+
+
+def cos(a, b):
+    if len(a) > len(b):
+        a, b = b, a
+    return sum(x * b.get(t, 0.0) for t, x in a.items())
+
+
+def greedy_clusters(items, threshold=0.24):
+    vecs = vectorize(items)
+    clusters = []  # each: {"members": [idx], "centroid": dict}
+    order = sorted(range(len(items)), key=lambda i: items[i].get("published") or "", reverse=True)
+    for i in order:
+        best, best_sim = None, threshold
+        for c in clusters:
+            s = cos(vecs[i], c["centroid"])
+            if s > best_sim:
+                best, best_sim = c, s
+        if best is None:
+            clusters.append({"members": [i], "centroid": dict(vecs[i])})
+        else:
+            best["members"].append(i)
+            k = len(best["members"])
+            cen = defaultdict(float)
+            for t, x in best["centroid"].items():
+                cen[t] += x * (k - 1) / k
+            for t, x in vecs[i].items():
+                cen[t] += x / k
+            norm = math.sqrt(sum(x * x for x in cen.values())) or 1.0
+            best["centroid"] = {t: x / norm for t, x in cen.items()}
+    return [[items[i] for i in c["members"]] for c in clusters]
+
+
+def describe(cluster):
+    srcs = sources_by_id()
+    ids = {a["source"] for a in cluster}
+    leans = Counter(srcs[s]["lean"] for s in ids if s in srcs)
+    return ids, leans
+
+
+def score(cluster):
+    ids, leans = describe(cluster)
+    both_sides = 1 if (leans["left"] and leans["right"]) else 0
+    return len(ids) + 2 * both_sides + 0.5 * len(leans)
+
+
+VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת ישראליים. רובן אמורות לדווח על אותו אירוע חדשותי.
+זהה את האירוע המרכזי, וסמן אילו כותרות מדווחות בדיוק עליו (לא על נושא קרוב או כללי).
+
+{lines}
+
+החזר JSON בלבד בפורמט:
+{{"event": "תיאור קצר של האירוע בעברית", "members": [מספרי הכותרות ששייכות לאירוע],
+ "newsworthy": מספר 0-10 עד כמה זה סיפור חשוב ומעניין לקורא ישראלי (ספורט, רכילות ומבצעי קניות = נמוך),
+ "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע"}}"""
+
+
+def verify(cluster):
+    cluster = cluster[:14]
+    srcs = sources_by_id()
+    lines = "\n".join(
+        f"[{i + 1}] ({srcs.get(a['source'], {}).get('name', a['source'])}) {a['title']}"
+        for i, a in enumerate(cluster))
+    res = generate_json(VERIFY_PROMPT.format(lines=lines), temperature=0.1)
+    idx = {int(x) - 1 for x in res.get("members", []) if str(x).isdigit() and 0 < int(x) <= len(cluster)}
+    kept = [a for i, a in enumerate(cluster) if i in idx]
+    return kept, res
+
+
+def pick_stories(items, n, min_sources, skip_titles=()):
+    """Return up to n verified clusters, each a dict with articles + metadata."""
+    clusters = greedy_clusters(items)
+    cands = [c for c in clusters if len(describe(c)[0]) >= min_sources]
+    cands.sort(key=score, reverse=True)
+    log(f"cluster: {len(clusters)} groups, {len(cands)} with {min_sources}+ outlets")
+    skip_vecs = vectorize([{"title": t} for t in skip_titles]) if skip_titles else []
+    chosen = []
+    for c in cands[: n * 4]:
+        if len(chosen) >= n:
+            break
+        if skip_vecs:
+            cv = vectorize([{"title": " ".join(a["title"] for a in c)}] + [{"title": t} for t in skip_titles])
+            if max(cos(cv[0], v) for v in cv[1:]) > 0.55:
+                log("cluster: skip (already covered):", c[0]["title"][:60])
+                continue
+        try:
+            kept, meta = verify(c)
+        except Exception as e:  # noqa: BLE001
+            log("cluster: verify failed, keeping heuristic group:", e)
+            kept, meta = c, {"newsworthy": 5}
+        # one article per outlet: keep the longest summary
+        per_src = {}
+        for a in kept:
+            if a["source"] not in per_src or len(a.get("summary", "")) > len(per_src[a["source"]].get("summary", "")):
+                per_src[a["source"]] = a
+        kept = list(per_src.values())
+        if len(kept) < min_sources:
+            continue
+        if int(meta.get("newsworthy", 5) or 0) < 4:
+            log("cluster: skip (not newsworthy):", meta.get("event", "")[:60])
+            continue
+        chosen.append({"articles": kept, "event": meta.get("event", ""),
+                       "category": meta.get("category", ""), "newsworthy": meta.get("newsworthy", 5)})
+        log(f"cluster: picked '{meta.get('event', '')[:60]}' ({len(kept)} outlets)")
+    return chosen
