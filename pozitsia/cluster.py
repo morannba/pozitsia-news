@@ -102,14 +102,15 @@ def score(cluster):
     return len(ids) + 2 * both_sides + 0.5 * len(leans)
 
 
-VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת ישראליים. רובן אמורות לדווח על אותו אירוע חדשותי.
+VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת ישראליים ובינלאומיים. רובן אמורות לדווח על אותו אירוע חדשותי.
 זהה את האירוע המרכזי, וסמן אילו כותרות מדווחות בדיוק עליו (לא על נושא קרוב או כללי).
 
 {lines}
 
 החזר JSON בלבד בפורמט:
 {{"event": "תיאור קצר של האירוע בעברית", "members": [מספרי הכותרות ששייכות לאירוע],
- "newsworthy": מספר 0-10 עד כמה זה סיפור חשוב ומעניין לקורא ישראלי (ספורט, רכילות ומבצעי קניות = נמוך),
+ "newsworthy": מספר 0-10 עד כמה זה סיפור חשוב לקורא ישראלי. גבוה (7-10): פוליטיקה, ממשלה, כנסת, בחירות, ביטחון ומלחמה, מערכת המשפט, כלכלה לאומית, יחסים בינלאומיים, נושאים שבמחלוקת ציבורית. נמוך (0-4): אירוע מקומי, תאונה, מזג אוויר, תופעת טבע, ספורט, רכילות, צרכנות,
+ "divisive": מספר 0-10 עד כמה סביר שהשמאל והימין יציגו את האירוע אחרת (תאונה או אסון טבע = נמוך, מחלוקת פוליטית = גבוה),
  "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע"}}"""
 
 
@@ -125,6 +126,13 @@ def verify(cluster):
     return kept, res
 
 
+def _num(x, default):
+    try:
+        return int(float(x))
+    except (TypeError, ValueError):
+        return default
+
+
 def pick_stories(items, n, min_sources, skip_titles=()):
     """Return up to n verified clusters, each a dict with articles + metadata."""
     clusters = greedy_clusters(items)
@@ -134,8 +142,6 @@ def pick_stories(items, n, min_sources, skip_titles=()):
     skip_vecs = vectorize([{"title": t} for t in skip_titles]) if skip_titles else []
     chosen = []
     for c in cands[: n * 2 + 10]:
-        if len(chosen) >= n:
-            break
         if skip_vecs:
             cv = vectorize([{"title": " ".join(a["title"] for a in c)}] + [{"title": t} for t in skip_titles])
             if max(cos(cv[0], v) for v in cv[1:]) > 0.55:
@@ -145,7 +151,7 @@ def pick_stories(items, n, min_sources, skip_titles=()):
             kept, meta = verify(c)
         except Exception as e:  # noqa: BLE001
             log("cluster: verify failed, keeping heuristic group:", e)
-            kept, meta = c, {"newsworthy": 5}
+            kept, meta = c, {"newsworthy": 6, "divisive": 3}
         # one article per outlet: keep the longest summary
         per_src = {}
         for a in kept:
@@ -154,10 +160,16 @@ def pick_stories(items, n, min_sources, skip_titles=()):
         kept = list(per_src.values())
         if len(kept) < min_sources:
             continue
-        if int(meta.get("newsworthy", 5) or 0) < 4:
-            log("cluster: skip (not newsworthy):", meta.get("event", "")[:60])
+        nw, dv = _num(meta.get("newsworthy"), 5), _num(meta.get("divisive"), 3)
+        if nw < 6:
+            log("cluster: skip (not important enough):", meta.get("event", "")[:60])
             continue
         chosen.append({"articles": kept, "event": meta.get("event", ""),
-                       "category": meta.get("category", ""), "newsworthy": meta.get("newsworthy", 5)})
-        log(f"cluster: picked '{meta.get('event', '')[:60]}' ({len(kept)} outlets)")
+                       "category": meta.get("category", ""), "newsworthy": nw, "divisive": dv,
+                       "rank": 2 * nw + dv + min(len(kept), 6)})
+    # most important and most contested first, then cut to n
+    chosen.sort(key=lambda c: c["rank"], reverse=True)
+    chosen = chosen[:n]
+    for c in chosen:
+        log(f"cluster: picked '{c['event'][:60]}' (news {c['newsworthy']}, divisive {c['divisive']}, {len(c['articles'])} outlets)")
     return chosen
