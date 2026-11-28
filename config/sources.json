@@ -9,7 +9,7 @@
     {"id": "davar",    "name": "דבר",         "label": "דב", "color": "#B3261E", "lean": "left",   "feeds": ["https://www.davar1.co.il/feed/"]},
     {"id": "mekomit",  "name": "שיחה מקומית", "label": "שמ", "color": "#7B1FA2", "lean": "left",   "feeds": ["https://www.mekomit.co.il/feed/"]},
     {"id": "israelhayom", "name": "ישראל היום", "label": "יה", "color": "#D32F2F", "lean": "right", "feeds": ["https://www.israelhayom.co.il/rss.xml"]},
-    {"id": "makor",    "name": "מקור ראשון",  "label": "מק", "color": "#1A3A6B", "lean": "right",  "feeds": ["https://www.makorrishon.co.il/feed/"]},
+    {"id": "makor",    "name": "מקור ראשון",  "label": "מק", "color": "#1A3A6B", "lean": "right",  "feeds": [], "_note": "feed blocks automated access (403), disabled 2026-11-28"},
     {"id": "c14",      "name": "ערוץ 14",     "label": "14", "color": "#CC0000", "lean": "right",  "feeds": ["https://www.c14.co.il/feed/"]},
     {"id": "inn",      "name": "ערוץ 7",      "label": "ע7", "color": "#00695C", "lean": "right",  "feeds": ["https://www.inn.co.il/Rss.aspx"]},
     {"id": "srugim",   "name": "סרוגים",      "label": "סר", "color": "#5D4037", "lean": "right",  "feeds": ["https://www.srugim.co.il/feed"]}
