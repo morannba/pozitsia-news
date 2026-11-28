@@ -165,6 +165,34 @@ def time_label(s):
 
 # ---------- page renderers ----------
 
+def legacy_stories():
+    """Stories from the old Worker site (imported into legacy/api/stories)."""
+    data = load_json(ROOT / "legacy" / "api" / "stories", []) or []
+    out = []
+    for x in data:
+        if not x.get("title") or not x.get("link"):
+            continue
+        x = dict(x)
+        x["date"] = (x.get("date") or "2026-07-01")[:10]
+        out.append(x)
+    return sorted(out, key=lambda x: x["date"], reverse=True)
+
+
+def legacy_card(x):
+    pics = "".join(f'<div class="source-pill" style="background:{esc(p.get("color", "#555"))}">{esc(p.get("label", ""))}</div>'
+                   for p in (x.get("sources") or [])[:6] if p.get("label") not in (None, "?"))
+    b = {"l": x.get("bias_l", 0) or 0, "c": x.get("bias_c", 0) or 0, "r": x.get("bias_r", 0) or 0}
+    img = x.get("image") or ""
+    pic = f'<img class="card-image" src="{esc(img)}" alt="" loading="lazy">' if img else '<div class="card-noimg"></div>'
+    return f"""<a class="story-card" href="{esc(x['link'])}">{pic}
+<div class="card-body">
+ <div class="card-meta"><span class="card-tag">{esc(x.get('tag', ''))}</span><span class="card-dot"></span><span class="card-time">{heb_date(x['date'])}</span></div>
+ <h2 class="card-title">{esc(x['title'])}</h2>
+ <div class="card-summary">{esc(x.get('summary', ''))}</div>
+ <div class="card-footer"><div class="bias-wrap">{bias_bar(b)}</div><div class="source-pills">{pics}<span class="source-count">{len(x.get('sources') or [])} מקורות</span></div></div>
+</div></a>"""
+
+
 def story_card(s, srcs, lead=False):
     img = s.get("_img", "")
     pic = (f'<img class="card-image" src="{esc(img)}" alt="" loading="lazy">' if img else
@@ -276,6 +304,10 @@ def render_home(stories, analyses, srcs):
     today = dt.date.today()
     date_bar = f"יום {DAYS_HE[today.weekday()]}, {heb_date(today)}"
     feed = "".join(story_card(s, srcs, lead=(i == 0)) for i, s in enumerate(stories[:30]))
+    old = legacy_stories()
+    if len(stories) < 12 and old:
+        feed += ('<div class="col-label" style="margin-top:22px"><span class="col-label-text">מהארכיון</span>'
+                 '<div class="col-label-line"></div></div>' + "".join(legacy_card(x) for x in old[:12 - len(stories)]))
     if not feed:
         feed = '<p class="note">הסיפורים הראשונים יעלו בקרוב.</p>'
     desc = "חדשות ישראל מכל הצדדים: כל סיפור מסוכם מכמה כלי תקשורת, עם מה שמוסכם, נקודת המחלוקת ואיך השמאל והימין מציגים אותו."
@@ -329,12 +361,15 @@ def render_analysis_index(analyses):
 
 
 def render_archive(stories):
+    items = [(s["date"], url_story(s), s["title"]) for s in stories]
+    items += [(x["date"], x["link"], x["title"]) for x in legacy_stories()]
+    items.sort(key=lambda i: i[0], reverse=True)
     out, last = [], None
-    for s in stories:
-        if s["date"] != last:
-            out.append(f'<div class="archive-day">{heb_date(s["date"])}</div>')
-            last = s["date"]
-        out.append(f'<a class="archive-item" href="{url_story(s)}">{esc(s["title"])}</a>')
+    for d, link, title in items:
+        if d != last:
+            out.append(f'<div class="archive-day">{heb_date(d)}</div>')
+            last = d
+        out.append(f'<a class="archive-item" href="{esc(link)}">{esc(title)}</a>')
     return head("ארכיון | פוזיציה", "כל הסיפורים שפורסמו בפוזיציה.", "/archive.html") + nav("arc") + \
         f'<main id="main" class="text-page"><h1>ארכיון</h1>{"".join(out)}</main>' + footer()
 
