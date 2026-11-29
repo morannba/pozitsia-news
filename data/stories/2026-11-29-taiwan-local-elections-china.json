@@ -1,0 +1,73 @@
+{
+  "id": "2026-11-29-taiwan-local-elections-china",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T07:05",
+  "title": "בחירות מקומיות בטייוואן: חיזוק למפלגת השלטון או ניצחון חלקי?",
+  "tag": "חדשות בינלאומיות · טייוואן",
+  "summary_center": "מפלגת השלטון בטייוואן, המפלגה הפרוגרסיבית הדמוקרטית (DPP), כמעט הכפילה את מספר הרשויות המקומיות שבשליטתה בבחירות שהתקיימו בסוף השבוע. מפלגת האופוזיציה, הקוומינטנג (KMT), שמרה על השליטה בבירה טאיפיי. הבחירות נערכו על רקע מתיחות מתמשכת בין טייוואן לסין.",
+  "summary_left": "מקורות שמאל מדגישים את ההישג של מפלגת השלטון כ'ניצחון לדמוקרטיה' וצפוי לעורר את זעמה של בייג'ין, תוך התמקדות בהשפעה על היחסים עם סין.",
+  "summary_right": "מקורות ימין מתייחסים לבחירות כ'מכה לבייג'ינג' ומציינים את ההתמקדות ביוקר המחיה, בדיור ובתחבורה כגורם מרכזי בהצבעה, תוך הדגשת העוינות בין בייג'ינג לנשיא טייוואן.",
+  "common": "כל המקורות מסכימים כי מפלגת השלטון בטייוואן רשמה שיפור משמעותי בכוחה בבחירות המקומיות, אך מפלגת האופוזיציה שמרה על שליטתה בטאיפיי.",
+  "dispute": "ההבדל העיקרי הוא בהדגשת המשמעות הפוליטית של תוצאות הבחירות: האם מדובר בניצחון דמוקרטי או מכה ליריבות עם סין.",
+  "disagreement": 6,
+  "bias": {
+    "l": 50,
+    "c": 25,
+    "r": 25,
+    "count": {
+      "left": 2,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-22f9-d809-adef-6bfd74ea0000/0a/34/9cfab21243a38e2d199ab52df3f2/319671.jpg?precrop=2200,1279,x0,y96&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/asia/2026-11-28/ty-article/.premium/000001a2-22f9-d809-adef-6bfd74ea0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "\"ניצחון לדמוקרטיה\": מפלגת השלטון בטייוואן כמעט הכפילה את כוחה בבחירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/asia/2026-11-28/ty-article/.premium/000001a2-22f9-d809-adef-6bfd74ea0000",
+      "author": "גרדיאן",
+      "published": "2026-11-28T16:45:22+00:00",
+      "angle": "הארץ: מדגיש את ההישג של מפלגת השלטון כניצחון לדמוקרטיה."
+    },
+    {
+      "source": "nyt",
+      "title": "מתנגד לממשלת בייג'ינג הפסיד בבחירות המוניציפליות המרכזיות בטייוואן",
+      "title_orig": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+      "author": "Chris Buckley and Xinyun Wu",
+      "published": "2026-11-28T15:39:19+00:00",
+      "angle": "New York Times: מתמקד בהקלה הצפויה בסין בעקבות תוצאות הבחירות."
+    },
+    {
+      "source": "bbc",
+      "title": "האופוזיציה בטייוואן מנעה ממתנגד בייג'ינג לזכות בבחירות לראשות עיריית טייפיי",
+      "title_orig": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-11-29T02:17:31+00:00",
+      "angle": "BBC: מציג את תוצאות הבחירות כאיזון בין ניצחונות של מפלגת השלטון והאופוזיציה."
+    },
+    {
+      "source": "israelhayom",
+      "title": "מכה לבייג'ינג? מפלגת השלטון בטייוואן התחזקה - \"אם נהיה תחת סין, נאבד הכול\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/21951248",
+      "author": "מערכת היום",
+      "published": "2026-11-28T19:02:00+00:00",
+      "angle": "ישראל היום: מתייחס לבחירות כ'מכה לבייג'ינג' ומדגיש את ההתמקדות בסוגיות כלכליות."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

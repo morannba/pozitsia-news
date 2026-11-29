@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-29-gaza-clinic-strike-msf-staff-deaths",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T06:47",
+  "title": "תקיפה על מרפאה בעזה: מי אחראי למותם של שני עובדי ארגון MSF?",
+  "tag": "ביטחון · עזה",
+  "summary_center": "תקיפה על מרפאה של ארגון Médecins Sans Frontières (MSF) בעזה גרמה למותם של שני עובדי הארגון. צבא ההגנה לישראל טוען שהתקיפה כוונה כלפי אנשי חמאס ששימשו כמאבטחים במרפאה.",
+  "summary_left": "מקורות שמאליים מדגישים שהמרפאה הייתה ידועה לצבא הישראלי וסומנה בסימני MSF, ומציגים את התקיפה כפגיעה במתקן רפואי. ארגון הבריאות העולמי גינה את התקיפה וקרא להגנה על צוותי רפואה.",
+  "summary_right": "",
+  "common": "כל המקורות מדווחים על מותם של שני עובדי MSF בתקיפה על מרפאה בעזה.",
+  "dispute": "הנקודה העיקרית במחלוקת היא זהות הקורבנות: צה\"ל טוען שמדובר במאבטחים בחמאס, בעוד ש-MSF טוענת שמדובר בעובדי ארגון.",
+  "disagreement": 7,
+  "bias": {
+    "l": 67,
+    "c": 33,
+    "r": 0,
+    "count": {
+      "left": 2,
+      "center": 1,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-israel-msf-wfzq/28int-israel-msf-wfzq-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+      "author": "Lynsey Chutel",
+      "published": "2026-11-28T17:58:43+00:00",
+      "angle": "New York Times: מתאר את התקיפה כפגיעה במתקן רפואי, תוך ציטוט גינוי של MSF."
+    },
+    {
+      "source": "guardian",
+      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+      "author": "William Christou",
+      "published": "2026-11-28T12:14:49+00:00",
+      "angle": "The Guardian: מדגיש את העובדה שהמרפאה הייתה ידועה לצבא הישראלי, וציטוט גינוי של ארגון הבריאות העולמי."
+    },
+    {
+      "source": "bbc",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-11-28T10:34:58+00:00",
+      "angle": "BBC: מציג את גרסת צה\"ל לפיה התקיפה כוונה כלפי מאבטחים בחמאס, תוך ציטוט גינוי של ארגון הבריאות העולמי."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "2026-11-29-iran-starlink-us-troops-attack",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T06:45",
+  "title": "דיווחים: איראן השתמשה בסטארלינק לתקיפת כוחות אמריקאים – מה המשמעות?",
+  "tag": "ביטחון · איראן · ארה\"ב",
+  "summary_center": "לפי מספר דיווחים, איראן השתמשה בשירות האינטרנט הלווייני סטארלינק של אילון מאסק כדי לסייע בתקיפת כוחות אמריקאים במזרח התיכון. בנוסף, צבא ארה\"ב השתמש בגרסה צבאית של סטארלינק (Starshield) להפעלת כטב\"מים, דבר שגרם לזעם מצד מאסק. האירוע התרחש בחודש מרץ.",
+  "summary_left": "הארץ הדגיש את העובדה שארה\"ב השתמשה גם היא בשירות סטארלינק, ואת הפיטורים של שני מנהלים ב-SpaceX בעקבות הגילויים.",
+  "summary_right": "ישראל היום ו-New York Post הדגישו את זעמו של אילון מאסק על השימוש האיראני ועל השימוש האמריקאי בסטארלינק, וציינו כי הדבר התרחש לאחר תחילת המלחמה.",
+  "common": "כל המקורות מדווחים על השימוש האיראני בסטארלינק ועל השימוש האמריקאי ב-Starshield, וכן על זעמו של מאסק.",
+  "dispute": "ההדגשה העיקרית משתנה: חלק מהמקורות מתמקדים בזעם של מאסק, בעוד שאחרים מדגישים את השימוש האיראני והשימוש האמריקאי בטכנולוגיה.",
+  "disagreement": 6,
+  "bias": {
+    "l": 20,
+    "c": 40,
+    "r": 40,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-24fa-d62f-a5ff-effb93fc0000/a0/92/4987a7af43cca513bc1f843f8672/303014.jpg?precrop=2400,1395,x0,y106&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/000001a2-24fa-d62f-a5ff-effb93fc0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איראן השתמשה בסטארלינק של מאסק כדי לתקוף כוחות אמריקאיים במלחמה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/000001a2-24fa-d62f-a5ff-effb93fc0000",
+      "author": "הארץ",
+      "published": "2026-11-29T03:37:47+00:00",
+      "angle": "הארץ: התמקדות בשימוש הכפול של סטארלינק על ידי ארה\"ב ואיראן."
+    },
+    {
+      "source": "toi",
+      "title": "איран השתמשה במערכת Starlink של אילון מאסק בתקיפות על כוחות אמריקאים",
+      "title_orig": "Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/liveblog-november-29-2026/",
+      "author": "",
+      "published": "2026-11-29T01:02:01+00:00",
+      "angle": "Times of Israel: דיווח ענייני על האירוע, ללא דגש מיוחד."
+    },
+    {
+      "source": "maariv",
+      "title": "דיווח: איראן השתמשה בסטארלינק כדי לתקוף כוחות אמריקאיים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1393217",
+      "author": "",
+      "published": "2026-11-28T22:53:55+00:00",
+      "angle": "מעריב: דיווח ענייני על האירוע."
+    },
+    {
+      "source": "nypost",
+      "title": "אילון מאסק זועם לגלות שאיран השתמשה ב-Starlink כדי לתקוף כוחות אמריקאים",
+      "title_orig": "Elon Musk furious to learn that Iran used Starlink to attack US troops: report",
+      "lang": "en",
+      "link": "https://nypost.com/2026/11/28/world-news/elon-musk-furious-to-learn-that-iran-used-starlink-to-attack-us-troops-report/",
+      "author": "David Spector",
+      "published": "2026-11-29T02:26:42+00:00",
+      "angle": "New York Post: התמקדות בזעם של מאסק ובהשלכות של השימוש בסטארלינק."
+    },
+    {
+      "source": "israelhayom",
+      "title": "דיווח: איראן ניצלה את סטארלינק לסיוע בתקיפת כוחות ארה\"ב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
+      "author": "מערכת היום",
+      "published": "2026-11-28T21:19:20+00:00",
+      "angle": "ישראל היום: התמקדות בזעם של מאסק ובהקשר של המלחמה בין ארה\"ב לאיראן."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

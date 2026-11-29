@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-29-bondi-beach-attack-hero-honored",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T09:53",
+  "title": "אוסטרליה העניקה אותות גבורה לגיבור הפיגוע ולנרצחים: מה המשמעות?",
+  "tag": "חדשות · אוסטרליה",
+  "summary_center": "ארבעה אזרחים אוסטרלים, ביניהם אחמד אל-אחמד שסיכל את הפיגוע, קיבלו אותות גבורה על מעשיהם במהלך פיגוע הטרור בחוף בונדי. שלושה מנרצחי הפיגוע קיבלו גם הם אותות גבורה לאחר מותם.",
+  "summary_left": "",
+  "summary_right": "",
+  "common": "כל המקורות מדווחים על הענקת אותות גבורה לאחמד אל-אחמד ולנרצחי הפיגוע בחוף בונדי.",
+  "dispute": "הדגש העיקרי הוא על תיאור האירוע: 'מעריב' מתמקד בגיבור, בעוד 'ערוץ 7' מדגיש את ההוקרה לנרצחים שניסו להגן על אחרים.",
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static-cdn.toi-media.com/www/uploads/2025/12/AP25350099364823-e1765966240670-1024x640.jpg",
+    "credit": "Times of Israel",
+    "credit_link": "https://www.timesofisrael.com/4-bondi-beach-attack-heroes-awarded-australias-highest-honors-for-civilian-bravery/"
+  },
+  "sources": [
+    {
+      "source": "toi",
+      "title": "4 גיבורי פיגוע בונדי ביץ' קיבלו את אותות הגבורה הגבוהים ביותר של אוסטרליה",
+      "title_orig": "4 Bondi Beach attack heroes awarded Australia’s highest honors for civilian bravery",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/4-bondi-beach-attack-heroes-awarded-australias-highest-honors-for-civilian-bravery/",
+      "author": "",
+      "published": "2026-11-29T00:26:48+00:00",
+      "angle": "Times of Israel: מדווח על הענקת אותות גבורה לארבעה אזרחים, כולל הגיבור וזכר הנרצחים."
+    },
+    {
+      "source": "maariv",
+      "title": "גיבור הפיגוע בחוף בונדי באוסטרליה זכה בעיטור הגבורה האזרחי הגבוה במדינה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1393218",
+      "author": "",
+      "published": "2026-11-28T23:52:07+00:00",
+      "angle": "מעריב: מתמקד בגיבור הפיגוע, אחמד אל-אחמד, ובהענקת העיטור הגבוה."
+    },
+    {
+      "source": "inn",
+      "title": "אוסטרליה העניקה לגיבור מבונדי את עיטור הגבורה הגבוה ביותר והוקירה שלושה מהנרצחים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1142984",
+      "author": "",
+      "published": "2026-11-29T01:57:58+00:00",
+      "angle": "ערוץ 7: מדגיש את ההוקרה לנרצחים שניסו להגן על אחרים, לצד הענקת העיטור לגיבור."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

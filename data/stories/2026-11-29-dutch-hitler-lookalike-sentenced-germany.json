@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-29-dutch-hitler-lookalike-sentenced-germany",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T09:45",
+  "title": "ניאו-נאצי הולנדי נידון על האדרת היטלר: מה עומד מאחורי גזר הדין?",
+  "tag": "חדשות · אירופה",
+  "summary_center": "בית משפט בגרמניה גזר על סטפן וייקאמפ, פעיל נאו-נאצי הולנדי, עונש של רישום פלילי ממושך וקנס, וכן שמונה חודשי מאסר על תנאי. העונש ניתן בעקבות אמירותיו בהן שיבח את היטלר וכינה אותו 'גאון'. האירוע התרחש בעצרת במינסטר.",
+  "summary_left": "",
+  "summary_right": "",
+  "common": "כל המקורות מדווחים על גזר הדין הניתן לפעיל הניאו-נאצי ההולנדי בגרמניה, ועל האמורות ששיבח בהן את היטלר.",
+  "dispute": "ההבדל העיקרי הוא בפירוט העונש: Times of Israel מציין רישום פלילי ממושך וקנס, בעוד שערוץ 7 מציין שמונה חודשי מאסר על תנאי וקנס.",
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static-cdn.toi-media.com/www/uploads/2026/11/Screenshot-2026-11-28-162934-1024x640.png",
+    "credit": "Times of Israel",
+    "credit_link": "https://www.timesofisrael.com/dutch-hitler-lookalike-sentenced-in-germany-for-glorifying-nazi-leader/"
+  },
+  "sources": [
+    {
+      "source": "toi",
+      "title": "איש שנראה כמו היטלר נידון בפומבי בגרמניה על תמיכה במנהיג הנאצי",
+      "title_orig": "Dutch Hitler lookalike sentenced in Germany for glorifying Nazi leader",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/dutch-hitler-lookalike-sentenced-in-germany-for-glorifying-nazi-leader/",
+      "author": "",
+      "published": "2026-11-28T15:44:45+00:00",
+      "angle": "Times of Israel מתמקד בגזר הדין כאלמנט של רישום פלילי ממושך, תוך הדגשת העובדה שמדובר בפעיל נאו-נאצי."
+    },
+    {
+      "source": "inn",
+      "title": "גרמניה: ניאו-נאצי הולנדי נידון לשמונה חודשי מאסר על תנאי בגין האדרת היטלר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1142986",
+      "author": "",
+      "published": "2026-11-29T03:01:10+00:00",
+      "angle": "ערוץ 7 מדגיש את עונש המאסר על תנאי, ומציג את האירוע כהאדרת היטלר והסתה לשנאה."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

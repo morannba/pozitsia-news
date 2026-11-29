@@ -1,0 +1,93 @@
+{
+  "id": "2026-11-29-netanyahu-eizenkot-unity-government",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T06:44",
+  "title": "נתניהו הציע לראשונה לכהן כשר משנה לראשות הממשלה לגדי אייזנקוט?",
+  "tag": "פוליטיקה · ממשלה",
+  "summary_center": "ראש הממשלה בנימין נתניהו הציע לגדי אייזנקוט, המתמודד מולו על השלטון, לכהן כראש הממשלה הראשון ברוטציה במסגרת ממשלת אחדות. אייזנקוט השיב בחיוב והזמין את נתניהו לשיחות. נתניהו ציין כי יכהן כשר משנה בתחילת הכהונה.",
+  "summary_left": "מקורות שמאל מדגישים את הצעד של נתניהו כניסיון להציל את מעמדו הפוליטי, ומתייחסים אליו כמי שנלחם על הישרדותו.",
+  "summary_right": "מקורות ימין מתארים את ההצעה כפשרה אפשרית להקמת ממשלת אחדות, תוך הדגשת נכונותו של נתניהו לשרת בתפקיד משני.",
+  "common": "כל המקורות מדווחים על ההצעה של נתניהו לאייזנקוט ועל תגובתו החיובית של אייזנקוט.",
+  "dispute": "ההבדל העיקרי הוא המסגרת: מקורות שמאל רואים בהצעה כניסיון של נתניהו להישרדות, בעוד מקורות ימין מתייחסים אליה כפשרה פוליטית.",
+  "disagreement": 6,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 2,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+      "author": "Aaron Boxerman",
+      "published": "2026-11-28T23:27:14+00:00",
+      "angle": "New York Times: מתמקד בהצעה של נתניהו כצעד נואש להישאר בשלטון."
+    },
+    {
+      "source": "guardian",
+      "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "author": "AFP in Jerusalem and Paris",
+      "published": "2026-11-28T20:04:23+00:00",
+      "angle": "The Guardian: מדגיש את המאבק הפוליטי של נתניהו ואת הצעד שלו כניסיון להישאר רלוונטי."
+    },
+    {
+      "source": "toi",
+      "title": "Fearing he’ll lose power, Netanyahu offers Eisenkot first turn as PM in unity government",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/",
+      "author": "",
+      "published": "2026-11-28T21:00:53+00:00",
+      "angle": "Times of Israel: מציג את ההצעה כתוצאה מחוסר יכולתו של נתניהו להקים ממשלה יציבה."
+    },
+    {
+      "source": "sky",
+      "title": "Benjamin Netanyahu offers to step down",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+      "author": "",
+      "published": "2026-11-28T18:11:00+00:00",
+      "angle": "Sky News: מציג את ההצעה כצעד מעשי להקמת ממשלת אחדות."
+    },
+    {
+      "source": "nypost",
+      "title": "Netanyahu offers to temporarily step aside in power sharing deal with rival Eisenkot",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://nypost.com/2026/11/28/world-news/benjamin-netanyahu-offers-to-temporarily-step-aside-in-power-sharing-deal-with-rival-gadi-eisenkot/",
+      "author": "David Spector",
+      "published": "2026-11-28T21:47:12+00:00",
+      "angle": "New York Post: מתאר את ההצעה כ'מאמץ אחרון' של נתניהו להישאר בשלטון."
+    },
+    {
+      "source": "jpost",
+      "title": "Netanyahu agrees to serve under Eisenkot as alternate prime minister in proposed unity deal",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389",
+      "author": "",
+      "published": "2026-11-28T18:23:20+00:00",
+      "angle": "Jerusalem Post: מציג את ההצעה כפשרה פוליטית אפשרית בין הצדדים."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

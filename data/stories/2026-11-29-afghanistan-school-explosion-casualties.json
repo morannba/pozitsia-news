@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-29-afghanistan-school-explosion-casualties",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T09:53",
+  "title": "פיצוץ ליד בית ספר באפגניסטן: לפחות 10 הרוגים ומאות פצועים?",
+  "tag": "חדשות בינלאומיות · אפגניסטן",
+  "summary_center": "פיצוץ התרחש בקרבת בית ספר באזור אסדבאד, בפרובינציית קונאר, אפגניסטן, ביום שבת. הפגיעה גבתה 10 הרוגים ויותר מ-110 פצועים, רובם ילדים. לפי דיווחים, הפיצוץ נגרם כתוצאה מטיפול לא נכון במחסן תחמושת סמוך.",
+  "summary_left": "The Guardian מתמקדת בתיאור הזוועה, תוך הדגשת פציעות הילדים וסיפור אישי של תושב מקומי שחילץ את ביתו מההריסות.",
+  "summary_right": "",
+  "common": "כל המקורות מסכימים כי מדובר בפיצוץ שאירע ליד בית ספר, גבה חיי אדם ופצע רבים, וכי הפיצוץ נגרם כתוצאה מטיפול לא נכון במחסן תחמושת.",
+  "dispute": "הדגש של The Guardian על ההיבטים האנושיים והרגשיים של האירוע, בניגוד לדיווח היבש יותר של ה-BBC.",
+  "disagreement": 3,
+  "bias": {
+    "l": 50,
+    "c": 50,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fc1efb2e93085392fae0e81785c594b4",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+      "author": "Associated Press in Kabul",
+      "published": "2026-11-28T20:40:49+00:00",
+      "angle": "The Guardian מתמקדת בתיאור הזוועה, תוך הדגשת פציעות הילדים וסיפור אישי של תושב מקומי שחילץ את ביתו מההריסות."
+    },
+    {
+      "source": "bbc",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-11-28T14:10:01+00:00",
+      "angle": "BBC מציג דיווח ענייני המתמקד בפרטים העובדתיים של האירוע, תוך ציטוט גורמים רשמיים."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2026-11-29-spain-election-far-right",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T09:18",
+  "title": "בחירות בספרד: האם תעלה מפלגת ימין קיצוני לשלטון?",
+  "tag": "פוליטיקה · ספרד",
+  "summary_center": "ספרד עומדת בפני בחירות דחופות שיתקיימו ביום ראשון, לאחר שהצעת חוק ממשלתית לטיפול במשבר הדיור נדחתה. ראש הממשלה הסוציאליסט פדרו סנצ'ז מתמודד מול אתגר מצד מפלגות ימין, כולל מפלגת 'Vox'. הבחירות התעוררו בעקבות מחאות ציבוריות סביב פינוי של אישה מבוגרת מביתה.",
+  "summary_left": "מקורות שמאלה מדגישים את המחאה הציבורית סביב פינוי האישה המבוגרת, ואת המשבר הדיור כגורם מרכזי לקריסת הממשלה.",
+  "summary_right": "",
+  "common": "כל המקורות מדווחים על הבחירות הדחופות בספרד והאתגר שמציבה מפלגות הימין לראש הממשלה המכהן.",
+  "dispute": "הדגש העיקרי הוא האם הבחירות יביאו לעליית מפלגת ימין קיצוני לשלטון, וכיצד ממסגרים את האירוע: כתוצאה ממשבר דיור או כתוצאה מכישלון של הממשלה.",
+  "disagreement": 3,
+  "bias": {
+    "l": 100,
+    "c": 0,
+    "r": 0,
+    "count": {
+      "left": 2,
+      "center": 0,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6c54d0a307b30bdabaeec4ae94ee3292",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "Spain to vote in election that could put far right in power for first time since Franco",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+      "author": "Sam Jones in Madrid",
+      "published": "2026-11-28T11:00:39+00:00",
+      "angle": "The Guardian מתמקד באפשרות של עליית מפלגת ימין קיצוני לשלטון, ומציג את האירוע כהשלכות למחאה הציבורית סביב משבר הדיור."
+    },
+    {
+      "source": "nyt",
+      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+      "author": "Jason Horowitz",
+      "published": "2026-11-28T05:01:10+00:00",
+      "angle": "New York Times מתמקד באתגר שמציבה מפלגות הימין לראש הממשלה, ומתייחס אליו כאל 'משימה קשה'."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}

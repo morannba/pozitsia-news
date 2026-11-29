@@ -1,0 +1,63 @@
+{
+  "id": "2026-11-29-falklands-oil-drilling-argentina-rejected",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T07:55",
+  "title": "בית הדין הבינלאומי דחה את בקשת ארגנטינה לעצור קידוח נפט באיי פוקלנד",
+  "tag": "בינלאומיים · סכסוכים",
+  "summary_center": "בית הדין הבינלאומי לדיני הים (Itlos) דחה את בקשת ארגנטינה לעצור את פרויקט הקידוח 'Sea Lion' באיי פוקלנד. ארגנטינה טוענת לריבונות על האיים, בעוד בריטניה דוחה זאת וגורסת לזכות תושבי האיים לקבוע את עתידם.",
+  "summary_left": "מקורות שמאל מדגישים את הניסיון של ארגנטינה למנוע מתושבי איי פוקלנד לקבל החלטות עצמאיות, ואת התנגדותה של בריטניה לטענות הריבונות הארגנטינאיות.",
+  "summary_right": "",
+  "common": "כל המקורות מדווחים על החלטת בית הדין הבינלאומי ועל המחלוקת בין ארגנטינה לבריטניה בנוגע לריבונות על איי פוקלנד.",
+  "dispute": "הנקודה העיקרית היא המחלוקת סביב ריבונות על איי פוקלנד, כאשר ארגנטינה רואה זאת כסוגיה ריבונית ובית הדין סבר שהנושא אינו בתחום סמכותו.",
+  "disagreement": 3,
+  "bias": {
+    "l": 33,
+    "c": 67,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5fc380308dd6d23f3228e31f41f793a4",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "Argentina fails to block oil drilling off Falkland Islands",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "author": "Daniel Boffey Chief reporter",
+      "published": "2026-11-28T13:22:10+00:00",
+      "angle": "The Guardian מתמקד בניסיון של ארגנטינה למנוע מתושבי האיים לקבל החלטות עצמאיות."
+    },
+    {
+      "source": "toi",
+      "title": "British-Israeli oil project off Falklands to go ahead as UN court rejects Argentina’s objection",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.timesofisrael.com/british-israeli-oil-project-off-falklands-to-go-ahead-as-un-court-rejects-argentinas-objection/",
+      "author": "",
+      "published": "2026-11-28T18:56:33+00:00",
+      "angle": "Times of Israel מדגיש את הניצחון הבריטי ואת המשך הפרויקט הכלכלי."
+    },
+    {
+      "source": "bbc",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-11-28T18:01:05+00:00",
+      "angle": "BBC מציג את האירוע כחלק מהמאבק המתמשך על ריבונות האיים."
+    }
+  ],
+  "published_at": "2026-11-29T10:14"
+}
