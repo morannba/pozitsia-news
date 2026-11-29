@@ -116,6 +116,7 @@ def git_publish(n):
 def publish(form):
     chosen = set(form.get("pub", []))
     n = 0
+    published = []
     for d in drafts():
         did = d["id"]
         src_path = DRAFTS / f"{did}.json"
@@ -137,8 +138,15 @@ def publish(form):
         save_json((ANALYSES if d.get("type") == "analysis" else STORIES) / f"{did}.json", d)
         src_path.unlink()
         n += 1
+        if d.get("type") != "analysis":
+            published.append(f"/story/{did}.html")
     build.main()
-    return git_publish(n) if n else "לא סומן אף פריט, הכול הועבר לנדחים."
+    if not n:
+        return "לא סומן אף פריט, הכול הועבר לנדחים."
+    msg = git_publish(n)
+    from .indexnow import ping_later
+    ping_later(published)
+    return msg
 
 
 class H(BaseHTTPRequestHandler):

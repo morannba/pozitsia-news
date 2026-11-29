@@ -60,6 +60,8 @@ def main():
     if ok:
         build.main()
         log("autopublish:", git_publish(len(ok)))
+        from .indexnow import ping
+        ping([f"/story/{i}.html" for i in ok])
     log(f"autopublish: {len(ok)} published, {len(held)} held for review")
     return ok, held
 

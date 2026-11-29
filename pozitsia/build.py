@@ -465,6 +465,24 @@ def render_sitemap(paths):
     return f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>'
 
 
+def render_news_sitemap(stories):
+    """Google News sitemap: only stories from the last 2 days."""
+    base = settings()["site_url"]
+    cutoff = (dt.date.today() - dt.timedelta(days=2)).isoformat()
+    items = []
+    for s in stories:
+        if s["date"] < cutoff:
+            continue
+        when = s.get("published_at") or s.get("created") or s["date"]
+        if "T" in when and "+" not in when:
+            when += ":00+02:00" if when.count(":") == 1 else "+02:00"
+        items.append(f"<url><loc>{base}{url_story(s)}</loc><news:news><news:publication><news:name>פוזיציה</news:name>"
+                     f"<news:language>he</news:language></news:publication><news:publication_date>{esc(when)}</news:publication_date>"
+                     f"<news:title>{esc(s['title'])}</news:title></news:news></url>")
+    return ('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(items) + "</urlset>")
+
+
 # ---------- main ----------
 
 def main():
@@ -504,7 +522,11 @@ def main():
     if legacy.exists():
         paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]
     write("/sitemap.xml", render_sitemap(paths))
-    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {settings()['site_url']}/sitemap.xml\n")
+    write("/news-sitemap.xml", render_news_sitemap(stories))
+    write("/robots.txt", f"User-agent: *\nAllow: /\nSitemap: {settings()['site_url']}/sitemap.xml\n"
+                         f"Sitemap: {settings()['site_url']}/news-sitemap.xml\n")
+    if settings().get("indexnow_key"):
+        write(f"/{settings()['indexnow_key']}.txt", settings()["indexnow_key"])
     write("/CNAME", settings()["site_url"].split("//")[1] + "\n")
     write("/.nojekyll", "")
     log(f"build: {len(stories)} stories, {len(analyses)} analyses -> docs/")

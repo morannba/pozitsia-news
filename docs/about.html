@@ -32,15 +32,35 @@
 <li><b>מה מוסכם ומה במחלוקת</b> בין המקורות.</li>
 <li><b>קישור לכל כתבה</b> במקור. אנחנו לא מעתיקים כתבות, רק מסכמים ומפנים.</li></ul>
 <h2>פס הנטייה</h2><p>הפס מראה כמה מהמקורות שסיקרו את הסיפור נוטים שמאלה, למרכז או ימינה. הוא נספר אוטומטית לפי הטבלה למטה, ולא לפי ניחוש של מודל. כשסיפור מסוקר רק בצד אחד של המפה, מופיע סימון ⚠.</p>
-<h2>בינה מלאכותית ובדיקה אנושית</h2><p>הסיכומים נכתבים בעזרת מודל בינה מלאכותית, וכל סיפור נבדק ומאושר לפני פרסום. אם מצאתם טעות, נשמח לתיקון.</p>
+<h2>בינה מלאכותית</h2><p>הסיכומים נכתבים אוטומטית בעזרת מודל בינה מלאכותית, על סמך הכתבות המקושרות בלבד, ועוברים בדיקות איכות אוטומטיות לפני פרסום. המודל יכול לטעות, ולכן כל סיפור מקשר לכתבות המקור. אם מצאתם טעות, נשמח לתיקון.</p>
 <h2 id="sources">המקורות ונטייתם</h2><p>הנטייה היא הערכה כללית של הקו המערכתי של כלי התקשורת, לא של כל כתב או כתבה. אצל כלי התקשורת הבינלאומיים, הנטייה מתייחסת לקו שלהם בסיקור ישראל והמזרח התיכון.</p>
 <table class="src"><tr><th>מקור</th><th>נטייה</th></tr><tr><td>ynet</td><td><span class="lean center">מרכז</span></td></tr><tr><td>N12</td><td><span class="lean center">מרכז</span></td></tr><tr><td>וואלה</td><td><span class="lean center">מרכז</span></td></tr><tr><td>מעריב</td><td><span class="lean center">מרכז</span></td></tr><tr><td>הארץ</td><td><span class="lean left">נוטה שמאל</span></td></tr><tr><td>דבר</td><td><span class="lean left">נוטה שמאל</span></td></tr><tr><td>שיחה מקומית</td><td><span class="lean left">נוטה שמאל</span></td></tr><tr><td>ישראל היום</td><td><span class="lean right">נוטה ימין</span></td></tr><tr><td>מקור ראשון</td><td><span class="lean right">נוטה ימין</span></td></tr><tr><td>ערוץ 14</td><td><span class="lean right">נוטה ימין</span></td></tr><tr><td>ערוץ 7</td><td><span class="lean right">נוטה ימין</span></td></tr><tr><td>סרוגים</td><td><span class="lean right">נוטה ימין</span></td></tr><tr><td>BBC</td><td><span class="lean center">מרכז</span></td></tr><tr><td>Times of Israel</td><td><span class="lean center">מרכז</span></td></tr><tr><td>DW</td><td><span class="lean center">מרכז</span></td></tr><tr><td>Sky News</td><td><span class="lean center">מרכז</span></td></tr><tr><td>The Guardian</td><td><span class="lean left">נוטה שמאל</span></td></tr><tr><td>New York Times</td><td><span class="lean left">נוטה שמאל</span></td></tr><tr><td>Jerusalem Post</td><td><span class="lean right">נוטה ימין</span></td></tr><tr><td>Fox News</td><td><span class="lean right">נוטה ימין</span></td></tr><tr><td>New York Post</td><td><span class="lean right">נוטה ימין</span></td></tr></table>
 <h2>תמונת מצב שבועית</h2><p>פעם בשבוע אנחנו משווים בין פרסומים של מכוני מחקר על נושא אחד:</p><ul><li><b>INSS</b>, המכון למחקרי ביטחון לאומי</li><li><b>RUSI</b>, Royal United Services Institute</li><li><b>JISS</b>, המכון הירושלמי לאסטרטגיה וביטחון</li></ul>
 </main><footer class="site">
-פוזיציה מסכמת סיפורים מכמה כלי תקשורת כדי להציג את התמונה המלאה. הסיכומים נכתבים בעזרת בינה מלאכותית ונבדקים לפני פרסום.<br>
+פוזיציה מסכמת סיפורים מכמה כלי תקשורת כדי להציג את התמונה המלאה. הסיכומים נכתבים אוטומטית בעזרת בינה מלאכותית. מצאתם טעות? נשמח לתיקון.<br>
 <a href="/about.html">איך זה עובד</a>·<a href="/about.html#sources">המקורות ונטייתם</a>·<a href="/rss.xml">RSS</a>
 <br>© 2026 פוזיציה
 </footer>
+<div id="door" class="door-modal" hidden role="dialog" aria-modal="true" aria-labelledby="door-t"><div class="door-box">
+<button type="button" class="door-x" aria-label="סגירה">✕</button>
+<div class="door-badge">בבנייה</div><h3 id="door-t"></h3>
+<p>אנחנו בונים את זה עכשיו. רוצים לקבל את זה ראשונים?</p><button type="button" id="door-want">אני רוצה את זה</button>
+<p class="door-thanks" hidden>תודה! רשמנו שזה מעניין אתכם.</p></div></div>
+<script>(function(){
+var C={"action": "", "email": "", "feature": ""},m=document.getElementById('door'),cur='';
+function ev(n){if(window.gtag)gtag('event',n,{door:cur,page_path:location.pathname});}
+function done(){m.querySelectorAll('form,#door-want').forEach(function(e){e.hidden=true});m.querySelector('.door-thanks').hidden=false;}
+document.querySelectorAll('[data-door]').forEach(function(a){a.addEventListener('click',function(e){
+ e.preventDefault();cur=a.dataset.door;m.querySelector('#door-t').textContent=a.dataset.doorTitle;
+ m.querySelectorAll('form,#door-want').forEach(function(x){x.hidden=false});m.querySelector('.door-thanks').hidden=true;
+ m.hidden=false;ev('fake_door_click');});});
+m.querySelector('.door-x').onclick=function(){m.hidden=true};
+m.addEventListener('click',function(e){if(e.target===m)m.hidden=true});
+var w=document.getElementById('door-want');if(w)w.onclick=function(){ev('fake_door_want');done();};
+var f=document.getElementById('door-form');if(f)f.onsubmit=function(e){e.preventDefault();
+ var d=new FormData();d.append(C.email,f.email.value);if(C.feature)d.append(C.feature,cur);
+ fetch(C.action,{method:'POST',mode:'no-cors',body:d}).catch(function(){});ev('fake_door_signup');done();};
+})();</script>
 <script>
 document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
  var u=location.href,t=document.title;
