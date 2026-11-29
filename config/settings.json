@@ -11,5 +11,6 @@
   "image_mode": "source",
   "review_port": 8765,
   "git_push": true,
-  "max_english_items": 160
+  "max_english_items": 160,
+  "auto_publish": true
 }

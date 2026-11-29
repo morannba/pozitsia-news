@@ -58,7 +58,16 @@ def main():
         save_json(DRAFTS / f"{story['id']}.json", story)
         made += 1
         log("daily: draft ->", story["id"])
-    notify(f"{made} טיוטות מחכות לאישור" if made else "לא נמצאו היום סיפורים מתאימים")
+    if cfg.get("auto_publish", True) and made:
+        from .autopublish import main as autopublish
+        try:
+            ok, held = autopublish()
+            notify(f"{len(ok)} סיפורים פורסמו" + (f", {len(held)} מחכים לבדיקה" if held else ""))
+        except Exception as e:  # noqa: BLE001
+            log("daily: autopublish failed:", e)
+            notify(f"הפרסום האוטומטי נכשל, {made} טיוטות מחכות לאישור")
+    else:
+        notify(f"{made} טיוטות מחכות לאישור" if made else "לא נמצאו היום סיפורים מתאימים")
     log(f"daily: done, {made} drafts")
 
 
