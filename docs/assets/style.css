@@ -201,3 +201,14 @@ footer.site a { color: #777; margin: 0 6px; }
 .door-box button[type=submit], #door-want { width: 100%; background: var(--brand); color: #fff; border: 0; font: inherit; font-weight: 700; font-size: 15px; padding: 12px; border-radius: 8px; cursor: pointer; }
 .door-box [hidden] { display: none !important; }
 .door-thanks { color: var(--ok) !important; font-weight: 600; margin-top: 6px !important; }
+
+/* ---------- data page ---------- */
+.data-page h2 { margin-top: 34px; }
+.data-page .lead { font-size: 17px; line-height: 1.7; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 20px 0 8px; }
+.stat { background: #fff; border: 1px solid #E4E2D8; border-radius: 12px; padding: 14px 16px; }
+.stat b { display: block; font-size: 28px; color: var(--brand); line-height: 1.1; }
+.stat span { font-size: 13px; color: #666; }
+.doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.data-page table.src td { vertical-align: middle; }
+@media (max-width: 720px) { .stats { grid-template-columns: repeat(2, 1fr); } .doors { grid-template-columns: 1fr; } }

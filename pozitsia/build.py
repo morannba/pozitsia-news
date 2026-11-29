@@ -128,7 +128,7 @@ def nav(active=""):
     return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span></a>'
             f'<div class="nav-links">{link("/machloket.html", "מחלוקות השבוע", "dis")}'
             f'{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
-            f'{link("/about.html", "איך זה עובד", "about")}</div></nav>')
+            f'{link("/data/", "דאטה", "data")}{link("/about.html", "איך זה עובד", "about")}</div></nav>')
 
 
 # "Fake door" tests: buttons for features that don't exist yet, to measure real demand
@@ -138,6 +138,12 @@ DOORS = {
                   "הפרטים שהופיעו רק בצד אחד של המפה, והעובדות שכל צד בחר לא לספר.", "לניתוח המלא"),
     "bubble": ("כלי אישי", "הבועה שלי",
                "בודקים מאילו מקורות אתם מקבלים חדשות, ומה אתם מפספסים מהצד השני.", "לבדיקה"),
+    "lens": ("לכתבים זרים, שגרירויות ומכוני מחקר", "Israeli Media Lens: תדריך שבועי באנגלית",
+             "מה העסיק את התקשורת בעברית השבוע, ואיך כל צד הציג את זה. בלי לקרוא עברית.", "לבקשת דוגמה"),
+    "monitor": ("למשרדי יח\"צ, דוברות ולשכות", "ניטור אישיות או ארגון",
+                "כמה מדברים עליכם, באילו כלי תקשורת ואיך כל צד מציג אתכם. דוח שבועי או התראה.", "לבקשת דוח לדוגמה"),
+    "research": ("לאקדמיה ולמחקר", "גישה למאגר הנתונים",
+                 "ארכיון מתויג של סיקור החדשות בישראל לפי מקור, נטייה, נושא וישויות. רישיון מחקר.", "לבקשת גישה"),
     "briefing": ("תדריך בוקר", "5 הסיפורים של היום, משני הצדדים, בוואטסאפ",
                  "כל בוקר ב-07:00, דקה קריאה. בלי ספאם.", "להצטרפות"),
 }
@@ -483,6 +489,109 @@ def render_news_sitemap(stories):
             'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(items) + "</urlset>")
 
 
+# ---------- data product ----------
+
+def lean_bar(c):
+    n = (c["left"] + c["center"] + c["right"]) or 1
+    l, r = round(100 * c["left"] / n), round(100 * c["right"] / n)
+    return bias_bar({"l": l, "c": 100 - l - r, "r": r}, labels=False)
+
+
+def entity_stats(stories):
+    stats = {}
+    for s in stories:
+        for e in s.get("entities") or []:
+            x = stats.setdefault(e, {"name": e, "stories": 0, "left": 0, "center": 0, "right": 0, "dis": 0})
+            x["stories"] += 1
+            for k in ("left", "center", "right"):
+                x[k] += s["bias"]["count"].get(k, 0)
+            x["dis"] += s.get("disagreement", 0)
+    return sorted(stats.values(), key=lambda x: (x["stories"], x["left"] + x["center"] + x["right"]), reverse=True)
+
+
+def outlet_stats(stories, srcs):
+    out = {sid: {"id": sid, "stories": 0} for sid in srcs}
+    for s in stories:
+        for sid in {x["source"] for x in s["sources"]}:
+            if sid in out:
+                out[sid]["stories"] += 1
+    return sorted(out.values(), key=lambda x: x["stories"], reverse=True)
+
+
+def stories_export(stories, srcs):
+    base = settings()["site_url"].rstrip("/")
+    return [{
+        "id": s["id"], "date": s["date"], "url": base + url_story(s), "title": s["title"], "tag": s.get("tag", ""),
+        "entities": s.get("entities") or [], "disagreement": s.get("disagreement", 0),
+        "coverage": s["bias"]["count"], "summary": s.get("summary_center", ""),
+        "frames": {"left": s.get("summary_left", ""), "right": s.get("summary_right", "")},
+        "sources": [{"outlet": x["source"], "lean": srcs.get(x["source"], {}).get("lean", "center"),
+                     "link": x["link"], "published": x.get("published")} for x in s["sources"]],
+    } for s in stories]
+
+
+def render_data(stories, srcs):
+    from .archive import load_coverage
+    cov = load_coverage()
+    days = sorted({r["day"] for r in cov})
+    since = min([s["date"] for s in stories] + days) if (stories or days) else dt.date.today().isoformat()
+    tiles = [(len(srcs), "כלי תקשורת במעקב"), (len(stories), "סיפורים מנותחים"),
+             (len(cov), "כתבות בארכיון"), (len({s["date"] for s in stories} | set(days)), "ימי נתונים")]
+    if not cov:
+        tiles = [t for t in tiles if t[1] != "כתבות בארכיון"]
+    tiles_html = "".join(f'<div class="stat"><b>{n:,}</b><span>{esc(t)}</span></div>' for n, t in tiles)
+
+    blind = [s for s in stories if bool(s["bias"]["count"]["left"]) != bool(s["bias"]["count"]["right"])][:8]
+    blind_html = "".join(
+        f'<a class="archive-item" href="{url_story(s)}">{esc(s["title"])}<br><span class="note">'
+        f'{"סוקר רק בשמאל ובמרכז" if s["bias"]["count"]["left"] else "סוקר רק בימין ובמרכז"} · {heb_date(s["date"])}</span></a>'
+        for s in blind) or '<p class="note">אין כרגע סיפורים שסוקרו רק בצד אחד.</p>'
+
+    ents = entity_stats(stories)[:12]
+    ent_rows = "".join(
+        f'<tr><td><b>{esc(e["name"])}</b></td><td>{e["stories"]}</td><td style="min-width:140px">{lean_bar(e)}</td>'
+        f'<td>{round(e["dis"] / e["stories"], 1)}</td></tr>' for e in ents)
+
+    outs = outlet_stats(stories, srcs)
+    total = len(stories) or 1
+    week = load_coverage(days=7)
+    vol = {}
+    for r in week:
+        vol[r["source"]] = vol.get(r["source"], 0) + 1
+    out_rows = "".join(
+        f'<tr><td>{esc(srcs[o["id"]]["name"])}</td><td><span class="lean {srcs[o["id"]]["lean"]}">{LEAN_HE[srcs[o["id"]]["lean"]]}</span></td>'
+        f'<td>{o["stories"]} ({round(100 * o["stories"] / total)}%)</td><td>{vol.get(o["id"], "—")}</td></tr>'
+        for o in outs)
+
+    desc = "פוזיציה דאטה: מאגר מובנה של סיקור החדשות בישראל. מי מסקר מה, איך כל צד מציג את זה ומה כל צד משמיט."
+    return head("פוזיציה דאטה | מי מסקר מה בתקשורת הישראלית", desc, "/data/") + nav("data") + f"""
+<main id="main" class="text-page data-page" style="max-width:960px">
+<h1>פוזיציה דאטה</h1>
+<p class="lead">כל בוקר אנחנו אוספים את הכתבות מ-{len(srcs)} כלי תקשורת, משמאל, מרכז וימין, ומתייגים כל סיפור לפי מי סיקר אותו, את מי הוא מזכיר ואיך כל צד מציג אותו. מהנתונים האלה אנחנו בונים מוצרי מידע לארגונים.</p>
+<div class="stats">{tiles_html}</div>
+<p class="note">הנתונים נאספים מאז {heb_date(since)}, והמאגר גדל כל יום.</p>
+
+<h2>למי זה מיועד</h2>
+<div class="doors">{door_card("lens")}{door_card("monitor", red=True)}{door_card("research")}</div>
+
+<h2>השמות שבחדשות</h2>
+<p>האנשים, הארגונים והמקומות שהופיעו בהכי הרבה סיפורים, ואיזה צד של המפה סיקר אותם. "מחלוקת" היא הממוצע (0-10) של עד כמה המקורות חלוקים בסיפורים עליהם.</p>
+<table class="src"><tr><th>שם</th><th>סיפורים</th><th>מי סיקר (שמאל · מרכז · ימין)</th><th>מחלוקת</th></tr>{ent_rows}</table>
+
+<h2>נקודות עיוורות</h2>
+<p>סיפורים שסוקרו רק בצד אחד של המפה התקשורתית.</p>
+<div>{blind_html}</div>
+
+<h2>מי מסקר מה</h2>
+<p>בכמה מהסיפורים שניתחנו הופיע כל כלי תקשורת, וכמה כתבות הוא פרסם ב-7 הימים האחרונים בארכיון שלנו.</p>
+<table class="src"><tr><th>מקור</th><th>נטייה</th><th>הופיע בסיפורים</th><th>כתבות ב-7 ימים</th></tr>{out_rows}</table>
+
+<h2>הנתונים עצמם</h2>
+<p>דוגמה למבנה הנתונים של כל סיפור (מקורות, נטייה, ישויות, מסגור ורמת מחלוקת): <a href="/data/stories.json" dir="ltr">stories.json</a>. אנחנו שומרים כותרות וקישורים בלבד, לא את הטקסט המלא של הכתבות.</p>
+<p class="note">הנטייה של כל מקור היא הערכה כללית של הקו המערכתי שלו, ראו <a href="/about.html#sources">המקורות ונטייתם</a>.</p>
+</main>""" + footer()
+
+
 # ---------- main ----------
 
 def main():
@@ -512,12 +621,14 @@ def main():
     write("/analysis/index.html", render_analysis_index(analyses))
     write("/archive.html", render_archive(stories))
     write("/about.html", render_about())
+    write("/data/index.html", render_data(stories, srcs))
+    write("/data/stories.json", json.dumps(stories_export(stories, srcs), ensure_ascii=False, indent=1))
     write("/rss.xml", render_rss(stories))
     write("/home.html", '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/">'
                         '<link rel="canonical" href="/"><title>פוזיציה</title>')
     write("/404.html", head("הדף לא נמצא | פוזיציה", "", "/404.html") + nav() +
           '<main id="main" class="text-page"><h1>הדף לא נמצא</h1><p><a href="/">לעמוד הבית ←</a></p></main>' + footer())
-    paths = [("/", today), ("/machloket.html", today), ("/analysis/", today), ("/archive.html", today), ("/about.html", today)]
+    paths = [("/", today), ("/machloket.html", today), ("/analysis/", today), ("/archive.html", today), ("/about.html", today), ("/data/", today)]
     paths += [(url_story(s), s["date"]) for s in stories] + [(url_analysis(a), a["date"]) for a in analyses]
     if legacy.exists():
         paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]

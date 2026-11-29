@@ -1,0 +1,681 @@
+[
+ {
+  "id": "2026-11-29-afghanistan-school-explosion-casualties",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-afghanistan-school-explosion-casualties.html",
+  "title": "פיצוץ ליד בית ספר באפגניסטן: לפחות 10 הרוגים ומאות פצועים?",
+  "tag": "חדשות בינלאומיות · אפגניסטן",
+  "entities": [
+   "אפגניסטן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "פיצוץ התרחש בקרבת בית ספר באזור אסדבאד, בפרובינציית קונאר, אפגניסטן, ביום שבת. הפגיעה גבתה 10 הרוגים ויותר מ-110 פצועים, רובם ילדים. לפי דיווחים, הפיצוץ נגרם כתוצאה מטיפול לא נכון במחסן תחמושת סמוך.",
+  "frames": {
+   "left": "The Guardian מתמקדת בתיאור הזוועה, תוך הדגשת פציעות הילדים וסיפור אישי של תושב מקומי שחילץ את ביתו מההריסות.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+    "published": "2026-11-28T20:40:49+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T14:10:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-bondi-beach-attack-hero-honored",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-bondi-beach-attack-hero-honored.html",
+  "title": "אוסטרליה העניקה אותות גבורה לגיבור הפיגוע ולנרצחים: מה המשמעות?",
+  "tag": "חדשות · אוסטרליה",
+  "entities": [
+   "אוסטרליה",
+   "בונדי ביץ'"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "ארבעה אזרחים אוסטרלים, ביניהם אחמד אל-אחמד שסיכל את הפיגוע, קיבלו אותות גבורה על מעשיהם במהלך פיגוע הטרור בחוף בונדי. שלושה מנרצחי הפיגוע קיבלו גם הם אותות גבורה לאחר מותם.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/4-bondi-beach-attack-heroes-awarded-australias-highest-honors-for-civilian-bravery/",
+    "published": "2026-11-29T00:26:48+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393218",
+    "published": "2026-11-28T23:52:07+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1142984",
+    "published": "2026-11-29T01:57:58+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-stabbing-ramat-gan-internet-star",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-stabbing-ramat-gan-internet-star.html",
+  "title": "איש עסקים וכוכב רשת נפצע מדקירה ברמת גן: מה ידוע?",
+  "tag": "פלילים · רמת גן",
+  "entities": [
+   "רמת גן",
+   "משטרת ישראל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "איש עסקים וכוכב רשת בשנות ה-50 לחייו נפצע באורח בינוני מדקירה ברחוב ז'בוטינסקי ברמת גן. הוא פונה לבית החולים איכילוב והמשטרה פתחה בחקירה. הרקע לאירוע, על פי החשד הראשוני, הוא סכסוך כספי או ויכוח פלילי.",
+  "frames": {
+   "left": "הדיווחים מציינים כי מצבו של הפצוע קל עד בינוני, תוך הדגשת יציבותו.",
+   "right": "הדיווחים מדגישים את זהותו של הפצוע ככוכב רשת המפעיל פודקאסט פופולארי, ומתייחסים לטענתו כי מדובר במארב מתוכנן וניסיון שוד."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709754/",
+    "published": "2026-11-28T21:20:08+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393192",
+    "published": "2026-11-28T20:41:51+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017307-כוכב-רשת-בן-50-נדקר-ברמת-גן-מצבו-בינוני",
+    "published": "2026-11-28T20:45:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21952281",
+    "published": "2026-11-28T20:38:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-dutch-hitler-lookalike-sentenced-germany",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-dutch-hitler-lookalike-sentenced-germany.html",
+  "title": "ניאו-נאצי הולנדי נידון על האדרת היטלר: מה עומד מאחורי גזר הדין?",
+  "tag": "חדשות · אירופה",
+  "entities": [
+   "גרמניה",
+   "הולנד",
+   "אדולף היטלר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "בית משפט בגרמניה גזר על סטפן וייקאמפ, פעיל נאו-נאצי הולנדי, עונש של רישום פלילי ממושך וקנס, וכן שמונה חודשי מאסר על תנאי. העונש ניתן בעקבות אמירותיו בהן שיבח את היטלר וכינה אותו 'גאון'. האירוע התרחש בעצרת במינסטר.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/dutch-hitler-lookalike-sentenced-in-germany-for-glorifying-nazi-leader/",
+    "published": "2026-11-28T15:44:45+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1142986",
+    "published": "2026-11-29T03:01:10+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-spain-election-far-right",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-spain-election-far-right.html",
+  "title": "בחירות בספרד: האם תעלה מפלגת ימין קיצוני לשלטון?",
+  "tag": "פוליטיקה · ספרד",
+  "entities": [
+   "ספרד"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 0
+  },
+  "summary": "ספרד עומדת בפני בחירות דחופות שיתקיימו ביום ראשון, לאחר שהצעת חוק ממשלתית לטיפול במשבר הדיור נדחתה. ראש הממשלה הסוציאליסט פדרו סנצ'ז מתמודד מול אתגר מצד מפלגות ימין, כולל מפלגת 'Vox'. הבחירות התעוררו בעקבות מחאות ציבוריות סביב פינוי של אישה מבוגרת מביתה.",
+  "frames": {
+   "left": "מקורות שמאלה מדגישים את המחאה הציבורית סביב פינוי האישה המבוגרת, ואת המשבר הדיור כגורם מרכזי לקריסת הממשלה.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+    "published": "2026-11-28T11:00:39+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+    "published": "2026-11-28T05:01:10+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-falklands-oil-drilling-argentina-rejected",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-falklands-oil-drilling-argentina-rejected.html",
+  "title": "בית הדין הבינלאומי דחה את בקשת ארגנטינה לעצור קידוח נפט באיי פוקלנד",
+  "tag": "בינלאומיים · סכסוכים",
+  "entities": [
+   "ארגנטינה",
+   "איי פוקלנד",
+   "בריטניה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "בית הדין הבינלאומי לדיני הים (Itlos) דחה את בקשת ארגנטינה לעצור את פרויקט הקידוח 'Sea Lion' באיי פוקלנד. ארגנטינה טוענת לריבונות על האיים, בעוד בריטניה דוחה זאת וגורסת לזכות תושבי האיים לקבוע את עתידם.",
+  "frames": {
+   "left": "מקורות שמאל מדגישים את הניסיון של ארגנטינה למנוע מתושבי איי פוקלנד לקבל החלטות עצמאיות, ואת התנגדותה של בריטניה לטענות הריבונות הארגנטינאיות.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+    "published": "2026-11-28T13:22:10+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/british-israeli-oil-project-off-falklands-to-go-ahead-as-un-court-rejects-argentinas-objection/",
+    "published": "2026-11-28T18:56:33+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T18:01:05+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-taiwan-local-elections-china",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-taiwan-local-elections-china.html",
+  "title": "בחירות מקומיות בטייוואן: חיזוק למפלגת השלטון או ניצחון חלקי?",
+  "tag": "חדשות בינלאומיות · טייוואן",
+  "entities": [
+   "טייוואן",
+   "סין"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "מפלגת השלטון בטייוואן, המפלגה הפרוגרסיבית הדמוקרטית (DPP), כמעט הכפילה את מספר הרשויות המקומיות שבשליטתה בבחירות שהתקיימו בסוף השבוע. מפלגת האופוזיציה, הקוומינטנג (KMT), שמרה על השליטה בבירה טאיפיי. הבחירות נערכו על רקע מתיחות מתמשכת בין טייוואן לסין.",
+  "frames": {
+   "left": "מקורות שמאל מדגישים את ההישג של מפלגת השלטון כ'ניצחון לדמוקרטיה' וצפוי לעורר את זעמה של בייג'ין, תוך התמקדות בהשפעה על היחסים עם סין.",
+   "right": "מקורות ימין מתייחסים לבחירות כ'מכה לבייג'ינג' ומציינים את ההתמקדות ביוקר המחיה, בדיור ובתחבורה כגורם מרכזי בהצבעה, תוך הדגשת העוינות בין בייג'ינג לנשיא טייוואן."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/asia/2026-11-28/ty-article/.premium/000001a2-22f9-d809-adef-6bfd74ea0000",
+    "published": "2026-11-28T16:45:22+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+    "published": "2026-11-28T15:39:19+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T02:17:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/other/article/21951248",
+    "published": "2026-11-28T19:02:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-gaza-clinic-strike-msf-staff-deaths",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-gaza-clinic-strike-msf-staff-deaths.html",
+  "title": "תקיפה על מרפאה בעזה: מי אחראי למותם של שני עובדי ארגון MSF?",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "עזה",
+   "רופאים ללא גבולות",
+   "ישראל"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "תקיפה על מרפאה של ארגון Médecins Sans Frontières (MSF) בעזה גרמה למותם של שני עובדי הארגון. צבא ההגנה לישראל טוען שהתקיפה כוונה כלפי אנשי חמאס ששימשו כמאבטחים במרפאה.",
+  "frames": {
+   "left": "מקורות שמאליים מדגישים שהמרפאה הייתה ידועה לצבא הישראלי וסומנה בסימני MSF, ומציגים את התקיפה כפגיעה במתקן רפואי. ארגון הבריאות העולמי גינה את התקיפה וקרא להגנה על צוותי רפואה.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+    "published": "2026-11-28T17:58:43+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+    "published": "2026-11-28T12:14:49+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T10:34:58+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-power-company-attack-samaria",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-power-company-attack-samaria.html",
+  "title": "תקיפת עובדי חברת חשמל בשומרון: מי אחראי ומה הסיבה?",
+  "tag": "ביטחון · שומרון",
+  "entities": [
+   "שומרון",
+   "יהודה ושומרון",
+   "צה\"ל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "ארבעה עובדי חברת חשמל פלסטינית הותקפו על ידי רעולי פנים בשומרון, תשעה חשודים נעצרו, ביניהם חייל צה\"ל. העבודות בוצעו לצורך טיפול בקו מתח גבוה של חברת חשמל המשרתת שטחי הרשות הפלסטינית.",
+  "frames": {
+   "left": "הארץ הדגיש את העובדה שהעבודות תואמו עם הצבא אך לא אובטחו, וציין שהתקיפה התרחשה ליד מאחז שממנו יצאה אלימות נגד פלסטינים, מה שמרמז על קשר בין המאחז לתקיפה.",
+   "right": "ישראל היום התמקדה בתגובות של שר הביטחון ויו\"ר מפלגת ישר! שגינו את התקיפה וקראו למצות את הדין עם העבריינים, תוך הדגשת הפגיעה בהתיישבות ובמאמצי הביטחון."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/000001a2-219e-d402-a5b3-a3fe61860000",
+    "published": "2026-11-28T10:14:59+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393145",
+    "published": "2026-11-28T18:01:22+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21950555",
+    "published": "2026-11-28T16:04:02+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-abbas-hamas-terror-coalition",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-abbas-hamas-terror-coalition.html",
+  "title": "מנסור עבאס מגדיר חמאס כארגון טרור: מה המשמעות הפוליטית?",
+  "tag": "פוליטי · רע\"ם",
+  "entities": [
+   "מנסור עבאס",
+   "רע\"ם",
+   "חמאס"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "יו\"ר רע\"ם, מנסור עבאס, הכריז כי חמאס הוא ארגון טרור. ההצהרה מגיעה לאחר תקופה של התלבטות, והיא עשויה להשפיע על מעמדה של מפלגתו בממשלה. עבאס העלה טענות על הבנות בין נתניהו ליחיא סינוואר.",
+  "frames": {
+   "left": "מקורות השמאל מציינים כי עבאס הודה שההתבטאות עלולה לסכן את חייו, ומדגישים את הרגישות הפוליטית של ההצהרה.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709750/",
+    "published": "2026-11-28T19:21:21+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjdphj8k7g",
+    "published": "2026-11-28T15:57:58+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393157",
+    "published": "2026-11-28T18:34:46+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-iran-starlink-us-troops-attack",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-iran-starlink-us-troops-attack.html",
+  "title": "דיווחים: איראן השתמשה בסטארלינק לתקיפת כוחות אמריקאים – מה המשמעות?",
+  "tag": "ביטחון · איראן · ארה\"ב",
+  "entities": [
+   "איראן",
+   "סטארלינק",
+   "אילון מאסק",
+   "ארצות הברית"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "לפי מספר דיווחים, איראן השתמשה בשירות האינטרנט הלווייני סטארלינק של אילון מאסק כדי לסייע בתקיפת כוחות אמריקאים במזרח התיכון. בנוסף, צבא ארה\"ב השתמש בגרסה צבאית של סטארלינק (Starshield) להפעלת כטב\"מים, דבר שגרם לזעם מצד מאסק. האירוע התרחש בחודש מרץ.",
+  "frames": {
+   "left": "הארץ הדגיש את העובדה שארה\"ב השתמשה גם היא בשירות סטארלינק, ואת הפיטורים של שני מנהלים ב-SpaceX בעקבות הגילויים.",
+   "right": "ישראל היום ו-New York Post הדגישו את זעמו של אילון מאסק על השימוש האיראני ועל השימוש האמריקאי בסטארלינק, וציינו כי הדבר התרחש לאחר תחילת המלחמה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/000001a2-24fa-d62f-a5ff-effb93fc0000",
+    "published": "2026-11-29T03:37:47+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/liveblog-november-29-2026/",
+    "published": "2026-11-29T01:02:01+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393217",
+    "published": "2026-11-28T22:53:55+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/11/28/world-news/elon-musk-furious-to-learn-that-iran-used-starlink-to-attack-us-troops-report/",
+    "published": "2026-11-29T02:26:42+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
+    "published": "2026-11-28T21:19:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-netanyahu-eizenkot-unity-government",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-netanyahu-eizenkot-unity-government.html",
+  "title": "נתניהו הציע לראשונה לכהן כשר משנה לראשות הממשלה לגדי אייזנקוט?",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי אייזנקוט"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "ראש הממשלה בנימין נתניהו הציע לגדי אייזנקוט, המתמודד מולו על השלטון, לכהן כראש הממשלה הראשון ברוטציה במסגרת ממשלת אחדות. אייזנקוט השיב בחיוב והזמין את נתניהו לשיחות. נתניהו ציין כי יכהן כשר משנה בתחילת הכהונה.",
+  "frames": {
+   "left": "מקורות שמאל מדגישים את הצעד של נתניהו כניסיון להציל את מעמדו הפוליטי, ומתייחסים אליו כמי שנלחם על הישרדותו.",
+   "right": "מקורות ימין מתארים את ההצעה כפשרה אפשרית להקמת ממשלת אחדות, תוך הדגשת נכונותו של נתניהו לשרת בתפקיד משני."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+    "published": "2026-11-28T23:27:14+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+    "published": "2026-11-28T20:04:23+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/in-major-concession-netanyahu-offers-eisenkot-first-turn-as-pm-in-unity-government/",
+    "published": "2026-11-28T21:00:53+00:00"
+   },
+   {
+    "outlet": "sky",
+    "lean": "center",
+    "link": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+    "published": "2026-11-28T18:11:00+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/11/28/world-news/benjamin-netanyahu-offers-to-temporarily-step-aside-in-power-sharing-deal-with-rival-gadi-eisenkot/",
+    "published": "2026-11-28T21:47:12+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389",
+    "published": "2026-11-28T18:23:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-us-air-force-cyber-attack",
+  "date": "2026-11-28",
+  "url": "https://pozitsia.co.il/story/2026-11-28-us-air-force-cyber-attack.html",
+  "title": "האקרים פרצו למערכת מחשוב של חיל האוויר האמריקני: מה היקף הנזק?",
+  "tag": "ביטחון · טכנולוגיה",
+  "entities": [
+   "חיל האוויר האמריקני",
+   "ארצות הברית"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "האקרים חדרו לפלטפורמת מחשוב ענן מרכזית של חיל האוויר האמריקני, Cloud One, במהלך עבודות שדרוג. הפריצה התגלתה בחודש האחרון, וייתכן שהיא מסכנת מידע רגיש, אך זהות התוקפים והיקף החדירה עדיין לא ברורים. פיקוד הסייבר הוזעק להערכת הנזק.",
+  "frames": {
+   "left": "הכתבות מציינות מקורות המעורבים בפרטים, תוך הדגשת העובדה שזהות החודרים ומידע שהוצא לא ידועים.",
+   "right": "הכתבות מדגישות את החשש לדליפת מידע צבאי רגיש, ומתייחסות לאירוע כ'חריג נוסף'."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-11-27/ty-article/000001a2-1cec-d809-adef-7fecf9610000",
+    "published": "2026-11-27T13:17:58+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rk5stjpkme",
+    "published": "2026-11-27T11:57:33+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017279-אירוע-חריג-נוסף-האקרים-פרצו-למערכת",
+    "published": "2026-11-27T11:43:49+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21946645",
+    "published": "2026-11-27T11:18:55+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-nir-oz-bibis-house-dispute",
+  "date": "2026-11-28",
+  "url": "https://pozitsia.co.il/story/2026-11-28-nir-oz-bibis-house-dispute.html",
+  "title": "קיבוץ ניר עוז: מחלוקת סביב גורל בית משפחת ביבס",
+  "tag": "חברה · קיבוצים",
+  "entities": [
+   "ניר עוז",
+   "ירדן ביבס",
+   "משפחת ביבס"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "חברי קיבוץ ניר עוז החליטו לפרק מבני עדות ולהקים מתחם זיכרון, מה שהוביל לירודן ביבס, שאיבד את אשתו ושני ילדיו בשבי חמאס, להביע התנגדות להריסת ביתו. ביבס טען שההחלטה מוחקת עדות פיזית לחיים שהיו לו ומשפחתו.",
+  "frames": {
+   "left": "מקורות השמאל מדגישים את כאבו של ירדן ביבס ואת ההיבט האנושי של ההחלטה, תוך ציטוט מדבריו על הבית כמקום אחרון בו ראה את משפחתו מחייכת ושמחה.",
+   "right": "מקורות הימין מתמקדים בהבעת הזעקה של ביבס ובהדגשת החשיבות של הבית כעדות לחיים שהיו ולטבח שחוותה המשפחה, תוך שימת דגש על כך שההחלטה 'מוחקת את מה שעוד נותר'."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-27/ty-article/000001a2-1e3f-d809-adef-7fff6c0e0000",
+    "published": "2026-11-27T18:38:42+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963420",
+    "published": "2026-11-27T16:58:10+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1uhjmd1mx",
+    "published": "2026-11-27T16:18:35+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/21947719",
+    "published": "2026-11-27T16:39:18+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-benyamin-electricians-attack",
+  "date": "2026-11-28",
+  "url": "https://pozitsia.co.il/story/2026-11-28-benyamin-electricians-attack.html",
+  "title": "תקיפת עובדי חשמל בבנימין: מה קרה ומי אחראי?",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "בנימין",
+   "יהודה ושומרון",
+   "צה\"ל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "שלושה עובדי חברת חשמל נפצעו בתקיפה של רעולי פנים בכפר אל-מוע'ייר שבבנימין. הכוחות הגיעו לאחר התקיפה, והמשטרה פתחה בחקירה. לפי הדיווחים, התוקפים הם יהודים.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים כי מדובר בעובדי חברת חשמל פלסטינים, ומציינים שהתוקפים הם ככל הנראה פורעים יהודים."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963460",
+    "published": "2026-11-28T11:02:43+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-military/2026_q4/Article-f7b992316a122a1026.htm",
+    "published": "2026-11-28T10:23:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393030",
+    "published": "2026-11-28T10:09:39+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21949020",
+    "published": "2026-11-28T10:24:35+00:00"
+   }
+  ]
+ }
+]

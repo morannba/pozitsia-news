@@ -6,6 +6,7 @@ import datetime as dt
 import shutil
 import subprocess
 
+from .archive import save_coverage
 from .cluster import pick_stories
 from .common import DRAFTS, STORIES, die, load_json, log, save_json, settings
 from .fetch import fetch_all, print_report
@@ -45,6 +46,10 @@ def main():
     items, report = fetch_all("sources")
     print_report(report)
     items = translate_items(items)
+    try:
+        save_coverage(items)
+    except Exception as e:  # noqa: BLE001 - the archive must never stop the morning run
+        log("archive: failed:", e)
     log(f"daily: {len(items)} recent articles")
     clusters = pick_stories(items, cfg.get("stories_per_day", 5), cfg.get("min_sources_per_story", 3),
                             skip_titles=recent_titles())

@@ -62,6 +62,7 @@ PROMPT = """הנה כתבות מכלי תקשורת שונים על אותו א�
  "summary_right": "1-2 משפטים: איך המקורות שנוטים ימינה ממסגרים את האירוע. אם אין כאלה, מחרוזת ריקה",
  "common": "משפט אחד: מה מוסכם על כל המקורות",
  "dispute": "משפט אחד: מה נקודת המחלוקת או ההבדל בדגש בין המקורות. אם אין מחלוקת אמיתית, כתוב את ההבדל העיקרי בדגש",
+ "entities": ["עד 6 שמות מרכזיים באירוע: אנשים (שם מלא), ארגונים, מדינות ומקומות, באיות המקובל בעיתונות הישראלית"],
  "angles": [{{"n": מספר המקור, "angle": "משפט אחד על הזווית של המקור הזה", "title_he": "הכותרת של המקור הזה בעברית (תרגום אם היא באנגלית)"}}],
  "disagreement": מספר 0-10 עד כמה המקורות חלוקים בפרשנות
 }}"""
@@ -136,6 +137,7 @@ def make_story(cluster):
         "summary_right": _clean(res.get("summary_right")) if b["count"]["right"] else "",
         "common": _clean(res.get("common"), 400),
         "dispute": _clean(res.get("dispute"), 400),
+        "entities": [e for e in (_clean(x, 60) for x in (res.get("entities") or []) if isinstance(x, str)) if e][:6],
         "disagreement": int(res.get("disagreement", 0) or 0) if str(res.get("disagreement", "0")).isdigit() else 0,
         "bias": b,
         "image": {"url": image["image"], "credit": srcs.get(image["source"], {}).get("name", ""),
