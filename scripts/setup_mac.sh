@@ -37,4 +37,4 @@ for a in daily review; do
   launchctl load "$AGENTS/il.pozitsia.$a.plist"
 done
 echo "OK. Runs at 06:30, 10:30, 14:30, 18:30, 22:30 (a missed run starts when the Mac wakes)."
-echo "Approval screen: http://localhost:8765"
+echo "Stories publish automatically. Drafts that fail the quality checks wait at http://localhost:8765"
