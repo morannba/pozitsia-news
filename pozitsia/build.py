@@ -367,7 +367,7 @@ def render_home(stories, analyses, srcs):
         feed = '<p class="note">הסיפורים הראשונים יעלו בקרוב.</p>'
     desc = "חדשות ישראל מכל הצדדים: כל סיפור מסוכם מכמה כלי תקשורת, עם מה שמוסכם, נקודת המחלוקת ואיך השמאל והימין מציגים אותו."
     return head("פוזיציה | הבינו את החדשות, מכל הצדדים", desc, "/") + nav() + f"""
-<div class="date-bar">{date_bar}</div>
+<div class="date-bar" id="date-bar">{date_bar}</div><script>(function(){{var e=document.getElementById('date-bar');if(!e)return;try{{e.textContent=new Date().toLocaleDateString('he-IL',{{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}});}}catch(x){{}}}})();</script>
 <div class="hero-message"><h1 class="hero-h1">הבינו את החדשות. לא רק תקראו אותן.</h1>
 <p class="hero-sub">כל סיפור נאסף ממספר כלי תקשורת, מסוכם בצורה ברורה ומציג איך כל צד רואה אותו, כדי שתבינו מהר מה באמת קרה.</p></div>
 <main id="main" class="page-layout"><div class="feed-col"><div class="col-label"><span class="col-label-text">הסיפורים של היום</span><div class="col-label-line"></div></div>{feed}
