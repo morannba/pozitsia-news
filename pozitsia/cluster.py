@@ -111,6 +111,7 @@ VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת יש
 {{"event": "תיאור קצר של האירוע בעברית", "members": [מספרי הכותרות ששייכות לאירוע],
  "newsworthy": מספר 0-10 עד כמה זה סיפור חשוב לקורא ישראלי. גבוה (7-10): פוליטיקה, ממשלה, כנסת, בחירות, ביטחון ומלחמה, מערכת המשפט, כלכלה לאומית, יחסים בינלאומיים, נושאים שבמחלוקת ציבורית. נמוך (0-4): אירוע מקומי, תאונה, מזג אוויר, תופעת טבע, ספורט, רכילות, צרכנות,
  "divisive": מספר 0-10 עד כמה סביר שהשמאל והימין יציגו את האירוע אחרת (תאונה או אסון טבע = נמוך, מחלוקת פוליטית = גבוה),
+ "israeli": true אם זה אירוע פנים-ישראלי (פוליטיקה, ממשלה, משפט, חברה, ביטחון שוטף בישראל), false אם זה אירוע בעולם,
  "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע"}}"""
 
 
@@ -175,6 +176,15 @@ def pick_stories(items, n, min_sources, skip_titles=()):
             if a["source"] not in per_src or len(a.get("summary", "")) > len(per_src[a["source"]].get("summary", "")):
                 per_src[a["source"]] = a
         kept = list(per_src.values())
+        if str(meta.get("israeli", "")).lower() in ("true", "1"):
+            # domestic Israeli story: Israeli outlets lead, at most one foreign outlet
+            srcs = sources_by_id()
+            heb = [a for a in kept if srcs.get(a["source"], {}).get("lang", "he") == "he"]
+            foreign = [a for a in kept if a not in heb]
+            if len(heb) < 2:
+                log("cluster: skip (Israeli story without enough Israeli outlets):", meta.get("event", "")[:60])
+                continue
+            kept = heb + foreign[:1]
         if len(kept) < min_sources:
             continue
         nw, dv = _num(meta.get("newsworthy"), 5), _num(meta.get("divisive"), 3)

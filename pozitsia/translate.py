@@ -16,7 +16,7 @@ def english_first(items):
     return [i for i in items if srcs.get(i["source"], {}).get("lang") == "en"]
 
 
-def translate_items(items, batch=15):
+def translate_items(items, batch=10):
     """Translate English items in place. Items that fail stay in English."""
     en = english_first(items)
     limit = settings().get("max_english_items", 160)

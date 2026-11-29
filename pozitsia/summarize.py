@@ -62,7 +62,7 @@ PROMPT = """הנה כתבות מכלי תקשורת שונים על אותו א�
  "summary_right": "1-2 משפטים: איך המקורות שנוטים ימינה ממסגרים את האירוע. אם אין כאלה, מחרוזת ריקה",
  "common": "משפט אחד: מה מוסכם על כל המקורות",
  "dispute": "משפט אחד: מה נקודת המחלוקת או ההבדל בדגש בין המקורות. אם אין מחלוקת אמיתית, כתוב את ההבדל העיקרי בדגש",
- "angles": [{{"n": מספר המקור, "angle": "משפט אחד על הזווית של המקור הזה"}}],
+ "angles": [{{"n": מספר המקור, "angle": "משפט אחד על הזווית של המקור הזה", "title_he": "הכותרת של המקור הזה בעברית (תרגום אם היא באנגלית)"}}],
  "disagreement": מספר 0-10 עד כמה המקורות חלוקים בפרשנות
 }}"""
 
@@ -105,12 +105,20 @@ def make_story(cluster):
     res = generate_json(build_prompt(articles), system=SYSTEM)
 
     b = bias(articles)
-    angles = {}
+    angles, titles_he = {}, {}
     for x in res.get("angles", []) or []:
         try:
-            angles[int(x.get("n")) - 1] = _clean(x.get("angle"), 300)
+            i = int(x.get("n")) - 1
+            angles[i] = _clean(x.get("angle"), 300)
+            t = _clean(x.get("title_he"), 200)
+            if t and re.search(r"[\u0590-\u05FF]", t):
+                titles_he[i] = t
         except (TypeError, ValueError, AttributeError):
             continue
+    for i, a in enumerate(articles):
+        # English headline that the morning translation missed: use the model's Hebrew version
+        if a.get("lang") != "en" and srcs.get(a["source"], {}).get("lang") == "en" and i in titles_he:
+            a["title_orig"], a["title"], a["lang"] = a["title"], titles_he[i], "en"
     today = dt.date.today().isoformat()
     title = _clean(res.get("title"), 160) or cluster.get("event", "")
     sid = f"{today}-{slugify_en(res.get('slug_en'), short_hash(title))}"
