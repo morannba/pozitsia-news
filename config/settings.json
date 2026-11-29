@@ -5,7 +5,7 @@
   "ollama_url": "http://localhost:11434",
   "model": "gemma3:12b",
   "num_ctx": 8192,
-  "stories_per_day": 20,
+  "stories_per_day": 5,
   "min_sources_per_story": 2,
   "hours_back": 30,
   "image_mode": "source",

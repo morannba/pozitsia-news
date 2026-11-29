@@ -55,6 +55,8 @@ def main():
         except Exception as e:  # noqa: BLE001
             log("daily: story failed:", e)
             continue
+        if (STORIES / f"{story['id']}.json").exists() or (DRAFTS / f"{story['id']}.json").exists():
+            story["id"] += "-" + dt.datetime.now().strftime("%H%M")  # never overwrite an earlier story
         save_json(DRAFTS / f"{story['id']}.json", story)
         made += 1
         log("daily: draft ->", story["id"])
