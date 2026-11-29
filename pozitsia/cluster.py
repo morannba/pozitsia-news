@@ -133,6 +133,23 @@ def _num(x, default):
         return default
 
 
+def dedupe(chosen, threshold=0.3):
+    """Keep only the best-ranked cluster for each event (e.g. three Netanyahu-Eisenkot angles)."""
+    docs = [{"title": c.get("event", "") + " " + " ".join(a["title"] for a in c["articles"])} for c in chosen]
+    vecs = vectorize(docs)
+    kept, kept_vecs = [], []
+    for c, v in zip(chosen, vecs):
+        dup = next((k for k, kv in zip(kept, kept_vecs) if cos(v, kv) > threshold), None)
+        if dup is not None:
+            log(f"cluster: merge duplicate '{c.get('event', '')[:50]}' into '{dup.get('event', '')[:50]}'")
+            have = {a["source"] for a in dup["articles"]}
+            dup["articles"] += [a for a in c["articles"] if a["source"] not in have]
+            continue
+        kept.append(c)
+        kept_vecs.append(v)
+    return kept
+
+
 def pick_stories(items, n, min_sources, skip_titles=()):
     """Return up to n verified clusters, each a dict with articles + metadata."""
     clusters = greedy_clusters(items)
@@ -164,12 +181,15 @@ def pick_stories(items, n, min_sources, skip_titles=()):
         if nw < 6:
             log("cluster: skip (not important enough):", meta.get("event", "")[:60])
             continue
+        if not str(meta.get("event", "")).strip() and meta is not None and "members" in meta:
+            log("cluster: skip (model found no single event)")
+            continue
         chosen.append({"articles": kept, "event": meta.get("event", ""),
                        "category": meta.get("category", ""), "newsworthy": nw, "divisive": dv,
                        "rank": 2 * nw + dv + min(len(kept), 6)})
-    # most important and most contested first, then cut to n
+    # most important and most contested first; drop near-duplicates of the same event, then cut to n
     chosen.sort(key=lambda c: c["rank"], reverse=True)
-    chosen = chosen[:n]
+    chosen = dedupe(chosen)[:n]
     for c in chosen:
         log(f"cluster: picked '{c['event'][:60]}' (news {c['newsworthy']}, divisive {c['divisive']}, {len(c['articles'])} outlets)")
     return chosen

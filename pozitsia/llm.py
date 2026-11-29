@@ -1,12 +1,14 @@
 """Tiny client for the local Ollama server (no Claude tokens used)."""
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 
 from .common import log, settings
 
 
-def generate_json(prompt, system="", temperature=0.3, retries=2):
+def generate_json(prompt, system="", temperature=0.3, retries=3):
     """Ask the local model for a JSON object. Returns a dict (or raises)."""
     cfg = settings()
     body = {
@@ -15,7 +17,8 @@ def generate_json(prompt, system="", temperature=0.3, retries=2):
         "system": system,
         "format": "json",
         "stream": False,
-        "options": {"temperature": temperature, "num_ctx": cfg.get("num_ctx", 16384)},
+        "options": {"temperature": temperature, "num_ctx": cfg.get("num_ctx", 8192)},
+        "keep_alive": "30m",
     }
     last = None
     for attempt in range(retries + 1):
@@ -28,9 +31,20 @@ def generate_json(prompt, system="", temperature=0.3, retries=2):
             with urllib.request.urlopen(req, timeout=900) as r:
                 text = json.loads(r.read().decode("utf-8")).get("response", "")
             return _loads(text)
+        except urllib.error.HTTPError as e:
+            detail = ""
+            try:
+                detail = e.read().decode("utf-8", "replace")[:200]
+            except Exception:  # noqa: BLE001
+                pass
+            last = e
+            log(f"llm: attempt {attempt + 1} failed: HTTP {e.code} {detail}")
         except Exception as e:  # noqa: BLE001
             last = e
             log(f"llm: attempt {attempt + 1} failed: {type(e).__name__}: {e}")
+        if attempt < retries:
+            # give Ollama time to reload the model / free memory before retrying
+            time.sleep(20 * (attempt + 1))
     raise RuntimeError(f"local model failed: {last}")
 
 
