@@ -10,6 +10,7 @@ import json
 import os
 import subprocess
 import threading
+import time
 import urllib.parse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -100,8 +101,12 @@ def git_publish(n):
             ["git", "push"]]
     out = []
     for c in cmds:
-        r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True, timeout=120,
-                           env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+        for attempt in range(4):  # another git process (e.g. the morning run's pull) may hold the lock
+            r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True, timeout=120,
+                               env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+            if r.returncode == 0 or c[1] == "commit":
+                break
+            time.sleep(10)
         out.append(f"$ {' '.join(c)}\n{(r.stdout + r.stderr).strip()}")
         if r.returncode != 0 and c[1] != "commit":
             raise RuntimeError("\n".join(out))

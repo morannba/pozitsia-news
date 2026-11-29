@@ -17,7 +17,8 @@ def generate_json(prompt, system="", temperature=0.3, retries=3):
         "system": system,
         "format": "json",
         "stream": False,
-        "options": {"temperature": temperature, "num_ctx": cfg.get("num_ctx", 8192)},
+        "options": {"temperature": temperature, "num_ctx": cfg.get("num_ctx", 8192),
+                    "repeat_penalty": 1.15, "num_predict": 2048},
         "keep_alive": "30m",
     }
     last = None
@@ -45,6 +46,7 @@ def generate_json(prompt, system="", temperature=0.3, retries=3):
         if attempt < retries:
             # give Ollama time to reload the model / free memory before retrying
             time.sleep(20 * (attempt + 1))
+            body["options"]["temperature"] = min(0.9, body["options"]["temperature"] + 0.25)
     raise RuntimeError(f"local model failed: {last}")
 
 
