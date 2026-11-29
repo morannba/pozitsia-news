@@ -1,5 +1,257 @@
 [
  {
+  "id": "2026-11-29-west-bank-clash-palestinian-death",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-west-bank-clash-palestinian-death.html",
+  "title": "אירוע בשומרון: פלסטיני נהרג, קצין צה\"ל נפצע – מה התרחש?",
+  "tag": "ביטחון · שומרון",
+  "entities": [
+   "חכמה פרג'",
+   "צה\"ל",
+   "שב\"כ",
+   "מאדמא",
+   "הר חברון",
+   "אל-מועייר"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "בתקרית שהתרחשה בכפר מאדמא שבשומרון, פלסטיני נהרג מירי צה\"ל וקצין נפצע בינוני. לפי דובר צה\"ל, הקצין נפצע במהלך ניסיון חטיפת נשק מצדו של הפלסטיני.",
+  "frames": {
+   "left": "הדיווחים מציינים תקרית נוספת בהר חברון שבה פלסטיני נפצע מירי מתנחלים ותקיפה על ידי רעולי פנים, וכן תקיפה של עובדי חשמל באל-מועייר.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/.premium/000001a2-22b1-d62f-a5ff-eff933510000",
+    "published": "2026-11-28T16:03:24+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963482",
+    "published": "2026-11-28T17:00:42+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/palestinian-man-killed-idf-officer-moderately-hurt-in-west-bank-altercation/",
+    "published": "2026-11-29T02:47:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-ben-gvir-police-appointments-levy",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-ben-gvir-police-appointments-levy.html",
+  "title": "בן גביר אישר סבב מינויים במשטרה בזמן שהמפכ״ל בחו”ל – מה קורה?",
+  "tag": "ביטחון · משטרה",
+  "entities": [
+   "איתמר בן גביר",
+   "דני לוי",
+   "המפכ\"ל",
+   "השר לביטחון לאומי",
+   "משטרת ישראל",
+   "שב\"ס"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "השר לביטחון לאומי, איתמר בן גביר, אישר 16 מינויים במשטרה ובשב\"ס. המינויים אושרו על רקע יציאתו של מפכ״ל המשטרה דני לוי לכנס האינטרפול בהונג קונג שלא בתיאום עם השר. חלק מהמינויים נתפסים כדחופים, בעוד אחרים ממתינים לאישורו.",
+  "frames": {
+   "left": "",
+   "right": "מקורות המזוהים עם הימין טוענים כי בן גביר נוקט בצעדים הנדרשים לשיפור מצב הביטחון, וכי יציאתו של המפכ״ל לכנס לא אושרה כראוי, תוך ביקורת על התנהלותו."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963598",
+    "published": "2026-11-29T11:09:46+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skbo8wfkql",
+    "published": "2026-11-29T09:24:47+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/21956808",
+    "published": "2026-11-29T12:25:44+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-vehicle-arson-zuriif-west-bank",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-vehicle-arson-zuriif-west-bank.html",
+  "title": "הצתת כלי רכב בצוריף: מי אחראי ומה היקף האירוע?",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "צוריף",
+   "עסירה אל-שמאלייה",
+   "יהודה ושומרון",
+   "צה\"ל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "מגרש כלי רכב בכפר צוריף ליד חברון הוצת הלילה, ונזוקו בו כ-30 כלי רכב. לא היו נפגעים באירוע. דווח על הצבת דוקרנים בכביש גישה לכפר עסירה אל-שמאלייה.",
+  "frames": {
+   "left": "הדיווחים מציינים כי מתנחלים אחראיים להצתת כלי הרכב ולהצבת הדוקרנים, דבר המדגיש פעולות פשיעה לאומנית.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/.premium/000001a2-25cb-ded0-a5b6-f5eb28c60000",
+    "published": "2026-11-29T06:01:23+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709770/",
+    "published": "2026-11-29T05:56:34+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkgavvkk7x",
+    "published": "2026-11-29T05:24:13+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-coalition-negotiations-failed",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-coalition-negotiations-failed.html",
+  "title": "מגעים לאחדות כשלו: איזנקוט לנתניהו - מחויב לגוש השינוי?",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "ישר",
+   "הליכוד",
+   "גוש השינוי",
+   "ישראל ביתנו"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "הפגישה בין ראש הממשלה בנימין נתניהו ליו״ר מפלגת ישר גדי איזנקוט הסתיימה ללא פריצת דרך. איזנקוט אמר לנתניהו שהוא מחויב לגוש השינוי והציע לו להצטרף לממשלה בהתאם לקווי היסוד שלה, בעוד סביבת נתניהו תקפה את איזנקוט.",
+  "frames": {
+   "left": "מקורות בסביבת איזנקוט טוענים כי הפגישה הסתיימה בחילוקי דעות משמעותיים וכי איזנקוט הדגיש את מחויבותו לגוש השינוי, תוך שהוא מזמין את נתניהו להצטרף לממשלה.",
+   "right": "סביבת ראש הממשלה טענה כי איזנקוט מתבצר בעמדה קיצונית ולא מעוניין בהקמת ממשלת אחדות לאומית, וכי הוא פועל להקמת ממשלה הנשלטת על ידי תומכי הטרור."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-11-29/ty-article/.premium/000001a2-23f8-ded0-a5b6-f7f84e140000",
+    "published": "2026-11-29T05:42:54+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709763/",
+    "published": "2026-11-29T05:25:47+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1af89t17g",
+    "published": "2026-11-29T12:11:10+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393407",
+    "published": "2026-11-29T11:49:46+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143080",
+    "published": "2026-11-29T12:59:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-netanyahu-trial-herzog-mediation",
+  "date": "2026-11-29",
+  "url": "https://pozitsia.co.il/story/2026-11-29-netanyahu-trial-herzog-mediation.html",
+  "title": "משפט נתניהו: האם יופסק? הרצוג מציע פגישה, הצדדים נענו",
+  "tag": "פוליטי · משפט",
+  "entities": [
+   "בנימין נתניהו",
+   "יצחק הרצוג",
+   "גלי בהרב-מיארה",
+   "אביחי מנדלבליט",
+   "בית הנשיא",
+   "הפרקליטות"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "בעקבות הערות השופטים בנוגע לשלושת התיקים נגד בנימין נתניהו, הנשיא יצחק הרצוג קרא לנתניהו וליועצת המשפטית לממשלה להיפגש בבית הנשיא. הפרקליטות ביקשה וקיבלה שבוע הפסקה בדיונים כדי לדון בהערות השופטים, ושני הצדדים הסכימו להשתתף בפגישה.",
+  "frames": {
+   "left": "הארץ מדגיש את ההזמנה שהוצעה גם לסנגורי נתניהו ואת הנכונות של היועצת המשפטית לממשלה לקיים שיח לאחר בחינת הערות השופטים, תוך הדגשת הניסיון להגיע להסכמות.",
+   "right": "ישראל היום ו-מעריב מתמקדים בהערות השופטים ובבקשת התביעה לעצור את המשפט לשבוע לבחינתן, ומציגים זאת כצעד ישיר בעקבות הערות אלו. ישראל היום מדגישה את האפשרות של ויתור על אישומים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/netanyahutrial/2026-11-29/ty-article/.premium/000001a2-25eb-d0a2-afb7-77fbdad10000",
+    "published": "2026-11-29T06:09:03+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393385",
+    "published": "2026-11-29T11:00:55+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjhrmrykxl",
+    "published": "2026-11-29T09:53:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/21955530",
+    "published": "2026-11-29T10:30:43+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/crime-in-israel/article-916436",
+    "published": "2026-11-29T10:38:29+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-11-29-afghanistan-school-explosion-casualties",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-afghanistan-school-explosion-casualties.html",

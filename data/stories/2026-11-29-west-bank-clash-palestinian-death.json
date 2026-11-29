@@ -1,0 +1,72 @@
+{
+  "id": "2026-11-29-west-bank-clash-palestinian-death",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-29",
+  "created": "2026-11-29T19:13",
+  "title": "אירוע בשומרון: פלסטיני נהרג, קצין צה\"ל נפצע – מה התרחש?",
+  "tag": "ביטחון · שומרון",
+  "summary_center": "בתקרית שהתרחשה בכפר מאדמא שבשומרון, פלסטיני נהרג מירי צה\"ל וקצין נפצע בינוני. לפי דובר צה\"ל, הקצין נפצע במהלך ניסיון חטיפת נשק מצדו של הפלסטיני.",
+  "summary_left": "הדיווחים מציינים תקרית נוספת בהר חברון שבה פלסטיני נפצע מירי מתנחלים ותקיפה על ידי רעולי פנים, וכן תקיפה של עובדי חשמל באל-מועייר.",
+  "summary_right": "",
+  "common": "כל המקורות מדווחים על מותו של פלסטיני ופציעת קצין צה\"ל בתקרית בשומרון, כמו גם על חקירת נסיבות האירוע.",
+  "dispute": "המקורות השונים מדגישים היבטים שונים: 'הארץ' מתייחסת לתקריות נוספות בהר חברון ואל-מועייר, בעוד וואלה ו-Times of Israel מתמקדים בניסיון החטיפה.",
+  "entities": [
+    "חכמה פרג'",
+    "צה\"ל",
+    "שב\"כ",
+    "מאדמא",
+    "הר חברון",
+    "אל-מועייר"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 33,
+    "c": 67,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-22b1-d62f-a5ff-eff933510000/fc/f8/2ffef0b34dac84d36d2e396c3230/whatsapp-image-2026-11-28-at-20-52-52.jpg?precrop=1950,1134,x0,y177&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/.premium/000001a2-22b1-d62f-a5ff-eff933510000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "צה\"ל: קצין נפצע בינוני מירי בניסיון חטיפת נשק ליד שכם; פלסטיני נורה למוות בתקרית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/.premium/000001a2-22b1-d62f-a5ff-eff933510000",
+      "author": "מתן גולן",
+      "published": "2026-11-28T16:03:24+00:00",
+      "angle": "הכתבה מתמקדת בנסיבות האירוע ובחקירה המתנהלת."
+    },
+    {
+      "source": "walla",
+      "title": "מחבל ניסה לחטוף נשק מחייל בשומרון ונוטרל: קצין נפצע בינוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383963482",
+      "author": "",
+      "published": "2026-11-28T17:00:42+00:00",
+      "angle": "הכתבה מתארת את האירוע כניסיון חטיפה של נשק על ידי הפלסטיני."
+    },
+    {
+      "source": "toi",
+      "title": "פלסטיני נהרג, קצין צה\"ל נפצע בינונית בעימות ביהודה ושומרון",
+      "title_orig": "Palestinian man killed, IDF officer moderately hurt in West Bank altercation",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/palestinian-man-killed-idf-officer-moderately-hurt-in-west-bank-altercation/",
+      "author": "",
+      "published": "2026-11-29T02:47:16+00:00",
+      "angle": "הכתבה מתארת את האירוע כסכסוך בין פלסטיני לקצין צה\"ל."
+    }
+  ],
+  "published_at": "2026-11-29T19:13",
+  "auto": true
+}
