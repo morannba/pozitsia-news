@@ -1,5 +1,252 @@
 [
  {
+  "id": "2026-11-30-raz-murder-appeal",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-raz-murder-appeal.html",
+  "title": "ערעור על שחרורן של צרפי וחוטה: מה עומד מאחורי המחלוקת?",
+  "tag": "פלילים · משפט",
+  "entities": [
+   "בניהו רזי",
+   "אגם צרפי",
+   "שילת חוטה",
+   "בית המשפט המחוזי בירושלים",
+   "בית המשפט העליון",
+   "הפרקליטות"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "הפרקליטות ערערה על החלטת בית המשפט המחוזי בירושלים לשחרר את אגם צרפי ושילת חוטה, הנאשמות ברצח בניהו רזי, למעצר באיזוק אלקטרוני. הפרקליטות מבקשת להורות על מעצרן מאחורי סורג ובריח עד תום ההליכים.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים כי הנאשמות היו 'הרוח החיה' ברצח ושיזמו אותו, ולא היו שותפות שוליות בלבד. הם מציינים את הפוטנציאל שלהן להניע אחרים לביצוע מעשי אלימות גם מבלי להיות חופשיות."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ryd4sjq1qg",
+    "published": "2026-11-30T07:50:40+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393674",
+    "published": "2026-11-30T07:11:44+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143210",
+    "published": "2026-11-30T07:39:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017440-פרשת-רצח-בניהו-רזי-זל-מגיעה-לבית-המשפט",
+    "published": "2026-11-30T07:16:22+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-iran-threatens-us-economy",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-iran-threatens-us-economy.html",
+  "title": "מזכיר איראני מאיים על כלכלת ארה\"ב: מה עומד מאחורי האיומים?",
+  "tag": "ביטחון · יחסים בינלאומיים",
+  "entities": [
+   "מוחסן רזאאי",
+   "דונלד טראמפ",
+   "איראן",
+   "ארה\"ב",
+   "CNN",
+   "המצור הימי האמריקני"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "מוחסן רזאי, מזכיר המועצה העליונה לביטחון לאומי באיראן, איים בריאיון ל-CNN על השלכות כלכליות חמורות עבור ארה\"ב במקרה של חידוש הלחימה. הוא טען כי תקיפה על מרכזי נתונים אמריקניים תוביל למשבר כלכלי גדול יותר מהמשבר של 1929, וכי איראן נערכת לפרוץ את המצור הימי האמריקני.",
+  "frames": {
+   "left": "",
+   "right": "הימין מציין כי רזאאי מטיח באיומים בעקבות המשבר הכלכלי המתמשך באיראן והמצור הימי האמריקני, ומתייחס לביקורת על נשיא טראמפ ש'קרע הסכם'."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-129c6ff948b22a1027.htm",
+    "published": "2026-11-30T08:16:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017438-איראן-באיום-חדש-זה-מה-שיקרה-עם-טראמפ",
+    "published": "2026-11-30T07:15:11+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21961259",
+    "published": "2026-11-30T06:38:10+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-iran-strait-hormuz-us-drone",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-iran-strait-hormuz-us-drone.html",
+  "title": "ארה\"ב השמידה כלי שיט איראני במצר הורמוז: מה קרה?",
+  "tag": "ביטחון · מזרח התיכון",
+  "entities": [
+   "משמרות המהפכה",
+   "פיקוד המרכז של צבא ארה\"ב (CENTCOM)",
+   "מצר הורמוז",
+   "ארה\"ב",
+   "איראן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "כוחות אמריקניים השמידו כלי שיט בלתי מאויש של משמרות המהפכה האיראניות שניסה להניח מוקשים ימיים במצר הורמוז. פיקוד המרכז של צבא ארה\"ב מסר שהנתיבים הימיים נקיים ממוקשים, והם ממשיכים לנטר את הזירה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו כי הפעולה האמריקנית סוכלה בטרם הונחו המוקשים, וכי המשמרת האיראנית הייתה אחראית על ניסיון הטמנת המוקשים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hymtbpqj7g",
+    "published": "2026-11-30T03:08:56+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
+    "published": "2026-11-30T07:50:08+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-916548",
+    "published": "2026-11-30T05:44:27+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017431-תקרית-חריגה-במצר-הורמוז-ארהב-סיכלה-מהלך",
+    "published": "2026-11-30T04:32:13+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-coalition-judicial-reform-rollback",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-coalition-judicial-reform-rollback.html",
+  "title": "כנסת צפויה לדון בביטול חוקי 'הפיכה משפטית': מה על סדר היום?",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "אפרת רייטן",
+   "גלעד קריב",
+   "שמחה רוטמן",
+   "הכנסת",
+   "יועץ משפטי לממשלה",
+   "וועדה לבחירת שופטים"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "ועדות בכנסת אישרו לקריאה ראשונה ביטול שני חוקים שעברו בכנסת הקודמת: החוק להחלשת היועץ המשפטי לממשלה והחוק לפוליטיזציה של הוועדה לבחירת שופטים. הדיונים צפויים להתקיים היום, וכוללים גם סוגיות נוספות כמו הגבלת כהונת רה\"מ וועדת חקירה ל-7 באוקטובר.",
+  "frames": {
+   "left": "הארץ מדגישה את ההיעדרות של חברי הקואליציה היוצאת מהדיונים, ומתייחסת לכך כאילו הכנסת מבטלת 'חוקי הפיכה משטרית'.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-11-30/ty-article/000001a2-2b15-d445-a3ab-efbf85c80000",
+    "published": "2026-11-30T08:04:19+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963753",
+    "published": "2026-11-30T08:20:14+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-arrests-givat-news-incitement",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-arrests-givat-news-incitement.html",
+  "title": "משטרה עצרה שמונה חשודים בהסתה בקבוצת 'חדשות הגבעות': מה עומד מאחורי הפרסומים?",
+  "tag": "פלילים · חקירות",
+  "entities": [
+   "משטרת ישראל",
+   "שב\"כ",
+   "קבוצת חדשות הגבעות",
+   "יהודה ושומרון",
+   "מחוז ש\"י",
+   "המשנה לפרקליט המדינה"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "שמונה חשודים, בני 18–32 תושבי רחבי הארץ, נעצרו בחשד לפרסום דברי הסתה במסווה של פרסומים חדשותיים בקבוצת 'חדשות הגבעות', הפועלת ברשתות חברתיות. החקירה בוצעה בשיתוף המשטרה ושב\"כ, ונמשכה מספר חודשים.",
+  "frames": {
+   "left": "מקורות השמאל מתמקדים בטענה שהחשודים פרסמו 'דברי שבח ואהדה למעשי אלימות קיצונית' ומציינים את אישור החקירה הסמויה על ידי המשנה לפרקליט המדינה.",
+   "right": "מקורות הימין מתארים את הקבוצה כ\"קבוצת הווטסאפ המפורסמת ביותר במאחזים\", ומציינים פרסומים קודמים של הודעות מסוג 'יהודים שמחים עשו...' לאחר אירועי 'תג מחיר'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709935/",
+    "published": "2026-11-30T07:53:43+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2b31-d445-a3ab-efbb60280000",
+    "published": "2026-11-30T07:01:34+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393652",
+    "published": "2026-11-30T06:19:41+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963722",
+    "published": "2026-11-30T06:18:25+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21961257",
+    "published": "2026-11-30T06:19:37+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-11-30-gaza-peace-plan-trump",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-gaza-peace-plan-trump.html",

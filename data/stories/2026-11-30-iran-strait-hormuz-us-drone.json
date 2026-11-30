@@ -1,0 +1,81 @@
+{
+  "id": "2026-11-30-iran-strait-hormuz-us-drone",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-30",
+  "created": "2026-11-30T10:42",
+  "title": "ארה\"ב השמידה כלי שיט איראני במצר הורמוז: מה קרה?",
+  "tag": "ביטחון · מזרח התיכון",
+  "summary_center": "כוחות אמריקניים השמידו כלי שיט בלתי מאויש של משמרות המהפכה האיראניות שניסה להניח מוקשים ימיים במצר הורמוז. פיקוד המרכז של צבא ארה\"ב מסר שהנתיבים הימיים נקיים ממוקשים, והם ממשיכים לנטר את הזירה.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין הדגישו כי הפעולה האמריקנית סוכלה בטרם הונחו המוקשים, וכי המשמרת האיראנית הייתה אחראית על ניסיון הטמנת המוקשים.",
+  "common": "כל המקורות מדווחים על השמדת כלי השיט הבלתי מאויש של איראן על ידי כוחות אמריקניים במצר הורמוז, וכי הכוונה הייתה להניח מוקשים ימיים.",
+  "dispute": "הדגש העיקרי משתנה בין המקורות: מקורות מרכז מדגישים את ההצהרה האמריקנית שהנתיבים הימיים נקיים, בעוד שמקורות ימין מתמקדים בהאשמת המשמרת האיראנית בניסיון הטמנת המוקשים.",
+  "entities": [
+    "משמרות המהפכה",
+    "פיקוד המרכז של צבא ארה\"ב (CENTCOM)",
+    "מצר הורמוז",
+    "ארה\"ב",
+    "איראן"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/27/S1WOE00VvJXx/S1WOE00VvJXx_0_0_1280_720_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/hymtbpqj7g"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "ארה\"ב: השמדנו כלי שיט איראני שניסה להטמין מוקשים במצר הורמוז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hymtbpqj7g",
+      "author": "",
+      "published": "2026-11-30T03:08:56+00:00",
+      "angle": "ynet מדווח על האירוע בצורה עניינית ומציג את הצהרת צבא ארה\"ב לפיה הנתיבים הימיים נקיים."
+    },
+    {
+      "source": "fox",
+      "title": "הכוחות האמריקניים השמידו מזלג ימי איראני שניסה להטמין מוקשים במצר הורמוז",
+      "title_orig": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says",
+      "author": "",
+      "published": "2026-11-30T07:50:08+00:00",
+      "angle": "Fox News מתמקד בהשמדת הכלי האיראני על ידי צבא ארה\"ב ומציג רשימה של אירועים נוספים בעולם."
+    },
+    {
+      "source": "jpost",
+      "title": "ארה\"ב השמידה כלי שיט בלתי מאויש איראני שניסה להניח מוקשים במצר הורמוז",
+      "title_orig": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-916548",
+      "author": "",
+      "published": "2026-11-30T05:44:27+00:00",
+      "angle": "The Jerusalem Post מדווח על האירוע תוך ציטוט מדויק של הצהרת פיקוד המרכז האמריקני."
+    },
+    {
+      "source": "srugim",
+      "title": "תקרית חריגה במצר הורמוז: ארה\"ב סיכלה מהלך איראני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017431-תקרית-חריגה-במצר-הורמוז-ארהב-סיכלה-מהלך",
+      "author": "חדשות סרוגים",
+      "published": "2026-11-30T04:32:13+00:00",
+      "angle": "סרוגים מציג את האירוע כ\"תקרית חריגה\" ומתמקד בהצלחת הכוחות האמריקניים לסכל את המהלך האיראני."
+    }
+  ],
+  "published_at": "2026-11-30T10:44",
+  "auto": true
+}
