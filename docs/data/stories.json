@@ -1,5 +1,243 @@
 [
  {
+  "id": "2026-11-30-french-mep-terrorism-lod-airport",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-french-mep-terrorism-lod-airport.html",
+  "title": "מחוקקת אירופית הורשעה בתמיכה בטרור: מה המשמעות של הציטוט?",
+  "tag": "חדשות בינלאומיות · טרור",
+  "entities": [
+   "רימה חסן",
+   "קוזו אוקמוטו",
+   "נמל התעופה לוד",
+   "צרפת",
+   "החזית העממית לשחרור פלסטין",
+   "פרלמנט האירופי"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "רימה חסן, מחוקקת אירופית מצרפת, הורשעה על ידי בית משפט בפריז בתמיכה בטרור לאחר ששיתפה ציטוט ממבצע הטבח בנמל התעופה לוד בשנת 1972. היא נידונת למאסר על תנאי ולא נשללה ממנה הזכות להיבחר לתפקיד ציבורי.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו את העובדה שהציוץ של חסן 'מרוכך במידה ניכרת' ו'מעודד את הקוראים לראות את המעשה ואת מבצעו באור חיובי', תוך ציון פרטים על הפיגוע והמחבל."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sj5gwls1xl",
+    "published": "2026-11-30T13:09:14+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21966774",
+    "published": "2026-11-30T16:11:10+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-916620",
+    "published": "2026-11-30T16:59:10+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-bent-coalition-negotiations-draft",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-bent-coalition-negotiations-draft.html",
+  "title": "בנט: התקדמות במגעים להקמת ממשלה, אך מחכים למתווה גיוס",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "נפתלי בנט",
+   "ישר",
+   "מפלגת ביחד",
+   "ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "נפתלי בנט, יו\"ר מפלגת ביחד, הצהיר כי ישנה התקדמות במגעים להקמת הממשלה עם 'ישר', כאשר השניים מסוכמים על כ-90% מהנושאים. הוא הדגיש כי עדיין ממתינים למתווה גיוס.",
+  "frames": {
+   "left": "",
+   "right": "הדיווח מצד 'סרוגים' מתמקד בהצהרה של בנט ומציג אותה כבשורה חיובית, תוך הדגשת ההתקדמות במגעים לקראת הקמת הממשלה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710073/",
+    "published": "2026-11-30T16:22:14+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393910",
+    "published": "2026-11-30T16:05:32+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017511-בנט-מעדכן-על-המגעים-להקמת-הקואליציה",
+    "published": "2026-11-30T16:10:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-terror-infiltration-threat",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-terror-infiltration-threat.html",
+  "title": "חשד לחדירת מחבלים בתקוע: מה קרה ומה מצב הכוננות?",
+  "tag": "ביטחון · גוש עציון",
+  "entities": [
+   "פיקוד העורף",
+   "צה\"ל",
+   "תקוע",
+   "גוש עציון",
+   "ארגון הצלה יו”ש ללא גבולות"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "התרעה הופעלה ביישוב תקוע בגוש עציון בעקבות חשש לחדירת מחבלים. כוחות צה\"ל הוקפצו למקום, ולאחר בדיקה הוסר החשד לאירוע ביטחוני.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו את התגובה המיידית של הצבא ואת העובדה שהחשש הוסר במהירות, תוך ציון דיווחים על קול נפץ שנשמע בישוב."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710054/",
+    "published": "2026-11-30T15:30:13+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393897",
+    "published": "2026-11-30T15:29:47+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143294",
+    "published": "2026-11-30T15:25:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21966410",
+    "published": "2026-11-30T15:31:36+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017508-חשש-לחדירת-מחבלים-בישוב-תקוע",
+    "published": "2026-11-30T15:24:30+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-mandelblit-testimony-netanyahu-trial",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-mandelblit-testimony-netanyahu-trial.html",
+  "title": "מנדלבליט מעיד במשפט נתניהו: עימות סוער עם פרקליטו של ראש הממשלה",
+  "tag": "פוליטי · משפט פלילים",
+  "entities": [
+   "אביחי מנדלבליט",
+   "בנימין נתניהו",
+   "שי ניצן",
+   "עמית חדד",
+   "בית המשפט המחוזי בירושלים",
+   "הארץ"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "עדותו של היועץ המשפטי לממשלה לשעבר אביחי מנדלבליט נמשכה היום (שני) במשפט ראש הממשלה בנימין נתניהו, והייתה רצופה חילופי דברים סוערים עם עורכת הדין עמית חדד. במהלך העדות, התייחס מנדלבליט לאמירה הקלטתה שבה טען כי \"שי ניצן מחזיק אותו בגרון\".",
+  "frames": {
+   "left": "התמקדו בעימות בין מנדלבליט לחדד, כאשר חדד כינה את מנדלבליט \"עד שקרן\" וטענתו שהוא קיבל את תפקידו במרמה.",
+   "right": "ציינו כי כתבת חדשות 12 הגדירה את העדות כ\"היום הכי מתוח ומעניין בעדות מנדלבליט\", תוך התמקדות בשאלות על הטענה שמנדלבליט \"תפר לו תיק\"."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/netanyahutrial/2026-11-30/ty-article/.premium/000001a2-2bfe-d4e3-a3a6-fbff7b400000",
+    "published": "2026-11-30T11:42:08+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rj1111ubiyxx",
+    "published": "2026-11-30T14:56:31+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017478-כתבת-חדשות-12-על-עדות-מנדלבליט-הכי-מתוח",
+    "published": "2026-11-30T11:42:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-samara-indictment-death-penalty",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-samara-indictment-death-penalty.html",
+  "title": "כתב אישום תקדימי הוגש נגד המחבל סמארה: האם יוטל עליו עונש מוות?",
+  "tag": "פלילים · משפט",
+  "entities": [
+   "קדרי סמארה",
+   "נתנאל שקרון",
+   "מירב שקרון",
+   "בן גביר",
+   "בית המשפט הצבאי יהודה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "הוגש כתב אישום נגד קדרי סמארה בחשון רצח נתנאל שקרון ליד נווה צוף. האישום התקדימי כולל גרימת מוות בכוונה, ועלול להוביל לגזר דין של עונש מוות.",
+  "frames": {
+   "left": "",
+   "right": "האירוע מודגש כצעד חשוב לעשיית צדק ולביטוי ריבונות המדינה, תוך שימת דגש על החשיבות הפוליטית של ההליך המשפטי."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393919",
+    "published": "2026-11-30T16:28:46+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkcmfbo1xe",
+    "published": "2026-11-30T15:01:22+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21966206",
+    "published": "2026-11-30T15:14:26+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-11-30-israel-reacts-spanish-right-wing-victory",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-israel-reacts-spanish-right-wing-victory.html",
