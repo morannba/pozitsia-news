@@ -1,0 +1,82 @@
+{
+  "id": "2026-11-30-syrian-general-arrested-lebanon",
+  "type": "story",
+  "status": "published",
+  "date": "2026-11-30",
+  "created": "2026-11-30T23:00",
+  "title": "יועץ אסד לשעבר נעצר בלבנון: מהן ההאשמות נגדו?",
+  "tag": "ביטחון · לבנון · סוריה",
+  "summary_center": "הגנרל הסורי לשעבר בסאם אל-חסן נעצר בלבנון בעקבות צו מעצר בינלאומי, ככל הנראה בגין מעורבותו במתקפות כימיות בשנת 2013. הוא שימש יועץ לנשיא סוריה בשאר אסד ומבוקש גם על ידי צרפת.",
+  "summary_left": "מקורות שמאלה מציינים שאחרי בריחתו מסוריה, אל-חסן קיבל הגנה וסיוע כספי מארה”ב בתמורה למידע על עיתונאי אמריקני שנחטף בסוריה.",
+  "summary_right": "מקורות ימין מדגישים את הקשר של אל-חסן למשטר האיראני ולחיזבאללה, ומתייחסים אליו כ'שותף סוד’ בשיתוף פעולה צבאי וביטחוני.",
+  "common": "כל המקורות מדווחים על מעצרו של בסאם אל-חסן בלבנון בעקבות צו מעצר בינלאומי, ומייחסים לו קשר למתקפות כימיות בשנת 2013.",
+  "dispute": "הדגש השונה הוא סביב הנסיבות שבהן קיבל אל-חסן הגנה מארה”ב (לפי מקור שמאל) והקשר שלו לאיראן וחיזבאללה (לפי מקור ימין).",
+  "entities": [
+    "בסאם אל-חסן",
+    "בשאר אסד",
+    "לבנון",
+    "סוריה",
+    "צרפת",
+    "ארה”ב"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 25,
+    "c": 50,
+    "r": 25,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-Lebanon-Enforcer-vblh/30int-Lebanon-Enforcer-vblh-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "לבנון עצרה גנרל סורי לשעבר החשוד בפיגועי נשק כימי; קשור להיעלמות עיתונאי אמריקני",
+      "title_orig": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+      "author": "Christina Goldbaum and Sarah Chaayto",
+      "published": "2026-11-30T19:28:35+00:00",
+      "angle": "הדיווח מתמקד בהאשמות נגד הגנרל ובקשרים שלו למדינות אחרות."
+    },
+    {
+      "source": "toi",
+      "title": "לבנון עצרה גנרל סורי שריצה על ידי צרפת בגין מתקפה כימית בסוריה",
+      "title_orig": "Lebanon arrests Assad-era Syrian general wanted by France over 2013 chemical attack",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/lebanon-arrests-assad-era-syrian-general-wanted-by-france-over-2013-chemical-attack/",
+      "author": "",
+      "published": "2026-11-30T17:46:37+00:00",
+      "angle": "הכתבה מציגה את העובדות באופן ניטרלי ומסבירה את ההשלכות המשפטיות האפשריות."
+    },
+    {
+      "source": "ynet",
+      "title": "מבוקש בגין טבח כימי - וזכה להגנה מארה\"ב: יועצו של אסד נעצר בביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bkdysbijmg",
+      "author": "",
+      "published": "2026-11-30T16:17:01+00:00",
+      "angle": "הכתבה מתמקדת בהאשמות נגד הגנרל ומתייחסת למידע חדש על קבלת סיוע מארה”ב."
+    },
+    {
+      "source": "israelhayom",
+      "title": "מפקח הנשק הכימי, שותף הסוד של איראן: יועצו של אסד נעצר בלבנון | דיווח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
+      "author": "שחר קליימן",
+      "published": "2026-11-30T15:58:33+00:00",
+      "angle": "הכתבה מדגישה את הקשר של הגנרל לאיראן ולחיזבאללה."
+    }
+  ],
+  "published_at": "2026-11-30T23:00",
+  "auto": true
+}

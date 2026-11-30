@@ -1,5 +1,191 @@
 [
  {
+  "id": "2026-11-30-syrian-general-arrested-lebanon",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-syrian-general-arrested-lebanon.html",
+  "title": "יועץ אסד לשעבר נעצר בלבנון: מהן ההאשמות נגדו?",
+  "tag": "ביטחון · לבנון · סוריה",
+  "entities": [
+   "בסאם אל-חסן",
+   "בשאר אסד",
+   "לבנון",
+   "סוריה",
+   "צרפת",
+   "ארה”ב"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "הגנרל הסורי לשעבר בסאם אל-חסן נעצר בלבנון בעקבות צו מעצר בינלאומי, ככל הנראה בגין מעורבותו במתקפות כימיות בשנת 2013. הוא שימש יועץ לנשיא סוריה בשאר אסד ומבוקש גם על ידי צרפת.",
+  "frames": {
+   "left": "מקורות שמאלה מציינים שאחרי בריחתו מסוריה, אל-חסן קיבל הגנה וסיוע כספי מארה”ב בתמורה למידע על עיתונאי אמריקני שנחטף בסוריה.",
+   "right": "מקורות ימין מדגישים את הקשר של אל-חסן למשטר האיראני ולחיזבאללה, ומתייחסים אליו כ'שותף סוד’ בשיתוף פעולה צבאי וביטחוני."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+    "published": "2026-11-30T19:28:35+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/lebanon-arrests-assad-era-syrian-general-wanted-by-france-over-2013-chemical-attack/",
+    "published": "2026-11-30T17:46:37+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkdysbijmg",
+    "published": "2026-11-30T16:17:01+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
+    "published": "2026-11-30T15:58:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-netanyahu-rally-parliament",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-netanyahu-rally-parliament.html",
+  "title": "נתניהו קורא להפגנה מול הכנסת: מה עומד מאחורי הקריאה?",
+  "tag": "פוליטי · הפגנות",
+  "entities": [
+   "בנימין נתניהו",
+   "כנסת ישראל",
+   "גוש השמאל",
+   "ישראל היום"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "ראש הממשלה בנימין נתניהו קרא להפגנת ענק מול הכנסת, בטענה כי \"הטירוף חייב להיפסק\". הוא ציין שכל חברי הליכוד ישתתפו בה ויעשו מאמץ להגיע. ישראל היום מדווחת על התקדמות במגעים להרכבת הממשלה ועל עימות בכנסת.",
+  "frames": {
+   "left": "",
+   "right": "ישראל היום מציינת את דברי נתניהו כביקורת כלפי גוש השמאל, איזנקוט, ליברמן והמפלגות הערביות, ומתריעה מפני תרחיש שבו המפלגות הערביות ישלטו בכנסת ובממשלה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393978",
+    "published": "2026-11-30T20:04:53+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21961467",
+    "published": "2026-11-30T12:00:59+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-coalition-negotiations-demands-compromises",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-coalition-negotiations-demands-compromises.html",
+  "title": "משא ומתן קואליציוני: מה עומד מאחורי הדרישות והוויתורים?",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "יעקב אשר",
+   "נפתלי בנט",
+   "יהדות התורה",
+   "מפלגת ישר!",
+   "הליכוד"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "צוותי המשא ומתן של ישר! ויהדות התורה ממשיכים במגעים להקמת קואליציה, תוך דיונים סביב תפקידי מפתח כמו יו”ר הכנסת והסדרי גיוס. גדי איזנקוט דחה הצעה שהוגשה על ידי הליכוד, בטענה כי היא אינה משקפת אחדות אמיתית.",
+  "frames": {
+   "left": "מקורות שמאל מציינים אופטימיות זהירה בנוגע להתקדמות המשא ומתן בין ישר! לביחד, תוך התמקדות בניסיון לגבש מתווה גיוס מקובל על כל הצדדים.",
+   "right": "מקורות ימין מדגישים את הדרישות של יהדות התורה לתפקידי מפתח ומתארים זאת כנקודת מחלוקת מרכזית, תוך ביקורת על ההצעה שהוגשה על ידי הליכוד."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-11-29/ty-article/000001a2-2700-d4e3-a3a6-f72b3e650000",
+    "published": "2026-11-29T15:36:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963850",
+    "published": "2026-11-30T15:18:07+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143325",
+    "published": "2026-11-30T18:45:37+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017505-יעקב-אשר-בעדכון-על-המגעים-להקמת-ממשלה",
+    "published": "2026-11-30T15:13:03+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21965405",
+    "published": "2026-11-30T13:58:54+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-givat-news-arrests-court-appeal",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-givat-news-arrests-court-appeal.html",
+  "title": "בית משפט שחרר חשודים מ'חדשות הגבעות', המשטרה מתכננת ערעור – מה קרה?",
+  "tag": "משפט · רשתות חברתיות",
+  "entities": [
+   "בית משפט השלום בירושלים",
+   "קבוצת חדשות הגבעות",
+   "המשטרה הישראלית",
+   "חגית פלאוט-באב\"ד"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "בית משפט השלום בירושלים הורה לשחרר בתנאים מגבילים חמישה חשודים בפרסום דברי הסתה בקבוצת 'חדשות הגבעות'. המשטרה מתכוונת לערער על ההחלטה, ושמונה חשודים נעצרו בחשד להסתה לאלימות ופגיעה ברכוש.",
+  "frames": {
+   "left": "הארץ הדגישה את העובדה שהשופטת נימקה את שחרורם בכך שהחשודים עצמם אינם מהווים סכנה, ומתחה ביקורת על נסיבות מעצרם מחשש לפגיעה בחופש הביטוי.",
+   "right": "סרוגים הדגישו את העובדה שבניגוד לעמדת המשטרה, בית המשפט הורה לשחרר את החשודים בתנאים מגבילים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2d60-d4e3-a3a6-ff6b58d70000",
+    "published": "2026-11-30T18:26:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017513-בית-המשפט-הורה-לשחרר-את-עצורי-הגבעות",
+    "published": "2026-11-30T16:06:33+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-11-30-french-mep-terrorism-lod-airport",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-french-mep-terrorism-lod-airport.html",
