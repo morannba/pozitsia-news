@@ -11,7 +11,7 @@
   "image_mode": "source",
   "review_port": 8765,
   "git_push": true,
-  "max_english_items": 160,
+  "max_english_items": 60,
   "auto_publish": true,
   "indexnow_key": "77ebbb2e37d0d02f50471a6bf95f1e63"
 }

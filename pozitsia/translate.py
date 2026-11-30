@@ -29,7 +29,7 @@ def translate_items(items, batch=10):
         chunk = en[start:start + batch]
         lines = "\n".join(f"[{k + 1}] {a['title']} || {a.get('summary', '')[:220]}" for k, a in enumerate(chunk))
         try:
-            res = generate_json(PROMPT.format(lines=lines), temperature=0.1)
+            res = generate_json(PROMPT.format(lines=lines), temperature=0.2, retries=1)
         except Exception as e:  # noqa: BLE001
             log("translate: batch failed:", e)
             continue
