@@ -1,5 +1,283 @@
 [
  {
+  "id": "2026-11-30-gaza-peace-plan-trump",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-gaza-peace-plan-trump.html",
+  "title": "תוכנית טראמפ לעזה: מה עומד מאחורי ההתקדמות הצפויה?",
+  "tag": "ביטחון · ישראל·פלסטינים",
+  "entities": [
+   "בן עזרא",
+   "ניקולאי מלדנוב",
+   "ג'ארד קושנר",
+   "טוני בלייר",
+   "דונלד טראמפ",
+   "חמאס"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "בכירי מועצת השלום צפויים להציג לנשיא טראמפ הערכה על יישום תוכנית השלום לעזה, לאחר דיון בקבינט המדיני-ביטחוני בישראל. הדיון עוסק בקידום התוכנית, כולל הכנסת כוח יצוב בינלאומי לרצועה ויציאת פלסטינים להכשרה במצרים.",
+  "frames": {
+   "left": "הארץ מדגישה הבטחה של ראש המועצה לביטחון לאומי (מל”ל) לנציג מועצת השלום, לפיה תהיה התקדמות בתוכנית טראמפ לאחר ישיבת הקבינט.",
+   "right": "The Jerusalem Post מתמקדת בהתחייבות של הנשיא טראמפ לקידום תוכנית השלום לעזה ובהמשך המאמצים לפירוק חמאס והקמת מנהלת חדשה ברצועה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/.premium/000001a2-2601-d266-a5ee-6671341e0000",
+    "published": "2026-11-29T07:38:53+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963659",
+    "published": "2026-11-29T16:55:28+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-916447",
+    "published": "2026-11-29T11:35:44+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-ben-gvir-police-chief-interpol-conference",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-ben-gvir-police-chief-interpol-conference.html",
+  "title": "בן גביר ומפכ״ל המשטרה בפולמוס סביב השתתפות בכנס האינטרפול",
+  "tag": "משפט וצדק · ביטחון פנים",
+  "entities": [
+   "איתמר בן גביר",
+   "דני לוי",
+   "בנימין נתניהו",
+   "יצחק הרצוג",
+   "גדעון סער",
+   "אינטרפול"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "השר לביטחון לאומי, איתמר בן גביר, מנע מהמפכ״ל דני לוי להשתתף בכנס האינטרפול בהונג קונג. המפכ״ל פנה לראש הממשלה בנימין נתניהו וכן לנשיא יצחק הרצוג ולגורמים נוספים בדרג המדיני, בבקשה שיאשרו את השתתפותו. ישראל היום מדווח כי ראש הממשלה תומך בהחלטתו של השר.",
+  "frames": {
+   "left": "מקורות שמאל מדגישים שהפנייה של המפכ״ל נעשתה 'בלית ברירה' בעקבות ההנחיות של בן גביר, וכי מדובר בפגיעה ביכולת לבלום פשיעה. הכתבות מציינות גם אישור מינויים של קצינים בכירים לאחר תקופה ארוכה בה נמנע הדבר.",
+   "right": "מקורות ימין מתמקדים בתמיכה של ראש הממשלה בבן גביר, וטוענים כי הוא פועל להגנה על לוחמי כוחות הביטחון ולסיכול צווי מעצר בינלאומיים. הכתבות מציינות את החשיבות של נוכחות ישראלית בכנס האינטרפול כדי להתמודד עם איומים ביטחוניים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709856/",
+    "published": "2026-11-29T16:15:48+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-11-29/ty-article/000001a2-278a-dd41-a1fa-77fbe3790000",
+    "published": "2026-11-29T16:07:09+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/21959153",
+    "published": "2026-11-29T16:29:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-spanish-election-right-wing",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-spanish-election-right-wing.html",
+  "title": "בחירות בספרד: האם ימין קיצוני עולה לשלטון?",
+  "tag": "פוליטיקה · ספרד",
+  "entities": [
+   "פדרו סנצ'ס",
+   "אלברטו נונייס פייחו",
+   "ווקס (Vox)",
+   "המפלגה העממית (PP)",
+   "ספרד",
+   "הפרלמנט הספרדי"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "בבחירות שנערכו בספרד, גוש הימין צפוי לזכות ברוב בפרלמנט. מפלגת 'העם' השמרנית (PP) זכתה לכ-132 מושבים ומפלגת 'ווקס' קיבלה כ-52 מושבים, לעומת 116 לסוציאליסטים. תוצאות אלו עשויות להביא לסיום שלטון ראש הממשלה פדרו סנצ'ס.",
+  "frames": {
+   "left": "מקורות השמאל מדגישים את ההתחזקות המשמעותית של מפלגת 'ווקס', הימין הקיצוני, ומציינים כי היא עשויה להשתלב בממשלה לראשונה מאז חזרת ספרד לדמוקרטיה.",
+   "right": "מקורות הימין מתמקדים בניצחון של גוש הימין ובהחלפת ראש הממשלה, תוך הדגשה שהוא 'אנטי ישראלי' וציטוט תמיכה מהימין העולמי (דוגמת טראמפ)."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-11-29/ty-article/.premium/000001a2-288f-d445-a3ab-eebf682d0000",
+    "published": "2026-11-29T19:12:20+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skafl1cyxx",
+    "published": "2026-11-29T20:22:33+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393580",
+    "published": "2026-11-29T19:13:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017428-מהפך-בספרד-ראש-הממשלה-האנטי-ישראלי-בדרך",
+    "published": "2026-11-29T20:20:47+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143144",
+    "published": "2026-11-29T19:18:00+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+    "published": "2026-11-29T11:11:54+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-international-stabilization-force-gaza-pilot",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-international-stabilization-force-gaza-pilot.html",
+  "title": "מהי משימת כוח הייצוב הבינלאומי החדש ברצועת עזה?",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "ג'ארד קושנר",
+   "ניקולאי מלדנוב",
+   "טוני בלייר",
+   "נתניהו",
+   "חמאס",
+   "עזה"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "הקבינט המדיני-ביטחוני אישר פיילוט ראשון של כוח ייצוב בינלאומי (ISF) ברצועת עזה. משימת הכוח היא פירוק חמאס מנשקו, ובהמשך שיקום הרצועה. חלק מהמקורות מציינים כי הכנסת הכוח נעשתה על רקע לחץ אמריקני.",
+  "frames": {
+   "left": "המקורות השמאליים מדגישים את הלחץ האמריקני שהוביל לאישור הפיילוט, ואת העובדה שחמאס עדיין בשלטון. כמו כן, מצוין כי ישראל פועלת למתן מענה לצרכי האוכלוסייה האזרחית.",
+   "right": "המקורות הימניים מתמקדים בדרישת מועצת השלום להכנסת הכוחות הרב-לאומיים והדרישה לפירוק חמאס, ומציינים לחץ אמריקני על נתניהו לאשר את היישום. כמו כן מצוין כי ישראל דחתה רשמית את ההסכם אך מקדמת אותו בפועל."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-29/ty-article/000001a2-2769-dd41-a1fa-777b2d6a0000",
+    "published": "2026-11-29T19:53:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393595",
+    "published": "2026-11-29T20:04:11+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-diplomatic/2026_q4/Article-240d814a2e822a1026.htm",
+    "published": "2026-11-29T20:03:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rys2tffjxx",
+    "published": "2026-11-29T17:26:54+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/21960135",
+    "published": "2026-11-29T19:14:41+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30-death-penalty-palestinian-attacker-legal-proceedings",
+  "date": "2026-11-30",
+  "url": "https://pozitsia.co.il/story/2026-11-30-death-penalty-palestinian-attacker-legal-proceedings.html",
+  "title": "עונש מוות למחבל: מהן ההשלכות וההיערכויות הראשונות?",
+  "tag": "פלילים · ביטחון",
+  "entities": [
+   "קדרי סמארה",
+   "נתנאל שוקרון",
+   "שב\"ס",
+   "הפרקליט הצבאי הראשי",
+   "ישראל כץ",
+   "איתמר בן גביר"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "קדרי סמארה הואשם בגרימת מוות בכוונה לאחר שרצח את נתנאל שוקרון בפיגוע בערב יום כיפור. זוהי הפעם הראשונה מאז תיקון הצו במאי 2026 שהתביעה הצבאית תדרוש עונש מוות, ושירות בתי הסוהר החל בהכנות ליישומו.",
+  "frames": {
+   "left": "מקורות השמאל (דבר) מתמקדים בעובדה שמדובר בפעם הראשונה מאז שינוי החוק שהמחבל יואשם בגרימת מוות בכוונה, תוך הדגשת ההשלכות המשפטיות.",
+   "right": "מקורות הימין (סרוגים, ערוץ 7) מדגישים את מדיניות השר לביטחון לאומי איתמר בן גביר ואת העובדה שהמחבל צפוי לעבור לתא ייעודי ולהלביש במדים אדומים, כהצגה של תגובה נחרצת."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709845/",
+    "published": "2026-11-29T14:52:17+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393573",
+    "published": "2026-11-29T18:51:23+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963638",
+    "published": "2026-11-29T14:45:01+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017421-לראשונה-מחבל-פלסטיני-יועבר-לאגף-הנידונים",
+    "published": "2026-11-29T19:04:54+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143141",
+    "published": "2026-11-29T18:45:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21958321",
+    "published": "2026-11-29T14:39:31+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-11-29-west-bank-clash-palestinian-death",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-west-bank-clash-palestinian-death.html",
