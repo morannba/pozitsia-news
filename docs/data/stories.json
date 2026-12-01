@@ -1,5 +1,265 @@
 [
  {
+  "id": "2026-12-01-un-report-israel-lebanon-war-crimes",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-un-report-israel-lebanon-war-crimes.html",
+  "title": "דו\"ח האו\"ם: ישראל מבצעת פשעי מלחמה ופשעים נגד האנושות בלבנון?",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "ישראל",
+   "לבנון",
+   "חיזבאללה",
+   "האו\"ם",
+   "צה\"ל",
+   "Ayatollah Ali Khamenei"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "האו\"ם טוען שיש 'עילה סבירה' להאמין שצה\"ל ביצע פשעי מלחמה ופשעים נגד האנושות בלבנון מאז מרץ 2026. הלחימה החלה בעקבות תקיפה של חיזבאללה על ישראל, והסתיימה עם כיבוש כ-7% משטח לבנון על ידי צה\"ל.",
+  "frames": {
+   "left": "מקורות שמצביעים שמאלה מדגישים את הטענות לפשעי מלחמה ופשעים נגד האנושות מצד ישראל, ומייחסים לה אחריות לתמותת אזרחים ולכיבוש שטחי לבנון.",
+   "right": "מקורות שמצביעים ימינה טוענים שהפעולות הצבאיות היו מכוונות כלפי מחבלים של חיזבאללה, ושההוראות לפינוי אוכלוסייה נועדו להגן על אזרחים. הם מתייחסים לדו\"ח האו\"ם כ'שיר הלל לחיזבאללה'."
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+    "published": "2026-12-01T11:33:37+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-916710",
+    "published": "2026-12-01T11:31:55+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-church-arson-israel-palestine",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-church-arson-israel-palestine.html",
+  "title": "הצתות וכנסייה: תגובות בינלאומיות וחקירת צה\"ל",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "בנימין נתניהו",
+   "מייק האקבי",
+   "צה\"ל",
+   "רמאללה",
+   "יהודה ושומרון",
+   "טייבה"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "בשורה של אירועים, בוצעו הצתות והשחתות בכנסיות ומנזר סמוך לרמאללה. ראש הממשלה נתניהו גינה את האירועים וציווה על גורמי אכיפת החוק לפעול במהירות. שגריר ארה\"ב בישראל, מייק האקבי, קרא למצות הדין עם האחראים.",
+  "frames": {
+   "left": "מקורות השמאל מדגישים את הקריאה של השגריר האמריקני לפעולה נחרצת ולמאסרים כנגד הפורעים ומציינים תמיכה ממשלתית בשיקום הכנסייה.",
+   "right": "מקורות הימין מתמקדים בתחקיר צה\"ל שחשף כשלים בהעברת מידע במהלך האירועים, ומתארים את הגינוי של נתניהו תוך הדגשת ההבחנה בין הפורעים לציבור המתיישבים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710193/",
+    "published": "2026-12-01T11:37:35+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjc0hln17e",
+    "published": "2026-12-01T08:19:18+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21970333",
+    "published": "2026-12-01T08:13:31+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-coalition-agreement-israel",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-coalition-agreement-israel.html",
+  "title": "איזנקוט ובנט הגיעו להסכם קואליציוני – מה כולל ההסכם?",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "יאיר לפיד",
+   "יש עתיד",
+   "מפלגת ישר",
+   "מפלגת ביחד"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "גדי איזנקוט, נפתלי בנט ויאיר לפיד הגיעו להסכמות על הסכם קואליציוני. ההסכם כולל חלוקת תיקים שונים בין המפלגות השונות וצפוי להיחתם בהקדם.",
+  "frames": {
+   "left": "ההסכם מדגיש את הרחבת הממשלה העתידית, תוך התמקדות בקידום מדיניות שתואמת ערכי גוש השינוי. יש עתיד צפויה לקבל תיקים מרכזיים כמו החוץ והתיירות.",
+   "right": "ההסכם הושג לאחר ימים של מתיחות ועיכובים, כאשר בנט נדרש להתפשר על חלק מהדרישות שלו. ההסכם תלוי באישור חוק הגיוס ומתווהו."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-01/ty-article/000001a2-3102-d445-a3ab-f7bba1fa0000",
+    "published": "2026-12-01T11:37:55+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394218",
+    "published": "2026-12-01T12:12:21+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1gdbmhyme",
+    "published": "2026-12-01T10:47:35+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1819107/",
+    "published": "2026-12-01T12:12:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21972583",
+    "published": "2026-12-01T11:39:28+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017585-בדרך-להשבעת-הממשלה-אלו-התיקים-שצפוי-לקבל",
+    "published": "2026-12-01T11:07:45+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-un-report-lebanon-war-crimes",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-un-report-lebanon-war-crimes.html",
+  "title": "דוח האו״ם: מה קרה בדרום לבנון וכיצד מדווחים על כך כלי התקשורת?",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "ישראל",
+   "חיזבאללה",
+   "דרום לבנון",
+   "האו״ם",
+   "נציב האו״ם לזכויות אדם",
+   "איראן"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "דוח של נציב האו״ם לזכויות אדם טוען כי במהלך הלחימה בין ישראל לארגון חיזבאללה בדרום לבנון, בוצעו מעשים העלולים להיחשב כפשעי מלחמה ופשעים נגד האנושות. הדוח מצביע על עקירה כפויה של אזרחים, תקיפות באמצעות כטב״מים ואובדן חיי אדם.",
+  "frames": {
+   "left": "מקורות השמאל מדגישים את הטענות לפשעי מלחמה ופשעים נגד האנושות שבוצעו על ידי ישראל, ומציינים כי יש לבחון את האחריות של גורמים ברמות הפיקוד השונות.",
+   "right": "מקורות הימין טוענים שהדוח הוא 'שיר הלל' לחיזבאללה ומתעלם מהתנהלות הארגון, ומציינים את ההתבססות של צה״ל מעבר לגבול."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710180/",
+    "published": "2026-12-01T10:05:14+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/.premium/000001a2-30df-d4e3-a3a6-f3ff786f0000",
+    "published": "2026-12-01T09:19:14+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjfk0whyxg",
+    "published": "2026-12-01T09:41:03+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21970667",
+    "published": "2026-12-01T09:09:09+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-iran-attack-israel-trump",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-iran-attack-israel-trump.html",
+  "title": "דיווחים על ניסיון לתקיפה באיראן: מה קרה בין ישראל לארצות הברית?",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "בנימין נתניהו",
+   "דונלד טראמפ",
+   "ישראל",
+   "איראן",
+   "ארצות הברית",
+   "מזרח התיכון"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "לפי מספר דיווחים, ראש הממשלה בנימין נתניהו ביקש השבוע אישור מארצות הברית לתקוף באיראן. ממשל טראמפ הניא את ישראל מלתקוף, בין היתר בשל חששות לגבי יציבות אזורית ועל רקע מצב פוליטי בישראל. גורמים מעריכים כי ישראל הייתה 'מרחק צעד אחד' מתקיפה.",
+  "frames": {
+   "left": "מקורות שמאליים מדגישים את ההכחשה של משרד רה\"מ לפייק ניוז, ומציינים דיפלומטים אירופאים שהתנגדו לתקיפה מחשש לעליית מחירי אנרגיה.",
+   "right": "מקורות ימין מתמקדים ביוזמה הישראלית ובניסיון של נתניהו לקבל אור ירוק, תוך ציטוט אמירתו של טראמפ לגבי הצורך לבדוק את הממשלה בישראל לפני פעולה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710198/",
+    "published": "2026-12-01T12:03:45+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/000001a2-314b-d839-a9bf-376ba7f70000",
+    "published": "2026-12-01T11:11:37+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1rke7hjxx",
+    "published": "2026-12-01T10:52:25+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21971941",
+    "published": "2026-12-01T11:08:41+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143431",
+    "published": "2026-12-01T10:53:56+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-fort-hood-shooting-execution-delayed",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-fort-hood-shooting-execution-delayed.html",
