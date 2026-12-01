@@ -1,5 +1,200 @@
 [
  {
+  "id": "2026-12-01-fort-hood-shooting-execution-delayed",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-fort-hood-shooting-execution-delayed.html",
+  "title": "בית משפט דחה הוצאה להורג של מבצע הטבח בפורט הוד – מה הסיבה?",
+  "tag": "חדשות · ארה\"ב",
+  "entities": [
+   "נידאל חסן",
+   "פורט הוד",
+   "ארה\"ב",
+   "משרד המשפטים האמריקני",
+   "טוד בלאנש",
+   "ACLU (האיגוד האמריקני לחירויות האזרח)"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "בית משפט פדרלי בארה\"ב דחה את הוצאתו להורג של נידאל חסן, שביצע את הטבח בבסיס פורט הוד בשנת 2009. השופט קבע שיש לבחון טענתו של חסן להתערבות ממשלתית בהליכים משפטיים לפני ביצוע גזר הדין. משרד המשפטים האמריקני ערער על ההחלטה.",
+  "frames": {
+   "left": "הכתבה בהארץ מדגישה את הטענה של חסן להתערבות ממשלתית בהליכים, ומציינת כי הוא יוכל להגיש ערעור נוסף. הכתבה מתארת גם את הרקע האידיאולוגי של מעשיו.",
+   "right": "ישראל היום מדגישה את העובדה שההחלטה התקבלה שלושה ימים לפני מועד ההוצאה להורג, ומתייחסת לחסן כ'מחבל אמריקני-פלסטיני'. הכתבה מצטטת את תגובת התובע הכללי שטען כי הדחייה פוגעת בקורבנות ובמשפחותיהם."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/000001a2-2f4f-d763-a5aa-6fffab310000",
+    "published": "2026-12-01T02:12:54+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sk118c00iyxl",
+    "published": "2026-12-01T01:13:38+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21969052",
+    "published": "2026-12-01T01:01:31+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-gaza-barrier-construction",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-gaza-barrier-construction.html",
+  "title": "מהו המכשול החדש שהקים צה\"ל בדרום רצועת עזה?",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "צה\"ל",
+   "רצועת עזה",
+   "קו צהוב",
+   "חמאס",
+   "אוגדת עזה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "צה\"ל השלים את הקמת מכשול הנדסי לאורך הקו הצהוב בדרום רצועת עזה, המורכב מתעלה ומסוללה. יחידת ההנדסה של אוגדת עזה ביצרה את האזור כחלק מפעילות שוטפת.",
+  "frames": {
+   "left": "",
+   "right": "מקורות מימין מציינים כי הקמת המכשול מתלווה לפעילות הנדסית להשמדת תשתיות תת-קרקעיות של חמאס."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710145/",
+    "published": "2026-12-01T07:32:19+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rk7kle3jqe",
+    "published": "2026-12-01T07:46:58+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394076",
+    "published": "2026-12-01T07:09:58+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143383",
+    "published": "2026-12-01T06:58:34+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-eisenkot-trump-call-iran-gaza",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-eisenkot-trump-call-iran-gaza.html",
+  "title": "שיחה בין איזנקוט לטראמפ: מה נושא השיחות ומה המשמעויות?",
+  "tag": "ביטחון · ארה\"ב",
+  "entities": [
+   "גדי איזנקוט",
+   "דונלד טראמפ",
+   "ישראל",
+   "ארצות הברית",
+   "חמאס",
+   "רצועת עזה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "יו״ר מפלגת ישר גדי איזנקוט שוחח עם נשיא ארצות הברית דונלד טראמפ ביוזמת האמריקאים. השיחה עסקה בהתמודדות עם האיום האיראני, פירוק חמאס מנשקו ופירוז רצועת עזה, הרחבת הסכמי אברהם ונושאים אסטרטגיים נוספים.",
+  "frames": {
+   "left": "הארץ הדגישה את תמיכת טראמפ בישראל ואת שיתוף הפעולה הצפוי בין המדינות, תוך ציטוט ישיר של איזנקוט לגבי הנושאים שעלו בשיחה.",
+   "right": "סרוגים ו ישראל היום הדגישו את השיחה על רקע המגעים להקמת ממשלה חדשה בישראל ואת התייחסות טראמפ לראש הממשלה בנימין נתניהו, תוך ציון שהשיחה לא עסקה בנושא ממשלת האחדות."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/.premium/000001a2-3030-d445-a3ab-f6bb74760000",
+    "published": "2026-12-01T06:02:32+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963919",
+    "published": "2026-12-01T06:07:08+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjw11fyh1ml",
+    "published": "2026-12-01T06:01:11+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017542-לראשונה-איזנקוט-שוחח-עם-דונלד-טראמפ",
+    "published": "2026-12-01T06:05:34+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/21969472",
+    "published": "2026-12-01T06:04:40+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-hamas-operative-killed-rafah-october-7",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-hamas-operative-killed-rafah-october-7.html",
+  "title": "חיסול פעילי חמאס ברפיח: מה ידוע על מעורבותו באירועי ה-7 באוקטובר?",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "נאפד נאגי גאזי מצראן",
+   "חמאס",
+   "צה\"ל",
+   "שב\"כ",
+   "רפיח",
+   "ניר יצחק"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "צה\"ל ושב\"כ חיסלו במרחב רפיח את נאפד נאגי גאזי מצראן, ראש חולייה מהמערך הימי של חמאס. הוא כונה 'מחבל' ונטען כי היה מעורב בפשיטה לניר יצחק ובאירועי ה-7 באוקטובר.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710161/",
+    "published": "2026-12-01T08:16:06+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394107",
+    "published": "2026-12-01T08:10:31+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-11-30-syrian-general-arrested-lebanon",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-syrian-general-arrested-lebanon.html",
