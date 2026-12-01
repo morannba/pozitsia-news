@@ -1,5 +1,259 @@
 [
  {
+  "id": "2026-12-01-church-arson-vandalism-west-bank",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-church-arson-vandalism-west-bank.html",
+  "title": "הצתות וכנסיית נזקים: מה קרה בכנסיות ובמנזרים ביהודה ושומרון?",
+  "tag": "פשיעה · יהודה ושומרון",
+  "entities": [
+   "יצחק יוסף",
+   "ש\"ס",
+   "צה\"ל",
+   "המנהל האזרחי",
+   "רמאללה",
+   "עין פרת"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "פורעים השחיתו והציתו כנסיות ומנזרים ביהודה ושומרון, בין היתר בעין פרת, טייבה ועאבוד. צה\"ל והמנהל האזרחי החלו בתיקון הנזקים, ונפתחה חקירה משטרתית.",
+  "frames": {
+   "left": "מקורות השמאל מדגישים את הפעולה של פורעים יהודים כמעשה של השחתת מוסדות דתיים ופשיעה לאומנית.",
+   "right": "מקורות הימין מתמקדים בתגובות רשויות הדת, כמו הרב יצחק יוסף, המגנים את הפעולה ומזהירים מפני השלכות משפטיות ('דין רודף')."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710143/",
+    "published": "2026-12-01T16:00:54+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-b2e2ed86d4232a1032.htm",
+    "published": "2026-12-01T15:59:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964030",
+    "published": "2026-12-01T15:43:27+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143476",
+    "published": "2026-12-01T15:21:16+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017609-מנהיג-שס-בהחלטה-דרמטית-נגד-מציתי-הכנסיות",
+    "published": "2026-12-01T15:33:18+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-schumer-retains-senate-leadership",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-schumer-retains-senate-leadership.html",
+  "title": "צ'אק שומר נבחר מחדש למנהיג הדמוקרטים בסנאט: מה המשמעות?",
+  "tag": "פוליטיקה · ארה\"ב",
+  "entities": [
+   "צ'אק שומר",
+   "כריס ואן הולן",
+   "ברני סנדרס",
+   "עבדול אל-סייד",
+   "הסנאט האמריקני",
+   "ארצות הברית"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "הסנאטור צ'אק שומר נבחר מחדש למנהיג הדמוקרטים בסנאט האמריקני, לאחר הצבעה חשאית בה גבר על הסנאטור כריס ואן הולן. הבחירה התרחשה לאחר ניסיון של פלג פרוגרסיבי להדיחו.",
+  "frames": {
+   "left": "הכתבות מציינות כי שומר ימשיך להוביל את סיעת הדמוקרטים, שתהיה הגדולה ביותר מאז 2011. הניצחון שלו מראה על המשכיות ויציבות בהנהגת המפלגה.",
+   "right": "הכתבה ב'סרוגים' מתארת את האירוע כ\"מכה לשמאל הקיצוני\", ומדגישה כי שומר בלם ניסיון הדחה מצד גורמים הזועמים על תמיכתו בישראל."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/.premium/000001a2-3208-d82c-a7ab-feec67240000",
+    "published": "2026-12-01T16:10:27+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkz1luhj7x",
+    "published": "2026-12-01T16:16:13+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394315",
+    "published": "2026-12-01T16:02:04+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017613-רשמית-הסנאטור-היהודי-נבחר-כמנהיג",
+    "published": "2026-12-01T16:15:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-coalition-agreement-israel-2051",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-coalition-agreement-israel-2051.html",
+  "title": "בנט ואיזנקוט הגיעו להסכם קואליציוני – מה כולל ההסכם?",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "יאיר לפיד",
+   "מפלגת ישר",
+   "מפלגת ביחד",
+   "בנימין נתניהו"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "גדי איזנקוט ונפתלי בנט, יו״ר מפלגות ישר וביחד בהתאמה, הודיעו על הסכם קואליציוני. לפי ההסכם, יאיר לפיד יקבל את תיק החוץ ואת המשרד לשיתוף פעולה אזורי, ובנט צפוי לקבל את תיק האוצר.",
+  "frames": {
+   "left": "הארץ מדגישה כי ראשי הגוש נפגשים הערב כדי לדון בהרחבת הממשלה, וכי יש פערים מהותיים בין ישר לויהדות התורה בסוגיית חוק הגיוס.",
+   "right": "הסרוגים מציינים שההסכם הושג שישה ימים לפני תום המנדט ומדגישים את החלוקה של תיקי האוצר והחוץ בין בנט ולפיד, תוך ציון שמירת ועדת הכספים לחרדים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-01/ty-article/000001a2-3102-d445-a3ab-f7bba1fa0000",
+    "published": "2026-12-01T11:37:55+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017589-בנט-ואיזנקוט-הגיעו-להסכמות",
+    "published": "2026-12-01T12:10:51+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-terrorist-murder-death-penalty-preliminary",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-terrorist-murder-death-penalty-preliminary.html",
+  "title": "מחבל הורשע ברצח נתנאל שקרון: הועבר לאגף טרום נידונים למוות",
+  "tag": "ביטחון · פלילים",
+  "entities": [
+   "קדרי סמארה",
+   "נתנאל שקרון",
+   "חמאס",
+   "בית המשפט הצבאי יהודה",
+   "שירות בתי הסוהר",
+   "איתמר בן גביר"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "קדרי סמארה, נאשם ברצח נתנאל שקרון בפיגוע בערב יום הכיפורים, הועבר לאגף כליאה ייעודי המיועד לנאשמים שעונש המוות עומד לבחינת בית המשפט. הוא לבוש במדי כליאה אדומים כחלק מההכנות ליישום חוק עונש מוות למחבלים, והוגש נגדו כתב אישום המייחס לו גרימת מוות בכוונה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים את ההיסטוריות של העברה זו ואת יישום מדיניות השר לביטחון לאומי, תוך ציטוט הצהרות תמיכה בהקמת אגף טרום נידונים למוות."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964005",
+    "published": "2026-12-01T13:03:27+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjrt64hyql",
+    "published": "2026-12-01T12:48:44+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21973858",
+    "published": "2026-12-01T13:56:55+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017592-השבס-חושף-תא-הנידונים-למוות-של-המחבלים",
+    "published": "2026-12-01T12:52:17+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-gush-hashinui-coalition-negotiations",
+  "date": "2026-12-01",
+  "url": "https://pozitsia.co.il/story/2026-12-01-gush-hashinui-coalition-negotiations.html",
+  "title": "ראשי גוש השינוי נפגשים: מה עומד על הפרק לקראת הכרזה?",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "יאיר לפיד",
+   "אביגדור ליברמן",
+   "צלאח טארמי",
+   "בנימין בנט",
+   "יהדות התורה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "לאחר חתימת הסכמים קואליציוניים, ראשי גוש השינוי צפויים להיפגש הערב בשעה 21:00 לדיון ותיאום המהלכים לקראת השבעת הממשלה. פער מרכזי נותר בין הגוש לירושלים בהקשר לפיקוח על תלמידי ישיבות.",
+  "frames": {
+   "left": "",
+   "right": "ישראל היום מציינת כי גורמים בגוש השינוי מעריכים שההכרזה קרובה, ומתמקדת בסוגיית הפיקוח על תלמידי הישיבות. הסרוגים מדווחים על דרישות של רבנים להסכמות ספציפיות בנושא פטור מגיוס."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394301",
+    "published": "2026-12-01T15:22:39+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bybczwh1xx",
+    "published": "2026-12-01T15:14:44+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017607-אחרי-ההסכמים-ראשי-גוש-השינוי-ייפגשו-פעם",
+    "published": "2026-12-01T15:15:26+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21973808",
+    "published": "2026-12-01T13:37:41+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-un-report-israel-lebanon-war-crimes",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-un-report-israel-lebanon-war-crimes.html",
