@@ -70,6 +70,38 @@ def bias_bar(b, labels=True, big=False):
     return bar + f'<div class="bias-labels">{lab}</div>'
 
 
+def coverage(s, srcs, big=False):
+    """The heart of Pozitsia: who covered the story, split left / center / right."""
+    b = s["bias"]
+    groups = {"left": [], "center": [], "right": []}
+    for x in s.get("sources", []):
+        src = srcs.get(x["source"])
+        if src:
+            groups.setdefault(src["lean"], []).append(src["name"])
+    cols = []
+    for key, label in (("left", "שמאל"), ("center", "מרכז"), ("right", "ימין")):
+        names = list(dict.fromkeys(groups.get(key, [])))
+        body = "".join(f'<span class="cv-src">{esc(n)}</span>' for n in names) or '<span class="cv-none">לא סיקרו</span>'
+        cols.append(f'<div class="cv-col cv-{key}"><div class="cv-head">{label} <b>{len(names)}</b></div>{body}</div>')
+    n = len(s.get("sources", []))
+    bar = (f'<div class="cv-bar"><div class="bar-l" style="width:{b["l"]}%"></div>'
+           f'<div class="bar-c" style="width:{b["c"]}%"></div><div class="bar-r" style="width:{b["r"]}%"></div></div>')
+    return (f'<div class="coverage{" big" if big else ""}"><div class="cv-title">מי סיקר את הסיפור · {n} כלי תקשורת</div>'
+            f'{bar}<div class="cv-cols">{"".join(cols)}</div></div>')
+
+
+def framing(s, big=False):
+    """How each side frames it: the analysis, side by side."""
+    def side(key, label, txt):
+        body = esc(txt) if txt else '<span class="cv-none">הצד הזה לא סיקר את הסיפור</span>'
+        return f'<div class="fr-side fr-{key}"><div class="fr-head">{label}</div><div class="fr-text">{body}</div></div>'
+    if not s.get("summary_left") and not s.get("summary_right"):
+        return (f'<div class="framing one"><div class="fr-side fr-dis"><div class="fr-head">נקודת המחלוקת</div>'
+                f'<div class="fr-text">{esc(s.get("dispute", ""))}</div></div></div>')
+    return (f'<div class="framing{" big" if big else ""}">{side("left", "איך השמאל מציג", s.get("summary_left"))}'
+            f'{side("right", "איך הימין מציג", s.get("summary_right"))}</div>')
+
+
 def blindspot(b):
     c = b["count"]
     if c["left"] and not c["right"]:
@@ -258,9 +290,9 @@ def story_card(s, srcs, lead=False):
     return f"""<a class="story-card{' lead' if lead else ''}" href="{url_story(s)}">{pic}
 <div class="card-body">
  <div class="card-meta"><span class="card-tag">{esc(s['tag'])}</span><span class="card-dot"></span><span class="card-time">{time_label(s)}</span>{blindspot(s['bias'])}</div>
+ {coverage(s, srcs)}
  <h2 class="card-title">{esc(s['title'])}</h2>
- <div class="card-summary">{esc(s['summary_center'])}</div>
- <div class="card-footer"><div class="bias-wrap">{bias_bar(s['bias'])}</div><div class="source-pills">{pills(s['sources'], srcs)}</div></div>
+ {framing(s)}
 </div></a>"""
 
 
@@ -303,11 +335,12 @@ def render_story(s, srcs):
 <div class="hero">{f'<img src="{esc(img)}" alt="">' if img else ''}{credit}
 <div class="hero-overlay"><div class="hero-inner"><div class="hero-date">{heb_date(s['date'])} · {esc(s['tag'])}</div><h1 class="hero-title">{esc(s['title'])}</h1></div></div></div>
 <main id="main"><div class="page"><article>
-<div class="card first"><div class="summary-top"><span class="label">סיכום</span><div class="tabs" role="tablist">{tab_btns}</div></div>{tab_body}</div>
-<div class="card bias-row"><span class="bias-stat">{len(s['sources'])} מקורות</span><div class="bias-wrap">{bias_bar(b, big=True)}</div></div>
+<div class="card first">{coverage(s, srcs, big=True)}</div>
 {f'<div class="card" style="padding:10px 16px">{blindspot(b)}</div>' if blindspot(b) else ''}
+{f'<div class="card">{framing(s, big=True)}</div>' if (s.get("summary_left") or s.get("summary_right")) else ''}
 <div class="card consensus"><div><div class="c-ok">✓ משותף לכל המקורות</div><div class="c-text">{esc(s['common'])}</div></div>
 <div><div class="c-no">✕ נקודת המחלוקת</div><div class="c-text">{esc(s['dispute'])}</div></div></div>
+<div class="card"><div class="summary-top"><span class="label">העובדות בקצרה</span></div><div class="tab-content active">{esc(s['summary_center'])}</div></div>
 <h2 class="sources-label">כיסוי לפי מקור</h2>
 {''.join(cards)}
 <p class="note" style="margin-top:14px">הסיכום נכתב בעזרת בינה מלאכותית על סמך הכתבות המקושרות. כדאי לקרוא גם את הכתבות עצמן. הנטייה של כל מקור היא הערכה כללית של הקו המערכתי שלו, <a href="/about.html#sources">כאן מפורט איך היא נקבעה</a>.</p>

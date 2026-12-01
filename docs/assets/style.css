@@ -212,3 +212,29 @@ footer.site a { color: #777; margin: 0 6px; }
 .doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .data-page table.src td { vertical-align: middle; }
 @media (max-width: 720px) { .stats { grid-template-columns: repeat(2, 1fr); } .doors { grid-template-columns: 1fr; } }
+
+/* coverage block: who covered it, by side (the core of Pozitsia) */
+.coverage { margin: 4px 0 14px; }
+.cv-title { font-size: 12.5px; font-weight: 700; color: var(--ink2, #444); margin-bottom: 7px; }
+.cv-bar { direction: ltr; display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--soft, #eee); }
+.cv-cols { direction: ltr; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 8px; }
+.cv-col { direction: rtl; text-align: right; border-radius: 8px; padding: 8px 10px; min-width: 0; }
+.cv-left { background: #FBEAF1; } .cv-center { background: #F1F1EF; } .cv-right { background: #EAF2FB; }
+.cv-head { font-size: 12px; font-weight: 700; margin-bottom: 5px; }
+.cv-left .cv-head { color: var(--left); } .cv-center .cv-head { color: #777; } .cv-right .cv-head { color: var(--right); }
+.cv-head b { font-size: 15px; margin-right: 3px; }
+.cv-src { display: block; font-size: 13px; font-weight: 600; color: #222; line-height: 1.5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cv-none { font-size: 12px; color: #999; font-style: italic; }
+.coverage.big .cv-title { font-size: 14px; } .coverage.big .cv-bar { height: 18px; border-radius: 9px; }
+.coverage.big .cv-src { font-size: 14.5px; } .coverage.big .cv-col { padding: 10px 12px; }
+
+/* framing: how each side presents it */
+.framing { direction: ltr; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+.framing.one { grid-template-columns: 1fr; }
+.fr-side { direction: rtl; text-align: right; padding: 9px 12px; border-radius: 8px; background: #fafaf8; border-right: 3px solid #ccc; }
+.fr-left { border-right-color: var(--left); } .fr-right { border-right-color: var(--right); } .fr-dis { border-right-color: var(--left); }
+.fr-head { font-size: 11.5px; font-weight: 700; margin-bottom: 3px; }
+.fr-left .fr-head, .fr-dis .fr-head { color: var(--left); } .fr-right .fr-head { color: var(--right); }
+.fr-text { font-size: 13.5px; line-height: 1.6; color: #333; }
+.framing.big .fr-text { font-size: 15px; } .framing.big .fr-head { font-size: 13px; }
+@media (max-width: 640px) { .framing { grid-template-columns: 1fr; } .cv-src { font-size: 12px; } }
