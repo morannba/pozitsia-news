@@ -238,3 +238,41 @@ footer.site a { color: #777; margin: 0 6px; }
 .fr-text { font-size: 13.5px; line-height: 1.6; color: #333; }
 .framing.big .fr-text { font-size: 15px; } .framing.big .fr-head { font-size: 13px; }
 @media (max-width: 640px) { .framing { grid-template-columns: 1fr; } .cv-src { font-size: 12px; } }
+
+/* ---------- חדר המצב: intelligence-briefing look ---------- */
+.intel-room { background: #0B1622; color: #E6EDF3; border-radius: 14px; padding: 16px 16px 12px; border: 1px solid #1E2E40;
+  background-image: linear-gradient(rgba(80,140,200,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(80,140,200,.06) 1px, transparent 1px);
+  background-size: 22px 22px; }
+.intel-room.flat { background-image: none; padding: 6px 0 0; border: 0; background: transparent; }
+.ir-top { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 15px; letter-spacing: .3px; }
+.ir-tag { margin-right: auto; font: 600 10px/1 ui-monospace, Menlo, monospace; color: #7FB3E6; border: 1px solid #2B4A6B; padding: 4px 6px; border-radius: 4px; letter-spacing: .5px; }
+.ir-dot { width: 8px; height: 8px; border-radius: 50%; background: #E5484D; box-shadow: 0 0 0 0 rgba(229,72,77,.6); animation: irpulse 2s infinite; display: inline-block; }
+@keyframes irpulse { 0% { box-shadow: 0 0 0 0 rgba(229,72,77,.55); } 70% { box-shadow: 0 0 0 8px rgba(229,72,77,0); } 100% { box-shadow: 0 0 0 0 rgba(229,72,77,0); } }
+.ir-sub { font-size: 11.5px; color: #8CA3BA; margin: 6px 0 10px; line-height: 1.5; }
+.ir-item { display: flex; gap: 10px; padding: 10px 0; border-top: 1px solid #1E2E40; text-decoration: none; color: inherit; }
+.ir-item img { width: 72px; height: 54px; object-fit: cover; border-radius: 6px; flex-shrink: 0; filter: saturate(.85) contrast(1.05); border: 1px solid #23364A; }
+.ir-item.big img { width: 160px; height: 104px; }
+.ir-txt { min-width: 0; }
+.ir-region { font: 700 10px/1 ui-monospace, Menlo, monospace; color: #F0B429; letter-spacing: 0; }
+.ir-head { font-size: 14px; font-weight: 700; line-height: 1.4; margin: 4px 0 3px; color: #F2F6FA; }
+.ir-item.big .ir-head { font-size: 18px; }
+.ir-bluf { font-size: 13.5px; color: #B8C7D6; line-height: 1.55; margin-bottom: 4px; }
+.ir-src { font-size: 11px; color: #7E93A8; }
+.ir-item:hover .ir-head { color: #9CCBFF; }
+.ir-all { display: block; text-align: center; font-size: 12.5px; font-weight: 600; color: #7FB3E6; padding-top: 10px; border-top: 1px solid #1E2E40; text-decoration: none; }
+.intel-page { background: #0B1622; color: #E6EDF3; padding: 28px 16px 40px; min-height: 70vh; }
+.ib { max-width: 760px; margin: 0 auto; }
+.ib-meta { display: flex; align-items: center; gap: 8px; font: 600 12px/1 ui-monospace, Menlo, monospace; color: #F0B429; letter-spacing: 0; }
+.ib-title { font-family: 'Frank Ruhl Libre', Georgia, serif; font-size: 32px; line-height: 1.3; margin: 12px 0 16px; color: #fff; }
+.ib-lead { color: #B8C7D6; font-size: 16px; line-height: 1.7; }
+.ib-bluf { background: #12263A; border: 1px solid #2B4A6B; border-right: 4px solid #F0B429; border-radius: 8px; padding: 14px 16px; font-size: 17px; line-height: 1.7; }
+.ib-bluf span { display: block; font: 700 11px/1 ui-monospace, Menlo, monospace; color: #F0B429; margin-bottom: 8px; letter-spacing: 0; }
+.ib-fig { margin: 18px 0; } .ib-fig img { width: 100%; border-radius: 8px; border: 1px solid #23364A; }
+.ib-fig figcaption { font-size: 11.5px; color: #7E93A8; margin-top: 6px; } .ib-fig a { color: #9CCBFF; }
+.ib-h { font-size: 14px; color: #7FB3E6; margin: 22px 0 8px; letter-spacing: .3px; }
+.ib-points { padding-right: 20px; line-height: 1.8; font-size: 15.5px; } .ib-points li { margin-bottom: 6px; }
+.ib-watch { margin-top: 14px; font-size: 14.5px; color: #B8C7D6; } .ib-watch b { color: #F0B429; }
+.ib-source { margin-top: 22px; padding-top: 14px; border-top: 1px solid #1E2E40; font-size: 14px; line-height: 1.8; }
+.ib-source a { color: #9CCBFF; }
+.intel-page .note { color: #7E93A8; margin-top: 16px; font-size: 12.5px; }
+@media (max-width: 640px) { .ir-item.big img { width: 96px; height: 72px; } .ib-title { font-size: 25px; } }

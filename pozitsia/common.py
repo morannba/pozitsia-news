@@ -19,6 +19,7 @@ RAW = DATA / "raw"
 DRAFTS = DATA / "drafts"
 STORIES = DATA / "stories"
 ANALYSES = DATA / "analyses"
+INTEL = DATA / "intel"        # short intelligence-style briefs from research institutes
 REJECTED = DATA / "rejected"
 SITE = ROOT / "docs"          # GitHub Pages serves this folder
 TEMPLATES = ROOT / "templates"

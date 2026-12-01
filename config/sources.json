@@ -248,6 +248,56 @@
       "feeds": [
         "https://jiss.org.il/feed/"
       ]
+    },
+    {
+      "id": "isw",
+      "name": "ISW",
+      "full": "Institute for the Study of War",
+      "feeds": [
+        "https://www.understandingwar.org/rss.xml",
+        "https://understandingwar.org/feed"
+      ]
+    },
+    {
+      "id": "ctp",
+      "name": "Critical Threats",
+      "full": "Critical Threats Project (AEI)",
+      "feeds": [
+        "https://www.criticalthreats.org/rss",
+        "https://www.criticalthreats.org/feed"
+      ]
+    },
+    {
+      "id": "alma",
+      "name": "Alma",
+      "full": "מרכז אלמא לחקר אתגרי הביטחון בצפון",
+      "feeds": [
+        "https://israel-alma.org/feed/"
+      ]
+    },
+    {
+      "id": "lwj",
+      "name": "Long War Journal",
+      "full": "FDD's Long War Journal",
+      "feeds": [
+        "https://www.longwarjournal.org/feed"
+      ]
+    },
+    {
+      "id": "atlantic",
+      "name": "Atlantic Council",
+      "full": "Atlantic Council",
+      "feeds": [
+        "https://www.atlanticcouncil.org/feed/"
+      ]
+    },
+    {
+      "id": "crisisgroup",
+      "name": "Crisis Group",
+      "full": "International Crisis Group",
+      "feeds": [
+        "https://www.crisisgroup.org/rss.xml"
+      ]
     }
   ]
 }

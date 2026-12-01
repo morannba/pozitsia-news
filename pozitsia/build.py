@@ -8,7 +8,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from .common import (ANALYSES, ROOT, SITE, STORIES, TEMPLATES, esc, heb_date, http_get_bytes, load_json, log,
+from .common import (ANALYSES, INTEL, ROOT, SITE, STORIES, TEMPLATES, esc, heb_date, http_get_bytes, load_json, log,
                      settings, sources_by_id, sources_config)
 
 LEAN_HE = {"left": "נוטה שמאל", "center": "מרכז", "right": "נוטה ימין"}
@@ -159,7 +159,7 @@ def nav(active=""):
         return f'<a class="nav-link{" on" if active == key else ""}" href="{href}">{text}</a>'
     return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span></a>'
             f'<div class="nav-links">{link("/machloket.html", "מחלוקות השבוע", "dis")}'
-            f'{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
+            f'{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
             f'{link("/data/", "דאטה", "data")}{link("/about.html", "איך זה עובד", "about")}</div></nav>')
 
 
@@ -387,6 +387,9 @@ def sidebar(stories, analyses):
                         for s in dis[:4])
         out.append(f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">⚡ מחלוקות השבוע</span><div class="col-label-line"></div></div>
 <div class="side-list">{items}<a href="/machloket.html" style="color:var(--left)">לכל המחלוקות ←</a></div></div>""")
+    room = intel_sidebar()
+    if room:
+        out.append(room)
     out.append(f'<div class="sidebar-block">{door_card("briefing")}</div><div class="sidebar-block">{door_card("bubble")}</div>')
     out.append("""<div class="sidebar-block"><a class="side-card" href="/about.html"><div class="side-inner"><span class="side-type">איך זה עובד</span>
 <div class="side-summary">כל סיפור נאסף מכמה כלי תקשורת, ימין, מרכז ושמאל. אנחנו מראים מה מוסכם, איפה המחלוקת, ומקשרים לכל כתבה.</div>
@@ -625,6 +628,69 @@ def render_data(stories, srcs):
 </main>""" + footer()
 
 
+
+# ---------- חדר המצב (intel briefs) ----------
+
+def url_intel(b):
+    return f"/intel/{b['id']}.html"
+
+
+def intel_time(b):
+    try:
+        d = dt.date.fromisoformat(b["date"])
+    except ValueError:
+        return ""
+    diff = (dt.date.today() - d).days
+    return "היום" if diff == 0 else "אתמול" if diff == 1 else heb_date(b["date"])
+
+
+def intel_sidebar(limit=4):
+    briefs = load_all(INTEL)[:limit]
+    if not briefs:
+        return ""
+    rows = []
+    for b in briefs:
+        img = ensure_image(b)
+        thumb = f'<img src="{esc(img)}" alt="" loading="lazy">' if img else ""
+        rows.append(f"""<a class="ir-item" href="{url_intel(b)}">{thumb}<div class="ir-txt"><span class="ir-region">{esc(b.get('region', ''))}</span>
+<div class="ir-head">{esc(b['headline'])}</div><div class="ir-src">{esc(b['institute_name'])} · {intel_time(b)}</div></div></a>""")
+    return f"""<div class="sidebar-block"><div class="intel-room"><div class="ir-top"><span class="ir-dot"></span>חדר המצב<span class="ir-tag">OSINT · מכוני מחקר</span></div>
+<div class="ir-sub">תדריכים קצרים מתוך פרסומים של מכוני מחקר לביטחון ומדיניות. כל תדריך מקושר למקור.</div>
+{''.join(rows)}<a class="ir-all" href="/intel/">לכל התדריכים ←</a></div></div>"""
+
+
+def render_intel(b):
+    img = b.get("_img", "")
+    pts = "".join(f"<li>{esc(p)}</li>" for p in b.get("points", []))
+    watch = f'<div class="ib-watch"><b>מה לעקוב:</b> {esc(b["watch"])}</div>' if b.get("watch") else ""
+    pic = (f'<figure class="ib-fig"><img src="{esc(img)}" alt=""><figcaption>תמונה/מפה: <a href="{esc(b["link"])}" target="_blank" '
+           f'rel="noopener nofollow">{esc(b["institute_name"])}</a></figcaption></figure>') if img else ""
+    return head(f"{b['headline']} | חדר המצב — פוזיציה", b["bluf"][:155], url_intel(b), img, "article") + nav("intel") + f"""
+<main id="main" class="intel-page"><div class="ib">
+<div class="ib-meta"><span class="ir-dot"></span>חדר המצב · {esc(b.get('region', ''))} · {heb_date(b['date'])}</div>
+<h1 class="ib-title">{esc(b['headline'])}</h1>
+<div class="ib-bluf"><span>שורה תחתונה</span>{esc(b['bluf'])}</div>
+{pic}
+<h2 class="ib-h">ממצאים עיקריים</h2><ul class="ib-points">{pts}</ul>{watch}
+<div class="ib-source">מקור: <b>{esc(b['institute_full'])}</b> ({esc(b['institute_name'])})<br>
+<a href="{esc(b['link'])}" target="_blank" rel="noopener nofollow">{esc(b['title_orig'])} ←</a></div>
+<p class="note">התדריך הוא סיכום של פרסום המכון, שנכתב בעזרת בינה מלאכותית. הטענות והממצאים הם של המכון, לא של פוזיציה. לפרטים המלאים קראו את הפרסום המקורי.</p>
+</div></main>""" + footer()
+
+
+def render_intel_index(briefs):
+    items = "".join(f"""<a class="ir-item big" href="{url_intel(b)}">{f'<img src="{esc(b.get("_img"))}" alt="" loading="lazy">' if b.get("_img") else ""}
+<div class="ir-txt"><span class="ir-region">{esc(b.get('region', ''))}</span><div class="ir-head">{esc(b['headline'])}</div>
+<div class="ir-bluf">{esc(b['bluf'])}</div><div class="ir-src">{esc(b['institute_name'])} · {heb_date(b['date'])}</div></div></a>"""
+                    for b in briefs) or '<p class="note" style="color:#9fb3c8">התדריכים הראשונים יעלו בקרוב.</p>'
+    return head("חדר המצב | תדריכי מודיעין גלוי — פוזיציה",
+                "תדריכים קצרים מתוך פרסומים של מכוני מחקר לביטחון ומדיניות: INSS, ISW, אלמא, RUSI ועוד.", "/intel/") + nav("intel") + f"""
+<main id="main" class="intel-page"><div class="ib"><div class="ib-meta"><span class="ir-dot"></span>חדר המצב</div>
+<h1 class="ib-title">תדריכי מודיעין גלוי</h1>
+<p class="ib-lead">מה אומרים מכוני המחקר לביטחון ומדיניות, בתמצית ובעברית. כל תדריך מסכם פרסום אחד ומקשר אליו.</p>
+<div class="intel-room flat">{items}</div></div></main>""" + footer()
+
+
 # ---------- main ----------
 
 def main():
@@ -645,6 +711,11 @@ def main():
     for s in stories:
         s["_img"] = ensure_image(s)
         write(url_story(s), render_story(s, srcs))
+    briefs = load_all(INTEL)
+    for b in briefs:
+        b["_img"] = ensure_image(b)
+        write(url_intel(b), render_intel(b))
+    write("/intel/index.html", render_intel_index(briefs))
     for a in analyses:
         write(url_analysis(a), render_analysis(a))
 
@@ -663,6 +734,7 @@ def main():
           '<main id="main" class="text-page"><h1>הדף לא נמצא</h1><p><a href="/">לעמוד הבית ←</a></p></main>' + footer())
     paths = [("/", today), ("/machloket.html", today), ("/analysis/", today), ("/archive.html", today), ("/about.html", today), ("/data/", today)]
     paths += [(url_story(s), s["date"]) for s in stories] + [(url_analysis(a), a["date"]) for a in analyses]
+    paths += [("/intel/", today)] + [(url_intel(b), b["date"]) for b in briefs]
     if legacy.exists():
         paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]
     write("/sitemap.xml", render_sitemap(paths))

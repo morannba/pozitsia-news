@@ -65,6 +65,18 @@ def main():
         save_json(DRAFTS / f"{story['id']}.json", story)
         made += 1
         log("daily: draft ->", story["id"])
+    intel_new = []
+    try:
+        from .intel import run as intel_run
+        intel_new = intel_run(cfg.get("intel_per_run", 2))
+    except Exception as e:  # noqa: BLE001
+        log("daily: intel failed:", e)
+    if intel_new and not made:
+        # no new stories, but new briefs: rebuild and push the site anyway
+        from . import build
+        from .review import git_publish
+        build.main()
+        log("daily:", git_publish(len(intel_new)))
     if cfg.get("auto_publish", True) and made:
         from .autopublish import main as autopublish
         try:
