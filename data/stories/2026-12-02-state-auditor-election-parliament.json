@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 13,
-    "r": 62,
+    "l": 22,
+    "c": 11,
+    "r": 67,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -116,9 +116,19 @@
       "author": "",
       "published": "2026-12-02T10:53:00+00:00",
       "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי המכה לנתניהו: נבחר מבקר מדינה חדש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017674-אחרי-המכה-לנתניהו-נבחר-מבקר-מדינה-חדש",
+      "author": "",
+      "published": "2026-12-02T10:52:51+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T12:03",
   "auto": true,
-  "updated_at": "2026-12-02T15:43"
+  "updated_at": "2026-12-02T18:45"
 }

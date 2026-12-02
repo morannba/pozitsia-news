@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-02-samaria-outpost-raid-arrests",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-02",
+  "created": "2026-12-02T19:33",
+  "title": "מבצע אכיפה ביהודה ושומרון: שמונה נעצרו ושישה רכבים הוחרמו",
+  "tag": "ביטחון · יהודה ושומרון",
+  "summary_center": "מבצע אכיפה משולב של כוחות מג\"ב, צה\"ל, משטרת מחוז ש\"י ושב\"כ התקיים ביהודה ושומרון. במסגרתו נעצרו שמונה חשודים והוחרמו שישה רכבים.",
+  "summary_left": "",
+  "summary_right": "המבצע כווון נגד מאחזים בלתי חוקיים בשטחי B. כלל החרמת רכבים.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות",
+  "common": "שמונה חשודים נעצרו וששה כלי רכב הוחרמו במהלך פעילות אכיפה ביהודה ושומרון.",
+  "dispute": "הכתבות מימין מציינות כי הפעולה התמקדה במאחזים בלתי חוקיים בשטחי B בעמק שילה, וכללה החרמת מבנים, ציוד בנייה ואמצעי אנרגיה בנוסף לרכבים. כתבת מעריב לא מציינת את המיקום הספציפי.",
+  "entities": [
+    "מג\"ב",
+    "צה\"ל",
+    "משטרת מחוז ש\"י",
+    "שב\"כ",
+    "יהודה ושומרון",
+    "עמק שילה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1167905",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1394680"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "מבצע האכיפה ביהודה ושומרון: שמונה חשודים נעצרו ושישה רכבים הוחרמו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394680",
+      "author": "",
+      "published": "2026-12-02T14:48:36+00:00",
+      "angle": "מדווח על מבצע אכיפה משולב בו נעצרו חשודים והוחרמו רכבים."
+    },
+    {
+      "source": "inn",
+      "title": "שמונה חשודים נעצרו ושישה כלי רכב הוחרמו בפעילות אכיפה בעמק שילה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143679",
+      "author": "",
+      "published": "2026-12-02T14:28:43+00:00",
+      "angle": "מתאר את הפעולה כפעילות ממוקדת נגד מאחזים בלתי חוקיים בשטחי B."
+    },
+    {
+      "source": "srugim",
+      "title": "הפעילות נגד נוער הגבעות: נעצרו 8 והוחרמו 6 רכבים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017703-הפעילות-נגד-נוער-הגבעות-נעצרו-8-והוחרמו",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-02T14:27:47+00:00",
+      "angle": "מציג את הפעולה כפעולה נגד 'נוער הגבעות' ומעדכן על מספר מבנים שנהרסו ורכבים שהוחזרו."
+    },
+    {
+      "source": "jns",
+      "title": "כוחות ביטחון פשטו על מאחזים לא מוסדרים בשומרון; שמונה עצורים",
+      "title_orig": "Security forces raid unauthorized outposts in Samaria; eight detained",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/security-forces-raid-unauthorized-outposts-in-samaria-eight-detained",
+      "author": "JNS Staff",
+      "published": "2026-12-02T15:29:56+00:00",
+      "angle": "מדווח על הפשיטה כחלק ממאמץ מתמשך לאכיפת החוק ומניעת אלימות."
+    }
+  ],
+  "published_at": "2026-12-02T20:38",
+  "auto": true
+}

@@ -28,7 +28,7 @@
     "count": {
       "left": 0,
       "center": 0,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -66,8 +66,19 @@
       "author": "חני אדרי",
       "published": "2026-12-02T10:10:19+00:00",
       "angle": "הסרוגים מתמקדים בהיבט המשפטי של העתירה ומציגים את הדרישה להוצאת צו ביניים."
+    },
+    {
+      "source": "jns",
+      "title": "ליכוד תוקפת חברי כנסת ערבים על התנגדות לחוק העונש המוות למחבלים",
+      "title_orig": "Likud slams Arab lawmakers over challenge to death penalty for terrorists",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/likud-slams-arab-lawmakers-over-challenge-to-death-penalty-for-terrorists",
+      "author": "JNS Staff",
+      "published": "2026-12-02T15:28:03+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T15:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-02T18:46"
 }

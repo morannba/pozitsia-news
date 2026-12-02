@@ -1,5 +1,269 @@
 [
  {
+  "id": "2026-12-02-will-forgery-nursing-home-investigation",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-will-forgery-nursing-home-investigation.html",
+  "title": "חשד לזיוף צוואות של קשישות: מנהל בית אבות וארבע עובדות בחקירה",
+  "tag": "פלילים · גבעתיים",
+  "entities": [
+   "האפוטרופוס הכללי",
+   "מפלג ההונאה",
+   "משטרת מחוז תל אביב",
+   "גוש דן",
+   "בית אבות בגבעתיים"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "מנהל בית אבות באזור גוש דן וארבע עובדות עוכבו לחקירה בחשד לזיוף צוואות של קשישות עריריות במטרה להשתלט על דירותיהן ורכושן בשווי מיליוני שקלים. החקירה מתנהלת זה מספר חודשים במפלג ההונאה של משטרת מחוז תל אביב, בעקבות גילוי האפוטרופוס הכללי.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bknxbjpjxe",
+    "published": "2026-12-02T14:01:06+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394659",
+    "published": "2026-12-02T13:55:24+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964215",
+    "published": "2026-12-02T13:46:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-shira-shapiro-debut-knesset-speech",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-shira-shapiro-debut-knesset-speech.html",
+  "title": "חברת הכנסת שירה שפירא נשאה נאום בכורה במליאת הכנסת",
+  "tag": "פוליטי · כנסת",
+  "entities": [
+   "שירה שפירא",
+   "ענר שפירא",
+   "מפלגת ישר!",
+   "כנסת ישראל",
+   "מסיבת הנובה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "חברת הכנסת ממפלגת 'ישר!', שירה שפירא, נשאה את נאום הבכורה שלה במליאת הכנסת ושילבה בו ציטוטים משיריו של בנה המנוח ענר שפירא. היא פנתה למשפחות השכולות וקראה לאחדות ולגשר על הפילוג בחברה הישראלית.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו את המסרים של חברת הכנסת שפירא הקוראים לאחדות ולאיחוי הקרעים בעם, תוך ציטוטים מדבריה על 'אין לנו ניצחון אמיתי' ו-'בחירה באהבה'."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-b290871fb2732a1032.htm",
+    "published": "2026-12-02T15:36:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017692-שירה-שפירא-מאותתת-לאיזנקוט-אין-לנו",
+    "published": "2026-12-02T12:32:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21982391",
+    "published": "2026-12-02T12:30:19+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-samaria-outpost-raid-arrests",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-samaria-outpost-raid-arrests.html",
+  "title": "מבצע אכיפה ביהודה ושומרון: שמונה נעצרו ושישה רכבים הוחרמו",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "מג\"ב",
+   "צה\"ל",
+   "משטרת מחוז ש\"י",
+   "שב\"כ",
+   "יהודה ושומרון",
+   "עמק שילה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "מבצע אכיפה משולב של כוחות מג\"ב, צה\"ל, משטרת מחוז ש\"י ושב\"כ התקיים ביהודה ושומרון. במסגרתו נעצרו שמונה חשודים והוחרמו שישה רכבים.",
+  "frames": {
+   "left": "",
+   "right": "המבצע כווון נגד מאחזים בלתי חוקיים בשטחי B. כלל החרמת רכבים."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394680",
+    "published": "2026-12-02T14:48:36+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143679",
+    "published": "2026-12-02T14:28:43+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017703-הפעילות-נגד-נוער-הגבעות-נעצרו-8-והוחרמו",
+    "published": "2026-12-02T14:27:47+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/security-forces-raid-unauthorized-outposts-in-samaria-eight-detained",
+    "published": "2026-12-02T15:29:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-muslim-brotherhood-terrorist-designation-coalition",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-muslim-brotherhood-terrorist-designation-coalition.html",
+  "title": "דרישה להכרזה על 'האחים המוסלמים' כארגון טרור על רקע מגעים לרכבת קואליציונית",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "ישראל כ\"ץ",
+   "איתמר בן גביר",
+   "מנסור עבאס",
+   "רע\"ם",
+   "האחים המוסלמים",
+   "גדי איזנקוט"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "שרים וחברי כנסת מהליכוד והציונות הדתית פנו לשר הביטחון ישראל כ\"ץ בדרישה להכריז על תנועת 'האחים המוסלמים' ושלוחותיה כארגון טרור. הפנייה מגיעה על רקע המגעים להקמת ממשלה בתמיכת רע\"מ.",
+  "frames": {
+   "left": "",
+   "right": "המקורות הימניים מציינים כי הדרישה נובעת מחשש לקשרים בין עמותות המזוהות עם רע\"מ לארגוני טרור, וכי החותמים הפנו להחלטת ממשל טראמפ להטיל סנקציות על שלוחות האחים המוסלמים במצרים, ירדן ולבנון."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394678",
+    "published": "2026-12-02T14:37:53+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143680",
+    "published": "2026-12-02T14:37:40+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017704-בן-גביר-במהלך-נגד-רעמ-להכריז-מיד-על",
+    "published": "2026-12-02T14:36:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1821913/",
+    "published": "2026-12-02T14:25:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-conscription-law-negotiations-eisenkot-lowers-expectations",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-conscription-law-negotiations-eisenkot-lowers-expectations.html",
+  "title": "מגעים סביב חוק הגיוס: איזנקוט מוריד ציפיות ומציין קושי לפתרון בשבוע",
+  "tag": "פוליטי · גיוס",
+  "entities": [
+   "גדי איזנקוט",
+   "ישר",
+   "יהדות התורה",
+   "בג\"ץ",
+   "כנסת",
+   "חוק הגיוס"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 5
+  },
+  "summary": "גדי איזנקוט, יו\"ר מפלגת ישר, אמר כי לא ניתן לפתור את סוגיית חוק הגיוס בשבוע לקראת השבעת הממשלה. הוא הדגיש שהמגעים מתמקדים בגיבוש עקרונות והסכמות כלליות לצד שמירה על עולם התורה, ויכול היה להבטיח הבטחות ולהאשים את בג\"ץ אם רצה להימנע מהצורך בהסכמה. מגעים בין ישר ליהדות התורה נמשכים.",
+  "frames": {
+   "left": "הארץ מציין כי ישנם קשיים במגעים בין ישר ליהדות התורה, והדגיש כי הצדדים עדיין מתווכחים על עקרונות החוק. מקור ביהדות התורה ציין שהם אינם קרובים כלל לדון בנוסח מלא של חוק להסדרת הגיוס.",
+   "right": "מקורות ימין מדגישים כי איזנקוט הציג עמדה המתבססת על מתווה שירות לכל כפי שהוצג ב-1948, וכי הוא יכול היה לבחור לפזר הבטחות כדי להימנע מבחינה משפטית."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/000001a2-374f-df92-a1ff-77ef29e20000",
+    "published": "2026-12-02T15:11:04+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394690",
+    "published": "2026-12-02T15:10:36+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2777958/",
+    "published": "2026-12-02T16:04:39+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21983676",
+    "published": "2026-12-02T15:13:51+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017709-המגעים-עם-החרדים-איזנקוט-מוריד-ציפיות",
+    "published": "2026-12-02T15:04:23+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143683",
+    "published": "2026-12-02T15:01:30+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699227",
+    "published": "2026-12-02T15:23:45+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-benet-smotritz-secret-meeting-dispute",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-benet-smotritz-secret-meeting-dispute.html",
@@ -109,7 +373,7 @@
   "coverage": {
    "left": 0,
    "center": 0,
-   "right": 3
+   "right": 4
   },
   "summary": "חברי הכנסת אחמד טיבי ומנסור עבאס, לצד ארגוני זכויות אדם, הגישו בקשה דחופה לבג\"ץ להקפיא את יישום חוק עונש המוות למחבלים. הבקשה הוגשה בעקבות הגשת כתב אישום נגד קדרי סמארה בחשוד ברצח נתנאל שקרון.",
   "frames": {
@@ -134,6 +398,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017678-אחמד-טיבי-עותר-לבגץ-נגד-חוק-עונש-מוות",
     "published": "2026-12-02T10:10:19+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/likud-slams-arab-lawmakers-over-challenge-to-death-penalty-for-terrorists",
+    "published": "2026-12-02T15:28:03+00:00"
    }
   ]
  },
@@ -193,26 +463,26 @@
   "id": "2026-12-02-mandelblit-nitzan-aleksani-trial",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-mandelblit-nitzan-aleksani-trial.html",
-  "title": "מנדלבליט התייחס לטענות על לחץ מצד ניצן במשפט האלפים",
+  "title": "מנדלבליט: שי ניצן לא לחץ עלי, הטענה 'קשקוש'",
   "tag": "משפט · פוליטיקה",
   "entities": [
    "אביחי מנדלבליט",
    "שי ניצן",
    "בנימין נתניהו",
    "יהודית תירוש",
-   "בית המשפט",
-   "הפרקליטות"
+   "משפט האלפים",
+   "הארץ"
   ],
-  "disagreement": 7,
+  "disagreement": 6,
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 0
+   "right": 1
   },
-  "summary": "אביחי מנדלבליט, היועץ המשפטי לממשלה לשעבר, העיד במשפט האלפים והכחיש טענות לפיהן החלטותיו התקבלו בלחץ מצד פרקליט המדינה דאז שי ניצן. הוא הדף את הטענה כי הקלטות שונות מעידות על כך וטען שההחלטות שלו היו מקצועיות.",
+  "summary": "אביחי מנדלבליט, היועץ המשפטי לממשלה לשעבר, העיד במשפט האלפים כי כל החלטותיו מקצועיות והדגיש כי נעשה לו רצח אופי. הוא הדף טענה שהפעיל עליו פרקליט המדינה שי ניצן לחץ.",
   "frames": {
-   "left": "הארץ מביאה בכותרת את הכחשתו החריפה של מנדלבליט: \"שי ניצן לא אחז אותי בגרון, זה קשקוש\".",
-   "right": ""
+   "left": "",
+   "right": "הידיעה בסרוגים מתארת את העדות של מנדלבליט כ'דרמה', ומתייחסת אליה כאל מצב שבו הוא 'מתפרק בכאב'."
   },
   "sources": [
    {
@@ -226,6 +496,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/bk6pnu61qx",
     "published": "2026-12-02T09:04:39+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017669-דרמה-במשפט-נתניהו-מנדלבליט-מתפרק-בעדותו",
+    "published": "2026-12-02T09:08:52+00:00"
    }
   ]
  },
@@ -390,7 +666,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 5
+   "right": 6
   },
   "summary": "הכנסת בחרה את השופט בדימוס יוסף אלרון למבקר המדינה בהצבעה שנערכה היום (רביעי). אלרון זכה לתמיכתם של 106 חברי כנסת, בעוד ששישה התנגדו. מינויו מגיע לאחר תקופה ארוכה של מחלוקות משפטיות ופסילת תוצאות הבחירות הקודמות.",
   "frames": {
@@ -445,6 +721,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143634",
     "published": "2026-12-02T10:53:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017674-אחרי-המכה-לנתניהו-נבחר-מבקר-מדינה-חדש",
+    "published": "2026-12-02T10:52:51+00:00"
    }
   ]
  },
