@@ -151,7 +151,10 @@ def dedupe(chosen, threshold=0.3):
     return kept
 
 
-def pick_stories(items, n, min_sources, skip_titles=()):
+def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
+    """skip_titles: titles of stories already published. Clusters that match one are not new
+    stories; if updates is a list, (index into skip_titles, articles) is appended to it so the
+    existing story can pick up outlets that reported it later."""
     """Return up to n verified clusters, each a dict with articles + metadata."""
     clusters = greedy_clusters(items)
     cands = [c for c in clusters if len(describe(c)[0]) >= min_sources]
@@ -162,8 +165,12 @@ def pick_stories(items, n, min_sources, skip_titles=()):
     for c in cands[: n * 2 + 10]:
         if skip_vecs:
             cv = vectorize([{"title": " ".join(a["title"] for a in c)}] + [{"title": t} for t in skip_titles])
-            if max(cos(cv[0], v) for v in cv[1:]) > 0.55:
-                log("cluster: skip (already covered):", c[0]["title"][:60])
+            sims = [cos(cv[0], v) for v in cv[1:]]
+            best = max(range(len(sims)), key=sims.__getitem__)
+            if sims[best] > 0.55:
+                log("cluster: already covered:", c[0]["title"][:60])
+                if updates is not None:
+                    updates.append((best, c))
                 continue
         try:
             kept, meta = verify(c)

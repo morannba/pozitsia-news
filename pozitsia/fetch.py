@@ -122,6 +122,7 @@ def fetch_all(kind="sources", hours_back=None):
 
 
 def print_report(report):
+    log("fetch: " + ", ".join(f"{sid} {fresh}/{total}" for sid, total, fresh, _ in report))
     for sid, total, fresh, errs in report:
         status = "OK " if total else "BAD"
         print(f"  {status} {sid:<12} {total:>3} items, {fresh:>3} recent")

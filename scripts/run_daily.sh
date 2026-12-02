@@ -10,7 +10,9 @@ if ! mkdir "$LOCK" 2>/dev/null; then
 fi
 trap 'rm -rf "$LOCK"' EXIT
 # pick up code fixes pushed from elsewhere (never blocks the run)
-GIT_TERMINAL_PROMPT=0 git pull --rebase --autostash -q >> logs/daily.out 2>&1 || true
+# a run that died mid-rebase leaves the repo stuck: clear it first
+if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then git rebase --abort >> logs/daily.out 2>&1; fi
+GIT_TERMINAL_PROMPT=0 git pull --rebase --autostash -X theirs -q >> logs/daily.out 2>&1 || { git rebase --abort >/dev/null 2>&1; true; }
 /usr/bin/env python3 -m pozitsia.daily >> logs/daily.out 2>&1
 # Sunday: also draft the weekly research-institute analysis
 if [ "$(date +%u)" = "7" ] && [ "$(date +%H)" -lt 10 ]; then

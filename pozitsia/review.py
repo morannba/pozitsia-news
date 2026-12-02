@@ -92,9 +92,21 @@ def page(msg="", err=False):
 <main>{note}<form method="post" action="/publish">{body}<p style="font-size:13px;color:#777">טיוטות שלא מסומנות יועברו לארכיון הנדחים.</p>{btn}</form></main></body></html>"""
 
 
+def _git(*args):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, timeout=120,
+                          env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+
+
+def _unstick():
+    """A run that died mid-rebase leaves the repo stuck and every later pull fails. Clear it."""
+    if (ROOT / ".git" / "rebase-merge").exists() or (ROOT / ".git" / "rebase-apply").exists():
+        _git("rebase", "--abort")
+
+
 def git_publish(n):
     if not settings().get("git_push", True):
         return "git_push כבוי בהגדרות, האתר נבנה רק מקומית."
+    _unstick()
     cmds = [["git", "add", "-A", "data", "docs"],
             ["git", "commit", "-m", f"Publish {n} items ({dt.date.today()})"],
             ["git", "pull", "--rebase", "--autostash"],
@@ -108,7 +120,18 @@ def git_publish(n):
                 break
             time.sleep(10)
         out.append(f"$ {' '.join(c)}\n{(r.stdout + r.stderr).strip()}")
+        if r.returncode != 0 and c[1] == "pull":
+            # usually a conflict in generated docs/: keep our data, then rebuild docs from the merged data
+            _git("rebase", "--abort")
+            r = _git("pull", "--rebase", "--autostash", "-X", "theirs")
+            out.append(f"$ git pull -X theirs\n{(r.stdout + r.stderr).strip()}")
+            if r.returncode == 0:
+                from . import build
+                build.main()
+                _git("add", "-A", "data", "docs")
+                _git("commit", "-m", "Rebuild after merge")
         if r.returncode != 0 and c[1] != "commit":
+            _unstick()
             raise RuntimeError("\n".join(out))
     return "פורסם ונדחף ל-GitHub. האתר יתעדכן תוך דקה-שתיים."
 

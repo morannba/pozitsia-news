@@ -90,13 +90,20 @@ def coverage(s, srcs, big=False):
             f'{bar}<div class="cv-cols">{"".join(cols)}</div></div>')
 
 
+def side_frame(s, srcs, lean):
+    """How one side framed it. Model summary first; else that side's outlet angles; else their headlines."""
+    key = {"left": "summary_left", "right": "summary_right", "center": "summary_center_frame"}[lean]
+    if s.get(key):
+        return s[key]
+    mine = [x for x in s.get("sources", []) if srcs.get(x["source"], {}).get("lean") == lean]
+    angles = [x["angle"] for x in mine if x.get("angle")]
+    if angles:
+        return " ".join(angles[:2])
+    return " · ".join(f'{srcs[x["source"]]["name"]}: "{x["title"]}"' for x in mine[:2])
+
+
 def center_frame(s, srcs):
-    """Center framing = the angles of the center outlets (the neutral summary is shown separately)."""
-    if s.get("summary_center_frame"):
-        return s["summary_center_frame"]
-    angles = [x.get("angle", "") for x in s.get("sources", [])
-              if x.get("angle") and srcs.get(x["source"], {}).get("lean") == "center"]
-    return " ".join(angles[:2])
+    return side_frame(s, srcs, "center")
 
 
 def framing(s, srcs, big=False):
@@ -104,13 +111,13 @@ def framing(s, srcs, big=False):
     def side(key, label, txt):
         body = esc(txt) if txt else '<span class="cv-none">הצד הזה לא סיקר את הסיפור</span>'
         return f'<div class="fr-side fr-{key}"><div class="fr-head">{label}</div><div class="fr-text">{body}</div></div>'
-    ctr = center_frame(s, srcs)
-    if not s.get("summary_left") and not s.get("summary_right") and not ctr:
+    lft, ctr, rgt = (side_frame(s, srcs, k) for k in ("left", "center", "right"))
+    if not lft and not rgt and not ctr:
         return (f'<div class="framing one"><div class="fr-side fr-dis"><div class="fr-head">נקודת המחלוקת</div>'
                 f'<div class="fr-text">{esc(s.get("dispute", ""))}</div></div></div>')
-    return (f'<div class="framing three{" big" if big else ""}">{side("left", "איך השמאל מציג", s.get("summary_left"))}'
+    return (f'<div class="framing three{" big" if big else ""}">{side("left", "איך השמאל מציג", lft)}'
             f'{side("center", "איך המרכז מציג", ctr)}'
-            f'{side("right", "איך הימין מציג", s.get("summary_right"))}</div>')
+            f'{side("right", "איך הימין מציג", rgt)}</div>')
 
 
 def blindspot(b):

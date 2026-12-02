@@ -97,7 +97,10 @@
       "color": "#CC0000",
       "lean": "right",
       "feeds": [
-        "https://www.c14.co.il/feed/"
+        "https://www.c14.co.il/feed/",
+        "https://www.c14.co.il/feed/?paged=2",
+        "https://www.c14.co.il/feed/?paged=3",
+        "https://www.now14.co.il/feed/"
       ]
     },
     {
@@ -117,7 +120,29 @@
       "color": "#5D4037",
       "lean": "right",
       "feeds": [
-        "https://www.srugim.co.il/feed"
+        "https://www.srugim.co.il/feed",
+        "https://www.srugim.co.il/feed?paged=2"
+      ]
+    },
+    {
+      "id": "jdn",
+      "name": "JDN",
+      "label": "JDN",
+      "color": "#1F4E8C",
+      "lean": "right",
+      "feeds": [
+        "https://www.jdn.co.il/feed/",
+        "https://www.jdn.co.il/feed/?paged=2"
+      ]
+    },
+    {
+      "id": "kolyehudi",
+      "name": "הקול היהודי",
+      "label": "קה",
+      "color": "#5A3E8C",
+      "lean": "right",
+      "feeds": [
+        "https://www.hakolhayehudi.co.il/feed/"
       ]
     },
     {
@@ -220,6 +245,39 @@
       "lang": "en",
       "feeds": [
         "https://nypost.com/world-news/feed/"
+      ]
+    },
+    {
+      "id": "jns",
+      "name": "JNS",
+      "label": "JNS",
+      "color": "#2B2B6B",
+      "lean": "right",
+      "lang": "en",
+      "feeds": [
+        "https://www.jns.org/feed/"
+      ]
+    },
+    {
+      "id": "ih_en",
+      "name": "Israel Hayom English",
+      "label": "IH",
+      "color": "#0057B8",
+      "lean": "right",
+      "lang": "en",
+      "feeds": [
+        "https://www.israelhayom.com/feed/"
+      ]
+    },
+    {
+      "id": "inn_en",
+      "name": "Israel National News",
+      "label": "INN",
+      "color": "#00695C",
+      "lean": "right",
+      "lang": "en",
+      "feeds": [
+        "https://www.israelnationalnews.com/Rss.aspx"
       ]
     }
   ],
