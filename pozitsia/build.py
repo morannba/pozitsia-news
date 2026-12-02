@@ -90,15 +90,26 @@ def coverage(s, srcs, big=False):
             f'{bar}<div class="cv-cols">{"".join(cols)}</div></div>')
 
 
-def framing(s, big=False):
-    """How each side frames it: the analysis, side by side."""
+def center_frame(s, srcs):
+    """Center framing = the angles of the center outlets (the neutral summary is shown separately)."""
+    if s.get("summary_center_frame"):
+        return s["summary_center_frame"]
+    angles = [x.get("angle", "") for x in s.get("sources", [])
+              if x.get("angle") and srcs.get(x["source"], {}).get("lean") == "center"]
+    return " ".join(angles[:2])
+
+
+def framing(s, srcs, big=False):
+    """How each side frames it: left, center, right side by side."""
     def side(key, label, txt):
         body = esc(txt) if txt else '<span class="cv-none">הצד הזה לא סיקר את הסיפור</span>'
         return f'<div class="fr-side fr-{key}"><div class="fr-head">{label}</div><div class="fr-text">{body}</div></div>'
-    if not s.get("summary_left") and not s.get("summary_right"):
+    ctr = center_frame(s, srcs)
+    if not s.get("summary_left") and not s.get("summary_right") and not ctr:
         return (f'<div class="framing one"><div class="fr-side fr-dis"><div class="fr-head">נקודת המחלוקת</div>'
                 f'<div class="fr-text">{esc(s.get("dispute", ""))}</div></div></div>')
-    return (f'<div class="framing{" big" if big else ""}">{side("left", "איך השמאל מציג", s.get("summary_left"))}'
+    return (f'<div class="framing three{" big" if big else ""}">{side("left", "איך השמאל מציג", s.get("summary_left"))}'
+            f'{side("center", "איך המרכז מציג", ctr)}'
             f'{side("right", "איך הימין מציג", s.get("summary_right"))}</div>')
 
 
@@ -290,9 +301,10 @@ def story_card(s, srcs, lead=False):
     return f"""<a class="story-card{' lead' if lead else ''}" href="{url_story(s)}">{pic}
 <div class="card-body">
  <div class="card-head"><div class="card-meta"><span class="card-tag">{esc(s['tag'])}</span><span class="card-dot"></span><span class="card-time">{time_label(s)}</span>{blindspot(s['bias'])}</div>
- <h2 class="card-title">{esc(s['title'])}</h2></div>
+ <h2 class="card-title">{esc(s['title'])}</h2>
+ <p class="card-sum"><b>בקצרה:</b> {esc(s.get('summary_center', ''))}</p></div>
  {coverage(s, srcs)}
- {framing(s)}
+ {framing(s, srcs)}
 </div></a>"""
 
 
@@ -337,7 +349,7 @@ def render_story(s, srcs):
 <main id="main"><div class="page"><article>
 <div class="card first">{coverage(s, srcs, big=True)}</div>
 {f'<div class="card" style="padding:10px 16px">{blindspot(b)}</div>' if blindspot(b) else ''}
-{f'<div class="card">{framing(s, big=True)}</div>' if (s.get("summary_left") or s.get("summary_right")) else ''}
+{f'<div class="card">{framing(s, srcs, big=True)}</div>' if (s.get("summary_left") or s.get("summary_right") or center_frame(s, srcs)) else ''}
 <div class="card consensus"><div><div class="c-ok">✓ משותף לכל המקורות</div><div class="c-text">{esc(s['common'])}</div></div>
 <div><div class="c-no">✕ נקודת המחלוקת</div><div class="c-text">{esc(s['dispute'])}</div></div></div>
 <div class="card"><div class="summary-top"><span class="label">העובדות בקצרה</span></div><div class="tab-content active">{esc(s['summary_center'])}</div></div>
