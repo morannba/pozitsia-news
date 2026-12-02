@@ -712,6 +712,57 @@ def render_intel_index(briefs):
 
 # ---------- main ----------
 
+def x_post_text(s, srcs):
+    """Ready-to-post text for X: headline, who covered it, link. Kept well under 280 characters."""
+    c = s["bias"]["count"]
+    url = f"{settings()['site_url'].rstrip('/')}{url_story(s)}?utm_source=x&utm_medium=social&utm_campaign=manual"
+    title = s["title"] if len(s["title"]) <= 120 else s["title"][:117] + "..."
+    lines = [title, "", f"מי סיקר: שמאל {c['left']} · מרכז {c['center']} · ימין {c['right']}"]
+    if c["left"] and not c["right"]:
+        lines.append("⚠ הימין לא סיקר את זה")
+    elif c["right"] and not c["left"]:
+        lines.append("⚠ השמאל לא סיקר את זה")
+    else:
+        lines.append("איך כל צד מציג את זה 👇")
+    return "\n".join(lines + ["", url])
+
+
+def render_x_posts(stories, srcs):
+    """Private helper page (not linked, noindex): one-tap X posts for the latest stories."""
+    from urllib.parse import quote
+    latest = sorted(stories, key=lambda s: s.get("published_at") or s.get("created") or s["date"], reverse=True)[:15]
+    cards = []
+    for s in latest:
+        txt = x_post_text(s, srcs)
+        cards.append(f"""<div class="xp" data-id="{esc(s['id'])}"><div class="xp-top"><span class="xp-time">{time_label(s)}</span>
+<label class="xp-done"><input type="checkbox"> פורסם</label></div>
+<textarea readonly rows="9">{esc(txt)}</textarea>
+<div class="xp-btns"><a class="xp-go" href="https://x.com/intent/post?text={quote(txt)}" target="_blank" rel="noopener">פרסום ב-X</a>
+<button class="xp-copy" type="button">העתקה</button></div></div>""")
+    return f"""<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>פוסטים ל-X | פוזיציה</title><style>
+body{{font-family:system-ui,sans-serif;background:#eceef1;margin:0;padding:16px;color:#1a1a1a}}
+h1{{font-size:20px;margin:0 0 4px}} p.sub{{color:#666;font-size:13px;margin:0 0 16px}}
+.xp{{background:#fff;border:1px solid #d9dde3;border-radius:12px;padding:12px;margin:0 auto 14px;max-width:560px}}
+.xp.done{{opacity:.45}} .xp-top{{display:flex;justify-content:space-between;font-size:12px;color:#888;margin-bottom:6px}}
+textarea{{width:100%;box-sizing:border-box;font:15px/1.5 system-ui;border:1px solid #e3e3e3;border-radius:8px;padding:8px;resize:vertical;direction:rtl}}
+.xp-btns{{display:flex;gap:8px;margin-top:8px}} .xp-go,.xp-copy{{flex:1;text-align:center;padding:10px;border-radius:8px;font-weight:700;font-size:15px;border:0;cursor:pointer;text-decoration:none}}
+.xp-go{{background:#000;color:#fff}} .xp-copy{{background:#f0f0ee;color:#1a1a1a}}
+</style></head><body><h1>פוסטים ל-X</h1><p class="sub">הכתבות האחרונות, מהחדשה לישנה. "פרסום ב-X" פותח את X עם הטקסט מוכן. הדף לא מקושר מהאתר ולא נסרק בגוגל.</p>
+{''.join(cards)}
+<script>
+let done={{}};try{{done=JSON.parse(localStorage.getItem('xp-done')||'{{}}')}}catch(e){{}}
+document.querySelectorAll('.xp').forEach(function(c){{var id=c.dataset.id,cb=c.querySelector('input');
+if(done[id]){{cb.checked=true;c.classList.add('done')}}
+function mark(v){{done[id]=v;c.classList.toggle('done',v);cb.checked=v;try{{localStorage.setItem('xp-done',JSON.stringify(done))}}catch(e){{}}}}
+cb.addEventListener('change',function(){{mark(cb.checked)}});
+c.querySelector('.xp-go').addEventListener('click',function(){{mark(true)}});
+c.querySelector('.xp-copy').addEventListener('click',function(){{var t=c.querySelector('textarea');
+(navigator.clipboard?navigator.clipboard.writeText(t.value):Promise.reject()).catch(function(){{t.select();document.execCommand('copy')}});this.textContent='הועתק ✓'}});}});
+</script></body></html>"""
+
+
 def main():
     srcs = sources_by_id()
     stories = [s for s in load_all(STORIES) if s.get("type") == "story"]
@@ -747,6 +798,7 @@ def main():
     write("/data/index.html", render_data(stories, srcs))
     write("/data/stories.json", json.dumps(stories_export(stories, srcs), ensure_ascii=False, indent=1))
     write("/rss.xml", render_rss(stories))
+    write("/share-x/index.html", render_x_posts(stories, srcs))
     write("/home.html", '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/">'
                         '<link rel="canonical" href="/"><title>פוזיציה</title>')
     write("/404.html", head("הדף לא נמצא | פוזיציה", "", "/404.html") + nav() +
