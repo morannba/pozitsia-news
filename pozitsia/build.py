@@ -289,9 +289,9 @@ def story_card(s, srcs, lead=False):
            '<div class="card-noimg"></div>')
     return f"""<a class="story-card{' lead' if lead else ''}" href="{url_story(s)}">{pic}
 <div class="card-body">
- <div class="card-meta"><span class="card-tag">{esc(s['tag'])}</span><span class="card-dot"></span><span class="card-time">{time_label(s)}</span>{blindspot(s['bias'])}</div>
+ <div class="card-head"><div class="card-meta"><span class="card-tag">{esc(s['tag'])}</span><span class="card-dot"></span><span class="card-time">{time_label(s)}</span>{blindspot(s['bias'])}</div>
+ <h2 class="card-title">{esc(s['title'])}</h2></div>
  {coverage(s, srcs)}
- <h2 class="card-title">{esc(s['title'])}</h2>
  {framing(s)}
 </div></a>"""
 
