@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-02-arrow-4-successful-flight-test",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-02",
+  "created": "2026-12-02T15:48",
+  "title": "ניסוי 'חץ 4' מוצלח: מהי המשמעות הטכנולוגית והאסטרטגית?",
+  "tag": "ביטחון · טילים ומערכות הגנה",
+  "summary_center": "משרד הביטחון והתעשייה האווירית הודיעו על השלמת ניסוי טיסה ראשון מוצלח של מערכת 'חץ 4', שמתוכננת להחליף את 'חץ 2' בעתיד. המערכת מהווה חלק ממערך ההגנה הרב-שכבתי של ישראל, לצד מערכות אחרות כמו 'קלע דוד' ו'כיפת ברזל'.",
+  "summary_left": "",
+  "summary_right": "הניסוי הוצג כצעד משמעותי בחיזוק מערך ההגנה האווירית של ישראל, תוך הדגשת תרומת המערכת לשכבת ההגנה העליונה והיכולת ליירט איומים מחוץ לאטמוספרה.",
+  "summary_center_frame": "מקורות המרכז מתארים את הניסוי כ'קפיצת מדרגה טכנולוגית משמעותית', תוך ציון שראש מפא”ת במשרד הביטחון הדגיש זאת.",
+  "common": "כל המקורות מסכימים שהניסוי הוא צעד חשוב בפיתוח מערכות הגנה אוויריות בישראל.",
+  "dispute": "הימין שם דגש על החשיבות האסטרטגית והתפקיד של 'חץ 4' בחיזוק ההגנה הלאומית, בעוד שמקורות המרכז התמקדו יותר בהיבט הטכנולוגי.",
+  "entities": [
+    "משרד הביטחון",
+    "התעשייה האווירית",
+    "חץ 4",
+    "חץ 2",
+    "ראש מפא\"ת",
+    "ישראל"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/rk21Y8akQx/rk21Y8akQx_0_373_719_405_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/rjynuiayxg"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "נחשף: \"חץ 4\" השלים ניסוי טיסה ראשון מוצלח | צפו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjynuiayxg",
+      "author": "",
+      "published": "2026-12-02T08:45:52+00:00",
+      "angle": "ynet מתאר את הניסוי כהצלחה ומציין את דברי ראש מפא”ת על 'קפיצת מדרגה טכנולוגית'."
+    },
+    {
+      "source": "maariv",
+      "title": "גאווה ישראלית: ניסוי טיסה ראשון במערכת 'חץ 4' - \"קפיצת מדרגה טכנולוגית משמעותית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394523",
+      "author": "",
+      "published": "2026-12-02T08:39:23+00:00",
+      "angle": "מעריב מתאר את הניסוי כ'גאווה ישראלית' וחוזר על ציטוט של ראש מפא”ת."
+    },
+    {
+      "source": "israelhayom",
+      "title": "ניסוי ראשון מוצלח: כך פועלת מערכת \"חץ 4\" החדשה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/21981923",
+      "author": "מערכת היום",
+      "published": "2026-12-02T12:00:04+00:00",
+      "angle": "ישראל היום מדגיש את המיקום של 'חץ 4' בשכבת ההגנה העליונה ואת תרומתה למערך כולו."
+    },
+    {
+      "source": "jns",
+      "title": "יירוטק 4 השלים מבחן טיסה מוצלח ראשון",
+      "title_orig": "Arrow 4 interceptor completes first successful flight test",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/arrow-4-interceptor-completes-first-successful-flight-test",
+      "author": "JNS Staff",
+      "published": "2026-12-02T10:37:07+00:00",
+      "angle": "JNS מתמצת את ההודעה הרשמית ומדגיש את הצהרת ראש מפא”ת על קפיצה טכנולוגית."
+    }
+  ],
+  "published_at": "2026-12-02T15:50",
+  "auto": true
+}
