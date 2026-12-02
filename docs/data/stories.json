@@ -43,7 +43,7 @@
   "id": "2026-12-02-arrow-4-successful-flight-test",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-arrow-4-successful-flight-test.html",
-  "title": "ניסוי 'חץ 4' מוצלח: מהי המשמעות הטכנולוגית והאסטרטגית?",
+  "title": "ניסוי 'חץ 4' מוצלח: מהי המשמעות הטכנולוגית והאסטרטגית",
   "tag": "ביטחון · טילים ומערכות הגנה",
   "entities": [
    "משרד הביטחון",
@@ -95,7 +95,7 @@
   "id": "2026-12-02-death-penalty-appeal",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-death-penalty-appeal.html",
-  "title": "חקיקת עונש מוות למחבלים: בקשה דחופה לבג\"ץ - מה העניין?",
+  "title": "חקיקת עונש מוות למחבלים: בקשה דחופה לבג\"ץ - מה העניין",
   "tag": "משפט · פוליטיקה",
   "entities": [
    "אחמד טיבי",
@@ -193,7 +193,7 @@
   "id": "2026-12-02-mandelblit-nitzan-aleksani-trial",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-mandelblit-nitzan-aleksani-trial.html",
-  "title": "מנדלבליט התייחס לטענות על לחץ מצד ניצן במשפט האלפים: מה קרה?",
+  "title": "מנדלבליט התייחס לטענות על לחץ מצד ניצן במשפט האלפים",
   "tag": "משפט · פוליטיקה",
   "entities": [
    "אביחי מנדלבליט",
@@ -207,12 +207,12 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 1
+   "right": 0
   },
   "summary": "אביחי מנדלבליט, היועץ המשפטי לממשלה לשעבר, העיד במשפט האלפים והכחיש טענות לפיהן החלטותיו התקבלו בלחץ מצד פרקליט המדינה דאז שי ניצן. הוא הדף את הטענה כי הקלטות שונות מעידות על כך וטען שההחלטות שלו היו מקצועיות.",
   "frames": {
-   "left": "מקורות השמאל (כמו 'הארץ') מתמקדים בהדפת הטענות נגד מנדלבליט, ומציגים אותו כמי שמגן על עצמו מפני 'רצח אופי'.",
-   "right": "מקורות הימין (כמו 'סרוגים') מדגישים את התחושה ש'נעשה כאן עוול', ומתמקדים בחקירה הנגדית של הפרקליטות ובמלצת השופטים לסגת מהאישומים."
+   "left": "הארץ מביאה בכותרת את הכחשתו החריפה של מנדלבליט: \"שי ניצן לא אחז אותי בגרון, זה קשקוש\".",
+   "right": ""
   },
   "sources": [
    {
@@ -226,12 +226,6 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/bk6pnu61qx",
     "published": "2026-12-02T09:04:39+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101017664-התובעת-במשפט-נתניהו-בכאב-נעשה-כאן-עוול",
-    "published": "2026-12-02T08:36:48+00:00"
    }
   ]
  },
@@ -239,7 +233,7 @@
   "id": "2026-12-02-yesh-atid-appointments-environment-foreign",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-yesh-atid-appointments-environment-foreign.html",
-  "title": "מינויים ביש עתיד: תיבון לשר סביבה, בן ברק לסגן שר חוץ?",
+  "title": "מינויים ביש עתיד: תיבון לשר סביבה, בן ברק לסגן שר חוץ",
   "tag": "פוליטיקה · ממשלה",
   "entities": [
    "נעם תיבון",
@@ -257,7 +251,7 @@
   },
   "summary": "יש עתיד הודיעה על מינויים: נעם תיבון יהיה השר להגנת הסביבה ורם בן ברק ימונה לסגן שר החוץ. מירב כהן ויתרה על הצעה לתפקיד סגנית שר.",
   "frames": {
-   "left": "הכתבות מציינות כי פיליבסטר של 12 שעות מנע את כינוס הוועדות לביטול חוקי ההפיכה המשטרית, ובמקביל נתלו מודעות נגד חבר הכנסת בן שטרית.",
+   "left": "סיקור עובדתי, דומה לשאר המקורות.",
    "right": ""
   },
   "sources": [
@@ -279,7 +273,7 @@
   "id": "2026-12-02-police-protest-restrictions-kohanah",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-police-protest-restrictions-kohanah.html",
-  "title": "משמרות מחאה מוגבלות: האם המשטרה מצנזרת את המחאה ליד ביתו של כהנא?",
+  "title": "משמרות מחאה מוגבלות: האם המשטרה מצנזרת את המחאה ליד ביתו של כהנא",
   "tag": "פוליטיקה · חופש הביטוי",
   "entities": [
    "מתן כהנא",
@@ -318,7 +312,7 @@
   "id": "2026-12-02-hannukah-overseas-terrorism-warning",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-hannukah-overseas-terrorism-warning.html",
-  "title": "המטה לביטחון הלאומי מזהיר: אירועי חנוכה בעולם עלולים להיות יעד לפיגוע?",
+  "title": "המטה לביטחון הלאומי מזהיר: אירועי חנוכה בעולם עלולים להיות יעד לפיגוע",
   "tag": "ביטחון · חגים",
   "entities": [
    "המטה לביטחון לאומי",
@@ -382,7 +376,7 @@
   "id": "2026-12-02-state-auditor-election-parliament",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-state-auditor-election-parliament.html",
-  "title": "יוסף אלרון נבחר למבקר המדינה: סוף לסאגה משפטית ארוכה?",
+  "title": "יוסף אלרון נבחר למבקר המדינה: סוף לסאגה משפטית ארוכה",
   "tag": "פוליטיקה · בחירות",
   "entities": [
    "יוסף אלרון",
@@ -400,7 +394,7 @@
   },
   "summary": "הכנסת בחרה את השופט בדימוס יוסף אלרון למבקר המדינה בהצבעה שנערכה היום (רביעי). אלרון זכה לתמיכתם של 106 חברי כנסת, בעוד ששישה התנגדו. מינויו מגיע לאחר תקופה ארוכה של מחלוקות משפטיות ופסילת תוצאות הבחירות הקודמות.",
   "frames": {
-   "left": "הכתבות מציינות את הניסיון של אלרון כדובר משרד מבקר המדינה בעבר, ומצפות ממנו להתמודד עם אתגרים ייחודיים שלא נתקלו בהם מבקרי מדינה קודמים. ייתכן שיש כאן התייחסות עקיפה לקשיים הצפויים בתפקיד.",
+   "left": "הארץ פרסמה מאמר הפונה לאלרון ומתאר את הכשלים שעובדי משרד המבקר מצפים שיטפל בהם.",
    "right": "מקורות הימין מדגישים את סאגת ההליכים המשפטיים הארוכה שהובילו לבחירתו של אלרון, כולל ביטול תוצאות הבחירות הקודמות על ידי בג\"ץ. חלקם מציינים שמינויו מסמן סיום לתקופה מורכבת."
   },
   "sources": [
@@ -458,7 +452,7 @@
   "id": "2026-12-02-russia-iran-missile-development",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-russia-iran-missile-development.html",
-  "title": "רוסיה מסייעת לאיראן בפיתוח טילים בין-יבשתיים: מה המשמעויות?",
+  "title": "רוסיה מסייעת לאיראן בפיתוח טילים בין-יבשתיים",
   "tag": "ביטחון · המזרח התיכון",
   "entities": [
    "רוסיה",
@@ -504,7 +498,7 @@
   "id": "2026-12-02-police-chase-injuries-illegal-aliens",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-police-chase-injuries-illegal-aliens.html",
-  "title": "מרדף משטרתי: תשעה נפצעו, הנהג נמלט – מה היו הנסיבות?",
+  "title": "מרדף משטרתי: תשעה נפצעו, הנהג נמלט – מה היו הנסיבות",
   "tag": "פלילים · ביטחון פנים",
   "entities": [
    "רמת גן",
@@ -560,7 +554,7 @@
   "id": "2026-12-02-warren-buffett-dies-israel",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-warren-buffett-dies-israel.html",
-  "title": "וורן באפט הלך לעולמו: מה היה כלכלתו והקשר שלו לישראל?",
+  "title": "וורן באפט הלך לעולמו בגיל 96, והקשר שלו לישראל",
   "tag": "כלכלה · עסקים",
   "entities": [
    "וורן באפט",
@@ -578,7 +572,7 @@
   },
   "summary": "המשקיע האמריקני וורן באפט הלך לעולמו בגיל 96. הוא נחשב לאחד המשקיעים המצליחים והמשפיעים בהיסטוריה, והפך את חברת ברקשייר האת'וויי מחברת טקסטיל כושלת לאימפריה כלכלית בשווי של מעל לטריליון דולר.",
   "frames": {
-   "left": "הכתבות מציינות את תרומתו של באפט לצדקה, כולל ייסוד ארגון Giving Pledge ששידל מיליארדרים לתרום חלק מונם.",
+   "left": "הכתבות מציינות את תרומתו של באפט לצדקה, כולל ייסוד ארגון Giving Pledge ששידל מיליארדרים לתרום חלק מהונם.",
    "right": "הכתבות מדגישות את ההצלחה הכלכלית שלו ואת השינוי שעשה בעולם ההשקעות, תוך ציון רכישת חברת Iscar הישראלית כחלק מהפעילות העסקית שלו."
   },
   "sources": [
@@ -648,7 +642,7 @@
   "id": "2026-12-02-shooting-nazareth-man-killed",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-shooting-nazareth-man-killed.html",
-  "title": "אירוע ירי קטלני בנצרת: גבר כבן 50 נהרג, מה ידוע?",
+  "title": "אירוע ירי קטלני בנצרת: גבר כבן 50 נהרג, מה ידוע",
   "tag": "פלילים · צפון",
   "entities": [
    "נצרת",
@@ -666,8 +660,8 @@
   },
   "summary": "גבר בשנות ה-50 לחייו נורה למוות בנצרת. צוות מד\"א קבע את מותו בזירת האירוע, המשטרה פתחה בחקירה וסריקות לאיתור חשודים. הרקע לירי הוא פלילי.",
   "frames": {
-   "left": "מקורות השמאל מציינים כי בין הפצועים עבריין מוכר מהמרכז, ומדגישים את העובדה שמדובר בקורבן נוסף מתוך גל של רציחות בישראל, כאשר רוב הקורבנות הם חברה ערבית.",
-   "right": "מקורות הימין מתמקדים בתיאור הזירה ובפעולות הצוותים הרפואיים והמשטרה. חלקם מציינים את העובדה שהזהות של הקורבן עדיין לא התבררה, ומדגישים את גל האלימות הפלילית המתמשך."
+   "left": "הארץ ודבר מדווחים על הירי ועל פתיחת החקירה.",
+   "right": "סיקור עובדתי, דומה לשאר המקורות."
   },
   "sources": [
    {
@@ -724,7 +718,7 @@
   "id": "2026-12-02-karrei-longest-speech-knesset",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-karrei-longest-speech-knesset.html",
-  "title": "שר התקשורת שבר שיא נאומים: מה עומד מאחורי הפיליבסטר הארוך?",
+  "title": "שר התקשורת שבר שיא נאומים",
   "tag": "פוליטיקה · כנסת",
   "entities": [
    "שלמה קרעי",
@@ -780,7 +774,7 @@
   "id": "2026-12-02-turkey-f35-s400-trump",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-turkey-f35-s400-trump.html",
-  "title": "טורקיה הסכימה לוותר על מערכות רוסיות: ארה\"ב תספק לה מטוסים מסוג F-35?",
+  "title": "טורקיה הסכימה לוותר על מערכות רוסיות: ארה\"ב תספק לה מטוסים מסוג F-35",
   "tag": "ביטחון · יחסים בינלאומיים",
   "entities": [
    "דונלד טראמפ",
@@ -832,7 +826,7 @@
   "id": "2026-12-02-coalition-negotiations-update",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-coalition-negotiations-update.html",
-  "title": "ראשי גוש השינוי נפגשו: האם הגיע להסכם קואליציוני?",
+  "title": "ראשי גוש השינוי נפגשו: האם הגיע להסכם קואליציוני",
   "tag": "פוליטי · ממשלה",
   "entities": [
    "גדי איזנקוט",
@@ -878,7 +872,7 @@
   "id": "2026-12-02-lebanon-hezbollah-protests-violence",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-lebanon-hezbollah-protests-violence.html",
-  "title": "לבנון: הפגנות סוערות בעקבות החלטה משפטית על הברחת חומרי נפץ?",
+  "title": "לבנון: הפגנות סוערות בעקבות החלטה משפטית על הברחת חומרי נפץ",
   "tag": "ביטחון · לבנון",
   "entities": [
    "חיזבאללה",
@@ -896,8 +890,8 @@
   },
   "summary": "ממשלת לבנון העבירה לערכאה שיפוטית מיוחדת את התיק של 13 נאשמים בהברחת חומרי נפץ, כשלטענת חיזבאללה החומרים היו מיועדים לפגיעה בישראל. בעקבות ההחלטה התרחשו הפגנות סוערות בביירות, במהלכן נדרס וחייל לבנוני נהרג.",
   "frames": {
-   "left": "מקורות השמאל מתארים את ההחלטה כ'בגידה במולדת', ומדגישים את המתיחות הפוליטית הגוברת במדינה בעקבות המחאה.",
-   "right": "מקורות הימין מדגישים כי מדובר ב'תכתיבים זרים' וכי ההחלטה מהווה 'מכה קשה לחיזבאללה', תוך התמקדות בחשש שהיא תרחיב את מעגל הנתבעים."
+   "left": "הארץ מתמקדת בהפגנות תומכי חיזבאללה ובתגובת הארגון, שכינה את ההחלטה \"בגידה במולדת\".",
+   "right": "ישראל היום וסרוגים מציגים את ההחלטה כמכה לחיזבאללה וכעימות חסר תקדים בינו לבין ממשלת לבנון."
   },
   "sources": [
    {
@@ -936,7 +930,7 @@
   "id": "2026-12-02-protest-violence-jerusalem",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-protest-violence-jerusalem.html",
-  "title": "עיתונאים נפגעו בהפגנת ימין בירושלים: מה קרה?",
+  "title": "עיתונאים נפגעו בהפגנת ימין בירושלים",
   "tag": "חדשות · פוליטיקה",
   "entities": [
    "יואלי ברים",
@@ -982,7 +976,7 @@
   "id": "2026-12-02-hamas-air-force-deputy-eliminated",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-hamas-air-force-deputy-eliminated.html",
-  "title": "צה\"ל ושב\"כ חיסלו: מי היה מחמד סלימאן סטרי ומה תפקידו?",
+  "title": "צה\"ל ושב\"כ חיסלו: מי היה מחמד סלימאן סטרי ומה תפקידו",
   "tag": "ביטחון · עזה",
   "entities": [
    "מחמד סלימאן מוסא סטרי",
@@ -1034,7 +1028,7 @@
   "id": "2026-12-01-church-arson-vandalism-west-bank",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-church-arson-vandalism-west-bank.html",
-  "title": "הצתות וכנסיית נזקים: מה קרה בכנסיות ובמנזרים ביהודה ושומרון?",
+  "title": "הצתות וכנסיית נזקים: מה קרה בכנסיות ובמנזרים ביהודה ושומרון",
   "tag": "פשיעה · יהודה ושומרון",
   "entities": [
    "יצחק יוסף",
@@ -1092,7 +1086,7 @@
   "id": "2026-12-01-schumer-retains-senate-leadership",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-schumer-retains-senate-leadership.html",
-  "title": "צ'אק שומר נבחר מחדש למנהיג הדמוקרטים בסנאט: מה המשמעות?",
+  "title": "צ'אק שומר נבחר מחדש למנהיג הדמוקרטים בסנאט",
   "tag": "פוליטיקה · ארה\"ב",
   "entities": [
    "צ'אק שומר",
@@ -1144,7 +1138,7 @@
   "id": "2026-12-01-coalition-agreement-israel-2051",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-coalition-agreement-israel-2051.html",
-  "title": "בנט ואיזנקוט הגיעו להסכם קואליציוני – מה כולל ההסכם?",
+  "title": "בנט ואיזנקוט הגיעו להסכם קואליציוני – מה כולל ההסכם",
   "tag": "פוליטיקה · ממשלה",
   "entities": [
    "גדי איזנקוט",
@@ -1236,7 +1230,7 @@
   "id": "2026-12-01-gush-hashinui-coalition-negotiations",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-gush-hashinui-coalition-negotiations.html",
-  "title": "ראשי גוש השינוי נפגשים: מה עומד על הפרק לקראת הכרזה?",
+  "title": "ראשי גוש השינוי נפגשים: מה עומד על הפרק לקראת הכרזה",
   "tag": "פוליטי · ממשלה",
   "entities": [
    "גדי איזנקוט",
@@ -1288,7 +1282,7 @@
   "id": "2026-12-01-un-report-israel-lebanon-war-crimes",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-un-report-israel-lebanon-war-crimes.html",
-  "title": "דו\"ח האו\"ם: ישראל מבצעת פשעי מלחמה ופשעים נגד האנושות בלבנון?",
+  "title": "דו\"ח האו\"ם: ישראל מבצעת פשעי מלחמה ופשעים נגד האנושות בלבנון",
   "tag": "ביטחון · לבנון",
   "entities": [
    "ישראל",
@@ -1374,7 +1368,7 @@
   "id": "2026-12-01-coalition-agreement-israel",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-coalition-agreement-israel.html",
-  "title": "איזנקוט ובנט הגיעו להסכם קואליציוני – מה כולל ההסכם?",
+  "title": "איזנקוט ובנט הגיעו להסכם קואליציוני – מה כולל ההסכם",
   "tag": "פוליטיקה · ממשלה",
   "entities": [
    "גדי איזנקוט",
@@ -1438,7 +1432,7 @@
   "id": "2026-12-01-un-report-lebanon-war-crimes",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-un-report-lebanon-war-crimes.html",
-  "title": "דוח האו״ם: מה קרה בדרום לבנון וכיצד מדווחים על כך כלי התקשורת?",
+  "title": "דוח האו״ם: מה קרה בדרום לבנון וכיצד מדווחים על כך כלי התקשורת",
   "tag": "ביטחון · לבנון",
   "entities": [
    "ישראל",
@@ -1490,7 +1484,7 @@
   "id": "2026-12-01-iran-attack-israel-trump",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-iran-attack-israel-trump.html",
-  "title": "דיווחים על ניסיון לתקיפה באיראן: מה קרה בין ישראל לארצות הברית?",
+  "title": "דיווחים על ניסיון לתקיפה באיראן: מה קרה בין ישראל לארצות הברית",
   "tag": "ביטחון · איראן",
   "entities": [
    "בנימין נתניהו",
@@ -1548,7 +1542,7 @@
   "id": "2026-12-01-fort-hood-shooting-execution-delayed",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-fort-hood-shooting-execution-delayed.html",
-  "title": "בית משפט דחה הוצאה להורג של מבצע הטבח בפורט הוד – מה הסיבה?",
+  "title": "בית משפט דחה הוצאה להורג של מבצע הטבח בפורט הוד",
   "tag": "חדשות · ארה\"ב",
   "entities": [
    "נידאל חסן",
@@ -1594,7 +1588,7 @@
   "id": "2026-12-01-gaza-barrier-construction",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-gaza-barrier-construction.html",
-  "title": "מהו המכשול החדש שהקים צה\"ל בדרום רצועת עזה?",
+  "title": "מהו המכשול החדש שהקים צה\"ל בדרום רצועת עזה",
   "tag": "ביטחון · עזה",
   "entities": [
    "צה\"ל",
@@ -1645,7 +1639,7 @@
   "id": "2026-12-01-eisenkot-trump-call-iran-gaza",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-eisenkot-trump-call-iran-gaza.html",
-  "title": "שיחה בין איזנקוט לטראמפ: מה נושא השיחות ומה המשמעויות?",
+  "title": "שיחה בין איזנקוט לטראמפ: מה נושא השיחות ומה המשמעויות",
   "tag": "ביטחון · ארה\"ב",
   "entities": [
    "גדי איזנקוט",
@@ -1703,7 +1697,7 @@
   "id": "2026-12-01-hamas-operative-killed-rafah-october-7",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-hamas-operative-killed-rafah-october-7.html",
-  "title": "חיסול פעילי חמאס ברפיח: מה ידוע על מעורבותו באירועי ה-7 באוקטובר?",
+  "title": "חיסול פעילי חמאס ברפיח: מה ידוע על מעורבותו באירועי ה-7 באוקטובר",
   "tag": "ביטחון · עזה",
   "entities": [
    "נאפד נאגי גאזי מצראן",
@@ -1743,7 +1737,7 @@
   "id": "2026-11-30-syrian-general-arrested-lebanon",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-syrian-general-arrested-lebanon.html",
-  "title": "יועץ אסד לשעבר נעצר בלבנון: מהן ההאשמות נגדו?",
+  "title": "יועץ אסד לשעבר נעצר בלבנון: מהן ההאשמות נגדו",
   "tag": "ביטחון · לבנון · סוריה",
   "entities": [
    "בסאם אל-חסן",
@@ -1795,7 +1789,7 @@
   "id": "2026-11-30-netanyahu-rally-parliament",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-netanyahu-rally-parliament.html",
-  "title": "נתניהו קורא להפגנה מול הכנסת: מה עומד מאחורי הקריאה?",
+  "title": "נתניהו קורא להפגנה מול הכנסת",
   "tag": "פוליטי · הפגנות",
   "entities": [
    "בנימין נתניהו",
@@ -1833,7 +1827,7 @@
   "id": "2026-11-30-coalition-negotiations-demands-compromises",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-coalition-negotiations-demands-compromises.html",
-  "title": "משא ומתן קואליציוני: מה עומד מאחורי הדרישות והוויתורים?",
+  "title": "משא ומתן קואליציוני",
   "tag": "פוליטי · ממשלה",
   "entities": [
    "גדי איזנקוט",
@@ -1891,7 +1885,7 @@
   "id": "2026-11-30-givat-news-arrests-court-appeal",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-givat-news-arrests-court-appeal.html",
-  "title": "בית משפט שחרר חשודים מ'חדשות הגבעות', המשטרה מתכננת ערעור – מה קרה?",
+  "title": "בית משפט שחרר חשודים מ'חדשות הגבעות', המשטרה מתכננת ערעור",
   "tag": "משפט · רשתות חברתיות",
   "entities": [
    "בית משפט השלום בירושלים",
@@ -1929,7 +1923,7 @@
   "id": "2026-11-30-french-mep-terrorism-lod-airport",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-french-mep-terrorism-lod-airport.html",
-  "title": "מחוקקת אירופית הורשעה בתמיכה בטרור: מה המשמעות של הציטוט?",
+  "title": "מחוקקת אירופית הורשעה בתמיכה בטרור",
   "tag": "חדשות בינלאומיות · טרור",
   "entities": [
    "רימה חסן",
@@ -2019,7 +2013,7 @@
   "id": "2026-11-30-terror-infiltration-threat",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-terror-infiltration-threat.html",
-  "title": "חשד לחדירת מחבלים בתקוע: מה קרה ומה מצב הכוננות?",
+  "title": "חשד לחדירת מחבלים בתקוע: מה קרה ומה מצב הכוננות",
   "tag": "ביטחון · גוש עציון",
   "entities": [
    "פיקוד העורף",
@@ -2122,7 +2116,7 @@
   "id": "2026-11-30-samara-indictment-death-penalty",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-samara-indictment-death-penalty.html",
-  "title": "כתב אישום תקדימי הוגש נגד המחבל סמארה: האם יוטל עליו עונש מוות?",
+  "title": "כתב אישום תקדימי הוגש נגד המחבל סמארה: האם יוטל עליו עונש מוות",
   "tag": "פלילים · משפט",
   "entities": [
    "קדרי סמארה",
@@ -2167,7 +2161,7 @@
   "id": "2026-11-30-israel-reacts-spanish-right-wing-victory",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-israel-reacts-spanish-right-wing-victory.html",
-  "title": "ישראל מגיבה לניצחון הימין בספרד: מה המשמעויות?",
+  "title": "ישראל מגיבה לניצחון הימין בספרד",
   "tag": "פוליטי · יחסים בינלאומיים",
   "entities": [
    "גדעון סער",
@@ -2207,7 +2201,7 @@
   "id": "2026-11-30-golan-izinkot-government-formation",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-golan-izinkot-government-formation.html",
-  "title": "יאיר גולן קורא לאיזנקוט להכריז על הצלחה - מה המשמעות?",
+  "title": "יאיר גולן קורא לאיזנקוט להכריז על הצלחה",
   "tag": "פוליטי · ממשלה",
   "entities": [
    "יאיר גולן",
@@ -2253,7 +2247,7 @@
   "id": "2026-11-30-tv-license-fees-channel-14",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-tv-license-fees-channel-14.html",
-  "title": "שינוי במנגנון דמי הרישיון לטלוויזיה: הטבה לערוץ 14 או אפליה?",
+  "title": "שינוי במנגנון דמי הרישיון לטלוויזיה: הטבה לערוץ 14 או אפליה",
   "tag": "תקשורת · טלוויזיה",
   "entities": [
    "שלמה קרעי",
@@ -2293,7 +2287,7 @@
   "id": "2026-11-30-holon-group-rape-investigation",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-holon-group-rape-investigation.html",
-  "title": "חקירת פרשת אונס קבוצתי בחולון: מה העובדות והכיוונים?",
+  "title": "חקירת פרשת אונס קבוצתי בחולון: מה העובדות והכיוונים",
   "tag": "פלילים · חולון",
   "entities": [
    "חולון",
@@ -2336,7 +2330,7 @@
   "id": "2026-11-30-raz-murder-appeal",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-raz-murder-appeal.html",
-  "title": "ערעור על שחרורן של צרפי וחוטה: מה עומד מאחורי המחלוקת?",
+  "title": "ערעור על שחרורן של צרפי וחוטה",
   "tag": "פלילים · משפט",
   "entities": [
    "בניהו רזי",
@@ -2388,7 +2382,7 @@
   "id": "2026-11-30-iran-threatens-us-economy",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-iran-threatens-us-economy.html",
-  "title": "מזכיר איראני מאיים על כלכלת ארה\"ב: מה עומד מאחורי האיומים?",
+  "title": "מזכיר איראני מאיים על כלכלת ארה\"ב",
   "tag": "ביטחון · יחסים בינלאומיים",
   "entities": [
    "מוחסן רזאאי",
@@ -2434,7 +2428,7 @@
   "id": "2026-11-30-iran-strait-hormuz-us-drone",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-iran-strait-hormuz-us-drone.html",
-  "title": "ארה\"ב השמידה כלי שיט איראני במצר הורמוז: מה קרה?",
+  "title": "ארה\"ב השמידה כלי שיט איראני במצר הורמוז",
   "tag": "ביטחון · מזרח התיכון",
   "entities": [
    "משמרות המהפכה",
@@ -2485,7 +2479,7 @@
   "id": "2026-11-30-coalition-judicial-reform-rollback",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-coalition-judicial-reform-rollback.html",
-  "title": "כנסת צפויה לדון בביטול חוקי 'הפיכה משפטית': מה על סדר היום?",
+  "title": "כנסת צפויה לדון בביטול חוקי 'הפיכה משפטית': מה על סדר היום",
   "tag": "פוליטי · ממשלה",
   "entities": [
    "אפרת רייטן",
@@ -2525,7 +2519,7 @@
   "id": "2026-11-30-arrests-givat-news-incitement",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-arrests-givat-news-incitement.html",
-  "title": "משטרה עצרה שמונה חשודים בהסתה בקבוצת 'חדשות הגבעות': מה עומד מאחורי הפרסומים?",
+  "title": "משטרה עצרה שמונה חשודים בהסתה בקבוצת 'חדשות הגבעות'",
   "tag": "פלילים · חקירות",
   "entities": [
    "משטרת ישראל",
@@ -2583,7 +2577,7 @@
   "id": "2026-11-30-gaza-peace-plan-trump",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-gaza-peace-plan-trump.html",
-  "title": "תוכנית טראמפ לעזה: מה עומד מאחורי ההתקדמות הצפויה?",
+  "title": "תוכנית טראמפ לעזה",
   "tag": "ביטחון · ישראל·פלסטינים",
   "entities": [
    "בן עזרא",
@@ -2675,7 +2669,7 @@
   "id": "2026-11-30-spanish-election-right-wing",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-spanish-election-right-wing.html",
-  "title": "בחירות בספרד: האם ימין קיצוני עולה לשלטון?",
+  "title": "בחירות בספרד: האם ימין קיצוני עולה לשלטון",
   "tag": "פוליטיקה · ספרד",
   "entities": [
    "פדרו סנצ'ס",
@@ -2739,7 +2733,7 @@
   "id": "2026-11-30-international-stabilization-force-gaza-pilot",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-international-stabilization-force-gaza-pilot.html",
-  "title": "מהי משימת כוח הייצוב הבינלאומי החדש ברצועת עזה?",
+  "title": "מהי משימת כוח הייצוב הבינלאומי החדש ברצועת עזה",
   "tag": "ביטחון · עזה",
   "entities": [
    "ג'ארד קושנר",
@@ -2797,7 +2791,7 @@
   "id": "2026-11-30-death-penalty-palestinian-attacker-legal-proceedings",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-death-penalty-palestinian-attacker-legal-proceedings.html",
-  "title": "עונש מוות למחבל: מהן ההשלכות וההיערכויות הראשונות?",
+  "title": "עונש מוות למחבל: מהן ההשלכות וההיערכויות הראשונות",
   "tag": "פלילים · ביטחון",
   "entities": [
    "קדרי סמארה",
@@ -2861,7 +2855,7 @@
   "id": "2026-11-29-west-bank-clash-palestinian-death",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-west-bank-clash-palestinian-death.html",
-  "title": "אירוע בשומרון: פלסטיני נהרג, קצין צה\"ל נפצע – מה התרחש?",
+  "title": "אירוע בשומרון: פלסטיני נהרג, קצין צה\"ל נפצע – מה התרחש",
   "tag": "ביטחון · שומרון",
   "entities": [
    "חכמה פרג'",
@@ -2907,7 +2901,7 @@
   "id": "2026-11-29-ben-gvir-police-appointments-levy",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-ben-gvir-police-appointments-levy.html",
-  "title": "בן גביר אישר סבב מינויים במשטרה בזמן שהמפכ״ל בחו”ל – מה קורה?",
+  "title": "בן גביר אישר סבב מינויים במשטרה בזמן שהמפכ״ל בחו”ל – מה קורה",
   "tag": "ביטחון · משטרה",
   "entities": [
    "איתמר בן גביר",
@@ -2953,7 +2947,7 @@
   "id": "2026-11-29-vehicle-arson-zuriif-west-bank",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-vehicle-arson-zuriif-west-bank.html",
-  "title": "הצתת כלי רכב בצוריף: מי אחראי ומה היקף האירוע?",
+  "title": "הצתת כלי רכב בצוריף: מי אחראי ומה היקף האירוע",
   "tag": "ביטחון · יהודה ושומרון",
   "entities": [
    "צוריף",
@@ -2997,7 +2991,7 @@
   "id": "2026-11-29-coalition-negotiations-failed",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-coalition-negotiations-failed.html",
-  "title": "מגעים לאחדות כשלו: איזנקוט לנתניהו - מחויב לגוש השינוי?",
+  "title": "מגעים לאחדות כשלו: איזנקוט לנתניהו - מחויב לגוש השינוי",
   "tag": "פוליטי · ממשלה",
   "entities": [
    "בנימין נתניהו",
@@ -3113,7 +3107,7 @@
   "id": "2026-11-29-afghanistan-school-explosion-casualties",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-afghanistan-school-explosion-casualties.html",
-  "title": "פיצוץ ליד בית ספר באפגניסטן: לפחות 10 הרוגים ומאות פצועים?",
+  "title": "פיצוץ ליד בית ספר באפגניסטן: לפחות 10 הרוגים ומאות פצועים",
   "tag": "חדשות בינלאומיות · אפגניסטן",
   "entities": [
    "אפגניסטן"
@@ -3148,7 +3142,7 @@
   "id": "2026-11-29-bondi-beach-attack-hero-honored",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-bondi-beach-attack-hero-honored.html",
-  "title": "אוסטרליה העניקה אותות גבורה לגיבור הפיגוע ולנרצחים: מה המשמעות?",
+  "title": "אוסטרליה העניקה אותות גבורה לגיבור הפיגוע ולנרצחים",
   "tag": "חדשות · אוסטרליה",
   "entities": [
    "אוסטרליה",
@@ -3190,7 +3184,7 @@
   "id": "2026-11-29-stabbing-ramat-gan-internet-star",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-stabbing-ramat-gan-internet-star.html",
-  "title": "איש עסקים וכוכב רשת נפצע מדקירה ברמת גן: מה ידוע?",
+  "title": "איש עסקים וכוכב רשת נפצע מדקירה ברמת גן",
   "tag": "פלילים · רמת גן",
   "entities": [
    "רמת גן",
@@ -3238,7 +3232,7 @@
   "id": "2026-11-29-dutch-hitler-lookalike-sentenced-germany",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-dutch-hitler-lookalike-sentenced-germany.html",
-  "title": "ניאו-נאצי הולנדי נידון על האדרת היטלר: מה עומד מאחורי גזר הדין?",
+  "title": "ניאו-נאצי הולנדי נידון על האדרת היטלר",
   "tag": "חדשות · אירופה",
   "entities": [
    "גרמניה",
@@ -3275,7 +3269,7 @@
   "id": "2026-11-29-spain-election-far-right",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-spain-election-far-right.html",
-  "title": "בחירות בספרד: האם תעלה מפלגת ימין קיצוני לשלטון?",
+  "title": "בחירות בספרד: האם תעלה מפלגת ימין קיצוני לשלטון",
   "tag": "פוליטיקה · ספרד",
   "entities": [
    "ספרד"
@@ -3353,7 +3347,7 @@
   "id": "2026-11-29-taiwan-local-elections-china",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-taiwan-local-elections-china.html",
-  "title": "בחירות מקומיות בטייוואן: חיזוק למפלגת השלטון או ניצחון חלקי?",
+  "title": "בחירות מקומיות בטייוואן: חיזוק למפלגת השלטון או ניצחון חלקי",
   "tag": "חדשות בינלאומיות · טייוואן",
   "entities": [
    "טייוואן",
@@ -3401,7 +3395,7 @@
   "id": "2026-11-29-gaza-clinic-strike-msf-staff-deaths",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-gaza-clinic-strike-msf-staff-deaths.html",
-  "title": "תקיפה על מרפאה בעזה: מי אחראי למותם של שני עובדי ארגון MSF?",
+  "title": "תקיפה על מרפאה בעזה: מי אחראי למותם של שני עובדי ארגון MSF",
   "tag": "ביטחון · עזה",
   "entities": [
    "עזה",
@@ -3444,7 +3438,7 @@
   "id": "2026-11-29-power-company-attack-samaria",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-power-company-attack-samaria.html",
-  "title": "תקיפת עובדי חברת חשמל בשומרון: מי אחראי ומה הסיבה?",
+  "title": "תקיפת עובדי חברת חשמל בשומרון: מי אחראי ומה הסיבה",
   "tag": "ביטחון · שומרון",
   "entities": [
    "שומרון",
@@ -3487,7 +3481,7 @@
   "id": "2026-11-29-abbas-hamas-terror-coalition",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-abbas-hamas-terror-coalition.html",
-  "title": "מנסור עבאס מגדיר חמאס כארגון טרור: מה המשמעות הפוליטית?",
+  "title": "מנסור עבאס מגדיר חמאס כארגון טרור",
   "tag": "פוליטי · רע\"ם",
   "entities": [
    "מנסור עבאס",
@@ -3530,7 +3524,7 @@
   "id": "2026-11-29-iran-starlink-us-troops-attack",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-iran-starlink-us-troops-attack.html",
-  "title": "דיווחים: איראן השתמשה בסטארלינק לתקיפת כוחות אמריקאים – מה המשמעות?",
+  "title": "דיווחים: איראן השתמשה בסטארלינק לתקיפת כוחות אמריקאים",
   "tag": "ביטחון · איראן · ארה\"ב",
   "entities": [
    "איראן",
@@ -3586,7 +3580,7 @@
   "id": "2026-11-29-netanyahu-eizenkot-unity-government",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-netanyahu-eizenkot-unity-government.html",
-  "title": "נתניהו הציע לראשונה לכהן כשר משנה לראשות הממשלה לגדי אייזנקוט?",
+  "title": "נתניהו הציע לראשונה לכהן כשר משנה לראשות הממשלה לגדי אייזנקוט",
   "tag": "פוליטיקה · ממשלה",
   "entities": [
    "בנימין נתניהו",
@@ -3646,7 +3640,7 @@
   "id": "2026-11-28-us-air-force-cyber-attack",
   "date": "2026-11-28",
   "url": "https://pozitsia.co.il/story/2026-11-28-us-air-force-cyber-attack.html",
-  "title": "האקרים פרצו למערכת מחשוב של חיל האוויר האמריקני: מה היקף הנזק?",
+  "title": "האקרים פרצו למערכת מחשוב של חיל האוויר האמריקני: מה היקף הנזק",
   "tag": "ביטחון · טכנולוגיה",
   "entities": [
    "חיל האוויר האמריקני",
@@ -3743,7 +3737,7 @@
   "id": "2026-11-28-benyamin-electricians-attack",
   "date": "2026-11-28",
   "url": "https://pozitsia.co.il/story/2026-11-28-benyamin-electricians-attack.html",
-  "title": "תקיפת עובדי חשמל בבנימין: מה קרה ומי אחראי?",
+  "title": "תקיפת עובדי חשמל בבנימין: מה קרה ומי אחראי",
   "tag": "ביטחון · יהודה ושומרון",
   "entities": [
    "בנימין",

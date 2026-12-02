@@ -30,9 +30,13 @@ def enrich(article):
     article["image"] = _meta(page, "og:image") or article.get("image", "")
     desc = _meta(page, "og:description") or _meta(page, "description")
     paras = []
+    key = {w for w in re.findall(r"[\u0590-\u05FFa-zA-Z0-9]{3,}", (article.get("title_orig") or article["title"]) + " " + desc)}
     for p in P_RE.findall(page):
         t = strip_html(p)
         if len(t) > 60 and not re.search(r"©|כל הזכויות|הרשמו|newsletter|cookies", t, re.I):
+            # live blogs and "related" boxes carry other stories: keep the opening, then only related paragraphs
+            if len(paras) >= 2 and key and not key & set(re.findall(r"[\u0590-\u05FFa-zA-Z0-9]{3,}", t)):
+                continue
             paras.append(t)
         if sum(len(x) for x in paras) > 1400:
             break
@@ -52,9 +56,16 @@ PROMPT = """הנה כתבות מכלי תקשורת שונים על אותו א�
 
 {articles}
 
-כתוב סיכום לאתר שמראה איך כל צד במפה התקשורתית מציג את האירוע. החזר JSON בלבד:
+כתוב סיכום לאתר שמראה איך כל צד במפה התקשורתית מציג את האירוע.
+כללים מחייבים:
+- רק עובדות, שמות ומספרים שמופיעים בכתבות. אסור להוסיף שום דבר מהידע שלך.
+- ציטוט או כינוי שאמר מישהו באירוע (פוליטיקאי, ארגון, דובר) מייחסים לו, לא לכלי התקשורת. נכון: "חיזבאללה כינה את ההחלטה בגידה". לא נכון: "מקורות השמאל מתארים את ההחלטה כבגידה".
+- המסגור של כל צד נכתב רק מתוך הכתבות של אותו צד. אם הכתבות של צד מסוים מדווחות עובדתית כמו כולם, כתוב: "סיקור עובדתי, דומה לשאר המקורות". אל תמציא הבדלים.
+- בלי ניחושים ("ייתכן", "כנראה"), בלי משפטים היפותטיים, ובלי הערות על כלי התקשורת עצמם (למשל "הציג כמבזק").
+- עברית תקנית, בלי שגיאות כתיב.
+החזר JSON בלבד:
 {{
- "title": "כותרת ניטרלית ועניינית, עד 12 מילים, אפשר בצורת שאלה שמציגה את המחלוקת",
+ "title": "כותרת עניינית ומדויקת, עד 12 מילים, כמו בעיתון רציני. בלי סימן שאלה ובלי 'מה קרה' / 'מה ידוע'",
  "slug_en": "3-6 English words describing the event, lowercase",
  "tag": "קטגוריה · נושא (למשל: ביטחון · לבנון)",
  "summary_center": "2-3 משפטים: מה קרה, רק עובדות שמופיעות ברוב הכתבות",
@@ -62,7 +73,7 @@ PROMPT = """הנה כתבות מכלי תקשורת שונים על אותו א�
  "summary_right": "1-2 משפטים: איך המקורות שנוטים ימינה ממסגרים את האירוע. אם אין כאלה, מחרוזת ריקה",
  "summary_center_frame": "1-2 משפטים: איך המקורות שבמרכז ממסגרים את האירוע. אם אין כאלה, מחרוזת ריקה",
  "common": "משפט אחד: מה מוסכם על כל המקורות",
- "dispute": "משפט אחד: מה נקודת המחלוקת או ההבדל בדגש בין המקורות. אם אין מחלוקת אמיתית, כתוב את ההבדל העיקרי בדגש",
+ "dispute": "משפט אחד: ההבדל האמיתי בין המקורות כפי שהוא עולה מהכתבות. אם כולם מדווחים את אותן עובדות בלי הבדל של ממש, כתוב: 'אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.'",
  "entities": ["עד 6 שמות מרכזיים באירוע: אנשים (שם מלא), ארגונים, מדינות ומקומות, באיות המקובל בעיתונות הישראלית"],
  "angles": [{{"n": מספר המקור, "angle": "משפט אחד על הזווית של המקור הזה", "title_he": "הכותרת של המקור הזה בעברית (תרגום אם היא באנגלית)"}}],
  "disagreement": מספר 0-10 עד כמה המקורות חלוקים בפרשנות
@@ -97,6 +108,49 @@ def _clean(s, limit=600):
     return s[:limit]
 
 
+CHECK = """אתה בודק עובדות קפדן. לפניך כתבות, ואחריהן טיוטת סיכום שנכתבה עליהן.
+
+{articles}
+
+טיוטה:
+{draft}
+
+עבור על כל שדה בטיוטה. מחק או תקן כל טענה, שם, מספר או ציטוט שלא מופיעים בכתבות, כל ציטוט שמיוחס לכלי תקשורת
+במקום לאדם או לארגון שאמר אותו, וכל הבדל בין הצדדים שלא באמת עולה מהכתבות. תקן שגיאות כתיב.
+אל תוסיף מידע חדש. אם שדה תקין, החזר אותו כמו שהוא. אם שדה ריק, השאר אותו ריק.
+החזר JSON בלבד עם אותם מפתחות: title, summary_center, summary_left, summary_center_frame, summary_right, common, dispute"""
+
+CHECK_KEYS = ("title", "summary_center", "summary_left", "summary_center_frame", "summary_right", "common", "dispute")
+
+
+def fact_check(res, articles):
+    """Second pass by the local model: drop anything the articles don't support. Never fails the story."""
+    import json as _json
+    draft = _json.dumps({k: res.get(k) or "" for k in CHECK_KEYS}, ensure_ascii=False, indent=1)
+    prompt = build_prompt(articles).split("כתוב סיכום לאתר")[0]
+    try:
+        fixed = generate_json(CHECK.format(articles=prompt, draft=draft), system=SYSTEM, temperature=0.1, retries=1)
+    except Exception as e:  # noqa: BLE001
+        log("summarize: fact-check failed, keeping draft:", e)
+        return res
+    for k in CHECK_KEYS:
+        v = fixed.get(k)
+        if isinstance(v, str) and (v.strip() or not res.get(k)) and len(v) <= max(len(str(res.get(k) or "")) * 2, 40):
+            if k in ("title", "summary_center") and not v.strip():
+                continue
+            res[k] = v
+    return res
+
+
+QUESTION_TAIL = re.compile(r"\s*[:\-–—]\s*(מה (קרה|ידוע|עומד מאחורי[^?]*|המשמעות[^?]*|המשמעויות[^?]*)|מה הסיבה|למה זה חשוב)\??\s*$")
+
+
+def tidy_title(title):
+    """No clickbait question tails ('...: מה קרה?')."""
+    t = QUESTION_TAIL.sub("", title or "").strip()
+    return t[:-1].strip() if t.endswith("?") and len(t.split()) > 4 else t
+
+
 def make_story(cluster):
     articles = [enrich(dict(a)) for a in cluster["articles"]]
     # leaning order: left, center, right, so the model sees both sides
@@ -105,6 +159,7 @@ def make_story(cluster):
     articles.sort(key=lambda a: order.get(srcs.get(a["source"], {}).get("lean"), 1))
     articles = articles[:8]
     res = generate_json(build_prompt(articles), system=SYSTEM)
+    res = fact_check(res, articles)
 
     b = bias(articles)
     angles, titles_he = {}, {}
@@ -122,7 +177,7 @@ def make_story(cluster):
         if a.get("lang") != "en" and srcs.get(a["source"], {}).get("lang") == "en" and i in titles_he:
             a["title_orig"], a["title"], a["lang"] = a["title"], titles_he[i], "en"
     today = dt.date.today().isoformat()
-    title = _clean(res.get("title"), 160) or cluster.get("event", "")
+    title = tidy_title(_clean(res.get("title"), 160)) or cluster.get("event", "")
     sid = f"{today}-{slugify_en(res.get('slug_en'), short_hash(title))}"
     image = next((a for a in articles if a.get("image")), None)
     story = {

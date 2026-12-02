@@ -29,6 +29,9 @@ WRITE = """זה קטע מפרסום של {inst} ({full}):
 
 כתוב תדריך מודיעין קצר בעברית, בסגנון מקצועי, מאופק ומדויק, כמו תדריך של אנליסט. בלי דרמה, בלי ניחושים
 ובלי קונספירציות. אל תוסיף שום עובדה, מספר, שם או ציטוט שלא מופיעים בקטע. ייחס את הטענות למכון ("לפי {inst}").
+כתוב רק על הנושא של הפרסום. אסור לכתוב על המכון עצמו, על השירותים, הפלטפורמות או סוגי הפרסומים שלו.
+אם בקטע אין ממצא או טענה של ממש (רק כותרת, תקציר כללי או תוכן של עמוד רשימה), החזר {{"skip": true}}.
+עברית תקנית, בלי שגיאות כתיב.
 החזר JSON בלבד:
 {{
  "headline": "כותרת חדה ועניינית, עד 10 מילים",
@@ -39,6 +42,8 @@ WRITE = """זה קטע מפרסום של {inst} ({full}):
 }}"""
 
 HEB = re.compile(r"[֐-׿]")
+# sentences about the institute itself, not the subject
+BOILER = re.compile(r"(מציע|מציעה|מציעים|מספק|מספקת|מפרסם|מפרסמת)\s+(ניתוח|ניתוחים|תובנות|חדשות|מעקב|באופן שוטף)|פלטפורמה של|מכון עצמאי|התכנים של|מכוני המחקר שלה")
 
 
 def _hebrew(text):
@@ -81,11 +86,14 @@ def run(n=None):
         except Exception as e:  # noqa: BLE001
             log("intel: brief failed:", e)
             continue
+        if res.get("skip") or len(a.get("text") or a.get("summary", "")) < 300:
+            log("intel: skipped (not enough substance):", a["title"][:60])
+            continue
         brief = {
             "headline": _clean(res.get("headline"), 140),
             "region": _clean(res.get("region"), 30),
             "bluf": _clean(res.get("bluf"), 400),
-            "points": [_clean(p, 260) for p in (res.get("points") or []) if p][:4],
+            "points": [_clean(p, 260) for p in (res.get("points") or []) if p and not BOILER.search(str(p))][:4],
             "watch": _clean(res.get("watch"), 260),
         }
         text = " ".join([brief["headline"], brief["bluf"]] + brief["points"])
