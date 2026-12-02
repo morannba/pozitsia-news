@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-02-turkey-f35-s400-trump",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-02",
+  "created": "2026-12-02T03:04",
+  "title": "טורקיה הסכימה לוותר על מערכות רוסיות: ארה\"ב תספק לה מטוסים מסוג F-35?",
+  "tag": "ביטחון · יחסים בינלאומיים",
+  "summary_center": "נשיא ארה\"ב דונלד טראמפ הודיע כי טורקיה הסכימה לוותר על מערכות הגנה אווירית רוסיות מסוג S-400, מה שמאפשר לארה\"ב לספק לה מטוסי F-35. ההסכמות הושגו לאחר פגישות בין נציגים אמריקאים וטורקיים.",
+  "summary_left": "הארץ הדגישה את הפגישה בין טראמפ וארדואן וועידת נאט״ו, ואת העובדה שמדובר בהחלטה שנדונה בעבר. הכתבה מציינת גם התנגדות ישראלית קודמת לאפשרות מכירת המטוסים לטורקיה.",
+  "summary_right": "",
+  "common": "כל המקורות מדווחים על הסכמה בין טורקיה וארה\"ב בנוגע למטוסי F-35 ווויתור על מערכות S-400.",
+  "dispute": "הדגש השונה הוא במידת החשיבות: 'מעריב' מתייחסת לחדשות כאל \"מבזק חדשות\", בעוד שהארץ מציגה זאת כחלק מהמשך התפתחויות ארוכות.",
+  "entities": [
+    "דונלד טראמפ",
+    "רג׳פ טאיפ ארדואן",
+    "טורקיה",
+    "ארה\"ב",
+    "נאט״ו",
+    "מערכת S-400"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 25,
+    "c": 75,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-3273-d4e3-a3a6-f37b173e0000/32/f7/d3b184dc40a49a34c541cb1c6693/350570.jpg?precrop=2200,1280,x0,y71&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/000001a2-3273-d4e3-a3a6-f37b173e0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "טראמפ: נספק לטורקיה מטוסי F-35, היא הסכימה לוותר על מערכות הגנה רוסיות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/000001a2-3273-d4e3-a3a6-f37b173e0000",
+      "author": "רויטרס",
+      "published": "2026-12-01T16:32:13+00:00",
+      "angle": "הארץ מתמקדת בהשלכות הפוליטיות והדיפלומטיות של ההחלטה, תוך ציון התנגדות ישראלית קודמת."
+    },
+    {
+      "source": "toi",
+      "title": "טראמפ: טורקיה הסכימה לוותר על מערכות טילי S-400 רוסיות, מה שפותח את הדרך לעסקת מטוסים F-35",
+      "title_orig": "Trump says Turkey agreed to scrap Russian S-400s, paving way for F-35 deal",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/trump-says-turkey-agreed-to-scrap-russian-s-400s-paving-way-for-f-35-deal/",
+      "author": "",
+      "published": "2026-12-01T18:34:39+00:00",
+      "angle": "Times of Israel מתארת את ההסכמה כהתקדמות לעבר עסקת מטוסים."
+    },
+    {
+      "source": "ynet",
+      "title": "טראמפ: \"נספק לטורקיה מטוסי F-35, הם הסכימו להיפטר ממערכות ההגנה הרוסיות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1xwsd21ml",
+      "author": "",
+      "published": "2026-12-01T16:29:45+00:00",
+      "angle": "ynet מדגיש את הדאגה בישראל מההסכמה."
+    },
+    {
+      "source": "maariv",
+      "title": "טראמפ: \"נספק לטורקיה מטוסי F-35, היא הסכימה לוותר על מערכות ה-S-400\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394329",
+      "author": "",
+      "published": "2026-12-01T16:27:05+00:00",
+      "angle": "מעריב מציגה את החדשות כ\"מבזק חדשות\"."
+    }
+  ],
+  "published_at": "2026-12-02T03:39",
+  "auto": true
+}

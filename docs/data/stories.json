@@ -1,5 +1,247 @@
 [
  {
+  "id": "2026-12-02-turkey-f35-s400-trump",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-turkey-f35-s400-trump.html",
+  "title": "טורקיה הסכימה לוותר על מערכות רוסיות: ארה\"ב תספק לה מטוסים מסוג F-35?",
+  "tag": "ביטחון · יחסים בינלאומיים",
+  "entities": [
+   "דונלד טראמפ",
+   "רג׳פ טאיפ ארדואן",
+   "טורקיה",
+   "ארה\"ב",
+   "נאט״ו",
+   "מערכת S-400"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "נשיא ארה\"ב דונלד טראמפ הודיע כי טורקיה הסכימה לוותר על מערכות הגנה אווירית רוסיות מסוג S-400, מה שמאפשר לארה\"ב לספק לה מטוסי F-35. ההסכמות הושגו לאחר פגישות בין נציגים אמריקאים וטורקיים.",
+  "frames": {
+   "left": "הארץ הדגישה את הפגישה בין טראמפ וארדואן וועידת נאט״ו, ואת העובדה שמדובר בהחלטה שנדונה בעבר. הכתבה מציינת גם התנגדות ישראלית קודמת לאפשרות מכירת המטוסים לטורקיה.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/000001a2-3273-d4e3-a3a6-f37b173e0000",
+    "published": "2026-12-01T16:32:13+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/trump-says-turkey-agreed-to-scrap-russian-s-400s-paving-way-for-f-35-deal/",
+    "published": "2026-12-01T18:34:39+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1xwsd21ml",
+    "published": "2026-12-01T16:29:45+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394329",
+    "published": "2026-12-01T16:27:05+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-coalition-negotiations-update",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-coalition-negotiations-update.html",
+  "title": "ראשי גוש השינוי נפגשו: האם הגיע להסכם קואליציוני?",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "יאיר לפיד",
+   "אביגדור ליברמן",
+   "יהדות התורה",
+   "יצחק הרצוג"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "ראשי מפלגות גוש השינוי (בהשתתפות גדי איזנקוט, נפתלי בנט, יאיר לפיד ואביגדור ליברמן) נפגשו הערב ודנו בהכנות להשבעת ממשלה חדשה. הפגישה הסתיימה לאחר שעה והוציאו הודעה משותפת בנושא. גורמים ביהדות התורה דיווחו על התקדמות, אך עדיין נדרשות שעות לסגירת הקצוות.",
+  "frames": {
+   "left": "דבר מדווח כי איזנקוט מתכוון לפעול להבאת ממשלה לאישור הכנסת בהקדם, ואף לשלב את יהדות התורה בממשלה לפני ההשבעה.",
+   "right": "סרוגים מציינים שהפגישה הסתיימה ללא הכרזה על 'עלה בידו' ומתמקדים בעובדה שהיא נמשכה פחות משעה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710206/",
+    "published": "2026-12-01T12:12:48+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-d62a26217c232a1032.htm",
+    "published": "2026-12-01T18:04:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017637-אחרי-הפגישה-הקצרה-ראשי-גוש-השינוי-בהצהרה",
+    "published": "2026-12-01T20:06:58+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-lebanon-hezbollah-protests-violence",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-lebanon-hezbollah-protests-violence.html",
+  "title": "לבנון: החלטה ממשלתית על תיק חיזבאללה מעוררת מחאה אלימה",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "חיזבאללה",
+   "לבנון",
+   "ביירות",
+   "נוואף סלאם",
+   "וויסאם עלי",
+   "דאחיה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "ממשלת לבנון העבירה את תיק חקירת משאית חומרי נפץ, המיוחסת לחיזבאללה, למועצה השיפוטית העליונה. ההחלטה הובילה למחאות רחבות היקף בדאחיה של ביירות ולחסימות כבישים, במהלכן נדרס חייל לבנוני למוות.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מתמקדים בהצגת ההתנגדות להעברת התיק כניסיון של חיזבאללה למנוע חשיפת בכירים בארגון, ומתייחסים לכך כתכתיף זר."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rywr2u317g",
+    "published": "2026-12-01T17:40:45+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21976029",
+    "published": "2026-12-01T17:18:01+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017600-חסר-תקדים-ממשלת-לבנון-ראש-בראש-נגד",
+    "published": "2026-12-01T14:23:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-protest-violence-jerusalem",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-protest-violence-jerusalem.html",
+  "title": "עיתונאים נפגעו בהפגנת ימין בירושלים: מה קרה?",
+  "tag": "חדשות · פוליטיקה",
+  "entities": [
+   "יואלי ברים",
+   "יובל שגב",
+   "חדשות 13",
+   "הכנסת",
+   "ירושלים",
+   "בנימין נתניהו"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "מפגינים תקפו באלימות צוות חדשות 13 במהלך הפגנת ימין מול הכנסת בירושלים. בין המותקפים נמצאו הכתבים יואלי ברים ויובל שגב. חברת החדשות גינתה את התקיפה ודרשה מהמשטרה לפעול.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים כי ההפגנה נערכה כנגד הקמת ממשלה בתמיכת מפלגות ערביות, ומציינים את נאום האזהרה של ראש הממשלה בנימין נתניהו בהקשר זה."
+  },
+  "sources": [
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/21976843",
+    "published": "2026-12-01T19:07:10+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017631-קריאות-שבר-נתניהו-מזהיר-מאסון-בהפגנת",
+    "published": "2026-12-01T18:49:57+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143515",
+    "published": "2026-12-01T18:49:39+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-hamas-air-force-deputy-eliminated",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-hamas-air-force-deputy-eliminated.html",
+  "title": "צה\"ל ושב\"כ חיסלו: מי היה מחמד סלימאן סטרי ומה תפקידו?",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "מחמד סלימאן מוסא סטרי",
+   "חמאס",
+   "צה\"ל",
+   "שב\"כ",
+   "חאן יונס",
+   "המערך האווירי של חמאס"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "צה\"ל ושב\"כ חיסלו את מחמד סלימאן מוסא סטרי, סגן ראש המערך האווירי של חמאס, בתקיפה בחאן יונס. סטרי היה אחראי על פיתוח כטב\"מים ורחפנים, והשתתף בהכוונת פיגועים נגד ישראל ובשיקום יכולות חמאס.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו את החיסול כ'סגירת מעגל משמעותית', תוך ציון תפקידו של סטרי בפיתוח אמצעי לחימה ושיקום יכולות חמאס."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710309/",
+    "published": "2026-12-01T19:30:05+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394385",
+    "published": "2026-12-01T19:21:11+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017634-צהל-מאשר-חוסל-סגן-ראש-המערך-האווירי-של",
+    "published": "2026-12-01T19:20:25+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143520",
+    "published": "2026-12-01T19:16:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-church-arson-vandalism-west-bank",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-church-arson-vandalism-west-bank.html",
