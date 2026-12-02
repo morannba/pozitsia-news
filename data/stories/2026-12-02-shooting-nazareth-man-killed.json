@@ -21,13 +21,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 29,
-    "c": 28,
-    "r": 43,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -105,8 +105,19 @@
       "author": "מערכת היום",
       "published": "2026-12-02T03:11:51+00:00",
       "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "אירוע ירי בנצרת: גבר כבן 50 נורה למוות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017643-אירוע-ירי-בנצרת-גבר-כבן-50-נורה-למוות",
+      "author": "",
+      "published": "2026-12-02T05:13:14+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T09:48",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-02T11:56"
 }

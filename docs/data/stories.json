@@ -1,5 +1,246 @@
 [
  {
+  "id": "2026-12-02-yesh-atid-appointments-environment-foreign",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-yesh-atid-appointments-environment-foreign.html",
+  "title": "מינויים ביש עתיד: תיבון לשר סביבה, בן ברק לסגן שר חוץ?",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "נעם תיבון",
+   "רם בן ברק",
+   "מירב כהן",
+   "יאיר לפיד",
+   "גדי איזנקוט",
+   "נפתלי בנט"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "יש עתיד הודיעה על מינויים: נעם תיבון יהיה השר להגנת הסביבה ורם בן ברק ימונה לסגן שר החוץ. מירב כהן ויתרה על הצעה לתפקיד סגנית שר.",
+  "frames": {
+   "left": "הכתבות מציינות כי פיליבסטר של 12 שעות מנע את כינוס הוועדות לביטול חוקי ההפיכה המשטרית, ובמקביל נתלו מודעות נגד חבר הכנסת בן שטרית.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/000001a2-3572-d445-a3ab-f7fbcfdb0000",
+    "published": "2026-12-02T06:30:46+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkf9a94t1mx",
+    "published": "2026-12-02T06:33:14+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-police-protest-restrictions-kohanah",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-police-protest-restrictions-kohanah.html",
+  "title": "משמרות מחאה מוגבלות: האם המשטרה מצנזרת את המחאה ליד ביתו של כהנא?",
+  "tag": "פוליטיקה · חופש הביטוי",
+  "entities": [
+   "מתן כהנא",
+   "בית גמליאל",
+   "הממשלה הישראלית",
+   "ערוץ 7",
+   "הארץ"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "המשטרה הגבילה את קיום ההפגנות ביישוב בית גמליאל, שם מתגורר יו\"ר הכנסת מתן כהנא. על פי המסמך, מותרות רק \"משמרות מחאה שקטות\" של עד חמישה משתתפים, וההפגנות מוגבלות לימים מסוימים ולשעות ספציפיות.",
+  "frames": {
+   "left": "הכתבה בהארץ מציינת שהגבלות אלו הוטלו רק ליד ביתו של כהנא, בניגוד למחאות דומות שנערכו מול בתיהם של חברי הכנסת איזנקוט ואחרים.",
+   "right": "ערוץ 7 מתאר את ההגבלות כ\"איסור חריג\" על הפגנות ביישוב מגוריו של יו\"ר הכנסת."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/000001a2-3323-d763-a5aa-7bbfc0280000",
+    "published": "2026-12-02T04:00:44+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143596",
+    "published": "2026-12-02T07:25:37+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-hannukah-overseas-terrorism-warning",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-hannukah-overseas-terrorism-warning.html",
+  "title": "המטה לביטחון הלאומי מזהיר: אירועי חנוכה בעולם עלולים להיות יעד לפיגוע?",
+  "tag": "ביטחון · חגים",
+  "entities": [
+   "המטה לביטחון לאומי",
+   "איראן",
+   "חנוכה",
+   "ישראלים",
+   "יהודים",
+   "חוף בונדיי"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "המטה לביטחון הלאומי (מל”ל) פרסם אזהרה לקראת חג החנוכה, וציין כי אירועי החג ברחבי העולם עלולים להיות יעד לפגיעה בישראלים וביהודים. האזהרה מגיעה על רקע המתיחות עם איראן ושלוחיה, ומפני יוזמות מקומיות אפשריות.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו את העובדה שחגי ישראל מהווים עיתוי מועדף על גורמי טרור, תוך ציון פיגועי הטרור שאירעו בעבר בחנוכה וביום כיפור."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964125",
+    "published": "2026-12-02T08:02:54+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-b2c9647d6c532a1026.htm",
+    "published": "2026-12-02T08:02:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394502",
+    "published": "2026-12-02T07:59:46+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2777110/",
+    "published": "2026-12-02T08:27:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21979083",
+    "published": "2026-12-02T08:02:31+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017660-לקראת-חנוכה-המלל-באזהרה-ליהודים-ברחבי",
+    "published": "2026-12-02T08:01:23+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-state-auditor-election-parliament",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-state-auditor-election-parliament.html",
+  "title": "בחירת מבקר המדינה: הכנסת מתכנסת לבחירה לאחר ביטול תוצאות קודמות?",
+  "tag": "פוליטיקה · בחירות",
+  "entities": [
+   "יוסף אלרון",
+   "מיכאל ראבילו",
+   "כנסת ישראל",
+   "בג\"ץ",
+   "מתן כהנא",
+   "יונתן שלו"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "הכנסת צפויה היום (רביעי) לבחור את מבקר המדינה, השופט בדימוס יוסף אלרון. הבחירה מתקיימת לאחר שתוצאות הבחירות הקודמות בוטלו על ידי בג\"ץ בעקבות טענות לפגיעה בחשאיות ההצבעה, ומיכאל ראבילו הסיר את מועמדותו.",
+  "frames": {
+   "left": "הארץ מתמקדת בהדגשת הכשלים וההסתרה שהתרחשו בתהליך הבחירות הקודמות, תוך רמיזה ללחצים פוליטיים שהשפיעו על התנהלות המערכת.",
+   "right": "מקורות ימין מדגישים את העובדה שהבחירה מתקיימת לאחר תקופה ארוכה של מחלוקות משפטיות, ואת הסרת מועמדותו של ראבילו כתוצאה מהדחייה בבג\"ץ. הם מציינים גם את הברכות לחברי הכנסת החדשים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-01/ty-article-opinion/.premium/000001a2-30ef-df92-a1ff-71ef0ee00000",
+    "published": "2026-12-01T11:02:36+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1820455/",
+    "published": "2026-12-02T08:32:30+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2776836/",
+    "published": "2026-12-02T06:28:30+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/21977615",
+    "published": "2026-12-02T05:59:53+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-russia-iran-missile-development",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-russia-iran-missile-development.html",
+  "title": "רוסיה מסייעת לאיראן בפיתוח טילים בין-יבשתיים: מה המשמעויות?",
+  "tag": "ביטחון · המזרח התיכון",
+  "entities": [
+   "רוסיה",
+   "איראן",
+   "ארצות הברית",
+   "וול סטריט ג'ורנל",
+   "אנרגומאש",
+   "רוסקוסמוס"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "רוסיה מספקת לאיראן ידע טכנולוגי ורכיבים לפיתוח טילים בליסטיים בין-יבשתיים, כך על פי גורמים מערביים. שיתוף הפעולה כולל חברות רוסיות ממשלתיות כמו אנרגומאש וטכנומאש, ואיראן ערכה ניסוי ראשון במרץ 2025 בסיוע רוסי.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים את הסיוע הרוסי לאיראן כחלק ממאמץ להפגין תמיכה במשטר האיראני, תוך ציון נזקים שספגה תוכנית הטילים האיראנית בעקבות פעולות של ישראל וארה\"ב."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-1f68a914ab532a1026.htm",
+    "published": "2026-12-02T07:49:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21979061",
+    "published": "2026-12-02T08:04:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1820275/",
+    "published": "2026-12-02T07:48:05+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-police-chase-injuries-illegal-aliens",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-police-chase-injuries-illegal-aliens.html",
@@ -71,9 +312,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "המשקיע האמריקני וורן באפט הלך לעולמו בגיל 96. הוא נחשב לאחד המשקיעים המצליחים והמשפיעים בהיסטוריה, והפך את חברת ברקשייר האת'וויי מחברת טקסטיל כושלת לאימפריה כלכלית בשווי של מעל לטריליון דולר.",
   "frames": {
@@ -128,6 +369,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1820137/",
     "published": "2026-12-01T23:24:55+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710347/",
+    "published": "2026-12-02T06:41:58+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21977781",
+    "published": "2026-12-01T23:16:10+00:00"
    }
   ]
  },
@@ -149,7 +402,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "גבר בשנות ה-50 לחייו נורה למוות בנצרת. צוות מד\"א קבע את מותו בזירת האירוע, המשטרה פתחה בחקירה וסריקות לאיתור חשודים. הרקע לירי הוא פלילי.",
   "frames": {
@@ -198,6 +451,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/crime/article/21977910",
     "published": "2026-12-02T03:11:51+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017643-אירוע-ירי-בנצרת-גבר-כבן-50-נורה-למוות",
+    "published": "2026-12-02T05:13:14+00:00"
    }
   ]
  },
@@ -216,8 +475,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 0,
-   "center": 0,
-   "right": 2
+   "center": 1,
+   "right": 4
   },
   "summary": "שר התקשורת שלמה קרעי שבר את שיא הנאום הארוך ביותר בתולדות הכנסת, ונאם במשך כ-12 שעות בין יום שלישי לרביעי. הוא עלה לדוכן במסגרת דיון מיוחד לכבוד יום ההוקרה לפצועי מערכות ישראל, וניצל את מעמדו כדי לעכב הליכי חקיקה.",
   "frames": {
@@ -236,6 +495,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/21977942",
     "published": "2026-12-02T04:04:04+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2776820/",
+    "published": "2026-12-02T06:06:30+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkofjq6jme",
+    "published": "2026-12-02T05:43:44+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017640-יותר-מ-12-שעות-על-הדוכן-השיא-ההיסטורי-של",
+    "published": "2026-12-02T04:26:53+00:00"
    }
   ]
  },
@@ -341,28 +618,34 @@
   "id": "2026-12-02-lebanon-hezbollah-protests-violence",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-lebanon-hezbollah-protests-violence.html",
-  "title": "לבנון: החלטה ממשלתית על תיק חיזבאללה מעוררת מחאה אלימה",
+  "title": "לבנון: הפגנות סוערות בעקבות החלטה משפטית על הברחת חומרי נפץ?",
   "tag": "ביטחון · לבנון",
   "entities": [
    "חיזבאללה",
    "לבנון",
    "ביירות",
+   "ישראל",
    "נוואף סלאם",
-   "וויסאם עלי",
-   "דאחיה"
+   "וויסאם עלי"
   ],
-  "disagreement": 6,
+  "disagreement": 7,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
-   "right": 2
+   "right": 3
   },
-  "summary": "ממשלת לבנון העבירה את תיק חקירת משאית חומרי נפץ, המיוחסת לחיזבאללה, למועצה השיפוטית העליונה. ההחלטה הובילה למחאות רחבות היקף בדאחיה של ביירות ולחסימות כבישים, במהלכן נדרס חייל לבנוני למוות.",
+  "summary": "ממשלת לבנון העבירה לערכאה שיפוטית מיוחדת את התיק של 13 נאשמים בהברחת חומרי נפץ, כשלטענת חיזבאללה החומרים היו מיועדים לפגיעה בישראל. בעקבות ההחלטה התרחשו הפגנות סוערות בביירות, במהלכן נדרס וחייל לבנוני נהרג.",
   "frames": {
-   "left": "",
-   "right": "מקורות ימין מתמקדים בהצגת ההתנגדות להעברת התיק כניסיון של חיזבאללה למנוע חשיפת בכירים בארגון, ומתייחסים לכך כתכתיף זר."
+   "left": "מקורות השמאל מתארים את ההחלטה כ'בגידה במולדת', ומדגישים את המתיחות הפוליטית הגוברת במדינה בעקבות המחאה.",
+   "right": "מקורות הימין מדגישים כי מדובר ב'תכתיבים זרים' וכי ההחלטה מהווה 'מכה קשה לחיזבאללה', תוך התמקדות בחשש שהיא תרחיב את מעגל הנתבעים."
   },
   "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-02/ty-article/.premium/000001a2-359a-df92-a1ff-75ff27030000",
+    "published": "2026-12-02T07:37:45+00:00"
+   },
    {
     "outlet": "ynet",
     "lean": "center",
@@ -380,6 +663,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017600-חסר-תקדים-ממשלת-לבנון-ראש-בראש-נגד",
     "published": "2026-12-01T14:23:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-916810",
+    "published": "2026-12-02T08:15:25+00:00"
    }
   ]
  },
