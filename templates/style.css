@@ -282,3 +282,4 @@ footer.site a { color: #777; margin: 0 6px; }
 .ib-source a { color: #9CCBFF; }
 .intel-page .note { color: #7E93A8; margin-top: 16px; font-size: 12.5px; }
 @media (max-width: 640px) { .ir-item.big img { width: 96px; height: 72px; } .ib-title { font-size: 25px; } }
+.nav-logo .beta { font-size: 10px; font-weight: 700; color: #8A6100; background: #FFF4D6; border: 1px solid #F0D58A; border-radius: 10px; padding: 1px 6px; margin-right: 6px; vertical-align: super; letter-spacing: 0; }

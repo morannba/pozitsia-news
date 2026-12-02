@@ -175,7 +175,7 @@ def head(title, desc, path, image="", kind="website", extra=""):
 def nav(active=""):
     def link(href, text, key):
         return f'<a class="nav-link{" on" if active == key else ""}" href="{href}">{text}</a>'
-    return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span></a>'
+    return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span><sup class="beta">בטא</sup></a>'
             f'<div class="nav-links">{link("/machloket.html", "מחלוקות השבוע", "dis")}'
             f'{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
             f'{link("/data/", "דאטה", "data")}{link("/about.html", "איך זה עובד", "about")}</div></nav>')
