@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-02-rusi-2f9eed",
+  "type": "intel",
+  "date": "2026-12-02",
+  "created": "2026-12-02T09:47",
+  "institute": "rusi",
+  "institute_name": "RUSI",
+  "institute_full": "Royal United Services Institute",
+  "title_orig": "Defence of Maritime Critical Infrastructure with Subsea Telemetry",
+  "link": "https://www.rusi.org/explore-our-research/publications/rusi-defence-systems/defence-maritime-critical-infrastructure-subsea-telemetry",
+  "published": "2026-12-01T00:00:00+00:00",
+  "image": {
+    "url": "https://ik.imagekit.io/po8th4g4eqj/production/tr:h-630,w-1200/Subsea-Cable-Signpost.jpg",
+    "credit": "RUSI",
+    "credit_link": "https://www.rusi.org/explore-our-research/publications/rusi-defence-systems/defence-maritime-critical-infrastructure-subsea-telemetry"
+  },
+  "headline": "שימוש בסיבים אופטיים תת-ימיים לאיתור פגיעה בתשתיות ימיות",
+  "region": "גלובלי",
+  "bluf": "לפי RUSI, ניתן להשתמש בסיבי כבלים תת-ימיים קיימים כאמצעי לגילוי מהיר של פעולות חבלה וזיהוי מקורן.",
+  "points": [
+    "RUSI מציעה שימוש בטכנולוגיית מדידות אקוסטיות בכבלי סיבים תת-ימיים במקום פטרולים ימיים קונבנציוניים.",
+    "השיטה מאפשרת זיהוי וייחוס של פעולות חבלה תוך דקות ספורות.",
+    "RUSI מציעה שימוש בטכנולוגיה זו כחלופה לפעילות צבאית שוטפת (לדוגמה, פריגטות).",
+    "הפרסום מציין כי RUSI היא מכון עצמאי העוסק במחקר בתחומי ביטחון וביחסים בינלאומיים."
+  ],
+  "watch": ""
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-02-police-chase-injuries-illegal-aliens",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-02",
+  "created": "2026-12-02T09:44",
+  "title": "מרדף משטרתי: תשעה נפצעו, הנהג נמלט – מה היו הנסיבות?",
+  "tag": "פלילים · ביטחון פנים",
+  "summary_center": "שוטרים החלו במרדף אחר רכב ברמת גן, במהלכו ירו לעבר הגלגלים והרכב התהפך. תשעה שוהים בלתי חוקיים נפצעו, הנהג נמלט מהמקום. מרדף נוסף התקיים ליד מעלה אדומים, בו רכב פרץ מחסום משטרתי.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין מתמקדים בסיכון שנוצר לציבור כתוצאה מנהיגת הרכב ומתארים את הנוסעים כ'פלסטינים'.",
+  "common": "כל המקורות מסכימים על העובדה שהתרחש מרדף משטרתי, רכב התהפך ותשעה אנשים נפצעו.",
+  "dispute": "הבדל עיקרי הוא במיסוד הנושא: מקורות ימין מתייחסים לנוסעים כ'פלסטינים', בעוד שמקורות אחרים מציינים שהם שוהים בלתי חוקיים.",
+  "entities": [
+    "רמת גן",
+    "מעלה אדומים",
+    "אל-עיזרייה",
+    "המשטרה"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/rygkFahJQe/rygkFahJQe_0_0_1280_720_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/skjtzetymx"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "ליל מרדפים: 9 שב\"חים נפצעו בהתהפכות בכביש 5, נהג ניסה לפגוע בניידת ליד מעלה אדומים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/skjtzetymx",
+      "author": "",
+      "published": "2026-12-02T02:16:50+00:00",
+      "angle": "ynet מתאר את האירוע כ'ליל מרדפים'."
+    },
+    {
+      "source": "maariv",
+      "title": "מרדף משטרתי וירי לעבר רכב שב\"חים: תשעה נפצעו, הנהג נמלט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394422",
+      "author": "",
+      "published": "2026-12-01T22:18:04+00:00",
+      "angle": "מעריב מציג את הכותרת 'מרדף משטרתי וירי לעבר רכב שב\"חים'."
+    },
+    {
+      "source": "c14",
+      "title": "9 שב\"חים נפצעו בהתהפכות רכב במהלך מרדף משטרתי – הנהג נמלט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1820147/",
+      "author": "אפרת ברינר",
+      "published": "2026-12-02T04:06:11+00:00",
+      "angle": "ערוץ 14 מדגיש את הסיכון לציבור כתוצאה מנסיעת הנהג."
+    },
+    {
+      "source": "inn",
+      "title": "נהג פרץ מחסום משטרתי סמוך למעלה אדומים וניסה לפגוע בניידת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143544",
+      "author": "",
+      "published": "2026-12-02T00:24:31+00:00",
+      "angle": "ערוץ 7 מתמקד בניסיונו של נהג לפגוע בשוטרים."
+    },
+    {
+      "source": "israelhayom",
+      "title": "השוטרים ירו, הרכב התהפך - הנהג ברח והשאיר 9 פלסטינים פצועים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/21977762",
+      "author": "אבי כהן",
+      "published": "2026-12-01T22:34:47+00:00",
+      "angle": "ישראל היום מתמקד בזהות הנוסעים כ'פלסטינים'."
+    }
+  ],
+  "published_at": "2026-12-02T09:48",
+  "auto": true
+}

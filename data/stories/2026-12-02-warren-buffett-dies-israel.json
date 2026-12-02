@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-02-warren-buffett-dies-israel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-02",
+  "created": "2026-12-02T09:43",
+  "title": "וורן באפט הלך לעולמו: מה היה כלכלתו והקשר שלו לישראל?",
+  "tag": "כלכלה · עסקים",
+  "summary_center": "המשקיע האמריקני וורן באפט הלך לעולמו בגיל 96. הוא נחשב לאחד המשקיעים המצליחים והמשפיעים בהיסטוריה, והפך את חברת ברקשייר האת'וויי מחברת טקסטיל כושלת לאימפריה כלכלית בשווי של מעל לטריליון דולר.",
+  "summary_left": "הכתבות מציינות את תרומתו של באפט לצדקה, כולל ייסוד ארגון Giving Pledge ששידל מיליארדרים לתרום חלק מונם.",
+  "summary_right": "הכתבות מדגישות את ההצלחה הכלכלית שלו ואת השינוי שעשה בעולם ההשקעות, תוך ציון רכישת חברת Iscar הישראלית כחלק מהפעילות העסקית שלו.",
+  "common": "לכולם ברור שמדובר באדם משפיע מאוד שהותיר חותם על עולם הכלכלה וההשקעות.",
+  "dispute": "בעוד שכולם מסכימים על גודל ההצלחה הכלכלית, הדגשים השתנו: חלק התמקדו בתרומה החברתית שלו וחלק בהישגים העסקיים ובקשר לישראל.",
+  "entities": [
+    "וורן באפט",
+    "ברקשייר האת'וויי",
+    "Iscar",
+    "Giving Pledge",
+    "ארה\"ב",
+    "ישראל"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 12,
+    "c": 38,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a0-b505-d656-a1b9-fd77f5890000/9c/9c/9669ab6246e8a94fdfbfaf5a6dbe/835004.jpg?precrop=1831,1064,x0,y197&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-02/ty-article/000001a2-33ed-d763-a5aa-7bfdab170000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איש העסקים וורן באפט מת בגיל 96",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-02/ty-article/000001a2-33ed-d763-a5aa-7bfdab170000",
+      "author": "רויטרס",
+      "published": "2026-12-01T23:29:39+00:00",
+      "angle": "הכתבה מתמקדת בהיבטים האישיים והחברתיים של באפט, תוך הדגשת תרומתו לצדקה."
+    },
+    {
+      "source": "ynet",
+      "title": "סוף עידן בוול סטריט: המיליארדר והמשקיע האגדי וורן באפט הלך לעולמו בגיל 96",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sjf8pr3jqg",
+      "author": "",
+      "published": "2026-12-01T23:30:02+00:00",
+      "angle": "הכתבה מדגישה את ההצלחה הכלכלית שלו ואת הקשר הישראלי דרך רכישת Iscar."
+    },
+    {
+      "source": "n12",
+      "title": "המיליארדר והמשקיע האגדי וורן באפט מת בגיל 96",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-7c35b02cca332a1032.htm",
+      "author": "",
+      "published": "2026-12-01T23:20:00+00:00",
+      "angle": "הכתבה מתמקדת בהישגים העסקיים שלו ובשינוי שחולל בעולם ההשקעות."
+    },
+    {
+      "source": "maariv",
+      "title": "איש העסקים וורן באפט מת בגיל 96",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394423",
+      "author": "",
+      "published": "2026-12-01T23:17:42+00:00",
+      "angle": "הכתבה מציגה את האירוע כחלק ממערך חדשות רחב יותר."
+    },
+    {
+      "source": "srugim",
+      "title": "סוף עידן בוול סטריט: וורן באפט הלך לעולמו בגיל 96",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017639-סוף-עידן-בוול-סטריט-וורן-באפט-הלך-לעולמו",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-02T04:21:15+00:00",
+      "angle": "הכתבה מדגישה את ההצלחה הכלכלית שלו ואת השינוי שעשה בעולם ההשקעות."
+    },
+    {
+      "source": "jpost",
+      "title": "המשקיע האגדי וורן באפט הלך לעולמו: 'האורקל מ Omaha' ששיבח את Iscar",
+      "title_orig": "Warren Buffett, the ‘Oracle of Omaha’ who bet big on Israel’s Iscar, dies at 96",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-916801",
+      "author": "",
+      "published": "2026-12-02T01:24:32+00:00",
+      "angle": "הכתבה מתמקדת בהשפעה שלו על עולם העסקים והקשר לישראל דרך רכישת Iscar."
+    },
+    {
+      "source": "inn",
+      "title": "המיליארדר וורן באפט הלך לעולמו בגיל 96",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143542",
+      "author": "",
+      "published": "2026-12-01T23:25:33+00:00",
+      "angle": "הכתבה מציגה את האירוע כחלק ממערך חדשות רחב יותר."
+    },
+    {
+      "source": "c14",
+      "title": "סוף עידן: המשקיע האגדי וורן באפט הלך לעולמו בגיל 96",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1820137/",
+      "author": "יצחק אבוחצירא",
+      "published": "2026-12-01T23:24:55+00:00",
+      "angle": "הכתבה מדגישה את ההצלחה הכלכלית שלו ואת השינוי שעשה בעולם ההשקעות."
+    }
+  ],
+  "published_at": "2026-12-02T09:48",
+  "auto": true
+}

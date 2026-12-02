@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-02-shooting-nazareth-man-killed",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-02",
+  "created": "2026-12-02T09:35",
+  "title": "אירוע ירי קטלני בנצרת: גבר כבן 50 נהרג, מה ידוע?",
+  "tag": "פלילים · צפון",
+  "summary_center": "גבר בשנות ה-50 לחייו נורה למוות בנצרת. צוות מד\"א קבע את מותו בזירת האירוע, המשטרה פתחה בחקירה וסריקות לאיתור חשודים. הרקע לירי הוא פלילי.",
+  "summary_left": "מקורות השמאל מציינים כי בין הפצועים עבריין מוכר מהמרכז, ומדגישים את העובדה שמדובר בקורבן נוסף מתוך גל של רציחות בישראל, כאשר רוב הקורבנות הם חברה ערבית.",
+  "summary_right": "מקורות הימין מתמקדים בתיאור הזירה ובפעולות הצוותים הרפואיים והמשטרה. חלקם מציינים את העובדה שהזהות של הקורבן עדיין לא התבררה, ומדגישים את גל האלימות הפלילית המתמשך.",
+  "common": "כל המקורות מדווחים על אירוע ירי קטלני בנצרת בו נהרג גבר כבן 50 והרקע הוא פלילי.",
+  "dispute": "מקורות השמאל מדגישים את הקשר בין האירוע לרצח של חברי חברה ערבית, בעוד שמקורות הימין מתמקדים בתיאור הזירה ופעולות הצוותים המטפלים.",
+  "entities": [
+    "נצרת",
+    "משטרת ישראל",
+    "מד\"א",
+    "הארץ",
+    "מעריב",
+    "ynet"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 29,
+    "c": 28,
+    "r": 43,
+    "count": {
+      "left": 2,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-34c1-d763-a5aa-7cfdecb50000/8a/4c/d9be2c8a4b689f905e459b85b02d/whatsapp-image-2026-12-02-at-06-44-05.jpeg?precrop=1981,1152,x33,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/law/2026-12-02/ty-article/000001a2-34c1-d763-a5aa-7cfdecb50000"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "חשד לרצח: אדם בן כ-50 נהרג באירוע ירי בנצרת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/710333/",
+      "author": "",
+      "published": "2026-12-02T04:29:22+00:00",
+      "angle": "דבר מתמקד בפתיחת חקירה של המשטרה."
+    },
+    {
+      "source": "haaretz",
+      "title": "מד\"א: גבר בשנות החמישים לחייו נורה למוות בנצרת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-12-02/ty-article/000001a2-34c1-d763-a5aa-7cfdecb50000",
+      "author": "דיאא חאג' יחיא",
+      "published": "2026-12-02T03:19:11+00:00",
+      "angle": "הארץ מדגיש את ההיבט הסטטיסטי של הרציחות בישראל ואת הקשר לחברה הערבית."
+    },
+    {
+      "source": "maariv",
+      "title": "עוד קורבן לאירוע ירי: צוותי מד\"א נאלצו לקבוע את מותו של גבר בן 50 בנצרת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394425",
+      "author": "",
+      "published": "2026-12-02T03:53:51+00:00",
+      "angle": ""
+    },
+    {
+      "source": "ynet",
+      "title": "חשד לרצח: גבר נורה למוות בנצרת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjyvjftjml",
+      "author": "",
+      "published": "2026-12-02T03:30:12+00:00",
+      "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "גבר כבן 50 נורה למוות בנצרת, המשטרה פתחה בחקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1820139/",
+      "author": "אפרת ברינר",
+      "published": "2026-12-02T04:00:14+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "חשד לרצח בנצרת: גבר כבן 50 נורה למוות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143551",
+      "author": "",
+      "published": "2026-12-02T03:24:36+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "אירוע אלימות קטלני בנצרת: \"לא נותר לנו אלא לקבוע את מותו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/21977910",
+      "author": "מערכת היום",
+      "published": "2026-12-02T03:11:51+00:00",
+      "angle": ""
+    }
+  ],
+  "published_at": "2026-12-02T09:48",
+  "auto": true
+}

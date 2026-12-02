@@ -1,5 +1,245 @@
 [
  {
+  "id": "2026-12-02-police-chase-injuries-illegal-aliens",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-police-chase-injuries-illegal-aliens.html",
+  "title": "מרדף משטרתי: תשעה נפצעו, הנהג נמלט – מה היו הנסיבות?",
+  "tag": "פלילים · ביטחון פנים",
+  "entities": [
+   "רמת גן",
+   "מעלה אדומים",
+   "אל-עיזרייה",
+   "המשטרה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "שוטרים החלו במרדף אחר רכב ברמת גן, במהלכו ירו לעבר הגלגלים והרכב התהפך. תשעה שוהים בלתי חוקיים נפצעו, הנהג נמלט מהמקום. מרדף נוסף התקיים ליד מעלה אדומים, בו רכב פרץ מחסום משטרתי.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מתמקדים בסיכון שנוצר לציבור כתוצאה מנהיגת הרכב ומתארים את הנוסעים כ'פלסטינים'."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skjtzetymx",
+    "published": "2026-12-02T02:16:50+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394422",
+    "published": "2026-12-01T22:18:04+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1820147/",
+    "published": "2026-12-02T04:06:11+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143544",
+    "published": "2026-12-02T00:24:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21977762",
+    "published": "2026-12-01T22:34:47+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-warren-buffett-dies-israel",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-warren-buffett-dies-israel.html",
+  "title": "וורן באפט הלך לעולמו: מה היה כלכלתו והקשר שלו לישראל?",
+  "tag": "כלכלה · עסקים",
+  "entities": [
+   "וורן באפט",
+   "ברקשייר האת'וויי",
+   "Iscar",
+   "Giving Pledge",
+   "ארה\"ב",
+   "ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 4
+  },
+  "summary": "המשקיע האמריקני וורן באפט הלך לעולמו בגיל 96. הוא נחשב לאחד המשקיעים המצליחים והמשפיעים בהיסטוריה, והפך את חברת ברקשייר האת'וויי מחברת טקסטיל כושלת לאימפריה כלכלית בשווי של מעל לטריליון דולר.",
+  "frames": {
+   "left": "הכתבות מציינות את תרומתו של באפט לצדקה, כולל ייסוד ארגון Giving Pledge ששידל מיליארדרים לתרום חלק מונם.",
+   "right": "הכתבות מדגישות את ההצלחה הכלכלית שלו ואת השינוי שעשה בעולם ההשקעות, תוך ציון רכישת חברת Iscar הישראלית כחלק מהפעילות העסקית שלו."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-02/ty-article/000001a2-33ed-d763-a5aa-7bfdab170000",
+    "published": "2026-12-01T23:29:39+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjf8pr3jqg",
+    "published": "2026-12-01T23:30:02+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-7c35b02cca332a1032.htm",
+    "published": "2026-12-01T23:20:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394423",
+    "published": "2026-12-01T23:17:42+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017639-סוף-עידן-בוול-סטריט-וורן-באפט-הלך-לעולמו",
+    "published": "2026-12-02T04:21:15+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-916801",
+    "published": "2026-12-02T01:24:32+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143542",
+    "published": "2026-12-01T23:25:33+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1820137/",
+    "published": "2026-12-01T23:24:55+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-shooting-nazareth-man-killed",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-shooting-nazareth-man-killed.html",
+  "title": "אירוע ירי קטלני בנצרת: גבר כבן 50 נהרג, מה ידוע?",
+  "tag": "פלילים · צפון",
+  "entities": [
+   "נצרת",
+   "משטרת ישראל",
+   "מד\"א",
+   "הארץ",
+   "מעריב",
+   "ynet"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "גבר בשנות ה-50 לחייו נורה למוות בנצרת. צוות מד\"א קבע את מותו בזירת האירוע, המשטרה פתחה בחקירה וסריקות לאיתור חשודים. הרקע לירי הוא פלילי.",
+  "frames": {
+   "left": "מקורות השמאל מציינים כי בין הפצועים עבריין מוכר מהמרכז, ומדגישים את העובדה שמדובר בקורבן נוסף מתוך גל של רציחות בישראל, כאשר רוב הקורבנות הם חברה ערבית.",
+   "right": "מקורות הימין מתמקדים בתיאור הזירה ובפעולות הצוותים הרפואיים והמשטרה. חלקם מציינים את העובדה שהזהות של הקורבן עדיין לא התבררה, ומדגישים את גל האלימות הפלילית המתמשך."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710333/",
+    "published": "2026-12-02T04:29:22+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-02/ty-article/000001a2-34c1-d763-a5aa-7cfdecb50000",
+    "published": "2026-12-02T03:19:11+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394425",
+    "published": "2026-12-02T03:53:51+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjyvjftjml",
+    "published": "2026-12-02T03:30:12+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1820139/",
+    "published": "2026-12-02T04:00:14+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143551",
+    "published": "2026-12-02T03:24:36+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21977910",
+    "published": "2026-12-02T03:11:51+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-karrei-longest-speech-knesset",
+  "date": "2026-12-02",
+  "url": "https://pozitsia.co.il/story/2026-12-02-karrei-longest-speech-knesset.html",
+  "title": "שר התקשורת שבר שיא נאומים: מה עומד מאחורי הפיליבסטר הארוך?",
+  "tag": "פוליטיקה · כנסת",
+  "entities": [
+   "שלמה קרעי",
+   "מיכאל איתן",
+   "כנסת ישראל",
+   "מתן כהנא"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "שר התקשורת שלמה קרעי שבר את שיא הנאום הארוך ביותר בתולדות הכנסת, ונאם במשך כ-12 שעות בין יום שלישי לרביעי. הוא עלה לדוכן במסגרת דיון מיוחד לכבוד יום ההוקרה לפצועי מערכות ישראל, וניצל את מעמדו כדי לעכב הליכי חקיקה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות המזוהים עם הימין מציינים כי קרעי ניהל פיליבסטר מתוכנן במטרה למנוע דיונים בוועדות העוסקות בביטול הרפורמה המשפטית וחוק התקשורת."
+  },
+  "sources": [
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1820149/",
+    "published": "2026-12-02T04:08:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21977942",
+    "published": "2026-12-02T04:04:04+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-turkey-f35-s400-trump",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-turkey-f35-s400-trump.html",

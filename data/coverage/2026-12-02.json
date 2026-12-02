@@ -4030,5 +4030,1427 @@
     "title_orig": "Ford to stop making cars in Germany after nearly 100 years: ‘Most expensive place in the world’",
     "link": "https://nypost.com/2026/12/01/business/ford-halts-car-production-in-germany-after-nearly-a-century/",
     "published": "2026-12-01T16:51:41+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "מהשדה לבית הנבחרים: הגיעה העת למהפכת מנהיגות נגישה",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/b1qv003rjxl",
+    "published": "2026-12-02T03:52:00+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "חשד לרצח: גבר נורה למוות בנצרת",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/rjyvjftjml",
+    "published": "2026-12-02T03:30:12+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "בחברה היהודית כמעט אין שינוי, בחברה הערבית זינוק של 376%: מפת נפגעי הירי בישראל",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/yokra14976984",
+    "published": "2026-12-02T03:08:38+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "מ-7 באוקטובר ועד שיקום האמון במוסד: מה מחכה לאלרון בתפקיד מבקר המדינה",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/theheadline/article/8vmmhmymm",
+    "published": "2026-12-02T03:00:00+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "ליל מרדפים: 9 שב\"חים נפצעו בהתהפכות בכביש 5, נהג ניסה לפגוע בניידת ליד מעלה אדומים",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/skjtzetymx",
+    "published": "2026-12-02T02:16:50+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "סוף עידן בוול סטריט: המיליארדר והמשקיע האגדי וורן באפט הלך לעולמו בגיל 96",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/sjf8pr3jqg",
+    "published": "2026-12-01T23:30:02+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "הפורעים ירו גם לעבר יהודים; בממשל טראמפ מודאגים מהמצב ביו\"ש",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hkqa1o2jql",
+    "published": "2026-12-01T21:08:21+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"כשתסיים להרכיב את הממשלה ניפגש\": שיחת טראמפ-איזנקוט | הציטוטים",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-498497a285332a1032.htm",
+    "published": "2026-12-02T04:30:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "תנו לבוט לעשות את העבודה השחורה: ככה ה-AI יוזיל לכם את החשבונות",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-money/tech12/Article-4b4ee290ab132a1032.htm",
+    "published": "2026-12-02T04:30:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "ממעצמה פוליטית למיעוט בשלטון: קריסתו של השמאל באירופה",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-5682c3fb28132a1032.htm",
+    "published": "2026-12-02T04:30:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "לחצו למעקב: אבדיה ופורטלנד מול מינסוטה",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-9159679e39432a1026.htm",
+    "published": "2026-12-02T04:17:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "הימין הקיצוני חוזר לספרד",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-podcast_n12/one_a_day/Article-e91f3504df332a1032.htm",
+    "published": "2026-12-02T04:13:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "למרות המצור האמריקני: איראן מצליחה להבריח נפט ומוצרי דלק בשווי מיליארד דולר | דיווח",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-4d5bfa46a9432a1032.htm",
+    "published": "2026-12-02T03:20:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"הגיע לעונה\": הלילה הסוער של עומר מאייר",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-f769fa46a9432a1032.htm",
+    "published": "2026-12-02T02:55:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "יורדת בטוחה? 0:2 לקובנטרי על איפסוויץ`",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-83f9d07be9332a1026.htm",
+    "published": "2026-12-02T00:20:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "המיליארדר והמשקיע האגדי וורן באפט מת בגיל 96",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-7c35b02cca332a1032.htm",
+    "published": "2026-12-01T23:20:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "ניצלה בדקה ה-94: אינטר ברבע גמר הגביע",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-77dcb02cca332a1032.htm",
+    "published": "2026-12-01T22:21:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "בגלל בדיחה על איבר המין של פסל דוד: נטפליקס תשלם 420 אלף אירו לממשלת איטליה",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-entertainment/2026_q4/Article-4db7641e78332a1026.htm",
+    "published": "2026-12-01T21:56:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "פציעה נוספת בבאיירן, שדרסה 1:6 בגביע",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-167be97a84332a1032.htm",
+    "published": "2026-12-01T21:46:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"לא צבוע\": חגג נגד בארסה - וסירב להתנצל",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-0c520c6077332a1032.htm",
+    "published": "2026-12-01T21:25:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "ההסבר: מדוע וארלה לא נשאר לחגיגות בסיום?",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-6bc097a285332a1032.htm",
+    "published": "2026-12-01T21:07:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "המפכ\"ל והשר לא השיבו לבית המשפט כבר פעמיים - המינוי של הקצין עדיין מתעכב",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-3e08ed86d4232a1032.htm",
+    "published": "2026-12-01T21:02:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "נוראי: לוחם MMA מת אחרי שנפגע בראשו בקרב",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/sports_others-2026_q4/Article-bfb7c94695332a1026.htm",
+    "published": "2026-12-01T21:01:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "אבדיה היה בין המועמדים לשחקן החודש במערב",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-01d4c94695332a1026.htm",
+    "published": "2026-12-01T20:55:00+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "הסערה הגיעה: גשמים, רוחות חזקות וחשש כבד לשיטפונות | התחזית",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383964090",
+    "published": "2026-12-02T03:40:00+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "אשדוד: גבר כבן 30 נפצע קשה וסובל מפציעה חודרת",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394426",
+    "published": "2026-12-02T03:56:16+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "עוד קורבן לאירוע ירי: צוותי מד\"א נאלצו לקבוע את מותו של גבר בן 50 בנצרת",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394425",
+    "published": "2026-12-02T03:53:51+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "איש העסקים וורן באפט מת בגיל 96",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394423",
+    "published": "2026-12-01T23:17:42+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "מרדף משטרתי וירי לעבר רכב שב\"חים: תשעה נפצעו, הנהג נמלט",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394422",
+    "published": "2026-12-01T22:18:04+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "יאיר גולן: \"נתניהו לא למד דבר מנובמבר 95\"",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394421",
+    "published": "2026-12-01T22:14:19+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "מפלגתו של גדי איזנקוט נגד ההפגנה הערב מול הכנסת: \"מופיע אימים\"",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394419",
+    "published": "2026-12-01T22:02:00+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "עמיחי שיקלי זומן לוועדה של ח\"כ ג'בארין: \"לא ניתן דין וחשבון ולא נשתף פעולה\"",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394416",
+    "published": "2026-12-01T21:16:02+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "המפלגות הערביות נמנעות מהצבת תנאים לאיזנקוט, וכל אחת צפויה ללכת בכיוון אחר",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-3358-d445-a3ab-f7fb52a00000",
+    "published": "2026-12-02T04:05:52+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ככל שהממשלה בראשות איזנקוט מתקרבת, כך גוש נתניהו מגביר את הפצת השקרים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-335b-d445-a3ab-f7fbe9930000",
+    "published": "2026-12-02T04:00:47+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "המשטרה מצמצמת את חופש המחאה ביישוב שבו גר יו\"ר הכנסת מתן כהנא",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/000001a2-3323-d763-a5aa-7bbfc0280000",
+    "published": "2026-12-02T04:00:44+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הגשם נשבע להטביע את היהודים בארצם, יידרשו שנים לפריסת מטריית ברזל",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-02/ty-article/.premium/000001a2-3355-d445-a3ab-f7ff1e280000",
+    "published": "2026-12-02T04:00:41+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "אחרי עשורים התברר: גיבור המלחמה נהרג כשנתפס בוזז, השוטר היורה נמלט בזהות בדויה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/magazine/2026-12-02/ty-article-magazine/.premium/000001a2-2639-ddcf-adfe-f6bb7e9d0000",
+    "published": "2026-12-02T04:00:37+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "מי באמת רוצה להשמיד את היהודים?",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/literature/2026-12-02/ty-article-magazine/.premium/000001a2-3182-d839-a9bf-37aa67700000",
+    "published": "2026-12-02T04:00:16+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "האימון ששורף הכי הרבה קלוריות הוא לא בהכרח האימון הנכון להרזיה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/health/2026-12-02/ty-article-magazine/.premium/000001a2-2bed-d839-a9bf-2fed28f10000",
+    "published": "2026-12-02T04:00:09+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"בלייד ראנר 2099\" מרהיבה, אבל בעצמה רפליקנט למקור",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/television/guide/2026-12-02/ty-article/.premium/000001a2-30e8-d533-a5fa-fafb7fa40000",
+    "published": "2026-12-02T04:00:05+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "בהם, במנהיגי הימין הקיצוני באירופה, אנו תולים את תקוותינו?",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-02/ty-article-opinion/.premium/000001a2-327b-d763-a5aa-7aff4cf20000",
+    "published": "2026-12-02T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לפרק את המינהלת של סמוטריץ'",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-02/ty-article-opinion/.premium/000001a2-32a2-d763-a5aa-7abef2000000",
+    "published": "2026-12-02T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "השחתת מנזר פרן: הפורעים היהודים מצטרפים למסורת מחריבי הארץ",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-02/ty-article-opinion/.premium/000001a2-32bc-d445-a3ab-f6bf008d0000",
+    "published": "2026-12-02T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לפי המבחן של שרה העצני־כהן, אם טיבי תומך טרור — גם היא כזאת",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-02/ty-article-opinion/.highlight/000001a2-32c1-d445-a3ab-f6fbd8480001",
+    "published": "2026-12-02T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "מד\"א: גבר בשנות החמישים לחייו נורה למוות בנצרת",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-02/ty-article/000001a2-34c1-d763-a5aa-7cfdecb50000",
+    "published": "2026-12-02T03:19:11+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "איש העסקים וורן באפט מת בגיל 96",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-02/ty-article/000001a2-33ed-d763-a5aa-7bfdab170000",
+    "published": "2026-12-01T23:29:39+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "חדשות היום, 2 בדצמבר",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/dailynews/2026-12-02/ty-article-live/000001a2-33af-d763-a5aa-7bbf3c420000",
+    "published": "2026-12-01T22:25:40+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "מפלטו של הנבל",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-02/ty-article-opinion/000001a2-3282-df92-a1ff-73effc9f0000",
+    "published": "2026-12-01T22:01:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "קריקטורה יומית | 2 בדצמבר 2026",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/caricatures/2026-12-02/ty-article-opinion/000001a2-3338-d839-a9bf-37380e660000",
+    "published": "2026-12-01T22:01:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "דם מזויף על הידיים, חיקוי לנאום בכיכר ציון: אמש החלו מאמצים להפיל ממשלה שטרם הוקמה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-01/ty-article-magazine/.premium/000001a2-3370-d763-a5aa-7bfcf28b0000",
+    "published": "2026-12-01T21:20:25+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "חשד לרצח: אדם בן כ-50 נהרג באירוע ירי בנצרת",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/710333/",
+    "published": "2026-12-02T04:29:22+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "מזג האוויר: גשום מצפון הארץ ועד צפון הנגב, צפויות הצפות במישור החוף והשפלה",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/710330/",
+    "published": "2026-12-02T04:18:45+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"עדיפות לאומית\" וגירוש מהגרים: המהפכה השמרנית שממתינה לספרד",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/710298/",
+    "published": "2026-12-01T21:30:53+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "שר ההגנה הסעודי: סעודיה וקטאר חתמו על הסכם שיתוף פעולה ביטחוני חדש",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/710324/",
+    "published": "2026-12-01T20:31:26+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "פרסום ראשון: חייל נשלח לכלא בעקבות התנכלויות ואיומים בבה\"ד 6",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/local/article/21977959",
+    "published": "2026-12-02T04:18:53+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "שיא היסטורי בכנסת: קרעי נאם מעל 12 שעות ברציפות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21977942",
+    "published": "2026-12-02T04:04:04+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "האשים את ישראל בהפצת מחלות: הסערה באוניברסיטה היוקרתית",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21977932",
+    "published": "2026-12-02T03:56:02+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "המרוץ של איזנקוט, המסר של החרדים - ושביב התקווה של נתניהו",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21977540",
+    "published": "2026-12-02T03:53:00+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אירוע אלימות קטלני בנצרת: \"לא נותר לנו אלא לקבוע את מותו\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21977910",
+    "published": "2026-12-02T03:11:51+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כל הדמוקרטים הצביעו נגד: חוק ההגנה על מתפללים בארה\"ב בסכנה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21977889",
+    "published": "2026-12-02T02:15:12+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הרצח בחג המולד והשיחות עם AI: הפרשה שמסעירה את מדריד",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21977881",
+    "published": "2026-12-02T02:02:48+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"אין וטו\": עבאס חושף את התוכנית להיכנס לממשלה בשני שלבים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21977873",
+    "published": "2026-12-02T01:27:52+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מאות מ\"מ של גשם בתוך שעות: הסערה החורפית רק מתחילה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/weather/article/21977864",
+    "published": "2026-12-02T01:15:00+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מהיוצר של \"טד לאסו\": קומדיית הפשע האהובה חוזרת לעונה שנייה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/tv/article/21973466",
+    "published": "2026-12-02T01:00:00+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בלי עין וחלק מכף ידו: נפגע הביפרים מאיים על נשיא לבנון",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21977856",
+    "published": "2026-12-02T00:45:49+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "המשקיע האגדי וורן באפט מת בגיל 96",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21977781",
+    "published": "2026-12-01T23:16:10+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "פקיסטן וטורקיה לא הספיקו: השותפה החדשה של סעודיה מול החות'ים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21977769",
+    "published": "2026-12-01T22:56:26+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "השוטרים ירו, הרכב התהפך - הנהג ברח והשאיר 9 פלסטינים פצועים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21977762",
+    "published": "2026-12-01T22:34:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל טלה, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/aries/article/21950194",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל שור, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/21950195",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל תאומים, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/21950196",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל סרטן, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/21950197",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל אריה, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/leo/article/21950198",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל בתולה, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/21950199",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל מאזניים, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/libra/article/21950200",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל עקרב, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/21950201",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל קשת, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21950202",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל גדי, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/21950203",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל דלי, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/21950204",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל דגים, תחזית הורוסקופ יומית 02.12.2026",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/21950205",
+    "published": "2026-12-01T21:30:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מאחורי הסנקציות: החרם האירופי עולה מדרגה - והחברות הישראליות לא ערוכות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/21976940",
+    "published": "2026-12-01T21:01:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "במדינת לאום יהודית נדרש רוב מהותי, לא רק ספירת אצבעות טכנית בכנסת",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21977419",
+    "published": "2026-12-01T21:01:13+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בלילה ביצעו במדינה את זממם, בבוקר יישבעו לה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21977490",
+    "published": "2026-12-01T21:00:17+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אוטונומיה בכנסת אינה שוויון אזרחי - היא תחילת פירוק הריבונות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21977513",
+    "published": "2026-12-01T20:58:55+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"כשליונל מסי הגיע לפ.ס.ז', החלו החיכוכים עם קיליאן אמבפה\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21977340",
+    "published": "2026-12-01T20:38:05+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ארז איסקוב במסר לאיתי רגב: \"מחפשים להיכנס בינינו\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21977345",
+    "published": "2026-12-01T20:36:13+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "4 ימים לסיום המנדט: הקלף האחרון של איזנקוט בדרך לממשלה",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820153/",
+    "published": "2026-12-02T04:35:46+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "החורף מגיע בבום: גשם, הצפות ושלג בחרמון | תחזית מזג האוויר",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820151/",
+    "published": "2026-12-02T04:16:02+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "קרעי עשה היסטוריה: שבר את שיא הנאום הארוך בתולדות הכנסת",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820149/",
+    "published": "2026-12-02T04:08:00+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "9 שב\"חים נפצעו בהתהפכות רכב במהלך מרדף משטרתי – הנהג נמלט",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820147/",
+    "published": "2026-12-02T04:06:11+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "פרץ מחסום וניסה לפגוע בניידת: שוטרים ירו לעבר רכב נמלט",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820144/",
+    "published": "2026-12-02T04:04:01+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "גבר כבן 30 נפצע באורח קשה באירוע אלימות באשדוד",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820142/",
+    "published": "2026-12-02T04:02:19+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "גבר כבן 50 נורה למוות בנצרת, המשטרה פתחה בחקירה",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820139/",
+    "published": "2026-12-02T04:00:14+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "סוף עידן: המשקיע האגדי וורן באפט הלך לעולמו בגיל 96",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820137/",
+    "published": "2026-12-01T23:24:55+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "טראמפ מקשיח את עמדתו מול איראן: \"לא מחפשים הסכם בשום צורה\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820126/",
+    "published": "2026-12-01T22:33:21+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "מרוץ החימוש מגיע לחלל: הניסוי הסיני שמעורר דאגה בארה\"ב",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1820117/",
+    "published": "2026-12-01T22:01:02+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "חשד לרצח בנצרת: גבר כבן 50 נורה למוות",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143551",
+    "published": "2026-12-02T03:24:36+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "ראש ממשלת קטאר שוחח עם מקבילו הלבנוני על הרגעת המתיחות באזור",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143550",
+    "published": "2026-12-02T03:09:10+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "טראמפ: טורקיה הסכימה לוותר על מערכות ה-S-400 הרוסיות תמורת F-35",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143549",
+    "published": "2026-12-02T02:41:10+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "לאחר כ-12 שעות: הסתיימה עדות מנכ\"ל אנבידיה בקונגרס",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143548",
+    "published": "2026-12-02T02:13:34+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "גבר נפצע באירוע אלימות באשדוד, מצבו קשה",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143547",
+    "published": "2026-12-02T01:47:06+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "חיזבאללה מאיים על ממשלת לבנון: החלטת מלחמת אחים",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143546",
+    "published": "2026-12-02T01:18:09+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "טראמפ: ארה\"ב אינה חותרת עוד להסכם עם איראן",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143545",
+    "published": "2026-12-02T00:50:12+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "נהג פרץ מחסום משטרתי סמוך למעלה אדומים וניסה לפגוע בניידת",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143544",
+    "published": "2026-12-02T00:24:31+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "בית הנבחרים בארה\"ב אישר הצעת חוק לחשיפת מסמכים נוספים בפרשת אפשטיין",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143543",
+    "published": "2026-12-01T23:56:25+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "המיליארדר וורן באפט הלך לעולמו בגיל 96",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1143542",
+    "published": "2026-12-01T23:25:33+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "יותר מ-12 שעות על הדוכן: השיא ההיסטורי של שלמה קרעי",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101017640-יותר-מ-12-שעות-על-הדוכן-השיא-ההיסטורי-של",
+    "published": "2026-12-02T04:26:53+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "סוף עידן בוול סטריט: וורן באפט הלך לעולמו בגיל 96",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101017639-סוף-עידן-בוול-סטריט-וורן-באפט-הלך-לעולמו",
+    "published": "2026-12-02T04:21:15+00:00"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "he",
+    "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+    "title_orig": "",
+    "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o",
+    "published": "2026-12-01T22:32:29+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "AIPAC, Orthodox Union issue rare condemnations of settler violence after churches attacked",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/aipac-orthodox-union-issue-rare-condemnations-of-settler-violence-after-churches-attacked/",
+    "published": "2026-12-02T02:58:02+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "en",
+    "title": "משטרה השתמשה במירי תותחים וגרננות הלם נגד מפגינים חרדים סמוך לירושלים העתיקה",
+    "title_orig": "Police use water cannon, stun grenades on Haredi protesters outside Jerusalem’s Old City",
+    "link": "https://www.timesofisrael.com/police-use-water-cannon-stun-grenades-on-haredi-protesters-outside-jerusalems-old-city/",
+    "published": "2026-12-02T01:21:55+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "en",
+    "title": "מפלגתו של אייזנקוט תוקפת את המצעד הלאומני: נתניהו ובן גביר 'חוברים לדרך אל הגרוע מכול'",
+    "title_orig": "Eisenkot’s party slams right-wing rally: Netanyahu, Ben Gvir ‘paving the way to the worst of all’",
+    "link": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+    "published": "2026-12-02T00:05:00+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "en",
+    "title": "אלפי ימנים הפגינו בכנסת; נתניהו: ברית עם ערבים תהרוס את ישראל",
+    "title_orig": "Thousands of right-wingers protest at Knesset; Netanyahu: Coalition with Arabs would destroy Israel",
+    "link": "https://www.timesofisrael.com/thousands-of-right-wingers-protest-at-knesset-netanyahu-coalition-with-arabs-would-destroy-israel/",
+    "published": "2026-12-01T23:55:21+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "IDF says Khan Younis strike killed senior commander in Hamas aerial force",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/idf-says-khan-younis-strike-killed-senior-commander-in-hamas-aerial-force/",
+    "published": "2026-12-01T22:42:02+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "UK charity that donated to Hebron yeshiva shuttered after UK newspaper investigation",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/uk-charity-that-donated-to-hebron-yeshiva-shuttered-after-uk-newspaper-investigation/",
+    "published": "2026-12-01T21:38:35+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "US official: Palestinian taxes won’t be used by Board of Peace without PA coordination",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/us-official-palestinian-taxes-wont-be-used-by-board-of-peace-without-pa-coordination/",
+    "published": "2026-12-01T21:23:06+00:00"
+  },
+  {
+    "source": "sky",
+    "lean": "center",
+    "lang": "he",
+    "title": "Legendary US investor and billionaire Warren Buffett dies",
+    "title_orig": "",
+    "link": "https://news.sky.com/story/legendary-us-investor-and-philanthropist-warren-buffett-dies-aged-96-13619005",
+    "published": "2026-12-01T23:10:00+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "The hospital bombed in a ceasefire – podcast",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
+    "published": "2026-12-02T03:00:18+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+    "published": "2026-12-02T04:11:43+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Jim Chalmers concedes federal Labor is on notice, but rejects calls for policy reset and gas tax",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending",
+    "published": "2026-12-02T03:42:01+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "אישה סידניאית הודתה שהייתה שיכורה בזמן תאונת Rolls Royce שבה נפגע נהגו של קייל סנדילאנדס",
+    "title_orig": "Lanlan Yang admits drunken Sydney crash of $1.5m Rolls Royce that injured Kyle Sandilands’ driver",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/02/lanlan-yang-high-profile-sydney-chinese-heiress-pleads-guilty-dangerous-driving-rolls-royce-crash-ntwnfb",
+    "published": "2026-12-02T03:19:07+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "גל חום משתלט על אוסטרליה: טמפרטורות צפויות לעלות עד ל-40 מעלות",
+    "title_orig": "Heatwave descends on Australia, with mainland state temperatures to climb as high as 40s",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/02/heatwave-australia-temperatures-40c-100f-warning",
+    "published": "2026-12-02T03:04:48+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "דזי פרימן הסתתר במערות בניו סאות' ויילס קיבל עזרה ממספר אנשים במהלך בריחתו",
+    "title_orig": "Dezi Freeman hid in NSW caves and was helped by multiple people during time on the run, court hears",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/02/group-facing-court-dezi-freeman-alleged-support-ntwnfb",
+    "published": "2026-12-01T23:50:22+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "גל 'טייקוני חסרי בית' מרוויחים מיליונים ממשבר הדיור באנגליה",
+    "title_orig": "Wave of ‘homelessness tycoons’ making millions from housing crisis in England, report finds",
+    "link": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
+    "published": "2026-12-02T00:01:15+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+    "published": "2026-12-02T04:13:24+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "טיפים עסקיים מורשת וורן באפט: איך להתמודד עם אתגרים ולהצליח",
+    "title_orig": "Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom",
+    "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+    "published": "2026-12-02T01:31:11+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "גשם טרופי סוחף: אדם נעדר ורבים חולצו מדרום קליפורניה",
+    "title_orig": "One person missing and many others rescued as powerful storm hits southern California",
+    "link": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
+    "published": "2026-12-02T01:21:48+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+    "published": "2026-12-02T03:34:40+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
+    "published": "2026-12-02T02:35:06+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "קנדה מזהירה שאפשר להשעות חלק משירותי האונליין שלה בעקבות התקפת בינה מלאכותית",
+    "title_orig": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+    "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+    "published": "2026-12-01T23:16:48+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
+    "published": "2026-12-02T04:30:05+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "טראמפ הסיר סנקציות ארוכות טווח מאזרבייג'אן",
+    "title_orig": "Trump Removes Longtime Sanctions on Azerbaijan",
+    "link": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
+    "published": "2026-12-02T00:03:52+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "התחממות גלובלית חצתה קו מדאיג - לפחות לכמה ימים",
+    "title_orig": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+    "link": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+    "published": "2026-12-02T00:00:05+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "סירת מהגרים מסנגל התהפכה מול מאוריטניה - לפחות 100 הרוגים",
+    "title_orig": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+    "link": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+    "published": "2026-12-01T23:54:12+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "רומנטיקה נטפליקס נתפסת בעיצומה של יריבות בין הודו לפקיסטן",
+    "title_orig": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
+    "link": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
+    "published": "2026-12-02T03:05:35+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+    "published": "2026-12-02T03:46:02+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
+    "published": "2026-12-01T23:09:32+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Jewish values betrayed: Next government must take settler violence far more seriously - editorial",
+    "title_orig": "",
+    "link": "https://www.jpost.com/opinion/article-916791",
+    "published": "2026-12-02T06:00:01+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "חברת ימינה קיבלה הודעות שנאה לגלוג על בנו שנהרג ב-7 באוקטובר",
+    "title_orig": "Yisrael Beytenu MK receives hateful messages mocking son killed on October 7",
+    "link": "https://www.jpost.com/israel-news/article-916800",
+    "published": "2026-12-02T01:58:18+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "המשקיע האגדי וורן באפט הלך לעולמו: 'האורקל מ Omaha' ששיבח את Iscar",
+    "title_orig": "Warren Buffett, the ‘Oracle of Omaha’ who bet big on Israel’s Iscar, dies at 96",
+    "link": "https://www.jpost.com/international/article-916801",
+    "published": "2026-12-02T01:24:32+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "he",
+    "title": "US State Department praises Lebanese government for taking Hezbollah case to court despite protests",
+    "title_orig": "",
+    "link": "https://www.jpost.com/middle-east/article-916806",
+    "published": "2026-12-02T05:16:45+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "צִ'יקְלִי מסרב להשתתף בוועדת הכנסת בנושא בנייה בלתי חוקית בנגב המובלת ג’בריין",
+    "title_orig": "Chikli refuses to attend Knesset committee on illegal construction in Negev chaired by Jabareen",
+    "link": "https://www.jpost.com/israel-news/article-916798",
+    "published": "2026-12-02T00:43:14+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "ועדת הכנסת בוחנת מימון ישיבות: מדוע הוא מופיע בתקציב משרד העלייה והאינטגרציה?",
+    "title_orig": "Knesset committee questions why yeshiva funding falls under ministry operations, delays budget vote",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916799",
+    "published": "2026-12-02T00:41:51+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "he",
+    "title": "From Italy to the Lebanese border: Metula opens resilience center with first-of-its-kind treatment",
+    "title_orig": "",
+    "link": "https://www.jpost.com/israel-news/article-916803",
+    "published": "2026-12-02T03:30:18+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "הליגה האמריקאית לביטוח: שביתת שחקנים עקב חוסר הסכמה על תקרות שכר",
+    "title_orig": "MLB to lock out players after labor talks fail to produce deal, stuck over salary caps",
+    "link": "https://www.jpost.com/sports/article-916804",
+    "published": "2026-12-02T03:23:49+00:00"
+  },
+  {
+    "source": "fox",
+    "lean": "right",
+    "lang": "en",
+    "title": "רשויות בבריטניה מזהירות: שווקי חג המולד וההמונים באירופה עלולים להיות זירת טרור",
+    "title_orig": "Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn",
+    "link": "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn",
+    "published": "2026-12-02T02:21:39+00:00"
+  },
+  {
+    "source": "fox",
+    "lean": "right",
+    "lang": "en",
+    "title": "ארמניה מציעה לנשיא טראמפ מסלול סחר חדש לאיראן כ'הזדמנות'",
+    "title_orig": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
+    "link": "https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us",
+    "published": "2026-12-02T00:16:54+00:00"
+  },
+  {
+    "source": "fox",
+    "lean": "right",
+    "lang": "he",
+    "title": "US, NATO intel base in UK on alert as suspicious package tests positive for chemicals",
+    "title_orig": "",
+    "link": "https://www.foxnews.com/world/us-nato-intel-base-uk-alert-suspicious-package-tests-positive-chemicals",
+    "published": "2026-12-01T22:28:43+00:00"
+  },
+  {
+    "source": "fox",
+    "lean": "right",
+    "lang": "he",
+    "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
+    "title_orig": "",
+    "link": "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home",
+    "published": "2026-12-01T21:28:28+00:00"
+  },
+  {
+    "source": "fox",
+    "lean": "right",
+    "lang": "he",
+    "title": "Chinese national arrested after 19-year-old woman fatally pushed onto train tracks: report",
+    "title_orig": "",
+    "link": "https://www.foxnews.com/world/chinese-national-arrested-after-19-year-old-woman-fatally-pushed-onto-train-tracks",
+    "published": "2026-12-01T21:08:06+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "en",
+    "title": "תייר אמריקני נעלם במהלך חופשה בריביירה הצרפתית",
+    "title_orig": "American tourist, 43, goes missing during solo French Riviera vacation",
+    "link": "https://nypost.com/2026/12/01/world-news/american-tourist-43-goes-missing-during-solo-french-riviera-vacation/",
+    "published": "2026-12-02T00:26:23+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "en",
+    "title": "ראש האופוזיציה הישראלי גדי אייזנקוט טוען שיש לו את הקולות להפיל את נתניהו ולהקים ממשלה חדשה",
+    "title_orig": "Israeli opposition leader Gadi Eisenkot says he has votes to oust Netanyahu, form new government",
+    "link": "https://nypost.com/2026/12/01/world-news/israel-opposition-ready-to-form-new-government-without-netanyahu/",
+    "published": "2026-12-01T23:44:26+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "en",
+    "title": "שירותי החוף רחוקים מלהפסיק לפעול בפורטו ריקו לנוכח גל סחר בסמים",
+    "title_orig": "Coast Guard ramping up presence in Puerto Rico as rising Caribbean drug smuggling faces scrutiny",
+    "link": "https://nypost.com/2026/12/01/world-news/coast-guard-ramping-up-presence-in-puerto-rico-amid-caribbean-drug-smuggling-crisis/",
+    "published": "2026-12-01T23:39:58+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "he",
+    "title": "UNRWA schools were pipeline for 800 Hamas terrorists — including dozens of top leaders: report",
+    "title_orig": "",
+    "link": "https://nypost.com/2026/12/01/world-news/unrwa-schools-were-pipeline-for-hamas-terrorists-including-50-top-leaders-report/",
+    "published": "2026-12-01T22:27:58+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Car bombings rock Mexican towns in latest violence during brutal cartel turf war",
+    "title_orig": "",
+    "link": "https://nypost.com/2026/12/01/world-news/car-bombings-rock-mexican-towns-in-latest-surge-of-cartel-violence/",
+    "published": "2026-12-01T22:20:59+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Sickening truth of Afghanistan’s ‘dancing boys’ sexually abused by old men after WaPo article backlash",
+    "title_orig": "",
+    "link": "https://nypost.com/2026/12/01/world-news/sickening-truth-of-afghanistans-dancing-boys-sexually-abused-by-old-men-after-wapo-article-backlash/",
+    "published": "2026-12-01T21:54:12+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Photographer behind WaPo story on ‘exuberant’ cross-dressing young boys defends work",
+    "title_orig": "",
+    "link": "https://nypost.com/2026/12/01/world-news/daniel-malikyar-photographer-behind-story-on-cross-dressing-boys-defends-work/",
+    "published": "2026-12-01T21:52:08+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Germany battling new ‘Gen-Z Mafia’ linked to migrant backgrounds behind spree of violence",
+    "title_orig": "",
+    "link": "https://nypost.com/2026/12/01/world-news/germany-battles-new-gen-z-mafia-linked-to-migrant-backgrounds-amid-violence/",
+    "published": "2026-12-01T21:11:48+00:00"
   }
 ]
