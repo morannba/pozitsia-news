@@ -9,6 +9,7 @@ import shutil
 import ssl
 import subprocess
 import sys
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -109,6 +110,7 @@ def _urllib_get(url, timeout, max_bytes):
 
 
 def http_get_bytes(url, timeout=20, max_bytes=8_000_000):
+    url = urllib.parse.quote(url, safe=":/?&=%#+@,;~")  # Hebrew file names in image URLs
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read(max_bytes), r.headers.get_content_type()

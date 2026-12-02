@@ -152,6 +152,7 @@ def head(title, desc, path, image="", kind="website", extra=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{base}{path}">
+<meta name="robots" content="max-image-preview:large">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{esc(full_img)}">
@@ -177,7 +178,7 @@ def nav(active=""):
         return f'<a class="nav-link{" on" if active == key else ""}" href="{href}">{text}</a>'
     return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span><sup class="beta">בטא</sup></a>'
             f'<div class="nav-links">{link("/machloket.html", "מחלוקות השבוע", "dis")}'
-            f'{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
+            f'{link("/blindspot.html", "נקודות עיוורות", "bs")}{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
             f'{link("/data/", "דאטה", "data")}{link("/about.html", "איך זה עובד", "about")}</div></nav>')
 
 
@@ -354,7 +355,7 @@ def render_story(s, srcs):
 <div class="hero">{f'<img src="{esc(img)}" alt="">' if img else ''}{credit}
 <div class="hero-overlay"><div class="hero-inner"><div class="hero-date">{heb_date(s['date'])} · {esc(s['tag'])}</div><h1 class="hero-title">{esc(s['title'])}</h1></div></div></div>
 <main id="main"><div class="page"><article>
-<div class="card first">{coverage(s, srcs, big=True)}</div>
+{story_topics(s)}<div class="card first">{coverage(s, srcs, big=True)}</div>
 {f'<div class="card" style="padding:10px 16px">{blindspot(b)}</div>' if blindspot(b) else ''}
 {f'<div class="card">{framing(s, srcs, big=True)}</div>' if (s.get("summary_left") or s.get("summary_right") or center_frame(s, srcs)) else ''}
 <div class="card consensus"><div><div class="c-ok">✓ משותף לכל המקורות</div><div class="c-text">{esc(s['common'])}</div></div>
@@ -391,6 +392,144 @@ def disagreements(stories, days=7):
     return sorted(week, key=lambda s: (s.get("disagreement", 0), len(s["sources"])), reverse=True)[:7]
 
 
+# ---- topics (long-tail pages per person/organisation/place) and blindspots ----
+TOPIC_ALIAS = {"ארה\"ב": "ארצות הברית", "עזה": "רצועת עזה", "ישר": "מפלגת ישר", "כנסת ישראל": "הכנסת",
+               "נתניהו": "בנימין נתניהו", "טראמפ": "דונלד טראמפ", "בן גביר": "איתמר בן גביר",
+               "איזנקוט": "גדי איזנקוט", "בנט": "נפתלי בנט", "לפיד": "יאיר לפיד", "ליברמן": "אביגדור ליברמן"}
+TOPIC_SKIP = {"ישראל", "מדינת ישראל", "הממשלה", "ממשלת ישראל"}
+TOPICS = {}  # name -> slug, filled in main() before stories are rendered
+TOPIC_GROUPS = {}  # name -> stories
+
+
+def topic_name(e):
+    e = " ".join(str(e).split()).strip(" .,'\"")
+    return TOPIC_ALIAS.get(e, e)
+
+
+def topic_slug(name):
+    keep = [ch for ch in name if ch.isalnum() or ch in " -"]
+    return "-".join("".join(keep).split())
+
+
+def url_topic(name):
+    return f"/topic/{TOPICS.get(name) or topic_slug(name)}.html"
+
+
+def build_topics(stories, srcs, min_stories=2):
+    names = {x["name"] for x in srcs.values()}
+    groups = {}
+    for s in stories:
+        for e in dict.fromkeys(topic_name(e) for e in s.get("entities", []) if e):
+            if len(e) < 2 or e in TOPIC_SKIP or e in names:
+                continue
+            groups.setdefault(e, []).append(s)
+    return {k: v for k, v in groups.items() if len(v) >= min_stories and topic_slug(k)}
+
+
+def mini_bar(b):
+    return (f'<span class="mbar"><i class="bar-l" style="width:{b["l"]}%"></i><i class="bar-c" style="width:{b["c"]}%"></i>'
+            f'<i class="bar-r" style="width:{b["r"]}%"></i></span>')
+
+
+def story_row(s):
+    img = s.get("_img", "")
+    thumb = f'<img src="{esc(img)}" alt="" loading="lazy">' if img else '<span class="row-noimg"></span>'
+    c = s["bias"]["count"]
+    lead = max(("left", "שמאל"), ("center", "מרכז"), ("right", "ימין"), key=lambda k: c[k[0]])
+    pct = {"left": s["bias"]["l"], "center": s["bias"]["c"], "right": s["bias"]["r"]}[lead[0]]
+    return f"""<a class="srow" href="{url_story(s)}">{thumb}<div class="srow-txt"><div class="srow-meta">{esc(s.get('tag', ''))} · {time_label(s)}</div>
+<div class="srow-title">{esc(s['title'])}</div><div class="srow-cov">{mini_bar(s['bias'])}<span>{pct}% {lead[1]} · {len(s['sources'])} מקורות</span>{blindspot(s['bias'])}</div></div></a>"""
+
+
+def blindspots(stories, days=7):
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    recent = [s for s in stories if s["date"] >= cutoff]
+    right_only = [s for s in recent if s["bias"]["count"]["right"] and not s["bias"]["count"]["left"]]
+    left_only = [s for s in recent if s["bias"]["count"]["left"] and not s["bias"]["count"]["right"]]
+    return left_only, right_only
+
+
+def blindspot_box(stories):
+    left_only, right_only = blindspots(stories)
+    if not left_only and not right_only:
+        return ""
+    def col(items, cls, label):
+        rows = "".join(f'<a href="{url_story(s)}">{esc(s["title"])}<small>{len(s["sources"])} מקורות · {time_label(s)}</small></a>'
+                       for s in items[:3]) or '<span class="note">אין השבוע</span>'
+        return f'<div class="bs-col {cls}"><div class="bs-head">{label}</div>{rows}</div>'
+    return f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">👁 נקודות עיוורות</span><div class="col-label-line"></div></div>
+<div class="bs-box"><p class="bs-intro">סיפורים שרק צד אחד של המפה סיקר השבוע.</p>
+{col(right_only, "bs-r", "רק הימין דיווח")}{col(left_only, "bs-l", "רק השמאל דיווח")}
+<a class="bs-all" href="/blindspot.html">לכל הנקודות העיוורות ←</a></div></div>"""
+
+
+def render_blindspot(stories):
+    left_only, right_only = blindspots(stories, days=30)
+    def sec(items, title, note):
+        rows = "".join(story_row(s) for s in items) or '<p class="note">אין כרגע.</p>'
+        return f'<section class="tp-sec"><h2>{title}</h2><p class="note">{note}</p>{rows}</section>'
+    desc = "סיפורים שרק צד אחד של התקשורת הישראלית סיקר: מה הימין לא סיפר, ומה השמאל לא סיפר. מתעדכן כל כמה שעות."
+    return head("נקודות עיוורות: מה צד אחד לא סיפר לכם | פוזיציה", desc, "/blindspot.html") + nav("bs") + f"""
+<main id="main" class="text-page" style="max-width:860px"><h1>👁 נקודות עיוורות</h1>
+<p>סיפורים מ-30 הימים האחרונים שסוקרו רק בצד אחד של המפה. אם אתם קוראים בעיקר צד אחד, את אלה כנראה פספסתם.</p>
+<div class="share" style="margin:10px 0 18px"><button data-share>שיתוף</button></div>
+{sec(right_only, "רק הימין דיווח", "סוקר בכלי תקשורת מימין (ולפעמים במרכז), ולא באף כלי תקשורת משמאל.")}
+{sec(left_only, "רק השמאל דיווח", "סוקר בכלי תקשורת משמאל (ולפעמים במרכז), ולא באף כלי תקשורת מימין.")}</main>""" + footer()
+
+
+def render_topic(name, items):
+    items = sorted(items, key=lambda s: s.get("published_at") or s.get("created") or s["date"], reverse=True)
+    tot = {"left": 0, "center": 0, "right": 0}
+    for s in items:
+        for k in tot:
+            tot[k] += s["bias"]["count"][k]
+    n = sum(tot.values()) or 1
+    b = {"l": round(100 * tot["left"] / n), "r": round(100 * tot["right"] / n)}
+    b["c"] = 100 - b["l"] - b["r"]
+    rows = "".join(story_row(s) for s in items)
+    first, last = items[-1]["date"], items[0]["date"]
+    desc = (f"{name} בחדשות: {len(items)} סיפורים, ואיך כל צד בתקשורת הישראלית סיקר אותם. "
+            f"שמאל {b['l']}% · מרכז {b['c']}% · ימין {b['r']}% מהסיקור.")
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{name} בחדשות", "inLanguage": "he",
+          "about": {"@type": "Thing", "name": name}}
+    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    return head(f"{name} בחדשות: כל הסיפורים מכל הצדדים | פוזיציה", desc, url_topic(name), items[0].get("_img", ""),
+                extra=extra) + nav() + f"""
+<main id="main" class="text-page" style="max-width:860px"><div class="tp-kicker"><a href="/topics/">נושאים</a> ›</div>
+<h1>{esc(name)} בחדשות</h1>
+<p>{len(items)} סיפורים על {esc(name)} מאז {heb_date(first)}. כך התחלק הסיקור בין כלי התקשורת:</p>
+<div class="tp-bar">{bias_bar(b, big=True)}</div>
+<section class="tp-sec">{rows}</section></main>""" + footer()
+
+
+def render_topics_index(topics):
+    order = sorted(topics.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+    items = "".join(f'<a class="tp-chip" href="{url_topic(k)}">{esc(k)} <b>{len(v)}</b></a>' for k, v in order)
+    desc = "כל הנושאים, האנשים והארגונים שהופיעו בחדשות בישראל, עם כל הסיפורים עליהם ואיך כל צד סיקר אותם."
+    return head("נושאים בחדשות | פוזיציה", desc, "/topics/") + nav() + f"""
+<main id="main" class="text-page" style="max-width:860px"><h1>נושאים</h1>
+<p>אנשים, ארגונים ומקומות שהופיעו ביותר מסיפור אחד. בכל נושא: כל הסיפורים, ואיך כל צד סיקר אותם.</p>
+<div class="tp-chips">{items}</div></main>""" + footer()
+
+
+def topics_sidebar(topics, stories, days=7):
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    hot = sorted(((k, sum(1 for s in v if s["date"] >= cutoff)) for k, v in topics.items()), key=lambda x: -x[1])
+    hot = [(k, n) for k, n in hot if n][:10]
+    if not hot:
+        return ""
+    chips = "".join(f'<a class="tp-chip" href="{url_topic(k)}">{esc(k)}</a>' for k, _ in hot)
+    return f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text"># נושאים חמים</span><div class="col-label-line"></div></div>
+<div class="tp-chips">{chips}<a class="tp-chip more" href="/topics/">כל הנושאים ←</a></div></div>"""
+
+
+def story_topics(s):
+    names = [n for n in dict.fromkeys(topic_name(e) for e in s.get("entities", [])) if n in TOPICS]
+    if not names:
+        return ""
+    return '<div class="tp-chips story-tp">' + "".join(f'<a class="tp-chip" href="{url_topic(n)}">{esc(n)}</a>' for n in names) + "</div>"
+
+
 def sidebar(stories, analyses):
     out = []
     if analyses:
@@ -406,6 +545,12 @@ def sidebar(stories, analyses):
                         for s in dis[:4])
         out.append(f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">⚡ מחלוקות השבוע</span><div class="col-label-line"></div></div>
 <div class="side-list">{items}<a href="/machloket.html" style="color:var(--left)">לכל המחלוקות ←</a></div></div>""")
+    bs = blindspot_box(stories)
+    if bs:
+        out.append(bs)
+    tp = topics_sidebar(TOPIC_GROUPS, stories)
+    if tp:
+        out.append(tp)
     room = intel_sidebar()
     if room:
         out.append(room)
@@ -419,7 +564,10 @@ def sidebar(stories, analyses):
 def render_home(stories, analyses, srcs):
     today = dt.date.today()
     date_bar = f"יום {DAYS_HE[today.weekday()]}, {heb_date(today)}"
-    feed = "".join(story_card(s, srcs, lead=(i == 0)) for i, s in enumerate(stories[:30]))
+    feed = "".join(story_card(s, srcs, lead=(i == 0)) for i, s in enumerate(stories[:8]))
+    if len(stories) > 8:
+        feed += ('<div class="col-label" style="margin-top:8px"><span class="col-label-text">עוד סיפורים</span><div class="col-label-line"></div></div>'
+                 '<div class="srows">' + "".join(story_row(s) for s in stories[8:30]) + '</div>')
     old = legacy_stories()
     if len(stories) < 12 and old:
         feed += ('<div class="col-label" style="margin-top:22px"><span class="col-label-text">מהארכיון</span>'
@@ -778,9 +926,16 @@ def main():
         if (TEMPLATES / extra).exists():
             shutil.copy(TEMPLATES / extra, SITE / ("assets/" + extra if extra.endswith("png") else extra))
 
+    global TOPICS, TOPIC_GROUPS
+    TOPIC_GROUPS = build_topics(stories, srcs)
+    TOPICS = {k: topic_slug(k) for k in TOPIC_GROUPS}
     for s in stories:
         s["_img"] = ensure_image(s)
         write(url_story(s), render_story(s, srcs))
+    for name, items in TOPIC_GROUPS.items():
+        write(url_topic(name), render_topic(name, items))
+    write("/topics/index.html", render_topics_index(TOPIC_GROUPS))
+    write("/blindspot.html", render_blindspot(stories))
     briefs = load_all(INTEL)
     for b in briefs:
         b["_img"] = ensure_image(b)
@@ -806,6 +961,8 @@ def main():
     paths = [("/", today), ("/machloket.html", today), ("/analysis/", today), ("/archive.html", today), ("/about.html", today), ("/data/", today)]
     paths += [(url_story(s), s["date"]) for s in stories] + [(url_analysis(a), a["date"]) for a in analyses]
     paths += [("/intel/", today)] + [(url_intel(b), b["date"]) for b in briefs]
+    paths += [("/blindspot.html", today), ("/topics/", today)]
+    paths += [(url_topic(k), max(s["date"] for s in v)) for k, v in TOPIC_GROUPS.items()]
     if legacy.exists():
         paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]
     write("/sitemap.xml", render_sitemap(paths))
