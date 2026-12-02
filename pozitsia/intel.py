@@ -43,7 +43,7 @@ WRITE = """זה קטע מפרסום של {inst} ({full}):
 
 HEB = re.compile(r"[֐-׿]")
 # sentences about the institute itself, not the subject
-BOILER = re.compile(r"(מציע|מציעה|מציעים|מספק|מספקת|מפרסם|מפרסמת)\s+(ניתוח|ניתוחים|תובנות|חדשות|מעקב|באופן שוטף)|פלטפורמה של|מכון עצמאי|התכנים של|מכוני המחקר שלה")
+BOILER = re.compile(r"(מציע|מציעה|מציעים|מספק|מספקת|מפרסם|מפרסמת)\s+(ניתוח|ניתוחים|תובנות|חדשות|מעקב|באופן שוטף)|פלטפורמה של|מכון עצמאי|התכנים של|מכוני המחקר שלה|(הפרסום|המאמר|המסמך|הכותב|הכותבת)\s+(מתמקד|מתמקדת|עוסק|עוסקת|דן|דנה)|מציין כי קיימת")
 
 
 def _hebrew(text):
@@ -97,7 +97,7 @@ def run(n=None):
             "watch": _clean(res.get("watch"), 260),
         }
         text = " ".join([brief["headline"], brief["bluf"]] + brief["points"])
-        if not brief["headline"] or not brief["bluf"] or not _hebrew(text):
+        if not brief["headline"] or not brief["bluf"] or len(brief["points"]) < 2 or not _hebrew(text):
             log("intel: skipped (failed quality check):", a["title"][:60])
             continue
         today = dt.date.today().isoformat()
