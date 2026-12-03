@@ -1,5 +1,246 @@
 [
  {
+  "id": "2026-12-03-izinkot-president-herzog-bent-government",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-izinkot-president-herzog-bent-government.html",
+  "title": "איזנקוט שוקל פנייה לנשיא הרצוג, בנט: 'לא אצביע נגד הקמת ממשלה'",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "יצחק הרצוג",
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "הרצוג",
+   "מפלגת ישר",
+   "הנשיא"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "יו״ר ישר גדי איזנקוט שוקל לפנות לנשיא המדינה יצחק הרצוג בבקשה להארכת התקופה שניתנה לו לגיבוש קואליציה. נפתלי בנט אמר בשיחות סגורות עם ראשי גוש השינוי: 'לא אצביע נגד הקמת הממשלה, גם אם לא אהיה חבר בה'.",
+  "frames": {
+   "left": "",
+   "right": "בצל המשבר הפוליטי שחוללה הצהרתו של בנט, איזנקוט שוקל לפנות לנשיא הרצוג. בנט העביר מסר לראשי גוש השינוי לפני הצהרת הווטו שלו על ממשלת מיעוט הנשענת על הרשימה המשותפת."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1egayayxl",
+    "published": "2026-12-03T06:45:12+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1823048/",
+    "published": "2026-12-03T07:32:58+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-nadal-hasan-execution-approved",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-nadal-hasan-execution-approved.html",
+  "title": "בית משפט ביטל הקפאה: הוצאה להורג של נידאל חסן אושרה",
+  "tag": "משפט · ארה\"ב",
+  "entities": [
+   "נידאל חסן",
+   "פורט הוד",
+   "ארה\"ב",
+   "בית משפט העליון האמריקני",
+   "צבא ארה\"ב",
+   "ACLU (האיגוד האמריקני לחירויות האזרח)"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "בית משפט פדרלי לערעורים בארצות הברית ביטל את ההקפאה על הוצאתו להורג של נידאל חסן, שרצח 13 בני אדם בבסיס פורט הוד ב-2009. צבא ארה\"ב תכנן לבצע את ההוצאה להורג מחרתיים, אך חסן עתר לבית המשפט העליון בדרישה לעיכוב.",
+  "frames": {
+   "left": "",
+   "right": "נידאל חסן הגיש בקשה דחופה לבית המשפט העליון לעכב את הוצאתו להורג. מזכיר הצבא בפועל אמר שההוצאה להורג נדחתה לשבת כדי לאפשר לבני משפחה ולשורדים להיות נוכחים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bj3xomckxe",
+    "published": "2026-12-03T00:17:38+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394826",
+    "published": "2026-12-03T00:13:27+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21986690",
+    "published": "2026-12-03T05:38:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-deri-political-turmoil-torah",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-deri-political-turmoil-torah.html",
+  "title": "דרעי התייחס לטלטלה הפוליטית: \"זה סופם של כל רודפי התורה\"",
+  "tag": "פוליטי · שס",
+  "entities": [
+   "אריה דרעי",
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "סיעת ביחד",
+   "ש\"ס"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "שישה מחברי סיעת 'ביחד' הודיעו על המשך המשא ומתן להקמת ממשלה בראשות גדי איזנקוט באופן עצמאי. אריה דרעי התייחס לטלטלה הפוליטית בציוץ בחשבון ה-X שלו.",
+  "frames": {
+   "left": "",
+   "right": "אריה דרכי כינה את האירוע \"זה סופם של כל רודפי התורה ולומדיה\"."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394915",
+    "published": "2026-12-03T08:28:53+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1823262/",
+    "published": "2026-12-03T08:29:43+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-yechad-mk-negotiations-yisrael",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-yechad-mk-negotiations-yisrael.html",
+  "title": "חברי הכנסת של ביחד ממשיכים מו״מ עצמאי מול איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "קרן טרנר",
+   "לירון אבישר בן חורין",
+   "מיכל נגרי",
+   "איתן גינזבורג",
+   "יונתן שלו",
+   "ברוריה נעים ארמן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "ששת חברי הכנסת של סיעת ביחד - קרן טרנר, לירן אבישר בן חורין, מיכל נגרי, איתן גינזבורג, יונתן שלו וברוריה נעים ארמן – הודיעו שינהלו משא ומתן עצמאי מול גדי איזנקוט. יו״ר ביחד, נפתלי בנט, התנגד לכך ואמר שלא יתמוך בממשלה בתמיכת הרשימה המשותפת.",
+  "frames": {
+   "left": "הח״כים טוענים שהם מייצגים את קול הציבור שרוצה שינוי ומחוייבים אליו. נאמר כי יו”ר מפלגת ישר, גדי איזנקוט, עובד עם “עובדים קילרים עם סכין בין השיניים”.",
+   "right": "הח״כים טוענים שהם מייצגים את הציבור שרוצה שינוי. אריה דרעי ציין כי המהלך הוא 'סופו של כל רודפי התורה ולומדיה'. יאיר לפיד קיבל זאת בברכה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710521/",
+    "published": "2026-12-03T07:32:15+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-03/ty-article/.premium/000001a2-3acc-d839-a9bf-3eecc5b70000",
+    "published": "2026-12-03T07:29:26+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1wctcakxg",
+    "published": "2026-12-03T07:27:14+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-78a63a5efca32a1026.htm",
+    "published": "2026-12-03T08:10:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143775",
+    "published": "2026-12-03T07:35:50+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1823084/",
+    "published": "2026-12-03T07:40:18+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21985671",
+    "published": "2026-12-02T19:51:41+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-supreme-court-hears-citizenship-law-petitions",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-supreme-court-hears-citizenship-law-petitions.html",
+  "title": "בג״ץ דן בעתירות נגד חוק האזרחות",
+  "tag": "משפט · אזרחות",
+  "entities": [
+   "בג״ץ",
+   "חוק האזרחות",
+   "יצחק עמית",
+   "נועם סולברג",
+   "מרכז עדאלה",
+   "גדעון סער"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "בית המשפט העליון (בג״ץ) דן היום (חמישי) בעתירות נגד חוק האזרחות והכניסה לישראל, המגביל את האפשרות לאיחוד משפחות בישראל. הדיון מתקיים בפני הרכב מורחב של שבעה שופטים וצפויה שידור חי.",
+  "frames": {
+   "left": "העותרים טוענים שהחוק פוגע בזכות לשוויון ובזכות לחיי משפחה.",
+   "right": "הממשלה והכנסת טוענות שהחוק נועד לצמצם את הסיכון הביטחוני ומאפשר חריגים מסוימים, בין היתר לבני זוג וללקטינים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-03/ty-article/.premium/000001a2-3a97-df92-a1ff-7bff9acd0000",
+    "published": "2026-12-03T08:13:43+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/21987065",
+    "published": "2026-12-03T07:51:04+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143781",
+    "published": "2026-12-03T07:46:30+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-03-barkovich-leaves-news-13-for-i24news",
   "date": "2026-12-03",
   "url": "https://pozitsia.co.il/story/2026-12-03-barkovich-leaves-news-13-for-i24news.html",
