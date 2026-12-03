@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-03-canada-museum-human-rights-ceo-resignation-nakba",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-03",
+  "created": "2026-12-03T23:47",
+  "title": "מנכ\"לית מוזיאון זכויות האדם בקנדה התפטרה סביב תערוכה על ה'נקבה'",
+  "tag": "ישראל · קנדה",
+  "summary_center": "אישה חאן, מנכ\"לית מוזיאון זכויות האדם הקנדי, התפטרה מתפקידה. ההתפטרות מגיעה על רקע מחלוקת סביב תערוכה העוסקת בפינוי פלסטינים בשנת 1948, המוכרת כ'נקבה'. אישה חאן אמרה שהיא מאוכזבת מהוויכוחים סביב התערוכה.",
+  "summary_left": "התפטרות אישה חאן קשורה למחלוקת על תערוכה העוסקת בהשפעות זכויות האדם של פינוי פלסטינים, שספגה ביקורת מצד ארגונים יהודיים-קנדיים.",
+  "summary_right": "אישה חאן הגנה על הבחירה בתערוכה אך הודיעה שתסיים את תפקידה כמנכ\"לית בסוף 2026. התערוכה זכתה לביקורת מצד ארגונים יהודיים.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על התפטרותו של אישה חאן ועל הקשר שלה למחלוקת סביב תערוכה העוסקת ב'נקבה'.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אישה חאן",
+    "מוזיאון זכויות האדם הקנדי",
+    "ויניפג",
+    "ישראל",
+    "פלסטינים",
+    "ארגונים יהודיים-קנדיים"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 50,
+    "c": 0,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 0,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/039fcbd4d035f5baf7dae92a30dc897e9064c346/126_0_3780_3024/master/3780.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7c8eac7df92a512599ccdb5eeb0ad9e0",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "ראש מוזיאון זכויות האדם הקנדי התפטר בשל מחלוקת סביב תערוכה על פלסטינים",
+      "title_orig": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "author": "Leyland Cecco in Toronto",
+      "published": "2026-12-03T20:07:38+00:00",
+      "angle": "הכתבה מתמקדת בהתפטרות כמחאה על ביקורת סביב תערוכה העוסקת ב'נקבה'."
+    },
+    {
+      "source": "jpost",
+      "title": "המנכ\"לית של מוזיאון זכויות האדם הקנדי התפטרה בעקבות מחלוקת סביב תערוכת ה-Nakba",
+      "title_orig": "CEO of Canadian Museum for Human Rights resigns in wake of Nakba exhibit debacle",
+      "lang": "en",
+      "link": "https://www.jpost.com/diaspora/antisemitism/article-917062",
+      "author": "",
+      "published": "2026-12-03T21:47:38+00:00",
+      "angle": "הכתבה מתארת את ההתפטרות כחלק מסאגת מחלוקת סביב תערוכה שזכתה לביקורת."
+    }
+  ],
+  "published_at": "2026-12-04T00:22",
+  "auto": true
+}

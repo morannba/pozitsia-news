@@ -1,5 +1,171 @@
 [
  {
+  "id": "2026-12-04-winter-supports-bennett-s-stance-on-minority",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-winter-supports-bennett-s-stance-on-minority.html",
+  "title": "עופר וינטר תומך בהחלטתו של בנט להתנגד לממשלת מיעוט",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "עופר וינטר",
+   "נפתלי בנט",
+   "גוש השינוי",
+   "המפלגות הערביות",
+   "הרשימה המשותפת",
+   "מדינת ישראל"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "יו״ר מפלגת “עמך ישראל”, עופר וינטר, הביע תמיכה בהחלטתו של נפתלי בנט להתנגד להקמת ממשלת מיעוט הנשענת על המפלגות הערביות. וינטר תקף את גוש השינוי והאשים אותם בהפרה של הבטחות.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין טוענים כי ההתנגדות של בנט היא עמדה ערכית ואמיצה, וכי וינטר מגבה אותו בשל כך. הם מתייחסים למהלך כסכנה לביטחון הלאומי."
+  },
+  "sources": [
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825146/",
+    "published": "2026-12-03T20:24:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017879-עופר-וינטר-תומך-בבנט-עמדה-אמיצה",
+    "published": "2026-12-03T18:43:38+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143919",
+    "published": "2026-12-03T18:29:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-jewish-torah-negotiations-coalition-government",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-jewish-torah-negotiations-coalition-government.html",
+  "title": "מגעים להסכם בין יהדות התורה למפלגת 'ישר': ערבויות ותפקידי מפתח",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "יהדות התורה",
+   "ישר (מפלגה)",
+   "גדי איזנקוט",
+   "יצחק גולדקנופף",
+   "יעקב אשר",
+   "ועדת הכספים"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "נמשכים המגעים להרכבת הממשלה בין יהדות התורה למפלגת 'ישר'. במסגרת ההסכם המתגבש, צפויה יהדות התורה לקבל ראשות ועדת הכספים, ראשות ועדת הכנסת ותפקיד היושב ראש המשותף של ועדת השרים לענייני חקיקה בליווי זכות וטו. כמו כן סוכם על קידום חקיקה שתשריין את כהונת יושבי ראש ועדות הכנסת למשך שנה וחצי.",
+  "frames": {
+   "left": "",
+   "right": "סרוגים מציינים שהערבויות כוללות אפשרות לחרדים להביא לסיום של פעילות הכנסת ואף את הממשלה. גולדקנופף ציין כי שמע הצעות 'חזקות ורעיונות טובים'."
+  },
+  "sources": [
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017867-דיווח-הערבויות-של-איזנקוט-שיעניקו-לחרדים",
+    "published": "2026-12-03T16:11:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21993317",
+    "published": "2026-12-03T16:10:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-canada-museum-human-rights-ceo-resignation-nakba",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-canada-museum-human-rights-ceo-resignation-nakba.html",
+  "title": "מנכ\"לית מוזיאון זכויות האדם בקנדה התפטרה סביב תערוכה על ה'נקבה'",
+  "tag": "ישראל · קנדה",
+  "entities": [
+   "אישה חאן",
+   "מוזיאון זכויות האדם הקנדי",
+   "ויניפג",
+   "ישראל",
+   "פלסטינים",
+   "ארגונים יהודיים-קנדיים"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "אישה חאן, מנכ\"לית מוזיאון זכויות האדם הקנדי, התפטרה מתפקידה. ההתפטרות מגיעה על רקע מחלוקת סביב תערוכה העוסקת בפינוי פלסטינים בשנת 1948, המוכרת כ'נקבה'. אישה חאן אמרה שהיא מאוכזבת מהוויכוחים סביב התערוכה.",
+  "frames": {
+   "left": "התפטרות אישה חאן קשורה למחלוקת על תערוכה העוסקת בהשפעות זכויות האדם של פינוי פלסטינים, שספגה ביקורת מצד ארגונים יהודיים-קנדיים.",
+   "right": "אישה חאן הגנה על הבחירה בתערוכה אך הודיעה שתסיים את תפקידה כמנכ\"לית בסוף 2026. התערוכה זכתה לביקורת מצד ארגונים יהודיים."
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+    "published": "2026-12-03T20:07:38+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/diaspora/antisemitism/article-917062",
+    "published": "2026-12-03T21:47:38+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-joint-list-leader-attacks-bennett-and-netanyahu",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-joint-list-leader-attacks-bennett-and-netanyahu.html",
+  "title": "יו״ר הרשימה המשותפת תקף את בנט ונתניהו והציג דרישות לממשלה הבאה",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "יוסף ג'בארין",
+   "נפתלי בנט",
+   "בנימין נתניהו",
+   "הרשימה המשותפת",
+   "גוש השינוי",
+   "ישראל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "יו״ר הרשימה המשותפת, פרופ׳ יוסף ג'בארין, תקף את יו״ר מפלגת ביחד נפתלי בנט ואת ראש הממשלה בנימין נתניהו והאשים אותם בהסתה. הוא הציג דרישות לממשלה שתקום, הכוללות הפסקת מדיניות הריסות הבתים וקידום אופק מדיני.",
+  "frames": {
+   "left": "",
+   "right": "פרופ׳ יוסף ג'בארין האשים את בנט ואת נתניהו בהסתה שעלולה להוביל לרצח פוליטי נוסף. הוא קרא לגוש השינוי להתעלות מעל מחלוקות סביב שיתוף הפעולה עם המפלגות הערביות."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395185",
+    "published": "2026-12-03T17:53:01+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21994060",
+    "published": "2026-12-03T18:15:32+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-03-yishar-faction-meeting-isnkout-announcement",
   "date": "2026-12-03",
   "url": "https://pozitsia.co.il/story/2026-12-03-yishar-faction-meeting-isnkout-announcement.html",
@@ -17,7 +183,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "סיעת 'ישר' בראשות גדי איזנקוט תתכנס הערב לישיבה מיוחדת במלון דן אכדיה בהרצליה, בשעה 20:30. לאחר הישיבה, בשעה 22:00, ייפגשו ראשי הגוש כדי לדון בהכרזה אפשרית של איזנקוט לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב ממשלה.",
   "frames": {
@@ -42,6 +208,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1824833/",
     "published": "2026-12-03T16:02:51+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017866-עלה-בידו-איזנקוט-יכנס-את-הסיעה-לישיבה",
+    "published": "2026-12-03T16:13:22+00:00"
    }
   ]
  },
