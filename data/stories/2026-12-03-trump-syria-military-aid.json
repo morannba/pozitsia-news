@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-03-trump-syria-military-aid",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-03",
+  "created": "2026-12-03T03:31",
+  "title": "טראמפ אישר סיוע צבאי לסוריה",
+  "tag": "ביטחון · יחסים בינלאומיים",
+  "summary_center": "נשיא ארה\"ב דונלד טראמפ קבע כי סוריה זכאית לקבל סיוע צבאי אמריקני, במסגרת מהלך לנרמול הקשרים הצבאיים בין וושינגטון לדמשק. המסמך פורסם ב-20 בנובמבר ושפורסם היום (רביעי), וצוין כי הסיוע עשוי לחזק את ביטחון ארה\"ב ולתרום לקידום שלום עולמי, אך לא מפרט איזה סיוע יינתן.",
+  "summary_left": "הארץ מתייחסת להחלטה כצעד נוסף בשורת מהלכים לנרמול הקשרים הצבאיים בין וושינגטון לדמשק, לאחר שנתיים מנפילת משטר אסד.",
+  "summary_right": "Israel National News ו-Jerusalem Post מציינות כי טראמפ הכריז על סוריה כזכאית לסיוע צבאי אמריקני, כחלק ממערך שינויים במדיניות.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על החלטת טראמפ לאשר סיוע צבאי לסוריה ועל כך שמטרתו לחזק את ביטחון ארה\"ב ולתרום לקידום שלום עולמי.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "סוריה",
+    "אחמד א-שרע",
+    "וושינגטון",
+    "ארצות הברית",
+    "דמשק"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 20,
+    "c": 20,
+    "r": 60,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-379d-d625-afab-ff9fbd280000/6c/16/2119d82a41b0ab86de83caf6bf5d/363688.jpg?precrop=2400,1395,x0,y102&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-02/ty-article/.premium/000001a2-379d-d625-afab-ff9fbd280000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "בדרך לנרמול היחסים: טראמפ קבע כי סוריה זכאית לסיוע צבאי מארה\"ב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-02/ty-article/.premium/000001a2-379d-d625-afab-ff9fbd280000",
+      "author": "רויטרס",
+      "published": "2026-12-02T16:59:55+00:00",
+      "angle": "הכתבה מתמקדת בהשלכות הפוליטיות של ההחלטה לנרמל את היחסים הצבאיים בין ארה\"ב לסוריה."
+    },
+    {
+      "source": "ynet",
+      "title": "בדרך לנשק אמריקני בסוריה? טראמפ אישר לדמשק לקבל סיוע צבאי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ryh8ht6kmg",
+      "author": "",
+      "published": "2026-12-02T16:26:56+00:00",
+      "angle": "הכתבה מציגה את ההחלטה כצעד נוסף בהסרת הסנקציות על סוריה."
+    },
+    {
+      "source": "inn_en",
+      "title": "טראמפ פותח את הדלת לסיוע צבאי לארה\"כ תחת שארעה אל-שראה",
+      "title_orig": "Trump opens door to US military aid for Syria under Ahmed al-Sharaa",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699247",
+      "author": "",
+      "published": "2026-12-02T18:57:44+00:00",
+      "angle": "הכתבה מתייחסת להחלטה כאל אבן דרך נוספת ביחסים בין וושינגטון ודמשק."
+    },
+    {
+      "source": "jpost",
+      "title": "טראמפ מכריז סוריה זכאית לסיוע צבאי אמריקני בשינוי מדיניות נוסף",
+      "title_orig": "Trump declares Syria eligible for US military assistance in latest policy shift",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-916894",
+      "author": "",
+      "published": "2026-12-02T18:43:19+00:00",
+      "angle": "הכתבה מציינת כי ההחלטה אינה כוללת הכרזה על חבילת סיוע או העברת נשק."
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"יחזק את ביטחון ארה\"ב\": טראמפ אישר לסוריה לקבל סיוע צבאי אמריקני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21984301",
+      "author": "דודי קוגן",
+      "published": "2026-12-02T16:29:49+00:00",
+      "angle": "הכתבה מתמקדת בהצהרות של טראמפ לגבי חיזוק ביטחון ארה\"ב וקידום השלום העולמי."
+    }
+  ],
+  "published_at": "2026-12-03T06:34",
+  "auto": true
+}

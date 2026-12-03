@@ -1,27 +1,301 @@
 [
  {
+  "id": "2026-12-03-barkovich-leaves-news-13-for-i24news",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-barkovich-leaves-news-13-for-i24news.html",
+  "title": "אייל ברקוביץ' עוזב את חדשות 13 ומצטרף ל-i24NEWS",
+  "tag": "תקשורת · טלוויזיה",
+  "entities": [
+   "אייל ברקוביץ'",
+   "רשת 13 / חדשות 13",
+   "i24NEWS",
+   "מוריה אסרף",
+   "אראל סג\"ל",
+   "אחמד טיבי"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "הכדורגלן לשעבר והמגיש אייל ברקוביץ' עוזב את חדשות 13 ומצטרף לערוץ i24NEWS. הוא הגיש במשך תקופה את התוכנית \"מוריה וברקו\" לצד מוריה אסרף, ויסיים את דרכו בה.",
+  "frames": {
+   "left": "הידיעה מציינת כי ברקוביץ' עוזב בעקבות 'הרבה דברים שקרו בחודש האחרון'.",
+   "right": "העזיבה מגיעה פחות מחודש לאחר שהושעה ברקוביץ', עקב פינה בתוכנית בה הטיל ספק בתאריו האקדמיים של ח”כ אחמד טיבי."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/gallery/television/2026-12-02/ty-article/.premium/000001a2-3790-dd69-a7fb-b7dd29c10000",
+    "published": "2026-12-02T16:31:17+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/culture/tv/article/21984123",
+    "published": "2026-12-02T16:00:11+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017715-סוף-הדרך-איל-ברקוביץ-עוזב-את-חדשות-13",
+    "published": "2026-12-02T15:59:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-bennett-claims-draft-dodgers-receive-more-than",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-bennett-claims-draft-dodgers-receive-more-than.html",
+  "title": "בנט: משתמטים מקבלים יותר מאלה שמשרתים",
+  "tag": "פוליטי · צבא",
+  "entities": [
+   "נפתלי בנט",
+   "יהודה ושומרון"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "נפתלי בנט אמר כי \"משתמטים מקבלים יותר מאלה שמשרתים - הרבה יותר\". הכתבה פורסמה באתר מעריב.",
+  "frames": {
+   "left": "",
+   "right": "נפתלי בנט אמר כי \"משתמטים מקבלים יותר מאלה שמשרתים - הרבה יותר\"."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394775",
+    "published": "2026-12-02T19:27:43+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143714",
+    "published": "2026-12-02T19:28:43+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-netanyahu-izinkot-unity-government-talks",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-netanyahu-izinkot-unity-government-talks.html",
+  "title": "נתניהו ואיזנקוט נפגשו: מחלוקת בנוגע לאפשרות להקמת ממשלת אחדות",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "ליכוד",
+   "ישר",
+   "כנסת",
+   "ממשלת חילופים"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "ראש הממשלה בנימין נתניהו נפגש מספר פעמים עם יו״ר ישר גדי איזנקוט, בנושא הקמת ממשלת אחדות. איזנקוט תקף את נתניהו בטענה שהוא אינו מעוניין באחדות אמיתית ואינו מוכן לדון בסוגיות קונקרטיות. נתניהו טען כי הציע ויתור גדול, כולל הסכמה שאיזנקוט יהיה ראשון ברוטציה.",
+  "frames": {
+   "left": "מקורות בסביבת איזנקוט טוענים כי נתניהו מתעקש להישאר רה״מ עד שיחוקק חוק ממשלת חילופים, ודורש שהחרדים ובן גביר יהיו בפנים. איזנקוט תקף את נתניהו על כך שבחדר הוא מדבר גבוהה גבוהה על אחדות אך בהפגנות מפלג.",
+   "right": "נתניהו טוען שהציע ויתור גדול, כולל הסכמה שאיזנקוט יהיה ראשון ברוטציה. הוא מתייחס לשיחות עם איזנקוט כאל שיחות אמיתיות ולא כספינים ומציין כי אפשר להגיע לאחדות בין מפלגות התומכות בישראל כמדינת הלאום של העם היהודי."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710459/",
+    "published": "2026-12-02T17:28:32+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/000001a2-374f-df92-a1ff-77ef29e20000",
+    "published": "2026-12-02T15:11:04+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1e004a6yqx",
+    "published": "2026-12-02T17:28:43+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2777972/",
+    "published": "2026-12-02T18:05:55+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1822252/",
+    "published": "2026-12-02T17:24:41+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-trump-syria-military-aid",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-trump-syria-military-aid.html",
+  "title": "טראמפ אישר סיוע צבאי לסוריה",
+  "tag": "ביטחון · יחסים בינלאומיים",
+  "entities": [
+   "דונלד טראמפ",
+   "סוריה",
+   "אחמד א-שרע",
+   "וושינגטון",
+   "ארצות הברית",
+   "דמשק"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "נשיא ארה\"ב דונלד טראמפ קבע כי סוריה זכאית לקבל סיוע צבאי אמריקני, במסגרת מהלך לנרמול הקשרים הצבאיים בין וושינגטון לדמשק. המסמך פורסם ב-20 בנובמבר ושפורסם היום (רביעי), וצוין כי הסיוע עשוי לחזק את ביטחון ארה\"ב ולתרום לקידום שלום עולמי, אך לא מפרט איזה סיוע יינתן.",
+  "frames": {
+   "left": "הארץ מתייחסת להחלטה כצעד נוסף בשורת מהלכים לנרמול הקשרים הצבאיים בין וושינגטון לדמשק, לאחר שנתיים מנפילת משטר אסד.",
+   "right": "Israel National News ו-Jerusalem Post מציינות כי טראמפ הכריז על סוריה כזכאית לסיוע צבאי אמריקני, כחלק ממערך שינויים במדיניות."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-02/ty-article/.premium/000001a2-379d-d625-afab-ff9fbd280000",
+    "published": "2026-12-02T16:59:55+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ryh8ht6kmg",
+    "published": "2026-12-02T16:26:56+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699247",
+    "published": "2026-12-02T18:57:44+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-916894",
+    "published": "2026-12-02T18:43:19+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21984301",
+    "published": "2026-12-02T16:29:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-bennett-rejects-joint-list-support-for-government",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-bennett-rejects-joint-list-support-for-government.html",
+  "title": "בנט: לא אתמוך בממשלה שתסתמך על הרשימה המשותפת",
+  "tag": "פוליטיקה · ממשל",
+  "entities": [
+   "נפתלי בנט",
+   "הרשימה המשותפת",
+   "רע\"מ",
+   "אחמד טיבי",
+   "יוסף ג'בארין",
+   "גדי איזנקוט"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "נפתלי בנט, יו\"ר מפלגת ביחד, הצהיר כי לא ייתן יד להקמת ממשלה שתסתמך על הרשימה המשותפת. הוא לא פסל תמיכה בממשלה בתמיכת רע\"מ. מתן כהנא הביע הסתייגות מממשלת מיעוט שתסתמך על הרשימה המשותפת.",
+  "frames": {
+   "left": "בנט חיבל בהתקדמות מול המפלגות החרדיות, כך נטען בגוש איזנקוט. אחמד טיבי ויוסוף ג'בארין לא יביאו מהפכת משרתים או שוויון בנטל, לפי בנט.",
+   "right": "בנט חוסם את הקמת ממשלה וקורא לחברי הכנסת של ביחד לערוק לסיעות אחרות. הוא טען שהמפלגה המשותפת היא \"שונאי ישראל\" שאינם מכירים בחמאס כארגון טרור."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710474/",
+    "published": "2026-12-02T19:32:03+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-3830-d839-a9bf-3e386bb30000",
+    "published": "2026-12-02T19:28:22+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjoettt1xl",
+    "published": "2026-12-02T12:05:51+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-9df4c8a5a1832a1026.htm",
+    "published": "2026-12-02T19:10:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394776",
+    "published": "2026-12-02T19:29:35+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143713",
+    "published": "2026-12-02T19:24:33+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21985402",
+    "published": "2026-12-02T18:58:34+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
+    "published": "2026-12-02T21:35:33+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-02-will-forgery-nursing-home-investigation",
   "date": "2026-12-02",
   "url": "https://pozitsia.co.il/story/2026-12-02-will-forgery-nursing-home-investigation.html",
-  "title": "חשד לזיוף צוואות של קשישות: מנהל בית אבות וארבע עובדות בחקירה",
-  "tag": "פלילים · גבעתיים",
+  "title": "חשד לזיוף צוואות של קשישות עריריות בגוש דן: מנהל וארבע עובדות נחקרו",
+  "tag": "פלילים · גוש דן",
   "entities": [
-   "האפוטרופוס הכללי",
-   "מפלג ההונאה",
-   "משטרת מחוז תל אביב",
+   "אפוטרופוס כללי",
+   "מנהל בית אבות",
+   "משטרת ישראל",
    "גוש דן",
-   "בית אבות בגבעתיים"
+   "מחוז תל אביב"
   ],
-  "disagreement": 0,
+  "disagreement": 2,
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 0
+   "right": 1
   },
-  "summary": "מנהל בית אבות באזור גוש דן וארבע עובדות עוכבו לחקירה בחשד לזיוף צוואות של קשישות עריריות במטרה להשתלט על דירותיהן ורכושן בשווי מיליוני שקלים. החקירה מתנהלת זה מספר חודשים במפלג ההונאה של משטרת מחוז תל אביב, בעקבות גילוי האפוטרופוס הכללי.",
+  "summary": "מנהל בית אבות באזור גוש דן וארבע עובדות עוכבו לחקירה בחשד לזיוף צוואות של קשישות עריריות במטרה להשתלט על דירותיהן ורכושן בשווי מיליוני שקלים. החקירה נפתחה בעקבות גילוי של האפוטרופוס הכללי, אשר מצא את שמם של בעלי תפקידים בבית האבות במסמכי הקשישות שנפטרו.",
   "frames": {
    "left": "",
-   "right": ""
+   "right": "הפרשה מתוארת כ'עוקץ', כאשר החשודים ניצלו את מצבן של הקשישות כדי להשתלט על רכושן, שכלל דירות בשווי מיליוני שקלים."
   },
   "sources": [
    {
@@ -41,6 +315,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383964215",
     "published": "2026-12-02T13:46:01+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/21983046",
+    "published": "2026-12-02T14:14:40+00:00"
    }
   ]
  },

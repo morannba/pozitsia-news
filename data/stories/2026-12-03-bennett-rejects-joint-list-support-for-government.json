@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-03-bennett-rejects-joint-list-support-for-government",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-03",
+  "created": "2026-12-03T03:00",
+  "title": "בנט: לא אתמוך בממשלה שתסתמך על הרשימה המשותפת",
+  "tag": "פוליטיקה · ממשל",
+  "summary_center": "נפתלי בנט, יו\"ר מפלגת ביחד, הצהיר כי לא ייתן יד להקמת ממשלה שתסתמך על הרשימה המשותפת. הוא לא פסל תמיכה בממשלה בתמיכת רע\"מ. מתן כהנא הביע הסתייגות מממשלת מיעוט שתסתמך על הרשימה המשותפת.",
+  "summary_left": "בנט חיבל בהתקדמות מול המפלגות החרדיות, כך נטען בגוש איזנקוט. אחמד טיבי ויוסוף ג'בארין לא יביאו מהפכת משרתים או שוויון בנטל, לפי בנט.",
+  "summary_right": "בנט חוסם את הקמת ממשלה וקורא לחברי הכנסת של ביחד לערוק לסיעות אחרות. הוא טען שהמפלגה המשותפת היא \"שונאי ישראל\" שאינם מכירים בחמאס כארגון טרור.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: כל הכתבות מדווחות על הצהרת בנט ועל ההתייחסויות שלו לגורמים שונים.",
+  "common": "כל המקורות מדווחים כי יו\"ר מפלגת ביחד, נפתלי בנט, הביע התנגדות להקמת ממשלה שתסתמך על הרשימה המשותפת.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "נפתלי בנט",
+    "הרשימה המשותפת",
+    "רע\"מ",
+    "אחמד טיבי",
+    "יוסף ג'בארין",
+    "גדי איזנקוט"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/07/F260621MS006-1-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/710474/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "בנט: לא ניתן יד להקמת ממשלה שנשענת על הרשימה המשותפת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/710474/",
+      "author": "",
+      "published": "2026-12-02T19:32:03+00:00",
+      "angle": "דבר מתמקד בהבטחות של מפלגות השינוי ובטענה שבנט לא יביא מהפכת משרתים."
+    },
+    {
+      "source": "haaretz",
+      "title": "בנט: לא ניתן יד להקמת ממשלה שמתבססת על חברי הרשימה המשותפת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-3830-d839-a9bf-3e386bb30000",
+      "author": "נעה שפיגל",
+      "published": "2026-12-02T19:28:22+00:00",
+      "angle": "הארץ מציין כי בנט לא פסל תמיכה ברע\"מ ומתייחס לטענות על חיבל בהתקדמות מול החרדים."
+    },
+    {
+      "source": "ynet",
+      "title": "יו\"ר הכנסת בשיחות סגורות: מתקשה לתמוך בממשלת מיעוט שתסתמך על המשותפת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hjoettt1xl",
+      "author": "",
+      "published": "2026-12-02T12:05:51+00:00",
+      "angle": "ynet מציין התנגדויות של דמויות ב\"ישר!\", תוך ציון הסתייגות של יו\"ר הכנסת."
+    },
+    {
+      "source": "n12",
+      "title": "יו\"ר מפלגת ביחד בהצהרה: \"לא ניתן יד להקמת ממשלה עם שונאי ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-9df4c8a5a1832a1026.htm",
+      "author": "דפנה ליאל",
+      "published": "2026-12-02T19:10:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "maariv",
+      "title": "נפתלי בנט בהצהרה מיוחדת: \"המפלגה המשותפת לא יכולה להיות בסיס לממשלה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394776",
+      "author": "",
+      "published": "2026-12-02T19:29:35+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "מיד בשידור חי | בנט מודיע: לא מצטרף לממשלת מיעוט שתישען על המשותפת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143713",
+      "author": "",
+      "published": "2026-12-02T19:24:33+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "בנט חוסם את ממשלת ה-48 של איזנקוט: \"לא נלך עם שונאי ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21985402",
+      "author": "אילי זילברברג",
+      "published": "2026-12-02T18:58:34+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "לבנט שולל ממשלת מיעוט בתמיכת הרשימה המשותפת, מקשה על דרכו של אייזנקוט לשלטון",
+      "title_orig": "Bennett rules out minority gov't backed by Joint List, complicating Eisenkot's path to power",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
+      "author": "",
+      "published": "2026-12-02T21:35:33+00:00",
+      "angle": ""
+    }
+  ],
+  "published_at": "2026-12-03T06:34",
+  "auto": true
+}

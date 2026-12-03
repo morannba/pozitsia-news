@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-03-bennett-claims-draft-dodgers-receive-more-than",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-03",
+  "created": "2026-12-03T04:47",
+  "title": "בנט: משתמטים מקבלים יותר מאלה שמשרתים",
+  "tag": "פוליטי · צבא",
+  "summary_center": "נפתלי בנט אמר כי \"משתמטים מקבלים יותר מאלה שמשרתים - הרבה יותר\". הכתבה פורסמה באתר מעריב.",
+  "summary_left": "",
+  "summary_right": "נפתלי בנט אמר כי \"משתמטים מקבלים יותר מאלה שמשרתים - הרבה יותר\".",
+  "summary_center_frame": "מעריב מדווח על דבריו של בנט כחלק מסקירת חדשות פוליטיות.",
+  "common": "כל המקורות מדווחים על הצהרת נפתלי בנט לפיה משתמטים מקבלים יותר מאלה שמשרתים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "נפתלי בנט",
+    "יהודה ושומרון"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1161607",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1394775"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "נפתלי בנט: \"משתמטים מקבלים יותר מאלה שמשרתים - הרבה יותר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394775",
+      "author": "",
+      "published": "2026-12-02T19:27:43+00:00",
+      "angle": "מעריב מציג את דבריו של בנט כחלק מסקירת חדשות פוליטיות."
+    },
+    {
+      "source": "inn",
+      "title": "בנט: משתמטים מקבלים יותר ממשרתים, לא נלך עם שונאי ישראל ולא נפקיר את החיילים שלנו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143714",
+      "author": "",
+      "published": "2026-12-02T19:28:43+00:00",
+      "angle": "ערוץ 7 מדגיש את עמדתו של בנט בנוגע ל'שונאי ישראל' ולחיילים."
+    }
+  ],
+  "published_at": "2026-12-03T06:34",
+  "auto": true
+}
