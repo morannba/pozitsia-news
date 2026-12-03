@@ -860,10 +860,10 @@ def render_intel_index(briefs):
 
 # ---------- main ----------
 
-def x_post_text(s, srcs):
+def x_post_text(s, srcs, campaign="manual"):
     """Ready-to-post text for X: headline, who covered it, link. Kept well under 280 characters."""
     c = s["bias"]["count"]
-    url = f"{settings()['site_url'].rstrip('/')}{url_story(s)}?utm_source=x&utm_medium=social&utm_campaign=manual"
+    url = f"{settings()['site_url'].rstrip('/')}{url_story(s)}?utm_source=x&utm_medium=social&utm_campaign={campaign}"
     title = s["title"] if len(s["title"]) <= 120 else s["title"][:117] + "..."
     lines = [title, "", f"מי סיקר: שמאל {c['left']} · מרכז {c['center']} · ימין {c['right']}"]
     if c["left"] and not c["right"]:

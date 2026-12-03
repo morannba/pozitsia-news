@@ -18,3 +18,5 @@ GIT_TERMINAL_PROMPT=0 git pull --rebase --autostash -X theirs -q >> logs/daily.o
 if [ "$(date +%u)" = "7" ] && [ "$(date +%H)" -lt 10 ]; then
   /usr/bin/env python3 -m pozitsia.analysis >> logs/daily.out 2>&1
 fi
+# X: post the strongest new story (only if ~/.pozitsia/x_keys.json exists; max 3 a day)
+/usr/bin/env python3 -m pozitsia.xpost >> logs/daily.out 2>&1
