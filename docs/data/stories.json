@@ -1,5 +1,189 @@
 [
  {
+  "id": "2026-12-03-le-pen-palestine-recognition-cancellation",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-le-pen-palestine-recognition-cancellation.html",
+  "title": "לה פן הודיעה על ביטול הכרה במדינה פלסטינית בתנאים מסוימים",
+  "tag": "פוליטיקה · צרפת",
+  "entities": [
+   "מארין לה פן",
+   "עמנואל מקרון",
+   "חמאס",
+   "צרפת",
+   "הרשות הפלסטינית",
+   "ישראל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "מארין לה פן, המועמדת לנשיאות צרפת, הודיעה כי אם תיבחר, תוביל לביטול ההכרה הצרפתית במדינה פלסטינית. היא טענה שההכרזה של הנשיא מקרון חיזקה את חמאס ומתנגדת להכרה במדינה פלסטינית בשליטת ארגון זה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מתארים את ההודעה כ'מהפך', ומדגישים כי היא מציגה עמדה פרו-ישראלית. הם מציינים גם שההחלטה של מקרון חיזקה את חמאס וכי לה פן תומכת בעקרונית בפתרון שתי המדינות, אך לא בתנאים הנוכחיים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hk8pj1kemg",
+    "published": "2026-12-03T12:27:29+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1823912/",
+    "published": "2026-12-03T11:31:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21990020",
+    "published": "2026-12-03T11:21:58+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017820-לה-פן-מבטיחה-אבטל-את-ההכרה-של-צרפת",
+    "published": "2026-12-03T11:10:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-five-arrested-suspected-murder-shuaafat",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-five-arrested-suspected-murder-shuaafat.html",
+  "title": "חמישה חשודים נעצרו בחשד לרצח ילד בשועפאט",
+  "tag": "פלילים · ירושלים",
+  "entities": [
+   "קוסאי ג'ולאני",
+   "שועפאט",
+   "ירושלים",
+   "יהודה ושומרון",
+   "מחוז ירושלים",
+   "ניצב אבשלום פלד"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "בתאריך 21 בנובמבר נרצח קוסאי ג'ולאני בן ה-10 בשועפאט. חמישה חשודים תושבי ירושלים ויהודה ושומרון, בשנות ה-20 וה-30 לחייהם, נעצרו בחשד למעורבות ברצח. מעצרם הוארך עד ל-10 בדצמבר.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מדגישות את המאמץ המודיעיני והמבצעי הנרחב של המשטרה, כולל שימוש באמצעים טכנולוגיים מתקדמים וכוחות מיוחדים. הכתבות מציינות גם את תפקידו של מפקד מחוז ירושלים, ניצב אבשלום פלד."
+  },
+  "sources": [
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1823784/",
+    "published": "2026-12-03T11:28:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21989380",
+    "published": "2026-12-03T10:58:47+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-liberman-calls-for-netanyahu-ouster",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-liberman-calls-for-netanyahu-ouster.html",
+  "title": "ליברמן קרא לחברי הליכוד להדיח את נתניהו, כץ השיב: 'מטרלל מדינה'",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "אביגדור ליברמן",
+   "בנימין נתניהו",
+   "אופיר כץ",
+   "ישראל ביתנו",
+   "הליכוד",
+   "סיעת ביחד"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "על רקע הפיצול בסיעת 'ביחד', אביגדור ליברמן קרא לחברי הליכוד להדיח את בנימין נתניהו ולהקים ממשלת אחדות. ח״כ אופיר כץ מהליכוד השיב לליברמן וכינה אותו 'מטרלל מדינה'.",
+  "frames": {
+   "left": "",
+   "right": "ישראל ביתנו מנסה להעביר את הטלטלה הפוליטית גם לצד השני של המפה, תוך האשמת נתניהו ב'תרבות שקר'. אופיר כץ טען שליברמן משפיע על 'שותפים שלו תומכי הטרור'."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1f9t5a1xl",
+    "published": "2026-12-03T07:54:48+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21988598",
+    "published": "2026-12-03T09:37:14+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017797-בליכוד-מגיבים-להצעת-ליברמן-להדיח-את",
+    "published": "2026-12-03T09:24:59+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-haredi-zionist-draft-agreement",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-haredi-zionist-draft-agreement.html",
+  "title": "מתווה גיוס סוכם בין יהדות התורה לישר, יובא לאישור רבנים",
+  "tag": "פוליטי · גיוס חרדים",
+  "entities": [
+   "יעקב אשר",
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "יהדות התורה",
+   "ישר",
+   "בגץ"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "הושג מתווה גיוס בין יהדות התורה לישר, ויובא לאישור רבנים. הדיין יחיאל נדל הסיר את עצמו מהמתווה בשל חשש שלא יקבל את אישור בג\"ץ. המתווה כולל לפי מקורות הסכמות מרחיקות לכת ולוחות זמנים.",
+  "frames": {
+   "left": "המקורות ביהדות התורה מציינים כי הרבנים יצטרכו להחליט אם לשנות את חוק יסוד: הצבא. ייתכן לפרישתו של הדיין נדל תהיה השפעה על החלטת הרבנים.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-03/ty-article/000001a2-3b37-d4e3-a3a6-fb3f47d20000",
+    "published": "2026-12-03T09:35:25+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394937",
+    "published": "2026-12-03T09:12:18+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1edqi0kqx",
+    "published": "2026-12-03T09:05:04+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-03-izinkot-president-herzog-bent-government",
   "date": "2026-12-03",
   "url": "https://pozitsia.co.il/story/2026-12-03-izinkot-president-herzog-bent-government.html",

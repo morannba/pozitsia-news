@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-03-jiss-8db849",
+  "type": "intel",
+  "date": "2026-12-03",
+  "created": "2026-12-03T15:49",
+  "institute": "jiss",
+  "institute_name": "JISS",
+  "institute_full": "המכון הירושלמי לאסטרטגיה וביטחון",
+  "title_orig": "אוהלים מתפרקים: כיצד קטר מקבעת את הנרטיב לשמירת דריסת הרגל בעזה",
+  "link": "https://jiss.org.il/admoni-how-qatar-uses-its-media-to-protect-its-influence-in-gaza/",
+  "published": "2026-12-03T09:43:50+00:00",
+  "image": {
+    "url": "https://jiss.org.il/wp-content/uploads/2026/12/Gaza.jpg",
+    "credit": "JISS",
+    "credit_link": "https://jiss.org.il/admoni-how-qatar-uses-its-media-to-protect-its-influence-in-gaza/"
+  },
+  "headline": "מאמצי קטר לשימור השפעתה בעזה באמצעות תקשורת",
+  "region": "עזה",
+  "bluf": "לפי JISS, קטר נוקטת באמצעים שונים כדי לשמר את מעמדה והשפעתה ברצועת עזה, תוך שימוש בתקשורת כדי לתמרן נרטיב ציבורי.",
+  "points": [
+    "קטר פועלת בעזה במגוון תחומים הכולל סיוע הומניטרי, חינוך ותקשורת.",
+    "השיח ברשתות חברתיות בנוגע לסיוע הקטרי מהווה אתגר עבור קטר, והיא מגיבה באמצעות מכונת תקשורת.",
+    "במסגרת קמפיין גיוס תרומות לילדי עזה, נעשה שימוש בתמונות שנוצרו בבינה מלאכותית כדי לעורר רגש.",
+    "אל-ג'זירה משמשת ככלי לקידום הנרטיב הקטרי."
+  ],
+  "watch": ""
+}
