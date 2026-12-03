@@ -1,5 +1,177 @@
 [
  {
+  "id": "2026-12-03-yishar-faction-meeting-isnkout-announcement",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-yishar-faction-meeting-isnkout-announcement.html",
+  "title": "סיעת 'ישר' תתכנס לישיבה מיוחדת לקראת הכרזה אפשרית של איזנקוט",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "יצחק הרצוג",
+   "יהדות התורה",
+   "הרשימה המשותפת",
+   "דן אכדיה",
+   "בנט"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "סיעת 'ישר' בראשות גדי איזנקוט תתכנס הערב לישיבה מיוחדת במלון דן אכדיה בהרצליה, בשעה 20:30. לאחר הישיבה, בשעה 22:00, ייפגשו ראשי הגוש כדי לדון בהכרזה אפשרית של איזנקוט לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב ממשלה.",
+  "frames": {
+   "left": "",
+   "right": "מדובר בישיבת הכרעה, כאשר איזנקוט שוקל אם להודיע לנשיא המדינה כבר הערב על הצלחתו בהקמת ממשלה או להמתין לתשובות מיהדות התורה בתחילת השבוע הבא. גורמים במפלגה מציינים לחץ גובר מהגוש השמאלי להכריז כבר כעת."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395137",
+    "published": "2026-12-03T16:00:47+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjc8tha1xx",
+    "published": "2026-12-03T13:29:31+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1824833/",
+    "published": "2026-12-03T16:02:51+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-arab-parties-planning-building-dispute",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-arab-parties-planning-building-dispute.html",
+  "title": "דרישות מפלגות ערביות מעוררות מחלוקת סביב תכנון ובנייה",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "עמיחי שיקלי",
+   "גדי איזנקוט",
+   "מנסור עבאס",
+   "יאיר גולן",
+   "חוק קמיניץ",
+   "נגב"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "המגעים להקמת ממשלה כוללים דרישות של מפלגות ערביות לשינויים בחוקי התכנון והבנייה. השר עמיחי שיקלי תקף את גדי איזנקוט ושותפיו על רקע הדרישות הללו.",
+  "frames": {
+   "left": "",
+   "right": "השר עמיחי שיקלי הזהיר מפני ביטול חוק קמיניץ, שאמר שהוא יוביל לעצירה מוחלטת של פעולות האכיפה נגד הבנייה הבלתי חוקית בנגב וגליל. הוא טען כי מנסור עבאס התגאה בכך שבממשלת ״השינוי״ הבנייה הלא חוקית בנגב שגשגה."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1fpn1ryxg",
+    "published": "2026-12-03T10:16:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1824854/",
+    "published": "2026-12-03T16:21:03+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-protests-incitement-media-coverage",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-protests-incitement-media-coverage.html",
+  "title": "מחאות והסתה: תיאורים מנוגדים בין כלי תקשורת",
+  "tag": "פוליטיקה · מחאה",
+  "entities": [
+   "בנימין נתניהו",
+   "ברק חוסיין אובמה",
+   "בצלאל",
+   "האו״ם",
+   "הארץ",
+   "ערוץ 14"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "מתקיימות מחאות נגד ראש הממשלה בנימין נתניהו. כלי תקשורת שונים מציגים את המחאות ואת התגובות להן באופן שונה, תוך שימוש במיצגים וכרזות מעוררי מחלוקת.",
+  "frames": {
+   "left": "הארץ טוענת כי הביקורת על הפגנות הימין מעידה על מסגור של האירועים ומטילה ספק באמיתות הטענה להסתה בהפגנות שאינן של תומכי נתניהו.",
+   "right": "ערוץ 14 טוען כי כלי תקשורת בשמאל מעדיפים 'להשאיר מאחור' תיעוד של מיצגים, כרזות ואיומים שהופנו כלפי בנימין נתניהו ובני משפחתו. הכתבה מציגה דוגמאות למיצגים בעבר: כרזה עם חבל תלייה, ציור ערום עם חבל, מתקן גיליוטינה מקרטון וראש כרות."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-03/ty-article-opinion/.premium/000001a2-376b-df92-a1ff-77ef128f0000",
+    "published": "2026-12-03T04:00:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1824838/",
+    "published": "2026-12-03T16:32:36+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-hamas-commander-killed-gaza",
+  "date": "2026-12-03",
+  "url": "https://pozitsia.co.il/story/2026-12-03-hamas-commander-killed-gaza.html",
+  "title": "חיסול שני מפקדי חמאס ברצועת עזה: אחד מהם קשור לקבורת חטופים",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "חאלד גבר נוירי",
+   "עבד אלגני אבו חבל",
+   "עפרה קידר",
+   "יונתן סמרנו",
+   "שי לוינסון",
+   "צה\"ל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "צה\"ל חיסל שני מפקדי חמאס בתקיפות ברצועת עזה. אחד מהמפקדים, חאלד גבר נוירי, לקח חלק בקבורתם של עפרה קידר, יונתן סמרנו ושי לוינסון. השני, עבד אלגני אבו חבל, שימש כסגן מפקד מחלקת הנוח'בה.",
+  "frames": {
+   "left": "",
+   "right": "צה\"ל מדגיש שהמחבלים פעלו לשיקום יכולות חמאס ונגד כוחות צה\"ל ואזרחי ישראל, תוך הפרת הפסקת האש. נוירי פשט לשטח ישראל ב-7 באוקטובר."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710648/",
+    "published": "2026-12-03T13:38:17+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395065",
+    "published": "2026-12-03T13:27:32+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21991552",
+    "published": "2026-12-03T13:35:58+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-03-le-pen-palestine-recognition-cancellation",
   "date": "2026-12-03",
   "url": "https://pozitsia.co.il/story/2026-12-03-le-pen-palestine-recognition-cancellation.html",
