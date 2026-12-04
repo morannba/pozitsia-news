@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-04-gallant-attacks-draft-framework-yashar-party",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-04",
+  "created": "2026-12-04T19:42",
+  "title": "גלנט תקף את מתווה הגיוס ואת מפלגת 'ישר'",
+  "tag": "פוליטי · גיוס",
+  "summary_center": "הדיונים סביב מתווה גיוס במסגרת המגעים להקמת ממשלה מעוררים מחלוקות. שר הביטחון לשעבר יואב גלנט תקף את המתווה ואת מפלגת 'ישר'.",
+  "summary_left": "",
+  "summary_right": "מקורות הימין מתארים את התקפה של גלנט כביקורת על פגיעה בחיילי צה\"ל ועל ערכים ציוניים, תוך הטלת ספק בנכונות השם 'ישר' למפלגה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על ביקורת של יואב גלנט על מתווה הגיוס ועל מפלגת 'ישר'.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יואב גלנט",
+    "גדי איזנקוט",
+    "מפלגת ישר",
+    "צה\"ל",
+    "יהדות התורה",
+    "ישראל"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://2.a7.org/files/pictures/000/1075218.jpg",
+    "credit": "ערוץ 7",
+    "credit_link": "https://www.inn.co.il/flashes/1144032"
+  },
+  "sources": [
+    {
+      "source": "inn",
+      "title": "גלנט תוקף את מתווה הגיוס: \"דווקא בערב חג הגבורה - בחרתם במתווה של פחדנות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144032",
+      "author": "",
+      "published": "2026-12-04T13:17:00+00:00",
+      "angle": "ערוץ 7 מציג את גלנט כמי שמגן על חיילי צה״ל ומתנגד לפשרות פוליטיות."
+    },
+    {
+      "source": "srugim",
+      "title": "גלנט נגד איזנקוט: \"בושה לכל אזרח ציוני\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017912-גלנט-נגד-איזנקוט-בושה-לכל-אזרח-ציוני",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-04T13:06:01+00:00",
+      "angle": "הסרוגים מתמקדים בהתנגדות של גלנט לאיזנקוט ומתארים אותה כביקורת על ערכים ציוניים."
+    },
+    {
+      "source": "inn_en",
+      "title": "גלנט מתנגד למתווה הגיוס החדש",
+      "title_orig": "Fmr. Defense Minister Gallant calls out draft framework",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699433",
+      "author": "",
+      "published": "2026-12-04T13:34:56+00:00",
+      "angle": "Israel National News מציג את גלנט כמגן על חיילי צה״ל ומתנגד לפשרות פוליטיות."
+    }
+  ],
+  "published_at": "2026-12-04T19:43",
+  "auto": true
+}

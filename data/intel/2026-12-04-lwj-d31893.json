@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-04-lwj-d31893",
+  "type": "intel",
+  "date": "2026-12-04",
+  "created": "2026-12-04T19:43",
+  "institute": "lwj",
+  "institute_name": "Long War Journal",
+  "institute_full": "FDD's Long War Journal",
+  "title_orig": "Taliban dramatically expands network of madrasas in Afghanistan",
+  "link": "https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php",
+  "published": "2026-12-04T15:34:06+00:00",
+  "image": {
+    "url": "https://www.longwarjournal.org/wp-content/uploads/2021/09/Haibatullah-Akhundzada.jpg",
+    "credit": "Long War Journal",
+    "credit_link": "https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php"
+  },
+  "headline": "הטליבאן מרחיב משמעותית רשת מוסדות דתיים באפגניסטן",
+  "region": "אפגניסטן",
+  "bluf": "לפי Long War Journal, הטליבאן הרחיב באופן דרמטי את מספר המוסדות הדתיים באפגניסטן מאז אוגוסט 2021, כולל מוסדות המשמשים גיוס ועידוד אידיאולוגי.",
+  "points": [
+    "מספר המוסדות הדתיים באפגניסטאן עלה לכ-23,000, לעומת כ-5,000 בשנת 2021.",
+    "קיימות הערכות לגבי 1,100 'מדרסות ג'יהאדיסטיות', המעריכים כי הן משרתות גם כאמצעי גיוס לטליבאן.",
+    "מוערך שישנם כ-26,000 תלמידים במדרסות אלו.",
+    "אל-קעידה פועלת אף היא ברשת מוסדות דתיים באפגניסטאן."
+  ],
+  "watch": ""
+}

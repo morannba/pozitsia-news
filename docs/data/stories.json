@@ -1,5 +1,262 @@
 [
  {
+  "id": "2026-12-04-gallant-attacks-draft-framework-yashar-party",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-gallant-attacks-draft-framework-yashar-party.html",
+  "title": "גלנט תקף את מתווה הגיוס ואת מפלגת 'ישר'",
+  "tag": "פוליטי · גיוס",
+  "entities": [
+   "יואב גלנט",
+   "גדי איזנקוט",
+   "מפלגת ישר",
+   "צה\"ל",
+   "יהדות התורה",
+   "ישראל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "הדיונים סביב מתווה גיוס במסגרת המגעים להקמת ממשלה מעוררים מחלוקות. שר הביטחון לשעבר יואב גלנט תקף את המתווה ואת מפלגת 'ישר'.",
+  "frames": {
+   "left": "",
+   "right": "מקורות הימין מתארים את התקפה של גלנט כביקורת על פגיעה בחיילי צה\"ל ועל ערכים ציוניים, תוך הטלת ספק בנכונות השם 'ישר' למפלגה."
+  },
+  "sources": [
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144032",
+    "published": "2026-12-04T13:17:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017912-גלנט-נגד-איזנקוט-בושה-לכל-אזרח-ציוני",
+    "published": "2026-12-04T13:06:01+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699433",
+    "published": "2026-12-04T13:34:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-izinkot-national-emergency-government",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-izinkot-national-emergency-government.html",
+  "title": "איזנקוט: יפעל להקמת ממשלה רחבה או לחילופין יביא להצבעה על ממשלת חירום",
+  "tag": "פוליטיקה · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "בנימין נתניהו",
+   "ישר",
+   "כנסת ישראל",
+   "ישראל",
+   "יהדות התורה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "גדי איזנקוט, יו\"ר מפלגת ישר, הודיע כי הוא פועל להקים ממשלה רחבה ככל הניתן בשבוע הבא. אם לא יצליח, הוא צפוי להביא להצבעה ממשלת חירום לאומית ולא יהסס לחזור לבוחר במידת הצורך. איזנקוט התייחס גם למתווה הגיוס וטען כי מדובר בשינוי היסטורי.",
+  "frames": {
+   "left": "גדי איזנקוט טוען שבנימין נתניהו מפעיל לחץ כנגד חברי הכנסת של ישר, בני משפחותיהם והוריהם. הוא כינה את קריאת נתניהו לאחדות כ\"מניפולציה\".",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-04/ty-article/000001a2-415f-deb1-adee-ff5f97800000",
+    "published": "2026-12-04T14:12:07+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-cf18423795142a1032.htm",
+    "published": "2026-12-04T14:00:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395379",
+    "published": "2026-12-04T13:57:52+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-three-suspects-arrested-graffiti-arson-huwara",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-three-suspects-arrested-graffiti-arson-huwara.html",
+  "title": "נעצרו שלושה חשודים בהצתה ובריסוס גרפיטי בכפר חווארה",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "חווארה",
+   "יהודה ושומרון",
+   "מג"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 4
+  },
+  "summary": "שלושה חשודים תושבי יהודה ושומרון בשנות ה-20 לחייהם נעצרו בחווארה בחשד להצתה וריסוס גרפיטי. ברשות החשודים נתפסו שני אקדחים ורובה M-16, וכלי תקיפה נמצאו ברכבם. הכוחות פעלו במסגרת המפקדה הבין ארגונית.",
+  "frames": {
+   "left": "",
+   "right": "האירוע הוצג כחלק מ'פשיעה לאומנית', והכוחות פועלים 'במטרה לשמור על שלומו, ביטחונו ורכושו של הציבור באזור'."
+  },
+  "sources": [
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2779398/",
+    "published": "2026-12-04T11:31:35+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825581/",
+    "published": "2026-12-04T10:54:30+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21996535",
+    "published": "2026-12-04T10:37:12+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017905-תוך-שעות-נעצרו-3-חשודים-בהצתת-הרכבים",
+    "published": "2026-12-04T10:30:07+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-clash-syria-border-israel",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-clash-syria-border-israel.html",
+  "title": "חילופי אש בגבול סוריה: מסוק צה\"ל נפגע, מחבלים הושמדו",
+  "tag": "ביטחון · סוריה",
+  "entities": [
+   "צה\"ל",
+   "דרום סוריה",
+   "רמת הגולן",
+   "אורי קלנר",
+   "שר הביטחון כ\"ץ",
+   "חיספין"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "כוחות צה\"ל זיהו חשודים חמושים שהתקרבו למרחב האבטחה בדרום סוריה מול רמת הגולן ופתחו לעברם באש. מסוק קרב הופעל, נפגע קלות, ומספר מחבלים חוסלו. התושבים קיבלו הנחיות להתכונן לאירוע.",
+  "frames": {
+   "left": "הדיווחים מציינים כי המסוק נפגע קלות ורחפן הופל בעקבות הירי החשוד, והדגישו את תגובת הכוחות הצבאיים באמצעות ארטילריה, טנקים ומסוקים. שר הביטחון כ",
+   "right": "הדיווחים הדגישו את העובדה שהמחבלים התקרבו לגבול והתמקדו במניעת פיגוע גדול, תוך ציטוט ראש המועצה האזורית גולן שאמר כי האירוע ממחיש את החשיבות האסטרטגית של המשך נוכחות צה\"ל באזור. חלק מהדיווחים מציינים תושבי חיספין קיבלו הנחיה להיכנס למרחבים מוגנים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710795/",
+    "published": "2026-12-04T11:56:42+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjyd00ugeqx",
+    "published": "2026-12-04T15:39:55+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825723/",
+    "published": "2026-12-04T12:58:56+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144027",
+    "published": "2026-12-04T12:41:48+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21996924",
+    "published": "2026-12-04T12:07:49+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2779559/",
+    "published": "2026-12-04T11:56:41+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-netanyahu-offers-concessions-for-unity-government",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-netanyahu-offers-concessions-for-unity-government.html",
+  "title": "נתניהו הציע ויתורים במסגרת קריאה להקמת ממשלת אחדות",
+  "tag": "פוליטי · ישראל",
+  "entities": [
+   "בנימין נתניהו",
+   "בג\"ץ",
+   "הליכוד",
+   "ממשלת ישראל",
+   "חנוכה",
+   "המכבים"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 4
+  },
+  "summary": "ראש הממשלה בנימין נתניהו חזר על הקריאה להקמת ממשלת אחדות והציע מספר ויתורים פוליטיים, כולל הקפאת הרפורמה המשפטית, הקמת ועדת חקירה ממלכתית עם שופט מוסכם ונכונות לחוק גיוס מוסכם. נתניהו הזהיר מפני הקמת ממשלה בתמיכת גורמים שאותם כינה \"אויבי ישראל, תומכי טרור\".",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים את קריאת נתניהו לאחדות ואת הנכונות שלו לויתורים משמעותיים כדי להבטיח ביטחון ישראל, תוך אזהרה מפני הקמת ממשלה עם גורמים קיצוניים."
+  },
+  "sources": [
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21997043",
+    "published": "2026-12-04T12:37:31+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017911-נתניהו-מציע-מוכנים-לוועדת-חקירה-ממלכתית",
+    "published": "2026-12-04T12:35:07+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825686/",
+    "published": "2026-12-04T12:34:06+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144026",
+    "published": "2026-12-04T12:32:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-04-prime-minister-s-office-official-disciplinary-action",
   "date": "2026-12-04",
   "url": "https://pozitsia.co.il/story/2026-12-04-prime-minister-s-office-official-disciplinary-action.html",
@@ -143,7 +400,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "במהלך הלילה בין חמישי לשישי, מתיישבים הציתו מספר כלי רכב וריססו כתובות גרפיטי בעיירה חווארה שבשומרון. בתיעוד מהזירה נראים המשתתפים משחיתים מצלמות אבטחה. האירוע מגיע יומיים לאחר מבצע 'אבן דרך' של כוחות הביטחון במאחזים בעמק שילה.",
   "frames": {
@@ -168,6 +425,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/21995459",
     "published": "2026-12-04T03:40:28+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017899-דגן-נגד-הפורעים-נמאס-מהחבורה-המטורללת",
+    "published": "2026-12-04T08:55:31+00:00"
    }
   ]
  },
