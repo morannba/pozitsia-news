@@ -1,5 +1,241 @@
 [
  {
+  "id": "2026-12-04-prime-minister-s-office-official-disciplinary-action",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-prime-minister-s-office-official-disciplinary-action.html",
+  "title": "ראש מטה במשרד רה\"מ יועמד לדין משמעתי בחשד להטעיית נציבות שירות המדינה",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "רואי כחלון",
+   "ראש הממשלה בנימין נתניהו",
+   "גלי בהרב-מיארה",
+   "משרד ראש הממשלה",
+   "נציבות שירות המדינה",
+   "הפרקליטות"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "הפרקליטות הגישה תובענה משמעתית נגד רואי כחלון, ראש המטה לטיפול באלימות בחברה הערבית במשרד ראש הממשלה, בטענה למסירת מידע כוזב במסגרת מועמדותו לתפקידים בשירות המדינה. לפי התובענה, המידע הכוזב הטעה את הגורמים הרלוונטיים בנציבות שירות המדינה ובמשרד ראש הממשלה.",
+  "frames": {
+   "left": "רואי כחלון תקף את היועצת המשפטית לממשלה גלי בהרב־מיארה, וטען שההחלטה להגיש נגדו תובענה משמעתית היא חלק ממסע ציד ועינוי דין, תוך התעלמות מתצהירי עדים המפריכים את הטענות נגדו.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-03/ty-article/000001a2-3b4c-d839-a9bf-3f6cbc020000",
+    "published": "2026-12-03T09:58:11+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h11d21jlmg",
+    "published": "2026-12-03T20:24:29+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-nvidia-jensen-huang-congress-hearing",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-nvidia-jensen-huang-congress-hearing.html",
+  "title": "חקירת הסנאט האמריקאי: ג'נסן הואנג התייצב בפני ועדת הבנקאות",
+  "tag": "טכנולוגיה · ארה\"ב",
+  "entities": [
+   "ג'נסן הואנג",
+   "אנבידיה",
+   "הסנאט האמריקאי",
+   "ועדת הבנקאות של הסנאט",
+   "סין",
+   "אליס הואנג"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "ג'נסן הואנג, מנכ\"ל אנבידיה, התייצב לחקירה בוועדת הבנקאות של הסנאט האמריקאי. הוועדה זימנה אותו בעקבות טענות להברחות שבבים ופרשות נוספות הקשורות לפגיעה בביטחון הלאומי. הואנג העיד במשך ארבע שעות, והוועדה צפויה לזמן גם את דירקטוריון החברה.",
+  "frames": {
+   "left": "",
+   "right": "ערוץ 14 מתאר את האירוע כ\"השפלה פומבית חסרת תקדים\", וטוען שהמנכ\"ל ניסה להציג את עצמו כ\"התגלמות החלום האמריקאי\". הסנאטורים משני צדי המתרס סירבו לקבל את גרסת התירוצים שלו."
+  },
+  "sources": [
+   {
+    "outlet": "sky",
+    "lean": "center",
+    "link": "https://news.sky.com/story/jensen-huangs-capitol-hill-roasting-13619791",
+    "published": "2026-12-04T04:36:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825194/",
+    "published": "2026-12-03T21:03:04+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-us-youth-israel-enemy-poll",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-us-youth-israel-enemy-poll.html",
+  "title": "סקר: מחצית מהצעירים האמריקנים רואים בישראל אויב",
+  "tag": "פוליטיקה · ארה\"ב",
+  "entities": [
+   "ישראל",
+   "ארה\"ב",
+   "מכון רייגן",
+   "נתניהו",
+   "צה\"ל",
+   "חאקים ג'פריס"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "סקר של מכון רייגן מצביע על ירידה בתמיכה בישראל בקרב צעירים אמריקנים. 37% מהנשאלים מתחת לגיל 30 רואים בישראל בעלת ברית, ו-27% מגדירים אותה אויב מובהק. לראשונה, סקר של המכון מצביע על יותר מתנגדים מאשר תומכים לאספקת נשק לישראל.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים את השחיקה בתמיכה בישראל בקרב צעירים אמריקנים, ומציינים כי רק 37% מהצעירים רואים בה בעלת ברית. כמו כן מצוין שירידה נרשמה בכלל הציבור האמריקני מ-80% בשנת 2018 ל-66% אשתקד ול-58% כיום."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjcqua1gql",
+    "published": "2026-12-04T07:00:03+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-917089",
+    "published": "2026-12-04T08:42:09+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143973",
+    "published": "2026-12-04T06:28:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-settlers-vandalize-cars-hawwara",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-settlers-vandalize-cars-hawwara.html",
+  "title": "מתיישבים הציתו רכבים וריססו כתובות גרפיטי בעיירה חווארה",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "חווארה",
+   "שומרון",
+   "צה\"ל",
+   "מג\"ב",
+   "המשטרה",
+   "שב\"כ"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "במהלך הלילה בין חמישי לשישי, מתיישבים הציתו מספר כלי רכב וריססו כתובות גרפיטי בעיירה חווארה שבשומרון. בתיעוד מהזירה נראים המשתתפים משחיתים מצלמות אבטחה. האירוע מגיע יומיים לאחר מבצע 'אבן דרך' של כוחות הביטחון במאחזים בעמק שילה.",
+  "frames": {
+   "left": "הארץ מתייחס לאירועים כחלק ממגמה של השחתת רכוש וכנסיות בגדה המערבית. הכתבה מציינת הצתה לשתי כנסיות והשחתת מנזר בתחילת השבוע, ותקיפת שני עיתונאים זרים סמוך ליריחו.",
+   "right": "ישראל היום מדגישה את האירוע כ\"פשיעה לאומנית\", ומציינת כי הוא מגיע יומיים לאחר מבצע 'אבן דרך'."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/000001a2-3fc8-df29-afbb-3fcde06f0000",
+    "published": "2026-12-04T07:33:39+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1q6wa1xmx",
+    "published": "2026-12-04T05:51:15+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21995459",
+    "published": "2026-12-04T03:40:28+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04-northern-resident-charged-with-attempted-murder-in",
+  "date": "2026-12-04",
+  "url": "https://pozitsia.co.il/story/2026-12-04-northern-resident-charged-with-attempted-murder-in.html",
+  "title": "תושב הצפון מואשם בניסיון לרצוח חמישה ערבים בכפר קאסם",
+  "tag": "פלילים · לאומיות",
+  "entities": [
+   "תושב הצפון",
+   "כפר קאסם",
+   "7 באוקטובר",
+   "קריית אתא",
+   "בית המשפט המחוזי מרכז בלוד",
+   "רועי רייס"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "תושב הצפון בן 52 מואשם בניסיון לרצוח חמישה הולכי רגל ערבים בכפר קאסם, ארבע מהן נשים שצעדו עם חיג'אב. כתבי האישום מייחסים לו ניסיונות רצח וחבלה בנסיבות מחמירות על רקע לאומני-אידאולוגי כנקמה על אירועי 7 באוקטובר ופיגועי טרור נגד יהודים. הוא נעצר זמן קצר לאחר מכן.",
+  "frames": {
+   "left": "הארץ מציין שבחקירתו אמר הנאשם שהוא 'שונא ערבים, כל מי שהלך שם הוא מחבל'.",
+   "right": "ערוץ 7 וערוץ 14 מדגישים את המניע הלאומני-אידאולוגי של הנאשם כנקמה על אירועי 7 באוקטובר ופיגועי טרור בישראל, ומציינים כי הוא אמר בחקירתו שהוא רצה לגרום לערבים להרגיש את כאבן של האימהות היהודיות שאיבדו את ילדיהן."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/000001a2-3fda-d919-afbb-fffbc1c90000",
+    "published": "2026-12-04T07:08:19+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-law/2026_q4/Article-90dd2ee4edf32a1026.htm",
+    "published": "2026-12-04T07:06:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bj0vxyleqx",
+    "published": "2026-12-04T06:58:45+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143977",
+    "published": "2026-12-04T07:29:23+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825388/",
+    "published": "2026-12-04T07:15:47+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21995715",
+    "published": "2026-12-04T07:01:12+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-04-winter-supports-bennett-s-stance-on-minority",
   "date": "2026-12-04",
   "url": "https://pozitsia.co.il/story/2026-12-04-winter-supports-bennett-s-stance-on-minority.html",
