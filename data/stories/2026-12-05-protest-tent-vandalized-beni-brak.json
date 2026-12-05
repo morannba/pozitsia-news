@@ -28,7 +28,7 @@
     "count": {
       "left": 0,
       "center": 0,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -56,8 +56,19 @@
       "author": "נעמי רחליס",
       "published": "2026-12-04T11:24:30+00:00",
       "angle": "הכתבה מתמקדת בהקמת הסוכה כחלק ממחאה נגד הקמת ממשלה שתסתמך על מפלגות ערביות."
+    },
+    {
+      "source": "israelhayom",
+      "title": "משפחות שכולות במכתב תמיכה בבנט: \"ציבור גדול עומד איתך\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/21996762",
+      "author": "לילך שובל",
+      "published": "2026-12-04T11:25:19+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T07:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-05T13:50"
 }

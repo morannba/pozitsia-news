@@ -1,5 +1,277 @@
 [
  {
+  "id": "2026-12-05-nvidia-ceo-testifies-congress",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-nvidia-ceo-testifies-congress.html",
+  "title": "מנכ\"ל אנבידיה העיד בקונגרס האמריקני: תגובות חוזרות ונשנות של 'לא זוכר'",
+  "tag": "טכנולוגיה · ארה\"ב",
+  "entities": [
+   "ג'נסן הואנג",
+   "אנבידיה",
+   "קונגרס האמריקני",
+   "ועדת החוץ",
+   "ועדת המודיעין",
+   "טראמפ"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "ג'נסן הואנג, מנכ\"ל אנבידיה, העיד בפני ועדת החוץ של הקונגרס האמריקני ביום שלישי האחרון. תמליל השימוע פורסם הלילה ומצביע על כך שהוא אמר \"אני לא זוכר\" 138 פעמים ו\"אני לא יודע\" 122 פעמים. הוא צפוי להופיע שוב ב-10 בדצמבר בפני ועדת המודיעין.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מתארות את העידות כדרמטיות. הואנג הגיע ללא מעיל העור האופייני לו, עם פתקי תזכורת והודה שהוברחו שבבים של החברה לסין."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-money/2026_q4/Article-38fac29052342a1026.htm",
+    "published": "2026-12-05T03:29:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/byyzk5xeqg",
+    "published": "2026-12-05T02:36:12+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/tech/tech-news/article/21995907",
+    "published": "2026-12-04T09:09:04+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-memorial-ceremony-gadid-isencot-eil-barkovich",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-memorial-ceremony-gadid-isencot-eil-barkovich.html",
+  "title": "טקס לזכר גל איזנקוט ואיל ברקוביץ': איזנקוט התייחס למתיחות בחברה",
+  "tag": "פוליטיקה · צבא",
+  "entities": [
+   "גל מאיר איזנקוט",
+   "איל מאיר ברקוביץ'",
+   "גדי איזנקוט",
+   "יעקב אשר",
+   "מרכז הרפואי שיבא",
+   "מפלגת ישר!"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "נערך טקס לזכרם של גל מאיר איזנקוט ואיל מאיר ברקוביץ' במרכז חדשנות הלב 'מאירים' שבמרכז הרפואי שיבא. יו”ר מפלגת ישר, גדי איזנקוט, נשא דברים והתייחס למתיחות בחברה הישראלית ולצורך בבחינה מעמיקה של אירועי העבר.",
+  "frames": {
+   "left": "דבר ציין את ההנצחה השנתית ואת התייחסותו של מנהל שיבא לגילויי גזענות ואלימות במערכת הבריאות.",
+   "right": "ישראל היום ו-ערוץ 14 הדגישו את התייחסותו של איזנקוט לחשיבות השיח בין חלקיה השונים של החברה הישראלית, לנוכחותו של חבר הכנסת יעקב אשר בטקס והצביעו על מערכת הבריאות כדוגמה לשיתוף פעולה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710790/",
+    "published": "2026-12-04T11:29:45+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/21996385",
+    "published": "2026-12-04T10:45:58+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825551/",
+    "published": "2026-12-04T10:45:45+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-trump-appoints-waltz-white-house-spokesperson",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-trump-appoints-waltz-white-house-spokesperson.html",
+  "title": "טראמפ מינה את מייק וולץ לדובר הבית הלבן",
+  "tag": "פוליטיקה · ארצות הברית",
+  "entities": [
+   "דונלד טראמפ",
+   "מייק וולץ",
+   "קרוליין לוויט",
+   "קייטי זכריה",
+   "ארה\"ב",
+   "האו\"ם"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 6,
+   "right": 0
+  },
+  "summary": "נשיא ארה\"ב דונלד טראמפ מינה את השגריר האמריקאי באו\"ם מייק וולץ לדובר הבית הלבן, והוא יכנס לתפקיד בינואר 2027. וולץ כיהן בעבר גם כיועץ לביטחון לאומי.",
+  "frames": {
+   "left": "הכתבות מציינות כי טראמפ מחפש דובר מאז עזיבת קרוליין לוויט באוגוסט והדחתה של קייטי זכריה באוקטובר.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710825/",
+    "published": "2026-12-05T06:10:50+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-44a2-deb1-adee-feff43a50000",
+    "published": "2026-12-05T05:38:11+00:00"
+   },
+   {
+    "outlet": "dw",
+    "lean": "center",
+    "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-05T06:25:00+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/trump-names-un-envoy-mike-waltz-as-next-white-house-press-secretary/",
+    "published": "2026-12-05T06:10:19+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-05T05:25:10+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1iumfzlme",
+    "published": "2026-12-05T04:39:51+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395472",
+    "published": "2026-12-05T04:24:21+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-1a9deed3e4442a1026.htm",
+    "published": "2026-12-05T04:23:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-nidal-hasan-execution-approved-after-appeals-rejected",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-nidal-hasan-execution-approved-after-appeals-rejected.html",
+  "title": "הוצאה להורג של נידאל חסן אושרה לאחר דחיית ערעורים",
+  "tag": "חדשות · ארה\"ב",
+  "entities": [
+   "נידאל חסן",
+   "פורט הוד",
+   "טקסס",
+   "ארה\"ב",
+   "דונלד טראמפ",
+   "פיט הגסת'"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "שופט פדרלי בארה\"ב דחה את העתירה האחרונה של נידאל חסן, רב-סרן לשעבר בצבא האמריקני שרצח 13 בני אדם ופצע יותר מ-30 בבסיס פורט הוד שבטקסס ב-2009. ההוצאה להורג צפויה להתבצע באמצעות כיתת יורים, והיא הראשונה שמבצע הצבא האמריקני מאז 1961.",
+  "frames": {
+   "left": "",
+   "right": "ישראל היום הדגישה כי מדובר במחבל אמריקני-פלסטיני שרצח 13 בני אדם, ודיווחה על תגובתו של טראמפ: \"אני מקווה שזה יקרה, ושזה יהיה מאחורינו\"."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjofvb11e7e",
+    "published": "2026-12-05T08:06:12+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998311",
+    "published": "2026-12-04T19:26:09+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-us-fighter-jet-crash-near-hormuz-strait",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-us-fighter-jet-crash-near-hormuz-strait.html",
+  "title": "מטוס קרב אמריקני התרסק סמוך למצר הורמוז, הטייס חולץ",
+  "tag": "ביטחון · מזרח התיכון",
+  "entities": [
+   "איראן",
+   "ארצות הברית",
+   "מצר הורמוז",
+   "פיקוד המרכז של צבא ארה\"ב (סנטקום)",
+   "וול סטריט ג'ורנל",
+   "דונלד טראמפ"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "מטוס קרב אמריקני מסוג F-16 התרסק סמוך למצר הורמוז, והטייס חולץ. נסיבות ההתרסקות נמצאות בחקירה.",
+  "frames": {
+   "left": "לפי דבר והארץ, פיקוד המרכז האמריקאי דיווח שהטייס נטש את מטוסו ליד עומאן. הארץ מדווחת גם שסוכנות הידיעות האיראנית הרשמית למחצה מאהר טענה כי המטוס הופל באמצעות מערכת ההגנה האווירית '15 חורדאד'.",
+   "right": "ישראל היום מדווח כי לפי מפקדת החירום של צבא איראן, מטוס F16 אמריקני אחר פגע במטוס שהתרסק. סוכנות הידיעות האיראנית מהר דיווחה כי המטוס יורט באמצעות מערכת ההגנה האווירית."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710822/",
+    "published": "2026-12-05T05:58:54+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-436f-d919-afbb-d3efc3220000",
+    "published": "2026-12-05T00:23:52+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395470",
+    "published": "2026-12-04T23:29:05+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1hgt6egmx",
+    "published": "2026-12-04T23:20:19+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-08fcc29052342a1026.htm",
+    "published": "2026-12-04T23:01:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998858",
+    "published": "2026-12-05T07:21:02+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-05-protest-tent-vandalized-beni-brak",
   "date": "2026-12-05",
   "url": "https://pozitsia.co.il/story/2026-12-05-protest-tent-vandalized-beni-brak.html",
@@ -17,7 +289,7 @@
   "coverage": {
    "left": 0,
    "center": 0,
-   "right": 2
+   "right": 3
   },
   "summary": "בחורי ישיבות, חלקם רעולי פנים, השחיתו סוכת מחאה שהוקמה בבני ברק מול בתי הרבנים לנדו והירש. נגרם נזק לציוד של המשפחות במקום, ואחד המשתתפים צעק לעבר פעילות ימין: \"זה של ערבים המדינה\". הסוכה הוקמה בדרישה לא להקים ממשלה שתסתמך על מפלגות ערביות.",
   "frames": {
@@ -36,6 +308,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1825593/",
     "published": "2026-12-04T11:24:30+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/21996762",
+    "published": "2026-12-04T11:25:19+00:00"
    }
   ]
  },
@@ -55,8 +333,8 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
-   "center": 1,
+   "left": 2,
+   "center": 2,
    "right": 2
   },
   "summary": "היועץ לשעבר לביטחון לאומי של ארצות הברית, ג'ון בולטון, נידון היום (שישי) לשישה חודשי מאסר בעקבות העברת מידע מסווג לאשתו ולבתו. הוא הודה באשמה מוקדם יותר השנה ונגזר עליו גם קנס של 2.25 מיליון דולר.",
@@ -88,6 +366,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998201",
     "published": "2026-12-04T19:01:47+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-04/ty-article/.premium/000001a2-42d1-df29-afbb-7fdd49140000",
+    "published": "2026-12-04T21:32:02+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bysm3ylgml",
+    "published": "2026-12-04T20:49:48+00:00"
    }
   ]
  },

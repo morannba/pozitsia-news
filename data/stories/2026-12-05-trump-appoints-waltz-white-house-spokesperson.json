@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-05-trump-appoints-waltz-white-house-spokesperson",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-05",
+  "created": "2026-12-05T15:23",
+  "title": "טראמפ מינה את מייק וולץ לדובר הבית הלבן",
+  "tag": "פוליטיקה · ארצות הברית",
+  "summary_center": "נשיא ארה\"ב דונלד טראמפ מינה את השגריר האמריקאי באו\"ם מייק וולץ לדובר הבית הלבן, והוא יכנס לתפקיד בינואר 2027. וולץ כיהן בעבר גם כיועץ לביטחון לאומי.",
+  "summary_left": "הכתבות מציינות כי טראמפ מחפש דובר מאז עזיבת קרוליין לוויט באוגוסט והדחתה של קייטי זכריה באוקטובר.",
+  "summary_right": "",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על המינוי של מייק וולץ לדובר הבית הלבן, כמו גם את תאריך כניסתו לתפקיד.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "מייק וולץ",
+    "קרוליין לוויט",
+    "קייטי זכריה",
+    "ארה\"ב",
+    "האו\"ם"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 25,
+    "c": 75,
+    "r": 0,
+    "count": {
+      "left": 2,
+      "center": 6,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-44a2-deb1-adee-feff43a50000/88/2a/68f29bcd45c4bb803199c144fc96/388969.jpg?precrop=2400,1395,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-44a2-deb1-adee-feff43a50000"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "טראמפ מינה את השגריר האמריקאי באו\"ם מייק וולץ לדובר הבית הלבן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/710825/",
+      "author": "",
+      "published": "2026-12-05T06:10:50+00:00",
+      "angle": "מציג את המינוי כחלק משינויים בצוות הבית הלבן."
+    },
+    {
+      "source": "haaretz",
+      "title": "טראמפ מינה את שגריר ארה\"ב באו\"ם מייק וולץ לדובר הבית הלבן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-44a2-deb1-adee-feff43a50000",
+      "author": "בן סמואלס",
+      "published": "2026-12-05T05:38:11+00:00",
+      "angle": "מדגיש את המינוי כצעד שגרתי לאחר סדרת עזיבות של דוברים."
+    },
+    {
+      "source": "dw",
+      "title": "ארה\"ב: טראמפ ממנה את מייק ואלץ לדובר הבית הלבן",
+      "title_orig": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "lang": "en",
+      "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf",
+      "author": "",
+      "published": "2026-12-05T06:25:00+00:00",
+      "angle": "מתאר את המינוי כחלק משינויים בתפקידים."
+    },
+    {
+      "source": "toi",
+      "title": "טראמפ ממנה את שגריר האו\"ם מייק ואלץ לדובר הבית הלבן",
+      "title_orig": "Trump names UN envoy Mike Waltz as next White House press secretary",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/trump-names-un-envoy-mike-waltz-as-next-white-house-press-secretary/",
+      "author": "",
+      "published": "2026-12-05T06:10:19+00:00",
+      "angle": "מציין מידע נוסף על הסיבות למינוי ועל עברו של וולץ."
+    },
+    {
+      "source": "bbc",
+      "title": "שגריר ארה\"ב לאו\"ם מייק ואלץ מונה לדובר הבית הלבן",
+      "title_orig": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-05T05:25:10+00:00",
+      "angle": "מתאר את המינוי כחלק משינויים בצוות הבית הלבן והזכרת עזיבת קודמיו."
+    },
+    {
+      "source": "ynet",
+      "title": "טראמפ מינה את השגריר באו\"ם לדובר הבית הלבן: \"אין ספק שיהיה מצוין\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1iumfzlme",
+      "author": "",
+      "published": "2026-12-05T04:39:51+00:00",
+      "angle": "מתאר את המינוי כחלק משינויים בצוות הבית הלבן והזכרת עזיבת קודמיו."
+    },
+    {
+      "source": "maariv",
+      "title": "טראמפ הודיע: שגריר ארה\"ב באו\"ם מייק וולץ ימונה לדובר הבית הלבן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1395472",
+      "author": "",
+      "published": "2026-12-05T04:24:21+00:00",
+      "angle": ""
+    },
+    {
+      "source": "n12",
+      "title": "טראמפ הודיע: השגריר באו\"ם מייק וולץ ימונה לדובר הבית הלבן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-1a9deed3e4442a1026.htm",
+      "author": "",
+      "published": "2026-12-05T04:23:00+00:00",
+      "angle": ""
+    }
+  ],
+  "published_at": "2026-12-05T15:27",
+  "auto": true
+}
