@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 17,
-    "c": 16,
+    "l": 22,
+    "c": 11,
     "r": 67,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
-      "right": 4
+      "right": 6
     }
   },
   "image": {
@@ -96,8 +96,39 @@
       "author": "ישראל זאב לוונטהל לוונטהל",
       "published": "2026-12-04T11:56:41+00:00",
       "angle": "דיווח על תקיפה וסריקות באזור הגבול"
+    },
+    {
+      "source": "inn_en",
+      "title": "צה\"ל חיסל שישה מחבלים חמושים באזור הביטחון בדרום סוריה",
+      "title_orig": "IDF eliminates six armed terrorists in southern Syria security zone",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699438",
+      "author": "",
+      "published": "2026-12-04T17:37:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "nyt",
+      "title": "ישראל: חיסלנו מחבלים חמושים בדרום סוריה",
+      "title_orig": "Israel Says It Killed Armed Militants in Southern Syria",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "author": "Abdi Latif Dahir",
+      "published": "2026-12-04T17:28:55+00:00",
+      "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "אירוע ביטחוני חריג: חשודים חמושים זוהו סמוך לגבול סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017909-אירוע-ביטחוני-חריג-חשודים-חמושים-זוהו",
+      "author": "",
+      "published": "2026-12-04T11:56:51+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-04T19:43",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-05T04:06"
 }

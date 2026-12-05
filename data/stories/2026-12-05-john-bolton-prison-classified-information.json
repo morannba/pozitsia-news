@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-05-john-bolton-prison-classified-information",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-05",
+  "created": "2026-12-05T07:52",
+  "title": "ג'ון בולטון נידון לשישה חודשי מאסר בעקבות טיפול לא תקין במידע מסווג",
+  "tag": "פוליטיקה · ארה\"ב",
+  "summary_center": "היועץ לשעבר לביטחון לאומי של ארצות הברית, ג'ון בולטון, נידון היום (שישי) לשישה חודשי מאסר בעקבות העברת מידע מסווג לאשתו ולבתו. הוא הודה באשמה מוקדם יותר השנה ונגזר עליו גם קנס של 2.25 מיליון דולר.",
+  "summary_left": "הכתבה ב-The Guardian מציינת כי בולטון הפך לאויב פוליטי של טראמפ לאחר ששימש תחתיו, והודה באשמה בחודש יוני. הכתבה מדגישה את הטענה של גורמי התביעה שהגדירו זאת כאיום על ביטחון המדינה.",
+  "summary_right": "הכתבות מעיתון Jerusalem Post וישראל היום מציינות כי עורכי דינו של בולטון ביקשו מהשופטת לחסוך ממנו מאסר ולגזור עליו צוותא, וטענו שמדובר בהחלטת שיפוט זמנית. ישראל היום מציגה את טראמפ כמי שהגיב להרשעה בצורה ביקורתית.",
+  "summary_center_frame": "ה-BBC מציין כי בולטון נידון לשישה חודשי מאסר בנוסף לקנס של 2.25 מיליון דולר, וכי הוא פוטר מתפקידו בשנת 2019.",
+  "common": "כל המקורות מדווחים על גזר הדין של שישה חודשי מאסר וקנס של 2.25 מיליון דולר בעקבות העברת מידע מסווג.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ג'ון בולטון",
+    "דונלד טראמפ",
+    "ארצות הברית",
+    "בית המשפט המחוזי של מחוז מרילנד",
+    "תיאודור צ'ואנג",
+    "המחלקה לציבור"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 25,
+    "c": 25,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/b386d977c504dc6a8e226f4006eb4d40deaf73c1/0_52_2155_1722/master/2155.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a960d86d9ee449ba61dab3d2c01e4e08",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "ג'ון בולטון נידון לשישה חודשי מאסר בעקבות התנהלות לא נכונה של מידע מסווג",
+      "title_orig": "John Bolton sentenced to six months in prison for mishandling classified information",
+      "lang": "en",
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
+      "author": "George Chidi",
+      "published": "2026-12-04T19:20:09+00:00",
+      "angle": "הכתבה מתארת את האירוע כתוצאה ממערכת יחסים עכורה בין בולטון לטראמפ."
+    },
+    {
+      "source": "bbc",
+      "title": "היועץ לשעבר טראמפ ג'ון בולטון נשלח לכלא על חילופי מסמכים מסווגים",
+      "title_orig": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-04T20:13:49+00:00",
+      "angle": "הכתבה מתארת את האירוע כחלק מהמשך הסכסוך בין בולטון לטראמפ."
+    },
+    {
+      "source": "jpost",
+      "title": "היועץ לשעבר ג'ון בולטון נידון לשישה חודשי מאסר בעקבות פרשת מסמכים מסווגים",
+      "title_orig": "Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-917139",
+      "author": "",
+      "published": "2026-12-04T20:49:40+00:00",
+      "angle": "הכתבה מתמקדת בניסיון של עורכי דינו של בולטון למנוע ממנו מאסר ובתגובתו של טראמפ."
+    },
+    {
+      "source": "israelhayom",
+      "title": "שלח מידע מסווג לאשתו ובתו: יועצו של טראמפ לשעבר נשלח ל-6 חודשי מאסר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998201",
+      "author": "מערכת היום",
+      "published": "2026-12-04T19:01:47+00:00",
+      "angle": "הכתבה מתמקדת בגזר הדין ובפרטים נוספים על ההסכם עם התביעה ועל תגובתו של טראמפ."
+    }
+  ],
+  "published_at": "2026-12-05T07:54",
+  "auto": true
+}

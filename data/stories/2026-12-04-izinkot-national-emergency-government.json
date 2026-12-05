@@ -22,12 +22,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 67,
+    "l": 25,
+    "c": 75,
     "r": 0,
     "count": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 0
     }
   },
@@ -66,8 +66,19 @@
       "author": "",
       "published": "2026-12-04T13:57:52+00:00",
       "angle": "הכתבה מתמקדת בהצהרותיו של איזנקוט על כוונתו לפעול להקמת ממשלה רחבה או לחילופין להביא להצבעת אמון."
+    },
+    {
+      "source": "toi",
+      "title": "אייזנקוט: אני שואף לממשלה רחבה, אקים ממשלת חירום במידת הצורך",
+      "title_orig": "Eisenkot: I’m trying for broad coalition, will set up emergency government if needed",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
+      "author": "",
+      "published": "2026-12-04T17:29:11+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-04T19:43",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-05T07:44"
 }
