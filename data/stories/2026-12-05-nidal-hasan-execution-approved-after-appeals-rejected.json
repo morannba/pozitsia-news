@@ -23,12 +23,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -56,8 +56,19 @@
       "author": "מערכת היום",
       "published": "2026-12-04T19:26:09+00:00",
       "angle": "ישראל היום מתמקדת בזהות הרוצח ובגזר הדין."
+    },
+    {
+      "source": "c14",
+      "title": "באמצעות כיתת יורים: המחבל שרצח 13 בני אדם יוצא להורג",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1825838/",
+      "author": "סיון יחזקאל",
+      "published": "2026-12-05T16:32:18+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T15:27",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-05T20:35"
 }

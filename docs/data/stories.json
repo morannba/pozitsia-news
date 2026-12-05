@@ -1,5 +1,246 @@
 [
  {
+  "id": "2026-12-05-shooting-near-nazareth-five-injured",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-shooting-near-nazareth-five-injured.html",
+  "title": "ירי ליד נצרת: חמישה נפצעו, הרקע פלילי",
+  "tag": "פלילים · צפון",
+  "entities": [
+   "נצרת",
+   "מנהרות אכסאל",
+   "כביש 60",
+   "מד\"א",
+   "המשטרה"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "חמישה בני אדם נפצעו בירי במנהרות אכסאל בכביש 60 ליד נצרת. אחד מהפצועים במצב קשה, ארבעה נוספים במצב בינוני. המשטרה מסרה שהרקע לפציעה פלילי.",
+  "frames": {
+   "left": "מקורות שמאל מציינים כי כמה מהפצועים נפגעו גם משאיפת עשן לאחר שרכב עלה באש, וכי השוטרים החלו בסריקות לאיתור חשודים.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-05/ty-article/.premium/000001a2-46d3-dbe4-a3bb-67f31c990000",
+    "published": "2026-12-05T15:29:30+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjuyrobexx",
+    "published": "2026-12-05T15:36:07+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144053",
+    "published": "2026-12-05T15:41:30+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-teacher-arrested-special-needs-toddler-harish",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-teacher-arrested-special-needs-toddler-harish.html",
+  "title": "חשד לתקיפת פעוט עם צרכים מיוחדים בגן בחריש: גננת נעצרה",
+  "tag": "פלילים · חינוך",
+  "entities": [
+   "חריש",
+   "גננת",
+   "פעוט",
+   "משטרת ישראל",
+   "עיריית חריש",
+   "תחנת עירון"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "שוטרי תחנת עירון עצרו גננת בחשד שתקפה פעוט עם צרכים מיוחדים בגן לילדים עם צרכים מיוחדים בעיר חריש. החקירה נפתחה בעקבות דיווח שהתקבל במשטרה, והגננת הובאה לחקירה ונכלאה. המשטרה תבקש להאריך את מעצרה בבית המשפט.",
+  "frames": {
+   "left": "",
+   "right": "הדיווח מופיע כחלק ממערך חדשות רחב הכולל דיווחים על נושאים פוליטיים, כלכליים וביטחוניים. העירייה הביעה דאגה בעקבות החשד לפגיעה בפעוט והורחיקה את הגננת ממקום עבודתה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710875/",
+    "published": "2026-12-05T16:18:04+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjfpqhzgql",
+    "published": "2026-12-05T15:59:48+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017921-גננת-נעצרה-בחשד-תקפה-פעוט-עם-צרכים",
+    "published": "2026-12-05T15:55:19+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825804/",
+    "published": "2026-12-05T15:53:08+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22000833",
+    "published": "2026-12-05T15:52:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-shooting-ackesal-tunnel-injuries",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-shooting-ackesal-tunnel-injuries.html",
+  "title": "ירי במנהרת אכסאל: חמישה פצועים, בהם אחד קשה",
+  "tag": "פלילים · צפון",
+  "entities": [
+   "נצרת",
+   "אכסאל",
+   "כביש 60",
+   "מד״א",
+   "משטרת ישראל",
+   "מחוז הצפון"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "הערב התרחש אירוע ירי במנהרת אכסאל בכביש 60, סמוך לנצרת. חמישה פצועים פונו לבתי החולים בנצרת: גבר בן 27 במצב קשה וארבעה נוספים במצב בינוני. כתוצאה מהירי רכב עלה באש.",
+  "frames": {
+   "left": "",
+   "right": "הרקע לאירוע פלילי, והנסיבות עדיין נבדקות. שלושה צוותי כיבוי מתחנות נוף הגליל ועפולה פועלים לכיבוי הרכב הבוער."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964650",
+    "published": "2026-12-05T15:38:04+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395556",
+    "published": "2026-12-05T15:26:46+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22000636",
+    "published": "2026-12-05T15:31:32+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017916-אירוע-ירי-בכביש-60-שישה-פצועים-בהם-אחד",
+    "published": "2026-12-05T15:28:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-hezbollah-defends-existence-lebanon-protests",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-hezbollah-defends-existence-lebanon-protests.html",
+  "title": "חיזבאללה: נתחיל במהלך להגנה על קיומנו ללא הגבלת זמן",
+  "tag": "לבנון · חיזבאללה",
+  "entities": [
+   "נעם קאסם",
+   "חיזבאללה",
+   "לבנון",
+   "ביירות",
+   "ישראל",
+   "ארה\"ב"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "נעים קאסם, מזכ\"ל חיזבאללה, הצהיר על כוונה לפעולה להגנה על קיומו וגיבה מפגינים בביירות. הוא האשים את ממשלת לבנון בכניעה לתכתיבים אמריקניים לטובת ישראל, והוסיף כי יותר מ-25 אנשי ביטחון הפנים נפצעו במהומות.",
+  "frames": {
+   "left": "דבר מציין כי קאסם טען שההחלטה לחקור את הברחת חומרי הנפץ של חיזבאללה לביירות 'משרתת רק את ישראל והתקבלה בהוראת ארה\"ב'.",
+   "right": "ישראל היום מדווח כי קאסם האשים את הממשלה ב'הפללת ההתנגדות', טען שהיא פועלת לפי תכתיבים אמריקניים, ואיים בהחרפת הצעדים נגד השלטון. הוא גם הצהיר על 'פרויקט מסוכן של ישראל הגדולה'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710865/",
+    "published": "2026-12-05T14:48:29+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21999724",
+    "published": "2026-12-05T12:54:42+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-05-two-hamas-militants-killed-gaza-strikes",
+  "date": "2026-12-05",
+  "url": "https://pozitsia.co.il/story/2026-12-05-two-hamas-militants-killed-gaza-strikes.html",
+  "title": "חיסול שני מחבלי חמאס בתקיפות ברצועת עזה",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "צה\"ל",
+   "שב\"כ",
+   "חמאס",
+   "רצועת עזה",
+   "נצ'אל עבד אלגני ח",
+   "אחמד אשרף פרג צהיון"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "צה\"ל ושב\"כ חיסלו שני מחבלים בשתי תקיפות נפרדות ברצועת עזה. אחד מהם היה סגן ראש חוליית נוח'בה.",
+  "frames": {
+   "left": "",
+   "right": "התקיפות נעשו במטרה להסיר איום ולמנוע קידום מתווי טרור נגד כוחות צה\"ל ואזרחי ישראל."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395559",
+    "published": "2026-12-05T15:35:30+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017917-צהל-ושבכ-חיסלו-שני-מחבלים-שפעלו-לשיקום",
+    "published": "2026-12-05T15:32:05+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144047",
+    "published": "2026-12-05T15:30:50+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-05-nvidia-ceo-testifies-congress",
   "date": "2026-12-05",
   "url": "https://pozitsia.co.il/story/2026-12-05-nvidia-ceo-testifies-congress.html",
@@ -96,7 +337,7 @@
   "date": "2026-12-05",
   "url": "https://pozitsia.co.il/story/2026-12-05-trump-appoints-waltz-white-house-spokesperson.html",
   "title": "טראמפ מינה את מייק וולץ לדובר הבית הלבן",
-  "tag": "פוליטיקה · ארצות הברית",
+  "tag": "פוליטיקה · ארה\"ב",
   "entities": [
    "דונלד טראמפ",
    "מייק וולץ",
@@ -105,15 +346,15 @@
    "ארה\"ב",
    "האו\"ם"
   ],
-  "disagreement": 3,
+  "disagreement": 2,
   "coverage": {
    "left": 2,
    "center": 6,
    "right": 0
   },
-  "summary": "נשיא ארה\"ב דונלד טראמפ מינה את השגריר האמריקאי באו\"ם מייק וולץ לדובר הבית הלבן, והוא יכנס לתפקיד בינואר 2027. וולץ כיהן בעבר גם כיועץ לביטחון לאומי.",
+  "summary": "נשיא ארצות הברית דונלד טראמפ מינה את שגריר ארה\"ב באו\"ם, מייק וולץ, לדובר הבית הלבן. המינוי ייכנס לתוקף ב-1 בינואר 2027, לאחר עזיבתה של קרוליין לוויט והדחתה של קייטי זכריה.",
   "frames": {
-   "left": "הכתבות מציינות כי טראמפ מחפש דובר מאז עזיבת קרוליין לוויט באוגוסט והדחתה של קייטי זכריה באוקטובר.",
+   "left": "מציגים את המינוי כחלק משינויים בצוות הבית הלבן. טראמפ אמר: \"מייק היה יוצא מן הכלל בכל רמה, ואין לי ספק שהוא יהיה דובר נהדר\".",
    "right": ""
   },
   "sources": [
@@ -185,7 +426,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "שופט פדרלי בארה\"ב דחה את העתירה האחרונה של נידאל חסן, רב-סרן לשעבר בצבא האמריקני שרצח 13 בני אדם ופצע יותר מ-30 בבסיס פורט הוד שבטקסס ב-2009. ההוצאה להורג צפויה להתבצע באמצעות כיתת יורים, והיא הראשונה שמבצע הצבא האמריקני מאז 1961.",
   "frames": {
@@ -204,6 +445,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998311",
     "published": "2026-12-04T19:26:09+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825838/",
+    "published": "2026-12-05T16:32:18+00:00"
    }
   ]
  },
@@ -225,7 +472,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 1
+   "right": 4
   },
   "summary": "מטוס קרב אמריקני מסוג F-16 התרסק סמוך למצר הורמוז, והטייס חולץ. נסיבות ההתרסקות נמצאות בחקירה.",
   "frames": {
@@ -268,6 +515,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998858",
     "published": "2026-12-05T07:21:02+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825800/",
+    "published": "2026-12-05T15:55:54+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2779623/",
+    "published": "2026-12-05T15:47:26+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017918-מטוס-קרב-אמריקני-התרסק-במצר-הורמוז",
+    "published": "2026-12-05T15:42:28+00:00"
    }
   ]
  },
