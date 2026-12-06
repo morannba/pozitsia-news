@@ -1,5 +1,189 @@
 [
  {
+  "id": "2026-12-06-merger-parties-izenkot-list",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-merger-parties-izenkot-list.html",
+  "title": "מיזוג סיעות: ששת הח״כים מ'ביחד' הצטרפו למפלגת 'ישר' של איזנקוט",
+  "tag": "פוליטיקה · כנסת",
+  "entities": [
+   "נפתלי בנט",
+   "גדי איזנקוט",
+   "יאיר לפיד",
+   "זאב אלקין",
+   "מפלגת 'ישר'",
+   "סיעת 'ביחד'"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "ששת חברי הכנסת מסיעת 'ביחד' הצטרפו לסיעת 'ישר' בראשות גדי איזנקוט. לאחר המיזוג תמנה סיעת 'ישר' 27 חברי כנסת, מספר זהה לגודלה של הליכוד. יאיר לפיד חוזר לפעול במסגרת מפלגת 'יש עתיד', ונפתלי בנט יישאר לבדו.",
+  "frames": {
+   "left": "המקורות שנוטים שמאל מציינים כי המיזוג נועד ליצור סיעה גדולה יותר שתתחרה בליכוד, תוך חזרה של יאיר לפיד ל'יש עתיד'.",
+   "right": "'מפלגת 'ישר' טוענת שהמהלך מהווה שינוי דרמטי ביחסי הכוחות בכנסת ומימוש רצונו של הציבור שבחר בשינוי. איזנקוט בירך על המהלך, והדגיש את המחויבות לתיקון ולשינוי הדרושים לישראל."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710921/",
+    "published": "2026-12-05T21:29:25+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjvswzfg7x",
+    "published": "2026-12-05T23:04:34+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1826226/",
+    "published": "2026-12-05T21:26:05+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-hezbollah-lebanon-protests-existence",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-hezbollah-lebanon-protests-existence.html",
+  "title": "חיזבאללה הכריז על מהלך להגנה על קיומו, הפגנות מתקיימות בלבנון",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "נעים קאסם",
+   "חיזבאללה",
+   "לבנון",
+   "ביירות",
+   "נוואף סלאם",
+   "מועצה משפטית"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "נעים קאסם, מזכ\"ל חיזבאללה, הכריז על מהלך ל\"הגנה על קיומו\", וכי הארגון יתעמת עם \"שלטון החסות\". תומכי חיזבאללה מפגינים בביירות במחאה על העברת תיק הברחת חומרי נפץ לדיון במועצה המשפטית, לפחות 80 אנשי ביטחון לבנוניים נפצעו בהפגנות.",
+  "frames": {
+   "left": "הארץ מדווח כי מקור שמזוהה עם הממשלה טען שקאסם נתן לתומכיו \"יד חופשית\" לפעול, וכי המצב חמור יותר מהצפוי. חיזבאללה כינה את ההחלטה להעביר את התיק לדיון במועצה המשפטית כ\"הפללת יותר ממחצית העם הלבנוני\".",
+   "right": "סרוגים מדווחים על נאום שנמשך 40 דקות בו קאסם הכריז על פתיחת מהלך מחאה נגד ממשלת לבנון. חיזבאללה מתייחס לצעדים אלו כ\"מאבק\"."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-05/ty-article/.premium/000001a2-4663-df29-afbb-7feff5a80000",
+    "published": "2026-12-05T13:47:45+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sj4ecy11gqx",
+    "published": "2026-12-05T13:23:16+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017934-מזכל-חיזבאללה-הכריז-על-מהלך-נגד-ממשלת",
+    "published": "2026-12-05T17:18:52+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-syria-border-terrorists-helicopter-damage",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-syria-border-terrorists-helicopter-damage.html",
+  "title": "חיסול חוליית מחבלים בגבול סוריה: מסוק צה\"ל נפגע מאש",
+  "tag": "ביטחון · גבולות",
+  "entities": [
+   "סא\"ל א'",
+   "אל\"ם י'",
+   "מפקד חטיבת הגולן",
+   "צה\"ל",
+   "גבול סוריה",
+   "מסוק אפאצ'י"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "תצפיתניות זיהו שישה חמושים במרחב האבטחה בדרום סוריה, מול דרום הגולן. החוליה התקרבה לגדר כדי לבצע פיגוע בשטח ישראל וחוסלה בצד הסורי של הגבול. מסוק אפאצ'י נפגע מאש המחבלים במהלך האירוע.",
+  "frames": {
+   "left": "",
+   "right": "החוליה פעלה בהכוונה איראנית או בחוליית דאעש, ולא חוליה מקומית. מפקד הטייסת המשיך במשימה למרות הפגיעה במסוקו."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-military/2026_q4/Article-a0397f59c5842a1026.htm",
+    "published": "2026-12-06T04:00:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/yokra14980457",
+    "published": "2026-12-06T02:31:07+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22002755",
+    "published": "2026-12-06T03:53:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-avishar-ben-horin-treasury-merger",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-avishar-ben-horin-treasury-merger.html",
+  "title": "לירן אבישר בן חורין תמונה לשרה האוצרת, מיזוג סיעות 'ביחד' ו-'ישר'",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "לירן אבישר בן חורין",
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "יאיר לפיד",
+   "סיעת ישר'",
+   "סיעת ביחד"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "חברת הכנסת לירן אבישר בן חורין תמונה לשרה האוצרת. סיעת 'ביחד', בראשות נפתלי בנט, התמזגה עם סיעת 'ישר!' בראשות גדי איזנקוט.",
+  "frames": {
+   "left": "",
+   "right": "גדי איזנקוט בירך על ההחלטה. יאיר לפיד, יו\"ר יש עתיד, בירך גם הוא והודיע על החזרה למפלגתו."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395662",
+    "published": "2026-12-05T22:01:15+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjcn00wmeql",
+    "published": "2026-12-05T21:58:29+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22003033",
+    "published": "2026-12-05T22:08:10+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-05-shooting-near-nazareth-five-injured",
   "date": "2026-12-05",
   "url": "https://pozitsia.co.il/story/2026-12-05-shooting-near-nazareth-five-injured.html",
@@ -350,7 +534,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 0
+   "right": 1
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ מינה את שגריר ארה\"ב באו\"ם, מייק וולץ, לדובר הבית הלבן. המינוי ייכנס לתוקף ב-1 בינואר 2027, לאחר עזיבתה של קרוליין לוויט והדחתה של קייטי זכריה.",
   "frames": {
@@ -405,6 +589,12 @@
     "lean": "center",
     "link": "https://www.mako.co.il/news-world/2026_q4/Article-1a9deed3e4442a1026.htm",
     "published": "2026-12-05T04:23:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/trump-names-waltz-us-envoy-to-united-nations-new-white-house-press-secretary",
+    "published": "2026-12-05T23:57:11+00:00"
    }
   ]
  },
@@ -412,33 +602,51 @@
   "id": "2026-12-05-nidal-hasan-execution-approved-after-appeals-rejected",
   "date": "2026-12-05",
   "url": "https://pozitsia.co.il/story/2026-12-05-nidal-hasan-execution-approved-after-appeals-rejected.html",
-  "title": "הוצאה להורג של נידאל חסן אושרה לאחר דחיית ערעורים",
-  "tag": "חדשות · ארה\"ב",
+  "title": "נידאל חסן, הרוצח בפורט הוד, הוצא להורג באמצעות כיתת יורים",
+  "tag": "ביטחון · ארה\"ב",
   "entities": [
    "נידאל חסן",
    "פורט הוד",
-   "טקסס",
    "ארה\"ב",
-   "דונלד טראמפ",
-   "פיט הגסת'"
+   "בית המשפט העליון של ארה\"ב",
+   "פיט הגסת'",
+   "דונלד טראמפ"
   ],
-  "disagreement": 2,
+  "disagreement": 4,
   "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 2
+   "left": 2,
+   "center": 2,
+   "right": 3
   },
-  "summary": "שופט פדרלי בארה\"ב דחה את העתירה האחרונה של נידאל חסן, רב-סרן לשעבר בצבא האמריקני שרצח 13 בני אדם ופצע יותר מ-30 בבסיס פורט הוד שבטקסס ב-2009. ההוצאה להורג צפויה להתבצע באמצעות כיתת יורים, והיא הראשונה שמבצע הצבא האמריקני מאז 1961.",
+  "summary": "נידאל חסן, פסיכיאטר צבאי לשעבר שרצח 13 בני אדם בפיגוע ירי בבסיס פורט הוד שבטקסס בשנת 2009, הוצא להורג באמצעות כיתת יורים. זו ההוצאה להורג הראשונה של חייל אמריקני מזה 65 שנה והראשונה שמתבצעת בכיתת יורים מאז מלחמת העולם השנייה.",
   "frames": {
-   "left": "",
-   "right": "ישראל היום הדגישה כי מדובר במחבל אמריקני-פלסטיני שרצח 13 בני אדם, ודיווחה על תגובתו של טראמפ: \"אני מקווה שזה יקרה, ושזה יהיה מאחורינו\"."
+   "left": "מקורות השמאל מדגישים את העובדה שמדובר בהוצאה להורג ראשונה של חייל אמריקני מזה 65 שנה, וכי בית המשפט העליון סירב להתערב. הכתבות מציינות שהירי בוצע באותו בסיס צבאי שבו ביצע את הטבח.",
+   "right": "מקורות הימין מציינים שמדובר במחבל, תוך ציון מוצאו הפלסטיני. הם מציינים את תמיכת הנשיא טראמפ בהוצאה להורג."
   },
   "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710910/",
+    "published": "2026-12-05T20:37:11+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-472c-dd1f-a9a3-cf2f06650000",
+    "published": "2026-12-05T19:24:59+00:00"
+   },
    {
     "outlet": "ynet",
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/bjofvb11e7e",
     "published": "2026-12-05T08:06:12+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395625",
+    "published": "2026-12-05T19:30:02+00:00"
    },
    {
     "outlet": "israelhayom",
@@ -451,6 +659,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1825838/",
     "published": "2026-12-05T16:32:18+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/fort-hood-terror-attacker-executed-by-firing-squad",
+    "published": "2026-12-06T00:08:35+00:00"
    }
   ]
  },
@@ -472,7 +686,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "מטוס קרב אמריקני מסוג F-16 התרסק סמוך למצר הורמוז, והטייס חולץ. נסיבות ההתרסקות נמצאות בחקירה.",
   "frames": {
@@ -533,6 +747,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017918-מטוס-קרב-אמריקני-התרסק-במצר-הורמוז",
     "published": "2026-12-05T15:42:28+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144124",
+    "published": "2026-12-06T01:59:25+00:00"
    }
   ]
  },

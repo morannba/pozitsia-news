@@ -22,13 +22,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -126,9 +126,19 @@
       "author": "",
       "published": "2026-12-05T15:42:28+00:00",
       "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "דיווח: ארה\"ב בודקת אם אש ידידותית גרמה להתרסקות מטוס F-16 סמוך למצר הורמוז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144124",
+      "author": "",
+      "published": "2026-12-06T01:59:25+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T15:27",
   "auto": true,
-  "updated_at": "2026-12-05T20:09"
+  "updated_at": "2026-12-06T11:07"
 }

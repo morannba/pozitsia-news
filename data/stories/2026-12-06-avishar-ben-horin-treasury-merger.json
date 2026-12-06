@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-06-avishar-ben-horin-treasury-merger",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-06",
+  "created": "2026-12-06T13:53",
+  "title": "לירן אבישר בן חורין תמונה לשרה האוצרת, מיזוג סיעות 'ביחד' ו-'ישר'",
+  "tag": "פוליטי · ממשלה",
+  "summary_center": "חברת הכנסת לירן אבישר בן חורין תמונה לשרה האוצרת. סיעת 'ביחד', בראשות נפתלי בנט, התמזגה עם סיעת 'ישר!' בראשות גדי איזנקוט.",
+  "summary_left": "",
+  "summary_right": "גדי איזנקוט בירך על ההחלטה. יאיר לפיד, יו\"ר יש עתיד, בירך גם הוא והודיע על החזרה למפלגתו.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על מינויה של לירן אבישר בן חורין לשרה האוצרת ועל המיזוג בין סיעות 'ביחד' ו-'ישר'.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "לירן אבישר בן חורין",
+    "גדי איזנקוט",
+    "נפתלי בנט",
+    "יאיר לפיד",
+    "סיעת ישר'",
+    "סיעת ביחד"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1169307",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1395662"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "מסתמן: לירן אבישר בן חורין תהיה שרת האוצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1395662",
+      "author": "",
+      "published": "2026-12-05T22:01:15+00:00",
+      "angle": "מעריב מדווח על המינוי כעל 'מסתמן'."
+    },
+    {
+      "source": "ynet",
+      "title": "האישה הראשונה בתפקיד: לירן אבישר בן חורין תהיה שרת האוצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjcn00wmeql",
+      "author": "",
+      "published": "2026-12-05T21:58:29+00:00",
+      "angle": "ynet מתייחס למינוי כ'פרסום ראשון', ומציין כי קרן טרנר ויתרה על המינוי."
+    },
+    {
+      "source": "israelhayom",
+      "title": "כבר לא ביחד: המורדים יתמזגו עם ישר!; לירן אבישר בן חורין - שרת האוצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22003033",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-05T22:08:10+00:00",
+      "angle": "ישראל היום מתמקדת בגודל הסיעה החדשה ובחזרתו של לפיד ליש עתיד."
+    }
+  ],
+  "published_at": "2026-12-06T16:27",
+  "auto": true
+}
