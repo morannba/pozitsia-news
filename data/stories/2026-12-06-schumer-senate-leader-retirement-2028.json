@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-06-schumer-senate-leader-retirement-2028",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-06",
+  "created": "2026-12-06T20:54",
+  "title": "צ'אק שומר, מנהיג הדמוקרטים בסנאט האמריקאי, הודיע על פרישה בשנת 2028",
+  "tag": "פוליטיקה · ארה\"ב",
+  "summary_center": "צ'אק שומר, מנהיג הדמוקרטים בסנאט האמריקאי, הודיע שלא יתמודד על כהונה נוספת ב-2028 לאחר כמעט חצי מאה בקונגרס. הוא צפוי לסיים את תפקידו בינואר וישלים 48 שנות כהונה בקונגרס ו-54 שנים כנבחר ציבור.",
+  "summary_left": "המפלגה הדמוקרטית קוראת לחילופי דורות בהנהגתה, והפרישה של שומר מאפשרת זאת.",
+  "summary_right": "פרישתו של שומר תפתח מירוץ על המושב שלו בסנאט בניו יורק. הוא ספג ביקורת מהאגף הפרוגרסיבי במפלגה.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: הדיווח מתמקד בהודעה על פרישת הסנאטור וברקע האישי והפוליטי שלה.",
+  "common": "כל המקורות מדווחים כי צ'אק שומר הודיע על פרישתו בשנת 2028, לאחר כמעט חצי מאה בקונגרס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צ'אק שומר",
+    "אלכסנדריה אוקסיו-קורטז",
+    "הדמוקרטים",
+    "הסנאט האמריקאי",
+    "ניו יורק",
+    "ארצות הברית"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 17,
+    "c": 33,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-4b05-df29-afbb-7fcda4510000/3e/61/6f6c6f2643c5b03b7bf3f92a8e3b/122775.jpg?precrop=2200,1279,x0,y189&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-06/ty-article/.premium/000001a2-4b05-df29-afbb-7fcda4510000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "\"הגיע הזמן להעביר את הלפיד\": מנהיג הדמוקרטים בסנאט, צ'אק שומר, הודיע שיפרוש בתום כהונתו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-06/ty-article/.premium/000001a2-4b05-df29-afbb-7fcda4510000",
+      "author": "ניו יורק טיימס",
+      "published": "2026-12-06T11:20:55+00:00",
+      "angle": "הכתבה מתמקדת בהודעה על פרישתו של שומר וברקע הפוליטי שלה."
+    },
+    {
+      "source": "toi",
+      "title": "שומר יכריז על פרישה ב-2028: 'הגיע הזמן להעביר את המושכות'",
+      "title_orig": "Schumer to announce he’ll retire in 2028: ‘It’s time to pass the torch’",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/schumer-to-announce-hell-retire-in-2028-its-time-to-pass-the-torch/",
+      "author": "",
+      "published": "2026-12-06T14:05:33+00:00",
+      "angle": "הכתבה מתמקדת בפרישה של שומר והשלכותיה הפוליטיות."
+    },
+    {
+      "source": "ynet",
+      "title": "\"הגיע הזמן להעביר את הלפיד\": מנהיג הדמוקרטים בסנאט פורש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hy7wfnzl7x",
+      "author": "",
+      "published": "2026-12-06T10:37:47+00:00",
+      "angle": "הכתבה מתמקדת בהודעה על פרישתו של שומר וברקע האישי והפוליטי שלה."
+    },
+    {
+      "source": "jns",
+      "title": "צ'אק שומֶר פורס את מועמדותו לסנאט לאחר כמעט חמישה עשורים",
+      "title_orig": "Chuck Schumer to retire from Senate after nearly five decades in Congress",
+      "lang": "en",
+      "link": "https://www.jns.org/news/u-s-news/chuck-schumer-to-retire-from-senate-after-nearly-five-decades-in-congress",
+      "author": "JNS Staff",
+      "published": "2026-12-06T13:31:24+00:00",
+      "angle": "הכתבה מתמקדת בפרישה של שומר ובהשלכותיה הפוליטיות, כולל האפשרות שאוקסיו-קורטז תכנס לבית העליון."
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי 50 שנה: הסנאטור היהודי צ'אק שומר פורש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018002-אחרי-50-שנה-הסנאטור-היהודי-צאק-שומר-פורש",
+      "author": "סרוגים",
+      "published": "2026-12-06T11:24:11+00:00",
+      "angle": "הכתבה מתמקדת בפרישה של שומר וברקע האישי והפוליטי שלה, כולל התמודדותו עם ביקורת מצד האגף הפרוגרסיבי."
+    },
+    {
+      "source": "israelhayom",
+      "title": "לאחר חצי מאה: המנהיג היהודי של הדמוקרטים בסנאט פורש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22005813",
+      "author": "דודי קוגן",
+      "published": "2026-12-06T10:59:44+00:00",
+      "angle": "הכתבה מתמקדת בפרישה של שומר וברקע האישי והפוליטי שלה, כולל ההשלכות הפוטנציאליות על המפלגה הדמוקרטית."
+    }
+  ],
+  "published_at": "2026-12-06T21:00",
+  "auto": true
+}

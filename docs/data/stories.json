@@ -1,5 +1,225 @@
 [
  {
+  "id": "2026-12-06-schumer-senate-leader-retirement-2028",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-schumer-senate-leader-retirement-2028.html",
+  "title": "צ'אק שומר, מנהיג הדמוקרטים בסנאט האמריקאי, הודיע על פרישה בשנת 2028",
+  "tag": "פוליטיקה · ארה\"ב",
+  "entities": [
+   "צ'אק שומר",
+   "אלכסנדריה אוקסיו-קורטז",
+   "הדמוקרטים",
+   "הסנאט האמריקאי",
+   "ניו יורק",
+   "ארצות הברית"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "צ'אק שומר, מנהיג הדמוקרטים בסנאט האמריקאי, הודיע שלא יתמודד על כהונה נוספת ב-2028 לאחר כמעט חצי מאה בקונגרס. הוא צפוי לסיים את תפקידו בינואר וישלים 48 שנות כהונה בקונגרס ו-54 שנים כנבחר ציבור.",
+  "frames": {
+   "left": "המפלגה הדמוקרטית קוראת לחילופי דורות בהנהגתה, והפרישה של שומר מאפשרת זאת.",
+   "right": "פרישתו של שומר תפתח מירוץ על המושב שלו בסנאט בניו יורק. הוא ספג ביקורת מהאגף הפרוגרסיבי במפלגה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-06/ty-article/.premium/000001a2-4b05-df29-afbb-7fcda4510000",
+    "published": "2026-12-06T11:20:55+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/schumer-to-announce-hell-retire-in-2028-its-time-to-pass-the-torch/",
+    "published": "2026-12-06T14:05:33+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hy7wfnzl7x",
+    "published": "2026-12-06T10:37:47+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/chuck-schumer-to-retire-from-senate-after-nearly-five-decades-in-congress",
+    "published": "2026-12-06T13:31:24+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018002-אחרי-50-שנה-הסנאטור-היהודי-צאק-שומר-פורש",
+    "published": "2026-12-06T11:24:11+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22005813",
+    "published": "2026-12-06T10:59:44+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-israeli-dies-london-altercation",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-israeli-dies-london-altercation.html",
+  "title": "ישראלי נהרג בתקיפה מצפון ללונדון; חשוד נעצר",
+  "tag": "חדשות · אירופה",
+  "entities": [
+   "אריה רחמים",
+   "רדלט",
+   "לונדון",
+   "ווטפורד",
+   "המשטרה המקומית",
+   "מסעדת אריאל/אריאלה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "אריה רחמים, ישראלי בן 74 בעל מסעדה ברדלט שבצפון לונדון, נפטר מפצעיו לאחר שהותקף באגרוף במהלך ויכוח. המשטרה עצרה גבר כבן 38 בחשד לגרימת חבלה ושוחרר בערבות בתנאים מגבילים.",
+  "frames": {
+   "left": "הדיווחים מציינים כי בשלב זה אין אינדיקציה לכך שהתקיפה בוצעה על רקע אנטישמי.",
+   "right": "האירוע סוקר כטרגדיה עבור קהילת המסעדנים הישראלית בבריטניה ומתואר כ\"נקודתי\"."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711071/",
+    "published": "2026-12-06T16:01:38+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1rsaexxql",
+    "published": "2026-12-06T15:36:04+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-15a009e227b42a1032.htm",
+    "published": "2026-12-06T14:45:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
+    "published": "2026-12-06T14:40:41+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/world/israeli-restaurant-owner-dies-after-altercation-in-england",
+    "published": "2026-12-06T14:04:08+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-nidal-hasan-execution-texas-journalists",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-nidal-hasan-execution-texas-journalists.html",
+  "title": "הוצאה להורג של נידאל חסן: עיתונאים מתארים את הרגעים לפני ואחרי",
+  "tag": "חדשות · העולם",
+  "entities": [
+   "נידאל חסן",
+   "פורט הוד",
+   "רויטרס",
+   "פיל סטיוארט",
+   "טקסס",
+   "ארה\"ב"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "נידאל חסן, שרצח 13 בני אדם בבסיס צבאי בטקסס ב-2009, הוצא להורג באמצעות כיתת יורים. שני עיתונאים בלבד הורשו לצפות בהוצאה להורג, ביניהם כתב רויטרס פיל סטיוארט. ההוצאה להורג התקיימה בפורט הוד, טקסס.",
+  "frames": {
+   "left": "כתב רויטרס תאר את החוויה כ\"מומת\", וציין שהוא עדיין מנסה לעבד את מה שראה.",
+   "right": "הדיווחים מציינים כי חסן ויתר על ארוחה אחרונה ולא אמר מילים אחרונות לפני הוצאתו להורג. הכתבות מתמקדות בפרטים לוגיסטיים של ההוצאה, כמו העובדה שהיא צולמה ממספר זוויות."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-06/ty-article-magazine/.premium/000001a2-4ac1-dbe4-a3bb-6bf3cd420000",
+    "published": "2026-12-06T10:48:06+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skfto6geql",
+    "published": "2026-12-06T12:39:49+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22008609",
+    "published": "2026-12-06T16:02:25+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-06-hamas-military-wing-leader-killed-gaza-strike",
+  "date": "2026-12-06",
+  "url": "https://pozitsia.co.il/story/2026-12-06-hamas-military-wing-leader-killed-gaza-strike.html",
+  "title": "ראש הזרוע הצבאית של חמאס נאפיד סביח חוסל בתקיפה בעזה",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "נאפיד סביח",
+   "מוסטפא עמאר",
+   "מאלכ שביר",
+   "מחמוד אל-חוסרי",
+   "צה\"ל",
+   "שב\"כ"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "ראש הזרוע הצבאית של חמאס, נאפיד סביח, נהרג בתקיפה בעיר עזה. צה\"ל ושב\"כ אישרו את החיסול, ובהתאם לדיווחים פלסטיניים, גם ראש אגף הפיקוח בזרוע הצבאית של חמאס, פעיל בארגון וילד בן שש נהרגו בתקיפה. סביח הוא ראש הזרוע החמישי שמסתלק מאז תחילת המלחמה.",
+  "frames": {
+   "left": "לפי גורמים ביטחוניים, זהותו של סביח הוסתרה בחצי השנה האחרונה מאז מונה למפקד חמאס בעזה. דיווחים פלסטיניים מציינים כי בתקיפה נהרג גם ראש לשכתו, מוסטפא עמאר.",
+   "right": "צה\"ל הבהיר שתחת פיקודו של סביח התבצעו מאמצים לשיקום יכולותיו הצבאיות של חמאס. ארגון חמאס אישר את חיסולו של נאפיד סביח, לצדו חוסלו שלושה בכירים נוספים: מאלכ שביר, מחמוד אל-חוסרי ומוסטפא עמאר."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710973/",
+    "published": "2026-12-06T07:58:02+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-06/ty-article/000001a2-498b-dd1f-a9a3-cdaf63e20000",
+    "published": "2026-12-06T04:15:53+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ryvcpgmlmg",
+    "published": "2026-12-06T16:26:14+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1827886/",
+    "published": "2026-12-06T14:06:29+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-06-merger-parties-izenkot-list",
   "date": "2026-12-06",
   "url": "https://pozitsia.co.il/story/2026-12-06-merger-parties-izenkot-list.html",

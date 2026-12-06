@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-06-israeli-dies-london-altercation",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-06",
+  "created": "2026-12-06T20:35",
+  "title": "ישראלי נהרג בתקיפה מצפון ללונדון; חשוד נעצר",
+  "tag": "חדשות · אירופה",
+  "summary_center": "אריה רחמים, ישראלי בן 74 בעל מסעדה ברדלט שבצפון לונדון, נפטר מפצעיו לאחר שהותקף באגרוף במהלך ויכוח. המשטרה עצרה גבר כבן 38 בחשד לגרימת חבלה ושוחרר בערבות בתנאים מגבילים.",
+  "summary_left": "הדיווחים מציינים כי בשלב זה אין אינדיקציה לכך שהתקיפה בוצעה על רקע אנטישמי.",
+  "summary_right": "האירוע סוקר כטרגדיה עבור קהילת המסעדנים הישראלית בבריטניה ומתואר כ\"נקודתי\".",
+  "summary_center_frame": "מקורות המרכז מתארים את האירוע כ\"מצער אך מבודד\", תוך הדגשת העובדה שהחשוד שוחרר בתנאים מגבילים.",
+  "common": "כל המקורות מסכימים כי אריה רחמים, בעל מסעדה ישראלית ברדלט, נפטר מפצעיו לאחר תקיפה בה הכה אותו גבר באגרוף.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אריה רחמים",
+    "רדלט",
+    "לונדון",
+    "ווטפורד",
+    "המשטרה המקומית",
+    "מסעדת אריאל/אריאלה"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 20,
+    "c": 40,
+    "r": 40,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/HJnIce7xQl/HJnIce7xQl_0_0_1079_608_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/b1rsaexxql"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "ישראלי בן 74 הוכה למוות במהלך עימות ברחוב מצפון ללונדון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711071/",
+      "author": "",
+      "published": "2026-12-06T16:01:38+00:00",
+      "angle": "מציג את האירוע כטרגדיה אישית ומתייחס לאפשרות של רקע אנטישמי."
+    },
+    {
+      "source": "ynet",
+      "title": "ישראלי קיבל אגרוף מחוץ למסעדה שלו באנגליה - ומת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1rsaexxql",
+      "author": "",
+      "published": "2026-12-06T15:36:04+00:00",
+      "angle": "מציג את האירוע כקטטה מבודדת ומתמקד בעצירת החשוד ובשוחרורו בערבות."
+    },
+    {
+      "source": "n12",
+      "title": "בפתח המסעדה הישראלית שלו בבריטניה: אריה הוכה בפניו למוות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-15a009e227b42a1032.htm",
+      "author": "הגר אמגר",
+      "published": "2026-12-06T14:45:00+00:00",
+      "angle": "מתאר את האירוע דרך עדותם של עובדים בסמוך למסעדה ומדגיש את האווירה הקהילתית."
+    },
+    {
+      "source": "israelhayom",
+      "title": "מסעדן ישראלי הוכה באגרוף במהלך ויכוח ברחוב בבריטניה - ומת מפצעיו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
+      "author": "מערכת היום",
+      "published": "2026-12-06T14:40:41+00:00",
+      "angle": "מציג את האירוע כטרגדיה עבור קהילה ומתייחס למסעדן כאדם מוערך."
+    },
+    {
+      "source": "jns",
+      "title": "בעל מסעדה ישראלית מת בבריטניה לאחר תקרית אלימה",
+      "title_orig": "Israeli restaurant owner dies after altercation in England",
+      "lang": "en",
+      "link": "https://www.jns.org/news/world/israeli-restaurant-owner-dies-after-altercation-in-england",
+      "author": "JNS Staff",
+      "published": "2026-12-06T14:04:08+00:00",
+      "angle": "מדווח על האירוע בצורה עניינית תוך התמקדות בעובדות."
+    }
+  ],
+  "published_at": "2026-12-06T21:00",
+  "auto": true
+}
