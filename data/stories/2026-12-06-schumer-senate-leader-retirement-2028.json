@@ -22,12 +22,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 3
     }
   },
@@ -96,8 +96,19 @@
       "author": "דודי קוגן",
       "published": "2026-12-06T10:59:44+00:00",
       "angle": "הכתבה מתמקדת בפרישה של שומר וברקע האישי והפוליטי שלה, כולל ההשלכות הפוטנציאליות על המפלגה הדמוקרטית."
+    },
+    {
+      "source": "bbc",
+      "title": "הדמוקרט צ'אק שומר לא יבקש להיבחר מחדש ב-2028",
+      "title_orig": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-06T18:02:44+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-06T21:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T01:33"
 }

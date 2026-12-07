@@ -1,5 +1,282 @@
 [
  {
+  "id": "2026-12-07-izinkot-herzog-government-formation",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-herzog-government-formation.html",
+  "title": "איזנקוט הודיע לנשיא הרצוג על הרכבת ממשלה",
+  "tag": "פוליטיקה · ממשל",
+  "entities": [
+   "יצחק הרצוג",
+   "גדי איזנקוט",
+   "מפלגת ישר!",
+   "הכנסת",
+   "הממשלה ה-38 של מדינת ישראל"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "גדי איזנקוט, יו\"ר מפלגת ישר!, הודיע לנשיא המדינה יצחק הרצוג על הצלחתו להרכיב ממשלה. הנשיא בירך אותו וקרא לו לפעול להרחבת הממשלה ולביסוס אמון הציבור, תוך כדי שהוא מציין את הצורך למנוע בחירות נוספות וקרע בעם.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מדגישות כי איזנקוט יידרש להציג את הרכב ממשלתו בפני הכנסת ולהשיג אמון המליאה, ומציינות את המשך מאמציו להרחבת הממשלה."
+  },
+  "sources": [
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2780409/",
+    "published": "2026-12-06T20:11:22+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1828615/",
+    "published": "2026-12-06T19:25:02+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-izinkot-forms-government-mixed-reactions",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-forms-government-mixed-reactions.html",
+  "title": "איזנקוט הודיע על הרכבת ממשלה, תגובות פוליטיות מגוונות",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "חילי טרופר",
+   "אליסף פרץ",
+   "שירה שפירא",
+   "טל אוחנה",
+   "יוסף ג'בארין"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "גדי איזנקוט הודיע לנשיא יצחק הרצוג כי עלה בידו להרכיב את הממשלה ה-38. חברי הכנסת חילי טרופר, אליסף פרץ, שירה שפירא וטל אוחנה מ'ישר' מתנגדים לממשלת מיעוט בתמיכת הסיעות הערביות.",
+  "frames": {
+   "left": "",
+   "right": "ח\"כ חילי טרופר ציין ציטוט מתוך התפילה לשלום המדינה במקום להצהרה פוליטית. חבר הכנסת אליסף פרץ הזהיר שהקמת ממשלה בקולות הרשימה המשותפת תהיה \"אסון למדינת ישראל\"."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395984",
+    "published": "2026-12-06T19:31:57+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1828775/",
+    "published": "2026-12-06T20:30:10+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018056-ברשימה-המשותפת-מברכים-עלה-בידו-כי-עלה",
+    "published": "2026-12-06T19:28:44+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-izinkot-mandate-extension-coalition-negotiations",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-mandate-extension-coalition-negotiations.html",
+  "title": "איזנקוט שוקל הארכת מנדט להקמת ממשלה: דיונים סביב תמיכת יהדות התורה",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "יצחק הרצוג",
+   "יהדות התורה",
+   "מפלגת ישר",
+   "ליכוד",
+   "ציונות הדתית"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "גדי איזנקוט, יו\"ר מפלגת ישר, שוקל האם לבקש ארכה מהנשיא יצחק הרצוג להרכבת ממשלה. ההכרזה המתוכננת לצהריים עוכבה בשל דיונים בתוך סיעת ישר ודרישת יהדות התורה לדחות את ההכרעה עד הכרעת הרבנים.",
+  "frames": {
+   "left": "על פי הערכות, איזנקוט צפוי להודיע כי הצליח במשימה שהטיל עליו הנשיא, גם אם במתווה של 'ממשלת חירום' ללא החרדים. ששת פורשי מפלגת ביחד יתמזגו עם ישר.",
+   "right": "יהדות התורה מבקשים שלא לקבוע עובדות בשטח לפני הכרעת הרבנים, מחשש שהכרזה על ממשלה הנשענת על הסיעות הערביות תקשה על הצטרפותם בהמשך."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710944/",
+    "published": "2026-12-06T05:15:04+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1i00oafl7x",
+    "published": "2026-12-06T12:58:23+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1828264/",
+    "published": "2026-12-06T16:10:42+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018036-לקראת-הכרעה-איזנקוט-יכנס-את-חברי-ישר",
+    "published": "2026-12-06T16:10:30+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-izinkot-government-coalition-attack",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-government-coalition-attack.html",
+  "title": "איזנקוט הודיע על הרכבת ממשלה, גוש נתניהו תקף",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "יצחק הרצוג",
+   "בנימין נתניהו",
+   "יאיר לפיד",
+   "הרשימה המשותפת",
+   "יש עתיד"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 5
+  },
+  "summary": "גדי איזנקוט הודיע לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב ממשלה. ההודעה גררה תגובות חריפות מצד גוש נתניהו, שטענו שהממשלה תישען על מפלגות שאינן ציוניות.",
+  "frames": {
+   "left": "",
+   "right": "המקורות הימניים טוענים כי איזנקוט דחה הצעות לממשלת אחדות ובחר בממשלה שתתבסס על תמיכת הרשימה המשותפת. הם מכנים זאת 'ממשלת אסון' וטוענים שהיא נשלטת על ידי תומכי טרור."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-f685746f7bc42a1032.htm",
+    "published": "2026-12-06T19:37:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2780414/",
+    "published": "2026-12-06T20:07:03+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018061-הליכוד-מגיב-עלה-בידי-טיבי-אבל-קורא",
+    "published": "2026-12-06T19:51:14+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144296",
+    "published": "2026-12-06T19:50:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22010219",
+    "published": "2026-12-06T19:27:31+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1828341/",
+    "published": "2026-12-06T17:01:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-eisenkot-government-formation-announcement-herzog",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-eisenkot-government-formation-announcement-herzog.html",
+  "title": "איזנקוט הודיע לנשיא: עלה בידו להרכיב ממשלה",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "יצחק הרצוג",
+   "ממשלה ה-38",
+   "הכנסת",
+   "ליכוד",
+   "גוש השינוי"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 4
+  },
+  "summary": "גדי איזנקוט, יו\"ר מפלגת ישר!, הודיע לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב את הממשלה ה-38. איזנקוט צפוי להביא את הממשלה לאישור הכנסת. הנשיא הרצוג בירך אותו וקרא לו לפעול להרחבת שורות הממשלה.",
+  "frames": {
+   "left": "לפי דבר, יו\"ר ישר הודיע לנשיא הרצוג כי יביא לאישור הכנסת את הממשלה ה-38. לפיד וג'בארין בירכו על ההודעה, בעוד בליכוד תקפו את איזנקוט.",
+   "right": "לפי סרוגים, איזנקוט הודיע כי עלה בידו להקים ממשלה לאחר שהגיע להסכמות עם כל מפלגות גוש השינוי. ערוץ 14 מציין שיידרש איזנקוט לצלוח את המשוכה האחרונה ולהשיג את אמון הכנסת."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711083/",
+    "published": "2026-12-06T17:43:11+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395977",
+    "published": "2026-12-06T19:16:25+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkoz26iyqe",
+    "published": "2026-12-06T19:12:34+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+    "published": "2026-12-06T19:10:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017632-איזנקוט-הודיע-עלה-בידי-להקים-ממשלה",
+    "published": "2026-12-06T19:13:38+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2780396/",
+    "published": "2026-12-06T19:20:52+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1827376/",
+    "published": "2026-12-06T19:13:28+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns",
+    "published": "2026-12-06T20:10:12+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-06-schumer-senate-leader-retirement-2028",
   "date": "2026-12-06",
   "url": "https://pozitsia.co.il/story/2026-12-06-schumer-senate-leader-retirement-2028.html",
@@ -16,7 +293,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 3
   },
   "summary": "צ'אק שומר, מנהיג הדמוקרטים בסנאט האמריקאי, הודיע שלא יתמודד על כהונה נוספת ב-2028 לאחר כמעט חצי מאה בקונגרס. הוא צפוי לסיים את תפקידו בינואר וישלים 48 שנות כהונה בקונגרס ו-54 שנים כנבחר ציבור.",
@@ -60,6 +337,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22005813",
     "published": "2026-12-06T10:59:44+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-06T18:02:44+00:00"
    }
   ]
  },
