@@ -85,6 +85,63 @@ def update_story(path, cluster, regen_left):
     return True
 
 
+def backfill(limit=15, regen_left=0):
+    """Add outlets that reported a published story but were missed when it was made.
+    Uses the coverage archive (every fetched headline, by day). Each run checks the stories of
+    the last 2 days plus up to `limit` older stories that were never checked, so the whole
+    archive gets filled in over a few runs."""
+    from .archive import COVERAGE
+    from .cluster import cos, same_event, vectorize
+    srcs = sources_by_id()
+    recent = (dt.date.today() - dt.timedelta(days=2)).isoformat()
+    paths = sorted(STORIES.glob("*.json"), reverse=True)
+    todo, old = [], 0
+    for p in paths:
+        s = load_json(p, {})
+        if s.get("type", "story") != "story":
+            continue
+        if s.get("date", "") >= recent:
+            todo.append(p)
+        elif not s.get("backfilled_at") and old < limit:
+            todo.append(p)
+            old += 1
+    added = 0
+    for p in todo:
+        s = load_json(p, {})
+        d = dt.date.fromisoformat(s["date"])
+        pool = []
+        for k in (d - dt.timedelta(days=1), d, d + dt.timedelta(days=1)):
+            pool += load_json(COVERAGE / f"{k.isoformat()}.json", []) or []
+        have = {x["source"] for x in s["sources"]}
+        pool = [a for a in pool if a.get("source") in srcs and a["source"] not in have]
+        cands = []
+        if pool:
+            text = s["title"] + " " + " ".join(x["title"] for x in s["sources"])
+            vecs = vectorize([{"title": text}] + [{"title": a["title"]} for a in pool])
+            best = {}
+            for a, v in zip(pool, vecs[1:]):
+                c = cos(vecs[0], v)
+                if c > 0.15 and (a["source"] not in best or c > best[a["source"]][0]):
+                    best[a["source"]] = (c, a)
+            cands = [a for _, a in sorted(best.values(), key=lambda x: -x[0])][:12]
+        if cands:
+            hit = same_event(s["title"] + " | " + s.get("summary_center", "")[:200], [a["title"] for a in cands])
+            new = [a for i, a in enumerate(cands) if i in hit]
+            if new:
+                try:
+                    before = regen_left
+                    if update_story(p, new, regen_left):
+                        added += 1
+                        regen_left = before - 1 if before else 0
+                except Exception as e:  # noqa: BLE001
+                    log("backfill: failed:", e)
+        s = load_json(p, {})
+        s["backfilled_at"] = dt.datetime.now().isoformat(timespec="minutes")
+        save_json(p, s)
+    log(f"backfill: checked {len(todo)} stories, added outlets to {added}")
+    return added
+
+
 def notify(text):
     if shutil.which("osascript"):
         port = settings().get("review_port", 8765)
@@ -126,6 +183,10 @@ def main():
                 regen_left = before - 1 if before else 0
         except Exception as e:  # noqa: BLE001
             log("daily: update failed:", e)
+    try:
+        updated += backfill(cfg.get("backfill_per_run", 15), regen_left)
+    except Exception as e:  # noqa: BLE001
+        log("daily: backfill failed:", e)
     made = 0
     for c in clusters:
         try:

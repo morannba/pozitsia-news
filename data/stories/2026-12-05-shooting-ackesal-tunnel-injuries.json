@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 50,
-    "r": 50,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
-      "left": 0,
-      "center": 2,
-      "right": 2
+      "left": 1,
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -76,8 +76,39 @@
       "author": "",
       "published": "2026-12-05T15:28:16+00:00",
       "angle": "הסרוגים מדווח על מספר הפצועים ועל הרכב הבוער בזירה."
+    },
+    {
+      "source": "haaretz",
+      "title": "מד\"א: חמישה נפצעו בירי ליד נצרת, בהם אחד במצב קשה; המשטרה: הרקע פלילי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-12-05/ty-article/.premium/000001a2-46d3-dbe4-a3bb-67f31c990000",
+      "author": "עדי חשמונאי",
+      "published": "2026-12-05T15:29:30+00:00",
+      "angle": "הארץ מתמקד גם בפצועים ששאפו עשן ובסריקות המשטרה."
+    },
+    {
+      "source": "ynet",
+      "title": "5 פצועים מירי לעבר רכב ליד נצרת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hjuyrobexx",
+      "author": "",
+      "published": "2026-12-05T15:36:07+00:00",
+      "angle": "ynet מציג את האירוע כפי שהתרחש בזירה, עם דגש על מצב הפצועים ותגובת מד\"א."
+    },
+    {
+      "source": "inn",
+      "title": "5 פצועים מירי ליד נצרת, הרקע ככל הנראה פלילי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144053",
+      "author": "",
+      "published": "2026-12-05T15:41:30+00:00",
+      "angle": "ערוץ 7 מדווח בצורה תמציתית על האירוע והרקע הפלילי שלו."
     }
   ],
   "published_at": "2026-12-05T23:39",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T08:30"
 }

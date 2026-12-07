@@ -1,90 +1,5 @@
 [
  {
-  "id": "2026-12-07-izinkot-herzog-government-formation",
-  "date": "2026-12-07",
-  "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-herzog-government-formation.html",
-  "title": "איזנקוט הודיע לנשיא הרצוג על הרכבת ממשלה",
-  "tag": "פוליטיקה · ממשל",
-  "entities": [
-   "יצחק הרצוג",
-   "גדי איזנקוט",
-   "מפלגת ישר!",
-   "הכנסת",
-   "הממשלה ה-38 של מדינת ישראל"
-  ],
-  "disagreement": 0,
-  "coverage": {
-   "left": 0,
-   "center": 0,
-   "right": 2
-  },
-  "summary": "גדי איזנקוט, יו\"ר מפלגת ישר!, הודיע לנשיא המדינה יצחק הרצוג על הצלחתו להרכיב ממשלה. הנשיא בירך אותו וקרא לו לפעול להרחבת הממשלה ולביסוס אמון הציבור, תוך כדי שהוא מציין את הצורך למנוע בחירות נוספות וקרע בעם.",
-  "frames": {
-   "left": "",
-   "right": "הכתבות מדגישות כי איזנקוט יידרש להציג את הרכב ממשלתו בפני הכנסת ולהשיג אמון המליאה, ומציינות את המשך מאמציו להרחבת הממשלה."
-  },
-  "sources": [
-   {
-    "outlet": "jdn",
-    "lean": "right",
-    "link": "https://www.jdn.co.il/news/2780409/",
-    "published": "2026-12-06T20:11:22+00:00"
-   },
-   {
-    "outlet": "c14",
-    "lean": "right",
-    "link": "https://www.c14.co.il/article/1828615/",
-    "published": "2026-12-06T19:25:02+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-07-izinkot-forms-government-mixed-reactions",
-  "date": "2026-12-07",
-  "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-forms-government-mixed-reactions.html",
-  "title": "איזנקוט הודיע על הרכבת ממשלה, תגובות פוליטיות מגוונות",
-  "tag": "פוליטי · ממשל",
-  "entities": [
-   "גדי איזנקוט",
-   "חילי טרופר",
-   "אליסף פרץ",
-   "שירה שפירא",
-   "טל אוחנה",
-   "יוסף ג'בארין"
-  ],
-  "disagreement": 7,
-  "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 2
-  },
-  "summary": "גדי איזנקוט הודיע לנשיא יצחק הרצוג כי עלה בידו להרכיב את הממשלה ה-38. חברי הכנסת חילי טרופר, אליסף פרץ, שירה שפירא וטל אוחנה מ'ישר' מתנגדים לממשלת מיעוט בתמיכת הסיעות הערביות.",
-  "frames": {
-   "left": "",
-   "right": "ח\"כ חילי טרופר ציין ציטוט מתוך התפילה לשלום המדינה במקום להצהרה פוליטית. חבר הכנסת אליסף פרץ הזהיר שהקמת ממשלה בקולות הרשימה המשותפת תהיה \"אסון למדינת ישראל\"."
-  },
-  "sources": [
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1395984",
-    "published": "2026-12-06T19:31:57+00:00"
-   },
-   {
-    "outlet": "c14",
-    "lean": "right",
-    "link": "https://www.c14.co.il/article/1828775/",
-    "published": "2026-12-06T20:30:10+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101018056-ברשימה-המשותפת-מברכים-עלה-בידו-כי-עלה",
-    "published": "2026-12-06T19:28:44+00:00"
-   }
-  ]
- },
- {
   "id": "2026-12-07-izinkot-mandate-extension-coalition-negotiations",
   "date": "2026-12-07",
   "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-mandate-extension-coalition-negotiations.html",
@@ -137,70 +52,6 @@
   ]
  },
  {
-  "id": "2026-12-07-izinkot-government-coalition-attack",
-  "date": "2026-12-07",
-  "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-government-coalition-attack.html",
-  "title": "איזנקוט הודיע על הרכבת ממשלה, גוש נתניהו תקף",
-  "tag": "פוליטי · ממשל",
-  "entities": [
-   "גדי איזנקוט",
-   "יצחק הרצוג",
-   "בנימין נתניהו",
-   "יאיר לפיד",
-   "הרשימה המשותפת",
-   "יש עתיד"
-  ],
-  "disagreement": 7,
-  "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 5
-  },
-  "summary": "גדי איזנקוט הודיע לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב ממשלה. ההודעה גררה תגובות חריפות מצד גוש נתניהו, שטענו שהממשלה תישען על מפלגות שאינן ציוניות.",
-  "frames": {
-   "left": "",
-   "right": "המקורות הימניים טוענים כי איזנקוט דחה הצעות לממשלת אחדות ובחר בממשלה שתתבסס על תמיכת הרשימה המשותפת. הם מכנים זאת 'ממשלת אסון' וטוענים שהיא נשלטת על ידי תומכי טרור."
-  },
-  "sources": [
-   {
-    "outlet": "n12",
-    "lean": "center",
-    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-f685746f7bc42a1032.htm",
-    "published": "2026-12-06T19:37:00+00:00"
-   },
-   {
-    "outlet": "jdn",
-    "lean": "right",
-    "link": "https://www.jdn.co.il/news/2780414/",
-    "published": "2026-12-06T20:07:03+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101018061-הליכוד-מגיב-עלה-בידי-טיבי-אבל-קורא",
-    "published": "2026-12-06T19:51:14+00:00"
-   },
-   {
-    "outlet": "inn",
-    "lean": "right",
-    "link": "https://www.inn.co.il/flashes/1144296",
-    "published": "2026-12-06T19:50:00+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/politics/article/22010219",
-    "published": "2026-12-06T19:27:31+00:00"
-   },
-   {
-    "outlet": "c14",
-    "lean": "right",
-    "link": "https://www.c14.co.il/article/1828341/",
-    "published": "2026-12-06T17:01:00+00:00"
-   }
-  ]
- },
- {
   "id": "2026-12-07-eisenkot-government-formation-announcement-herzog",
   "date": "2026-12-07",
   "url": "https://pozitsia.co.il/story/2026-12-07-eisenkot-government-formation-announcement-herzog.html",
@@ -216,9 +67,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
+   "left": 3,
    "center": 3,
-   "right": 4
+   "right": 6
   },
   "summary": "גדי איזנקוט, יו\"ר מפלגת ישר!, הודיע לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב את הממשלה ה-38. איזנקוט צפוי להביא את הממשלה לאישור הכנסת. הנשיא הרצוג בירך אותו וקרא לו לפעול להרחבת שורות הממשלה.",
   "frames": {
@@ -273,6 +124,30 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns",
     "published": "2026-12-06T20:10:12+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144296",
+    "published": "2026-12-06T19:50:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22010219",
+    "published": "2026-12-06T19:27:31+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-06/ty-article-live/.premium/000001a2-4ca8-d3d1-a3a3-efba254b0000",
+    "published": "2026-12-06T19:22:27+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+    "published": "2026-12-06T19:22:11+00:00"
    }
   ]
  },
@@ -405,52 +280,6 @@
   ]
  },
  {
-  "id": "2026-12-06-nidal-hasan-execution-texas-journalists",
-  "date": "2026-12-06",
-  "url": "https://pozitsia.co.il/story/2026-12-06-nidal-hasan-execution-texas-journalists.html",
-  "title": "הוצאה להורג של נידאל חסן: עיתונאים מתארים את הרגעים לפני ואחרי",
-  "tag": "חדשות · העולם",
-  "entities": [
-   "נידאל חסן",
-   "פורט הוד",
-   "רויטרס",
-   "פיל סטיוארט",
-   "טקסס",
-   "ארה\"ב"
-  ],
-  "disagreement": 4,
-  "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 1
-  },
-  "summary": "נידאל חסן, שרצח 13 בני אדם בבסיס צבאי בטקסס ב-2009, הוצא להורג באמצעות כיתת יורים. שני עיתונאים בלבד הורשו לצפות בהוצאה להורג, ביניהם כתב רויטרס פיל סטיוארט. ההוצאה להורג התקיימה בפורט הוד, טקסס.",
-  "frames": {
-   "left": "כתב רויטרס תאר את החוויה כ\"מומת\", וציין שהוא עדיין מנסה לעבד את מה שראה.",
-   "right": "הדיווחים מציינים כי חסן ויתר על ארוחה אחרונה ולא אמר מילים אחרונות לפני הוצאתו להורג. הכתבות מתמקדות בפרטים לוגיסטיים של ההוצאה, כמו העובדה שהיא צולמה ממספר זוויות."
-  },
-  "sources": [
-   {
-    "outlet": "haaretz",
-    "lean": "left",
-    "link": "https://www.haaretz.co.il/news/world/america/2026-12-06/ty-article-magazine/.premium/000001a2-4ac1-dbe4-a3bb-6bf3cd420000",
-    "published": "2026-12-06T10:48:06+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/skfto6geql",
-    "published": "2026-12-06T12:39:49+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22008609",
-    "published": "2026-12-06T16:02:25+00:00"
-   }
-  ]
- },
- {
   "id": "2026-12-06-hamas-military-wing-leader-killed-gaza-strike",
   "date": "2026-12-06",
   "url": "https://pozitsia.co.il/story/2026-12-06-hamas-military-wing-leader-killed-gaza-strike.html",
@@ -564,9 +393,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "נעים קאסם, מזכ\"ל חיזבאללה, הכריז על מהלך ל\"הגנה על קיומו\", וכי הארגון יתעמת עם \"שלטון החסות\". תומכי חיזבאללה מפגינים בביירות במחאה על העברת תיק הברחת חומרי נפץ לדיון במועצה המשפטית, לפחות 80 אנשי ביטחון לבנוניים נפצעו בהפגנות.",
   "frames": {
@@ -591,6 +420,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017934-מזכל-חיזבאללה-הכריז-על-מהלך-נגד-ממשלת",
     "published": "2026-12-05T17:18:52+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710865/",
+    "published": "2026-12-05T14:48:29+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21999724",
+    "published": "2026-12-05T12:54:42+00:00"
    }
   ]
  },
@@ -687,51 +528,6 @@
   ]
  },
  {
-  "id": "2026-12-05-shooting-near-nazareth-five-injured",
-  "date": "2026-12-05",
-  "url": "https://pozitsia.co.il/story/2026-12-05-shooting-near-nazareth-five-injured.html",
-  "title": "ירי ליד נצרת: חמישה נפצעו, הרקע פלילי",
-  "tag": "פלילים · צפון",
-  "entities": [
-   "נצרת",
-   "מנהרות אכסאל",
-   "כביש 60",
-   "מד\"א",
-   "המשטרה"
-  ],
-  "disagreement": 1,
-  "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 1
-  },
-  "summary": "חמישה בני אדם נפצעו בירי במנהרות אכסאל בכביש 60 ליד נצרת. אחד מהפצועים במצב קשה, ארבעה נוספים במצב בינוני. המשטרה מסרה שהרקע לפציעה פלילי.",
-  "frames": {
-   "left": "מקורות שמאל מציינים כי כמה מהפצועים נפגעו גם משאיפת עשן לאחר שרכב עלה באש, וכי השוטרים החלו בסריקות לאיתור חשודים.",
-   "right": ""
-  },
-  "sources": [
-   {
-    "outlet": "haaretz",
-    "lean": "left",
-    "link": "https://www.haaretz.co.il/news/law/2026-12-05/ty-article/.premium/000001a2-46d3-dbe4-a3bb-67f31c990000",
-    "published": "2026-12-05T15:29:30+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/hjuyrobexx",
-    "published": "2026-12-05T15:36:07+00:00"
-   },
-   {
-    "outlet": "inn",
-    "lean": "right",
-    "link": "https://www.inn.co.il/flashes/1144053",
-    "published": "2026-12-05T15:41:30+00:00"
-   }
-  ]
- },
- {
   "id": "2026-12-05-teacher-arrested-special-needs-toddler-harish",
   "date": "2026-12-05",
   "url": "https://pozitsia.co.il/story/2026-12-05-teacher-arrested-special-needs-toddler-harish.html",
@@ -805,9 +601,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 2
+   "left": 1,
+   "center": 3,
+   "right": 3
   },
   "summary": "הערב התרחש אירוע ירי במנהרת אכסאל בכביש 60, סמוך לנצרת. חמישה פצועים פונו לבתי החולים בנצרת: גבר בן 27 במצב קשה וארבעה נוספים במצב בינוני. כתוצאה מהירי רכב עלה באש.",
   "frames": {
@@ -838,46 +634,24 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017916-אירוע-ירי-בכביש-60-שישה-פצועים-בהם-אחד",
     "published": "2026-12-05T15:28:16+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-05-hezbollah-defends-existence-lebanon-protests",
-  "date": "2026-12-05",
-  "url": "https://pozitsia.co.il/story/2026-12-05-hezbollah-defends-existence-lebanon-protests.html",
-  "title": "חיזבאללה: נתחיל במהלך להגנה על קיומנו ללא הגבלת זמן",
-  "tag": "לבנון · חיזבאללה",
-  "entities": [
-   "נעם קאסם",
-   "חיזבאללה",
-   "לבנון",
-   "ביירות",
-   "ישראל",
-   "ארה\"ב"
-  ],
-  "disagreement": 7,
-  "coverage": {
-   "left": 1,
-   "center": 0,
-   "right": 1
-  },
-  "summary": "נעים קאסם, מזכ\"ל חיזבאללה, הצהיר על כוונה לפעולה להגנה על קיומו וגיבה מפגינים בביירות. הוא האשים את ממשלת לבנון בכניעה לתכתיבים אמריקניים לטובת ישראל, והוסיף כי יותר מ-25 אנשי ביטחון הפנים נפצעו במהומות.",
-  "frames": {
-   "left": "דבר מציין כי קאסם טען שההחלטה לחקור את הברחת חומרי הנפץ של חיזבאללה לביירות 'משרתת רק את ישראל והתקבלה בהוראת ארה\"ב'.",
-   "right": "ישראל היום מדווח כי קאסם האשים את הממשלה ב'הפללת ההתנגדות', טען שהיא פועלת לפי תכתיבים אמריקניים, ואיים בהחרפת הצעדים נגד השלטון. הוא גם הצהיר על 'פרויקט מסוכן של ישראל הגדולה'."
-  },
-  "sources": [
-   {
-    "outlet": "davar",
-    "lean": "left",
-    "link": "https://www.davar1.co.il/710865/",
-    "published": "2026-12-05T14:48:29+00:00"
    },
    {
-    "outlet": "israelhayom",
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-05/ty-article/.premium/000001a2-46d3-dbe4-a3bb-67f31c990000",
+    "published": "2026-12-05T15:29:30+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjuyrobexx",
+    "published": "2026-12-05T15:36:07+00:00"
+   },
+   {
+    "outlet": "inn",
     "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21999724",
-    "published": "2026-12-05T12:54:42+00:00"
+    "link": "https://www.inn.co.il/flashes/1144053",
+    "published": "2026-12-05T15:41:30+00:00"
    }
   ]
  },
@@ -4173,8 +3947,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 1
+   "center": 3,
+   "right": 2
   },
   "summary": "ראשי מפלגות גוש השינוי (בהשתתפות גדי איזנקוט, נפתלי בנט, יאיר לפיד ואביגדור ליברמן) נפגשו הערב ודנו בהכנות להשבעת ממשלה חדשה. הפגישה הסתיימה לאחר שעה והוציאו הודעה משותפת בנושא. גורמים ביהדות התורה דיווחו על התקדמות, אך עדיין נדרשות שעות לסגירת הקצוות.",
   "frames": {
@@ -4199,6 +3973,24 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017637-אחרי-הפגישה-הקצרה-ראשי-גוש-השינוי-בהצהרה",
     "published": "2026-12-01T20:06:58+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394301",
+    "published": "2026-12-01T15:22:39+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bybczwh1xx",
+    "published": "2026-12-01T15:14:44+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21973808",
+    "published": "2026-12-01T13:37:41+00:00"
    }
   ]
  },
@@ -4375,8 +4167,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 3
   },
   "summary": "פורעים השחיתו והציתו כנסיות ומנזרים ביהודה ושומרון, בין היתר בעין פרת, טייבה ועאבוד. צה\"ל והמנהל האזרחי החלו בתיקון הנזקים, ונפתחה חקירה משטרתית.",
   "frames": {
@@ -4413,6 +4205,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017609-מנהיג-שס-בהחלטה-דרמטית-נגד-מציתי-הכנסיות",
     "published": "2026-12-01T15:33:18+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjc0hln17e",
+    "published": "2026-12-01T08:19:18+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/21970333",
+    "published": "2026-12-01T08:13:31+00:00"
    }
   ]
  },
@@ -4469,46 +4273,6 @@
   ]
  },
  {
-  "id": "2026-12-01-coalition-agreement-israel-2051",
-  "date": "2026-12-01",
-  "url": "https://pozitsia.co.il/story/2026-12-01-coalition-agreement-israel-2051.html",
-  "title": "בנט ואיזנקוט הגיעו להסכם קואליציוני – מה כולל ההסכם",
-  "tag": "פוליטיקה · ממשלה",
-  "entities": [
-   "גדי איזנקוט",
-   "נפתלי בנט",
-   "יאיר לפיד",
-   "מפלגת ישר",
-   "מפלגת ביחד",
-   "בנימין נתניהו"
-  ],
-  "disagreement": 4,
-  "coverage": {
-   "left": 1,
-   "center": 0,
-   "right": 1
-  },
-  "summary": "גדי איזנקוט ונפתלי בנט, יו״ר מפלגות ישר וביחד בהתאמה, הודיעו על הסכם קואליציוני. לפי ההסכם, יאיר לפיד יקבל את תיק החוץ ואת המשרד לשיתוף פעולה אזורי, ובנט צפוי לקבל את תיק האוצר.",
-  "frames": {
-   "left": "הארץ מדגישה כי ראשי הגוש נפגשים הערב כדי לדון בהרחבת הממשלה, וכי יש פערים מהותיים בין ישר לויהדות התורה בסוגיית חוק הגיוס.",
-   "right": "הסרוגים מציינים שההסכם הושג שישה ימים לפני תום המנדט ומדגישים את החלוקה של תיקי האוצר והחוץ בין בנט ולפיד, תוך ציון שמירת ועדת הכספים לחרדים."
-  },
-  "sources": [
-   {
-    "outlet": "haaretz",
-    "lean": "left",
-    "link": "https://www.haaretz.co.il/news/politi/2026-12-01/ty-article/000001a2-3102-d445-a3ab-f7bba1fa0000",
-    "published": "2026-12-01T11:37:55+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101017589-בנט-ואיזנקוט-הגיעו-להסכמות",
-    "published": "2026-12-01T12:10:51+00:00"
-   }
-  ]
- },
- {
   "id": "2026-12-01-terrorist-murder-death-penalty-preliminary",
   "date": "2026-12-01",
   "url": "https://pozitsia.co.il/story/2026-12-01-terrorist-murder-death-penalty-preliminary.html",
@@ -4557,144 +4321,6 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017592-השבס-חושף-תא-הנידונים-למוות-של-המחבלים",
     "published": "2026-12-01T12:52:17+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-01-gush-hashinui-coalition-negotiations",
-  "date": "2026-12-01",
-  "url": "https://pozitsia.co.il/story/2026-12-01-gush-hashinui-coalition-negotiations.html",
-  "title": "ראשי גוש השינוי נפגשים: מה עומד על הפרק לקראת הכרזה",
-  "tag": "פוליטי · ממשלה",
-  "entities": [
-   "גדי איזנקוט",
-   "יאיר לפיד",
-   "אביגדור ליברמן",
-   "צלאח טארמי",
-   "בנימין בנט",
-   "יהדות התורה"
-  ],
-  "disagreement": 6,
-  "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 2
-  },
-  "summary": "לאחר חתימת הסכמים קואליציוניים, ראשי גוש השינוי צפויים להיפגש הערב בשעה 21:00 לדיון ותיאום המהלכים לקראת השבעת הממשלה. פער מרכזי נותר בין הגוש לירושלים בהקשר לפיקוח על תלמידי ישיבות.",
-  "frames": {
-   "left": "",
-   "right": "ישראל היום מציינת כי גורמים בגוש השינוי מעריכים שההכרזה קרובה, ומתמקדת בסוגיית הפיקוח על תלמידי הישיבות. הסרוגים מדווחים על דרישות של רבנים להסכמות ספציפיות בנושא פטור מגיוס."
-  },
-  "sources": [
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1394301",
-    "published": "2026-12-01T15:22:39+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/bybczwh1xx",
-    "published": "2026-12-01T15:14:44+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101017607-אחרי-ההסכמים-ראשי-גוש-השינוי-ייפגשו-פעם",
-    "published": "2026-12-01T15:15:26+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/politics/article/21973808",
-    "published": "2026-12-01T13:37:41+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-01-un-report-israel-lebanon-war-crimes",
-  "date": "2026-12-01",
-  "url": "https://pozitsia.co.il/story/2026-12-01-un-report-israel-lebanon-war-crimes.html",
-  "title": "דו\"ח האו\"ם: ישראל מבצעת פשעי מלחמה ופשעים נגד האנושות בלבנון",
-  "tag": "ביטחון · לבנון",
-  "entities": [
-   "ישראל",
-   "לבנון",
-   "חיזבאללה",
-   "האו\"ם",
-   "צה\"ל",
-   "Ayatollah Ali Khamenei"
-  ],
-  "disagreement": 8,
-  "coverage": {
-   "left": 1,
-   "center": 0,
-   "right": 1
-  },
-  "summary": "האו\"ם טוען שיש 'עילה סבירה' להאמין שצה\"ל ביצע פשעי מלחמה ופשעים נגד האנושות בלבנון מאז מרץ 2026. הלחימה החלה בעקבות תקיפה של חיזבאללה על ישראל, והסתיימה עם כיבוש כ-7% משטח לבנון על ידי צה\"ל.",
-  "frames": {
-   "left": "מקורות שמצביעים שמאלה מדגישים את הטענות לפשעי מלחמה ופשעים נגד האנושות מצד ישראל, ומייחסים לה אחריות לתמותת אזרחים ולכיבוש שטחי לבנון.",
-   "right": "מקורות שמצביעים ימינה טוענים שהפעולות הצבאיות היו מכוונות כלפי מחבלים של חיזבאללה, ושההוראות לפינוי אוכלוסייה נועדו להגן על אזרחים. הם מתייחסים לדו\"ח האו\"ם כ'שיר הלל לחיזבאללה'."
-  },
-  "sources": [
-   {
-    "outlet": "guardian",
-    "lean": "left",
-    "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
-    "published": "2026-12-01T11:33:37+00:00"
-   },
-   {
-    "outlet": "jpost",
-    "lean": "right",
-    "link": "https://www.jpost.com/middle-east/article-916710",
-    "published": "2026-12-01T11:31:55+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-01-church-arson-israel-palestine",
-  "date": "2026-12-01",
-  "url": "https://pozitsia.co.il/story/2026-12-01-church-arson-israel-palestine.html",
-  "title": "הצתות וכנסייה: תגובות בינלאומיות וחקירת צה\"ל",
-  "tag": "ביטחון · יהודה ושומרון",
-  "entities": [
-   "בנימין נתניהו",
-   "מייק האקבי",
-   "צה\"ל",
-   "רמאללה",
-   "יהודה ושומרון",
-   "טייבה"
-  ],
-  "disagreement": 7,
-  "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 1
-  },
-  "summary": "בשורה של אירועים, בוצעו הצתות והשחתות בכנסיות ומנזר סמוך לרמאללה. ראש הממשלה נתניהו גינה את האירועים וציווה על גורמי אכיפת החוק לפעול במהירות. שגריר ארה\"ב בישראל, מייק האקבי, קרא למצות הדין עם האחראים.",
-  "frames": {
-   "left": "מקורות השמאל מדגישים את הקריאה של השגריר האמריקני לפעולה נחרצת ולמאסרים כנגד הפורעים ומציינים תמיכה ממשלתית בשיקום הכנסייה.",
-   "right": "מקורות הימין מתמקדים בתחקיר צה\"ל שחשף כשלים בהעברת מידע במהלך האירועים, ומתארים את הגינוי של נתניהו תוך הדגשת ההבחנה בין הפורעים לציבור המתיישבים."
-  },
-  "sources": [
-   {
-    "outlet": "davar",
-    "lean": "left",
-    "link": "https://www.davar1.co.il/710193/",
-    "published": "2026-12-01T11:37:35+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/rjc0hln17e",
-    "published": "2026-12-01T08:19:18+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/defense/article/21970333",
-    "published": "2026-12-01T08:13:31+00:00"
    }
   ]
  },
@@ -4778,9 +4404,9 @@
   ],
   "disagreement": 8,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "דוח של נציב האו״ם לזכויות אדם טוען כי במהלך הלחימה בין ישראל לארגון חיזבאללה בדרום לבנון, בוצעו מעשים העלולים להיחשב כפשעי מלחמה ופשעים נגד האנושות. הדוח מצביע על עקירה כפויה של אזרחים, תקיפות באמצעות כטב״מים ואובדן חיי אדם.",
   "frames": {
@@ -4811,6 +4437,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21970667",
     "published": "2026-12-01T09:09:09+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+    "published": "2026-12-01T11:33:37+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-916710",
+    "published": "2026-12-01T11:31:55+00:00"
    }
   ]
  },
@@ -5447,91 +5085,6 @@
   ]
  },
  {
-  "id": "2026-11-30-samara-indictment-death-penalty",
-  "date": "2026-11-30",
-  "url": "https://pozitsia.co.il/story/2026-11-30-samara-indictment-death-penalty.html",
-  "title": "כתב אישום תקדימי הוגש נגד המחבל סמארה: האם יוטל עליו עונש מוות",
-  "tag": "פלילים · משפט",
-  "entities": [
-   "קדרי סמארה",
-   "נתנאל שקרון",
-   "מירב שקרון",
-   "בן גביר",
-   "בית המשפט הצבאי יהודה"
-  ],
-  "disagreement": 4,
-  "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 1
-  },
-  "summary": "הוגש כתב אישום נגד קדרי סמארה בחשון רצח נתנאל שקרון ליד נווה צוף. האישום התקדימי כולל גרימת מוות בכוונה, ועלול להוביל לגזר דין של עונש מוות.",
-  "frames": {
-   "left": "",
-   "right": "האירוע מודגש כצעד חשוב לעשיית צדק ולביטוי ריבונות המדינה, תוך שימת דגש על החשיבות הפוליטית של ההליך המשפטי."
-  },
-  "sources": [
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1393919",
-    "published": "2026-11-30T16:28:46+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/hkcmfbo1xe",
-    "published": "2026-11-30T15:01:22+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/crime/article/21966206",
-    "published": "2026-11-30T15:14:26+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-11-30-israel-reacts-spanish-right-wing-victory",
-  "date": "2026-11-30",
-  "url": "https://pozitsia.co.il/story/2026-11-30-israel-reacts-spanish-right-wing-victory.html",
-  "title": "ישראל מגיבה לניצחון הימין בספרד",
-  "tag": "פוליטי · יחסים בינלאומיים",
-  "entities": [
-   "גדעון סער",
-   "יוסי דגן",
-   "פדרו סנצ'ז",
-   "VOX",
-   "ישראל",
-   "ספרד"
-  ],
-  "disagreement": 6,
-  "coverage": {
-   "left": 1,
-   "center": 0,
-   "right": 1
-  },
-  "summary": "מפלגות הימין השיגו ניצחון בבחירות הכלליות בספרד, כאשר מפלגת PP זכתה במספר המושבים הגדול ביותר ו-VOX קיבלה גם היא ייצוג משמעותי. שר החוץ גדעון סער בירך על התוצאות, ואילו ראש מועצת השומרון יוסי דגן צפה לשינוי היסטורי באירופה.",
-  "frames": {
-   "left": "הארץ הדגישה כי ישראל חוגגת את ניצחון הימין בספרד, תוך ציפייה לשינוי מדיניות בנושא הפלסטיני, וציינה שזו המדינה השנייה באירופה בה קורה דבר זה לאחר סלובניה. הכתבה מציינת גם כי ספרד הייתה מבקרת חריפה של ישראל.",
-   "right": "סרוגים הדגישו את ההזדמנות ל'מהפך היסטורי' בספרד, וצפו שהניצחון יחזק את הקואליציה המשותפת וישמור על עתיד ישראל ואירופה."
-  },
-  "sources": [
-   {
-    "outlet": "haaretz",
-    "lean": "left",
-    "link": "https://www.haaretz.co.il/news/politics/2026-11-30/ty-article/000001a2-2a77-df92-a1ff-7bffc8a10000",
-    "published": "2026-11-30T05:43:21+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101017443-יוסי-דגן-על-הניצחון-בספרד-הזדמנות-לשינוי",
-    "published": "2026-11-30T07:32:40+00:00"
-   }
-  ]
- },
- {
   "id": "2026-11-30-golan-izinkot-government-formation",
   "date": "2026-11-30",
   "url": "https://pozitsia.co.il/story/2026-11-30-golan-izinkot-government-formation.html",
@@ -6138,7 +5691,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 3
   },
   "summary": "קדרי סמארה הואשם בגרימת מוות בכוונה לאחר שרצח את נתנאל שוקרון בפיגוע בערב יום כיפור. זוהי הפעם הראשונה מאז תיקון הצו במאי 2026 שהתביעה הצבאית תדרוש עונש מוות, ושירות בתי הסוהר החל בהכנות ליישומו.",
@@ -6182,6 +5735,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/21958321",
     "published": "2026-11-29T14:39:31+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkcmfbo1xe",
+    "published": "2026-11-30T15:01:22+00:00"
    }
   ]
  },
@@ -6769,49 +6328,6 @@
   ]
  },
  {
-  "id": "2026-11-29-power-company-attack-samaria",
-  "date": "2026-11-29",
-  "url": "https://pozitsia.co.il/story/2026-11-29-power-company-attack-samaria.html",
-  "title": "תקיפת עובדי חברת חשמל בשומרון: מי אחראי ומה הסיבה",
-  "tag": "ביטחון · שומרון",
-  "entities": [
-   "שומרון",
-   "יהודה ושומרון",
-   "צה\"ל"
-  ],
-  "disagreement": 6,
-  "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 1
-  },
-  "summary": "ארבעה עובדי חברת חשמל פלסטינית הותקפו על ידי רעולי פנים בשומרון, תשעה חשודים נעצרו, ביניהם חייל צה\"ל. העבודות בוצעו לצורך טיפול בקו מתח גבוה של חברת חשמל המשרתת שטחי הרשות הפלסטינית.",
-  "frames": {
-   "left": "הארץ הדגיש את העובדה שהעבודות תואמו עם הצבא אך לא אובטחו, וציין שהתקיפה התרחשה ליד מאחז שממנו יצאה אלימות נגד פלסטינים, מה שמרמז על קשר בין המאחז לתקיפה.",
-   "right": "ישראל היום התמקדה בתגובות של שר הביטחון ויו\"ר מפלגת ישר! שגינו את התקיפה וקראו למצות את הדין עם העבריינים, תוך הדגשת הפגיעה בהתיישבות ובמאמצי הביטחון."
-  },
-  "sources": [
-   {
-    "outlet": "haaretz",
-    "lean": "left",
-    "link": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/000001a2-219e-d402-a5b3-a3fe61860000",
-    "published": "2026-11-28T10:14:59+00:00"
-   },
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1393145",
-    "published": "2026-11-28T18:01:22+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/defense/article/21950555",
-    "published": "2026-11-28T16:04:02+00:00"
-   }
-  ]
- },
- {
   "id": "2026-11-29-abbas-hamas-terror-coalition",
   "date": "2026-11-29",
   "url": "https://pozitsia.co.il/story/2026-11-29-abbas-hamas-terror-coalition.html",
@@ -7080,7 +6596,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 3,
    "right": 1
   },
@@ -7113,6 +6629,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/21949020",
     "published": "2026-11-28T10:24:35+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-11-28/ty-article/000001a2-219e-d402-a5b3-a3fe61860000",
+    "published": "2026-11-28T10:14:59+00:00"
    }
   ]
  }

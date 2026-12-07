@@ -22,13 +22,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
-    "c": 38,
+    "l": 25,
+    "c": 25,
     "r": 50,
     "count": {
-      "left": 1,
+      "left": 3,
       "center": 3,
-      "right": 4
+      "right": 6
     }
   },
   "image": {
@@ -116,8 +116,49 @@
       "author": "JNS Staff",
       "published": "2026-12-06T20:10:12+00:00",
       "angle": "JNS מדווח על ההודעה הרשמית ועל קריאת הנשיא לפעול לביסוס אמון הציבור."
+    },
+    {
+      "source": "inn",
+      "title": "הליכוד במתקפה על איזנקוט: \"עלה בידי טיבי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144296",
+      "author": "",
+      "published": "2026-12-06T19:50:00+00:00",
+      "angle": "ערוץ 7 מתמקד בהכרזה של הליכוד על 'ממשלת אסון' וקוראים לחברי הכנסת להצביע נגד."
+    },
+    {
+      "source": "israelhayom",
+      "title": "הליכוד על הכרזת איזנקוט: \"עלה בידי טיבי\" | כל התגובות במערכת הפוליטית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22010219",
+      "author": "אילי זילברברג",
+      "published": "2026-12-06T19:27:31+00:00",
+      "angle": "ישראל היום מדווח על ברכות מיש עתיד ומסר מרע\"ם"
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט הודיע לנשיא כי הצליח להרכיב ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-06/ty-article-live/.premium/000001a2-4ca8-d3d1-a3a3-efba254b0000",
+      "author": "",
+      "published": "2026-12-06T19:22:27+00:00",
+      "angle": ""
+    },
+    {
+      "source": "guardian",
+      "title": "איזנקוט הודיע שהוא יכול להרכיב ממשלה ולהחליף את נתניהו",
+      "title_orig": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+      "author": "",
+      "published": "2026-12-06T19:22:11+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-07T05:59",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T08:30"
 }

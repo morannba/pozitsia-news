@@ -24,7 +24,7 @@ STOP = set("""
 def tokens(text):
     out = []
     for w in WORD_RE.findall(text or ""):
-        w = w.strip("\"'").lower()
+        w = w.strip("\"'").lower().replace("יי", "י").replace("וו", "ו")
         if len(w) < 2 or w in STOP:
             continue
         out.append(w)
@@ -135,6 +135,29 @@ def _num(x, default):
         return default
 
 
+SAME_PROMPT = """כותרת של סיפור חדשותי: {story}
+
+כותרות מכלי תקשורת:
+{lines}
+
+אילו מהכותרות מדווחות בדיוק על אותו אירוע (אותה פעולה, אותם גורמים, אותו מועד)?
+כותרת על אותו נושא או אותו אדם אבל על אירוע אחר, שלב אחר או התפתחות אחרת לא שייכת.
+החזר JSON בלבד: {{"members": [מספרי הכותרות השייכות]}}"""
+
+
+def same_event(story_title, titles):
+    """Local model: which of titles report the same event as story_title. Returns set of indexes."""
+    if not titles:
+        return set()
+    lines = "\n".join(f"[{i + 1}] {t}" for i, t in enumerate(titles))
+    try:
+        res = generate_json(SAME_PROMPT.format(story=story_title, lines=lines), temperature=0.1)
+    except Exception as e:  # noqa: BLE001
+        log("cluster: same-event check failed:", e)
+        return set()
+    return {int(x) - 1 for x in res.get("members", []) if str(x).isdigit() and 0 < int(x) <= len(titles)}
+
+
 def dedupe(chosen, threshold=0.3):
     """Keep only the best-ranked cluster for each event (e.g. three Netanyahu-Eisenkot angles)."""
     docs = [{"title": c.get("event", "") + " " + " ".join(a["title"] for a in c["articles"])} for c in chosen]
@@ -142,6 +165,12 @@ def dedupe(chosen, threshold=0.3):
     kept, kept_vecs = [], []
     for c, v in zip(chosen, vecs):
         dup = next((k for k, kv in zip(kept, kept_vecs) if cos(v, kv) > threshold), None)
+        if dup is None:
+            # weaker match: let the model decide (e.g. "Eisenkot told Herzog" vs "Eisenkot formed a government")
+            maybe = [k for k, kv in zip(kept, kept_vecs) if cos(v, kv) > 0.15]
+            if maybe:
+                hit = same_event(c.get("event", "") or c["articles"][0]["title"], [k.get("event", "") or k["articles"][0]["title"] for k in maybe])
+                dup = maybe[min(hit)] if hit else None
         if dup is not None:
             log(f"cluster: merge duplicate '{c.get('event', '')[:50]}' into '{dup.get('event', '')[:50]}'")
             have = {a["source"] for a in dup["articles"]}
@@ -168,7 +197,15 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
             cv = vectorize([{"title": " ".join(a["title"] for a in c)}] + [{"title": t} for t in skip_titles])
             sims = [cos(cv[0], v) for v in cv[1:]]
             best = max(range(len(sims)), key=sims.__getitem__)
-            if sims[best] > 0.55:
+            covered = sims[best] > 0.55
+            if not covered:
+                # weaker match: ask the model whether it is the same event as one of the closest stories
+                near = sorted((i for i in range(len(sims)) if sims[i] > 0.15), key=sims.__getitem__, reverse=True)[:4]
+                if near:
+                    hit = same_event(c[0]["title"], [skip_titles[i][:200] for i in near])
+                    if hit:
+                        best, covered = near[min(hit)], True
+            if covered:
                 log("cluster: already covered:", c[0]["title"][:60])
                 if updates is not None:
                     updates.append((best, c))

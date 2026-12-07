@@ -21,13 +21,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -85,8 +85,29 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-01T15:33:18+00:00",
       "angle": "סרוגים מדגיש את תגובת הרב יוסף ואת ההשלכות המשפטיות הפוטנציאליות."
+    },
+    {
+      "source": "ynet",
+      "title": "הגינויים להצתת הכנסיות - ודרישת השגריר למעצרים: \"טרוריסטים שמביישים את ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjc0hln17e",
+      "author": "",
+      "published": "2026-12-01T08:19:18+00:00",
+      "angle": "ynet מציג את האירועים כסדרה של גינויים ומתמקד בדרישת השגריר למצות הדין."
+    },
+    {
+      "source": "israelhayom",
+      "title": "אחרי הצתת הכנסייה: ארה\"ב דרשה לעצור פורעים יהודים, צה\"ל יאבטח פלסטינים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/21970333",
+      "author": "יותם דשא",
+      "published": "2026-12-01T08:13:31+00:00",
+      "angle": "ישראל היום מתמקד בתחקיר צה\"ל ובכשלים בהעברת מידע."
     }
   ],
   "published_at": "2026-12-01T21:53",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T08:30"
 }

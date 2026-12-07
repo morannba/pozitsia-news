@@ -932,6 +932,14 @@ def main():
     for s in stories:
         s["_img"] = ensure_image(s)
         write(url_story(s), render_story(s, srcs))
+    # stories merged into another story: the old address forwards to the merged one
+    base = settings()["site_url"].rstrip("/")
+    for old_id, new_id in (load_json(ROOT / "data" / "redirects.json", {}) or {}).items():
+        to = f"{base}/story/{new_id}.html"
+        write(f"/story/{old_id}.html", f'''<!DOCTYPE html><html lang="he"><head><meta charset="utf-8">
+<meta name="robots" content="noindex"><link rel="canonical" href="{to}">
+<meta http-equiv="refresh" content="0; url={to}"><title>פוזיציה</title></head>
+<body><a href="{to}">לסיפור</a></body></html>''')
     for name, items in TOPIC_GROUPS.items():
         write(url_topic(name), render_topic(name, items))
     write("/topics/index.html", render_topics_index(TOPIC_GROUPS))
