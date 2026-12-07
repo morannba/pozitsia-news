@@ -22,11 +22,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 25,
-    "r": 75,
+    "l": 33,
+    "c": 17,
+    "r": 50,
     "count": {
-      "left": 0,
+      "left": 2,
       "center": 1,
       "right": 3
     }
@@ -76,8 +76,30 @@
       "author": "נעמי רחליס",
       "published": "2026-12-04T10:38:41+00:00",
       "angle": "ערוץ 14 מתאר את הפגישה כ'פגישת עדכון' לקראת הכרזה דרמטית פוטנציאלית ומתייחס למחלוקות סביב חוק הגיוס."
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט נפגש עם הרצוג; נתניהו קורא שוב לאחדות: מוכן לוועדת חקירה ממלכתית עם שופט מוסכם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/000001a2-4097-dbe4-a3bb-61b796c00000",
+      "author": "",
+      "published": "2026-12-04T10:34:57+00:00",
+      "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "יום אחרון למנדט להרכבת ממשלה: איזנקוט יכול להודיע 'עלה בידי' עד חצות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/710944/",
+      "author": "",
+      "published": "2026-12-06T05:15:04+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T07:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:54",
+  "backfilled_at": "2026-12-07T13:54"
 }

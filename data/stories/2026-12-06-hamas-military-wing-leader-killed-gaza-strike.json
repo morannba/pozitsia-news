@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 29,
+    "c": 14,
+    "r": 57,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 1
+      "right": 4
     }
   },
   "image": {
@@ -76,8 +76,40 @@
       "author": "מבזק C14",
       "published": "2026-12-06T14:06:29+00:00",
       "angle": "הכתבה מתמקדת בהודעת ארגון חמאס על חיסולו של סביח ועל שלושת הבכירים הנוספים שנפגעו."
+    },
+    {
+      "source": "jdn",
+      "title": "צה\"ל ושב\"כ: ראש הזרוע הצבאית שחוסל היה מעורב בחטיפת אורון שאול הי\"ד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2780712/",
+      "author": "ישראל זאב לוונטהל לוונטהל",
+      "published": "2026-12-07T05:59:35+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "דיווח פלסטיני: צה\"ל חיסל מפקד נוסף בזרוע הצבאית של חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22011004",
+      "author": "שחר קליימן",
+      "published": "2026-12-06T22:42:58+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "נאפיז סביח, ראש מערך צבאי של חמאס שנפגע, היה מעורב בחטיפת אורון שאול",
+      "title_orig": "Killed Hamas military chief Nafez Sabih helped oversee abduction of Oron Shaul, IDF reveals",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-917348",
+      "author": "",
+      "published": "2026-12-07T05:49:37+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-06T21:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:45",
+  "backfilled_at": "2026-12-07T13:45"
 }

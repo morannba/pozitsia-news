@@ -22,11 +22,11 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 0,
+    "l": 25,
     "c": 0,
-    "r": 100,
+    "r": 75,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 0,
       "right": 3
     }
@@ -66,8 +66,20 @@
       "author": "",
       "published": "2026-12-03T18:29:35+00:00",
       "angle": "ערוץ 7 מתייחס להחלטתו של וינטר כביקורת על גוש השינוי וקריאה לאחדות."
+    },
+    {
+      "source": "haaretz",
+      "title": "מקורבים לבנט לחצו גם על ח\"כים בישראל ביתנו להתנגד לממשלת מיעוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-3814-d4e3-a3a6-fb3f0b8c0000",
+      "author": "",
+      "published": "2026-12-02T18:48:55+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-04T00:22",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:54",
+  "backfilled_at": "2026-12-07T13:54"
 }

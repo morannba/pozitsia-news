@@ -22,12 +22,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 22,
-    "c": 11,
-    "r": 67,
+    "l": 27,
+    "c": 18,
+    "r": 55,
     "count": {
-      "left": 2,
-      "center": 1,
+      "left": 3,
+      "center": 2,
       "right": 6
     }
   },
@@ -126,9 +126,30 @@
       "author": "",
       "published": "2026-12-04T11:56:51+00:00",
       "angle": ""
+    },
+    {
+      "source": "maariv",
+      "title": "העימות בדרום סוריה: מסוק קרב של חיל האוויר נפגע מירי חמושים - ונחת ברמת הגולן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1395390",
+      "author": "",
+      "published": "2026-12-04T14:56:33+00:00",
+      "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "שישה חמושים נהרגו מאש הצבא בדרום סוריה; צה\"ל: תכננו לחצות את הגבול ולבצע פיגוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/000001a2-410c-dd1f-a9a3-cd2f74480000",
+      "author": "",
+      "published": "2026-12-04T12:45:08+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-04T19:43",
   "auto": true,
-  "updated_at": "2026-12-05T04:06"
+  "updated_at": "2026-12-07T13:54",
+  "backfilled_at": "2026-12-07T13:54"
 }

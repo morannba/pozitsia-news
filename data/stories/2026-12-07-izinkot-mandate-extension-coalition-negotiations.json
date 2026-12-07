@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 17,
+    "c": 16,
+    "r": 67,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -76,8 +76,30 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-06T16:10:30+00:00",
       "angle": "הכתבה מתמקדת בדיון האחרון שייערך בזום בין חברי מפלגת 'ישר' בנוגע להארכת המנדט."
+    },
+    {
+      "source": "inn",
+      "title": "רגע לפני ההכרעה: איזנקוט מכנס את חברי סיעתו לישיבת זום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144245",
+      "author": "",
+      "published": "2026-12-06T16:01:03+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "אייזנקוט שוקל הארכת מנדט כשהמשא ומתן עם החרדים עדיין לא הסתיים",
+      "title_orig": "Eisenkot weighs mandate extension as haredi talks remain unresolved",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699549",
+      "author": "",
+      "published": "2026-12-06T14:51:51+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-07T05:59",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:45",
+  "backfilled_at": "2026-12-07T13:45"
 }

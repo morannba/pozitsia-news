@@ -22,13 +22,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
-    "c": 75,
-    "r": 0,
+    "l": 17,
+    "c": 50,
+    "r": 33,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 0
+      "right": 2
     }
   },
   "image": {
@@ -76,9 +76,30 @@
       "author": "",
       "published": "2026-12-04T17:29:11+00:00",
       "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "אייזנקוט יביא ממשלת חירום לאומית לכנסת אם שיחות הקואליציה ייכשלו",
+      "title_orig": "Eisenkot to bring national emergency government before Knesset if coalition talks fail",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917138",
+      "author": "",
+      "published": "2026-12-04T21:29:01+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט: \"אם לא אצליח להשביע ממשלה - לא אהסס לחזור אל הבוחר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21997365",
+      "author": "",
+      "published": "2026-12-04T14:16:01+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-04T19:43",
   "auto": true,
-  "updated_at": "2026-12-05T07:44"
+  "updated_at": "2026-12-07T13:54",
+  "backfilled_at": "2026-12-07T13:54"
 }

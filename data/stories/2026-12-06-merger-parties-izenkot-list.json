@@ -22,13 +22,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 40,
+    "c": 20,
+    "r": 40,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -66,8 +66,30 @@
       "author": "תהילה צ'קול",
       "published": "2026-12-05T21:26:05+00:00",
       "angle": "הכתבה מתמקדת בהודעת מפלגת 'ישר', ביקורתו של בנט וברכותיו של איזנקוט."
+    },
+    {
+      "source": "haaretz",
+      "title": "ישר: ששת הח\"כים מסיעת ביחד יתמזגו לתוך הסיעה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-06/ty-article/.premium/000001a2-472f-d919-afbb-d7afddd50000",
+      "author": "",
+      "published": "2026-12-06T03:40:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "שישה חברי כנסת מהסיעה 'בְּיַחַד' יצטרפו למפלגת ישר של אייזנקוט",
+      "title_orig": "Six B'Yachad MKs to merge with Eisenkot's Yashar, bringing party to 27 seats",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917213",
+      "author": "",
+      "published": "2026-12-05T23:42:05+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-06T16:27",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:45",
+  "backfilled_at": "2026-12-07T13:45"
 }

@@ -23,11 +23,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 0,
-    "r": 100,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 0,
+      "center": 1,
       "right": 2
     }
   },
@@ -56,8 +56,20 @@
       "author": "יעקב הרשקוביץ",
       "published": "2026-12-03T16:10:33+00:00",
       "angle": "מציגה את ההסכמות המתגבש כחלק מהמאמצים להרכיב ממשלה."
+    },
+    {
+      "source": "n12",
+      "title": "הערבויות לחרדים ביום שאחרי הקמת הממשלה: תפקידי מפתח בכנסת - והגנה מפיטורים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-9f64129bddc32a1032.htm",
+      "author": "",
+      "published": "2026-12-03T17:44:00+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-04T00:22",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:54",
+  "backfilled_at": "2026-12-07T13:54"
 }

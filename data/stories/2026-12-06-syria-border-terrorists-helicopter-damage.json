@@ -23,12 +23,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 67,
-    "r": 33,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -66,8 +66,20 @@
       "author": "לילך שובל",
       "published": "2026-12-06T03:53:00+00:00",
       "angle": "ישראל היום מתמקד בהחלטתו של מפקד הטייסת להמשיך במשימה למרות הפגיעה במסוק ובפרסום זהות החוליה."
+    },
+    {
+      "source": "inn",
+      "title": "צה\"ל תקף לפני זמן קצר את המחבלים בסוריה באמצעות מסוק קרב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144027",
+      "author": "",
+      "published": "2026-12-04T12:41:48+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-06T16:27",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:45",
+  "backfilled_at": "2026-12-07T13:45"
 }

@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-07-us-f-16-crashes-in-strait-of",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-07",
+  "created": "2026-12-07T17:32",
+  "title": "מטוס קרב אמריקני התרסק במצר הורמוז: הפנטגון חוקר 'זיהוי מטרות שגוי'",
+  "tag": "ביטחון · ארה\"ב · אירועים בינלאומיים",
+  "summary_center": "מטוס קרב אמריקני מסוג F-16 התרסק במצר הורמוז ביום שישי. הפנטגון מסר כי המטוס הופל כתוצאה מ'זיהוי מטרות שגוי מצד כלי טיס אמריקני אחר'. הטייס חולץ על ידי כלי שיט בלתי מאויש, ואיראן טענה שהשתלטה עליו.",
+  "summary_left": "",
+  "summary_right": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות. הכתבות מתמקדות בעובדות האירוע וחקירת הפנטגון.",
+  "common": "כל המקורות מדווחים על התרסקות מטוס F-16 אמריקני במצר הורמוז כתוצאה מירי של כלי טיס אמריקני אחר, והדגישו את חילוץ הטייס.",
+  "dispute": "המפקדה המרכזית של הכוחות המזוינים האיראניים טענה שהתרסקות המטוס נגרמה מתקיפה אמריקנית שגויה. הפנטגון מסר כי מדובר ב'זיהוי מטרות שגוי'.",
+  "entities": [
+    "הפנטגון",
+    "איראן",
+    "מצר הורמוז",
+    "ארצות הברית",
+    "צבא ארה\"ב",
+    "המפקדה המרכזית של הכוחות המזוינים האיראניים"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 0,
+    "c": 75,
+    "r": 25,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static-cdn.toi-media.com/www/uploads/2026/12/10131172-1024x640.jpg",
+    "credit": "Times of Israel",
+    "credit_link": "https://www.timesofisrael.com/f-16-crashed-near-iran-last-week-after-incorrect-targeting-by-another-us-aircraft-pentagon-says/"
+  },
+  "sources": [
+    {
+      "source": "toi",
+      "title": "מטוס F-16 התרסק ליד איראן בשבוע שעבר בעקבות 'ייעוץ לא נכון' של מטוס אמריקאי אחר",
+      "title_orig": "F-16 crashed near Iran last week after ‘incorrect targeting’ by another US aircraft, Pentagon says",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/f-16-crashed-near-iran-last-week-after-incorrect-targeting-by-another-us-aircraft-pentagon-says/",
+      "author": "",
+      "published": "2026-12-07T07:36:12+00:00",
+      "angle": "ה-Times of Israel מדווח על הודעת הפנטגון לפיה התקרית היא תוצאה של 'זיהוי מטרות שגוי'."
+    },
+    {
+      "source": "n12",
+      "title": "המטוס האמריקני שהופל במצר הורמוז - נפגע מ\"אש ידידותית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-958c59f785f42a1026.htm",
+      "author": "תומר אלמגור",
+      "published": "2026-12-07T07:32:00+00:00",
+      "angle": "N12 מתמקד בתיאור האירוע כ'אש ידידותית', תוך ציטוט דיווחים בתקשורת האמריקנית."
+    },
+    {
+      "source": "ynet",
+      "title": "צבא ארה\"ב: מטוס הקרב שהתרסק במצר הורמוז נפגע ככל הנראה מ\"אש כוחותינו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1qkf00zlqg",
+      "author": "",
+      "published": "2026-12-06T21:03:12+00:00",
+      "angle": "ynet מציין כי הממצאים הראשוניים של החקירה תומכים בגרסה לפיה הטייס נאלץ לנטוש את מטוסו עקב טעות בזיהוי."
+    },
+    {
+      "source": "nypost",
+      "title": "מטוס F-16 התרסק במזרח התיכון בעקבות 'ייעוד שגוי' של מטוס אמריקאי",
+      "title_orig": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/06/world-news/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/",
+      "author": "Associated Press",
+      "published": "2026-12-07T04:28:42+00:00",
+      "angle": "New York Post מייחס למפקדה המרכזית של הכוחות המזוינים האיראניים טענה כי הצבא האמריקני תקף בטעות את מטוס הקרב שלו."
+    }
+  ],
+  "published_at": "2026-12-07T17:58",
+  "auto": true
+}

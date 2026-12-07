@@ -27,8 +27,8 @@
     "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 2
+      "center": 2,
+      "right": 4
     }
   },
   "image": {
@@ -66,8 +66,40 @@
       "author": "",
       "published": "2026-12-05T15:30:50+00:00",
       "angle": "ערוץ 7 מתאר את התקיפות כפעולה להסרת איום ולמניעת קידום מתווי טרור."
+    },
+    {
+      "source": "c14",
+      "title": "חוסלו סגן ראש חוליית נוח'בה ומחבל נוסף שפעלו לשיקום חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1825784/",
+      "author": "",
+      "published": "2026-12-05T15:39:29+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "צה\"ל ושב\"כ תקפו בכיר בחמאס ברצועת עזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22003470",
+      "author": "",
+      "published": "2026-12-06T04:21:21+00:00",
+      "angle": ""
+    },
+    {
+      "source": "ynet",
+      "title": "צה\"ל: תקפנו מחבל חמאס בכיר ברצועת עזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sjshn8geqe",
+      "author": "",
+      "published": "2026-12-06T04:05:32+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T23:39",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T13:45",
+  "backfilled_at": "2026-12-07T13:45"
 }

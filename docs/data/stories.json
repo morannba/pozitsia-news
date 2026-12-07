@@ -1,5 +1,160 @@
 [
  {
+  "id": "2026-12-07-us-f-16-crashes-in-strait-of",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-us-f-16-crashes-in-strait-of.html",
+  "title": "מטוס קרב אמריקני התרסק במצר הורמוז: הפנטגון חוקר 'זיהוי מטרות שגוי'",
+  "tag": "ביטחון · ארה\"ב · אירועים בינלאומיים",
+  "entities": [
+   "הפנטגון",
+   "איראן",
+   "מצר הורמוז",
+   "ארצות הברית",
+   "צבא ארה\"ב",
+   "המפקדה המרכזית של הכוחות המזוינים האיראניים"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "מטוס קרב אמריקני מסוג F-16 התרסק במצר הורמוז ביום שישי. הפנטגון מסר כי המטוס הופל כתוצאה מ'זיהוי מטרות שגוי מצד כלי טיס אמריקני אחר'. הטייס חולץ על ידי כלי שיט בלתי מאויש, ואיראן טענה שהשתלטה עליו.",
+  "frames": {
+   "left": "",
+   "right": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות."
+  },
+  "sources": [
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/f-16-crashed-near-iran-last-week-after-incorrect-targeting-by-another-us-aircraft-pentagon-says/",
+    "published": "2026-12-07T07:36:12+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-958c59f785f42a1026.htm",
+    "published": "2026-12-07T07:32:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1qkf00zlqg",
+    "published": "2026-12-06T21:03:12+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/06/world-news/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/",
+    "published": "2026-12-07T04:28:42+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-tamra-suspect-assassination-attempt",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-tamra-suspect-assassination-attempt.html",
+  "title": "תושב טמרה נעצר בחשד לתכנון חיסול, נתפס עם כלי נשק",
+  "tag": "פשיעה · צפון",
+  "entities": [
+   "טמרה",
+   "יחידה מרכזית (ימ\"ר)",
+   "משטרת ישראל",
+   "נצרת-נוף הגליל",
+   "רובה M-16"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "תושב טמרה בשנות ה-20 לחייו נעצר על ידי המשטרה בחשד למעורבות בתכנון חיסול במסגרת סכסוך בין עבריינים. בפעילות משטרתית נתפסו ברשותו רובה M-16, רכב גנוב, בקבוק חומר דליק ולוחיות רישוי מזויפות. החשוד יובא היום לדיון בהארכת מעצר.",
+  "frames": {
+   "left": "",
+   "right": "המשטרה סיכלה ניסיון רצח במסגרת המאבק בפשיעה בחברה הערבית, תוך פעילות של הימ\"ר הצפוני. הפעולה תוארה כחלק ממערך רחב יותר לטיפול באירועי פשיעה חמורה."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b18xah7exe",
+    "published": "2026-12-07T05:27:43+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018071-רגע-לפני-החיסול-המשטרה-סיכלה-ניסיון-רצח",
+    "published": "2026-12-07T06:00:05+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1828998/",
+    "published": "2026-12-07T05:39:35+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22010558",
+    "published": "2026-12-07T05:25:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-border-police-arrest-suspect-qalqilya-terror",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-border-police-arrest-suspect-qalqilya-terror.html",
+  "title": "מסתערבי מג\"ב עצרו מבוקש בפעילות טרור בקלקיליה",
+  "tag": "צבא וביטחון · יהודה ושומרון",
+  "entities": [
+   "מג\"ב",
+   "שב\"כ",
+   "חטיבת אפרים",
+   "קלקיליה",
+   "צה\"ל",
+   "יהודה ושומרון"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "מסתערבי מג\"ב איו\"ש עצרו הלילה מבוקש בפעילות טרור בקלקיליה, בהכוונה מודיעינית של שב\"כ ובהובלת חטיבת אפרים. הכוח הגיע בחשאי למבנה שבו הסתתר המבוקש ועצר אותו ללא אירועים חריגים.",
+  "frames": {
+   "left": "",
+   "right": "המעצר הוצג כפעולה חשובה שנמנעה בזכות פעילות מודיעינית ולוחמה טרור, תוך ציון שהכל הסתיים בחסדי שמיים ללא אירועים חריגים."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396123",
+    "published": "2026-12-07T08:05:17+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2780748/",
+    "published": "2026-12-07T07:53:01+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144348",
+    "published": "2026-12-07T07:29:00+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699629",
+    "published": "2026-12-07T07:34:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-07-izinkot-mandate-extension-coalition-negotiations",
   "date": "2026-12-07",
   "url": "https://pozitsia.co.il/story/2026-12-07-izinkot-mandate-extension-coalition-negotiations.html",
@@ -17,7 +172,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 2
+   "right": 4
   },
   "summary": "גדי איזנקוט, יו\"ר מפלגת ישר, שוקל האם לבקש ארכה מהנשיא יצחק הרצוג להרכבת ממשלה. ההכרזה המתוכננת לצהריים עוכבה בשל דיונים בתוך סיעת ישר ודרישת יהדות התורה לדחות את ההכרעה עד הכרעת הרבנים.",
   "frames": {
@@ -48,6 +203,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018036-לקראת-הכרעה-איזנקוט-יכנס-את-חברי-ישר",
     "published": "2026-12-06T16:10:30+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144245",
+    "published": "2026-12-06T16:01:03+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699549",
+    "published": "2026-12-06T14:51:51+00:00"
    }
   ]
  },
@@ -297,7 +464,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 1
+   "right": 4
   },
   "summary": "ראש הזרוע הצבאית של חמאס, נאפיד סביח, נהרג בתקיפה בעיר עזה. צה\"ל ושב\"כ אישרו את החיסול, ובהתאם לדיווחים פלסטיניים, גם ראש אגף הפיקוח בזרוע הצבאית של חמאס, פעיל בארגון וילד בן שש נהרגו בתקיפה. סביח הוא ראש הזרוע החמישי שמסתלק מאז תחילת המלחמה.",
   "frames": {
@@ -328,6 +495,24 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1827886/",
     "published": "2026-12-06T14:06:29+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2780712/",
+    "published": "2026-12-07T05:59:35+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22011004",
+    "published": "2026-12-06T22:42:58+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-917348",
+    "published": "2026-12-07T05:49:37+00:00"
    }
   ]
  },
@@ -347,9 +532,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "ששת חברי הכנסת מסיעת 'ביחד' הצטרפו לסיעת 'ישר' בראשות גדי איזנקוט. לאחר המיזוג תמנה סיעת 'ישר' 27 חברי כנסת, מספר זהה לגודלה של הליכוד. יאיר לפיד חוזר לפעול במסגרת מפלגת 'יש עתיד', ונפתלי בנט יישאר לבדו.",
   "frames": {
@@ -374,6 +559,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1826226/",
     "published": "2026-12-05T21:26:05+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-06/ty-article/.premium/000001a2-472f-d919-afbb-d7afddd50000",
+    "published": "2026-12-06T03:40:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917213",
+    "published": "2026-12-05T23:42:05+00:00"
    }
   ]
  },
@@ -453,7 +650,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "תצפיתניות זיהו שישה חמושים במרחב האבטחה בדרום סוריה, מול דרום הגולן. החוליה התקרבה לגדר כדי לבצע פיגוע בשטח ישראל וחוסלה בצד הסורי של הגבול. מסוק אפאצ'י נפגע מאש המחבלים במהלך האירוע.",
   "frames": {
@@ -478,6 +675,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22002755",
     "published": "2026-12-06T03:53:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144027",
+    "published": "2026-12-04T12:41:48+00:00"
    }
   ]
  },
@@ -497,7 +700,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
    "right": 1
   },
@@ -524,6 +727,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22003033",
     "published": "2026-12-05T22:08:10+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711034/",
+    "published": "2026-12-06T15:12:24+00:00"
    }
   ]
  },
@@ -672,8 +881,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 2
+   "center": 2,
+   "right": 4
   },
   "summary": "צה\"ל ושב\"כ חיסלו שני מחבלים בשתי תקיפות נפרדות ברצועת עזה. אחד מהם היה סגן ראש חוליית נוח'בה.",
   "frames": {
@@ -698,6 +907,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144047",
     "published": "2026-12-05T15:30:50+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825784/",
+    "published": "2026-12-05T15:39:29+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22003470",
+    "published": "2026-12-06T04:21:21+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjshn8geqe",
+    "published": "2026-12-06T04:05:32+00:00"
    }
   ]
  },
@@ -718,7 +945,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 1
   },
   "summary": "ג'נסן הואנג, מנכ\"ל אנבידיה, העיד בפני ועדת החוץ של הקונגרס האמריקני ביום שלישי האחרון. תמליל השימוע פורסם הלילה ומצביע על כך שהוא אמר \"אני לא זוכר\" 138 פעמים ו\"אני לא יודע\" 122 פעמים. הוא צפוי להופיע שוב ב-10 בדצמבר בפני ועדת המודיעין.",
@@ -744,6 +971,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/tech/tech-news/article/21995907",
     "published": "2026-12-04T09:09:04+00:00"
+   },
+   {
+    "outlet": "sky",
+    "lean": "center",
+    "link": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164",
+    "published": "2026-12-05T07:21:00+00:00"
    }
   ]
  },
@@ -809,9 +1042,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 6,
-   "right": 1
+   "right": 2
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ מינה את שגריר ארה\"ב באו\"ם, מייק וולץ, לדובר הבית הלבן. המינוי ייכנס לתוקף ב-1 בינואר 2027, לאחר עזיבתה של קרוליין לוויט והדחתה של קייטי זכריה.",
   "frames": {
@@ -872,6 +1105,18 @@
     "lean": "right",
     "link": "https://www.jns.org/news/u-s-news/trump-names-waltz-us-envoy-to-united-nations-new-white-house-press-secretary",
     "published": "2026-12-05T23:57:11+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825809/",
+    "published": "2026-12-05T16:06:59+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+    "published": "2026-12-05T06:57:50+00:00"
    }
   ]
  },
@@ -961,7 +1206,7 @@
   ],
   "disagreement": 8,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 3,
    "right": 5
   },
@@ -1030,6 +1275,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144124",
     "published": "2026-12-06T01:59:25+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+    "published": "2026-12-05T07:24:13+00:00"
    }
   ]
  },
@@ -1097,7 +1348,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "היועץ לשעבר לביטחון לאומי של ארצות הברית, ג'ון בולטון, נידון היום (שישי) לשישה חודשי מאסר בעקבות העברת מידע מסווג לאשתו ולבתו. הוא הודה באשמה מוקדם יותר השנה ונגזר עליו גם קנס של 2.25 מיליון דולר.",
   "frames": {
@@ -1140,6 +1391,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/bysm3ylgml",
     "published": "2026-12-04T20:49:48+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1828311/",
+    "published": "2026-12-06T16:37:17+00:00"
    }
   ]
  },
@@ -1159,7 +1416,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 2,
    "center": 1,
    "right": 3
   },
@@ -1192,6 +1449,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1825574/",
     "published": "2026-12-04T10:38:41+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-04/ty-article/000001a2-4097-dbe4-a3bb-61b796c00000",
+    "published": "2026-12-04T10:34:57+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710944/",
+    "published": "2026-12-06T05:15:04+00:00"
    }
   ]
  },
@@ -1211,7 +1480,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 1
   },
@@ -1238,6 +1507,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017865-ללא-מכסות-וסנקציות-פרטי-מתווה-הגיוס-של",
     "published": "2026-12-03T15:55:41+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710900/",
+    "published": "2026-12-05T19:41:36+00:00"
    }
   ]
  },
@@ -1305,7 +1580,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 0
+   "right": 2
   },
   "summary": "גדי איזנקוט, יו\"ר מפלגת ישר, הודיע כי הוא פועל להקים ממשלה רחבה ככל הניתן בשבוע הבא. אם לא יצליח, הוא צפוי להביא להצבעה ממשלת חירום לאומית ולא יהסס לחזור לבוחר במידת הצורך. איזנקוט התייחס גם למתווה הגיוס וטען כי מדובר בשינוי היסטורי.",
   "frames": {
@@ -1336,6 +1611,18 @@
     "lean": "center",
     "link": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
     "published": "2026-12-04T17:29:11+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917138",
+    "published": "2026-12-04T21:29:01+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21997365",
+    "published": "2026-12-04T14:16:01+00:00"
    }
   ]
  },
@@ -1404,8 +1691,8 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 2,
-   "center": 1,
+   "left": 3,
+   "center": 2,
    "right": 6
   },
   "summary": "כוחות צה\"ל זיהו חשודים חמושים שהתקרבו למרחב האבטחה בדרום סוריה מול רמת הגולן ופתחו לעברם באש. מסוק קרב הופעל, נפגע קלות, ומספר מחבלים חוסלו. התושבים קיבלו הנחיות להתכונן לאירוע.",
@@ -1467,6 +1754,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017909-אירוע-ביטחוני-חריג-חשודים-חמושים-זוהו",
     "published": "2026-12-04T11:56:51+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395390",
+    "published": "2026-12-04T14:56:33+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-04/ty-article/000001a2-410c-dd1f-a9a3-cd2f74480000",
+    "published": "2026-12-04T12:45:08+00:00"
    }
   ]
  },
@@ -1488,7 +1787,7 @@
   "coverage": {
    "left": 2,
    "center": 0,
-   "right": 4
+   "right": 5
   },
   "summary": "ראש הממשלה בנימין נתניהו חזר על קריאתו להקמת ממשלת אחדות והציע מספר ויתורים, ביניהם הקפאת הרפורמה המשפטית, הקמת ועדת חקירה ממלכתית בראשות שופט מוסכם וחוק גיוס מוסכם. נתניהו הדגיש את נכונותו לשמש שני ברוטציה והזהיר מפני הקמת ממשלה בתמיכה של מפלגות ערביות.",
   "frames": {
@@ -1531,6 +1830,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144026",
     "published": "2026-12-04T12:32:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2777972/",
+    "published": "2026-12-02T18:05:55+00:00"
    }
   ]
  },
@@ -1591,7 +1896,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 1
   },
   "summary": "ג'נסן הואנג, מנכ\"ל אנבידיה, התייצב לחקירה בוועדת הבנקאות של הסנאט האמריקאי. הוועדה זימנה אותו בעקבות טענות להברחות שבבים ופרשות נוספות הקשורות לפגיעה בביטחון הלאומי. הואנג העיד במשך ארבע שעות, והוועדה צפויה לזמן גם את דירקטוריון החברה.",
@@ -1611,6 +1916,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1825194/",
     "published": "2026-12-03T21:03:04+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/jensen-huang-to-testify-publicly-before-senate-committee-as-nvidia-scrutiny-deepens/",
+    "published": "2026-12-03T08:07:08+00:00"
    }
   ]
  },
@@ -1678,7 +1989,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "במהלך הלילה בין חמישי לשישי, מתיישבים הציתו מספר כלי רכב וריססו כתובות גרפיטי בעיירה חווארה שבשומרון. בתיעוד מהזירה נראים המשתתפים משחיתים מצלמות אבטחה. האירוע מגיע יומיים לאחר מבצע 'אבן דרך' של כוחות הביטחון במאחזים בעמק שילה.",
   "frames": {
@@ -1709,6 +2020,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017899-דגן-נגד-הפורעים-נמאס-מהחבורה-המטורללת",
     "published": "2026-12-04T08:55:31+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-917086",
+    "published": "2026-12-04T08:02:05+00:00"
    }
   ]
  },
@@ -1792,7 +2109,7 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 0,
    "right": 3
   },
@@ -1819,6 +2136,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143919",
     "published": "2026-12-03T18:29:35+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-3814-d4e3-a3a6-fb3f0b8c0000",
+    "published": "2026-12-02T18:48:55+00:00"
    }
   ]
  },
@@ -1839,7 +2162,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 0,
+   "center": 1,
    "right": 2
   },
   "summary": "נמשכים המגעים להרכבת הממשלה בין יהדות התורה למפלגת 'ישר'. במסגרת ההסכם המתגבש, צפויה יהדות התורה לקבל ראשות ועדת הכספים, ראשות ועדת הכנסת ותפקיד היושב ראש המשותף של ועדת השרים לענייני חקיקה בליווי זכות וטו. כמו כן סוכם על קידום חקיקה שתשריין את כהונת יושבי ראש ועדות הכנסת למשך שנה וחצי.",
@@ -1859,6 +2182,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/21993317",
     "published": "2026-12-03T16:10:33+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-9f64129bddc32a1032.htm",
+    "published": "2026-12-03T17:44:00+00:00"
    }
   ]
  },
@@ -2447,7 +2776,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "ששת חברי הכנסת של סיעת ביחד - קרן טרנר, לירן אבישר בן חורין, מיכל נגרי, איתן גינזבורג, יונתן שלו וברוריה נעים ארמן – הודיעו שינהלו משא ומתן עצמאי מול גדי איזנקוט. יו״ר ביחד, נפתלי בנט, התנגד לכך ואמר שלא יתמוך בממשלה בתמיכת הרשימה המשותפת.",
   "frames": {
@@ -2496,6 +2825,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/21985671",
     "published": "2026-12-02T19:51:41+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2778100/",
+    "published": "2026-12-03T07:33:53+00:00"
    }
   ]
  },
