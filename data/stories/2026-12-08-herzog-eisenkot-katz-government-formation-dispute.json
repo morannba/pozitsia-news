@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 40,
+    "c": 20,
+    "r": 40,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -76,8 +76,20 @@
       "author": "אפרת ברינר",
       "published": "2026-12-07T08:37:16+00:00",
       "angle": "ערוץ 14 מדגיש את הטענה שאיזנקוט פעל כדי למנוע תקיפה משותפת ישראלית-אמריקנית."
+    },
+    {
+      "source": "jns",
+      "title": "אייזנקוט הודיע להרצוג על הקמת ממשלה, כך נמסר ממרכז הנשיאות",
+      "title_orig": "Eisenkot notifies Herzog he formed government, President's Residence tells JNS",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns",
+      "author": "",
+      "published": "2026-12-06T20:10:12+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

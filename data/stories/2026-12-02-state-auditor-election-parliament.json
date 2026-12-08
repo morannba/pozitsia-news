@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 22,
-    "c": 11,
-    "r": 67,
+    "l": 20,
+    "c": 10,
+    "r": 70,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -126,9 +126,20 @@
       "author": "",
       "published": "2026-12-02T10:52:51+00:00",
       "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "הכנסת בוחרת את השופטת בדימוס אלרון לתפקיד מבקר המדינה לאחר חמשת חודשי חוז",
+      "title_orig": "Knesset elects ex-Supreme Court justice Elron as state comptroller after five-month vacancy",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916837",
+      "author": "",
+      "published": "2026-12-02T11:25:03+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T12:03",
   "auto": true,
-  "updated_at": "2026-12-02T18:45"
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

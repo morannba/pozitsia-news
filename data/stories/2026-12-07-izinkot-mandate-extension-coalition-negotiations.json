@@ -22,12 +22,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 17,
-    "c": 16,
-    "r": 67,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 4
     }
   },
@@ -96,10 +96,20 @@
       "author": "",
       "published": "2026-12-06T14:51:51+00:00",
       "angle": ""
+    },
+    {
+      "source": "maariv",
+      "title": "מסתמן: איזנקוט צפוי להודיע מחר לנשיא כי עלה בידו להרכיב ממשלה - עם או בלי הכרעה מצד יהדות התורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1395561",
+      "author": "",
+      "published": "2026-12-05T15:40:40+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-07T05:59",
   "auto": true,
-  "updated_at": "2026-12-07T13:45",
-  "backfilled_at": "2026-12-07T22:02"
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

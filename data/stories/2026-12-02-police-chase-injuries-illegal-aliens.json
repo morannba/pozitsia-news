@@ -20,12 +20,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 40,
-    "r": 60,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -83,8 +83,20 @@
       "author": "אבי כהן",
       "published": "2026-12-01T22:34:47+00:00",
       "angle": "ישראל היום מתמקד בזהות הנוסעים כ'פלסטינים'."
+    },
+    {
+      "source": "jdn",
+      "title": "מעלה אדומים: נהג נמלט, פרץ מחסום וניסה לפגוע בניידת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2776850/",
+      "author": "",
+      "published": "2026-12-02T06:40:58+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T09:48",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:27",
+  "backfilled_at": "2026-12-08T08:27"
 }

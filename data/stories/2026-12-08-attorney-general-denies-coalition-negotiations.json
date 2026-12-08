@@ -23,11 +23,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
-      "center": 1,
+      "center": 2,
       "right": 3
     }
   },
@@ -76,8 +76,20 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-07T15:24:54+00:00",
       "angle": "הכתבה מתמקדת בהכחשת מעורבות היועמ״שית בחוק הגיוס."
+    },
+    {
+      "source": "ynet",
+      "title": "הקווים האדומים של היועמ\"שית במתווה הגיוס, וחוות הדעת: \"עדיף אפילו לא לנסות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bkzcz114eqg",
+      "author": "",
+      "published": "2026-12-07T14:51:06+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

@@ -1,5 +1,253 @@
 [
  {
+  "id": "2026-12-08-snow-harimon-rains-low-temperatures",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-snow-harimon-rains-low-temperatures.html",
+  "title": "שלג באתר החרמון, גשמים נרחבים וטמפרטורות נמוכות: תחזית מזג האוויר לשבוע הקרוב",
+  "tag": "מזג אוויר · ישראל",
+  "entities": [
+   "חרמון",
+   "רמת הגולן",
+   "ירושלים",
+   "מישור החוף",
+   "נגב",
+   "שירות המטאורולוגי"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "גל קור ומשקעים יתרחשו בישראל, עם שלג באתר החרמון ובצפון רמת הגולן. הטמפרטורות צפויות להיות נמוכות מהרגיל לעונה, והגשמים ייחלשו בהדרגה לקראת סוף השבוע, אז תירשם הפוגה.",
+  "frames": {
+   "left": "",
+   "right": "המערכת החורפית שפוקדת את ישראל הביאה עד כה לכמויות משקעים חריגות, העולות על 160% מהממוצע הרב-שנתי לתקופה זו. הרי ירושלים הובילו ביממה האחרונה בכמויות המשקעים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjp3tdvxxx",
+    "published": "2026-12-08T03:23:30+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-science/2026_q4/Article-6f78365fa2252a1026.htm",
+    "published": "2026-12-07T20:51:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/weather/article/22017657",
+    "published": "2026-12-08T03:21:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1831280/",
+    "published": "2026-12-07T22:02:39+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-photographer-micha-bar-am-dies",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-photographer-micha-bar-am-dies.html",
+  "title": "הצלם מיכה בר-עם הלך לעולמו בגיל 96",
+  "tag": "תקשורת · תרבות",
+  "entities": [
+   "מיכה בר-עם",
+   "פרס ישראל",
+   "דוד בן גוריון",
+   "מנחם בגין",
+   "שמעון פרס",
+   "יצחק רבין"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "מיכה בר-עם, צלם עיתונאי וזוכה פרס ישראל לצילום, הלך לעולמו היום (שני) בגיל 96. הוא תיעד אירועים היסטוריים רבים בהיסטוריה הישראלית.",
+  "frames": {
+   "left": "בר-עם אמר בראיון ל'דבר' כי 'הדרמה מתנהלת במקומות מסוימים, ואתה משתדל להיות שם ולתפוס את זה בצילום'. הוא לא אהב את ההגדרה שלו כצלם מלחמות.",
+   "right": "סרוגים תיארו אותו כמחלוץ הצילום העיתונאי בארץ והותיר אחריו תיעוד נדיר של עשרות שנות חיים ישראליים. בר-עם צילם את כל מלחמות ישראל עד שנות ה–90."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711215/",
+    "published": "2026-12-07T13:14:15+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/gallery/art/2026-12-07/ty-article/.premium/00000195-14da-d1b4-a7fd-ddffd9fa0000",
+    "published": "2026-12-07T08:53:26+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018147-בגיל-96-הלך-לעולמו-הצלם-וחתן-פרס-ישראל",
+    "published": "2026-12-07T13:41:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-centcom-iran-victory-scenarios",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-centcom-iran-victory-scenarios.html",
+  "title": "מפקד סנטקום הורה לגבש תרחישי ניצחון במלחמה עם איראן",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "בראד קופר",
+   "סנטקום",
+   "הבית הלבן",
+   "איראן",
+   "ארצות הברית",
+   "CNN"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "מפקד פיקוד המרכז של צבא ארצות הברית (סנטקום), בראד קופר, הורה לצוותו לגבש תיאוריות לשאלה מה הבית הלבן יוכל לקבל כ\"ניצחון\" במלחמה עם איראן. הכוחות האמריקאים נערכו לפעולות לחימה חדשות אך קיבלו הוראה לסגת ימים לפני המועד המתוכנן.",
+  "frames": {
+   "left": "הדיווח ב-CNN מצביע על ניסיון של מפקד סנטקום להבין את האסטרטגיה הכוללת כלפי איראן ולהבין היכן הרכיב הצבאי משתלב בה.",
+   "right": "מפקד סנטקום הורה למתכננים צבאיים לגבש תרחישים אפשריים לניצחון שיהיו מקובלים על הבית הלבן."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-08/ty-article/000001a2-529c-d276-abae-dbdf20040000",
+    "published": "2026-12-07T23:20:43+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144490",
+    "published": "2026-12-08T04:03:17+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699725",
+    "published": "2026-12-08T03:12:18+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-peretz-threatens-elections-trooper-resignation",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-peretz-threatens-elections-trooper-resignation.html",
+  "title": "ח״כ פרץ דורש בחירות או הצבעה נגד ממשלת איזנקוט, טרופר שוקל להתפטר",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "אליסף פרץ",
+   "חילי טרופר",
+   "גדי איזנקוט",
+   "מפלגת ישר",
+   "הכנסת",
+   "נפתלי בנט"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "חבר הכנסת אליסף פרץ ממפלגת ישר דורש בחירות או הצבעה נגד הממשלה החדשה, שאמורה לשבוע בראשות גדי איזנקוט. ח״כ חילי טרופר מישר שוקל להתפטר מהכנסת.",
+  "frames": {
+   "left": "דבר מדווח כי ח״כ חילי טרופר שוקל להתפטר מהכנסת אם לא יתמוך בממשלה.",
+   "right": "JDN וסרוגים מדווחים שאליסף פרץ צפוי להצביע נגד הממשלה, גם לאחר שיחה עם איזנקוט. JDN מציין כי ב'ישר' ביקשו לדחות את הפעלת החוק הנורבגי עד התקציב."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711228/",
+    "published": "2026-12-07T12:05:22+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2781459/",
+    "published": "2026-12-07T19:24:06+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018123-בחירות-מיד-או-התנגדות-האולטימטום-של-פרץ",
+    "published": "2026-12-07T11:04:45+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-iran-oil-revenue-loss-bessent",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-iran-oil-revenue-loss-bessent.html",
+  "title": "שר האוצר האמריקאי: איראן תאבד את כל הכנסותיה מנפט עד סוף השנה",
+  "tag": "פוליטיקה · איראן",
+  "entities": [
+   "סקוט בסנט",
+   "דונלד טראמפ",
+   "טהרן",
+   "וושינגטון",
+   "איראן",
+   "ארצות הברית"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "שר האוצר האמריקאי, סקוט בסנט, הצהיר כי איראן תאבד את הכנסותיה מנפט עד סוף דצמבר. הוא ייחס זאת ללחץ הכלכלי שמפעיל הנשיא טראמפ.",
+  "frames": {
+   "left": "",
+   "right": "בסנט ייחס את אובדן ההכנסות מנפט למנהיגותו של הנשיא טראמפ, ואמר כי זהו הישג בזכות הלחץ הכלכלי שמפעילה וושינגטון על טהרן. הוא ציין שארצות הברית נמצאת בעמדה חזקה במשא ומתן."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396438",
+    "published": "2026-12-07T22:44:28+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144482",
+    "published": "2026-12-08T00:28:36+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699719",
+    "published": "2026-12-08T00:25:16+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-917452",
+    "published": "2026-12-08T00:00:21+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1831297/",
+    "published": "2026-12-07T22:52:59+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-08-new-york-times-acquires-letterboxd",
   "date": "2026-12-08",
   "url": "https://pozitsia.co.il/story/2026-12-08-new-york-times-acquires-letterboxd.html",
@@ -60,7 +308,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "רופא בשם אמין אל טלקאת (39) מערערה בנגב, שעבד במרפאה באשקלון, הואשם בביצוע מעשים מגונים בחיילת במסווה של בדיקה רפואית. הפרקליטות הגישה לבית משפט השלום בבאר שבע כתב אישום נגדו בשתי עבירות של מעשה מגונה בהסכמה שהושגה במרמה.",
   "frames": {
@@ -91,6 +339,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/law/article/22014468",
     "published": "2026-12-07T12:53:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018142-רופא-מהנגב-שביצע-מעשה-מגונה-בחיילת",
+    "published": "2026-12-07T13:20:30+00:00"
    }
   ]
  },
@@ -111,7 +365,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 3
   },
   "summary": "הייעוץ המשפטי לממשלה מסר כי היועצת המשפטית לממשלה וצוותה לא מעורבים במשא ומתן להקמת הממשלה ולא מסרו חוות דעת בנושאים הקשורים אליו, לרבות מתווה הגיוס. ההבהרה פורסמה בעקבות פרסומים בתקשורת.",
@@ -143,6 +397,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018156-היועמשית-מכחישה-לא-התעסקתי-בחוק-הגיוס-של",
     "published": "2026-12-07T15:24:54+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkzcz114eqg",
+    "published": "2026-12-07T14:51:06+00:00"
    }
   ]
  },
@@ -164,7 +424,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "שר הביטחון ישראל כץ טען כי הנשיא יצחק הרצוג ביקש מיו״ר ישר גדי איזנקוט להמתין עם הקמת הממשלה, בשל חשש מתקיפה באיראן. בית הנשיא והמפלגה ישר הכחישו את הטענה הזו.",
   "frames": {
@@ -195,6 +455,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1829271/",
     "published": "2026-12-07T08:37:16+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns",
+    "published": "2026-12-06T20:10:12+00:00"
    }
   ]
  },
@@ -394,7 +660,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 4
   },
   "summary": "גדי איזנקוט, יו\"ר מפלגת ישר, שוקל האם לבקש ארכה מהנשיא יצחק הרצוג להרכבת ממשלה. ההכרזה המתוכננת לצהריים עוכבה בשל דיונים בתוך סיעת ישר ודרישת יהדות התורה לדחות את ההכרעה עד הכרעת הרבנים.",
@@ -438,6 +704,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699549",
     "published": "2026-12-06T14:51:51+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395561",
+    "published": "2026-12-05T15:40:40+00:00"
    }
   ]
  },
@@ -763,7 +1035,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "ששת חברי הכנסת מסיעת 'ביחד' הצטרפו לסיעת 'ישר' בראשות גדי איזנקוט. לאחר המיזוג תמנה סיעת 'ישר' 27 חברי כנסת, מספר זהה לגודלה של הליכוד. יאיר לפיד חוזר לפעול במסגרת מפלגת 'יש עתיד', ונפתלי בנט יישאר לבדו.",
   "frames": {
@@ -818,6 +1090,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2779846/",
     "published": "2026-12-06T00:44:22+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22000338",
+    "published": "2026-12-05T15:07:31+00:00"
    }
   ]
  },
@@ -897,7 +1175,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "תצפיתניות זיהו שישה חמושים במרחב האבטחה בדרום סוריה, מול דרום הגולן. החוליה התקרבה לגדר כדי לבצע פיגוע בשטח ישראל וחוסלה בצד הסורי של הגבול. מסוק אפאצ'י נפגע מאש המחבלים במהלך האירוע.",
   "frames": {
@@ -940,6 +1218,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1825723/",
     "published": "2026-12-04T12:58:56+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2779625/",
+    "published": "2026-12-05T15:57:07+00:00"
    }
   ]
  },
@@ -2648,7 +2932,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "המגעים להקמת ממשלה כוללים דרישות של מפלגות ערביות לשינויים בחוקי התכנון והבנייה. השר עמיחי שיקלי תקף את גדי איזנקוט ושותפיו על רקע הדרישות הללו.",
   "frames": {
@@ -2667,6 +2951,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1824854/",
     "published": "2026-12-03T16:21:03+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017635-הרב-הבכיר-במתקפה-חריפה-נגד-הישענות-על",
+    "published": "2026-12-01T19:48:36+00:00"
    }
   ]
  },
@@ -3600,7 +3890,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "חברת הכנסת ממפלגת 'ישר!', שירה שפירא, נשאה את נאום הבכורה שלה במליאת הכנסת ושילבה בו ציטוטים משיריו של בנה המנוח ענר שפירא. היא פנתה למשפחות השכולות וקראה לאחדות ולגשר על הפילוג בחברה הישראלית.",
@@ -3626,6 +3916,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/21982391",
     "published": "2026-12-02T12:30:19+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394619",
+    "published": "2026-12-02T12:30:12+00:00"
    }
   ]
  },
@@ -3647,7 +3943,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "מבצע אכיפה משולב של כוחות מג\"ב, צה\"ל, משטרת מחוז ש\"י ושב\"כ התקיים ביהודה ושומרון. במסגרתו נעצרו שמונה חשודים והוחרמו שישה רכבים.",
   "frames": {
@@ -3678,6 +3974,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/security-forces-raid-unauthorized-outposts-in-samaria-eight-detained",
     "published": "2026-12-02T15:29:56+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/02/idf-shin-bet-launch-crackdown-on-nationalist-crime-in-judea-and-samaria/",
+    "published": "2026-12-02T08:07:09+00:00"
    }
   ]
  },
@@ -4062,8 +4364,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 0
+   "center": 2,
+   "right": 1
   },
   "summary": "יש עתיד הודיעה על מינויים: נעם תיבון יהיה השר להגנת הסביבה ורם בן ברק ימונה לסגן שר החוץ. מירב כהן ויתרה על הצעה לתפקיד סגנית שר.",
   "frames": {
@@ -4082,6 +4384,18 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/rkf9a94t1mx",
     "published": "2026-12-02T06:33:14+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394469",
+    "published": "2026-12-02T06:37:53+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21978614",
+    "published": "2026-12-02T07:19:25+00:00"
    }
   ]
  },
@@ -4101,7 +4415,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 0,
+   "center": 2,
    "right": 1
   },
   "summary": "המשטרה הגבילה את קיום ההפגנות ביישוב בית גמליאל, שם מתגורר יו\"ר הכנסת מתן כהנא. על פי המסמך, מותרות רק \"משמרות מחאה שקטות\" של עד חמישה משתתפים, וההפגנות מוגבלות לימים מסוימים ולשעות ספציפיות.",
@@ -4121,6 +4435,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143596",
     "published": "2026-12-02T07:25:37+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1394540",
+    "published": "2026-12-02T09:14:10+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjtfzu6kmg",
+    "published": "2026-12-02T09:37:14+00:00"
    }
   ]
  },
@@ -4206,7 +4532,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 6
+   "right": 7
   },
   "summary": "הכנסת בחרה את השופט בדימוס יוסף אלרון למבקר המדינה בהצבעה שנערכה היום (רביעי). אלרון זכה לתמיכתם של 106 חברי כנסת, בעוד ששישה התנגדו. מינויו מגיע לאחר תקופה ארוכה של מחלוקות משפטיות ופסילת תוצאות הבחירות הקודמות.",
   "frames": {
@@ -4267,6 +4593,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017674-אחרי-המכה-לנתניהו-נבחר-מבקר-מדינה-חדש",
     "published": "2026-12-02T10:52:51+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916837",
+    "published": "2026-12-02T11:25:03+00:00"
    }
   ]
  },
@@ -4288,7 +4620,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "רוסיה מספקת לאיראן ידע טכנולוגי ורכיבים לפיתוח טילים בליסטיים בין-יבשתיים, כך על פי גורמים מערביים. שיתוף הפעולה כולל חברות רוסיות ממשלתיות כמו אנרגומאש וטכנומאש, ואיראן ערכה ניסוי ראשון במרץ 2025 בסיוע רוסי.",
   "frames": {
@@ -4313,6 +4645,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1820275/",
     "published": "2026-12-02T07:48:05+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017663-ארהב-ואירופה-בטווח-רוסיה-מסייעת-לאיראן",
+    "published": "2026-12-02T08:34:47+00:00"
    }
   ]
  },
@@ -4332,7 +4670,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "שוטרים החלו במרדף אחר רכב ברמת גן, במהלכו ירו לעבר הגלגלים והרכב התהפך. תשעה שוהים בלתי חוקיים נפצעו, הנהג נמלט מהמקום. מרדף נוסף התקיים ליד מעלה אדומים, בו רכב פרץ מחסום משטרתי.",
   "frames": {
@@ -4369,6 +4707,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/crime/article/21977762",
     "published": "2026-12-01T22:34:47+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2776850/",
+    "published": "2026-12-02T06:40:58+00:00"
    }
   ]
  },
@@ -4388,7 +4732,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 3,
    "right": 5
   },
@@ -4457,6 +4801,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21977781",
     "published": "2026-12-01T23:16:10+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+    "published": "2026-12-02T01:31:11+00:00"
    }
   ]
  },
@@ -4610,7 +4960,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 0
+   "right": 1
   },
   "summary": "נשיא ארה\"ב דונלד טראמפ הודיע כי טורקיה הסכימה לוותר על מערכות הגנה אווירית רוסיות מסוג S-400, מה שמאפשר לארה\"ב לספק לה מטוסי F-35. ההסכמות הושגו לאחר פגישות בין נציגים אמריקאים וטורקיים.",
   "frames": {
@@ -4641,6 +4991,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1394329",
     "published": "2026-12-01T16:27:05+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143549",
+    "published": "2026-12-02T02:41:10+00:00"
    }
   ]
  },
@@ -4782,9 +5138,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 0,
-   "center": 0,
-   "right": 3
+   "left": 1,
+   "center": 1,
+   "right": 4
   },
   "summary": "מפגינים תקפו באלימות צוות חדשות 13 במהלך הפגנת ימין מול הכנסת בירושלים. בין המותקפים נמצאו הכתבים יואלי ברים ויובל שגב. חברת החדשות גינתה את התקיפה ודרשה מהמשטרה לפעול.",
   "frames": {
@@ -4809,6 +5165,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143515",
     "published": "2026-12-01T18:49:39+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710293/",
+    "published": "2026-12-01T19:12:02+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1819942/",
+    "published": "2026-12-01T19:15:25+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-450668500b232a1032.htm",
+    "published": "2026-12-01T18:10:00+00:00"
    }
   ]
  },

@@ -21,11 +21,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 30,
-    "r": 50,
+    "l": 27,
+    "c": 28,
+    "r": 45,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 3,
       "right": 5
     }
@@ -135,9 +135,20 @@
       "author": "דודי קוגן",
       "published": "2026-12-01T23:16:10+00:00",
       "angle": ""
+    },
+    {
+      "source": "guardian",
+      "title": "טיפים עסקיים מורשת וורן באפט: איך להתמודד עם אתגרים ולהצליח",
+      "title_orig": "Paying cash and ‘swimming naked’: Warren Buffett’s words of wisdom",
+      "lang": "en",
+      "link": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice",
+      "author": "",
+      "published": "2026-12-02T01:31:11+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T09:48",
   "auto": true,
-  "updated_at": "2026-12-02T11:56"
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

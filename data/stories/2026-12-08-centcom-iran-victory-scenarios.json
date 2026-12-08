@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-08-centcom-iran-victory-scenarios",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-08",
+  "created": "2026-12-08T08:30",
+  "title": "מפקד סנטקום הורה לגבש תרחישי ניצחון במלחמה עם איראן",
+  "tag": "ביטחון · איראן",
+  "summary_center": "מפקד פיקוד המרכז של צבא ארצות הברית (סנטקום), בראד קופר, הורה לצוותו לגבש תיאוריות לשאלה מה הבית הלבן יוכל לקבל כ\"ניצחון\" במלחמה עם איראן. הכוחות האמריקאים נערכו לפעולות לחימה חדשות אך קיבלו הוראה לסגת ימים לפני המועד המתוכנן.",
+  "summary_left": "הדיווח ב-CNN מצביע על ניסיון של מפקד סנטקום להבין את האסטרטגיה הכוללת כלפי איראן ולהבין היכן הרכיב הצבאי משתלב בה.",
+  "summary_right": "מפקד סנטקום הורה למתכננים צבאיים לגבש תרחישים אפשריים לניצחון שיהיו מקובלים על הבית הלבן.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים כי מפקד סנטקום הורה לגבש תרחישי ניצחון אפשריים במלחמה עם איראן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בראד קופר",
+    "סנטקום",
+    "הבית הלבן",
+    "איראן",
+    "ארצות הברית",
+    "CNN"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 33,
+    "c": 0,
+    "r": 67,
+    "count": {
+      "left": 1,
+      "center": 0,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-529c-d276-abae-dbdf20040000/41/10/b75983cb45ed8ee009123a7c8f82/189398.jpg?precrop=2400,1395,x0,y102&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-08/ty-article/000001a2-529c-d276-abae-dbdf20040000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "דיווח ב־CNN: מפקד סנטקום הורה לצוותו לגבש הגדרות ל\"ניצחון\" במלחמה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-08/ty-article/000001a2-529c-d276-abae-dbdf20040000",
+      "author": "הארץ",
+      "published": "2026-12-07T23:20:43+00:00",
+      "angle": "הדיווח מתמקד בניסיון להבין את האסטרטגיה של ההנהגה האזרחית."
+    },
+    {
+      "source": "inn",
+      "title": "דיווח: מפקד סנטקום הורה לגבש תרחישי ניצחון במלחמה עם איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144490",
+      "author": "",
+      "published": "2026-12-08T04:03:17+00:00",
+      "angle": "הדיווח מתמקד בהוראה הצבאית עצמה."
+    },
+    {
+      "source": "inn_en",
+      "title": "דיווח: מפקד CENTCOM מבקש להגדיר ניצחון במלחמה עם איראן",
+      "title_orig": "Report: CENTCOM commander seeking to define victory in war with Iran",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699725",
+      "author": "",
+      "published": "2026-12-08T03:12:18+00:00",
+      "angle": "הדיווח מסקר את הנושא בעברית."
+    }
+  ],
+  "published_at": "2026-12-08T08:34",
+  "auto": true
+}

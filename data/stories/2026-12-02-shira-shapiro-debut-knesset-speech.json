@@ -22,11 +22,11 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
-      "center": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -65,8 +65,20 @@
       "author": "אילי זילברברג",
       "published": "2026-12-02T12:30:19+00:00",
       "angle": "ישראל היום מתאר את הנאום כמרגש במיוחד ומתמקד בקריאתה של שפירא לאחדות ולחיזוק הלכידות החברתית."
+    },
+    {
+      "source": "maariv",
+      "title": "ח\"כ שירה שפירא בנאום הבכורה בכנסת: \"אין לנו ניצחון אמיתי אם בדרך אליו אנחנו מפסידים זה את זה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394619",
+      "author": "",
+      "published": "2026-12-02T12:30:12+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T20:38",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

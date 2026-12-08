@@ -23,12 +23,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 20,
+    "r": 80,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -76,8 +76,20 @@
       "author": "JNS Staff",
       "published": "2026-12-02T15:29:56+00:00",
       "angle": "מדווח על הפשיטה כחלק ממאמץ מתמשך לאכיפת החוק ומניעת אלימות."
+    },
+    {
+      "source": "ih_en",
+      "title": "מבצע משולב של צה\"ל ו-שב\"כ נגד פשיעה לאומנית ביהודה ושומרון",
+      "title_orig": "IDF, Shin Bet launch crackdown on nationalist crime in Judea and Samaria",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/02/idf-shin-bet-launch-crackdown-on-nationalist-crime-in-judea-and-samaria/",
+      "author": "",
+      "published": "2026-12-02T08:07:09+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T20:38",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

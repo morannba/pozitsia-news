@@ -22,13 +22,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 22,
+    "c": 34,
+    "r": 44,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -116,10 +116,20 @@
       "author": "",
       "published": "2026-12-06T00:44:22+00:00",
       "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "27 מנדטים לאיזנקוט: המורדים בבנט יתמזגו עם \"ישר!\" - גוש השינוי מחכה לרבנים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22000338",
+      "author": "",
+      "published": "2026-12-05T15:07:31+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-06T16:27",
   "auto": true,
-  "updated_at": "2026-12-07T23:47",
-  "backfilled_at": "2026-12-07T23:47"
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 50,
+    "l": 25,
     "c": 50,
-    "r": 0,
+    "r": 25,
     "count": {
       "left": 1,
-      "center": 1,
-      "right": 0
+      "center": 2,
+      "right": 1
     }
   },
   "image": {
@@ -56,8 +56,30 @@
       "author": "",
       "published": "2026-12-02T06:33:14+00:00",
       "angle": "ynet מציג את המינויים כעובדה אחת בפן של חלוקת תפקידים בממשלה."
+    },
+    {
+      "source": "maariv",
+      "title": "חלוקת התיקים: נקבעו הח\"כים שישמשו כשר להגנת הסביבה וסגן שר החוץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394469",
+      "author": "",
+      "published": "2026-12-02T06:37:53+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "נעם תיבון ימונה לשר; מירב כהן ויתרה על תפקיד סגנית שר | עדכונים שוטפים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21978614",
+      "author": "",
+      "published": "2026-12-02T07:19:25+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T12:03",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

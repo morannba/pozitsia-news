@@ -21,13 +21,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 0,
-    "c": 0,
-    "r": 100,
+    "l": 17,
+    "c": 16,
+    "r": 67,
     "count": {
-      "left": 0,
-      "center": 0,
-      "right": 3
+      "left": 1,
+      "center": 1,
+      "right": 4
     }
   },
   "image": {
@@ -65,8 +65,40 @@
       "author": "",
       "published": "2026-12-01T18:49:39+00:00",
       "angle": "ערוץ 7 דומה ל'ישראל היום', אך מתמקד בסיקור העצרת."
+    },
+    {
+      "source": "davar",
+      "title": "אלפים בהפגנת הימין בירושלים: \"איזנקוט, בנט וליברמן עובדים להקים ממשלה עם מי שרוצים בחורבן ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/710293/",
+      "author": "",
+      "published": "2026-12-01T19:12:02+00:00",
+      "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "ההמון זועק בהפגנת הימין: \"לא מקימים ממשלה עם מחבלים!\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1819942/",
+      "author": "",
+      "published": "2026-12-01T19:15:25+00:00",
+      "angle": ""
+    },
+    {
+      "source": "n12",
+      "title": "מול הכנסת: הפגנת הימין נגד הקמת ממשלת השינוי - קריאות \"בוגד\" נגד איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-450668500b232a1032.htm",
+      "author": "",
+      "published": "2026-12-01T18:10:00+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T03:39",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }

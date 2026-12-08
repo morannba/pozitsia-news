@@ -21,12 +21,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 50,
-    "c": 0,
-    "r": 50,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
       "left": 1,
-      "center": 0,
+      "center": 2,
       "right": 1
     }
   },
@@ -55,8 +55,30 @@
       "author": "",
       "published": "2026-12-02T07:25:37+00:00",
       "angle": "ערוץ 7 מציג את ההגבלות כאירוע חריג ויוצא דופן."
+    },
+    {
+      "source": "maariv",
+      "title": "זעם בימין: המשטרה מגבילה את המחאה מול ביתו של מתן כהנא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1394540",
+      "author": "",
+      "published": "2026-12-02T09:14:10+00:00",
+      "angle": ""
+    },
+    {
+      "source": "ynet",
+      "title": "המשטרה על הפגנות ליד בית יו\"ר הכנסת: \"רק מעבר לשער הצהוב ביישוב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hjtfzu6kmg",
+      "author": "",
+      "published": "2026-12-02T09:37:14+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T12:03",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:27",
+  "backfilled_at": "2026-12-08T08:27"
 }

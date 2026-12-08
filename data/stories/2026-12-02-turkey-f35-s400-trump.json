@@ -21,13 +21,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 25,
-    "c": 75,
-    "r": 0,
+    "l": 20,
+    "c": 60,
+    "r": 20,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 0
+      "right": 1
     }
   },
   "image": {
@@ -75,8 +75,20 @@
       "author": "",
       "published": "2026-12-01T16:27:05+00:00",
       "angle": "מעריב מציגה את החדשות כ\"מבזק חדשות\"."
+    },
+    {
+      "source": "inn",
+      "title": "טראמפ: טורקיה הסכימה לוותר על מערכות ה-S-400 הרוסיות תמורת F-35",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143549",
+      "author": "",
+      "published": "2026-12-02T02:41:10+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T03:39",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T08:23",
+  "backfilled_at": "2026-12-08T08:23"
 }
