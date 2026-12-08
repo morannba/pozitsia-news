@@ -21,13 +21,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 50,
-    "c": 50,
-    "r": 0,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 0
+      "right": 2
     }
   },
   "image": {
@@ -55,8 +55,30 @@
       "author": "",
       "published": "2026-11-30T08:20:14+00:00",
       "angle": "וולה מציגה את הדיון דרך נקודות הביקורת של יוזם החוק הקודם ומדגישה את היעדר הנוכחות שלו בוועדה."
+    },
+    {
+      "source": "israelhayom",
+      "title": "ביטול השינוי בהרכב הוועדה לבחירת שופטים אושר בקריאה ראשונה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21968716",
+      "author": "",
+      "published": "2026-11-30T21:33:52+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "אושרה לקריאה ראשונה הצעת החוק לביטול שינוי הרכב הוועדה לבחירת שופטים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143245",
+      "author": "",
+      "published": "2026-11-30T10:54:06+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T10:44",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

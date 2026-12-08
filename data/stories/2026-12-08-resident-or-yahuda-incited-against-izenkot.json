@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 1,
-      "center": 1,
-      "right": 1
+      "center": 2,
+      "right": 2
     }
   },
   "image": {
@@ -66,8 +66,30 @@
       "author": "אבי כהן",
       "published": "2026-12-08T05:13:27+00:00",
       "angle": "ישראל היום מדגיש את מעורבותו הצבאית של החשוד ואת תהליך האישור המשפטי לפתיחת החקירה."
+    },
+    {
+      "source": "maariv",
+      "title": "חייל נחקר בחשד להסתה לאלימות נגד גדי איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1396452",
+      "author": "",
+      "published": "2026-12-08T05:11:20+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "חייל צה\"ל נעצר וסורק בחשד להסתה לאלימות נגד אייזנקוט",
+      "title_orig": "IDF soldier detained, questioned by police on suspicion of inciting violence against Eisenkot",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/crime-in-israel/article-917466",
+      "author": "",
+      "published": "2026-12-08T07:00:39+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T14:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:44",
+  "backfilled_at": "2026-12-08T20:44"
 }

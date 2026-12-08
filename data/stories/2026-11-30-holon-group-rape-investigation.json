@@ -18,13 +18,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 67,
-    "r": 33,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
-      "left": 0,
-      "center": 2,
-      "right": 1
+      "left": 2,
+      "center": 3,
+      "right": 2
     }
   },
   "image": {
@@ -62,8 +62,50 @@
       "author": "חדשות סרוגים",
       "published": "2026-11-30T08:33:18+00:00",
       "angle": "סרוגים מציג את האירוע כ'זעזוע' ומציין את הקשר למגזר."
+    },
+    {
+      "source": "haaretz",
+      "title": "עשרה נערים מחולון נעצרו בחשד לאונס קטינה בכמה מקרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2b26-d839-a9bf-2f2ed3780000",
+      "author": "",
+      "published": "2026-11-30T06:41:03+00:00",
+      "angle": ""
+    },
+    {
+      "source": "maariv",
+      "title": "הוארך מעצרם של תשעה קטינים בפרשת החשד לאונס בחולון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1393943",
+      "author": "",
+      "published": "2026-11-30T17:45:27+00:00",
+      "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "קטינים נעצרו בחולון בחשד לתקיפה מינית של נערה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/709926/",
+      "author": "",
+      "published": "2026-11-30T06:20:06+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "חשד לתקיפות מיניות של קטינה בחולון: חשודים בני 14 עד 17 נעצרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/21961167",
+      "author": "",
+      "published": "2026-11-30T05:47:04+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T15:06",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

@@ -22,12 +22,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 67,
-    "r": 33,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -65,8 +65,30 @@
       "author": "יוסי בן עטר",
       "published": "2026-11-30T12:26:49+00:00",
       "angle": "סרוגים מציגים את הקריאה של גולן כניסיון להכתיב לאיזנקוט מה לומר."
+    },
+    {
+      "source": "c14",
+      "title": "יאיר גולן דוחק באיזנקוט להקים ממשלה: \"להכריז 'עלה בידי'\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1816549/",
+      "author": "",
+      "published": "2026-11-30T12:31:15+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "גולן לאיזנקוט: \"זה הזמן להקים ממשלת שינוי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143076",
+      "author": "",
+      "published": "2026-11-29T12:28:00+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T15:06",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

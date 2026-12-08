@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 22,
-    "c": 22,
-    "r": 56,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
       "left": 2,
-      "center": 2,
-      "right": 5
+      "center": 3,
+      "right": 6
     }
   },
   "image": {
@@ -126,10 +126,30 @@
       "author": "",
       "published": "2026-12-06T19:20:52+00:00",
       "angle": ""
+    },
+    {
+      "source": "n12",
+      "title": "\"עלה בידי\": גדי איזנקוט הודיע לנשיא הרצוג שביכולתו להקים ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+      "author": "",
+      "published": "2026-12-06T19:10:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jns",
+      "title": "אייזנקוט הודיע להרצוג על הקמת ממשלה, כך נמסר ממרכז הנשיאות",
+      "title_orig": "Eisenkot notifies Herzog he formed government, President's Residence tells JNS",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns",
+      "author": "",
+      "published": "2026-12-06T20:10:12+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-07T05:59",
   "auto": true,
-  "updated_at": "2026-12-08T14:38",
-  "backfilled_at": "2026-12-08T14:38"
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

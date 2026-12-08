@@ -13,11 +13,11 @@
   "dispute": "ההבדל העיקרי הוא בהדגשת המשמעות הפוליטית של תוצאות הבחירות: האם מדובר בניצחון דמוקרטי או מכה ליריבות עם סין.",
   "disagreement": 6,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 60,
+    "c": 20,
+    "r": 20,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 1,
       "right": 1
     }
@@ -67,11 +67,23 @@
       "author": "מערכת היום",
       "published": "2026-11-28T19:02:00+00:00",
       "angle": "ישראל היום: מתייחס לבחירות כ'מכה לבייג'ינג' ומדגיש את ההתמקדות בסוגיות כלכליות."
+    },
+    {
+      "source": "guardian",
+      "title": "‘ניצחון לדמוקרטיה’: מפלגת השלטון בטייוואן השיגה את התוצאה הטובה ביותר בעשור",
+      "title_orig": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "author": "",
+      "published": "2026-11-29T01:41:18+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-29T10:14",
   "entities": [
     "טייוואן",
     "סין"
-  ]
+  ],
+  "updated_at": "2026-12-08T21:10",
+  "backfilled_at": "2026-12-08T21:10"
 }

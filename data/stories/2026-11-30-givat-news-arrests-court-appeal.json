@@ -19,13 +19,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 50,
+    "l": 25,
     "c": 0,
-    "r": 50,
+    "r": 75,
     "count": {
       "left": 1,
       "center": 0,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -53,8 +53,30 @@
       "author": "חדשות סרוגים",
       "published": "2026-11-30T16:06:33+00:00",
       "angle": "סרוגים מתמקדים בניגוד בין החלטת בית המשפט לעמדת המשטרה."
+    },
+    {
+      "source": "c14",
+      "title": "השופטת הורתה לשחרר את מנהלי קבוצות הוואטסאפ 'חדשות הגבעות'",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1817210/",
+      "author": "",
+      "published": "2026-11-30T15:46:09+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "מכה למשטרה: חמישה מחשודי פרשת \"חדשות הגבעות\" ישוחררו - שעות לאחר המעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/law/article/21967297",
+      "author": "",
+      "published": "2026-11-30T17:37:05+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T23:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

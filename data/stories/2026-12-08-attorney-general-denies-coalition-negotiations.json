@@ -23,12 +23,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 40,
-    "r": 60,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -86,10 +86,20 @@
       "author": "",
       "published": "2026-12-07T14:51:06+00:00",
       "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "מכה למתווה הגיוס החרדי של אייזנקוט",
+      "title_orig": "Blow to Eisenkot's haredi draft framework",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699686",
+      "author": "",
+      "published": "2026-12-07T15:21:02+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
   "auto": true,
-  "updated_at": "2026-12-08T08:23",
-  "backfilled_at": "2026-12-08T14:38"
+  "updated_at": "2026-12-08T20:44",
+  "backfilled_at": "2026-12-08T20:44"
 }

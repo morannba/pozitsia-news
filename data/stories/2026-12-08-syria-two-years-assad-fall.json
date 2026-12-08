@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -66,8 +66,20 @@
       "author": "דודי קוגן",
       "published": "2026-12-08T09:21:38+00:00",
       "angle": "הכתבה מתמקדת בחגיגות ובמדיניות של א־שרע."
+    },
+    {
+      "source": "jpost",
+      "title": "סוריה מציינת שנתיים של שחרור תוך ניסיון לבנות מחדש לאחר קריסת משטר אסד - ניתוח",
+      "title_orig": "Syria marks two years of liberation as it seeks to rebuild after Assad regime collapsed - analysis",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-917486",
+      "author": "",
+      "published": "2026-12-08T09:52:27+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T14:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:43",
+  "backfilled_at": "2026-12-08T20:43"
 }

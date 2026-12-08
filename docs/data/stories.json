@@ -1,5 +1,277 @@
 [
  {
+  "id": "2026-12-09-toddler-dies-jerusalem-choking",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-toddler-dies-jerusalem-choking.html",
+  "title": "פעוט בן שנה וחצי נפטר לאחר שנחנק בירושלים",
+  "tag": "חדשות · ירושלים",
+  "entities": [
+   "פעוט",
+   "בית החולים הדסה הר הצופים",
+   "שכונת בית ישראל",
+   "זק\"א",
+   "מיכאל גוטווין",
+   "נפתלי סופר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "פעוט כבן שנה וחצי נמצא מחוסר הכרה בביתו בשכונת בית ישראל בירושלים, פונה לבית החולים הדסה הר הצופים ושם נאלצו הרופאים לקבוע את מותו. הפעוט נפטר לאחר שנחנק מחבל וילון/חוט תריס.",
+  "frames": {
+   "left": "",
+   "right": "המשפחה קיבלה אישור לקבור את הפעוט ללא העברה למכון לרפואה משפטית, והלווייתו התקיימה עוד היום."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396603",
+    "published": "2026-12-08T12:26:13+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ryvdtfexxg",
+    "published": "2026-12-08T12:19:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965098",
+    "published": "2026-12-08T10:33:03+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2781992/",
+    "published": "2026-12-08T13:44:55+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-israeli-found-dead-buenos-aires",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-israeli-found-dead-buenos-aires.html",
+  "title": "ישראלי נמצא ללא רוח חיים במלון בבואנוס איירס",
+  "tag": "חדשות · ארגנטינה",
+  "entities": [
+   "בואנוס איירס",
+   "זק\"א",
+   "ישראל",
+   "גוש דן",
+   "משרד החוץ",
+   "הרב אליהו המרה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "תושב מרכז הארץ, בן 61, נמצא ללא רוח חיים בבית מלון בבואנוס איירס. הוא שהה בארגנטינה לצורכי עבודה כשוחט, וזק\"א פועלים לשחרור גופתו לקבורה בישראל. נסיבות האירוע אינן ידועות.",
+  "frames": {
+   "left": "",
+   "right": "האירוע מתואר כ\"אירוע קשה\", והודגש כי הנפטר היה חלק מקבוצת שוחטים שהגיעו למדינה לצורכי עבודה, וכן כי הוא נשוי ואב לילדים."
+  },
+  "sources": [
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018274-שוחט-ישראלי-אותר-ללא-רוח-חיים-בארגנטינה",
+    "published": "2026-12-08T16:27:44+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1832919/",
+    "published": "2026-12-08T16:09:03+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/other/article/22022151",
+    "published": "2026-12-08T14:52:02+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-israelis-cross-syria-border",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-israelis-cross-syria-border.html",
+  "title": "אזרחים ישראלים חצו לסוריה, נעצרו על ידי צה\"ל",
+  "tag": "ביטחון · גבול סוריה",
+  "entities": [
+   "צה\"ל",
+   "משטרת ישראל",
+   "רמת הגולן",
+   "סוריה",
+   "חלוצי הבשן",
+   "קוניטרה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 6
+  },
+  "summary": "מספר אזרחים ישראלים חצו את הגבול לסוריה באזור רמת הגולן, וצה\"ל השיב אותם לשטח ישראל. האזרחים עוכבו והועברו לטיפול משטרת ישראל, בעקבות גינוי של צה\"ל לאירוע.",
+  "frames": {
+   "left": "",
+   "right": "הפעילים חצו את הגבול כתגובה לניסיון הפיגוע האחרון בגבול סוריה, בדרישה להחזקת התיישבות יהודית באזור הבשן כדי לשמור על ביטחון הכוחות הפועלים במרחב."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965144",
+    "published": "2026-12-08T14:51:11+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1832885/",
+    "published": "2026-12-08T15:58:27+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782057/",
+    "published": "2026-12-08T15:34:01+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018269-פעילים-ישראלים-חצו-את-הגבול-לסוריה",
+    "published": "2026-12-08T15:26:39+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22022642",
+    "published": "2026-12-08T15:20:26+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144589",
+    "published": "2026-12-08T15:11:00+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699797",
+    "published": "2026-12-08T15:13:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-families-rally-against-incitement-to-izinkot",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-families-rally-against-incitement-to-izinkot.html",
+  "title": "משפחות נפגעות ה-7 באוקטובר קיימו הצהרה נגד הסתה כלפי איזנקוט",
+  "tag": "פוליטיקה · חברה",
+  "entities": [
+   "גדי איזנקוט",
+   "שרון שרעבי",
+   "חילי טרופר",
+   "אליסף פרץ",
+   "עינב צנגאוקר",
+   "משה קראדי"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "נציגי משפחות שכולות, משפחות חטופים ואנשי מילואים קיימו הצהרה בכיכר רבין לקראת עצרת גדולה בכיכר החטופים. בהצהרה גינו את ההסתה נגד המועמד לתפקיד ראש הממשלה גדי איזנקוט, וקראו לעצירתה. עינב צנגאוקר קראה לחברי הכנסת שרון שרעבי, חילי טרופר ואליסף פרץ להתפטר אם אינם עומדים בלחצים.",
+  "frames": {
+   "left": "הצהרה הדגישה את ההסתה נגד גדי איזנקוט כהמשך למגמה של 'מכונת הרעל' שסימנה בעבר משפחות נפגעות. עינב צנגאוקר קראה לחברי הכנסת להתפטר אם אינם עומדים בלחצים.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-55cc-ddd5-afe6-5fde56860000",
+    "published": "2026-12-08T14:10:05+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1kc11tsl7l",
+    "published": "2026-12-08T14:11:26+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965134",
+    "published": "2026-12-08T13:45:44+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-draft-of-deferment-yisrael-beitenu-denial",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-draft-of-deferment-yisrael-beitenu-denial.html",
+  "title": "מתווה פטור מגיוס: מפלגת ישר מתנערת מהמסמך שהודלף",
+  "tag": "פוליטי · גיוס",
+  "entities": [
+   "גדי איזנקוט",
+   "ישר",
+   "יהדות התורה",
+   "ח״כ פרוש",
+   "יצחק מאיר ברים",
+   "צה\"ל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "פורסם מסמך עקרונות למתווה פטור מגיוס בין מפלגת ישר של גדי איזנקוט ליהדות התורה. על פי המסמך, לומדי תורה יהיו פטורים משירות ויוטלו סנקציות על מי שאינם לומדים. מפלגת ישר מתנערת מהמסמך המודלף ומציינת שהוא אינו מוכר לה.",
+  "frames": {
+   "left": "",
+   "right": "המתווה המתגבש נועד לייצר מענה ביטחוני לצד הסדרת מעמדם של לומדי התורה, ולהביא לתחילתו של שינוי היסטורי תוך חיזוק מיידי של צה\"ל והרחבת שורותיו."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/.premium/000001a2-5609-ddd5-afe6-5fdb8d770000",
+    "published": "2026-12-08T14:25:41+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396664",
+    "published": "2026-12-08T15:09:31+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782054/",
+    "published": "2026-12-08T15:24:46+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144588",
+    "published": "2026-12-08T15:04:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018266-לחץ-במפלגת-ישר-לא-מכירים-מסמך-כזה",
+    "published": "2026-12-08T14:48:26+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-08-mair-israel-sentenced-murder",
   "date": "2026-12-08",
   "url": "https://pozitsia.co.il/story/2026-12-08-mair-israel-sentenced-murder.html",
@@ -62,7 +334,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "שנתיים חלפו מתפיסת השלטון של א־שרע בסוריה. למרות הסרת הסנקציות המערביות והתמיכה הבינלאומית, ההשקעות הזרות מתמהמהות, מחירי המוצרים עולים ו-90% מהתושבים חיים בעוני. המתיחות העדתית נמשכת.",
   "frames": {
@@ -87,6 +359,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22019162",
     "published": "2026-12-08T09:21:38+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-917486",
+    "published": "2026-12-08T09:52:27+00:00"
    }
   ]
  },
@@ -108,7 +386,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 2
+   "right": 4
   },
   "summary": "קבוצת מליסרון הודיעה שהיא נערכת לפתיחת הקניון הגדול בפתח תקווה בשבת, בעקבות הבהרת עיריית פתח תקווה שלא תפעל כנגד הפתיחה. המהלך מגיע על רקע הקמת קניון ביג סמוך שצפוי להיפתח בסוף 2028 ולפעול גם הוא בשבתות, ויום לאחר שהרשתות אייס, אוטודיפו, ביתילי ואורבן הודיעו על הפסקת פעילות בשבת.",
   "frames": {
@@ -139,6 +417,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22020251",
     "published": "2026-12-08T11:06:58+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1832552/",
+    "published": "2026-12-08T14:02:48+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018247-שס-נגד-הקניון-בפת-חרפה-ופגיעה-בקדושת",
+    "published": "2026-12-08T13:00:11+00:00"
    }
   ]
  },
@@ -159,8 +449,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 1
+   "center": 2,
+   "right": 2
   },
   "summary": "תושב אור יהודה, בן 20, עוכב לחקירה בחשד להסתה לאלימות נגד יו\"ר ישר גדי איזנקוט לאחר שפרסם ברשתות החברתיות קריאה לפעולה. הוא נשלח למעצר בית של חמישה ימים. המשטרה פתחה בחקירה בעקבות הדיווח וקיבלה אישור מהפרקליטות.",
   "frames": {
@@ -185,6 +475,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/crime/article/22018042",
     "published": "2026-12-08T05:13:27+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396452",
+    "published": "2026-12-08T05:11:20+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/crime-in-israel/article-917466",
+    "published": "2026-12-08T07:00:39+00:00"
    }
   ]
  },
@@ -204,9 +506,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 2,
-   "right": 3
+   "right": 5
   },
   "summary": "אולריך זיגמונד, מועמד מפלגת 'אלטרנטיבה לגרמניה' (AfD), נבחר לראש ממשלת מדינת סקסוני-אנהלט בסיבוב השני של ההצבעה בפרלמנט המקומי. זו הפעם הראשונה מאז מלחמת העולם השנייה שממשלת ימין קיצוני עולה לשלטון במדינת מחוז גרמנית. זיגמונד זכה ל-44 קולות.",
   "frames": {
@@ -261,6 +563,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/08/afd-ulrich-siegmund-saxony-anhalt-premier/",
     "published": "2026-12-08T11:50:40+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144555",
+    "published": "2026-12-08T11:41:47+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-917499",
+    "published": "2026-12-08T11:48:28+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711425/",
+    "published": "2026-12-08T16:12:03+00:00"
    }
   ]
  },
@@ -484,9 +804,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
-   "center": 2,
-   "right": 2
+   "left": 2,
+   "center": 3,
+   "right": 3
   },
   "summary": "גדי איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה, אך הרכב הקואליציה טרם סוכם. בצלאל סמוטריץ' טען כי בשבועות האחרונים הועלו כמה הצעות להקמת ממשלת אחדות לאומית, שלהן הסכים מחנהו באופן עקרוני - אך גדי איזנקוט דחה אותן.",
   "frames": {
@@ -523,6 +843,24 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1395975",
     "published": "2026-12-06T19:12:41+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2780396/",
+    "published": "2026-12-06T19:20:52+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711083/",
+    "published": "2026-12-06T17:43:11+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkoz26iyqe",
+    "published": "2026-12-06T19:12:34+00:00"
    }
   ]
  },
@@ -810,7 +1148,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 3
   },
@@ -849,6 +1187,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22015816",
     "published": "2026-12-07T15:00:56+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-55cc-ddd5-afe6-5fde56860000",
+    "published": "2026-12-08T14:10:05+00:00"
    }
   ]
  },
@@ -1041,7 +1385,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "הייעוץ המשפטי לממשלה מסר כי היועצת המשפטית לממשלה וצוותה לא מעורבים במשא ומתן להקמת הממשלה ולא מסרו חוות דעת בנושאים הקשורים אליו, לרבות מתווה הגיוס. ההבהרה פורסמה בעקבות פרסומים בתקשורת.",
   "frames": {
@@ -1078,6 +1422,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/bkzcz114eqg",
     "published": "2026-12-07T14:51:06+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699686",
+    "published": "2026-12-07T15:21:02+00:00"
    }
   ]
  },
@@ -1098,8 +1448,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 2,
-   "right": 5
+   "center": 3,
+   "right": 6
   },
   "summary": "שר הביטחון ישראל כץ טען כי הנשיא יצחק הרצוג ביקש מיו״ר ישר גדי איזנקוט להמתין עם הקמת הממשלה, בשל חשש מתקיפה באיראן. בית הנשיא והמפלגה ישר הכחישו את הטענה הזו.",
   "frames": {
@@ -1160,6 +1510,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017632-איזנקוט-הודיע-עלה-בידי-להקים-ממשלה",
     "published": "2026-12-06T19:13:38+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395975",
+    "published": "2026-12-06T19:12:41+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144349",
+    "published": "2026-12-07T07:41:09+00:00"
    }
   ]
  },
@@ -1359,8 +1721,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 2,
-   "right": 5
+   "center": 3,
+   "right": 6
   },
   "summary": "גדי איזנקוט, יו\"ר מפלגת ישר, שוקל האם לבקש ארכה מהנשיא יצחק הרצוג להרכבת ממשלה. ההכרזה המתוכננת לצהריים עוכבה בשל דיונים בתוך סיעת ישר ודרישת יהדות התורה לדחות את ההכרעה עד הכרעת הרבנים.",
   "frames": {
@@ -1421,6 +1783,18 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2780396/",
     "published": "2026-12-06T19:20:52+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+    "published": "2026-12-06T19:10:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/eisenkot-notifies-herzog-he-formed-government-presidents-residence-tells-jns",
+    "published": "2026-12-06T20:10:12+00:00"
    }
   ]
  },
@@ -6803,7 +7177,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 3
   },
   "summary": "צוותי המשא ומתן של ישר! ויהדות התורה ממשיכים במגעים להקמת קואליציה, תוך דיונים סביב תפקידי מפתח כמו יו”ר הכנסת והסדרי גיוס. גדי איזנקוט דחה הצעה שהוגשה על ידי הליכוד, בטענה כי היא אינה משקפת אחדות אמיתית.",
@@ -6841,6 +7215,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/21965405",
     "published": "2026-11-30T13:58:54+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-f10204e035822a1027.htm",
+    "published": "2026-11-29T18:06:00+00:00"
    }
   ]
  },
@@ -6860,7 +7240,7 @@
   "coverage": {
    "left": 1,
    "center": 0,
-   "right": 1
+   "right": 3
   },
   "summary": "בית משפט השלום בירושלים הורה לשחרר בתנאים מגבילים חמישה חשודים בפרסום דברי הסתה בקבוצת 'חדשות הגבעות'. המשטרה מתכוונת לערער על ההחלטה, ושמונה חשודים נעצרו בחשד להסתה לאלימות ופגיעה ברכוש.",
   "frames": {
@@ -6879,6 +7259,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017513-בית-המשפט-הורה-לשחרר-את-עצורי-הגבעות",
     "published": "2026-11-30T16:06:33+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1817210/",
+    "published": "2026-11-30T15:46:09+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/21967297",
+    "published": "2026-11-30T17:37:05+00:00"
    }
   ]
  },
@@ -6898,7 +7290,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 2
   },
@@ -6925,6 +7317,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/international/article-916620",
     "published": "2026-11-30T16:59:10+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html",
+    "published": "2026-11-30T10:54:13+00:00"
    }
   ]
  },
@@ -6944,7 +7342,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "נפתלי בנט, יו\"ר מפלגת ביחד, הצהיר כי ישנה התקדמות במגעים להקמת הממשלה עם 'ישר', כאשר השניים מסוכמים על כ-90% מהנושאים. הוא הדגיש כי עדיין ממתינים למתווה גיוס.",
   "frames": {
@@ -6969,6 +7367,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017511-בנט-מעדכן-על-המגעים-להקמת-הקואליציה",
     "published": "2026-11-30T16:10:49+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21969744",
+    "published": "2026-12-01T07:13:18+00:00"
    }
   ]
  },
@@ -7099,7 +7503,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 1
+   "right": 3
   },
   "summary": "יאיר גולן, יו\"ר מפלגת הדמוקרטים, קרא לגדי איזנקוט, יושב ראש 'ישר', להכריז על הצלחה בהקמת ממשלה. הוא עשה זאת בעקבות דיווחים על כישלון השיחות בין נתניהו לאיזנקוט, כאשר יו\"ר ישראל ביתנו הביע אופטימיות זהירה לגבי הקמת ממשלה.",
   "frames": {
@@ -7124,6 +7528,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017484-גולן-קורא-לאיזנקוט-הכרז-מיד-עלה-בידי",
     "published": "2026-11-30T12:26:49+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1816549/",
+    "published": "2026-11-30T12:31:15+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143076",
+    "published": "2026-11-29T12:28:00+00:00"
    }
   ]
  },
@@ -7180,9 +7596,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 1
+   "left": 2,
+   "center": 3,
+   "right": 2
   },
   "summary": "בעקבות תלונה שהוגשה, פשטה המשטרה על בתיהם של 11 נערים בחולון ונעצרו בחשד למעורבות במעשים מיניים כלפי נערה כבת ה-14. החקירה הסמויה נמשכה כשבועיים והחלה לאחר שהנערה דיווחה באמצעות יועצת בית הספר.",
   "frames": {
@@ -7207,6 +7623,30 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017456-זעזוע-בחולון-11-נעצרו-בחשד-לאונס-קבוצתי",
     "published": "2026-11-30T08:33:18+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2b26-d839-a9bf-2f2ed3780000",
+    "published": "2026-11-30T06:41:03+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393943",
+    "published": "2026-11-30T17:45:27+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709926/",
+    "published": "2026-11-30T06:20:06+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/21961167",
+    "published": "2026-11-30T05:47:04+00:00"
    }
   ]
  },
@@ -7389,7 +7829,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 0
+   "right": 2
   },
   "summary": "ועדות בכנסת אישרו לקריאה ראשונה ביטול שני חוקים שעברו בכנסת הקודמת: החוק להחלשת היועץ המשפטי לממשלה והחוק לפוליטיזציה של הוועדה לבחירת שופטים. הדיונים צפויים להתקיים היום, וכוללים גם סוגיות נוספות כמו הגבלת כהונת רה\"מ וועדת חקירה ל-7 באוקטובר.",
   "frames": {
@@ -7408,6 +7848,18 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383963753",
     "published": "2026-11-30T08:20:14+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21968716",
+    "published": "2026-11-30T21:33:52+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143245",
+    "published": "2026-11-30T10:54:06+00:00"
    }
   ]
  },
@@ -7428,7 +7880,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 2,
+   "center": 3,
    "right": 1
   },
   "summary": "שמונה חשודים, בני 18–32 תושבי רחבי הארץ, נעצרו בחשד לפרסום דברי הסתה במסווה של פרסומים חדשותיים בקבוצת 'חדשות הגבעות', הפועלת ברשתות חברתיות. החקירה בוצעה בשיתוף המשטרה ושב\"כ, ונמשכה מספר חודשים.",
@@ -7466,6 +7918,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/crime/article/21961257",
     "published": "2026-11-30T06:19:37+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/byldd091xl",
+    "published": "2026-11-30T11:31:41+00:00"
    }
   ]
  },
@@ -7486,8 +7944,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 1
+   "center": 2,
+   "right": 2
   },
   "summary": "בכירי מועצת השלום צפויים להציג לנשיא טראמפ הערכה על יישום תוכנית השלום לעזה, לאחר דיון בקבינט המדיני-ביטחוני בישראל. הדיון עוסק בקידום התוכנית, כולל הכנסת כוח יצוב בינלאומי לרצועה ויציאת פלסטינים להכשרה במצרים.",
   "frames": {
@@ -7512,6 +7970,18 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/defense-news/article-916447",
     "published": "2026-11-29T11:35:44+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1gc9cojxe",
+    "published": "2026-12-01T05:57:46+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21969131",
+    "published": "2026-12-01T02:26:56+00:00"
    }
   ]
  },
@@ -7532,8 +8002,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 0,
-   "right": 1
+   "center": 1,
+   "right": 2
   },
   "summary": "השר לביטחון לאומי, איתמר בן גביר, מנע מהמפכ״ל דני לוי להשתתף בכנס האינטרפול בהונג קונג. המפכ״ל פנה לראש הממשלה בנימין נתניהו וכן לנשיא יצחק הרצוג ולגורמים נוספים בדרג המדיני, בבקשה שיאשרו את השתתפותו. ישראל היום מדווח כי ראש הממשלה תומך בהחלטתו של השר.",
   "frames": {
@@ -7558,6 +8028,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/21959153",
     "published": "2026-11-29T16:29:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383963670",
+    "published": "2026-11-29T18:22:27+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017426-נתניהו-ובן-גביר-בהודעה-משותפת-נגד-המפכל",
+    "published": "2026-11-29T19:49:56+00:00"
    }
   ]
  },
@@ -7647,9 +8129,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "הקבינט המדיני-ביטחוני אישר פיילוט ראשון של כוח ייצוב בינלאומי (ISF) ברצועת עזה. משימת הכוח היא פירוק חמאס מנשקו, ובהמשך שיקום הרצועה. חלק מהמקורות מציינים כי הכנסת הכוח נעשתה על רקע לחץ אמריקני.",
   "frames": {
@@ -7686,6 +8168,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/geopolitics/article/21960135",
     "published": "2026-11-29T19:14:41+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/709921/",
+    "published": "2026-11-30T06:06:25+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017368-הקבינט-צפוי-לאשר-כניסת-כוח-רב-לאומי-לעזה",
+    "published": "2026-11-29T13:33:46+00:00"
    }
   ]
  },
@@ -7707,7 +8201,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "קדרי סמארה הואשם בגרימת מוות בכוונה לאחר שרצח את נתנאל שוקרון בפיגוע בערב יום כיפור. זוהי הפעם הראשונה מאז תיקון הצו במאי 2026 שהתביעה הצבאית תדרוש עונש מוות, ושירות בתי הסוהר החל בהכנות ליישומו.",
   "frames": {
@@ -7756,6 +8250,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/hkcmfbo1xe",
     "published": "2026-11-30T15:01:22+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1814439/",
+    "published": "2026-11-29T14:21:17+00:00"
    }
   ]
  },
@@ -8263,7 +8763,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
    "right": 1
   },
@@ -8296,6 +8796,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/other/article/21951248",
     "published": "2026-11-28T19:02:00+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+    "published": "2026-11-29T01:41:18+00:00"
    }
   ]
  },

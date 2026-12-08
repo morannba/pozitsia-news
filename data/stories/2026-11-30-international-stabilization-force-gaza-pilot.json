@@ -21,13 +21,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 20,
-    "c": 60,
-    "r": 20,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 3,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -85,8 +85,30 @@
       "author": "שירית אביטן כהן",
       "published": "2026-11-29T19:14:41+00:00",
       "angle": "ישראל היום מדגיש את דרישת מועצת השלום להכנסת כוחות רב-לאומיים ואת פירוק חמאס."
+    },
+    {
+      "source": "davar",
+      "title": "הקבינט אישר: כוח הייצוב הבינלאומי יפעל בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/709921/",
+      "author": "",
+      "published": "2026-11-30T06:06:25+00:00",
+      "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "הקבינט צפוי לאשר כניסת כוח רב לאומי לעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017368-הקבינט-צפוי-לאשר-כניסת-כוח-רב-לאומי-לעזה",
+      "author": "",
+      "published": "2026-11-29T13:33:46+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T08:12",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 38,
-    "c": 24,
-    "r": 38,
+    "l": 36,
+    "c": 19,
+    "r": 45,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 2,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -116,8 +116,40 @@
       "author": "ErezL",
       "published": "2026-12-08T11:50:40+00:00",
       "angle": "Israel Hayom English מתאר את האירוע כ'השתלטות של הימין הקיצוני על מדינת גרמניה'."
+    },
+    {
+      "source": "inn",
+      "title": "לראשונה ממלחמת העולם השנייה: הימין הקיצוני עלה לשלטון במדינת מחוז בגרמניה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144555",
+      "author": "",
+      "published": "2026-12-08T11:41:47+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "אולריך זיגמונד נבחר לראשות סקסוני-אנהאלט: ראש ממשל ימין קיצוני ראשון מאז מלחמת העולם השנייה",
+      "title_orig": "AfD's Siegmund elected Saxony-Anhalt premier, becoming country's first far Right leader since WWII",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-917499",
+      "author": "",
+      "published": "2026-12-08T11:48:28+00:00",
+      "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "לראשונה בגרמניה: ראש ממשלה ממפלגת 'אלטרנטיבה לגרמניה' באחת ממדינות המחוז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711425/",
+      "author": "",
+      "published": "2026-12-08T16:12:03+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T14:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

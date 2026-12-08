@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 22,
-    "c": 22,
-    "r": 56,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
       "left": 2,
-      "center": 2,
-      "right": 5
+      "center": 3,
+      "right": 6
     }
   },
   "image": {
@@ -126,10 +126,30 @@
       "author": "",
       "published": "2026-12-06T19:13:38+00:00",
       "angle": ""
+    },
+    {
+      "source": "maariv",
+      "title": "איזנקוט הודיע להרצוג כי עלה בידו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1395975",
+      "author": "",
+      "published": "2026-12-06T19:12:41+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "איזנקוט הודיע \"עלה בידי\": מתי תושבע הממשלה ומה צריך לקרות עד אז?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144349",
+      "author": "",
+      "published": "2026-12-07T07:41:09+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
   "auto": true,
-  "updated_at": "2026-12-08T14:37",
-  "backfilled_at": "2026-12-08T14:37"
+  "updated_at": "2026-12-08T20:44",
+  "backfilled_at": "2026-12-08T20:44"
 }

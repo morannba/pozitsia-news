@@ -21,13 +21,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -105,9 +105,20 @@
       "author": "",
       "published": "2026-11-30T15:01:22+00:00",
       "angle": "ynet מדגיש את האפשרות להוצאה להורג ואת התעמתות השר בן גביר בדיון."
+    },
+    {
+      "source": "c14",
+      "title": "לראשונה: הפרקליטות הצבאית תדרוש עונש מוות למחבל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1814439/",
+      "author": "",
+      "published": "2026-11-29T14:21:17+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T08:12",
   "auto": true,
-  "updated_at": "2026-12-07T08:30"
+  "updated_at": "2026-12-08T20:54",
+  "backfilled_at": "2026-12-08T20:54"
 }

@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
-      "left": 1,
-      "center": 2,
-      "right": 2
+      "left": 2,
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -86,10 +86,40 @@
       "author": "",
       "published": "2026-12-06T19:12:41+00:00",
       "angle": ""
+    },
+    {
+      "source": "jdn",
+      "title": "גדי איזנקוט הודיע להרצוג – \"עלה בידי\" להרכיב את הממשלה ה-38",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2780396/",
+      "author": "",
+      "published": "2026-12-06T19:20:52+00:00",
+      "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "גדי איזנקוט הודיע לנשיא המדינה כי עלה בידו להרכיב ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711083/",
+      "author": "",
+      "published": "2026-12-06T17:43:11+00:00",
+      "angle": ""
+    },
+    {
+      "source": "ynet",
+      "title": "עלה בידו: איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hkoz26iyqe",
+      "author": "",
+      "published": "2026-12-06T19:12:34+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T12:09",
   "auto": true,
-  "updated_at": "2026-12-08T14:37",
-  "backfilled_at": "2026-12-08T14:37"
+  "updated_at": "2026-12-08T20:44",
+  "backfilled_at": "2026-12-08T20:44"
 }
