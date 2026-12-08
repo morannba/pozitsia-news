@@ -22,13 +22,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 67,
-    "r": 0,
+    "l": 17,
+    "c": 66,
+    "r": 17,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 0
+      "center": 4,
+      "right": 1
     }
   },
   "image": {
@@ -66,8 +66,40 @@
       "author": "",
       "published": "2026-12-03T09:05:04+00:00",
       "angle": "ynet מתייחסת ללחץ ביהדות התורה להגיע להסכם בהקדם."
+    },
+    {
+      "source": "n12",
+      "title": "מתווה הגיוס של איזנקוט ויהדות התורה: חוק יסוד השירות וגיוס חרדים שלא לומדים תורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-925a365375242a1026.htm",
+      "author": "",
+      "published": "2026-12-04T19:58:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "גורם ביהדות התורה: \"צריך זמן כדי לשכנע את הרבנים שאכן מדובר במתווה טוב. זה לוקח זמן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1143890",
+      "author": "",
+      "published": "2026-12-03T14:54:15+00:00",
+      "angle": ""
+    },
+    {
+      "source": "walla",
+      "title": "בדרך לממשלה? מתווה הגיוס השלישי ממתין להכרעת הרבנים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383964420",
+      "author": "",
+      "published": "2026-12-03T10:54:00+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-03T15:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T00:04",
+  "backfilled_at": "2026-12-08T00:04"
 }

@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 22,
+    "c": 34,
+    "r": 44,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -116,8 +116,20 @@
       "author": "",
       "published": "2026-12-02T21:35:33+00:00",
       "angle": ""
+    },
+    {
+      "source": "jns",
+      "title": "נתניהו שולל תמיכה בממשלת מיעוט שתלויה ברשימה המשותפת",
+      "title_orig": "Bennett rules out backing minority government that relies on Joint List",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/bennett-rules-out-backing-minority-government-that-relies-on-joint-list",
+      "author": "",
+      "published": "2026-12-02T20:01:24+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-03T06:34",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T00:04",
+  "backfilled_at": "2026-12-08T00:04"
 }

@@ -22,13 +22,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 27,
-    "c": 55,
-    "r": 18,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
       "left": 3,
       "center": 6,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -146,10 +146,20 @@
       "author": "",
       "published": "2026-12-05T06:57:50+00:00",
       "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "הדובר החדש: השגריר של טראמפ שוב משנה תפקיד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998673",
+      "author": "",
+      "published": "2026-12-05T02:25:05+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T15:27",
   "auto": true,
-  "updated_at": "2026-12-07T13:45",
-  "backfilled_at": "2026-12-07T13:45"
+  "updated_at": "2026-12-07T23:47",
+  "backfilled_at": "2026-12-07T23:47"
 }

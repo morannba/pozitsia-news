@@ -22,12 +22,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 33,
-    "c": 17,
-    "r": 50,
+    "l": 38,
+    "c": 24,
+    "r": 38,
     "count": {
-      "left": 2,
-      "center": 1,
+      "left": 3,
+      "center": 2,
       "right": 3
     }
   },
@@ -96,10 +96,30 @@
       "author": "",
       "published": "2026-12-06T05:15:04+00:00",
       "angle": ""
+    },
+    {
+      "source": "maariv",
+      "title": "מסתמן: איזנקוט יתקשר לנשיא הרצוג בשעות הקרבות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1395900",
+      "author": "",
+      "published": "2026-12-06T15:32:34+00:00",
+      "angle": ""
+    },
+    {
+      "source": "nyt",
+      "title": "אייזנקוט בדרך להקמת ממשלה חדשה ללא נתניהו",
+      "title_orig": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+      "author": "",
+      "published": "2026-12-05T15:28:03+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T07:54",
   "auto": true,
-  "updated_at": "2026-12-07T13:54",
-  "backfilled_at": "2026-12-07T13:54"
+  "updated_at": "2026-12-07T23:48",
+  "backfilled_at": "2026-12-07T23:48"
 }

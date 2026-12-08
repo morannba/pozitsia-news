@@ -19,11 +19,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 67,
+    "r": 33,
     "count": {
       "left": 0,
-      "center": 1,
+      "center": 2,
       "right": 1
     }
   },
@@ -52,8 +52,20 @@
       "author": "",
       "published": "2026-12-02T19:28:43+00:00",
       "angle": "ערוץ 7 מדגיש את עמדתו של בנט בנוגע ל'שונאי ישראל' ולחיילים."
+    },
+    {
+      "source": "ynet",
+      "title": "גילינו את ברית המשרתים. משרתים את הציבור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hkmxpu1l7g",
+      "author": "",
+      "published": "2026-12-03T23:59:00+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-03T06:34",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T00:04",
+  "backfilled_at": "2026-12-08T00:04"
 }

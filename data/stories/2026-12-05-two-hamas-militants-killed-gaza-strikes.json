@@ -22,11 +22,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 33,
-    "r": 67,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
-      "left": 0,
+      "left": 2,
       "center": 2,
       "right": 4
     }
@@ -96,10 +96,30 @@
       "author": "",
       "published": "2026-12-06T04:05:32+00:00",
       "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "ישראל תקפה את נאפז סביח, ראש הזרוע הצבאית של חמאס ברצועת עזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/710939/",
+      "author": "",
+      "published": "2026-12-06T04:53:08+00:00",
+      "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "דיווחים ברצועה: הרוג בתקיפה ישראלית בעיר עזה; צה\"ל: תקפנו בכיר בחמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-06/ty-article/000001a2-498b-dd1f-a9a3-cdaf63e20000",
+      "author": "",
+      "published": "2026-12-06T04:15:53+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T23:39",
   "auto": true,
-  "updated_at": "2026-12-07T13:45",
-  "backfilled_at": "2026-12-07T13:45"
+  "updated_at": "2026-12-07T23:47",
+  "backfilled_at": "2026-12-07T23:47"
 }

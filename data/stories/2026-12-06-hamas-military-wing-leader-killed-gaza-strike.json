@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 29,
-    "c": 14,
-    "r": 57,
+    "l": 25,
+    "c": 13,
+    "r": 62,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -106,10 +106,20 @@
       "author": "",
       "published": "2026-12-07T05:49:37+00:00",
       "angle": ""
+    },
+    {
+      "source": "jns",
+      "title": "מפקד חמאס שנפגע היה מעורב בחטיפת סמל ראשון אורן שאול, כך צה\"ל",
+      "title_orig": "Slain Hamas commander was involved in abduction of Staff Sgt. Oron Shaul, IDF says",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/slain-hamas-commander-was-involved-in-abduction-of-staff-sgt-oron-shaul-idf-says",
+      "author": "",
+      "published": "2026-12-07T07:09:23+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-06T21:00",
   "auto": true,
-  "updated_at": "2026-12-07T13:45",
-  "backfilled_at": "2026-12-07T13:45"
+  "updated_at": "2026-12-07T23:47",
+  "backfilled_at": "2026-12-07T23:47"
 }

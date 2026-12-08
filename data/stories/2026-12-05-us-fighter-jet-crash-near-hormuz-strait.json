@@ -22,13 +22,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 27,
-    "c": 28,
-    "r": 45,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 3,
       "center": 3,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -146,10 +146,20 @@
       "author": "",
       "published": "2026-12-05T07:24:13+00:00",
       "angle": ""
+    },
+    {
+      "source": "nypost",
+      "title": "איראן משנה את גרסתה בנוגע להפלת מטוס F-16 אמריקאי ליד מצרי הורמוז – כעת טוענת שירושלים הפילה אותו בטעות",
+      "title_orig": "Iran changes its tune on downed US F-16 near Strait of Hormuz — now claiming American friendly fire",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+      "author": "",
+      "published": "2026-12-05T15:00:16+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-05T15:27",
   "auto": true,
-  "updated_at": "2026-12-07T13:45",
-  "backfilled_at": "2026-12-07T13:45"
+  "updated_at": "2026-12-07T23:47",
+  "backfilled_at": "2026-12-07T23:47"
 }

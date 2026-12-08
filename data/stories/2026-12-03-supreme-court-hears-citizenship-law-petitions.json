@@ -22,13 +22,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 33,
+    "l": 25,
     "c": 0,
-    "r": 67,
+    "r": 75,
     "count": {
       "left": 1,
       "center": 0,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -66,8 +66,20 @@
       "author": "",
       "published": "2026-12-03T07:46:30+00:00",
       "angle": "ערוץ 7 מתאר את הדיון כהתערבות בחקיקה ביטחונית ומתייחס לעותרים כאל ארגוני שמאל."
+    },
+    {
+      "source": "c14",
+      "title": "חוק איחוד המשפחות חוזר לבג\"ץ: המחלוקת הביטחונית והמשפטית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1823180/",
+      "author": "",
+      "published": "2026-12-03T08:17:42+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-03T10:52",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-07T23:48",
+  "backfilled_at": "2026-12-07T23:48"
 }

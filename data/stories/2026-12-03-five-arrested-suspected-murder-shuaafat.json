@@ -22,11 +22,11 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 0,
+    "l": 33,
     "c": 0,
-    "r": 100,
+    "r": 67,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 0,
       "right": 2
     }
@@ -56,8 +56,20 @@
       "author": "לידור סולטן",
       "published": "2026-12-03T10:58:47+00:00",
       "angle": "הכתבה מתמקדת במעצר החשודים ובפעילות המשטרה."
+    },
+    {
+      "source": "haaretz",
+      "title": "חמישה נעצרו בחשד למעורבות ברצח הילד במחנה הפליטים שועפט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-12-03/ty-article/000001a2-3b84-d4e3-a3a6-fbaf8e390000",
+      "author": "",
+      "published": "2026-12-03T10:49:28+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-03T15:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T00:04",
+  "backfilled_at": "2026-12-08T00:04"
 }

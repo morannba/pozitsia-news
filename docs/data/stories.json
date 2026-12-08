@@ -1,30 +1,235 @@
 [
  {
-  "id": "2026-12-07-us-f-16-crashes-in-strait-of",
-  "date": "2026-12-07",
-  "url": "https://pozitsia.co.il/story/2026-12-07-us-f-16-crashes-in-strait-of.html",
-  "title": "מטוס קרב אמריקני התרסק במצר הורמוז: הפנטגון חוקר 'זיהוי מטרות שגוי'",
-  "tag": "ביטחון · ארה\"ב · אירועים בינלאומיים",
+  "id": "2026-12-08-new-york-times-acquires-letterboxd",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-new-york-times-acquires-letterboxd.html",
+  "title": "ניו יורק טיימס רוכשת את רשת הקולנוע לטרבוקס תמורת 330 מיליון דולר",
+  "tag": "תרבות · עסקים",
   "entities": [
-   "הפנטגון",
-   "איראן",
-   "מצר הורמוז",
-   "ארצות הברית",
-   "צבא ארה\"ב",
-   "המפקדה המרכזית של הכוחות המזוינים האיראניים"
+   "ניו יורק טיימס",
+   "לטרבוקס",
+   "מֶרֵדִיטְ' קוֹפּיט לֶווִיין"
   ],
-  "disagreement": 7,
+  "disagreement": 4,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "חברת ניו יורק טיימס הודיעה על רכישת הרשת החברתית לטרבוקס, המאפשרת למשתמשים לתעד ולדרג סרטים, תמורת 330 מיליון דולר. העסקה צפויה להסתיים ברבעון הראשון של שנת 2027 ותצרף כ-35 מיליון משתמשים חודשיים למוצרי העיתון.",
+  "frames": {
+   "left": "הניו יורק טיימס רוכשת את לטרבוקס כחלק מאסטרטגיה לפיתוח מוצרים פופולריים כתוספת לתוכן החדשותי, במטרה להרחיב משמעותית את פעילות הפרסום הדיגיטלי שלה.",
+   "right": "הניו יורק טיימס מרחיבה את פעילותה העסקית מעבר לעולם העיתונות המסורתי ומחפשת מקורות הכנסה שאינם תלויים בצריכת חדשות, זאת על רקע שינויים בהרגלי צריכת החדשות ותחרות גוברת מצד ענקיות הטכנולוגיה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/gallery/media/2026-12-07/ty-article/.premium/000001a2-50f4-db98-adae-fff4ac340000",
+    "published": "2026-12-07T15:43:43+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+    "published": "2026-12-07T14:36:36+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22015016",
+    "published": "2026-12-07T13:58:03+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-doctor-accused-of-sexual-assault-soldier-medical",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-doctor-accused-of-sexual-assault-soldier-medical.html",
+  "title": "רופא מואשם במעשים מגונים בחיילת בעת בדיקה רפואית",
+  "tag": "פלילים · צבא",
+  "entities": [
+   "אמין אל טלקאת",
+   "חיילת",
+   "בית משפט השלום בבאר שבע",
+   "פרקליטות המדינה",
+   "מרפאה באשקלון",
+   "צה\"ל"
+  ],
+  "disagreement": 0,
   "coverage": {
    "left": 0,
    "center": 3,
    "right": 1
   },
-  "summary": "מטוס קרב אמריקני מסוג F-16 התרסק במצר הורמוז ביום שישי. הפנטגון מסר כי המטוס הופל כתוצאה מ'זיהוי מטרות שגוי מצד כלי טיס אמריקני אחר'. הטייס חולץ על ידי כלי שיט בלתי מאויש, ואיראן טענה שהשתלטה עליו.",
+  "summary": "רופא בשם אמין אל טלקאת (39) מערערה בנגב, שעבד במרפאה באשקלון, הואשם בביצוע מעשים מגונים בחיילת במסווה של בדיקה רפואית. הפרקליטות הגישה לבית משפט השלום בבאר שבע כתב אישום נגדו בשתי עבירות של מעשה מגונה בהסכמה שהושגה במרמה.",
   "frames": {
    "left": "",
-   "right": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות."
+   "right": "הכתבות מתמקדות בעובדות האירוע ופרטי כתב האישום, תוך ציון העובדה שהרופא נחקר על ידי תחנת משטרת אשקלון. הכתבה מציינת את פרטי הבדיקות שביצע הרופא בחיילת."
   },
   "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396251",
+    "published": "2026-12-07T13:12:32+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964946",
+    "published": "2026-12-07T13:06:02+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjcd5mnl7e",
+    "published": "2026-12-07T12:51:08+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22014468",
+    "published": "2026-12-07T12:53:07+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-attorney-general-denies-coalition-negotiations",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-attorney-general-denies-coalition-negotiations.html",
+  "title": "היועמ״שית מכחישה מעורבות במשא ומתן הקואליציוני סביב מתווה הגיוס",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גלעד מורג",
+   "יונתן זינדל",
+   "גלי בהרב מיארה",
+   "משרד המשפטים",
+   "יהדות התורה",
+   "איזנקוט"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "הייעוץ המשפטי לממשלה מסר כי היועצת המשפטית לממשלה וצוותה לא מעורבים במשא ומתן להקמת הממשלה ולא מסרו חוות דעת בנושאים הקשורים אליו, לרבות מתווה הגיוס. ההבהרה פורסמה בעקבות פרסומים בתקשורת.",
+  "frames": {
+   "left": "",
+   "right": "הפרסום בא על רקע סערה פוליטית ומשפטית סביב מתווה הגיוס המוצע לסיעות החרדיות."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396320",
+    "published": "2026-12-07T15:15:38+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2781390/",
+    "published": "2026-12-07T15:51:32+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144425",
+    "published": "2026-12-07T15:34:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018156-היועמשית-מכחישה-לא-התעסקתי-בחוק-הגיוס-של",
+    "published": "2026-12-07T15:24:54+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-herzog-eisenkot-katz-government-formation-dispute",
+  "date": "2026-12-08",
+  "url": "https://pozitsia.co.il/story/2026-12-08-herzog-eisenkot-katz-government-formation-dispute.html",
+  "title": "הרצוג והרכב ממשלת ישר: טענות סותרות בין כץ לאיזנקוט",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "יצחק הרצוג",
+   "גדי איזנקוט",
+   "ישראל כץ",
+   "מפלגת ישר",
+   "איראן",
+   "דונלד טראמפ"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "שר הביטחון ישראל כץ טען כי הנשיא יצחק הרצוג ביקש מיו״ר ישר גדי איזנקוט להמתין עם הקמת הממשלה, בשל חשש מתקיפה באיראן. בית הנשיא והמפלגה ישר הכחישו את הטענה הזו.",
+  "frames": {
+   "left": "הטענות של כץ משמשות להכחשת מעורבות נשיאותית בהקמת הממשלה, ומוצגת כניסיון לפגוע ביושר ההליכים הפוליטיים. איזנקוט מואשם בניסיון למנוע תקיפה באיראן.",
+   "right": "איזנקוט מואשם בהאצת הקמת הממשלה כדי לסכל אפשרות של תקיפה ישראלית-אמריקנית. כץ טוען שההחלטה להקים ממשלה שתתבסס על מפלגות ערביות תוביל לחשיפת מדינת ישראל לסכנות."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.premium/000001a2-4fca-dee8-a5be-efeee0de0000",
+    "published": "2026-12-07T09:20:38+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711175/",
+    "published": "2026-12-07T08:45:05+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkm00zg4gqe",
+    "published": "2026-12-07T08:49:11+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1829271/",
+    "published": "2026-12-07T08:37:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-07-us-f-16-crashes-in-strait-of",
+  "date": "2026-12-07",
+  "url": "https://pozitsia.co.il/story/2026-12-07-us-f-16-crashes-in-strait-of.html",
+  "title": "מטוס F-16 אמריקני התרסק במצר הורמוז; צבא ארה\"ב: הטייס חולץ",
+  "tag": "ביטחון · מזרח התיכון",
+  "entities": [
+   "פיקוד המרכז האמריקאי (סנטקום)",
+   "עומאן",
+   "וול סטריט ג'ורנל",
+   "מפקדה מרכזית של הכוחות המזוינים באיראן",
+   "איראן",
+   "דונאלד טראמפ"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 4
+  },
+  "summary": "מטוס קרב אמריקני מדגם F-16 התרסק סמוך למצר הורמוז, ליד עומאן. הטייס נטש את המטוס וחולץ בשלום על ידי כלי שיט בלתי מאויש של צבא ארה\"ב. הנסיבות שהובילו להתרסקות עדיין בחקירה.",
+  "frames": {
+   "left": "הארץ מדווח כי לפי סוכנות הידיעות האיראנית הרשמית למחצה, מאהר, המטוס הופל באמצעות מערכת ההגנה האווירית \"15 חורדאד\".",
+   "right": "ישראל היום וסרוגים מדווחים כי לפי בדיקה ראשונית, מטוס הקרב נפגע מאש ידידותית של מטוס קרב אמריקני אחר. New York Post מציינים שהתרסקות המטוס התרחשה בעקבות שיגור כטב\"מים וטילים איראניים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-05/ty-article/.premium/000001a2-436f-d919-afbb-d3efc3220000",
+    "published": "2026-12-05T00:23:52+00:00"
+   },
    {
     "outlet": "toi",
     "lean": "center",
@@ -48,6 +253,24 @@
     "lean": "right",
     "link": "https://nypost.com/2026/12/06/world-news/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says/",
     "published": "2026-12-07T04:28:42+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017918-מטוס-קרב-אמריקני-התרסק-במצר-הורמוז",
+    "published": "2026-12-05T15:42:28+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22001610",
+    "published": "2026-12-05T18:12:48+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144124",
+    "published": "2026-12-06T01:59:25+00:00"
    }
   ]
  },
@@ -464,7 +687,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 4
+   "right": 5
   },
   "summary": "ראש הזרוע הצבאית של חמאס, נאפיד סביח, נהרג בתקיפה בעיר עזה. צה\"ל ושב\"כ אישרו את החיסול, ובהתאם לדיווחים פלסטיניים, גם ראש אגף הפיקוח בזרוע הצבאית של חמאס, פעיל בארגון וילד בן שש נהרגו בתקיפה. סביח הוא ראש הזרוע החמישי שמסתלק מאז תחילת המלחמה.",
   "frames": {
@@ -513,6 +736,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/defense-news/article-917348",
     "published": "2026-12-07T05:49:37+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/slain-hamas-commander-was-involved-in-abduction-of-staff-sgt-oron-shaul-idf-says",
+    "published": "2026-12-07T07:09:23+00:00"
    }
   ]
  },
@@ -533,8 +762,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 1,
-   "right": 2
+   "center": 3,
+   "right": 3
   },
   "summary": "ששת חברי הכנסת מסיעת 'ביחד' הצטרפו לסיעת 'ישר' בראשות גדי איזנקוט. לאחר המיזוג תמנה סיעת 'ישר' 27 חברי כנסת, מספר זהה לגודלה של הליכוד. יאיר לפיד חוזר לפעול במסגרת מפלגת 'יש עתיד', ונפתלי בנט יישאר לבדו.",
   "frames": {
@@ -571,6 +800,24 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917213",
     "published": "2026-12-05T23:42:05+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/",
+    "published": "2026-12-06T00:37:27+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395655",
+    "published": "2026-12-05T21:24:35+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2779846/",
+    "published": "2026-12-06T00:44:22+00:00"
    }
   ]
  },
@@ -648,9 +895,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "תצפיתניות זיהו שישה חמושים במרחב האבטחה בדרום סוריה, מול דרום הגולן. החוליה התקרבה לגדר כדי לבצע פיגוע בשטח ישראל וחוסלה בצד הסורי של הגבול. מסוק אפאצ'י נפגע מאש המחבלים במהלך האירוע.",
   "frames": {
@@ -681,6 +928,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144027",
     "published": "2026-12-04T12:41:48+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710795/",
+    "published": "2026-12-04T11:56:42+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1825723/",
+    "published": "2026-12-04T12:58:56+00:00"
    }
   ]
  },
@@ -880,7 +1139,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 2,
    "center": 2,
    "right": 4
   },
@@ -925,6 +1184,18 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/sjshn8geqe",
     "published": "2026-12-06T04:05:32+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710939/",
+    "published": "2026-12-06T04:53:08+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-06/ty-article/000001a2-498b-dd1f-a9a3-cdaf63e20000",
+    "published": "2026-12-06T04:15:53+00:00"
    }
   ]
  },
@@ -1044,7 +1315,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 2
+   "right": 3
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ מינה את שגריר ארה\"ב באו\"ם, מייק וולץ, לדובר הבית הלבן. המינוי ייכנס לתוקף ב-1 בינואר 2027, לאחר עזיבתה של קרוליין לוויט והדחתה של קייטי זכריה.",
   "frames": {
@@ -1117,6 +1388,12 @@
     "lean": "left",
     "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
     "published": "2026-12-05T06:57:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998673",
+    "published": "2026-12-05T02:25:05+00:00"
    }
   ]
  },
@@ -1208,7 +1485,7 @@
   "coverage": {
    "left": 3,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "מטוס קרב אמריקני מסוג F-16 התרסק סמוך למצר הורמוז, והטייס חולץ. נסיבות ההתרסקות נמצאות בחקירה.",
   "frames": {
@@ -1281,6 +1558,12 @@
     "lean": "left",
     "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
     "published": "2026-12-05T07:24:13+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+    "published": "2026-12-05T15:00:16+00:00"
    }
   ]
  },
@@ -1416,8 +1699,8 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 1,
+   "left": 3,
+   "center": 2,
    "right": 3
   },
   "summary": "המועמד להרכבת הממשלה, גדי איזנקוט, נפגש עם נשיא המדינה יצחק הרצוג ל'פגישת עדכון', יומיים לפני פקיעת המנדט שהוענקה לו. הפגישה התקיימה במקביל למגעים מול יהדות התורה בנוגע לחוק הגיוס, אשר טרם הבשילו.",
@@ -1461,6 +1744,18 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/710944/",
     "published": "2026-12-06T05:15:04+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1395900",
+    "published": "2026-12-06T15:32:34+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+    "published": "2026-12-05T15:28:03+00:00"
    }
   ]
  },
@@ -2247,7 +2542,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 2,
    "center": 1,
    "right": 1
   },
@@ -2268,6 +2563,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/21994060",
     "published": "2026-12-03T18:15:32+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/710474/",
+    "published": "2026-12-02T19:32:03+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-3830-d839-a9bf-3e386bb30000",
+    "published": "2026-12-02T19:28:22+00:00"
    }
   ]
  },
@@ -2517,7 +2824,7 @@
   ],
   "disagreement": 0,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 0,
    "right": 2
   },
@@ -2538,6 +2845,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/crime/article/21989380",
     "published": "2026-12-03T10:58:47+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-03/ty-article/000001a2-3b84-d4e3-a3a6-fbaf8e390000",
+    "published": "2026-12-03T10:49:28+00:00"
    }
   ]
  },
@@ -2557,9 +2870,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "על רקע הפיצול בסיעת 'ביחד', אביגדור ליברמן קרא לחברי הליכוד להדיח את בנימין נתניהו ולהקים ממשלת אחדות. ח״כ אופיר כץ מהליכוד השיב לליברמן וכינה אותו 'מטרלל מדינה'.",
   "frames": {
@@ -2584,6 +2897,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101017797-בליכוד-מגיבים-להצעת-ליברמן-להדיח-את",
     "published": "2026-12-03T09:24:59+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916973",
+    "published": "2026-12-03T12:24:53+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-03/ty-article/000001a2-3af3-d4e3-a3a6-fbfbca690000",
+    "published": "2026-12-03T08:32:37+00:00"
    }
   ]
  },
@@ -2604,8 +2929,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 0
+   "center": 4,
+   "right": 1
   },
   "summary": "הושג מתווה גיוס בין יהדות התורה לישר, ויובא לאישור רבנים. הדיין יחיאל נדל הסיר את עצמו מהמתווה בשל חשש שלא יקבל את אישור בג\"ץ. המתווה כולל לפי מקורות הסכמות מרחיקות לכת ולוחות זמנים.",
   "frames": {
@@ -2630,6 +2955,24 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/b1edqi0kqx",
     "published": "2026-12-03T09:05:04+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-925a365375242a1026.htm",
+    "published": "2026-12-04T19:58:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1143890",
+    "published": "2026-12-03T14:54:15+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964420",
+    "published": "2026-12-03T10:54:00+00:00"
    }
   ]
  },
@@ -2689,7 +3032,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
    "right": 1
   },
@@ -2716,6 +3059,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21986690",
     "published": "2026-12-03T05:38:56+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/000001a2-2f4f-d763-a5aa-6fffab310000",
+    "published": "2026-12-01T02:12:54+00:00"
    }
   ]
  },
@@ -2852,7 +3201,7 @@
   "coverage": {
    "left": 1,
    "center": 0,
-   "right": 2
+   "right": 3
   },
   "summary": "בית המשפט העליון (בג״ץ) דן היום (חמישי) בעתירות נגד חוק האזרחות והכניסה לישראל, המגביל את האפשרות לאיחוד משפחות בישראל. הדיון מתקיים בפני הרכב מורחב של שבעה שופטים וצפויה שידור חי.",
   "frames": {
@@ -2877,6 +3226,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143781",
     "published": "2026-12-03T07:46:30+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1823180/",
+    "published": "2026-12-03T08:17:42+00:00"
    }
   ]
  },
@@ -2939,7 +3294,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 1
   },
   "summary": "נפתלי בנט אמר כי \"משתמטים מקבלים יותר מאלה שמשרתים - הרבה יותר\". הכתבה פורסמה באתר מעריב.",
@@ -2959,6 +3314,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143714",
     "published": "2026-12-02T19:28:43+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkmxpu1l7g",
+    "published": "2026-12-03T23:59:00+00:00"
    }
   ]
  },
@@ -2980,7 +3341,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 2
+   "right": 4
   },
   "summary": "ראש הממשלה בנימין נתניהו נפגש מספר פעמים עם יו״ר ישר גדי איזנקוט, בנושא הקמת ממשלת אחדות. איזנקוט תקף את נתניהו בטענה שהוא אינו מעוניין באחדות אמיתית ואינו מוכן לדון בסוגיות קונקרטיות. נתניהו טען כי הציע ויתור גדול, כולל הסכמה שאיזנקוט יהיה ראשון ברוטציה.",
   "frames": {
@@ -3017,6 +3378,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1822252/",
     "published": "2026-12-02T17:24:41+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144026",
+    "published": "2026-12-04T12:32:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21984774",
+    "published": "2026-12-02T17:35:37+00:00"
    }
   ]
  },
@@ -3096,7 +3469,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "נפתלי בנט, יו\"ר מפלגת ביחד, הצהיר כי לא ייתן יד להקמת ממשלה שתסתמך על הרשימה המשותפת. הוא לא פסל תמיכה בממשלה בתמיכת רע\"מ. מתן כהנא הביע הסתייגות מממשלת מיעוט שתסתמך על הרשימה המשותפת.",
   "frames": {
@@ -3151,6 +3524,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913",
     "published": "2026-12-02T21:35:33+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/bennett-rules-out-backing-minority-government-that-relies-on-joint-list",
+    "published": "2026-12-02T20:01:24+00:00"
    }
   ]
  },

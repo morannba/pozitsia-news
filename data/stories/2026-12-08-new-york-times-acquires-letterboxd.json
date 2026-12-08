@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-08-new-york-times-acquires-letterboxd",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-08",
+  "created": "2026-12-08T04:21",
+  "title": "ניו יורק טיימס רוכשת את רשת הקולנוע לטרבוקס תמורת 330 מיליון דולר",
+  "tag": "תרבות · עסקים",
+  "summary_center": "חברת ניו יורק טיימס הודיעה על רכישת הרשת החברתית לטרבוקס, המאפשרת למשתמשים לתעד ולדרג סרטים, תמורת 330 מיליון דולר. העסקה צפויה להסתיים ברבעון הראשון של שנת 2027 ותצרף כ-35 מיליון משתמשים חודשיים למוצרי העיתון.",
+  "summary_left": "הניו יורק טיימס רוכשת את לטרבוקס כחלק מאסטרטגיה לפיתוח מוצרים פופולריים כתוספת לתוכן החדשותי, במטרה להרחיב משמעותית את פעילות הפרסום הדיגיטלי שלה.",
+  "summary_right": "הניו יורק טיימס מרחיבה את פעילותה העסקית מעבר לעולם העיתונות המסורתי ומחפשת מקורות הכנסה שאינם תלויים בצריכת חדשות, זאת על רקע שינויים בהרגלי צריכת החדשות ותחרות גוברת מצד ענקיות הטכנולוגיה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על רכישת לטרבוקס על ידי הניו יורק טיימס תמורת 330 מיליון דולר, ועל כך שהפלטפורמה צפויה להישאר חינמית.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ניו יורק טיימס",
+    "לטרבוקס",
+    "מֶרֵדִיטְ' קוֹפּיט לֶווִיין"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 67,
+    "c": 0,
+    "r": 33,
+    "count": {
+      "left": 2,
+      "center": 0,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-50f4-db98-adae-fff4ac340000/ce/2a/72289338dce6c403eb34ea4462d8/2131906735.jpg?precrop=2192,1272,x8,y59&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/gallery/media/2026-12-07/ty-article/.premium/000001a2-50f4-db98-adae-fff4ac340000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "ניו יורק טיימס רוכש את רשת חובבי הקולנוע לטרבוקס ב–330 מיליון דולר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/gallery/media/2026-12-07/ty-article/.premium/000001a2-50f4-db98-adae-fff4ac340000",
+      "author": "ניו יורק טיימס",
+      "published": "2026-12-07T15:43:43+00:00",
+      "angle": "הכתבה מתמקדת באסטרטגיה העסקית של הניו יורק טיימס."
+    },
+    {
+      "source": "guardian",
+      "title": "הניו יורק טיימס רוכשת את הפלטפורמה Letterboxd תמורת 330 מיליון דולר",
+      "title_orig": "New York Times agrees to acquire film platform Letterboxd for $330m",
+      "lang": "en",
+      "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition",
+      "author": "Anna Betts",
+      "published": "2026-12-07T14:36:36+00:00",
+      "angle": "הכתבה מתמקדת בהתמודדות תעשיית העיתונות עם שינויים."
+    },
+    {
+      "source": "israelhayom",
+      "title": "לא רק חדשות: הניו יורק טיימס רוכש רשת חברתית ב-330 מיליון דולר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22015016",
+      "author": "ניצן כהן",
+      "published": "2026-12-07T13:58:03+00:00",
+      "angle": ""
+    }
+  ],
+  "published_at": "2026-12-08T05:08",
+  "auto": true
+}

@@ -22,11 +22,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 67,
-    "r": 33,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 2,
       "right": 1
     }
@@ -66,8 +66,20 @@
       "author": "מערכת היום",
       "published": "2026-12-03T05:38:56+00:00",
       "angle": "ישראל היום מתמקדת בניסיון האחרון של חסן לדחות את ההוצאה להורג ובהתייחסות המזכיר הצבאי."
+    },
+    {
+      "source": "haaretz",
+      "title": "בית משפט בארה\"ב דחה את הוצאתו להורג של מבצע הטבח בבסיס פורט הוד ב־2009",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/000001a2-2f4f-d763-a5aa-6fffab310000",
+      "author": "",
+      "published": "2026-12-01T02:12:54+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-03T10:52",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T00:03",
+  "backfilled_at": "2026-12-08T00:03"
 }
