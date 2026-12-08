@@ -19,13 +19,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 67,
+    "l": 50,
     "c": 0,
-    "r": 33,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 0,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -63,9 +63,20 @@
       "author": "ניצן כהן",
       "published": "2026-12-07T13:58:03+00:00",
       "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "תביעת ענק נגד מאסק: הניו יורק טיימס דורש להשמיד את גרוק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1832381/",
+      "author": "",
+      "published": "2026-12-08T12:04:42+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
   "auto": true,
-  "backfilled_at": "2026-12-08T11:58"
+  "backfilled_at": "2026-12-08T14:37",
+  "updated_at": "2026-12-08T14:37"
 }

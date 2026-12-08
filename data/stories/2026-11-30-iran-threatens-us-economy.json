@@ -22,12 +22,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -65,8 +65,20 @@
       "author": "דודי קוגן",
       "published": "2026-11-30T06:38:10+00:00",
       "angle": "ישראל היום מתמקדים בהצהרות האיום של רזאי ובהתייחסותו לחידוש המלחמה ולנשיא טראמפ."
+    },
+    {
+      "source": "jpost",
+      "title": "ראש ביטחון איראן מאיים על משבר כלכלי אם ארה\"ב תחודש מלחמה",
+      "title_orig": "Iran's security chief threatens economic crisis if US restarts war, 'akin to the Great Depression'",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-916574",
+      "author": "",
+      "published": "2026-11-30T11:45:25+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T10:44",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:38",
+  "backfilled_at": "2026-12-08T14:38"
 }

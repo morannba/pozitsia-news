@@ -20,13 +20,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -74,8 +74,30 @@
       "author": "",
       "published": "2026-12-01T06:58:34+00:00",
       "angle": "ערוץ 7 מדגיש את הפעילות ההנדסית כנגד תשתיות חמאס."
+    },
+    {
+      "source": "haaretz",
+      "title": "צה\"ל: הושלמה הקמת מכשול הקו הצהוב בדרום רצועת עזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/.premium/000001a2-3089-d445-a3ab-f6bb643a0000",
+      "author": "",
+      "published": "2026-12-01T08:20:41+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "צה\"ל השלים בניית מחסום הגנתי לאורך הקו הצהוב ברצועת עזה הדרומית",
+      "title_orig": "IDF completes construction of defensive barrier along Yellow Line in southern Gaza Strip",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-916699",
+      "author": "",
+      "published": "2026-12-01T10:33:08+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-01T10:44",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:38",
+  "backfilled_at": "2026-12-08T14:38"
 }

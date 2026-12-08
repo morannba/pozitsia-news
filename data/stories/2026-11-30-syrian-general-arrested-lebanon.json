@@ -21,12 +21,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 20,
+    "c": 60,
+    "r": 20,
     "count": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 1
     }
   },
@@ -75,8 +75,20 @@
       "author": "שחר קליימן",
       "published": "2026-11-30T15:58:33+00:00",
       "angle": "הכתבה מדגישה את הקשר של הגנרל לאיראן ולחיזבאללה."
+    },
+    {
+      "source": "bbc",
+      "title": "לבנון עצרה גנרל סורי לשעבר החשוד בפיגועי נשק כימי",
+      "title_orig": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+      "author": "",
+      "published": "2026-11-30T19:37:09+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T23:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:38",
+  "backfilled_at": "2026-12-08T14:38"
 }

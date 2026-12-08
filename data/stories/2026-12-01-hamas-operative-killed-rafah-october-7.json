@@ -21,13 +21,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 50,
-    "c": 50,
-    "r": 0,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 0
+      "right": 2
     }
   },
   "image": {
@@ -55,8 +55,30 @@
       "author": "",
       "published": "2026-12-01T08:10:31+00:00",
       "angle": "הכתבה מציגה את האירוע כפעולה צבאית משותפת של צה\"ל ושב\"כ."
+    },
+    {
+      "source": "israelhayom",
+      "title": "צה\"ל חיסל ברפיח מחבל מהמערך הימי שפשט לניר יצחק ומבטחים ב-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/21971108",
+      "author": "",
+      "published": "2026-12-01T09:13:48+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "צבא ו-Shin Bet חיסלו מפקד תא צלילה של חמאס שתקף את ניר יitzחק ב-7 באוקטובר",
+      "title_orig": "IDF, Shin Bet kill Hamas naval cell commander who raided Nir Yitzhak on October 7",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-916704",
+      "author": "",
+      "published": "2026-12-01T11:42:01+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-01T10:44",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:38",
+  "backfilled_at": "2026-12-08T14:38"
 }

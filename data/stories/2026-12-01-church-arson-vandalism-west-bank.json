@@ -21,11 +21,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 3,
       "right": 3
     }
@@ -105,9 +105,20 @@
       "author": "יותם דשא",
       "published": "2026-12-01T08:13:31+00:00",
       "angle": "ישראל היום מתמקד בתחקיר צה\"ל ובכשלים בהעברת מידע."
+    },
+    {
+      "source": "guardian",
+      "title": "מתיישבים ישראלים הציתו סצנת גדולי עליזות בכנסיות ביהודה ושומרון",
+      "title_orig": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+      "author": "",
+      "published": "2026-12-01T14:14:49+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-01T21:53",
   "auto": true,
-  "updated_at": "2026-12-07T08:30"
+  "updated_at": "2026-12-08T14:38",
+  "backfilled_at": "2026-12-08T14:38"
 }

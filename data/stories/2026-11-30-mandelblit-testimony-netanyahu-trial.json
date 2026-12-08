@@ -21,12 +21,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 1
     }
   },
@@ -65,8 +65,20 @@
       "author": "חדשות סרוגים",
       "published": "2026-11-30T11:42:56+00:00",
       "angle": "סרוגים מדגישים את המתיחות סביב העדות בהתבסס על דיווח של חדשות 12."
+    },
+    {
+      "source": "maariv",
+      "title": "לאחר סיום עדותו של מנדלבליט: התביעה במשפט נתניהו תבקש הפסקה של שבוע בדיונים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1393341",
+      "author": "",
+      "published": "2026-11-29T09:51:07+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T18:47",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:38",
+  "backfilled_at": "2026-12-08T14:38"
 }

@@ -24,8 +24,8 @@
     "r": 50,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 1
+      "center": 2,
+      "right": 2
     }
   },
   "image": {
@@ -53,8 +53,30 @@
       "author": "כתבי היום",
       "published": "2026-11-30T12:00:59+00:00",
       "angle": "ישראל היום ממקמת את הקריאה בהקשר רחב יותר של מאמצי הרכבת הממשלה וביקורת פוליטית."
+    },
+    {
+      "source": "c14",
+      "title": "רה\"מ נתניהו בפנייה דחופה לציבור: \"בואו מחר לעצור את הטירוף\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1817612/",
+      "author": "",
+      "published": "2026-11-30T20:08:37+00:00",
+      "angle": ""
+    },
+    {
+      "source": "ynet",
+      "title": "נתניהו קורא להפגין מול הכנסת - ולא מתחייב להגיע: \"בעזרת השם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1mwqiikmx",
+      "author": "",
+      "published": "2026-11-30T20:11:33+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-30T23:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:38",
+  "backfilled_at": "2026-12-08T14:38"
 }

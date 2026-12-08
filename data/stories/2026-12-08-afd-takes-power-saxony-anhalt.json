@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-08-afd-takes-power-saxony-anhalt",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-08",
+  "created": "2026-12-08T14:40",
+  "title": "מפלגת 'אלטרנטיבה לגרמניה' השתלטה על שלטון במדינת סקסוני-אנהלט",
+  "tag": "חדשות · גרמניה",
+  "summary_center": "אולריך זיגמונד, מועמד מפלגת 'אלטרנטיבה לגרמניה' (AfD), נבחר לראש ממשלת מדינת סקסוני-אנהלט בסיבוב השני של ההצבעה בפרלמנט המקומי. זו הפעם הראשונה מאז מלחמת העולם השנייה שממשלת ימין קיצוני עולה לשלטון במדינת מחוז גרמנית. זיגמונד זכה ל-44 קולות.",
+  "summary_left": "הכתבות מציינות כי המפלגה 'אלטרנטיבה לגרמניה' (AfD) צפויה להשתלט על השלטון במדינת סקסוני-אנהלט, מה שמבטיח כניסה היסטורית של מפלגת ימין קיצונית לממשלה מאז סיום תקופת הרייך השלישי.",
+  "summary_right": "מקורות מימין מציינות כי אולריך זיגמונד נבחר לראש ממשלת מדינת המחוז סקסוני-אנהלט, והפך לנציג הראשון שמפלגת 'אלטרנטיבה לגרמניה' ממונהיגה מאז העידן הנאצי.",
+  "summary_center_frame": "הכתבות מציינות כי חברי פרלמנט ממפלגות אחרות הצביעו בעד זיגמונד, מה שאפשר את ניצחונו. ה-BBC דיווח על מחאה סוערת מחוץ למשכן הפרלמנט.",
+  "common": "כל המקורות מסכימים כי אולריך זיגמונד נבחר לראש ממשלת מדינת סקסוני-אנהלט, וכי זו הפעם הראשונה מאז מלחמת העולם השנייה שמפלגת ימין קיצונית עולה לשלטון במדינת מחוז בגרמניה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אולריך זיגמונד",
+    "'אלטרנטיבה לגרמניה'",
+    "סקסוני-אנהלט",
+    "מרץ (קנצלר)",
+    "הצבא הנאצי",
+    "מגדבורג"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 38,
+    "c": 24,
+    "r": 38,
+    "count": {
+      "left": 3,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-afd-life-header-sub-tpwj/08germany-afd-life-header-sub-tpwj-mediumSquareAt3X-v3.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "עדכונים שוטפים: מפלגת ימין קיצוני תכהן לראשונה מאז 1945 בממשלת גרמניה",
+      "title_orig": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+      "lang": "en",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "author": "The New York Times",
+      "published": "2026-12-08T12:22:16+00:00",
+      "angle": "The New York Times מתמקדת בהיסטוריות של האירוע: כניסה היסטורית של מפלגת ימין קיצונית לממשלה מאז סיום תקופת הרייך השלישי."
+    },
+    {
+      "source": "guardian",
+      "title": "מפלגת ימין קיצוני תעמוד בראש הממשלה הראשונה במדינת גרמניה מאז מלחמת העולם השנייה – אירופה live",
+      "title_orig": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "author": "Jakub Krupa",
+      "published": "2026-12-08T12:10:29+00:00",
+      "angle": "The Guardian מתמקדת בפרטים של ההצבעה ובדינמיקה הפוליטית סביבה."
+    },
+    {
+      "source": "haaretz",
+      "title": "לראשונה מאז מלחמת העולם ה־2, הימין הקיצוני עלה לשלטון במדינת מחוז בגרמניה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/europe/2026-12-08/ty-article/.premium/000001a2-54c0-dee8-a5be-f4ecf8e30000",
+      "author": "ורה וידנבך",
+      "published": "2026-12-08T09:45:41+00:00",
+      "angle": "הארץ מתמקדת בבחירתו של זיגמונד ובמשמעות ההיסטורית של האירוע."
+    },
+    {
+      "source": "ynet",
+      "title": "היסטוריה בגרמניה: הימין הקיצוני עולה לשלטון במדינת מחוז - לראשונה ממלחמת העולם השנייה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hkxewrsxxx",
+      "author": "",
+      "published": "2026-12-08T12:10:10+00:00",
+      "angle": "ynet מתמקדת בהבטחות הבחירות של זיגמונד ובתוצאות הפוליטיות עבור הקנצלר."
+    },
+    {
+      "source": "bbc",
+      "title": "מפלגות הימין הקיצוני תפסו את השלטון במדינת גרמניה – לראשונה מאז מלחמת העולם השנייה",
+      "title_orig": "Far right takes power in German state for first time since World War Two",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-08T12:00:20+00:00",
+      "angle": "BBC מתמקדת בניסיונות למנוע את השתלטות האף.די על השלטון ובהשלכות הפוליטיות של האירוע."
+    },
+    {
+      "source": "inn_en",
+      "title": "פעם ראשונה מאז מלחמת העולם השנייה: מועמד ימין קיצוני ניצח בבחירות למדינת גרמניה",
+      "title_orig": "First time since WW2: Far-right candidate wins state elections in Germany",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699777",
+      "author": "",
+      "published": "2026-12-08T12:08:34+00:00",
+      "angle": "Israel National News מתאר את זיגמונד כ'נציג מפלגת ימין רדיקלית'."
+    },
+    {
+      "source": "c14",
+      "title": "לראשונה מאז הנאצים: נציג ימין רדיקלי ינהיג מחוז בגרמניה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1832362/",
+      "author": "דסק החדשות C14",
+      "published": "2026-12-08T11:50:48+00:00",
+      "angle": "ערוץ 14 מתאר את האירוע כ'לראשונה מאז הנאצים', ומדגיש את ההצבעה החשאית של חברי פרלמנט אחרים."
+    },
+    {
+      "source": "ih_en",
+      "title": "הימין הקיצוני משתלט על מדינת גרמניה: ראש ממשל AfD הראשון נבחר",
+      "title_orig": "Far-right takes control of German state as first AfD premier elected",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/08/afd-ulrich-siegmund-saxony-anhalt-premier/",
+      "author": "ErezL",
+      "published": "2026-12-08T11:50:40+00:00",
+      "angle": "Israel Hayom English מתאר את האירוע כ'השתלטות של הימין הקיצוני על מדינת גרמניה'."
+    }
+  ],
+  "published_at": "2026-12-08T14:46",
+  "auto": true
+}

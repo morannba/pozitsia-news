@@ -22,13 +22,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -116,8 +116,30 @@
       "author": "יעקב הרשקוביץ",
       "published": "2026-12-08T07:10:48+00:00",
       "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "המו\"מ מול איזנקוט: יהדות התורה זועמת על ההדלפה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018149-המומ-מול-איזנקוט-יהדות-התורה-זועמת-על",
+      "author": "",
+      "published": "2026-12-07T14:00:11+00:00",
+      "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "לקראת ההכרעה: יעקב אשר הגיע להתייעצות בבית הרב לנדו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1831290/",
+      "author": "",
+      "published": "2026-12-07T22:23:14+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T12:09",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:37",
+  "backfilled_at": "2026-12-08T14:37"
 }

@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 22,
+    "c": 22,
+    "r": 56,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -116,10 +116,20 @@
       "author": "",
       "published": "2026-12-06T19:11:54+00:00",
       "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "איזנקוט הודיע: עלה בידי להקים ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017632-איזנקוט-הודיע-עלה-בידי-להקים-ממשלה",
+      "author": "",
+      "published": "2026-12-06T19:13:38+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
   "auto": true,
-  "updated_at": "2026-12-08T11:58",
-  "backfilled_at": "2026-12-08T11:58"
+  "updated_at": "2026-12-08T14:37",
+  "backfilled_at": "2026-12-08T14:37"
 }

@@ -27,8 +27,8 @@
     "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 2
+      "center": 2,
+      "right": 4
     }
   },
   "image": {
@@ -66,8 +66,40 @@
       "author": "דסק החדשות C14",
       "published": "2026-12-08T08:21:38+00:00",
       "angle": "ערוץ 14 מתמקד בהוצאת צו סגירה מנהלי למעון וציטוט של גננת ששוחררה למעצר בית."
+    },
+    {
+      "source": "ynet",
+      "title": "שוחררו המטפלות שנחשדו בתקיפת פעוטות בחיפה: \"אין עדות לאלימות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hykejssgqx",
+      "author": "",
+      "published": "2026-12-08T12:14:48+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "‏שוחררו למעצר בית חמש הסייעות החשודות בתקיפת פעוטות במעון בחיפה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144550",
+      "author": "",
+      "published": "2026-12-08T11:28:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "זוועה בחיפה: 7 מטפלות נעצרו בחשד להתעללות בפעוטות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018210-זוועה-בחיפה-7-מטפלות-נעצרו-בחשד-להתעללות",
+      "author": "",
+      "published": "2026-12-08T09:36:48+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T12:09",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T14:37",
+  "backfilled_at": "2026-12-08T14:38"
 }
