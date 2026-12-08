@@ -21,13 +21,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -75,8 +75,30 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-01T16:15:35+00:00",
       "angle": "הכתבה רואה בבחירתו של שומר ניצחון על השמאל הקיצוני."
+    },
+    {
+      "source": "israelhayom",
+      "title": "הסנאטור האנטי-ישראלי הובס: צ'אק שומר ינהיג את הדמוקרטים בסנאט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21975380",
+      "author": "",
+      "published": "2026-12-01T16:01:29+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "הדמוקרטים בסנאט בחרו שוב ב-צ'אק שאומֶר כיו",
+      "title_orig": "Senate Democrats reelect Chuck Schumer as leader after challenge from Chris Van Hollen",
+      "lang": "en",
+      "link": "https://www.jpost.com/american-politics/article-916766",
+      "author": "",
+      "published": "2026-12-01T18:03:23+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-01T21:53",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T11:59",
+  "backfilled_at": "2026-12-08T11:59"
 }

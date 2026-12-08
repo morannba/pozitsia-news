@@ -21,12 +21,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 40,
-    "c": 20,
-    "r": 40,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 2,
-      "center": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -85,8 +85,20 @@
       "author": "",
       "published": "2026-12-01T10:53:56+00:00",
       "angle": "הדיווח מתמקד בהתנגדות ממשל טראמפ לניסיון התקיפה."
+    },
+    {
+      "source": "toi",
+      "title": "נתניהו נסוג מהמתקפה על איראן השבוע לאחר התנגדות אמריקאית",
+      "title_orig": "Netanyahu backed off from striking Iran this week after US objected, officials say",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/netanyahu-backed-off-from-striking-iran-this-week-after-us-objected-officials-say/",
+      "author": "",
+      "published": "2026-12-01T12:12:14+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-01T17:49",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T11:59",
+  "backfilled_at": "2026-12-08T11:59"
 }

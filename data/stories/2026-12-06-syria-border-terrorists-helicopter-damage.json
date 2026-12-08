@@ -22,13 +22,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 11,
+    "c": 33,
+    "r": 56,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 4
+      "center": 3,
+      "right": 5
     }
   },
   "image": {
@@ -106,10 +106,30 @@
       "author": "",
       "published": "2026-12-05T15:57:07+00:00",
       "angle": ""
+    },
+    {
+      "source": "walla",
+      "title": "בעקבות ניסיון חדירת המחבלים: \"חלוצי הבשן\" מאיימים לחדש את חציות הגבול לסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383964967",
+      "author": "",
+      "published": "2026-12-07T15:02:52+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jns",
+      "title": "ראש טייסת מסוקי חיל האוויר: הצוות המשיך לירות על מחבלים בסוריה למרות פגיעה",
+      "title_orig": "IAF helicopter squadron head: Crew kept firing at terrorists in Syria despite hit",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/iaf-helicopter-squadron-head-crew-kept-firing-at-terrorists-in-syria-despite-hit",
+      "author": "",
+      "published": "2026-12-06T15:06:27+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-06T16:27",
   "auto": true,
-  "updated_at": "2026-12-08T08:23",
-  "backfilled_at": "2026-12-08T08:23"
+  "updated_at": "2026-12-08T11:58",
+  "backfilled_at": "2026-12-08T11:58"
 }

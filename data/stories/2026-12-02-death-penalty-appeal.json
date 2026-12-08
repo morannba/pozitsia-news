@@ -23,12 +23,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 0,
-    "r": 100,
+    "c": 17,
+    "r": 83,
     "count": {
       "left": 0,
-      "center": 0,
-      "right": 4
+      "center": 1,
+      "right": 5
     }
   },
   "image": {
@@ -76,9 +76,30 @@
       "author": "JNS Staff",
       "published": "2026-12-02T15:28:03+00:00",
       "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "אחמד טיבי עתר לבג\"ץ: עצרו מיד את חוק עונש המוות למחבלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1820283/",
+      "author": "",
+      "published": "2026-12-02T07:38:59+00:00",
+      "angle": ""
+    },
+    {
+      "source": "toi",
+      "title": "ארגוני זכויות אדם פונים לבג\"ץ כדי להקפיא את חוק עונש המוות בעקבות הגשת כתב אישום נגד חשוד בטרור",
+      "title_orig": "Rights orgs petition High Court to freeze death penalty law after terror suspect indicted",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/rights-orgs-petition-high-court-to-freeze-death-penalty-law-after-terror-suspect-indicted/",
+      "author": "",
+      "published": "2026-12-02T18:43:25+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T15:50",
   "auto": true,
-  "updated_at": "2026-12-02T18:46"
+  "updated_at": "2026-12-08T11:59",
+  "backfilled_at": "2026-12-08T11:59"
 }

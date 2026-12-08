@@ -23,12 +23,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -96,8 +96,20 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-02T08:01:23+00:00",
       "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "ישראל מזהירה מפני איומי טרור בחגיגת חנוכה ברחבי העולם",
+      "title_orig": "Israel warns of terror threats to Hanukkah celebrations worldwide amid ongoing tensions with Iran",
+      "lang": "en",
+      "link": "https://www.jpost.com/diaspora/article-916821",
+      "author": "",
+      "published": "2026-12-02T10:21:56+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T12:03",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T11:59",
+  "backfilled_at": "2026-12-08T11:59"
 }

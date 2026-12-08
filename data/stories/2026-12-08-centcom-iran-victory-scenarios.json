@@ -22,13 +22,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 33,
+    "l": 25,
     "c": 0,
-    "r": 67,
+    "r": 75,
     "count": {
       "left": 1,
       "center": 0,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -66,8 +66,20 @@
       "author": "",
       "published": "2026-12-08T03:12:18+00:00",
       "angle": "הדיווח מסקר את הנושא בעברית."
+    },
+    {
+      "source": "jpost",
+      "title": "צנטקום קיבלה את המשימה להגדיר 'ניצחון' מול איראן - דיווח",
+      "title_orig": "CENTCOM tasked with defining victory against Iran as US strategy faces mounting criticism - report",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-917461",
+      "author": "",
+      "published": "2026-12-08T04:14:38+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T08:34",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T11:58",
+  "backfilled_at": "2026-12-08T11:58"
 }

@@ -22,12 +22,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 14,
-    "c": 15,
-    "r": 71,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 5
     }
   },
@@ -106,8 +106,20 @@
       "author": "",
       "published": "2026-12-02T15:23:45+00:00",
       "angle": ""
+    },
+    {
+      "source": "ynet",
+      "title": "זה טראגי אם חוק הגיוס ימנע הקמת ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1whyktkqe",
+      "author": "",
+      "published": "2026-12-02T11:49:47+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T20:38",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T11:59",
+  "backfilled_at": "2026-12-08T11:59"
 }

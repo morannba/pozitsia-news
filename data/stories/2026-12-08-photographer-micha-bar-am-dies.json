@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 67,
+    "l": 50,
     "c": 0,
-    "r": 33,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 0,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -66,8 +66,20 @@
       "author": "אפרת קרסנר",
       "published": "2026-12-07T13:41:20+00:00",
       "angle": "הכתבה מדגישה את תרומתו של בר-עם לצילום העיתונאי בישראל ואת התיעוד הנדיר שהוא השאיר אחריו."
+    },
+    {
+      "source": "israelhayom",
+      "title": "בגיל 84: הלך לעולמו הצלם מאחורי התמונה הכי מפורסמת בעולם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22006343",
+      "author": "",
+      "published": "2026-12-06T12:06:46+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T08:34",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-08T11:56",
+  "backfilled_at": "2026-12-08T11:56"
 }

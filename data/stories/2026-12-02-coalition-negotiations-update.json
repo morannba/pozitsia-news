@@ -21,13 +21,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 50,
-    "r": 33,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -95,9 +95,20 @@
       "author": "ביני אשכנזי",
       "published": "2026-12-01T13:37:41+00:00",
       "angle": "ישראל היום מציגה את הערכת הגורמים בגוש השינוי לגבי הקרבה להכרזה ומתמקדת בסוגיית הפיקוח על תלמידי ישיבות."
+    },
+    {
+      "source": "inn_en",
+      "title": "מבחן האחדות של גוש השינוי",
+      "title_orig": "The change bloc's test of unity",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699171",
+      "author": "",
+      "published": "2026-12-02T06:46:10+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-02T03:39",
   "auto": true,
-  "updated_at": "2026-12-07T08:30"
+  "updated_at": "2026-12-08T11:59",
+  "backfilled_at": "2026-12-08T11:59"
 }

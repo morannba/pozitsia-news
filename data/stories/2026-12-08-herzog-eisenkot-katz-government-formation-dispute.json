@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 40,
-    "c": 20,
-    "r": 40,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 2,
-      "center": 1,
-      "right": 2
+      "center": 2,
+      "right": 4
     }
   },
   "image": {
@@ -86,10 +86,40 @@
       "author": "",
       "published": "2026-12-06T20:10:12+00:00",
       "angle": ""
+    },
+    {
+      "source": "jdn",
+      "title": "גדי איזנקוט הודיע להרצוג – \"עלה בידי\" להרכיב את הממשלה ה-38",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2780396/",
+      "author": "",
+      "published": "2026-12-06T19:20:52+00:00",
+      "angle": ""
+    },
+    {
+      "source": "n12",
+      "title": "\"עלה בידי\": גדי איזנקוט הודיע לנשיא הרצוג שביכולתו להקים ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+      "author": "",
+      "published": "2026-12-06T19:10:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "בדרך להקמת ממשלה: איזנקוט הכריז \"עלה בידי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22000102",
+      "author": "",
+      "published": "2026-12-06T19:11:54+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
   "auto": true,
-  "updated_at": "2026-12-08T08:23",
-  "backfilled_at": "2026-12-08T08:23"
+  "updated_at": "2026-12-08T11:58",
+  "backfilled_at": "2026-12-08T11:58"
 }

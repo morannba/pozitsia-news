@@ -22,11 +22,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 2,
       "right": 4
     }
@@ -106,10 +106,20 @@
       "author": "",
       "published": "2026-12-05T15:40:40+00:00",
       "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "שעות ספורות לפקיעת המנדט, ביהדות התורה טרם התקבלה הכרעה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-06/ty-article/.premium/000001a2-4bac-d276-abae-dbff29900000",
+      "author": "",
+      "published": "2026-12-06T14:57:29+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-07T05:59",
   "auto": true,
-  "updated_at": "2026-12-08T08:23",
-  "backfilled_at": "2026-12-08T08:23"
+  "updated_at": "2026-12-08T11:58",
+  "backfilled_at": "2026-12-08T11:58"
 }
