@@ -110,10 +110,13 @@ VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת יש
 
 החזר JSON בלבד בפורמט:
 {{"event": "תיאור קצר של האירוע בעברית", "members": [מספרי הכותרות ששייכות לאירוע],
- "newsworthy": מספר 0-10 עד כמה זה סיפור חשוב לקורא ישראלי. גבוה (7-10): פוליטיקה, ממשלה, כנסת, בחירות, ביטחון ומלחמה, מערכת המשפט, כלכלה לאומית, יחסים בינלאומיים, נושאים שבמחלוקת ציבורית. נמוך (0-4): אירוע מקומי, תאונה, מזג אוויר, תופעת טבע, ספורט, רכילות, צרכנות,
+ "newsworthy": מספר 0-10 עד כמה זה סיפור חשוב לקורא ישראלי. גבוה (7-10): פוליטיקה, ממשלה, כנסת, בחירות, ביטחון ומלחמה, מערכת המשפט, כלכלה לאומית, יחסים בינלאומיים, נושאים שבמחלוקת ציבורית. נמוך (0-4): פשע ורצח, מוות של אדם פרטי, תאונה, אירוע מקומי, מזג אוויר, תופעת טבע, ספורט, תרבות, עסקים, רכילות, צרכנות, מותו של אדם מפורסם שאינו פוליטי,
  "divisive": מספר 0-10 עד כמה סביר שהשמאל והימין יציגו את האירוע אחרת (תאונה או אסון טבע = נמוך, מחלוקת פוליטית = גבוה),
  "israeli": true אם זה אירוע פנים-ישראלי (פוליטיקה, ממשלה, משפט, חברה, ביטחון שוטף בישראל), false אם זה אירוע בעולם,
  "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע"}}"""
+
+
+OFF_AGENDA = {"פשע", "חברה", "בריאות", "חינוך", "סביבה", "מדע", "תרבות", "ספורט", "מזג אוויר", "תאונות"}
 
 
 def verify(cluster):
@@ -235,6 +238,12 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
         nw, dv = _num(meta.get("newsworthy"), 5), _num(meta.get("divisive"), 3)
         if nw < 6:
             log("cluster: skip (not important enough):", meta.get("event", "")[:60])
+            continue
+        # pozitsia is about how the sides frame the public agenda: crime, accidents, weather,
+        # culture and local items are reported the same way by everyone, so they are left out
+        cat = str(meta.get("category", "")).strip()
+        if dv < 5 or (cat in OFF_AGENDA and dv < 7):
+            log(f"cluster: skip (not a public-agenda story, {cat}, divisive {dv}):", meta.get("event", "")[:60])
             continue
         if not str(meta.get("event", "")).strip() and meta is not None and "members" in meta:
             log("cluster: skip (model found no single event)")

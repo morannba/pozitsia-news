@@ -913,7 +913,7 @@ c.querySelector('.xp-copy').addEventListener('click',function(){{var t=c.querySe
 
 def main():
     srcs = sources_by_id()
-    stories = [s for s in load_all(STORIES) if s.get("type") == "story"]
+    stories = [s for s in load_all(STORIES) if s.get("type") == "story" and s.get("status") != "hidden"]
     analyses = load_all(ANALYSES)
     SITE.mkdir(exist_ok=True)
 
