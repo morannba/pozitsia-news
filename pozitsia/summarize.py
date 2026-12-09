@@ -188,6 +188,7 @@ def make_story(cluster):
         "created": dt.datetime.now().isoformat(timespec="minutes"),
         "title": title,
         "tag": _clean(res.get("tag"), 60) or cluster.get("category", ""),
+        "arena": cluster.get("arena", ""),
         "summary_center": _clean(res.get("summary_center")),
         "summary_left": _clean(res.get("summary_left")) if b["count"]["left"] else "",
         "summary_right": _clean(res.get("summary_right")) if b["count"]["right"] else "",

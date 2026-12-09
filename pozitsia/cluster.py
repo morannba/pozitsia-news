@@ -8,7 +8,7 @@ import math
 import re
 from collections import Counter, defaultdict
 
-from .common import log, sources_by_id
+from .common import log, settings, sources_by_id
 from .llm import generate_json
 
 WORD_RE = re.compile(r"[֐-׿a-zA-Z0-9\"']{2,}")
@@ -113,7 +113,9 @@ VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת יש
  "newsworthy": מספר 0-10 עד כמה זה סיפור חשוב לקורא ישראלי. גבוה (7-10): פוליטיקה, ממשלה, כנסת, בחירות, ביטחון ומלחמה, מערכת המשפט, כלכלה לאומית, יחסים בינלאומיים, נושאים שבמחלוקת ציבורית. נמוך (0-4): פשע ורצח, מוות של אדם פרטי, תאונה, אירוע מקומי, מזג אוויר, תופעת טבע, ספורט, תרבות, עסקים, רכילות, צרכנות, מותו של אדם מפורסם שאינו פוליטי,
  "divisive": מספר 0-10 עד כמה סביר שהשמאל והימין יציגו את האירוע אחרת (תאונה או אסון טבע = נמוך, מחלוקת פוליטית = גבוה),
  "israeli": true אם זה אירוע פנים-ישראלי (פוליטיקה, ממשלה, משפט, חברה, ביטחון שוטף בישראל), false אם זה אירוע בעולם,
- "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע"}}"""
+ "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע",
+ "security": true אם האירוע עוסק בביטחון, מלחמה, צבא, טרור, מדיניות חוץ, יחסים בין מדינות או קונפליקט בעולם שנוגע לישראל, או בהחלטה פוליטית שמשפיעה ישירות על הביטחון (למשל חוק הגיוס). false לפוליטיקה פנימית רגילה (קואליציה, מינויים, כנסת), משפט, כלכלה וחברה,
+ "arena": "הזירה העיקרית: איראן | לבנון | עזה | תימן | סוריה | יהודה ושומרון | ארה\"ב | רוסיה ואוקראינה | המפרץ | מצרים וירדן | ישראל | עולם"}}"""
 
 
 OFF_AGENDA = {"פשע", "חברה", "בריאות", "חינוך", "סביבה", "מדע", "תרבות", "ספורט", "מזג אוויר", "תאונות"}
@@ -242,6 +244,11 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
         # pozitsia is about how the sides frame the public agenda: crime, accidents, weather,
         # culture and local items are reported the same way by everyone, so they are left out
         cat = str(meta.get("category", "")).strip()
+        # situation-room focus: security, war, foreign policy and conflicts, plus Israeli politics
+        is_sec = str(meta.get("security", "")).lower() in ("true", "1")
+        if settings().get("security_only", True) and not is_sec and cat != "פוליטיקה":
+            log(f"cluster: skip (not security, foreign policy or politics):", meta.get("event", "")[:60])
+            continue
         if dv < 5 or (cat in OFF_AGENDA and dv < 7):
             log(f"cluster: skip (not a public-agenda story, {cat}, divisive {dv}):", meta.get("event", "")[:60])
             continue
@@ -249,7 +256,7 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
             log("cluster: skip (model found no single event)")
             continue
         chosen.append({"articles": kept, "event": meta.get("event", ""),
-                       "category": meta.get("category", ""), "newsworthy": nw, "divisive": dv,
+                       "category": meta.get("category", ""), "arena": str(meta.get("arena", "")).strip(), "newsworthy": nw, "divisive": dv,
                        "rank": 2 * nw + dv + min(len(kept), 6)})
     # most important and most contested first; drop near-duplicates of the same event, then cut to n
     chosen.sort(key=lambda c: c["rank"], reverse=True)

@@ -317,3 +317,19 @@ footer.site a { color: #777; margin: 0 6px; }
 .tp-bar { margin: 8px 0 18px; }
 .tp-sec { background: #fff; border: 1px solid #d9dde3; border-radius: 14px; padding: 4px 16px 8px; margin-bottom: 20px; }
 .tp-sec h2 { font-size: 19px; margin: 14px 0 2px; }
+
+/* arenas */
+.ar-intro{font-size:1.05rem;color:var(--muted,#555)}
+.ar-status{font-size:.85rem;color:var(--muted,#666);margin:.2rem 0 1rem}
+.ar-h{font-size:1.1rem;margin:1.6rem 0 .6rem;border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem}
+.ar-briefs{display:grid;gap:.5rem}
+.ar-brief{display:block;padding:.6rem .8rem;border:1px solid rgba(127,127,127,.25);border-radius:8px;text-decoration:none;color:inherit}
+.ar-brief span{display:block;font-size:.75rem;color:var(--left,#2563eb);font-weight:600}
+.ar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.ar-card{display:flex;flex-direction:column;gap:.3rem;padding:1rem;border:1px solid rgba(127,127,127,.25);border-radius:10px;text-decoration:none;color:inherit;background:var(--card,#fff)}
+.ar-card b{font-size:1.15rem}.ar-card span{font-size:.88rem;color:var(--muted,#555)}.ar-card small{font-size:.78rem;color:var(--muted,#777)}
+.ar-side{display:flex;flex-direction:column;gap:.15rem}
+.ar-row{display:flex;align-items:center;gap:.5rem;padding:.35rem .2rem;text-decoration:none;color:inherit;border-bottom:1px solid rgba(127,127,127,.12)}
+.ar-row b{margin-inline-start:auto;font-size:.8rem;color:var(--muted,#777)}
+.ar-dot{width:8px;height:8px;border-radius:50%;background:#9ca3af;flex:none}
+.ar-dot.hot{background:#dc2626;box-shadow:0 0 0 3px rgba(220,38,38,.2)}

@@ -178,7 +178,7 @@ def nav(active=""):
         return f'<a class="nav-link{" on" if active == key else ""}" href="{href}">{text}</a>'
     return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span><sup class="beta">בטא</sup></a>'
             f'<div class="nav-links">{link("/machloket.html", "מחלוקות השבוע", "dis")}'
-            f'{link("/blindspot.html", "נקודות עיוורות", "bs")}{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
+            f'{link("/blindspot.html", "נקודות עיוורות", "bs")}{link("/zira/", "זירות", "ar")}{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
             f'{link("/data/", "דאטה", "data")}{link("/about.html", "איך זה עובד", "about")}</div></nav>')
 
 
@@ -397,6 +397,7 @@ TOPIC_ALIAS = {"ארה\"ב": "ארצות הברית", "עזה": "רצועת עז
                "נתניהו": "בנימין נתניהו", "טראמפ": "דונלד טראמפ", "בן גביר": "איתמר בן גביר",
                "איזנקוט": "גדי איזנקוט", "בנט": "נפתלי בנט", "לפיד": "יאיר לפיד", "ליברמן": "אביגדור ליברמן"}
 TOPIC_SKIP = {"ישראל", "מדינת ישראל", "הממשלה", "ממשלת ישראל"}
+ARENA_GROUPS = {}
 TOPICS = {}  # name -> slug, filled in main() before stories are rendered
 TOPIC_GROUPS = {}  # name -> stories
 
@@ -530,6 +531,90 @@ def story_topics(s):
     return '<div class="tp-chips story-tp">' + "".join(f'<a class="tp-chip" href="{url_topic(n)}">{esc(n)}</a>' for n in names) + "</div>"
 
 
+# Permanent arena pages ("situation room"): every story and research brief about one front.
+ARENAS = [
+    ("iran", "איראן", "הזירה האיראנית: הגרעין, הטילים, הסנקציות והעימות עם ישראל.",
+     ["איראן", "איראני", "טהרן", "חמינאי", "משמרות המהפכה", "Iran"]),
+    ("lebanon", "לבנון", "הזירה הלבנונית: חיזבאללה, הגבול הצפוני וממשלת לבנון.",
+     ["לבנון", "חיזבאללה", "חזבאללה", "ביירות", "נסראללה", "נעים קאסם", "Lebanon", "Hezbollah"]),
+    ("gaza", "עזה", "רצועת עזה: חמאס, החטופים, הלחימה וההסדרים.",
+     ["עזה", "חמאס", "רפיח", "חאן יונס", "החטופים", "Gaza", "Hamas"]),
+    ("yemen", "תימן", "תימן והחות'ים: הטילים, הכטב\"מים והמצור בים האדום.",
+     ["תימן", "חות'י", "חותי", "הים האדום", "Yemen", "Houthi"]),
+    ("syria", "סוריה", "סוריה: הגבול ברמת הגולן, השלטון החדש בדמשק והכוחות הזרים.",
+     ["סוריה", "סורית", "דמשק", "אל-שרע", "Syria"]),
+    ("judea-samaria", "יהודה ושומרון", "יהודה ושומרון: פיגועים, מבצעים, התנחלויות והרשות הפלסטינית.",
+     ["יהודה ושומרון", "יו\"ש", "שומרון", "חטיבת בנימין", "ג'נין", "שכם", "רמאללה", "הרשות הפלסטינית", "מאחז", "West Bank"]),
+    ("usa", "ארה\"ב", "ארצות הברית וישראל: הממשל, הסיוע, ההסכמים והלחץ המדיני.",
+     ["ארה\"ב", "ארצות הברית", "טראמפ", "וושינגטון", "הבית הלבן", "סנטקום", "פנטגון", "רוביו", "U.S.", "Trump"]),
+    ("russia-ukraine", "רוסיה ואוקראינה", "המלחמה באוקראינה, רוסיה והקשר למזרח התיכון.",
+     ["רוסיה", "אוקראינה", "פוטין", "זלנסקי", "מוסקבה", "קייב", "Russia", "Ukraine"]),
+]
+ARENA_BY_NAME = {name: slug for slug, name, _, _ in ARENAS}
+
+
+def url_arena(slug):
+    return f"/zira/{slug}.html"
+
+
+def arenas_of(s):
+    """Arena slugs a story or brief belongs to: the model's arena, plus keyword matches."""
+    out = []
+    if s.get("arena") in ARENA_BY_NAME:
+        out.append(ARENA_BY_NAME[s["arena"]])
+    text = " ".join([s.get("title", ""), s.get("headline", ""), s.get("tag", ""), s.get("region", ""),
+                     s.get("summary_center", "")[:300], s.get("bluf", "")])
+    for slug, _, _, kws in ARENAS:
+        if slug not in out and any(k in text for k in kws):
+            out.append(slug)
+    return out
+
+
+def render_arena(slug, name, intro, stories, briefs):
+    stories = sorted(stories, key=lambda s: s.get("published_at") or s.get("created") or s["date"], reverse=True)
+    briefs = sorted(briefs, key=lambda b: b.get("created") or b["date"], reverse=True)
+    rows = "".join(story_row(s) for s in stories[:40]) or "<p>עדיין אין סיפורים בזירה הזו.</p>"
+    intel = "".join(f'<a class="ar-brief" href="{url_intel(b)}"><span>{esc(b.get("institute_name", ""))}</span>{esc(b["headline"])}</a>'
+                    for b in briefs[:8])
+    last = stories[0] if stories else None
+    status = f"עדכון אחרון: {time_label(last)}" if last else ""
+    desc = f"חדר המצב של זירת {name}: {intro} כל הסיפורים, איך כל צד בתקשורת מציג אותם, וניתוחים של מכוני מחקר."
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"זירת {name}", "inLanguage": "he",
+          "about": {"@type": "Place", "name": name}}
+    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+    img = (last or {}).get("_img", "")
+    return head(f"{name}: חדר מצב, כל הסיפורים מכל הצדדים | פוזיציה", desc, url_arena(slug), img, extra=extra) + nav("ar") + f"""
+<main id="main" class="text-page" style="max-width:860px"><div class="tp-kicker"><a href="/zira/">זירות</a> ›</div>
+<h1>זירת {esc(name)}</h1><p class="ar-intro">{esc(intro)}</p><div class="ar-status">{len(stories)} סיפורים · {status}</div>
+{f'<h2 class="ar-h">מכוני המחקר על הזירה</h2><div class="ar-briefs">{intel}</div>' if intel else ''}
+<h2 class="ar-h">כל הסיפורים</h2><section class="tp-sec">{rows}</section></main>""" + footer()
+
+
+def render_arenas_index(groups):
+    cards = []
+    for slug, name, intro, _ in ARENAS:
+        items = groups.get(slug, [])
+        week = sum(1 for s in items if s["date"] >= (dt.date.today() - dt.timedelta(days=7)).isoformat())
+        cards.append(f'<a class="ar-card" href="{url_arena(slug)}"><b>{esc(name)}</b><span>{esc(intro)}</span>'
+                     f'<small>{week} סיפורים השבוע · {len(items)} בסך הכול</small></a>')
+    desc = "חדר המצב של פוזיציה: כל הזירות שנוגעות לישראל, איראן, לבנון, עזה, תימן, סוריה, יהודה ושומרון וארה\"ב, ואיך כל צד בתקשורת מציג אותן."
+    return head("זירות: חדר המצב של ישראל | פוזיציה", desc, "/zira/") + nav("ar") + f"""
+<main id="main" class="text-page" style="max-width:860px"><h1>זירות</h1>
+<p>כל חזית בעמוד אחד שמתעדכן כל כמה שעות: הסיפורים, איך כל צד מציג אותם, ומה אומרים מכוני המחקר.</p>
+<div class="ar-grid">{"".join(cards)}</div></main>""" + footer()
+
+
+def arenas_sidebar(groups, days=7):
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    rows = []
+    for slug, name, _, _ in ARENAS:
+        n = sum(1 for s in groups.get(slug, []) if s["date"] >= cutoff)
+        rows.append((n, f'<a class="ar-row" href="{url_arena(slug)}"><span class="ar-dot{" hot" if n >= 3 else ""}"></span>{esc(name)}<b>{n}</b></a>'))
+    rows.sort(key=lambda x: -x[0])
+    return f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">🛰 זירות</span><div class="col-label-line"></div></div>
+<div class="ar-side">{"".join(r for _, r in rows)}<a href="/zira/" style="color:var(--left)">לכל הזירות ←</a></div></div>"""
+
+
 def sidebar(stories, analyses):
     out = []
     if analyses:
@@ -545,6 +630,7 @@ def sidebar(stories, analyses):
                         for s in dis[:4])
         out.append(f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">⚡ מחלוקות השבוע</span><div class="col-label-line"></div></div>
 <div class="side-list">{items}<a href="/machloket.html" style="color:var(--left)">לכל המחלוקות ←</a></div></div>""")
+    out.append(arenas_sidebar(ARENA_GROUPS))
     bs = blindspot_box(stories)
     if bs:
         out.append(bs)
@@ -926,7 +1012,11 @@ def main():
         if (TEMPLATES / extra).exists():
             shutil.copy(TEMPLATES / extra, SITE / ("assets/" + extra if extra.endswith("png") else extra))
 
-    global TOPICS, TOPIC_GROUPS
+    global TOPICS, TOPIC_GROUPS, ARENA_GROUPS
+    ARENA_GROUPS = {}
+    for st in stories:
+        for a in arenas_of(st):
+            ARENA_GROUPS.setdefault(a, []).append(st)
     TOPIC_GROUPS = build_topics(stories, srcs)
     TOPICS = {k: topic_slug(k) for k in TOPIC_GROUPS}
     for s in stories:
@@ -949,6 +1039,13 @@ def main():
         b["_img"] = ensure_image(b)
         write(url_intel(b), render_intel(b))
     write("/intel/index.html", render_intel_index(briefs))
+    brief_groups = {}
+    for b in briefs:
+        for a in arenas_of(b):
+            brief_groups.setdefault(a, []).append(b)
+    for slug, name, intro, _ in ARENAS:
+        write(url_arena(slug), render_arena(slug, name, intro, ARENA_GROUPS.get(slug, []), brief_groups.get(slug, [])))
+    write("/zira/index.html", render_arenas_index(ARENA_GROUPS))
     for a in analyses:
         write(url_analysis(a), render_analysis(a))
 
@@ -970,6 +1067,7 @@ def main():
     paths += [(url_story(s), s["date"]) for s in stories] + [(url_analysis(a), a["date"]) for a in analyses]
     paths += [("/intel/", today)] + [(url_intel(b), b["date"]) for b in briefs]
     paths += [("/blindspot.html", today), ("/topics/", today)]
+    paths += [("/zira/", today)] + [(url_arena(slug), today) for slug, _, _, _ in ARENAS]
     paths += [(url_topic(k), max(s["date"] for s in v)) for k, v in TOPIC_GROUPS.items()]
     if legacy.exists():
         paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]
