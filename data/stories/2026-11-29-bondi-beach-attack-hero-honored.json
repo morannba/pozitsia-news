@@ -14,11 +14,11 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 67,
-    "r": 33,
+    "c": 75,
+    "r": 25,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 1
     }
   },
@@ -57,11 +57,23 @@
       "author": "",
       "published": "2026-11-29T01:57:58+00:00",
       "angle": "ערוץ 7: מדגיש את ההוקרה לנרצחים שניסו להגן על אחרים, לצד הענקת העיטור לגיבור."
+    },
+    {
+      "source": "bbc",
+      "title": "גיבור הירי בחוף בוּנְדי מוענק לו אות גבורה באוסטרליה",
+      "title_orig": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
+      "author": "",
+      "published": "2026-11-29T05:44:25+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-29T10:14",
   "entities": [
     "אוסטרליה",
     "בונדי ביץ'"
-  ]
+  ],
+  "updated_at": "2026-12-09T09:49",
+  "backfilled_at": "2026-12-09T09:49"
 }

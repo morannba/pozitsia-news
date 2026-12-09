@@ -13,12 +13,12 @@
   "dispute": "הדגש העיקרי הוא האם הבחירות יביאו לעליית מפלגת ימין קיצוני לשלטון, וכיצד ממסגרים את האירוע: כתוצאה ממשבר דיור או כתוצאה מכישלון של הממשלה.",
   "disagreement": 3,
   "bias": {
-    "l": 100,
-    "c": 0,
+    "l": 67,
+    "c": 33,
     "r": 0,
     "count": {
       "left": 2,
-      "center": 0,
+      "center": 1,
       "right": 0
     }
   },
@@ -47,10 +47,22 @@
       "author": "Jason Horowitz",
       "published": "2026-11-28T05:01:10+00:00",
       "angle": "New York Times מתמקד באתגר שמציבה מפלגות הימין לראש הממשלה, ומתייחס אליו כאל 'משימה קשה'."
+    },
+    {
+      "source": "toi",
+      "title": "Conservative and far-right parties win Spain election, defeating Israel critic Sánchez",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.timesofisrael.com/conservative-and-far-right-parties-win-spain-election-defeating-anti-israel-sanchez/",
+      "author": "",
+      "published": "2026-11-30T02:51:46+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-29T10:14",
   "entities": [
     "ספרד"
-  ]
+  ],
+  "updated_at": "2026-12-09T09:35",
+  "backfilled_at": "2026-12-09T09:35"
 }

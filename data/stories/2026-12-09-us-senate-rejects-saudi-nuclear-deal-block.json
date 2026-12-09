@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-09-us-senate-rejects-saudi-nuclear-deal-block",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-09",
+  "created": "2026-12-09T10:11",
+  "title": "הסנאט האמריקני דחה ניסיון לחסום הסכם גרעין עם סעודיה",
+  "tag": "ביטחון · ארה\"ב · סעודיה",
+  "summary_center": "הסנאט האמריקני דחה ניסיון של הדמוקרטים לחסום הסכם גרעין עם סעודיה, שעליו חתם ממשל טראמפ. ההצעה נדחתה ברוב 50 מול 49 קולות, כאשר שלושה סנאטורים רפובליקנים הצטרפו לדמוקרטים. מימוש ההסכם מותנה בנורמליזציה של סעודיה עם ישראל.",
+  "summary_left": "",
+  "summary_right": "הדגש על כך שהצעה לחסימת ההסכם נכשלה למרות הצטרפותם של שלושה רפובליקנים.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות. ההסכם מאפשר לסעודיה להעשיר אורניום בשטחה בעתיד ועשוי להיכנס לתוקף כבר בשבוע הבא.",
+  "common": "כל המקורות מדווחים על דחיית הצעת הדמוקרטים לחסום את הסכם הגרעין בין ארה\"ב לסעודיה, תוך ציון התוצאה של ההצבעה (50-49) והדגשת הצטרפותם של שלושה רפובליקנים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "טראמפ",
+    "סעודיה",
+    "ישראל",
+    "הסנאט האמריקני",
+    "הרפובליקנים",
+    "הדמוקרטים"
+  ],
+  "disagreement": 1,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/11/18/rk11gt49gbl/rk11gt49gbl_0_17_3000_1689_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/s1vctxug7l"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "על חודו של קול: סוכל ניסיון הדמוקרטים לבלום את הסכם הגרעין עם סעודיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1vctxug7l",
+      "author": "",
+      "published": "2026-12-09T01:52:07+00:00",
+      "angle": "ynet מתמקד בניסיון הדמוקרטים לחסום את ההסכם והאזהרות מפני מירוץ חימוש גרעיני."
+    },
+    {
+      "source": "jpost",
+      "title": "הסנאט האמריקאי דחה בקושי ניסיון לעצור עסקה גרעינית של טראמפ עם סעודיה",
+      "title_orig": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-917565",
+      "author": "",
+      "published": "2026-12-09T01:49:47+00:00",
+      "angle": "Jerusalem Post מדגיש את הניצחון הצמוד ואת ההשתתפות של משפחות קורבנות ה-11 בספטמבר."
+    },
+    {
+      "source": "inn",
+      "title": "הסנאט האמריקני דחה ניסיון לבלום את הסכם הגרעין עם סעודיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144647",
+      "author": "",
+      "published": "2026-12-09T01:42:08+00:00",
+      "angle": "ערוץ 7 מציין את התנאי המותנה ליישום ההסכם - הצטרפות סעודיה להסכמי אברהם."
+    },
+    {
+      "source": "nypost",
+      "title": "הסנאט דחה ניסיון לחסום עסקת גרעין בין טראמפ לסעודיה",
+      "title_orig": "Senate rejects effort to block Trump’s proposed Saudi Arabia nuclear deal",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/08/us-news/senate-shoots-down-trumps-proposed-saudi-arabia-nuclear-deal/",
+      "author": "Associated Press",
+      "published": "2026-12-09T00:24:21+00:00",
+      "angle": "New York Post מדווח על ההצבעה ועל כך שהיא תומכת בהצעת הנשיא טראמפ."
+    }
+  ],
+  "published_at": "2026-12-09T11:09",
+  "auto": true
+}

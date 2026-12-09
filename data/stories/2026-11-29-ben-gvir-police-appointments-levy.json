@@ -22,11 +22,11 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 67,
-    "r": 33,
+    "c": 75,
+    "r": 25,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 1
     }
   },
@@ -65,8 +65,20 @@
       "author": "אבי כהן",
       "published": "2026-11-29T12:25:44+00:00",
       "angle": "ישראל היום מתייחס לאירוע כאל ביטוי ל'ברווז צולע' של השר ומתמקד בביקורת מצד הקצינים."
+    },
+    {
+      "source": "maariv",
+      "title": "החוקרים במשטרה נדהמו: אשר בן עוז מסר עדות במשטרה ואז הגיע סיבוב הפרסה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1393937",
+      "author": "",
+      "published": "2026-11-30T17:30:03+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-29T19:13",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-09T09:49",
+  "backfilled_at": "2026-12-09T09:49"
 }

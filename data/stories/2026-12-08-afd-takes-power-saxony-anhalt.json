@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 36,
-    "c": 19,
-    "r": 45,
+    "l": 33,
+    "c": 17,
+    "r": 50,
     "count": {
       "left": 4,
       "center": 2,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -146,10 +146,20 @@
       "author": "",
       "published": "2026-12-08T16:12:03+00:00",
       "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "נגד \"תסביך האשמה\" ונגד נשק לישראל: ניצחון הימין הקיצוני בגרמניה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22023326",
+      "author": "",
+      "published": "2026-12-08T17:11:25+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T14:46",
   "auto": true,
-  "updated_at": "2026-12-08T20:54",
-  "backfilled_at": "2026-12-08T20:54"
+  "updated_at": "2026-12-09T09:34",
+  "backfilled_at": "2026-12-09T09:34"
 }

@@ -1,5 +1,149 @@
 [
  {
+  "id": "2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia.html",
+  "title": "החות'ים תקפו מגדל ממלכה בריאד, 13 נפצעו",
+  "tag": "ביטחון · המזרח התיכון",
+  "entities": [
+   "החות'ים",
+   "סעודיה",
+   "ריאד",
+   "מגדל ממלכה",
+   "איראן",
+   "Yemen"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "החות'ים תקפו את מגדל ממלכה בריאד, סעודיה. התקיפה גרמה לפציעתם של 13 אנשים והיא חלק מסדרה של תקיפות אחרונות על בירת סעודיה.",
+  "frames": {
+   "left": "התקיפה מדגישה את יכולת החות'ים הנתמכים על ידי איראן לפגוע עמוק בשטח הסעודי.",
+   "right": "דיווחים מצביעים על כך שהתקיפה התרחשה כחלק מגלי תקיפות, כאשר מדובר במגדל אייקוני בריאד."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+    "published": "2026-12-09T02:32:45+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+    "published": "2026-12-09T02:22:21+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699830",
+    "published": "2026-12-09T01:07:23+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-izinkot-meets-peretz-influencing-son",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-izinkot-meets-peretz-influencing-son.html",
+  "title": "איזנקוט נפגש עם מרים פרץ בניסיון להשפיע על בנה, ח״כ אליסף פרץ",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "מרים פרץ",
+   "אליסף פרץ",
+   "מפלגת ישר",
+   "כנסת ישראל",
+   "ממשלה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "גדי איזנקוט, יו”ר מפלגת ‘ישר’, נפגש עם מרים פרץ, אמו של חבר הכנסת אליסף פרץ. המטרה המוצהרת של הפגישה היא להשפיע על בנה לתמוך בממשלה או להתפטר מהכנסת.",
+  "frames": {
+   "left": "",
+   "right": "הפגישה מתרחשת רגע לפני ההשבעה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396723",
+    "published": "2026-12-08T17:57:16+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkcnxasexx",
+    "published": "2026-12-08T17:39:27+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018283-איזנקוט-נפגש-עם-מרים-פרץ-כדי-להשפיע-על",
+    "published": "2026-12-08T18:04:50+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-us-senate-rejects-saudi-nuclear-deal-block",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-us-senate-rejects-saudi-nuclear-deal-block.html",
+  "title": "הסנאט האמריקני דחה ניסיון לחסום הסכם גרעין עם סעודיה",
+  "tag": "ביטחון · ארה\"ב · סעודיה",
+  "entities": [
+   "טראמפ",
+   "סעודיה",
+   "ישראל",
+   "הסנאט האמריקני",
+   "הרפובליקנים",
+   "הדמוקרטים"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "הסנאט האמריקני דחה ניסיון של הדמוקרטים לחסום הסכם גרעין עם סעודיה, שעליו חתם ממשל טראמפ. ההצעה נדחתה ברוב 50 מול 49 קולות, כאשר שלושה סנאטורים רפובליקנים הצטרפו לדמוקרטים. מימוש ההסכם מותנה בנורמליזציה של סעודיה עם ישראל.",
+  "frames": {
+   "left": "",
+   "right": "הדגש על כך שהצעה לחסימת ההסכם נכשלה למרות הצטרפותם של שלושה רפובליקנים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1vctxug7l",
+    "published": "2026-12-09T01:52:07+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-917565",
+    "published": "2026-12-09T01:49:47+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144647",
+    "published": "2026-12-09T01:42:08+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/08/us-news/senate-shoots-down-trumps-proposed-saudi-arabia-nuclear-deal/",
+    "published": "2026-12-09T00:24:21+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-09-toddler-dies-jerusalem-choking",
   "date": "2026-12-09",
   "url": "https://pozitsia.co.il/story/2026-12-09-toddler-dies-jerusalem-choking.html",
@@ -17,7 +161,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "פעוט כבן שנה וחצי נמצא מחוסר הכרה בביתו בשכונת בית ישראל בירושלים, פונה לבית החולים הדסה הר הצופים ושם נאלצו הרופאים לקבוע את מותו. הפעוט נפטר לאחר שנחנק מחבל וילון/חוט תריס.",
   "frames": {
@@ -48,6 +192,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2781992/",
     "published": "2026-12-08T13:44:55+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22017060",
+    "published": "2026-12-07T18:53:29+00:00"
    }
   ]
  },
@@ -68,8 +218,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 0,
-   "center": 0,
-   "right": 3
+   "center": 1,
+   "right": 4
   },
   "summary": "תושב מרכז הארץ, בן 61, נמצא ללא רוח חיים בבית מלון בבואנוס איירס. הוא שהה בארגנטינה לצורכי עבודה כשוחט, וזק\"א פועלים לשחרור גופתו לקבורה בישראל. נסיבות האירוע אינן ידועות.",
   "frames": {
@@ -94,6 +244,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/other/article/22022151",
     "published": "2026-12-08T14:52:02+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/flashes/2782114/",
+    "published": "2026-12-08T18:05:03+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjthe3rlql",
+    "published": "2026-12-08T16:44:03+00:00"
    }
   ]
  },
@@ -101,28 +263,34 @@
   "id": "2026-12-09-israelis-cross-syria-border",
   "date": "2026-12-09",
   "url": "https://pozitsia.co.il/story/2026-12-09-israelis-cross-syria-border.html",
-  "title": "אזרחים ישראלים חצו לסוריה, נעצרו על ידי צה\"ל",
-  "tag": "ביטחון · גבול סוריה",
+  "title": "אזרחים ישראלים חצו את הגבול לסוריה, הוחזרו על ידי צה\"ל",
+  "tag": "ביטחון · רמת הגולן",
   "entities": [
    "צה\"ל",
-   "משטרת ישראל",
    "רמת הגולן",
    "סוריה",
+   "משטרת ישראל",
    "חלוצי הבשן",
    "קוניטרה"
   ],
-  "disagreement": 4,
+  "disagreement": 5,
   "coverage": {
-   "left": 0,
-   "center": 1,
+   "left": 1,
+   "center": 2,
    "right": 6
   },
-  "summary": "מספר אזרחים ישראלים חצו את הגבול לסוריה באזור רמת הגולן, וצה\"ל השיב אותם לשטח ישראל. האזרחים עוכבו והועברו לטיפול משטרת ישראל, בעקבות גינוי של צה\"ל לאירוע.",
+  "summary": "מספר אזרחים ישראלים חצו את הגבול לסוריה במרחב מזרח רמת הגולן, ואיתרו אותם כוחות צה\"ל שהשיבו אותם לשטח ישראל. האזרחים עוכבו והועברו לטיפול המשטרה. האירוע הוביל לגניעת צה\"ל.",
   "frames": {
-   "left": "",
-   "right": "הפעילים חצו את הגבול כתגובה לניסיון הפיגוע האחרון בגבול סוריה, בדרישה להחזקת התיישבות יהודית באזור הבשן כדי לשמור על ביטחון הכוחות הפועלים במרחב."
+   "left": "דבר מדווח על כך שישראלים חצו את הגבול לסוריה והוחזרו, אך לא מספק פרטים נוספים מעבר לכך.",
+   "right": "מקורות ימין מדגישים כי האירוע הוא תגובה לניסיון הפיגוע מיום שישי האחרון. ערוץ 14 מצלם את האירוע."
   },
   "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711427/",
+    "published": "2026-12-08T15:14:58+00:00"
+   },
    {
     "outlet": "walla",
     "lean": "center",
@@ -164,6 +332,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699797",
     "published": "2026-12-08T15:13:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396674",
+    "published": "2026-12-08T15:39:03+00:00"
    }
   ]
  },
@@ -230,7 +404,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 3
   },
   "summary": "פורסם מסמך עקרונות למתווה פטור מגיוס בין מפלגת ישר של גדי איזנקוט ליהדות התורה. על פי המסמך, לומדי תורה יהיו פטורים משירות ויוטלו סנקציות על מי שאינם לומדים. מפלגת ישר מתנערת מהמסמך המודלף ומציינת שהוא אינו מוכר לה.",
@@ -268,6 +442,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018266-לחץ-במפלגת-ישר-לא-מכירים-מסמך-כזה",
     "published": "2026-12-08T14:48:26+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hks0011qrg7l",
+    "published": "2026-12-08T14:26:08+00:00"
    }
   ]
  },
@@ -450,7 +630,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "תושב אור יהודה, בן 20, עוכב לחקירה בחשד להסתה לאלימות נגד יו\"ר ישר גדי איזנקוט לאחר שפרסם ברשתות החברתיות קריאה לפעולה. הוא נשלח למעצר בית של חמישה ימים. המשטרה פתחה בחקירה בעקבות הדיווח וקיבלה אישור מהפרקליטות.",
   "frames": {
@@ -487,6 +667,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-917466",
     "published": "2026-12-08T07:00:39+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israel-police-detains-suspect-over-incitement-to-violence-against-elected-official",
+    "published": "2026-12-08T10:23:17+00:00"
    }
   ]
  },
@@ -508,7 +694,7 @@
   "coverage": {
    "left": 4,
    "center": 2,
-   "right": 5
+   "right": 6
   },
   "summary": "אולריך זיגמונד, מועמד מפלגת 'אלטרנטיבה לגרמניה' (AfD), נבחר לראש ממשלת מדינת סקסוני-אנהלט בסיבוב השני של ההצבעה בפרלמנט המקומי. זו הפעם הראשונה מאז מלחמת העולם השנייה שממשלת ימין קיצוני עולה לשלטון במדינת מחוז גרמנית. זיגמונד זכה ל-44 קולות.",
   "frames": {
@@ -581,6 +767,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/711425/",
     "published": "2026-12-08T16:12:03+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22023326",
+    "published": "2026-12-08T17:11:25+00:00"
    }
   ]
  },
@@ -805,8 +997,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 5
   },
   "summary": "גדי איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה, אך הרכב הקואליציה טרם סוכם. בצלאל סמוטריץ' טען כי בשבועות האחרונים הועלו כמה הצעות להקמת ממשלת אחדות לאומית, שלהן הסכים מחנהו באופן עקרוני - אך גדי איזנקוט דחה אותן.",
   "frames": {
@@ -861,6 +1053,24 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/hkoz26iyqe",
     "published": "2026-12-06T19:12:34+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1827376/",
+    "published": "2026-12-06T19:13:28+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017632-איזנקוט-הודיע-עלה-בידי-להקים-ממשלה",
+    "published": "2026-12-06T19:13:38+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+    "published": "2026-12-06T19:10:00+00:00"
    }
   ]
  },
@@ -8322,7 +8532,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 1
   },
   "summary": "השר לביטחון לאומי, איתמר בן גביר, אישר 16 מינויים במשטרה ובשב\"ס. המינויים אושרו על רקע יציאתו של מפכ״ל המשטרה דני לוי לכנס האינטרפול בהונג קונג שלא בתיאום עם השר. חלק מהמינויים נתפסים כדחופים, בעוד אחרים ממתינים לאישורו.",
@@ -8348,6 +8558,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/21956808",
     "published": "2026-11-29T12:25:44+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393937",
+    "published": "2026-11-30T17:30:03+00:00"
    }
   ]
  },
@@ -8411,9 +8627,9 @@
   ],
   "disagreement": 8,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "הפגישה בין ראש הממשלה בנימין נתניהו ליו״ר מפלגת ישר גדי איזנקוט הסתיימה ללא פריצת דרך. איזנקוט אמר לנתניהו שהוא מחויב לגוש השינוי והציע לו להצטרף לממשלה בהתאם לקווי היסוד שלה, בעוד סביבת נתניהו תקפה את איזנקוט.",
   "frames": {
@@ -8450,6 +8666,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143080",
     "published": "2026-11-29T12:59:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21965405",
+    "published": "2026-11-30T13:58:54+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+    "published": "2026-11-29T14:58:55+00:00"
    }
   ]
  },
@@ -8470,7 +8698,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 2
   },
   "summary": "בעקבות הערות השופטים בנוגע לשלושת התיקים נגד בנימין נתניהו, הנשיא יצחק הרצוג קרא לנתניהו וליועצת המשפטית לממשלה להיפגש בבית הנשיא. הפרקליטות ביקשה וקיבלה שבוע הפסקה בדיונים כדי לדון בהערות השופטים, ושני הצדדים הסכימו להשתתף בפגישה.",
@@ -8508,6 +8736,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-916436",
     "published": "2026-11-29T10:38:29+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-050776d311722a1026.htm",
+    "published": "2026-11-30T08:15:00+00:00"
    }
   ]
  },
@@ -8524,7 +8758,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 0
+   "right": 1
   },
   "summary": "פיצוץ התרחש בקרבת בית ספר באזור אסדבאד, בפרובינציית קונאר, אפגניסטן, ביום שבת. הפגיעה גבתה 10 הרוגים ויותר מ-110 פצועים, רובם ילדים. לפי דיווחים, הפיצוץ נגרם כתוצאה מטיפול לא נכון במחסן תחמושת סמוך.",
   "frames": {
@@ -8543,6 +8777,12 @@
     "lean": "center",
     "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
     "published": "2026-11-28T14:10:01+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+    "published": "2026-11-28T15:25:06+00:00"
    }
   ]
  },
@@ -8559,7 +8799,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 1
   },
   "summary": "ארבעה אזרחים אוסטרלים, ביניהם אחמד אל-אחמד שסיכל את הפיגוע, קיבלו אותות גבורה על מעשיהם במהלך פיגוע הטרור בחוף בונדי. שלושה מנרצחי הפיגוע קיבלו גם הם אותות גבורה לאחר מותם.",
@@ -8585,6 +8825,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1142984",
     "published": "2026-11-29T01:57:58+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
+    "published": "2026-11-29T05:44:25+00:00"
    }
   ]
  },
@@ -8601,7 +8847,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "איש עסקים וכוכב רשת בשנות ה-50 לחייו נפצע באורח בינוני מדקירה ברחוב ז'בוטינסקי ברמת גן. הוא פונה לבית החולים איכילוב והמשטרה פתחה בחקירה. הרקע לאירוע, על פי החשד הראשוני, הוא סכסוך כספי או ויכוח פלילי.",
@@ -8633,6 +8879,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/crime/article/21952281",
     "published": "2026-11-28T20:38:33+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjktudyk7e",
+    "published": "2026-11-29T08:51:29+00:00"
    }
   ]
  },
@@ -8685,7 +8937,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 0,
+   "center": 1,
    "right": 0
   },
   "summary": "ספרד עומדת בפני בחירות דחופות שיתקיימו ביום ראשון, לאחר שהצעת חוק ממשלתית לטיפול במשבר הדיור נדחתה. ראש הממשלה הסוציאליסט פדרו סנצ'ז מתמודד מול אתגר מצד מפלגות ימין, כולל מפלגת 'Vox'. הבחירות התעוררו בעקבות מחאות ציבוריות סביב פינוי של אישה מבוגרת מביתה.",
@@ -8705,6 +8957,12 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
     "published": "2026-11-28T05:01:10+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/conservative-and-far-right-parties-win-spain-election-defeating-anti-israel-sanchez/",
+    "published": "2026-11-30T02:51:46+00:00"
    }
   ]
  },
@@ -8861,9 +9119,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 2,
-   "right": 0
+   "right": 1
   },
   "summary": "יו\"ר רע\"ם, מנסור עבאס, הכריז כי חמאס הוא ארגון טרור. ההצהרה מגיעה לאחר תקופה של התלבטות, והיא עשויה להשפיע על מעמדה של מפלגתו בממשלה. עבאס העלה טענות על הבנות בין נתניהו ליחיא סינוואר.",
   "frames": {
@@ -8888,6 +9146,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1393157",
     "published": "2026-11-28T18:34:46+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-11-28/ty-article/.premium/000001a2-1bca-d809-adef-7bee23aa0000",
+    "published": "2026-11-28T18:40:22+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916440",
+    "published": "2026-11-29T11:59:24+00:00"
    }
   ]
  },
@@ -8906,8 +9176,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 3
   },
   "summary": "לפי מספר דיווחים, איראן השתמשה בשירות האינטרנט הלווייני סטארלינק של אילון מאסק כדי לסייע בתקיפת כוחות אמריקאים במזרח התיכון. בנוסף, צבא ארה\"ב השתמש בגרסה צבאית של סטארלינק (Starshield) להפעלת כטב\"מים, דבר שגרם לזעם מצד מאסק. האירוע התרחש בחודש מרץ.",
   "frames": {
@@ -8944,6 +9214,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
     "published": "2026-11-28T21:19:20+00:00"
+   },
+   {
+    "outlet": "sky",
+    "lean": "center",
+    "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+    "published": "2026-11-29T18:09:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-916522",
+    "published": "2026-11-29T21:31:35+00:00"
    }
   ]
  },
