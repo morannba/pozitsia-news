@@ -22,11 +22,11 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 30,
-    "c": 10,
-    "r": 60,
+    "l": 36,
+    "c": 9,
+    "r": 55,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 1,
       "right": 6
     }
@@ -136,10 +136,20 @@
       "author": "",
       "published": "2026-12-09T07:03:31+00:00",
       "angle": ""
+    },
+    {
+      "source": "guardian",
+      "title": "הוּתִים פוגעים במגדל אל-פאיסליהh בריאד ובמפעל חשמל באי ספארי ערבי",
+      "title_orig": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "author": "",
+      "published": "2026-12-08T02:59:17+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T11:09",
   "auto": true,
-  "updated_at": "2026-12-09T18:42",
-  "backfilled_at": "2026-12-09T18:42"
+  "updated_at": "2026-12-09T22:40",
+  "backfilled_at": "2026-12-09T22:40"
 }

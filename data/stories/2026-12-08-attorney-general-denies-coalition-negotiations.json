@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 26,
-    "r": 62,
+    "l": 11,
+    "c": 22,
+    "r": 67,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -116,10 +116,20 @@
       "author": "",
       "published": "2026-12-09T16:24:16+00:00",
       "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "קודם הפטור, אחר כך הקריטריונים: השיטה של מתווה הגיוס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/law/article/22024121",
+      "author": "",
+      "published": "2026-12-08T18:38:39+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
   "auto": true,
-  "updated_at": "2026-12-09T18:43",
-  "backfilled_at": "2026-12-09T18:43"
+  "updated_at": "2026-12-09T22:41",
+  "backfilled_at": "2026-12-09T22:41"
 }

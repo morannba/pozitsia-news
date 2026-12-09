@@ -1,5 +1,289 @@
 [
  {
+  "id": "2026-12-09-protest-nesset-netanyahu-izencot-families",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-protest-nesset-netanyahu-izencot-families.html",
+  "title": "הפגנה מול הכנסת: נתניהו תקף את איזנקוט; משפחות שכולות ולוחמי מילואים השתתפו",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "כנסת ישראל",
+   "ישר (ישראל)",
+   "תנועת תקומה",
+   "אם תרצו"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "הערב (רביעי) התקיימה הפגנה מול הכנסת. ראש הממשלה לשעבר בנימין נתניהו תקף את איזנקוט והבטיח להיאבק נגד הממשלה.",
+  "frames": {
+   "left": "הארץ מדווח כי נתניהו האשים את איזנקוט בהגברת השסע והשנאה בחברה הישראלית, וטען שהוא משקר. הכתבה מציינת שהמפגינים קראו להקמת ממשלה בהובלת איזנקוט.",
+   "right": "ערוץ 14 ומקורות ימין מתארים את ההפגנה כ'עצרת חירום של הימין', שבה השתתפו משפחות שכולות, פצועי צה”ל ולוחמי מילואים. נתניהו שיגר נאום מוקלט ותקף את איזנקוט בטענה שהוא 'מקים ממשלה עם האחים המוסלמים'. ארגוני תקומה ואם תרצו הובילו את העצרת."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5c1e-de2c-a7f3-dd5e22580000",
+    "published": "2026-12-09T19:33:09+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835731/",
+    "published": "2026-12-09T20:07:40+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22032271",
+    "published": "2026-12-09T18:09:08+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-kriv-rgev-cohen-cases-closed",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-kriv-rgev-cohen-cases-closed.html",
+  "title": "סגירת תיקים נגד קריב, רגב וכהן: החלטת היועמ״שית",
+  "tag": "פוליטי · משפט",
+  "entities": [
+   "גלי בהרב מיארה",
+   "גלעד קריב",
+   "מירי רגב",
+   "אלי כהן",
+   "ממשלת איזנקוט",
+   "אמיר אוחנה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "היועצת המשפטית לממשלה, גלי בהרב מיארה, הודיעה על סגירת התיקים נגד חברי הכנסת גלעד קריב, אלי כהן ומירי רגב. החלטות אלו התקבלו לאחר בחינת התשתית הראייתית שנאספה בכל אחד מהתיקים. קריב צפוי להתמנות לשר התרבות והספורט בממשלת איזנקוט.",
+  "frames": {
+   "left": "הכתבות מציינות כי החשדות נגד כהן עסקו בהנפקת דרכונים דיפלומטיים, נגד רגב ב'פרשת היהלומים', ונגד קריב הדלפת פרוטוקול של דיון בוועדת חוץ וביטחון.",
+   "right": "ישראל היום מציינת שההחלטה התקבלה שעות לפני השבעת הממשלה החדשה, ושקריב צפוי לכהן כשר."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711688/",
+    "published": "2026-12-09T19:19:47+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-09/ty-article/.premium/000001a2-5c22-d148-a9b7-debaab210000",
+    "published": "2026-12-09T18:49:52+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965371",
+    "published": "2026-12-09T19:07:53+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397089",
+    "published": "2026-12-09T18:50:51+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkjjwxpe7g",
+    "published": "2026-12-09T18:50:15+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22033156",
+    "published": "2026-12-09T19:13:44+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-ayzankot-government-ministers-list-revealed",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-ayzankot-government-ministers-list-revealed.html",
+  "title": "רשימת השרים בממשלת איזנקוט פורסמה: תפקידים ותיקים",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "אליסף פרץ",
+   "חילי טרופר",
+   "אביגדור ליברמן",
+   "יאיר לפיד"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "הרשימה המלאה של השרים בממשלת איזנקוט פורסמה. ימונו תשע נשים לשרות, ממלא מקום אחד יהיה לראש הממשלה ושני סגנים. חלק מהתיקים יועברו לימין ולדמוקרטים, וישראל ביתנו תקבל שלושה תיקים.",
+  "frames": {
+   "left": "",
+   "right": "בתום שבועות של משא ומתן, ממשלת איזנקוט צפויה להכריז על הקמתה מחר. הממשלה תכלול מהפך של נפתלי בנט והתנגדות של אליסף פרץ."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1zg84veme",
+    "published": "2026-12-09T20:13:38+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018405-מסתמן-כך-תיראה-הממשלה-בראשות-איזנקוט",
+    "published": "2026-12-09T20:15:51+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835751/",
+    "published": "2026-12-09T20:15:32+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782882/",
+    "published": "2026-12-09T15:15:04+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-hamas-commander-eliminated-gaza",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-hamas-commander-eliminated-gaza.html",
+  "title": "חיסול שני מפקדי חמאס בעזה: ביניהם אחראי על פיתוח כטב”מים",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "מחמד אסעד דיב טביל",
+   "עבדאללטיף ערפאת אלעבד אבוקמר",
+   "חמאס",
+   "צה\"ל",
+   "שב\"כ",
+   "רצועת עזה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "צה\"ל ושב\"כ חיסלו שני מפקדים בארגון חמאס בשתי תקיפות נפרדות במרחב העיר עזה. אחד המפקדים שימש כמפקד במודיעין הצבאי של הארגון, והשני היה אחראי על פיתוח כלי טיס בלתי מאוישים בצפון הרצועה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מציינים כי השניים פעלו לקידום מתווי טרור נגד כוחותינו ואזרחי ישראל ולשיקום יכולות הארגון, תוך הפרה שיטתית של הפסקת האש. הם חוסלו במטרה להסיר את האיום שהיוו."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397060",
+    "published": "2026-12-09T17:03:24+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782986/",
+    "published": "2026-12-09T18:02:17+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835509/",
+    "published": "2026-12-09T17:05:40+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22032291",
+    "published": "2026-12-09T17:04:44+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018384-צהל-ושבכ-חיסלו-שני-מפקדים-בחמאס-בעיר-עזה",
+    "published": "2026-12-09T16:55:05+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-peretz-opposes-eisenkot-government-formation",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-peretz-opposes-eisenkot-government-formation.html",
+  "title": "ח״כ אליסף פרץ הודיע נגד הקמת ממשלת איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "אליסף פרץ",
+   "גדי איזנקוט",
+   "חילי טרופר",
+   "בנימין נתניהו",
+   "חמאס",
+   "מפלגת ישר"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
+  "frames": {
+   "left": "המקורות מציינים כי ההתנגדות של פרץ קשורה לכך שהממשלה החדשה נשענת על קולות של מי שלא מכירים בחמאס כארגון טרור, וכי הוא הזהיר מפני כך בישיבת הזום הסוערת של 'ישר'.",
+   "right": "המקורות מציינים כי פרץ בוחר להישאר ולהצביע נגד הממשלה של יו״ר מפלגתו, בניגוד לחילי טרופר שהתפטר. כמו כן, ראש הממשלה לשעבר בנימין נתניהו קרא לו לא להתנגד אלא לתמוך."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+    "published": "2026-12-09T18:05:26+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397072",
+    "published": "2026-12-09T18:04:16+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783062/",
+    "published": "2026-12-09T18:31:35+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018394-מכה-קשה-לאיזנקוט-החכ-ממפלגתו-יצביע-נגד",
+    "published": "2026-12-09T18:05:32+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835543/",
+    "published": "2026-12-09T18:01:33+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
+    "published": "2026-12-09T18:14:19+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-09-service-organizations-izencot-draft-plan",
   "date": "2026-12-09",
   "url": "https://pozitsia.co.il/story/2026-12-09-service-organizations-izencot-draft-plan.html",
@@ -59,8 +343,8 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 1,
+   "left": 2,
+   "center": 2,
    "right": 1
   },
   "summary": "תומכי ארגון חיזבאללה חסמו כבישים מרכזיים בלבנון, כולל ביירות, בדרום המדינה ובצפונה. המחאה מתנגדת להחלטת ממשלת לבנון להעביר את תיק החקירה נגד 13 חשודים בהברחת חומרי נפץ לערכאה שיפוטית בכירה.",
@@ -86,6 +370,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22029147",
     "published": "2026-12-09T12:00:12+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/pro-hezbollah-protesters-riot-block-roads-as-clashes-with-troops-escalate-across-lebanon/",
+    "published": "2026-12-09T11:03:59+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711558/",
+    "published": "2026-12-09T11:30:12+00:00"
    }
   ]
  },
@@ -149,7 +445,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "הממשלה החדשה מתכננת לבטל את מנהלת ההתיישבות שהוקמה על ידי בצלאל סמוטריץ' ולהחזיר את הסמכויות המשפטיות למנהל האזרחי ולשר הביטחון. ההסכם הקואליציוני כולל גם התחייבות לשמירת יציבות הרשות הפלסטינית, וייתכן שינוי במדיניות כלפי מאחזים בלתי-חוקיים.",
   "frames": {
@@ -174,6 +470,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018344-הקפאת-בנייה-ביוש-וביטול-רפורמת-סמוטריץ",
     "published": "2026-12-09T11:39:35+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1834447/",
+    "published": "2026-12-09T11:59:51+00:00"
    }
   ]
  },
@@ -541,7 +843,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 1,
    "right": 6
   },
@@ -610,6 +912,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5988-ddd5-afe6-5bda1e180000",
     "published": "2026-12-09T07:03:31+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "published": "2026-12-08T02:59:17+00:00"
    }
   ]
  },
@@ -631,7 +939,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "גדי איזנקוט, יו”ר מפלגת ‘ישר’, נפגש עם מרים פרץ, אמו של חבר הכנסת אליסף פרץ. המטרה המוצהרת של הפגישה היא להשפיע על בנה לתמוך בממשלה או להתפטר מהכנסת.",
   "frames": {
@@ -662,6 +970,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22015816",
     "published": "2026-12-07T15:00:56+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783062/",
+    "published": "2026-12-09T18:31:35+00:00"
    }
   ]
  },
@@ -1987,7 +2301,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 3
   },
   "summary": "חבר הכנסת אליסף פרץ ממפלגת ישר דורש בחירות או הצבעה נגד הממשלה החדשה, שאמורה לשבוע בראשות גדי איזנקוט. ח״כ חילי טרופר מישר שוקל להתפטר מהכנסת.",
@@ -2031,6 +2345,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-55cc-ddd5-afe6-5fde56860000",
     "published": "2026-12-08T14:10:05+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397072",
+    "published": "2026-12-09T18:04:16+00:00"
    }
   ]
  },
@@ -2223,7 +2543,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 5
+   "right": 6
   },
   "summary": "הייעוץ המשפטי לממשלה מסר כי היועצת המשפטית לממשלה וצוותה לא מעורבים במשא ומתן להקמת הממשלה ולא מסרו חוות דעת בנושאים הקשורים אליו, לרבות מתווה הגיוס. ההבהרה פורסמה בעקבות פרסומים בתקשורת.",
   "frames": {
@@ -2278,6 +2598,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1835469/",
     "published": "2026-12-09T16:24:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22024121",
+    "published": "2026-12-08T18:38:39+00:00"
    }
   ]
  },
