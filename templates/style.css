@@ -333,3 +333,9 @@ footer.site a { color: #777; margin: 0 6px; }
 .ar-row b{margin-inline-start:auto;font-size:.8rem;color:var(--muted,#777)}
 .ar-dot{width:8px;height:8px;border-radius:50%;background:#9ca3af;flex:none}
 .ar-dot.hot{background:#dc2626;box-shadow:0 0 0 3px rgba(220,38,38,.2)}
+@media (max-width: 760px) {
+  nav.top { padding: 0 12px; gap: 10px; }
+  .nav-links { overflow-x: auto; flex-wrap: nowrap; gap: 14px; scrollbar-width: none; -webkit-overflow-scrolling: touch; min-width: 0; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-link { white-space: nowrap; }
+}
