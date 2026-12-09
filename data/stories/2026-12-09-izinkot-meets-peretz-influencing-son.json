@@ -23,12 +23,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 67,
-    "r": 33,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -66,8 +66,20 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-08T18:04:50+00:00",
       "angle": "הכתבה מתארת את הפגישה כ'ניסיון אחרון' לפני ההשבעה."
+    },
+    {
+      "source": "israelhayom",
+      "title": "טרופר צפוי להתפטר, פרץ נפגש עם איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22015816",
+      "author": "",
+      "published": "2026-12-07T15:00:56+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T11:09",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-09T17:17",
+  "backfilled_at": "2026-12-09T17:17"
 }

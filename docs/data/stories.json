@@ -1,28 +1,288 @@
 [
  {
-  "id": "2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia",
+  "id": "2026-12-09-beth-shemesh-country-club-vandalism",
   "date": "2026-12-09",
-  "url": "https://pozitsia.co.il/story/2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia.html",
-  "title": "החות'ים תקפו מגדל ממלכה בריאד, 13 נפצעו",
-  "tag": "ביטחון · המזרח התיכון",
+  "url": "https://pozitsia.co.il/story/2026-12-09-beth-shemesh-country-club-vandalism.html",
+  "title": "השחתת קאנטרי קלאב בבית שמש: נזק של מיליוני שקלים",
+  "tag": "חדשות בארץ · בית שמש",
   "entities": [
-   "החות'ים",
-   "סעודיה",
-   "ריאד",
-   "מגדל ממלכה",
-   "איראן",
-   "Yemen"
+   "בית שמש",
+   "קאנטרי קלאב",
+   "שמוליק גרינברג",
+   "המשטרה",
+   "עיריית בית שמש",
+   "נווה שמיר"
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 0,
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "הקאנטרי קלאב החדש בבית שמש הושחת לפני פתיחתו, בין היתר נגרם נזק לחדרי משאבות, חדר בקרה ומערכות כלור. ראש העיר מעריך את הנזק במיליוני שקלים והעירייה תגיש תלונה למשטרה ותספק תיעוד מהמתחם.",
+  "frames": {
+   "left": "",
+   "right": "ראש העיר שמוליק גרינברג גינה את המעשה והודיע כי 'שום מחלוקת אינה מצדיקה אלימות והשחתת רכוש ציבורי'."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjxsbilxxx",
+    "published": "2026-12-09T10:39:52+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396912",
+    "published": "2026-12-09T10:00:36+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/municipal/2782643/",
+    "published": "2026-12-09T11:08:12+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-shira-shirat-appointed-heritage-minister",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-shira-shirat-appointed-heritage-minister.html",
+  "title": "שירה שפירא תמונה לשרת המורשת, החוסן הלאומי והלכידות החברתית",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "שירה שפירא",
+   "חילי טרופר",
+   "ברק פרץ",
+   "גדי איזנקוט",
+   "ישר",
+   "הכנסת"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
    "right": 2
   },
-  "summary": "החות'ים תקפו את מגדל ממלכה בריאד, סעודיה. התקיפה גרמה לפציעתם של 13 אנשים והיא חלק מסדרה של תקיפות אחרונות על בירת סעודיה.",
+  "summary": "חברת הכנסת שירה שפירא מסיעת ישר מונתה לשרה ותכהן כשרת המורשת, החוסן הלאומי והלכידות החברתית. במסגרת תפקידה תהיה אחראית גם על אירועי זיכרון ל-7 באוקטובר.",
   "frames": {
-   "left": "התקיפה מדגישה את יכולת החות'ים הנתמכים על ידי איראן לפגוע עמוק בשטח הסעודי.",
-   "right": "דיווחים מצביעים על כך שהתקיפה התרחשה כחלק מגלי תקיפות, כאשר מדובר במגדל אייקוני בריאד."
+   "left": "",
+   "right": "חברת הכנסת שירה שפירא מונתה לשרת המורשת. חילי טרופר התפטר מהכנסת כדי לא להצביע וברק פרץ צפוי להצביע נגד."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjozu3ilxg",
+    "published": "2026-12-09T12:12:05+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018347-בשביל-האצבע-שירה-שפירא-תמונה-לשרת-המורשת",
+    "published": "2026-12-09T12:03:54+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144731",
+    "published": "2026-12-09T11:53:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-herzliya-resident-charged-with-terror-plot",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-herzliya-resident-charged-with-terror-plot.html",
+  "title": "תושב הרצליה מואשם בתכנון פיגוע נגד ערבים, איים לבצע מעשה טרור",
+  "tag": "פלילים · איום",
+  "entities": [
+   "אילעי טיאר",
+   "הרצליה",
+   "עובדת סוציאלית",
+   "משטרת ישראל",
+   "בית משפט השלום בתל אביב",
+   "פרקליטות מחוז תל אביב"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "אילעי טיאר, בן 24 מהרצליה, מואשם באיום לבצע פיגוע נגד ערבים והחזקת סכין שלא כדין. הוא איים בפני עובדת סוציאלית, שותפו לדירה ואדם נוסף, וטען כי מתכוון להרוג כמה שיותר אנשים לפני כניסתו לכלא.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מדגישות את האיום לפיגוע נגד ערבים, תוך ציטוט ישיר של דברי הנאשם: 'אני מתכוון להרוג כמה ערבים שאני יכול לפני שאני נכנס לכלא'."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1qz00j8gxl",
+    "published": "2026-12-09T10:37:15+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22028203",
+    "published": "2026-12-09T10:29:03+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018333-כתב-אישום-נגד-תושב-הרצליה-שאיים-לבצע",
+    "published": "2026-12-09T09:53:25+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-eisenkot-coalition-agreement-draft-law-inquiry-committee",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-eisenkot-coalition-agreement-draft-law-inquiry-committee.html",
+  "title": "ממשלת איזנקוט: הסכמים קואליציוניים כוללים הקמת ועדת חקירה, חקיקת חוק גיוס",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "יהדות התורה",
+   "יש עתיד",
+   "הכנסת",
+   "הרשות הפלשתינית",
+   "חמאס"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 4
+  },
+  "summary": "הסכמים קואליציוניים בין מפלגות 'ישר!', 'ביחד', 'יש עתיד', 'הדמוקרטים' ו'ישראל ביתנו' כוללים הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר בתוך שבועיים, חקיקת חוק פטור מגיוס תוך 90 יום ותיקון חוק הלאום. ההסכמים כוללים גם התחייבות לשמירת הסטטוס קוו בנושאי דת ומדינה וגיבוש תקציב של 1.4 מיליארד שקלים בשנה עבור המוסדות התורניים.",
+  "frames": {
+   "left": "הארץ מציין כי יהדות התורה אינה צד בהסכם הגג אך מחויבת לאותם עקרונות ויש לה זכות וטו בנושא דת ומדינה. דבר מדגישה הקמת ועדת חקירה ממלכתית בתוך 14 יום.",
+   "right": "ערוץ 14 מציין כי הוועדה תבחן את התנהלות הדרגים המדיניים, הביטחוניים והאזרחיים החל מ-2013 ותגיש דו”ח ביניים תוך שנה. ישראל היום מדגישה הקפאת תקציב 2027 עד להסדרה ומתייחסת לתוכנית כ'ממשלת השינוי והתיקון'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711578/",
+    "published": "2026-12-09T12:19:38+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-595a-de2c-a7f3-dd5e7a2e0000",
+    "published": "2026-12-09T11:14:33+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1834406/",
+    "published": "2026-12-09T11:36:11+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22028963",
+    "published": "2026-12-09T11:26:47+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782688/",
+    "published": "2026-12-09T12:01:59+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917626",
+    "published": "2026-12-09T12:02:05+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-judicial-committee-composition-cancelled",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-judicial-committee-composition-cancelled.html",
+  "title": "כנסת מבטלת את שינוי הרכב הוועדה לבחירת שופטים",
+  "tag": "פוליטי · משפט",
+  "entities": [
+   "יריב לוין",
+   "גלעד קריב",
+   "יהדות התורה",
+   "פרוש",
+   "שטארק",
+   "אפרת רייטן מרום"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "הכנסת ביטלה סופית את חוק שינוי הרכב הוועדה לבחירת שופטים, ברוב של 65 תומכים מול 44 מתנגדים. התיקון היה חלק מהמהפכה המשפטית ושינה את אופן קבלת ההחלטות בוועדה. פרוש ושטארק יהדות התורה הצביעו נגד אחת ההצעות בחוק.",
+  "frames": {
+   "left": "הביטול מתואר כביטול של 'חוקי ההפיכה המשטרית' שמטרתם להחליש את מנגנוני האיזונים והבלמים. חברי הכנסת תומכי הצעת החוק רואים בהישג.",
+   "right": "הביטול מתואר כ\"הישג הגדול של לוין\" שנמחק, ומוצגת ביקורת על התנהלות ההצבעה. חברי הכנסת המתנגדים להצעת החוק רואים בהצלחה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711549/",
+    "published": "2026-12-09T09:31:24+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-59b4-d619-adb3-7dbe3e620000",
+    "published": "2026-12-09T08:53:25+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1np0000le7g",
+    "published": "2026-12-09T09:00:38+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782373/",
+    "published": "2026-12-09T09:58:02+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018325-אושר-סופית-הכנסת-ביטלה-את-שינוי-הוועדה",
+    "published": "2026-12-09T09:09:42+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia.html",
+  "title": "תקיפת חות'ים על מגדל בממלכה הסעודית: 13 נפצעו",
+  "tag": "ביטחון · סעודיה · תימן",
+  "entities": [
+   "חות'ים",
+   "סעודיה",
+   "ריאד",
+   "אל-וליד בן טלאל",
+   "תימן",
+   "מגדל בורג אל-ממלכה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "ארגון החות'ים שיגר טילים וכטב\"מים לעבר סעודיה, ופגע במגדל 'בורג' אל-ממלכה' בריאד. 13 בני אדם נפצעו בתקיפה, ביניהם שבעה אזרחים סעודים וששה תושבים זרים.",
+  "frames": {
+   "left": "הכתבות מתמקדות בהשלכות הביטחוניות של התקיפה ובתמיכה האיראנית בחות'ים. המגדל ניזוק, והמליארדר הסעודי אל-וליד בן טלאל הורו להתחיל בתיקון הנזקים.",
+   "right": "התקיפה מתוארת כחלק מהסלמה של תקיפות חות'ים על סעודיה."
   },
   "sources": [
    {
@@ -30,6 +290,18 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
     "published": "2026-12-09T02:32:45+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711517/",
+    "published": "2026-12-09T04:53:58+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rydger8lqx",
+    "published": "2026-12-09T04:46:58+00:00"
    },
    {
     "outlet": "fox",
@@ -42,6 +314,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699830",
     "published": "2026-12-09T01:07:23+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018304-החותים-פגעו-במגדל-הענק-בסעודיה-13-נפצעו",
+    "published": "2026-12-09T06:21:01+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144649",
+    "published": "2026-12-09T02:33:23+00:00"
    }
   ]
  },
@@ -63,7 +347,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "גדי איזנקוט, יו”ר מפלגת ‘ישר’, נפגש עם מרים פרץ, אמו של חבר הכנסת אליסף פרץ. המטרה המוצהרת של הפגישה היא להשפיע על בנה לתמוך בממשלה או להתפטר מהכנסת.",
   "frames": {
@@ -88,6 +372,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018283-איזנקוט-נפגש-עם-מרים-פרץ-כדי-להשפיע-על",
     "published": "2026-12-08T18:04:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22015816",
+    "published": "2026-12-07T15:00:56+00:00"
    }
   ]
  },
@@ -109,7 +399,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "הסנאט האמריקני דחה ניסיון של הדמוקרטים לחסום הסכם גרעין עם סעודיה, שעליו חתם ממשל טראמפ. ההצעה נדחתה ברוב 50 מול 49 קולות, כאשר שלושה סנאטורים רפובליקנים הצטרפו לדמוקרטים. מימוש ההסכם מותנה בנורמליזציה של סעודיה עם ישראל.",
   "frames": {
@@ -140,6 +430,12 @@
     "lean": "right",
     "link": "https://nypost.com/2026/12/08/us-news/senate-shoots-down-trumps-proposed-saudi-arabia-nuclear-deal/",
     "published": "2026-12-09T00:24:21+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699832",
+    "published": "2026-12-09T02:11:20+00:00"
    }
   ]
  },
@@ -161,7 +457,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 2
+   "right": 3
   },
   "summary": "פעוט כבן שנה וחצי נמצא מחוסר הכרה בביתו בשכונת בית ישראל בירושלים, פונה לבית החולים הדסה הר הצופים ושם נאלצו הרופאים לקבוע את מותו. הפעוט נפטר לאחר שנחנק מחבל וילון/חוט תריס.",
   "frames": {
@@ -198,6 +494,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22017060",
     "published": "2026-12-07T18:53:29+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018173-דרמה-בירושלים-פעוט-בן-שנה-פונה-במצב-אנוש",
+    "published": "2026-12-07T19:10:29+00:00"
    }
   ]
  },
@@ -405,7 +707,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 5
   },
   "summary": "פורסם מסמך עקרונות למתווה פטור מגיוס בין מפלגת ישר של גדי איזנקוט ליהדות התורה. על פי המסמך, לומדי תורה יהיו פטורים משירות ויוטלו סנקציות על מי שאינם לומדים. מפלגת ישר מתנערת מהמסמך המודלף ומציינת שהוא אינו מוכר לה.",
   "frames": {
@@ -448,6 +750,18 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/hks0011qrg7l",
     "published": "2026-12-08T14:26:08+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699686",
+    "published": "2026-12-07T15:21:02+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22021930",
+    "published": "2026-12-08T14:17:59+00:00"
    }
   ]
  },
@@ -870,7 +1184,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "שוטרי משטרת ישראל פתחו בחקירה לפני כשבועיים בעקבות חשד לתקיפת פעוטות בגן ילדים בשכונת נווה שאנן בחיפה. שבע נשים עצורות בחשד למעורבות בתקיפות, והן יובאו להארכת מעצר בבית המשפט.",
   "frames": {
@@ -913,6 +1227,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018210-זוועה-בחיפה-7-מטפלות-נעצרו-בחשד-להתעללות",
     "published": "2026-12-08T09:36:48+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782644/",
+    "published": "2026-12-09T11:22:14+00:00"
    }
   ]
  },
@@ -998,7 +1318,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 5
+   "right": 6
   },
   "summary": "גדי איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה, אך הרכב הקואליציה טרם סוכם. בצלאל סמוטריץ' טען כי בשבועות האחרונים הועלו כמה הצעות להקמת ממשלת אחדות לאומית, שלהן הסכים מחנהו באופן עקרוני - אך גדי איזנקוט דחה אותן.",
   "frames": {
@@ -1071,6 +1391,12 @@
     "lean": "center",
     "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
     "published": "2026-12-06T19:10:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144349",
+    "published": "2026-12-07T07:41:09+00:00"
    }
   ]
  },

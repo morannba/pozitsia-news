@@ -23,12 +23,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 60,
-    "r": 40,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -86,10 +86,20 @@
       "author": "",
       "published": "2026-12-07T18:53:29+00:00",
       "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "דרמה בירושלים: פעוט בן שנה פונה במצב אנוש להדסה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018173-דרמה-בירושלים-פעוט-בן-שנה-פונה-במצב-אנוש",
+      "author": "",
+      "published": "2026-12-07T19:10:29+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T01:21",
   "auto": true,
-  "updated_at": "2026-12-09T09:18",
-  "backfilled_at": "2026-12-09T09:18"
+  "updated_at": "2026-12-09T17:17",
+  "backfilled_at": "2026-12-09T17:17"
 }
