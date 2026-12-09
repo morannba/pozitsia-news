@@ -22,13 +22,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 12,
-    "c": 26,
-    "r": 62,
+    "l": 11,
+    "c": 22,
+    "r": 67,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -116,10 +116,20 @@
       "author": "",
       "published": "2026-12-08T14:17:59+00:00",
       "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "בדרך להסכמות: כך נראה מתווה הגיוס של איזנקוט ויהדות התורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1832715/",
+      "author": "",
+      "published": "2026-12-08T14:53:12+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T01:21",
   "auto": true,
-  "updated_at": "2026-12-09T17:26",
-  "backfilled_at": "2026-12-09T17:26"
+  "updated_at": "2026-12-09T18:43",
+  "backfilled_at": "2026-12-09T18:43"
 }

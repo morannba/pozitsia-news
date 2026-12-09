@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-09-government-swearing-in-time-change",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-09",
+  "created": "2026-12-09T18:52",
+  "title": "השבעת הממשלה החדשה תתקיים מחר בשעה 17:30",
+  "tag": "פוליטי · ממשלה",
+  "summary_center": "הועדה המסדרת דחתה את השבעת הממשלה שתתקיים מחר לשעה 17:30. הוועדה, בראשות ח״כ רועי פולקמן, קבעה סדרי דיון בישיבת הכנסת לצורך כינון הממשלה ה-38.",
+  "summary_left": "",
+  "summary_right": "ערוץ 14 הדגיש שהוועדה המסדרת בראשות ח״כ רועי פולקמן קבעה את סדרי הדיון בישיבת הכנסת, וכי ראש הממשלה המיועד גדי איזנקוט יציג את קווי היסוד של מדיניות הממשלה ואת הרכבה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על דחיית השעה של השבעת הממשלה לשעה 17:30, ועל כך שהוועדה המסדרת קבעה את סדרי הדיון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "רועי פולקמן"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1165156",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1397040"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "הועדה המסדרת דחתה את השבעת הממשלה מחר לשעה 17:30",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397040",
+      "author": "",
+      "published": "2026-12-09T15:53:53+00:00",
+      "angle": "הכתבה מתמקדת בדחיית השעה של השבעת הממשלה."
+    },
+    {
+      "source": "c14",
+      "title": "הוועדה המסדרת הודיעה: השבעת הממשלה תתקיים מחר ב-17:30",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1835410/",
+      "author": "דסק החדשות C14",
+      "published": "2026-12-09T15:59:58+00:00",
+      "angle": "הכתבה מדגישה את סדרי הדיון בישיבת הכנסת ואת הצגת קווי היסוד של מדיניות הממשלה."
+    },
+    {
+      "source": "inn",
+      "title": "השבעת הממשלה תהיה מחר בשעה 17:30",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144801",
+      "author": "",
+      "published": "2026-12-09T15:43:00+00:00",
+      "angle": "הכתבה מציינת את שעת השבעת הממשלה."
+    }
+  ],
+  "published_at": "2026-12-09T19:19",
+  "auto": true
+}

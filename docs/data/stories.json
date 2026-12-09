@@ -1,5 +1,241 @@
 [
  {
+  "id": "2026-12-09-service-organizations-izencot-draft-plan",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-service-organizations-izencot-draft-plan.html",
+  "title": "ארגוני משרתים הביעו דאגה ממתווה גיוס חדש לאחר פגישה עם איזנקוט",
+  "tag": "פוליטי · צבא וביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "ארגוני המשרתים",
+   "יהדות התורה",
+   "צה\"ל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "נציגי קואליציית ארגוני המשרתים נפגשו עם ראש הממשלה המיועד גדי איזנקוט והביעו התנגדות למתווה הגיוס המסתמן בהסכם עם יהדות התורה. הארגונים טענו כי איזנקוט התחייב לבחון את תוצאות המתווה בתוך ארבעה חודשים ולא להמשיך בו אם לא יעבוד, והודיעו על כוונה למאבק נגד מתווה הפטור.",
+  "frames": {
+   "left": "ארגוני המשרתים הביעו דאגה רבה מהמתווה המתגבש וטענו כי הוא מנוגד לעקרון 'הגיוס לכל'.",
+   "right": "ארגוני המשרתים הזהירו מפני מאבק ציבורי נגד ההסכמות עם יהדות התורה, ודרשו לתעדף את הגיוס לוחמים ולמלא את השורות החסרות בצה\"ל לפני מתן פטורים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711599/",
+    "published": "2026-12-09T13:51:10+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22029928",
+    "published": "2026-12-09T12:58:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018355-ארגוני-המשרתים-לאיזנקוט-לא-נהיה-הכבש",
+    "published": "2026-12-09T12:42:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-lebanon-protests-hezbollah-roadblocks",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-lebanon-protests-hezbollah-roadblocks.html",
+  "title": "מחאה נרחבת בלבנון: תומכי חיזבאללה חוסמים כבישים",
+  "tag": "חדשות · לבנון",
+  "entities": [
+   "חיזבאללה",
+   "לבנון",
+   "נוואף סלאם",
+   "ג'וזף עאוון",
+   "ביירות",
+   "מועצה שיפוטית עליונה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "תומכי ארגון חיזבאללה חסמו כבישים מרכזיים בלבנון, כולל ביירות, בדרום המדינה ובצפונה. המחאה מתנגדת להחלטת ממשלת לבנון להעביר את תיק החקירה נגד 13 חשודים בהברחת חומרי נפץ לערכאה שיפוטית בכירה.",
+  "frames": {
+   "left": "הארגון הרחיב את חסימות הכבישים בניסיון להגביר את הלחץ על ממשלת לבנון, והצבא פועל לפתוח אותם. בעלי עסקים מדווחים על פגיעה בהכנסותיהם לקראת עונת החגים.",
+   "right": "פעילי חיזבאללה ממשיכים בחסימות הכבישים ובהפרות סדר, איימו על ראש הממשלה נוואף סלאם ונשיא לבנון ג'וזף עאוון. גורם לבנוני טען שהחסימות היו מתוזמנות וחלק מתוכנית שנקבעה מראש."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5a66-dae2-a9af-7e6e7c510000",
+    "published": "2026-12-09T13:01:43+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1p8mdlxxe",
+    "published": "2026-12-09T08:22:59+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22029147",
+    "published": "2026-12-09T12:00:12+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-government-swearing-in-time-change",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-government-swearing-in-time-change.html",
+  "title": "השבעת הממשלה החדשה תתקיים מחר בשעה 17:30",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "רועי פולקמן"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "הועדה המסדרת דחתה את השבעת הממשלה שתתקיים מחר לשעה 17:30. הוועדה, בראשות ח״כ רועי פולקמן, קבעה סדרי דיון בישיבת הכנסת לצורך כינון הממשלה ה-38.",
+  "frames": {
+   "left": "",
+   "right": "ערוץ 14 הדגיש שהוועדה המסדרת בראשות ח״כ רועי פולקמן קבעה את סדרי הדיון בישיבת הכנסת, וכי ראש הממשלה המיועד גדי איזנקוט יציג את קווי היסוד של מדיניות הממשלה ואת הרכבה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397040",
+    "published": "2026-12-09T15:53:53+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835410/",
+    "published": "2026-12-09T15:59:58+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144801",
+    "published": "2026-12-09T15:43:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-israeli-government-settlement-management-transfer",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-israeli-government-settlement-management-transfer.html",
+  "title": "ממשלת איזנקוט מתכננת ביטול מנהלת ההתיישבות והחזרת סמכויות לשר הביטחון",
+  "tag": "פוליטי · התיישבות",
+  "entities": [
+   "בצלאל סמוטריץ'",
+   "גדי איזנקוט",
+   "הרשות הפלסטינית",
+   "מנהלת ההתיישבות",
+   "המנהל האזרחי",
+   "ישראל היום"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "הממשלה החדשה מתכננת לבטל את מנהלת ההתיישבות שהוקמה על ידי בצלאל סמוטריץ' ולהחזיר את הסמכויות המשפטיות למנהל האזרחי ולשר הביטחון. ההסכם הקואליציוני כולל גם התחייבות לשמירת יציבות הרשות הפלסטינית, וייתכן שינוי במדיניות כלפי מאחזים בלתי-חוקיים.",
+  "frames": {
+   "left": "",
+   "right": "בצלאל סמוטריץ' תוקף את התוכנית ואמר: \"מכבסת מילים להקמת מדינת טרור ערבית\". הוא הסביר בעבר כי המנהלת מהווה מנגנון ממשלתי שמאפשר לממש מדיניות."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rytbz5lg7x",
+    "published": "2026-12-09T12:05:32+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22029597",
+    "published": "2026-12-09T12:42:22+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018344-הקפאת-בנייה-ביוש-וביטול-רפורמת-סמוטריץ",
+    "published": "2026-12-09T11:39:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-herav-miara-public-service-government",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-herav-miara-public-service-government.html",
+  "title": "בהרב-מיארה התייחסה לניסיונות להכפיף שירות ציבורי לשלטון באירוע השקת ספרו של מזוז",
+  "tag": "פוליטי · משפט",
+  "entities": [
+   "גלי בהרב מיארה",
+   "דוד זיני",
+   "מני מזוז",
+   "שב\"כ",
+   "בית המשפט העליון",
+   "לשכת עורכי הדין"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "היועצת המשפטית לממשלה, גלי בהרב מיארה, התייחסה באירוע השקת ספרו של מני מזוז למה שתיארכה כניסיון להפוך את השירות הציבורי לנאמן לשלטון. היא הדגישה את חשיבות הקביעה בחוק שב\"כ לפיה השירות יפעל באורח ממלכתי ולא יקדם אינטרסים פוליטיים.",
+  "frames": {
+   "left": "הארץ מדווח כי בהרב-מיארה אמרה בכנס לכבודו של שופט העליון לשעבר מני מזוז, 'בעת הזו שבה נעשה ניסיון שיטתי להפוך את השירות הציבורי מנאמן הציבור לנאמן באופן אישי לשלטון'.",
+   "right": "ערוץ 7 מדווח כי בהרב-מיארה אמרה באירוע השקת ספרו של מזוז, לנוכח מה שתיארכה כניסיון להכפיף את השירות הציבורי לשלטון, גוברת חשיבותו של חוק שב\"כ."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-09/ty-article/.premium/000001a2-5b87-d148-a9b7-db9fe3fc0000",
+    "published": "2026-12-09T15:59:22+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkkk3gdl7l",
+    "published": "2026-12-09T16:12:24+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397046",
+    "published": "2026-12-09T16:05:56+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965349",
+    "published": "2026-12-09T16:02:58+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144805",
+    "published": "2026-12-09T16:07:49+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-09-beth-shemesh-country-club-vandalism",
   "date": "2026-12-09",
   "url": "https://pozitsia.co.il/story/2026-12-09-beth-shemesh-country-club-vandalism.html",
@@ -109,7 +345,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "אילעי טיאר, בן 24 מהרצליה, מואשם באיום לבצע פיגוע נגד ערבים והחזקת סכין שלא כדין. הוא איים בפני עובדת סוציאלית, שותפו לדירה ואדם נוסף, וטען כי מתכוון להרוג כמה שיותר אנשים לפני כניסתו לכלא.",
   "frames": {
@@ -134,6 +370,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018333-כתב-אישום-נגד-תושב-הרצליה-שאיים-לבצע",
     "published": "2026-12-09T09:53:25+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782873/",
+    "published": "2026-12-09T14:10:48+00:00"
    }
   ]
  },
@@ -154,8 +396,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 2,
-   "center": 0,
-   "right": 4
+   "center": 1,
+   "right": 6
   },
   "summary": "הסכמים קואליציוניים בין מפלגות 'ישר!', 'ביחד', 'יש עתיד', 'הדמוקרטים' ו'ישראל ביתנו' כוללים הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר בתוך שבועיים, חקיקת חוק פטור מגיוס תוך 90 יום ותיקון חוק הלאום. ההסכמים כוללים גם התחייבות לשמירת הסטטוס קוו בנושאי דת ומדינה וגיבוש תקציב של 1.4 מיליארד שקלים בשנה עבור המוסדות התורניים.",
   "frames": {
@@ -198,6 +440,24 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917626",
     "published": "2026-12-09T12:02:05+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkbyy3ig7e",
+    "published": "2026-12-09T11:32:54+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699884",
+    "published": "2026-12-09T11:48:48+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018345-ממשלת-איזנקוט-מתחייבת-חוק-הלאום-ישונה",
+    "published": "2026-12-09T11:38:16+00:00"
    }
   ]
  },
@@ -218,7 +478,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "הכנסת ביטלה סופית את חוק שינוי הרכב הוועדה לבחירת שופטים, ברוב של 65 תומכים מול 44 מתנגדים. התיקון היה חלק מהמהפכה המשפטית ושינה את אופן קבלת ההחלטות בוועדה. פרוש ושטארק יהדות התורה הצביעו נגד אחת ההצעות בחוק.",
@@ -256,6 +516,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018325-אושר-סופית-הכנסת-ביטלה-את-שינוי-הוועדה",
     "published": "2026-12-09T09:09:42+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/",
+    "published": "2026-12-09T11:25:56+00:00"
    }
   ]
  },
@@ -275,9 +541,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
-   "right": 4
+   "right": 6
   },
   "summary": "ארגון החות'ים שיגר טילים וכטב\"מים לעבר סעודיה, ופגע במגדל 'בורג' אל-ממלכה' בריאד. 13 בני אדם נפצעו בתקיפה, ביניהם שבעה אזרחים סעודים וששה תושבים זרים.",
   "frames": {
@@ -326,6 +592,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144649",
     "published": "2026-12-09T02:33:23+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-917640",
+    "published": "2026-12-09T14:27:41+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1833452/",
+    "published": "2026-12-09T04:10:25+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5988-ddd5-afe6-5bda1e180000",
+    "published": "2026-12-09T07:03:31+00:00"
    }
   ]
  },
@@ -386,27 +670,33 @@
   "date": "2026-12-09",
   "url": "https://pozitsia.co.il/story/2026-12-09-us-senate-rejects-saudi-nuclear-deal-block.html",
   "title": "הסנאט האמריקני דחה ניסיון לחסום הסכם גרעין עם סעודיה",
-  "tag": "ביטחון · ארה\"ב · סעודיה",
+  "tag": "ביטחון · מזרח התיכון",
   "entities": [
-   "טראמפ",
+   "דונלד טראמפ",
    "סעודיה",
-   "ישראל",
+   "איראן",
    "הסנאט האמריקני",
-   "הרפובליקנים",
-   "הדמוקרטים"
+   "מוחמד בן סלמן",
+   "ארצות הברית"
   ],
-  "disagreement": 1,
+  "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 4
   },
-  "summary": "הסנאט האמריקני דחה ניסיון של הדמוקרטים לחסום הסכם גרעין עם סעודיה, שעליו חתם ממשל טראמפ. ההצעה נדחתה ברוב 50 מול 49 קולות, כאשר שלושה סנאטורים רפובליקנים הצטרפו לדמוקרטים. מימוש ההסכם מותנה בנורמליזציה של סעודיה עם ישראל.",
+  "summary": "הסנאט האמריקני דחה ניסיון של הדמוקרטים לחסום הסכם גרעין אזרחי בין ארצות הברית לסעודיה, שהוחתם בתקופת ממשל טראמפ. ההצעה נדחתה ברוב 50 מול 49 קולות, כאשר שלושה סנאטורים רפובליקנים הצטרפו לדמוקרטים בעד חסימת ההסכם. ההסכם מאפשר לסעודיה להעשיר אורניום בשטחה.",
   "frames": {
-   "left": "",
-   "right": "הדגש על כך שהצעה לחסימת ההסכם נכשלה למרות הצטרפותם של שלושה רפובליקנים."
+   "left": "The Guardian מציין שההצבעה 'חוצה כמעט את הדרך' לאישור ההסכם, למרות אזהרות לגבי הסכמה שעלולה לאפשר לערב הסעודית לייצר נשק גרעיני אם איראן תפתח טיל גרעיני. הדמוקרטים ניסו לחסום את ההסכם.",
+   "right": "Jerusalem Post ו-New York Post מתארים את הרוב הדחוק שהושג בהצבעה, תוך ציון נוכחות משפחות קורבנות 11 בספטמבר בגלריה במהלך ההצבעה. ערוץ 7 מציין כי ההסכם עשוי להיכנס לתוקף בשבוע הבא."
   },
   "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+    "published": "2026-12-09T00:07:34+00:00"
+   },
    {
     "outlet": "ynet",
     "lean": "center",
@@ -707,7 +997,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 5
+   "right": 6
   },
   "summary": "פורסם מסמך עקרונות למתווה פטור מגיוס בין מפלגת ישר של גדי איזנקוט ליהדות התורה. על פי המסמך, לומדי תורה יהיו פטורים משירות ויוטלו סנקציות על מי שאינם לומדים. מפלגת ישר מתנערת מהמסמך המודלף ומציינת שהוא אינו מוכר לה.",
   "frames": {
@@ -762,6 +1052,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22021930",
     "published": "2026-12-08T14:17:59+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1832715/",
+    "published": "2026-12-08T14:53:12+00:00"
    }
   ]
  },
@@ -827,7 +1123,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "שנתיים חלפו מתפיסת השלטון של א־שרע בסוריה. למרות הסרת הסנקציות המערביות והתמיכה הבינלאומית, ההשקעות הזרות מתמהמהות, מחירי המוצרים עולים ו-90% מהתושבים חיים בעוני. המתיחות העדתית נמשכת.",
@@ -859,6 +1155,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/article-917486",
     "published": "2026-12-08T09:52:27+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/masses-rally-in-syria-to-celebrate-two-years-since-assads-fall/",
+    "published": "2026-12-08T23:14:41+00:00"
    }
   ]
  },
@@ -1919,9 +2221,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "הייעוץ המשפטי לממשלה מסר כי היועצת המשפטית לממשלה וצוותה לא מעורבים במשא ומתן להקמת הממשלה ולא מסרו חוות דעת בנושאים הקשורים אליו, לרבות מתווה הגיוס. ההבהרה פורסמה בעקבות פרסומים בתקשורת.",
   "frames": {
@@ -1964,6 +2266,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699686",
     "published": "2026-12-07T15:21:02+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-4ffa-dad1-a3a7-dffe2fca0000",
+    "published": "2026-12-08T04:00:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835469/",
+    "published": "2026-12-09T16:24:16+00:00"
    }
   ]
  },

@@ -22,13 +22,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 29,
-    "c": 14,
-    "r": 57,
+    "l": 30,
+    "c": 10,
+    "r": 60,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 1,
-      "right": 4
+      "right": 6
     }
   },
   "image": {
@@ -106,10 +106,40 @@
       "author": "",
       "published": "2026-12-09T02:33:23+00:00",
       "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "חות'יז תימן טוענים שפגעו במגדל בריאד ובנמל ג'דה",
+      "title_orig": "Yemen's Houthis say they targeted Riyadh tower and Jeddah port",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-917640",
+      "author": "",
+      "published": "2026-12-09T14:27:41+00:00",
+      "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "מתקפת החות'ים על ריאד: נזק נגרם לגורד השחקים האייקוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1833452/",
+      "author": "",
+      "published": "2026-12-09T04:10:25+00:00",
+      "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "החותים תקפו את אחד מגורדי השחקים הבולטים בריאד, 13 נפגעו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5988-ddd5-afe6-5bda1e180000",
+      "author": "",
+      "published": "2026-12-09T07:03:31+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T11:09",
   "auto": true,
-  "updated_at": "2026-12-09T17:25",
-  "backfilled_at": "2026-12-09T17:25"
+  "updated_at": "2026-12-09T18:42",
+  "backfilled_at": "2026-12-09T18:42"
 }

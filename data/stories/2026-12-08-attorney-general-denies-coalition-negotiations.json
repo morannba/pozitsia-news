@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 33,
-    "r": 67,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 2,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -96,10 +96,30 @@
       "author": "",
       "published": "2026-12-07T15:21:02+00:00",
       "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "מתווה הגיוס נראה חלומי לחרדים. אז למה הם עוד לא חותמים?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-4ffa-dad1-a3a7-dffe2fca0000",
+      "author": "",
+      "published": "2026-12-08T04:00:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "שנים של עבודה בעיניים: מתווה הגיוס הפרוץ של איזנקוט והחרדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1835469/",
+      "author": "",
+      "published": "2026-12-09T16:24:16+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T05:08",
   "auto": true,
-  "updated_at": "2026-12-08T20:44",
-  "backfilled_at": "2026-12-09T17:26"
+  "updated_at": "2026-12-09T18:43",
+  "backfilled_at": "2026-12-09T18:43"
 }

@@ -22,12 +22,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -76,10 +76,20 @@
       "author": "",
       "published": "2026-12-08T09:52:27+00:00",
       "angle": ""
+    },
+    {
+      "source": "toi",
+      "title": "אלפים יצאו לרחובות בסוריה לציון שנתיים להדחת אסד",
+      "title_orig": "Masses rally in Syria to celebrate two years since Assad’s fall",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/masses-rally-in-syria-to-celebrate-two-years-since-assads-fall/",
+      "author": "",
+      "published": "2026-12-08T23:14:41+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T14:46",
   "auto": true,
-  "updated_at": "2026-12-08T20:43",
-  "backfilled_at": "2026-12-09T17:25"
+  "updated_at": "2026-12-09T18:42",
+  "backfilled_at": "2026-12-09T18:42"
 }

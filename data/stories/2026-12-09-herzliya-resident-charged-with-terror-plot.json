@@ -23,12 +23,12 @@
   "disagreement": 1,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -66,8 +66,20 @@
       "author": "חני אדרי",
       "published": "2026-12-09T09:53:25+00:00",
       "angle": "הכתבה מתמקדת בפרטי כתב האישום וציטוטים מדברי הנאשם."
+    },
+    {
+      "source": "jdn",
+      "title": "אישום נגד תושב הרצליה: איים לבצע פיגוע נגד ערבים ויצא מביתו עם סכין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2782873/",
+      "author": "דודי גרליץ",
+      "published": "2026-12-09T14:10:48+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T17:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-09T18:39",
+  "backfilled_at": "2026-12-09T18:42"
 }
