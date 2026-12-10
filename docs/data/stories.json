@@ -1,5 +1,57 @@
 [
  {
+  "id": "2026-12-11-izinkot-prime-minister-government-approved",
+  "date": "2026-12-11",
+  "url": "https://pozitsia.co.il/story/2026-12-11-izinkot-prime-minister-government-approved.html",
+  "title": "הממשלה החדשה הושבעה: איזנקוט ראש ממשלה ברוב של 58 תומכים",
+  "tag": "פוליטיקה · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "נפתלי בנט",
+   "שרון שרעבי",
+   "אליסף פרץ",
+   "מאיר פרוש",
+   "אליקים שטארק"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "הכנסת אישרה את הקמת הממשלה החדשה בראשות גדי איזנקוט, עם 58 תומכים ו-50 מתנגדים. חברי הכנסת מרע\"ם הצביעו בעד, ונפתלי בנט, שרון שרעבי, אליסף פרץ, מאיר פרוש ואליקים שטארק התנגדו. ניר ברקת נעדר מההצבעה.",
+  "frames": {
+   "left": "גדי איזנקוט פנה לנאום בכנסת למצביעי הימין בבקשה להבין את חששותיהם ולציבור הערבי אמר כי המתקפה עליהם היא מתקפה על מגילת העצמאות. מנסור עבאס קרא לליכוד לעשות חשבון נפש על הפקרת חיי האזרחים הערבים.",
+   "right": "חברי הכנסת מרע\"ם הצביעו בעד הקמת הממשלה. נתניהו הביע תמיכה בהשלמת המשימה מול איראן, אך טען כי הממשלה המיועדת נשלטת בידי תומכי טרור."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711850/",
+    "published": "2026-12-10T15:33:05+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article-live/.premium/000001a2-5fdc-de2c-a7f3-dfdc33120000",
+    "published": "2026-12-10T14:08:17+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145102",
+    "published": "2026-12-10T19:59:47+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700044",
+    "published": "2026-12-10T20:03:10+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-10-eisenkot-cabinet-composition-revealed",
   "date": "2026-12-10",
   "url": "https://pozitsia.co.il/story/2026-12-10-eisenkot-cabinet-composition-revealed.html",
@@ -15,7 +67,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 2,
    "right": 1
   },
@@ -48,6 +100,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018463-סופי-זה-ההרכב-של-הקבינט-המדיני-בטחוני",
     "published": "2026-12-10T10:25:48+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/.premium/000001a2-5e7d-ddd5-afe6-5fffbee80000",
+    "published": "2026-12-10T06:26:34+00:00"
    }
   ]
  },
@@ -66,9 +124,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "רה\"מ לשעבר בנימין בנט הודיע שיתנגד להקמת הממשלה החדשה, ואילו ח״כ כמיל אבו רוקון ממפלגת ישר! לא ישתתף בהשבעה. ההסכם הקואליציוני עורר מחלוקות וגרם לבנט לטעון שמדובר ב\"הונאת ענק\".",
   "frames": {
@@ -93,6 +151,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018474-קרע-נוסף-לפני-ההשבעה-החכ-של-איזנקוט",
     "published": "2026-12-10T11:35:13+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711790/",
+    "published": "2026-12-10T09:50:32+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22036038",
+    "published": "2026-12-10T09:53:42+00:00"
    }
   ]
  },
@@ -113,8 +183,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 3
+   "center": 2,
+   "right": 4
   },
   "summary": "השר לביטחון לאומי היוצא, איתמר בן גביר, קיים טקס פרידה מהמשרד לקראת העברת המושכות ליאיר גולן. במהלך הטקס תקף את השר הנכנס על שלא ערך חילופי שרים והשאיר לו כרזה עם מסר תקיף. המשרד צפוי לשוב ולהיקרא המשרד לביטחון הפנים.",
   "frames": {
@@ -145,6 +215,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018455-מתנה-מבן-גביר-זה-מה-שיחכה-ליאיר-גולן-על",
     "published": "2026-12-10T09:59:42+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1836113/",
+    "published": "2026-12-10T08:24:16+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965438",
+    "published": "2026-12-10T09:29:33+00:00"
    }
   ]
  },
@@ -320,8 +402,8 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
-   "center": 2,
+   "left": 2,
+   "center": 3,
    "right": 6
   },
   "summary": "ח״כ אליקים שטארק ממפלגת יהדות התורה קיבל הוראה מהאדמו\"ר מבעלזא להצביע נגד הקמת ממשלת איזנקוט. ח״כ מאיר פרוש גם הוא בוחן את עמדתו, ואף ייתכן שיתנגד. חלק מחברי הכנסת של יהדות התורה תומכים בממשלה.",
@@ -383,6 +465,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699909",
     "published": "2026-12-09T15:00:30+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711901/",
+    "published": "2026-12-10T17:02:05+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-podcast_n12/one_a_day/Article-71a28319ffd52a1026.htm",
+    "published": "2026-12-10T04:21:00+00:00"
    }
   ]
  },
@@ -404,7 +498,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "הערב (רביעי) התקיימו הפגנות מול הכנסת בהשתתפות כאלף מפגינים וכעשרת אלפים מפגינים, בדרישה להקמת ממשלת אחדות ציונית. חבר הכנסת חילי טרופר התפטר מהכנסת לקראת השבעת הממשלה, וראש הממשלת המעבר בנימין נתניהו הוקלט בהפגנה והבטיח שימשיך במאבק.",
   "frames": {
@@ -459,6 +553,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/711478/",
     "published": "2026-12-08T18:31:35+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145096",
+    "published": "2026-12-10T19:43:34+00:00"
    }
   ]
  },
@@ -684,7 +784,7 @@
   "coverage": {
    "left": 2,
    "center": 5,
-   "right": 6
+   "right": 7
   },
   "summary": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
   "frames": {
@@ -769,6 +869,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383964932",
     "published": "2026-12-07T11:53:54+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144800",
+    "published": "2026-12-09T15:42:27+00:00"
    }
   ]
  },
@@ -894,7 +1000,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "הועדה המסדרת דחתה את השבעת הממשלה שתתקיים מחר לשעה 17:30. הוועדה, בראשות ח״כ רועי פולקמן, קבעה סדרי דיון בישיבת הכנסת לצורך כינון הממשלה ה-38.",
   "frames": {
@@ -955,6 +1061,12 @@
     "lean": "center",
     "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
     "published": "2026-12-10T05:49:20+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783360/",
+    "published": "2026-12-10T08:17:45+00:00"
    }
   ]
  },

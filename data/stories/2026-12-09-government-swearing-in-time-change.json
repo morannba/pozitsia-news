@@ -18,13 +18,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -122,10 +122,20 @@
       "author": "",
       "published": "2026-12-10T05:49:20+00:00",
       "angle": ""
+    },
+    {
+      "source": "jdn",
+      "title": "לקראת השבעת הממשלה: השר היוצא בן גביר עלה להר הבית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2783360/",
+      "author": "",
+      "published": "2026-12-10T08:17:45+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T19:19",
   "auto": true,
-  "backfilled_at": "2026-12-10T17:51",
-  "updated_at": "2026-12-10T17:51"
+  "backfilled_at": "2026-12-11T00:41",
+  "updated_at": "2026-12-11T00:41"
 }

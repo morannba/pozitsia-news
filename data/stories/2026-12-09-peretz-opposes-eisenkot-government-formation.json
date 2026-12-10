@@ -22,13 +22,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 15,
-    "c": 39,
-    "r": 46,
+    "l": 14,
+    "c": 36,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 5,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -166,10 +166,20 @@
       "author": "",
       "published": "2026-12-07T11:53:54+00:00",
       "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "נחשף המחיר הפוליטי של ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144800",
+      "author": "",
+      "published": "2026-12-09T15:42:27+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-10T17:33",
-  "backfilled_at": "2026-12-10T17:33"
+  "updated_at": "2026-12-11T00:40",
+  "backfilled_at": "2026-12-11T00:40"
 }

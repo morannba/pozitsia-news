@@ -24,12 +24,12 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 3
+      "center": 2,
+      "right": 4
     }
   },
   "image": {
@@ -77,8 +77,30 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-10T09:59:42+00:00",
       "angle": "הסרוגים מתאר את המעשה כ\"מתנה\" מבן גביר ליאיר גולן."
+    },
+    {
+      "source": "c14",
+      "title": "מבן גביר ליאיר גולן: בדרך לסיבוב פרסה דרמטי בביטחון הלאומי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1836113/",
+      "author": "",
+      "published": "2026-12-10T08:24:16+00:00",
+      "angle": ""
+    },
+    {
+      "source": "walla",
+      "title": "אקורד הסיום של בן גביר: מיליונים לשוטרים ומסר לגולן - “שלא יהרוס את מה שבנינו”",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383965438",
+      "author": "",
+      "published": "2026-12-10T09:29:33+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-10T20:09",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-11T00:36",
+  "backfilled_at": "2026-12-11T00:36"
 }

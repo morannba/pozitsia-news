@@ -1,0 +1,4241 @@
+[
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "לא יהיה חשבון אישי תוך הכאה על חטא",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bjvn3zdgmg",
+    "published": "2026-12-10T20:22:00+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "כשתכאב להם הבטן, הם יילכו לביבי",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bky11qz00lml",
+    "published": "2026-12-10T20:15:25+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "שרעבי הפתיע והצביע נגד הממשלה, גם אליסף פרץ: \"לא יכולתי להביט בעיני המשפחות השכולות\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hjuqifdgml",
+    "published": "2026-12-10T20:14:11+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "58 בעד, 50 נגד: גדי איזנקוט הוא ראש הממשלה ה-15 של ישראל",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/sytgaeugme",
+    "published": "2026-12-10T20:00:29+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"באתי לנשום\": החגיגות בתל אביב - עוד לפני ההשבעה",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/sjwseu00gql",
+    "published": "2026-12-10T19:07:15+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "האב השכול הניף את תמונת בנו כשנתניהו דיבר על החטופים: \"760 ימי סבל הוא העביר אותנו\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bkzuapoxmx",
+    "published": "2026-12-10T18:58:54+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "אחרי שיושבע: איזנקוט יעבור להתגורר במלון בירושלים",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/s1acx00oe7l",
+    "published": "2026-12-10T18:54:05+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "נקבעה פגישת חפיפה בין איזנקוט לנתניהו, לא צפוי טקס חילופים",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/sjcc9polmx",
+    "published": "2026-12-10T18:25:39+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "אחרי ההשבעה: איזנקוט מתכנן לדבר עם טראמפ - ולכנס את השרים",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/s1hn58ulxl",
+    "published": "2026-12-10T17:45:52+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "ברקת לנתניהו: תתפטר ואז אפשר יהיה לעשות אחדות, קח אחריות",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hyr3gndeme",
+    "published": "2026-12-10T17:43:14+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "המסר של ישר לפרוש ושטארק: מי שלא יצביע בעד הממשלה - לא יהיה חלק ממנה",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/h1zphuolxx",
+    "published": "2026-12-10T17:19:58+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "נתניהו חרג מהנאום: \"אינני יודע כמה זמן בורא עולם ייתן לי על האדמה\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hj4j5soeqe",
+    "published": "2026-12-10T17:10:00+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"והבדילנו מן הטועים\": רבני ש\"ס הורו להתנגד לממשלת איזנקוט",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hjf9nidxxl",
+    "published": "2026-12-10T17:01:15+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "נראה לאחרונה במקדונלד'ס: חשש לגורלו של ישראלי שנעדר במדריד זה 11 ימים",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/r1ynsr00eqg",
+    "published": "2026-12-10T16:51:40+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "נאום ההשבעה המלא של איזנקוט: \"הנאמנות תהיה לממלכה, לא למלך\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/rjvx3rdlql",
+    "published": "2026-12-10T16:17:11+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "טרף, נלכד וברח שוב: מצוד ענק בהודו אחרי \"קומאר הטיגריס\", עם פילים ולוחמי קומנדו",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/sjbwugdxxg",
+    "published": "2026-12-10T15:20:44+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "טקס המשואות יוצא מידי רגב: זה השר שעשוי לקבל אותו",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/skw8gqdxxx",
+    "published": "2026-12-10T15:08:40+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "דירת הזוג נשרפה כליל: \"לקח 47 שנים לקנות אותה - עכשיו אין לנו כלום\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/b1td84ul7l",
+    "published": "2026-12-10T15:04:43+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "מיירט שוגר לעבר מטרה חשודה בדרום סוריה",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/syscn4dxxe",
+    "published": "2026-12-10T15:00:09+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "התיק נסגר, ונפתח מחדש: מאמן הרכיבה נאשם במעשה מגונה בנערה שהדריך",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bkw6w4uxmg",
+    "published": "2026-12-10T14:41:24+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "טראמפ: איזנקוט יהיה ראש ממשלה מצוין, יעשה עבודה נהדרת",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/rj3zoeulxl",
+    "published": "2026-12-10T14:37:28+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "נסגר התיק נגד מאמן הכושר מיבנה: \"לא ברור מי הדליף את הסרטונים\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/byr3kmoe7l",
+    "published": "2026-12-10T13:56:36+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"ממשלה לא לגיטימית\": החרמות נגד השרים המחליפים, והסירוב לטקסים",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/r1lt77ol7e",
+    "published": "2026-12-10T13:55:51+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "בנט יצביע נגד ממשלת איזנקוט: \"לא השינוי שהבטחנו\". חבר ישר איים לא להגיע והתרצה",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hybvqeogqg",
+    "published": "2026-12-10T13:49:48+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "השר אליהו, ההחלטה האחרונה והביקורת: \"מהלך פופוליסטי וחסר רגישות\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bj65bfdgxx",
+    "published": "2026-12-10T13:18:28+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "ממשלה חדשה, משברים ישנים: המשימות הבוערות של השרים הנכנסים",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/yokra14984890",
+    "published": "2026-12-10T12:46:09+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "מכתב נשיא האוניברסיטה העברית על מעצר הפעיל הפוליטי - והביקורת: \"יש ראיות?\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hkfht1100lml",
+    "published": "2026-12-10T12:43:27+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "אחרי הפרידה מ\"כנף ציון\": לאן יוכל בנימין נתניהו לטוס בצל צו המעצר מהאג?",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/b1tytzulql",
+    "published": "2026-12-10T12:16:47+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"בוגד, מכרת את המדינה. אתה תשלם\": האיומים שנשלחו לחברי גוש איזנקוט",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/hjgvwzolme",
+    "published": "2026-12-10T12:16:34+00:00"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "כפתו, הכו ונטשו ביער: 6 בני משפחה נאשמים בחטיפת מטפלת סיעודית",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/skyi3l00lql",
+    "published": "2026-12-10T11:53:04+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "דיווח: סרג'יו סקריולו סגר את תנאיו בהפועל ת\"א",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-fcc8820c77162a1026.htm",
+    "published": "2026-12-10T20:25:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "אושרה הקמת הממשלה ה-38: איזנקוט יכהן כרה\"מ ה-15 של ישראל",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-cf3c4697b3162a1026.htm",
+    "published": "2026-12-10T20:24:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"הכל סגור. זה המועד בו סרג`יו סקריולו יחליף את איטודיס\"",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-bcd57a2829162a1032.htm",
+    "published": "2026-12-10T20:24:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "הרמטכ\"ל לשעבר שכבש את לשכת רה\"מ: הכירו את גדי איזנקוט",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-4d94cfd323722a1027.htm",
+    "published": "2026-12-10T20:20:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "האזינו, רבע 4: הפועל - וילרבאן 63:95",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-4b93820c77162a1026.htm",
+    "published": "2026-12-10T20:20:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "חבילה בבוקרשט: הפועל באר שבע הובסה 5:1 מול יובנטוס",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-5f53ec64f7162a1032.htm",
+    "published": "2026-12-10T20:15:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"לא היה דבר כזה\": התגובות לניפוי מיציץ`",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-a695ec64f7162a1032.htm",
+    "published": "2026-12-10T20:03:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "קוז`וך: \"רכים. לא היינו מספיק אמיצים\"",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-ae53820c77162a1026.htm",
+    "published": "2026-12-10T20:01:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "חלאיילי גרם לפנדל, רק 2:2 לקריסטל פאלאס",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-491a609bd0162a1026.htm",
+    "published": "2026-12-10T19:57:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"הרגיש כמו טיול\": באיטליה חתכו את ב\"ש",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-f395cf0912162a1032.htm",
+    "published": "2026-12-10T19:57:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "הפוך מהכל: שיא העונה האדיר של הפועל ת\"א",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-3e58096cf5162a1026.htm",
+    "published": "2026-12-10T20:28:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "אבו פאני כבש, הכוכב האדום ניצחה",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-aa44096cf5162a1026.htm",
+    "published": "2026-12-10T19:43:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"תיזהרו מהמוסד\": ברשת צחקו מהפועל ב\"ש",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/world_soccer-2026_q4/Article-439ecf0912162a1032.htm",
+    "published": "2026-12-10T19:08:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "סירב להכחיש: עתמאן הגיב על ההצעה מהפועל",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-c33a033245162a1032.htm",
+    "published": "2026-12-10T19:05:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "טוויסט? העתיד של יוג`ין ג`רמן בהפועל ת\"א",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-9b8aadb7b4162a1026.htm",
+    "published": "2026-12-10T18:54:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "האוזניות שלא יוצאות מהאוזניים: ההרגל היום-יומי שעלול לפגוע בשמיעה",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-lifestyle/2026_q4/Article-e488d4bf50062a1026.htm",
+    "published": "2026-12-10T18:46:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "ואסיליה מיציץ` זעם: מאחורי ההחלטה של דימיטריס איטודיס",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-84101b3612162a1026.htm",
+    "published": "2026-12-10T18:13:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "צרות להפועל חיפה לפני המשחק מול באר שבע",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-06351b3612162a1026.htm",
+    "published": "2026-12-10T18:12:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"החלטת מאמן\": ואסיליה מיציץ` לא נרשם בסגל הפועל",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-a6af1b3612162a1026.htm",
+    "published": "2026-12-10T18:12:00+00:00"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "כנסת על ארגזים: נתניהו נכנס ללשכת ראש האופוזיציה",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-19e8cf0912162a1032.htm",
+    "published": "2026-12-10T18:06:00+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "בשל הדלקת נרות חנוכייה: אישה בת 65 נספתה בדירתה בנתניה",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965528",
+    "published": "2026-12-10T19:26:35+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "שלושה ימים של אור וחברות: מחנה חנוכה לילדים שחוו אובדן",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/sheva/israel/383965515",
+    "published": "2026-12-10T15:49:54+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "ראש עיריית חדרה ומפקד מג\"ב לשעבר ישראל סדן הלך לעולמו",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965510",
+    "published": "2026-12-10T15:05:02+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "״אל תהפכו את שיקום העוטף לקלף מיקוח״: הקרב על מנהלת תקומה",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/sheva/israel/383965494",
+    "published": "2026-12-10T13:33:00+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "נפגעי ה-7 באוקטובר יוכלו לממש את סל השיקום שנה נוספת? יוזמה להאריך את הזכאות",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965491",
+    "published": "2026-12-10T13:11:26+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "נשיא המדינה ורעייתו ביקרו במרכז השיקום החדש לפצועי צה\"ל בשוהם",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/3879121",
+    "published": "2026-12-10T13:00:00+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "צפו: אב ושלושת ילדיו נלכדו במים, כך חולצו מגג הרכב",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/sheva/israel/383965488",
+    "published": "2026-12-10T12:53:02+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "ההחלטה השנויה במחלוקת של השר היוצא: בתי הטבח בניר עוז וכפר עזה הוכרזו \"עתיקות לשימור\"",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965486",
+    "published": "2026-12-10T12:48:00+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "כשנתיים אחרי סערת הסרטונים ביבנה: נסגר התיק נגד מאמן הכושר",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965454",
+    "published": "2026-12-10T10:23:00+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "אקורד הסיום של בן גביר: מיליונים לשוטרים ומסר לגולן - “שלא יהרוס את מה שבנינו”",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965438",
+    "published": "2026-12-10T09:29:33+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"הפקרתם אותנו\": מילואימניקים הציבו \"ארונות קבורה\" ושלטי מחאה ליד בתיהם של ליברמן וטרופר",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965419",
+    "published": "2026-12-10T07:57:55+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "לאחר החשש מסגירתה: תוכנית \"מד\"א נפשי\" תמשיך לפעול לפחות עד אמצע 2027",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965420",
+    "published": "2026-12-10T07:54:53+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "המועצה האזורית נגד עיירת הפיתוח: ״הפרתם הסכמים – מיליונים יקוזזו״",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/sheva/israel/383965408",
+    "published": "2026-12-10T07:36:51+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "הקבלן פגע בכבלי החשמל: תקלה נוספת תשבית את המלונות באילת",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/sheva/israel/383965406",
+    "published": "2026-12-10T06:25:59+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "שאריות אחרונות של גשם - ואז השמש חוזרת",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965392",
+    "published": "2026-12-10T03:56:00+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "היועמ\"שית החליטה לסגור את תיקי החקירה נגד גלעד קריב, אלי כהן ומירי רגב",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965371",
+    "published": "2026-12-09T19:07:53+00:00"
+  },
+  {
+    "source": "walla",
+    "lean": "center",
+    "lang": "he",
+    "title": "היועמ\"שית מזהירה: \"נעשה ניסיון שיטתי להפוך את השירות הציבורי לנאמן לשלטון\"",
+    "title_orig": "",
+    "link": "https://www.walla.co.il/news/israel/383965349",
+    "published": "2026-12-09T16:02:58+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "ברוב של 58 מול 50 קולות: עברה הצבעת האמון בממשלת איזנקוט",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397529",
+    "published": "2026-12-10T20:13:38+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "חברי הכנסת של הליכוד שרים במליאה: \"אין רוב יהודי!\"",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397528",
+    "published": "2026-12-10T20:12:38+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "ח\"כ שטארק הצביע נגד הממשלה - גם שרון שרעבי",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397527",
+    "published": "2026-12-10T20:11:52+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "מאיר פרוש הצביע נגד הממשלה - גם אליסף פרץ",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397525",
+    "published": "2026-12-10T20:07:50+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "תיקון: אחמד טיבי נעדר מהצבעת אמון בממשלה",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397523",
+    "published": "2026-12-10T20:03:33+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "לצלילי מחיאות כפריים של הליכוד: נפתלי בנט הצביע נגד ממשלת איזנקוט",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397522",
+    "published": "2026-12-10T20:01:15+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "הצבעת אמון בממשלה החלה: יעקב אשר, טל אוחנה וחברי רע\"מ הצביעו בעד",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397521",
+    "published": "2026-12-10T20:00:16+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "חברי פורום מטכ\"ל התכנסו לשיחת פרידה משר הביטחון ישראל כ\"ץ",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397512",
+    "published": "2026-12-10T19:53:49+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "רגע לפני ההצבעה על הממשלה: שרון שרעבי לא נמצא במליאה - אליסף פרץ כן",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397511",
+    "published": "2026-12-10T19:53:21+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "דיווח: ניר ברקת החליט שלא להשתתף בהצבעת אמון בממשלה",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397508",
+    "published": "2026-12-10T19:46:52+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "הליכוד מפעיל לחץ על על חברי גוש איזנקוט: \"כל מי שיקח בקואליציה הזו חלק, יזכר לדיראון עולם\"",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397504",
+    "published": "2026-12-10T19:43:58+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "ביום ראשון גדי איזנקוט צפוי לעבור מביתו הפרטי לבית מלון",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397485",
+    "published": "2026-12-10T18:51:24+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "צוותי מד\"א פינו בן 24 במצב בינוני עם חבלה בגפיים מצומת ערערה",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397477",
+    "published": "2026-12-10T18:34:29+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "16 פצועים במצב קל בעקבות שריפה פרצה בבניין בבית שמש",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397476",
+    "published": "2026-12-10T18:30:55+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "שוק הדיור עובר טלטלה: העיר שכולם בורחים ממנה - 55 אחוז ירידה",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397474",
+    "published": "2026-12-10T18:27:18+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "מחר: פגישת חפיפה בין נתניהו לאיזנקוט",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397470",
+    "published": "2026-12-10T18:16:21+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"נפלה טעות סופר\": איזנקוט בהבהרה לגבי הקראת הרכב הממשלה בנאומו",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397463",
+    "published": "2026-12-10T18:05:57+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "גבר בן 52 נחנק במהלך אכילת ספינג' באשדוד - פונה לביה\"ח אסותא בעיר במצב יציב",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397459",
+    "published": "2026-12-10T17:49:08+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "בזמן שנתניהו נאם: המצלמות קלטו את תגובתו החריגה של איזנקוט",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397430",
+    "published": "2026-12-10T16:38:14+00:00"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "אירוע חריג בכנסת: יו\"ר הכנסת מבקש מראש הממשלה לסיים את דבריו",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397428",
+    "published": "2026-12-10T16:32:16+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הפועל באר שבע הובסה על ידי יובנטוס 5:1, ונותרה במקום ה-35 בליגה האירופית",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/israel-soccer/2026-12-10/ty-article/000001a2-6161-d619-adb3-7d7b498c0000",
+    "published": "2026-12-10T19:44:14+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "אנשי רפואה ברצועה: תינוק מת מהיפותרמיה, ארבעה נהרגו בקריסת בניין",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/000001a2-614c-d148-a9b7-e3de1cd90000",
+    "published": "2026-12-10T19:26:46+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "אם היינו שואלים, אמיר וגל היו אומרים שפשוט בא להם לחיות",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-609d-d148-a9b7-e29f70530000",
+    "published": "2026-12-10T18:00:17+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "שתי מלים, מדינה פלסטינית, חסרות בקווי היסוד של ממשלת איזנקוט",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-6071-d619-adb3-7d7bed160000",
+    "published": "2026-12-10T18:00:13+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "גישת \"באנו לעבוד\" לא תספיק: הממשלה הבאה חייבת לפרק את מוקדי הכוח",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-6057-dae2-a9af-6c7fcc360000",
+    "published": "2026-12-10T18:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "התחלה של פתרון בנושא הגיוס — מורה נבוכים לחברה החרדית",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-601f-d148-a9b7-e29f38d80000",
+    "published": "2026-12-10T18:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לא יוצאת עם ציונים | 11.12.2026",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/letters/2026-12-10/ty-article-opinion/.premium/000001a2-5f59-d148-a9b7-dfdb12000000",
+    "published": "2026-12-10T18:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "איזנקוט: עם ערבים וחרדים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/letters/2026-12-10/ty-article-opinion/.premium/000001a2-5f92-d148-a9b7-df9a35680000",
+    "published": "2026-12-10T18:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "תוכנית הבנייה ברכס לבן צומצמה, אך בארגוני הסביבה עדיין מודאגים מהנזק",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/nature/2026-12-10/ty-article/.premium/000001a2-5f27-de2c-a7f3-df7fc1150000",
+    "published": "2026-12-10T17:30:47+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "טיגריס פצוע ומזדקן נמלט מהשבי בהודו, וחומק כבר שישה ימים ממאות מחפשים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/asia/2026-12-10/ty-article/.premium/000001a2-60d8-d148-a9b7-e2da19c70000",
+    "published": "2026-12-10T17:15:30+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "איזנקוט בישיבת ההשבעה: מבחן הנאמנות היחיד יהיה לממלכה, ולא למלך",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/.premium/000001a2-60b1-dae2-a9af-6cfb1ca80000",
+    "published": "2026-12-10T17:02:21+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "פורום מצומצם ומנוסה במקום חותמת גומי: איזנקוט מבקש לשקם את הקבינט",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/.premium/000001a2-6010-d619-adb3-7d1a236a0000",
+    "published": "2026-12-10T16:46:22+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "נראה שטעיתי בתחזית לחורף ובתחזית לנתניהו. הגיע הזמן לאכול את הכובע",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/weather/2026-12-10/ty-article/.premium/000001a2-6078-dcd2-a3ee-f27e997c0000",
+    "published": "2026-12-10T16:08:22+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "היום מדינת ישראל מכבה את הקומפרסור. זה לא אומר שהוא יפסיק להרעיש",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/digital/daily/2026-12-10/ty-article/.premium/000001a2-608e-ddd5-afe6-7bdeaecc0000",
+    "published": "2026-12-10T16:02:46+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "מנהיג נולד: על המשמעות ההיסטורית של איזנקוט כראש ממשלה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-5fdb-d148-a9b7-dfdb624f0000",
+    "published": "2026-12-10T15:30:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "בצעד חסר תקדים, בריטניה אסרה על כל אזרחי אריתריאה לבקר בשטחה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-10/ty-article/.premium/000001a2-606a-ddd5-afe6-7bfa71060000",
+    "published": "2026-12-10T15:16:48+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "במערכת המשפט כבר חשים הקלה, אך נערכים למחלוקות סביב הפטור מגיוס",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5f52-d148-a9b7-dfda3e9d0000",
+    "published": "2026-12-10T15:10:20+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "נאווי פילאי קיבלה את פרס נובל לשלום באוסלו; שגריר ישראל נעדר מהטקס",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-10/ty-article/.premium/000001a2-603b-de2c-a7f3-fd7f00fe0000",
+    "published": "2026-12-10T14:30:17+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ניר ברקת קרא לנתניהו להתפטר כדי לאפשר הקמת ממשלת אחדות: \"נכשלנו, קבל אחריות\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-6057-dae2-a9af-6c7f780d0000",
+    "published": "2026-12-10T14:27:48+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הוא לא מתוק ולא צבוע: הג'ין האירי שמזוקק עם ורדים אמיתיים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/food/drinks/2026-12-10/ty-article-magazine/.premium/000001a2-5a3d-d148-a9b7-dabf4e480000",
+    "published": "2026-12-10T14:13:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הכנסת אישרה: גדי איזנקוט הוא ראש הממשלה; 58 הצביעו בעד ממשלת איזנקוט, 50 התנגדו",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article-live/.premium/000001a2-5fdc-de2c-a7f3-dfdc33120000",
+    "published": "2026-12-10T14:08:17+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "על אף עמדת רוב התושבים, עמיחי אליהו הכריז על בתים בניר עוז וכפר עזה אתרים לשימור",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/.premium/000001a2-5fe3-d619-adb3-7ffbe5860000",
+    "published": "2026-12-10T13:55:07+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "אחרי 227 מירוצים, 11 שנה וארבע אליפויות, מקס ורסטאפן נפרד מהאדם שעיצב אותו",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/other/2026-12-10/ty-article-magazine/.premium/000001a2-5a1a-d148-a9b7-da9adf8a0000",
+    "published": "2026-12-10T13:49:56+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "סנאי מעופף ואורנגאוטן עם אצבע משולשת: הזוכים בתחרות צילומי הטבע הקומיים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/travel/2026-12-10/ty-article-magazine/.premium/000001a2-5ef5-dae2-a9af-7eff77dd0000",
+    "published": "2026-12-10T13:49:34+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"כולנו טעינו באיזנקוט. חשבנו שהוא אפור ומשעמם, אבל הוא ניצח את הקוסם\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-10/ty-article-podcast/000001a2-5f4f-dae2-a9af-7f6f8d110000",
+    "published": "2026-12-10T13:34:54+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "כשהבין שגם מקורביו מרוויחים מתעשיית החנינות שיצר, טראמפ החליט לחקור אותה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-10/ty-article/.premium/000001a2-5f85-de2c-a7f3-dfdda5280000",
+    "published": "2026-12-10T13:29:51+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "התערוכה הזאת מזכירה שמבט אל מאחורי הקלעים של האמנות עלול להרוג אותה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/art/artreview/2026-12-10/ty-article-magazine/.highlight/000001a2-5fd4-ddd5-afe6-5fd656d20000",
+    "published": "2026-12-10T13:28:44+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "אוקסיו־קורטז ויתרה בינתיים על ריצה לנשיאות. בכך רק הוכיחה כמה היא חזקה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-10/ty-article/.premium/000001a2-5f33-d148-a9b7-dfbbf6b30000",
+    "published": "2026-12-10T13:26:32+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "סיפורה של האישה שחקרה את תעלומת המדבר בפרו הפך לדרמה מנונמנת",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-10/ty-article-review/000001a2-5ff3-d337-a7a6-dff70b650000",
+    "published": "2026-12-10T13:09:08+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הילדים לא לומדים ממה שאנחנו אומרים, אלא מאיך שאנחנו מתנהגים זה לזה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/family/shiriraz/2026-12-10/ty-article-magazine/.premium/000001a2-508c-dee8-a5be-f4ac16840000",
+    "published": "2026-12-10T13:01:54+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "עיריית שדרות נמנעה מלפנות מאחז של תנועת נחלה שהוקם בשטחה, וגלגלה את האחריות הלאה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/.premium/000001a2-59e2-de2c-a7f3-ddfe58f10000",
+    "published": "2026-12-10T12:20:05+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ארוחת צהריים במחבת אחת: נתחי פרגית מוקפצים עם ירקות ברוטב יין לבן וטריאקי",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/food/oracoren/2026-12-10/ty-article-recipe/000001a2-55b6-d754-afef-f7be57f60000",
+    "published": "2026-12-10T12:07:08+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "רוביו: זלנסקי כפוי טובה כלפי ממשל טראמפ, ממליץ לו לדבר על ארה\"ב רק באופן חיובי",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-10/ty-article/.premium/000001a2-5f92-dae2-a9af-7ffade8c0000",
+    "published": "2026-12-10T12:05:25+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "24 מתכונים לשבת חורפית טעימה וביתית",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/food/cooking-for-shabbat/2026-12-10/ty-article-magazine/0000017f-dc6a-d856-a37f-fdeafef00000",
+    "published": "2026-12-10T12:05:25+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "תרופות בשוק שחור ומו\"מ עם מבריחים: מערכת הבריאות של איראן על סף קריסה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-10/ty-article-magazine/.premium/000001a2-5f91-d619-adb3-7f9bd1560000",
+    "published": "2026-12-10T12:04:07+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "היום, סוף סוף, עם השבעת הממשלה, ישראל היא מדינת יותר־מאזרחיה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-5a89-d619-adb3-7f9b1bac0000",
+    "published": "2026-12-10T12:01:59+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "סרטי השבוע בטלוויזיה: ההופעה הכי טובה השנה של אן האתוויי, ועוד שלוש המלצות",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/television/2026-12-10/ty-article-timeline/.premium/000001a2-5ac6-dae2-a9af-7eee9aaa0000",
+    "published": "2026-12-10T11:29:33+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לוין ניסר ארבע שנים את ענף הדמוקרטיה — והתרסק בעצמו",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.highlight/000001a2-5f7d-d148-a9b7-dfffb2830000",
+    "published": "2026-12-10T11:17:50+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "זו מדינה לכל דבר, חוץ מעניין אחד קטן. ביקור ב\"אפנדיציט של אירופה\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/the-edge/2026-12-10/ty-article-magazine/.highlight/000001a2-5f5d-dae2-a9af-7f7fbf530000",
+    "published": "2026-12-10T10:49:34+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הגשר הראשון: גבייה אדמקה, מראשוני הנערים מאתיופיה בישראל, מת בגיל 84",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/obit/2026-12-10/ty-article/000001a2-5ef4-d148-a9b7-defe1a290000",
+    "published": "2026-12-10T10:49:17+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "בשל התארכות ההליכים, שלושת השופטים בפרשת הבילד ביקשו לעזוב את התיק",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-10/ty-article/.premium/000001a2-5f6b-d148-a9b7-dffb6eb70000",
+    "published": "2026-12-10T10:46:56+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "דויד גרוסמן: \"ההרס הפרטי שלי בא על רקע ההרס הכללי\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-10/ty-article-magazine/.highlight/000001a2-551a-d687-a9eb-7f5bd6330000",
+    "published": "2026-12-10T10:36:35+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "נשיא קולומביה טען שניצל מניסיון התנקשות באמצעות רחפן. אישה נהרגה ואביה נפצע קשה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-10/ty-article/.premium/000001a2-5f4b-ddd5-afe6-5fdb3b8d0000",
+    "published": "2026-12-10T10:08:55+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "דאלאס קאובויז בנתה חצי קבוצה. על המגרש זה מביך, אבל למותג זה נהדר",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/american-sport/2026-12-10/ty-article-magazine/.premium/000001a2-5ab1-d575-a5aa-7ab1e8b60000",
+    "published": "2026-12-10T10:05:21+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"מה לי ולתה?\": איש העסקים שמבקש להכיר לישראלים את עולם התה הסיני",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/food/dining/2026-12-10/ty-article-magazine/.highlight/000001a2-5b1a-de2c-a7f3-df5e12e60000",
+    "published": "2026-12-10T09:41:14+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הפשיזם והטוטליטריזם מרתקים את התרבות. האם זהו מבט לעבר או להווה?",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-10/ty-article-magazine/.premium/000001a2-5a27-d148-a9b7-dabfdb3c0000",
+    "published": "2026-12-10T09:39:42+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "טיפול ניסויי שמבוסס על נגיף מהונדס הפחית התקפי אפילפסיה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/blogs/yoav-mathov/2026-12-10/ty-article/000001a2-50b5-d276-abae-dbf79c0a0000",
+    "published": "2026-12-10T09:30:08+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "שחקן ה-NBA לשעבר מאליק ביזלי הודה שהטה משחקים תמורת שוחד",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/nba/2026-12-10/ty-article/.premium/000001a2-5f31-de2c-a7f3-df7dfca50000",
+    "published": "2026-12-10T09:21:05+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "השגנו את השאלות הפופולריות ביותר בחיפושים בגוגל לשנת 2027",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/galleryfriday/watercooler-chat/2026-12-10/ty-article-magazine/.highlight/000001a2-5ab4-d619-adb3-7fbec6150000",
+    "published": "2026-12-10T08:58:06+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "פינת ליטוף",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/pinatlituf/2026-12-10/ty-article/.premium/000001a2-5f20-d148-a9b7-dfbab4a50000",
+    "published": "2026-12-10T08:47:09+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "בעזה יחפשו דרכים עוקפות, אך הגדר משדרת לחמאס - כאן מאד תתקשו לעבור",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/famous/2026-12-10/ty-article/.premium/000001a2-5f1c-d148-a9b7-df9ed7ba0000",
+    "published": "2026-12-10T08:44:32+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "עושה שכל | תשבצי \"מוסף הארץ\" 11.12.2026",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-10/ty-article-magazine/.premium/000001a2-5f18-d148-a9b7-df9add570000",
+    "published": "2026-12-10T08:40:42+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לא ברור איך סדרה כמו \"דו קרב\" ב-HBO חלפה כל כך מתחת לרדאר",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-10/ty-article-magazine/.highlight/000001a2-5a9a-dae2-a9af-7efad9fc0000",
+    "published": "2026-12-10T08:30:33+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "תן לי דקה להתרגל אליך שוב: כשהמרחק משנה את הדינמיקה הזוגית",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/wellbeing/health-blogs/psychology/amaliarosenblum/2026-12-10/ty-article-magazine/000001a2-4b0a-d1ea-abaa-cb7fe66d0000",
+    "published": "2026-12-10T08:06:16+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "השטן אוכלת קוטג': לאן נעלמה הגבינה עם הבית?",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/blogs/vitakairys/2026-12-10/ty-article-magazine/000001a2-4f92-d1ea-abaa-cfff82230000",
+    "published": "2026-12-10T08:06:02+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "מסעדת ג'ורג' וג'ון תיסגר אחרי שמונה שנים עטורות פרסים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/food/2026-12-10/ty-article-magazine/.premium/000001a2-5ee1-d619-adb3-7ffb18a30000",
+    "published": "2026-12-10T08:00:31+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"עסקתי שנים בעולם הערבי. עכשיו אני עובר לחלל\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/flights/2026-12-10/ty-article-magazine/.highlight/000001a2-59f5-d619-adb3-7dffcb9f0000",
+    "published": "2026-12-10T07:30:04+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "נאור שירי",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/panim/2026-12-10/ty-article-face/.highlight/000001a2-59f0-de2c-a7f3-ddfcc6f10000",
+    "published": "2026-12-10T07:30:01+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "זו היתה מהמחציות הטובות שנראו לאחרונה בכדורגל. התקפת ריאל מדריד היתה קטלנית",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/world-soccer/2026-12-10/ty-article-magazine/.premium/000001a2-5ce3-ddd5-afe6-5ff3d1730000",
+    "published": "2026-12-10T07:25:59+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "איך זה שדווקא בשוודיה משודרת תוכנית אירוח ביידיש",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-10/ty-article-magazine/.highlight/000001a2-50cb-dee8-a5be-f4eff6ca0000",
+    "published": "2026-12-10T06:45:01+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "פיטר באק מ־REM הוא אולי לא \"גיטריסט גדול\", אבל הוא כן גיטריסט מדהים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/music/selective-hearing/2026-12-10/ty-article-magazine/.highlight/000001a2-5a72-d619-adb3-7f7a532c0000",
+    "published": "2026-12-10T06:37:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "בנט הודיע שיתנגד לממשלת איזנקוט, פורסם הרכב הקבינט המדיני־ביטחוני",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/.premium/000001a2-5e7d-ddd5-afe6-5fffbee80000",
+    "published": "2026-12-10T06:26:34+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "תשכחו מ\"נומה\": המהפכה הקולינרית הבאה מגיעה מ\"סנט פיטר\" באוסטרליה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/food/restaurants-reviews/2026-12-10/ty-article-review/.highlight/000001a2-5619-ddd5-afe6-5fdbea670000",
+    "published": "2026-12-10T06:00:29+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "פיליפינים: צו מעצר לסנאטורית שבוע לפני ההכרעה בהדחת סגנית הנשיא, בתו של רודריגו דוטרטה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/asia/2026-12-10/ty-article/.premium/000001a2-5c90-daf7-a9bb-7dd3d6580000",
+    "published": "2026-12-10T06:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הרעיון שאפשר להקפיא ולהפשיר את מריה קארי הוא בדיוק הבעיה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-10/ty-article-magazine/.highlight/000001a2-50b9-db98-adae-ffb98f150000",
+    "published": "2026-12-10T05:59:01+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הצעקה של לונדיווה קוזה: \"אף אחד כבר לא משחק עם גור כלבים אלא אם מצלמים אותו לסטורי\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/galleryfriday/the-scream/2026-12-10/ty-article-magazine/.highlight/000001a2-505f-d276-abae-dbdf86d10000",
+    "published": "2026-12-10T04:56:01+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לראשונה, לביאנלה לאמנות בוונציה תהיה אוצרת ערבייה. זה לא בהכרח משמח",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-10/ty-article-magazine/.highlight/000001a2-5587-de2c-a7f3-dddfdfbf0000",
+    "published": "2026-12-10T04:34:01+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ההחלטה לחבור לגוש איזנקוט מוכיחה: הרב לנדו הוא רל\"ביסט מספר 1",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-10/ty-article/000001a2-5bd7-d148-a9b7-dbdf74740000",
+    "published": "2026-12-10T04:04:41+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"תומכי נוחבות\": מכונת הרעל הסתערה על איזנקוט וח\"כים ערבים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-5c8e-dae2-a9af-7ceea9620000",
+    "published": "2026-12-10T04:00:57+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"רק לא ביבי\" היא התנועה הערכית ביותר שקמה בדור האחרון",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5c57-d619-adb3-7d5fceb80000",
+    "published": "2026-12-10T04:00:54+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הדמוקרטיה הישראלית ניצלה, בזמן פציעות",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.highlight/000001a2-5cab-de2c-a7f3-ddff71a60000",
+    "published": "2026-12-10T04:00:51+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הצלחנו להזיז הצידה את הרוע. עכשיו אסור לשכוח מה היה כאן",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5cab-d619-adb3-7dbb9a5e0000",
+    "published": "2026-12-10T04:00:48+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "איזנקוט החמיץ הזדמנות להגדיר מחדש את היחסים עם הערבים, וסימן את גבולות השינוי",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5c78-d148-a9b7-defa7bf20000",
+    "published": "2026-12-10T04:00:45+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"הם מתייחסים אליי כדיא סבע הבן אדם. לא מעניין אותם השפה שאני דובר או האזרחות שלי. הם רואים אותי\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/world-soccer/2026-12-10/ty-article-magazine/.premium/000001a2-4c66-d3d1-a3a3-ef7e8d060000",
+    "published": "2026-12-10T04:00:40+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "מי ידע? הרב לנדו הוא הרל\"ביסט החזק, החשוב והנחוש במדינה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/2026-12-10/ty-article/000001a2-5d3b-dae2-a9af-7d7b953b0000",
+    "published": "2026-12-10T04:00:32+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ענת אבן: \"השפה שינתה את עצמה באופן מחריד, יש תחושה של אורגיית מוות מטורפת\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/cinema/2026-12-10/ty-article-magazine/.premium/000001a2-559f-dcfd-afff-dfbf19d80000",
+    "published": "2026-12-10T04:00:23+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לנוכח זוועות עזה, הגיע הזמן לומר: כן, אפשר וצריך להשוות",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-5b6f-dae2-a9af-7f6fb80c0000",
+    "published": "2026-12-10T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "פריחת הדובדבן של גדי איזנקוט",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.highlight/000001a2-5b13-ddd5-afe6-5bd3d80f0000",
+    "published": "2026-12-10T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "יש סיבה לכאבי הבטן של הימנים שהאמינו לאיזנקוט",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-5b74-dae2-a9af-7f7eebd30000",
+    "published": "2026-12-10T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "נתניהו וממשלתו השאירו חורבן ברמה צ'רנובילית, שילווה אותנו עוד עשורים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-5bc0-d148-a9b7-dbda48560000",
+    "published": "2026-12-10T04:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "בכיר בצבא ארה\"ב הזהיר לפני המלחמה באיראן: נדרש עוד תכנון לשלבים הבאים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-10/ty-article/.premium/000001a2-5d6f-d619-adb3-7d7ffe290000",
+    "published": "2026-12-10T01:08:36+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "תערוכות מומלצות: 10.12 עד 16.12",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/art/2026-12-10/ty-article-magazine/000001a2-4579-d919-afbb-d5fbbef20000",
+    "published": "2026-12-10T01:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "התובע הכללי של ארה\"ב: ראש ה־FBI ערך ביקור חשאי ברוסיה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/2026-12-10/ty-article/.premium/000001a2-5d47-d619-adb3-7d5fb5710000",
+    "published": "2026-12-10T00:23:28+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לוח קונצרטים: 10.12 עד 16.12",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/gallery/music/classicalmusic/2026-12-10/ty-article/000001a2-5625-dcd2-a3ee-f62f07f40000",
+    "published": "2026-12-09T23:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ריאל מדריד ניצחה את ארסנל 2:4 באמירויות וחזרה לפסגה בליגת האלופות",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/world-soccer/2026-12-10/ty-article/000001a2-5cca-d148-a9b7-dedaff550000",
+    "published": "2026-12-09T22:14:10+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "חדשות היום, 10 בדצמבר",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/dailynews/2026-12-10/ty-article-live/000001a2-5cd7-d619-adb3-7ddf74e70000",
+    "published": "2026-12-09T22:08:10+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "החל עידן איזנקוט",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-10/ty-article-opinion/000001a2-5bd4-ddd5-afe6-5bd605960000",
+    "published": "2026-12-09T22:03:08+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "קריקטורה יומית | 10 בדצמבר 2026",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/caricatures/2026-12-10/ty-article-opinion/000001a2-5b8f-d148-a9b7-db9f364f0000",
+    "published": "2026-12-09T22:03:05+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ג'ארד הארפר חזר, הפועל ירושלים רשמה ניצחון תשיעי ברציפות ביורוקאפ",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/sport/basketball/2026-12-09/ty-article/000001a2-5cbd-d619-adb3-7dbf5d4b0000",
+    "published": "2026-12-09T21:50:53+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "ראשי ממשלה ובכירים לשעבר במערכת הביטחון לבג\"ץ: \"הורו למדינה לפעול נגד הטרור היהודי\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-09/ty-article/.premium/000001a2-5a30-d619-adb3-7f3a77340000",
+    "published": "2026-12-09T19:45:13+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "הזמנה למניין בסלון הבית הציתה מאבק שהגיע לבית המשפט העליון בארה\"ב",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-09/ty-article/.premium/000001a2-5c0e-dcd2-a3ee-fe2e08400000",
+    "published": "2026-12-09T19:42:52+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "יואב הורביץ, רונן מנליס וניצן אלון: כך עשויה להיראות הכוורת של איזנקוט",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bcc-de2c-a7f3-dfdcb15d0000",
+    "published": "2026-12-09T19:40:01+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "כאלף בני אדם הפגינו מול הכנסת נגד ממשלת איזנקוט; נתניהו: \"מתחילים במאבק\"",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5c1e-de2c-a7f3-dd5e22580000",
+    "published": "2026-12-09T19:33:09+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "יהדות התורה רשמה הישגים, אך כוחה לאכוף את ההסכם מוגבל",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5c05-d619-adb3-7d1f5a050000",
+    "published": "2026-12-09T19:20:09+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "היועמ\"שית הודיעה על סגירת התיקים נגד אלי כהן, מירי רגב וגלעד קריב",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-09/ty-article/.premium/000001a2-5c22-d148-a9b7-debaab210000",
+    "published": "2026-12-09T18:49:52+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "כהן־אליה מתבייש באיזנקוט כי הוא \"לא מרשים\", ובעצם מתבייש בעצמו",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/magazine/blacklist/2026-12-09/ty-article/.highlight/000001a2-5b69-de2c-a7f3-df7df0d10000",
+    "published": "2026-12-09T18:37:42+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "מקור ביהדות התורה: אחרי שהתנער מההסכם, ח\"כ שטארק צפוי להצביע נגד הממשלה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+    "published": "2026-12-09T18:05:26+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "כמי שמכירה את המתפללים | 10.12.2026",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/letters/2026-12-09/ty-article-opinion/.premium/000001a2-5a51-dae2-a9af-7e7b5be70000",
+    "published": "2026-12-09T18:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "יש גם דרך שלישית",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/letters/2026-12-09/ty-article-opinion/.premium/000001a2-5a5a-dae2-a9af-7e7ab3390000",
+    "published": "2026-12-09T18:00:00+00:00"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "תקציב האשכולות לאיסוף פסולת גדל, היישובים הערביים מתקשים להיכלל בהם",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/opinions/zafrir/2026-12-09/ty-article-opinion/.premium/000001a2-5a80-dae2-a9af-7eea7a640000",
+    "published": "2026-12-09T18:00:00+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "מועצת אוקטובר: הערב אנחנו מרשים לעצמנו לחוש מעט תקווה",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711991/",
+    "published": "2026-12-10T20:26:04+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "הסכמי הקואליציה בתחום הבריאות: רשות לניהול בתי החולים וחיזוק הרפואה בפריפריה",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711958/",
+    "published": "2026-12-10T19:51:59+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "גורמים ברע\"ם ל'דבר': המפלגה לא מנהלת מגעים להצטרפות לקואליציה",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711964/",
+    "published": "2026-12-10T19:06:34+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"הכנרת לא עלתה הרבה, אך עד סוף דצמבר ייתכן שנראה עלייה של 30-25 ס\"מ\"",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711685/",
+    "published": "2026-12-10T18:34:42+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "ההסכם עם הדמוקרטים: יותר ימי חופשה, הגדלת תקציב זרוע העבודה ומאבק בתאונות עבודה",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711945/",
+    "published": "2026-12-10T18:26:23+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "45 דיירים פונו ממוסד גריאטרי בגדרה בשל סכנה מיידית לבריאותם",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711933/",
+    "published": "2026-12-10T17:46:31+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "מועצת חכמי התורה של ש\"ס הורתה להצביע נגד הקמת הממשלה: \"והבדילנו מן הטועים\"",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711901/",
+    "published": "2026-12-10T17:02:05+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "חנוכה מסביב לעולם: כטב\"מים קטעו את ההדלקה בקייב, טראמפ שיבח את המכבים",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711819/",
+    "published": "2026-12-10T16:44:24+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "טראמפ: אני חושב שאיזנקוט יעשה עבודה מצוינת",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711864/",
+    "published": "2026-12-10T16:05:01+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "ניר חג'בי מישר הושבע כחבר כנסת לאחר התפטרותו של חילי טרופר",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711866/",
+    "published": "2026-12-10T15:45:24+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "המבחן של קריב: הבטחת עצמאותה הכלכלית של התרבות הישראלית",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711794/",
+    "published": "2026-12-10T15:33:15+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "ברוב של 58 תומכים: הכנסת אישרה את הקמת הממשלה בראשות איזנקוט",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711850/",
+    "published": "2026-12-10T15:33:05+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "בנט לקראת השבעת הממשלה: \"אני לא באופוזיציה, אבל גם לא אוטומטית בקואליציה\"",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711851/",
+    "published": "2026-12-10T15:22:17+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "שעות לפני עזיבתו את התפקיד: השר אליהו אסר להרוס מספר בתים בניר עוז וכפר עזה",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711833/",
+    "published": "2026-12-10T15:05:45+00:00"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "מיירט שוגר לעבר מטרה אווירית חשודה בדרום סוריה",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/711845/",
+    "published": "2026-12-10T14:48:00+00:00"
+  },
+  {
+    "source": "mekomit",
+    "lean": "left",
+    "lang": "he",
+    "title": "שרת החינוך הנכנסת לא תצליח בלי מהפכה במדיניות האוצר",
+    "title_orig": "",
+    "link": "https://www.mekomit.co.il/%d7%a9%d7%a8%d7%aa-%d7%94%d7%97%d7%99%d7%a0%d7%95%d7%9a-%d7%94%d7%a0%d7%9b%d7%a0%d7%a1%d7%aa-%d7%9c%d7%90-%d7%aa%d7%a6%d7%9c%d7%99%d7%97-%d7%91%d7%9c%d7%99-%d7%9e%d7%94%d7%a4%d7%9b%d7%94-%d7%91%d7%9e/",
+    "published": "2026-12-10T14:57:25+00:00"
+  },
+  {
+    "source": "mekomit",
+    "lean": "left",
+    "lang": "he",
+    "title": "\"תתלונן או לא תתלונן, ירביצו לך\". מה ישנה גולן בבתי הכלא?",
+    "title_orig": "",
+    "link": "https://www.mekomit.co.il/%d7%aa%d7%aa%d7%9c%d7%95%d7%a0%d7%9f-%d7%90%d7%95-%d7%9c%d7%90-%d7%aa%d7%aa%d7%9c%d7%95%d7%a0%d7%9f-%d7%99%d7%a8%d7%91%d7%99%d7%a6%d7%95-%d7%9c%d7%9a-%d7%9e%d7%94-%d7%99%d7%a9%d7%a0%d7%94-%d7%92/",
+    "published": "2026-12-10T14:24:56+00:00"
+  },
+  {
+    "source": "mekomit",
+    "lean": "left",
+    "lang": "he",
+    "title": "הצלנו את \"הדמוקרטיה הישראלית\". מתי נהיה חלק ממנה?",
+    "title_orig": "",
+    "link": "https://www.mekomit.co.il/%d7%94%d7%a6%d7%9c%d7%a0%d7%95-%d7%90%d7%aa-%d7%94%d7%93%d7%9e%d7%95%d7%a7%d7%a8%d7%98%d7%99%d7%94-%d7%94%d7%99%d7%a9%d7%a8%d7%90%d7%9c%d7%99%d7%aa-%d7%9e%d7%aa%d7%99-%d7%a0%d7%94%d7%99%d7%94/",
+    "published": "2026-12-10T09:04:18+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "דווקא בכפר שבו הוצתה כנסייה שומרים על דלת פתוחה. הם יודעים למה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22042496",
+    "published": "2026-12-10T19:55:06+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "צומת הדרכים של מזכיר המדינה: האם לרוץ לנשיאות או להפיל את המשטר בקובה?",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22041964",
+    "published": "2026-12-10T19:52:45+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"סקאריולו סיכם בהפועל תל אביב - איטודיס יודע שזה משחקו האחרון\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042604",
+    "published": "2026-12-10T19:51:03+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בעוד 6 ימים: חברת התעופה תיעלם מהשמיים - אחרי 38 שנה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/travel/aviation/article/22042521",
+    "published": "2026-12-10T19:47:55+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מי ימצמץ ראשון? המבחן הגדול שמחכה לקואליציית איזנקוט",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22041486",
+    "published": "2026-12-10T18:41:42+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "משפט נתניהו, או בשמו האמיתי: כשהשופטים שופטים את השופטים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22041309",
+    "published": "2026-12-10T18:35:24+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בעקבות החלפת הממשלה: חזרת משחקי היורוליג עשויה לקבל תפנית",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042329",
+    "published": "2026-12-10T18:28:37+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ממנכ\"ל משרד רה\"מ ועד השגריר בלונדון: רשימת המינויים שמחכים לאיזנקוט",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22042227",
+    "published": "2026-12-10T18:28:12+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "גיוס? האיום שבאמת מפחיד את הנהגת החרדים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22041177",
+    "published": "2026-12-10T18:27:44+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"הקברניט חנק את טייס המשנה\": קטטה בקוקפיט באמצע טיסה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22042150",
+    "published": "2026-12-10T18:25:55+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עומר מילר על האינטימיות עם אשתו: \"גמישות מחשבתית\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/forreal/localy/article/22041960",
+    "published": "2026-12-10T18:21:07+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "שבר שתיקה: ארגין עתמאן התייחס להצעה מהפועל תל אביב",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042196",
+    "published": "2026-12-10T18:18:58+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הממשלה מתחלפת בעיתוי הרגיש מכל. דבר אחד אסור לאיזנקוט לעשות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22041264",
+    "published": "2026-12-10T18:11:45+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"הרשויות בנות ערובה\": עיצומים במשרד האוצר - והתושבים נפגעים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/business/article/22041989",
+    "published": "2026-12-10T18:01:24+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "רשת הפארם של רמי לוי סוגרת סניף - ומחסלת הכל ב-40% הנחה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/lifestyle/beauty/article/22041934",
+    "published": "2026-12-10T17:55:52+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"נעצור את הממשלה הזו. אני מרגיש שעידן אומר לי: אל תוותר\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22037285",
+    "published": "2026-12-10T17:49:37+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "התנגדות במוסד לתוכנית הכורדית באיראן: \"טיפשית, מחייבת ועדת חקירה\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22041683",
+    "published": "2026-12-10T17:46:02+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אופירה אסייג בהלם: ''וואו, אני לא מאמינה''",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22041872",
+    "published": "2026-12-10T17:42:32+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מחכה שייגמר: הפועל באר שבע הובסה 5:1 ליובנטוס",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22041813",
+    "published": "2026-12-10T17:40:05+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"ממש אשמח לראות אותך\": הפדיחה של רשת 13 - בשידור חי",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/tv/article/22041785",
+    "published": "2026-12-10T17:37:25+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עתידו בסכנה: הכדורגלן שברח מישראל הסתבך בענק",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22041790",
+    "published": "2026-12-10T17:21:21+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "איזנקוט: \"סוף עידן הג'ובים\"; נתניהו: \"נכנסים למאבק יום-יומי\" | הנאומים הסוערים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22041584",
+    "published": "2026-12-10T17:14:45+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "לאנס סטרול בדרך לאליפות העולם? זה החיזוק האדיר שקיבל",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/other-sports/article/22041189",
+    "published": "2026-12-10T17:11:32+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "השינוי שממשלת השינוי תביא שונה משחושבים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22041006",
+    "published": "2026-12-10T17:10:16+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "גיא פלג נפרד: ''לעולם לא נשכח''",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22041653",
+    "published": "2026-12-10T17:04:22+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"גם עוד ארבעה מאמנים כמו ברק בכר לא היו עוזרים למכבי חיפה\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22037039",
+    "published": "2026-12-10T16:59:23+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ערן זהבי יצא להגנת בנימין נתניהו: \"עוד תתגעגעו אליו\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/offside/article/22041506",
+    "published": "2026-12-10T16:50:33+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כלת נובל לשלום בקבלת הפרס: \"תיעדנו ראיות לפשעי המלחמה של ישראל בעזה\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22039874",
+    "published": "2026-12-10T16:49:49+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הטניסאית הבכירה בילתה אצל המיליארדר בן ה-76: \"מתרגלת לזה\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/offside/article/22041284",
+    "published": "2026-12-10T16:41:10+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כמה סמלי שממשלת החורבן נולדה בדיוק בתאריך הזה בלוח השנה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22040923",
+    "published": "2026-12-10T16:26:19+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "טורקיה במהלך חריג: חברו של דיא סבע יקבל אזרחות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22041211",
+    "published": "2026-12-10T16:20:22+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אחרי ניתוח מורכב: הספורטאית חזרה עם הישג אדיר",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/other-sports/article/22038948",
+    "published": "2026-12-10T16:11:57+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "שי אביטל על העזיבה לחו\"ל: \"אין עונש יותר גדול מהגלות\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22040896",
+    "published": "2026-12-10T16:06:25+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כוכבת ''המירוץ למיליון'' נעקצה באלפי שקלים: ''תקשיבו טוב טוב''",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22040647",
+    "published": "2026-12-10T16:03:28+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "7 המשחקים שהפכו את הטלפון לקונסולה הכי ממכרת בעולם",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/tech/article/22040767",
+    "published": "2026-12-10T16:01:16+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כלת פרס נובל לשלום תקפה את ישראל בטקס: \"עברתי דמוניזציה\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22040936",
+    "published": "2026-12-10T16:00:40+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בגיל 79: הלך לעולמו מפקד מג\"ב וראש עיריית חדרה לשעבר ישראל סדן",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/municipal/article/22041008",
+    "published": "2026-12-10T15:59:54+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "תקף מינית בת 15: כוכב הרשת שתומך בחמאס הסתבך בענק",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/offside/article/22040938",
+    "published": "2026-12-10T15:58:53+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מאימוני ריצה לחופשה בארץ",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/business/consumers/article/22027626",
+    "published": "2026-12-10T15:54:16+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מכונת הרעל כבר נתנה לאיזנקוט טעימה מהמציאות הקשה שמחכה לו",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22040618",
+    "published": "2026-12-10T15:48:58+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מהפכה בכדורגל האנגלי: המאמנים יוכלו לערער על החלטות השופטים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22040836",
+    "published": "2026-12-10T15:46:49+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הצופים בישראל הכריעו: 10 הסרטים המובילים בנטפליקס",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/tv/article/22039709",
+    "published": "2026-12-10T15:41:22+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "פיתחו AI שמזהה חרם בכיתה: הילדות הגאונות שמובילות מהפכה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22036780",
+    "published": "2026-12-10T15:39:18+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "טסים לתאילנד בפסח? כדאי שתכינו את עצמכם למזג אוויר קשוח",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22040637",
+    "published": "2026-12-10T15:38:27+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "קונים חכם לבית ולמטבח: כך תבחרו טלוויזיות, שואבי אבק ומיקסרים בלי ליפול ביבוא מקביל",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/mumlazim/article/22041057",
+    "published": "2026-12-10T15:36:39+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "המהפכה של 2035 תתחיל עוד לפני העלייה לקרקע",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/business/real-estate/article/22038106",
+    "published": "2026-12-10T15:34:24+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מפלצת מהמעמקים: טורף ימי במשקל טון נמצא מול חופי ארה\"ב",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/tech/animals/article/22035250",
+    "published": "2026-12-10T15:34:19+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "השרים לא הגיעו לקבינט: תומכי חיזבאללה \"מטילים מצור\" על ביירות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667",
+    "published": "2026-12-10T15:29:49+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בפרספקטיבת הנצח של עם ישראל, הממשלה נראית קצת פחות מטרידה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22040482",
+    "published": "2026-12-10T15:27:17+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בעקבות הסערה סביב עזה: חברו של לאנס סטרול תוקף את המילטון",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/offside/article/22040614",
+    "published": "2026-12-10T15:26:29+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "״חתום על קמפיין מדהים״: יועץ התקשורת של בנט יוצא לדרך חדשה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/local/article/22040525",
+    "published": "2026-12-10T15:22:59+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מתנה שלא מתיישנת: למה עיסוי מפנק הפך למתנה המבוקשת ביותר",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/mumlazim/article/22040697",
+    "published": "2026-12-10T15:17:42+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כבר 11 ימים ללא זכר: ישראלי נעדר במדריד",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22040432",
+    "published": "2026-12-10T15:15:28+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "המהפכה של 2035 תתחיל עוד לפני העלייה לקרקע",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/business/real-estate/article/22038139",
+    "published": "2026-12-10T15:15:23+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אחרי המעבר ל-i24NEWS: המשבצת החדשה של אייל ברקוביץ' | פרסום ראשון",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/tv/article/22040244",
+    "published": "2026-12-10T15:11:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "פרש בלי להודיע: חייו החדשים והמפתיעים של הטניסאי הבכיר",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/other-sports/article/22038950",
+    "published": "2026-12-10T15:10:29+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ג'ודי ניר מוזס נגד אמירה בוזגלו: ''לא מספיק עם הבכי?''",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22040249",
+    "published": "2026-12-10T15:06:55+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"עבודה עברית?\": נשיא העליון מתריע מפני דחיקת ישראלים משוק העבודה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/law/article/22040359",
+    "published": "2026-12-10T15:06:41+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ליאור נרקיס זועם: \"ערב טוב פלסטין\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/forreal/localy/article/22040200",
+    "published": "2026-12-10T15:02:02+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הדרך להשבעת ממשלת איזנקוט נפתחה: בג\"ץ דחה את העתירות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/law/article/22040240",
+    "published": "2026-12-10T14:59:20+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "יותר גרועה ממכבי חיפה: הכישלון הגדול של בית\"ר ירושלים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22040031",
+    "published": "2026-12-10T14:44:41+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בובה ודגלי פלסטין: ארבעה עוכבו בעקבות מיצג מחאה מול ביתו של איזנקוט",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22040051",
+    "published": "2026-12-10T14:41:34+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הדירה קטנה? 6 שינויים שיגרמו לה להרגיש מרווחת יותר",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/business/real-estate/article/22038995",
+    "published": "2026-12-10T14:40:00+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מתי נביחה הופכת למטרד? הקרב המשפטי על הכלב אביגדור הסתיים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/law/article/22039854",
+    "published": "2026-12-10T14:39:17+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הריבית ירדה: מתי מחזור משכנתא באמת חוסך כסף, ומתי העמלות בולעות את הרווח",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/mumlazim/article/22040267",
+    "published": "2026-12-10T14:34:53+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כמה כסף אתם עלולים להפסיד דווקא כשחברת הביטוח מאשרת את התביעה שלכם?",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/mumlazim/article/22040277",
+    "published": "2026-12-10T14:32:46+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "למי קראתם אנמי? המהפך של יובל זוסמן",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22038314",
+    "published": "2026-12-10T14:30:21+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "שדרוגים שהופכים טנדר רגיל לכלי עבודה מקצועי",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/mumlazim/article/22040340",
+    "published": "2026-12-10T14:30:19+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מתנה לגבר שיש לו הכל: מה קונים למי שלא צריך כלום",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/mumlazim/article/22039898",
+    "published": "2026-12-10T14:28:50+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עליתי לקומה ה-14 לאכול. הארוחה הייתה רק חלק מהסיפור",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/22023859",
+    "published": "2026-12-10T14:23:55+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"קח אחריות ופנה את מקומך\": ברקת הותקף בליכוד - ועזב",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22039612",
+    "published": "2026-12-10T14:21:12+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אלפי עובדים זרים צפויים לעזוב: בענף הבנייה מזהירים מנזק של מאות מיליוני שקלים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/business/article/22039233",
+    "published": "2026-12-10T14:16:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "המסר של המנהיגה האירופית לישראל: \"הממשלה החדשה תצטרך לבחור\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22039465",
+    "published": "2026-12-10T14:16:39+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הקרב על אבטחת משפחת נתניהו: מה באמת יקרה ביום שאחרי חילופי השלטון?",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22039590",
+    "published": "2026-12-10T14:16:36+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "לבנון בוערת: כמה רחוק חיזבאללה מוכן ללכת - והאם ישראל תיפגע?",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22038541",
+    "published": "2026-12-10T14:15:32+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עמרי אסנהיים: \"לצערי לא ניתנה לי האפשרות להיפרד\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/forreal/localy/article/22039384",
+    "published": "2026-12-10T14:14:11+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "התיק נגנז ונפתח מחדש: מאמן רכיבה נאשם במעשה מגונה בקטינה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/local/article/22039575",
+    "published": "2026-12-10T14:11:11+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"עידו היה שמח מזה מאוד\": יריד אימוץ הכלבים לזכר לוחם גולני שנפל",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/local/article/22039365",
+    "published": "2026-12-10T14:09:48+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "תגלית ראשונה מסוגה בישראל: נחשפו \"קערות קסם\" בנות כ-1,000 שנה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/tech/archaeology/article/22039163",
+    "published": "2026-12-10T14:07:38+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "כשהרב קוק השתתף בגירוש שדים: הצד הנסתר של היהדות נחשף",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22035592",
+    "published": "2026-12-10T14:01:47+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"בליגת האלופות מקפידים על החוקים, בספרד זה לא תמיד קורה\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22039420",
+    "published": "2026-12-10T13:57:16+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "איומים על חרדים ופגיעה במשפחות שכולות: 42% מהשיח גלש להסתה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/tech/tech-news/article/22039161",
+    "published": "2026-12-10T13:56:45+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "דניאל גרינברג: \"הוא יכול לשלוף סכין\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22037437",
+    "published": "2026-12-10T13:51:54+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"נסו שוב בעוד דקה\": 12 ניסיונות, רבע שעה - ואף נציג אחד",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/tech/research/article/22037259",
+    "published": "2026-12-10T13:50:25+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עסקאות הענק של רוסיה ואיראן: \"רוצות שישראל וארה\"ב ימשיכו להילחם\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22038637",
+    "published": "2026-12-10T13:49:58+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הגשמים לא הספיקו: המחיר הסביבתי של התייבשות הכנרת",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/local/article/22039176",
+    "published": "2026-12-10T13:45:32+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "מגיש ערוץ 14 מודה לשמאל: \"לא יהיה עניין יותר\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/forreal/localy/article/22039058",
+    "published": "2026-12-10T13:45:00+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"ליידי גאגא השתינה אצלי באולפן - הפכנו את זה לבושם\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/music/article/22039105",
+    "published": "2026-12-10T13:44:50+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אלה לי להב קיבלה החלטה קשה: ''לצערי הם לא מסתדרים''",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22038893",
+    "published": "2026-12-10T13:41:16+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עדי זריפי קטעה מרואיין שלעג לקולגה: \"עד כאן\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/tv/article/22038941",
+    "published": "2026-12-10T13:37:59+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אגדת הפועל תל אביב יורה: \"הזוי שנותנים לערוץ 14 להתקיים\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/offside/article/22039101",
+    "published": "2026-12-10T13:35:48+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אחרי ליהוקו לג'יימס בונד: רוברט פטינסון מגיב לביקורות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/films/article/22038989",
+    "published": "2026-12-10T13:35:12+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "היפה והחיה: רב מכר רומנטי בוריאציה שנונה על האגדה האהובה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/books/article/22027906",
+    "published": "2026-12-10T13:32:01+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "איזנקוט: \"נקים ועדת חקירה\"; נתניהו: \"אנהיג מאבק להפלת הממשלה\" | עדכונים שוטפים",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22038575",
+    "published": "2026-12-10T13:28:34+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"גופות מעוותות\": הפרטים שרוסיה לא חשפה על הפיצוץ במתקן הגרעיני",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22038502",
+    "published": "2026-12-10T13:25:41+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אייל ברקוביץ' לקראת השבעת הממשלה: \"שמחה מהולה בעצב\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/culture/radio/article/22038399",
+    "published": "2026-12-10T13:24:28+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ראש מכינת בני דוד בעלי: \"צריך לשלול זכות הצבעה ממי שאינם יהודים\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22038534",
+    "published": "2026-12-10T13:19:23+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "רגע לפני סיום כהונתו: השר אליהו מנסה למנוע את הריסת בתי העדות בעוטף",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/local/article/22038334",
+    "published": "2026-12-10T13:17:30+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בלי ממלכתיות: השרים היוצאים לא יקיימו טקסי החלפה - \"ממשלה לא לגיטימית\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22038486",
+    "published": "2026-12-10T13:15:34+00:00"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עדי הימלבלוי על הגרוש: \"חי בסרט\"",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22038432",
+    "published": "2026-12-10T13:13:32+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "ראש ממשלת לבנון לפורעי חיזבאללה: \"גלו איפוק\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838020/",
+    "published": "2026-12-10T20:01:57+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "פולקמן על ההבנות עם הערבים: \"החוק לא חל על הסכמים שבע\"פ\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838089/",
+    "published": "2026-12-10T19:56:00+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "חודש להקמתו: ספר תורה ראשון הוכנס לנאות הרים בבנימין",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837953/",
+    "published": "2026-12-10T19:52:38+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "שער ניצחון לאבו פאני, ערב מתסכל לענאן חלאילי",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838051/",
+    "published": "2026-12-10T19:51:59+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "סמוטריץ' תקף – אשר עקץ: \"לא צירפתי את פייגלין כדי לעבור\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838028/",
+    "published": "2026-12-10T19:51:31+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "איזנקוט הוא רה\"מ ה-15 של ישראל, לראשונה – ללא רוב יהודי",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838048/",
+    "published": "2026-12-10T19:49:55+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "בדקה ה-90: הניסיון האחרון של הליכוד לבלום את ממשלת השמאל",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838042/",
+    "published": "2026-12-10T19:42:37+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "סערה בפטריוטים: זמרי תקף את איזנקוט ויהדות התורה | צפו",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838015/",
+    "published": "2026-12-10T19:38:03+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "לא כוחות: הפועל באר שבע הובסה 5:1 מול יובנטוס",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1838007/",
+    "published": "2026-12-10T19:37:43+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "לא מבזבז זמן: איזנקוט צפוי לעבור לירושלים כבר ביום ראשון",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837986/",
+    "published": "2026-12-10T19:30:05+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "המנכ\"ל לשעבר מזהיר: החשמליות הסיניות עלולות לאבד את כל ערכן",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837983/",
+    "published": "2026-12-10T19:27:24+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "ההסכם הקואליציוני: 200 מיליון לרפורמים, 100 מיליון ללהט\"ב",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837927/",
+    "published": "2026-12-10T19:19:43+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"קצת כבוד\": מה גרם לינון מגל לענוב עניבה – דווקא היום?",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837984/",
+    "published": "2026-12-10T19:19:38+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "מפגן העוצמה באולפן הפטריוטים: \"עם הנצח לא מפחד מדרך ארוכה\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837985/",
+    "published": "2026-12-10T19:19:34+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "בעקבות אל דוראדו: הסוד שמסתתר מאחורי אגדת עיר הזהב",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1836915/",
+    "published": "2026-12-10T19:11:37+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "רגע לפני נאום איזנקוט: הרעיון שנתניהו פסל – \"הציבור חכם\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837950/",
+    "published": "2026-12-10T19:09:15+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "אסטרטגיית הליכוד להפלת הממשלה – והגישה של ש\"ס",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837962/",
+    "published": "2026-12-10T19:08:39+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "פילבר מסביר: כך ש\"ס עשויה להרוויח מהקמת ממשלת ההונאה",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837928/",
+    "published": "2026-12-10T19:07:15+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "זחאלקה על הישגי המפלגות הערביות: זו הדרך לקץ המדינה היהודית",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837830/",
+    "published": "2026-12-10T19:03:43+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "סמוטריץ' נגד יעקב אשר: \"אינו מייצג את החרדים, נכנע לסחטנות\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837957/",
+    "published": "2026-12-10T18:55:38+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "האסון המתקרב של השמאל: כך תיראה מערכת הביטחון בעידן איזנקוט",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837828/",
+    "published": "2026-12-10T18:49:50+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "פרוש התחייב שלא לכהן בממשלה – אך הותיר את הצבעתו בערפל",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837938/",
+    "published": "2026-12-10T18:35:09+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "אחרי שסולק מהמליאה: ח\"כ כץ תקף את איזנקוט, ליברמן וברקת",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837890/",
+    "published": "2026-12-10T18:32:03+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "הסוף לכרטיסי האשראי? האיחוד האירופי ישיק את מטבע דיגיטלי",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837878/",
+    "published": "2026-12-10T18:30:51+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "בדרך החוצה? ואסיליה מיצ'יץ' מחוץ לסגל הפועל ת\"א",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837911/",
+    "published": "2026-12-10T18:27:17+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "נתניהו ואיזנקוט יקיימו פגישת חפיפה כבר מחר בבוקר",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837902/",
+    "published": "2026-12-10T18:17:48+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "חשש כבד לגורלו של ישראלי שנעדר במדריד כבר 11 ימים",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837886/",
+    "published": "2026-12-10T18:03:31+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "בן גביר לאיזנקוט: \"איזו דוגמה אתה נותן לאזרחי המדינה?\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837863/",
+    "published": "2026-12-10T17:52:54+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "מנכ\"ל סבא\"א: \"איבדנו את עקבות האורניום המועשר של איראן\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837743/",
+    "published": "2026-12-10T17:49:19+00:00"
+  },
+  {
+    "source": "c14",
+    "lean": "right",
+    "lang": "he",
+    "title": "מכשיר הטלפון של שרון שרעבי נלקח ממנו: \"שלא יתקשרו אליו\"",
+    "title_orig": "",
+    "link": "https://www.c14.co.il/article/1837857/",
+    "published": "2026-12-10T17:42:46+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "חברי הכנסת של רע\"מ הצביעו בעד הקמת הממשלה",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145102",
+    "published": "2026-12-10T19:59:47+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "ח\"כ טל אוחנה הצביעה בעד הקמת הממשלה",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145101",
+    "published": "2026-12-10T19:59:33+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "החלה ההצבעה על השבעת הממשלה",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145100",
+    "published": "2026-12-10T19:59:17+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "ללא כסף וטלפון בקור של מדריד: החיפושים אחר איתן אלמלם",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145099",
+    "published": "2026-12-10T19:58:03+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "אופיר כץ שאל אם יש הסכמים עם המפלגות הערביות, פולקמן השיב: שום דבר מהותי",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145098",
+    "published": "2026-12-10T19:54:34+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "ברקת ייעדר מההצבעה על הקמת הממשלה",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145097",
+    "published": "2026-12-10T19:49:45+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "הליכוד לחמש חברות הכנסת: \"אל תאפשרו לממשלה לקום בקולכן\"",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145096",
+    "published": "2026-12-10T19:43:34+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "בעיצומה של השבעה, ח\"כ חיים ביטון הגיע להצביע נגד הממשלה",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145095",
+    "published": "2026-12-10T19:41:16+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "בכנסת נשמע הפעמון שקורא לח\"כים להצביע",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145094",
+    "published": "2026-12-10T19:38:48+00:00"
+  },
+  {
+    "source": "inn",
+    "lean": "right",
+    "lang": "he",
+    "title": "מחוץ לכנסת: \"ממשלת אסון - נצא לרחובות בהמונינו\"",
+    "title_orig": "",
+    "link": "https://www.inn.co.il/flashes/1145093",
+    "published": "2026-12-10T19:27:11+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "בלי 61 ובהמנעות הערבים: איזנקוט נבחר לראש הממשלה",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018550-בלי-61-ובהמנעות-הערבים-איזנקוט-נבחר-לראש",
+    "published": "2026-12-10T20:15:08+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "בנט, פרץ ופרוש הצביעו נגד: וזכו למחיאות כפיים",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018549-בנט-פרץ-ופרוש-הצביעו-נגד-וזכו-למחיאות",
+    "published": "2026-12-10T20:08:59+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "יעקב אשר הצביע בעד: בימין לא נשארו אדישים",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018547-יעקב-אשר-הצביע-בעד-בימין-לא-נשארו-אדישים",
+    "published": "2026-12-10T20:02:43+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "דיווח: ברקת ייעדר מההצבעה על ממשלת איזנקוט",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018545-דיווח-ברקת-ייעדר-מההצבעה-על-ממשלת",
+    "published": "2026-12-10T19:52:38+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "בתוך ה'שבעה': ח\"כ חיים ביטון הגיע להצביע בכנסת",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018544-בתוך-השבעה-חכ-חיים-ביטון-הגיע-להצביע",
+    "published": "2026-12-10T19:52:21+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "המאמץ האחרון של הליכוד: זה המסר לח\"כים המתלבטים",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018543-המאמץ-האחרון-של-הליכוד-זה-המסר-לחכים",
+    "published": "2026-12-10T19:44:30+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "שידור ישיר: ההצבעה על ממשלת איזנקוט",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018541-שידור-ישיר-ההצבעה-על-ממשלת-איזנקוט",
+    "published": "2026-12-10T19:27:03+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "חט שבצבץ מהאדמה חשף תעלומה בת 2.6 מיליון שנה",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018540-חט-שבצבץ-מהאדמה-חשף-תעלומה-בת-2-6-מיליון",
+    "published": "2026-12-10T19:15:52+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "הפסל שעמד בדירה צנועה - נמכר בכ-26 מיליון שקל",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018539-הפסל-שעמד-בדירה-צנועה-נמכר-בכ-26-מיליון",
+    "published": "2026-12-10T19:10:59+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "מזל טוב: בנו של אלי ישי התארס - לא תאמינו עם מי",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018537-מזל-טוב-בנו-של-אלי-ישי-התארס-לא-תאמינו",
+    "published": "2026-12-10T19:10:23+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "החוקרת שהובילה את המחקר: \"החיות האלה נשכו זו את זו בפנים\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018538-החוקרת-שהובילה-את-המחקר-החיות-האלה-נשכו",
+    "published": "2026-12-10T19:07:49+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "מול הברית האדומה - ירוקה: הזהות היהודית היא התשובה",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018525-מול-הברית-האדומה-ירוקה-הזהות-היהודית-היא",
+    "published": "2026-12-10T19:03:15+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "התעלומה הגדולה של 7 באוקטובר: לאן נעלמו התיעודים?",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018536-התעלומה-הגדולה-של-7-באוקטובר-לאן-נעלמו",
+    "published": "2026-12-10T18:58:32+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "ברוך דיין האמת: נפטר הספרן שלמה גולדברג ז\"ל",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018534-ברוך-דיין-האמת-הספרן-נפטר-שלמה-גולדברג",
+    "published": "2026-12-10T18:55:04+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "סקר: 55% מהציבור מעריכים שממשלת איזנקוט תיפול בקרוב",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018535-סקר-55-מהציבור-מעריכים-שממשלת-איזנקוט",
+    "published": "2026-12-10T18:48:13+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "השר אליהו על חשיפת סרוגים: \"יקבל גם חרפה וגם מלחמה\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018533-השר-אליהו-על-חשיפת-סרוגים-יקבל-גם-חרפה",
+    "published": "2026-12-10T18:39:04+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "בן גביר לח\"כים החרדים: \"אתם פוגעים בברית\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018532-בן-גביר-לחכים-החרדים-אתם-פוגעים-בברית",
+    "published": "2026-12-10T18:04:32+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "משפחתה של היימנוט קסאו בעדכון לציבור",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018531-משפחתה-של-היימנוט-קסאו-בעדכון-לציבור",
+    "published": "2026-12-10T18:01:40+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "ההקלטה נחשפת: ברקת דורש מנתניהו ללכת, הליכוד מתפוצץ",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018529-האזינו-ההקלטה-מתוך-ישיבת-הליכוד-הסוערת",
+    "published": "2026-12-10T17:34:40+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "ראש ישיבת ההסדר במתקפה: \"נהיה עבדים לערבים\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018527-ראש-ישיבת-ההסדר-במתקפה-נהיה-עבדים-לערבים",
+    "published": "2026-12-10T17:31:21+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "התחיל השינוי: צה\"ל אוסר הריסת אנדרטאות מחבלים",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018523-התחיל-השינוי-צהל-אוסר-הריסת-אנדרטאות",
+    "published": "2026-12-10T17:26:21+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "יריב לוין במסר אחרון ממשרד המשפטים: \"נחשפה האמת\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018528-יריב-לוין-במסר-אחרון-ממשרד-המשפטים-נחשפה",
+    "published": "2026-12-10T17:21:24+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "מועצת חכמי התורה הכריעה: כך תצביע ש\"ס",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018526-מועצת-חכמי-התורה-הכריעה-כך-תצביע-שס",
+    "published": "2026-12-10T16:36:34+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "נתניהו: \"נפיל את הממשלה הרעה הזו\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018524-נתניהו-זו-ממשלת-הונאה-ורמייה-שקר-וגניבת",
+    "published": "2026-12-10T16:30:26+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "גשם ירד בשני איזורים; שלג ורוחות. תחזית מזג אוויר",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018522-גשם-ירד-בשני-איזורים-שלג-ורוחות-תחזית",
+    "published": "2026-12-10T16:05:35+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "איזנקוט לאופוזיציה: \"אנחנו יכולים לעשות את זה בלעדיכם\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018521-איזנקוט-לאופוזיציה-אנחנו-יכולים-לעשות-את",
+    "published": "2026-12-10T15:46:35+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "אחרי ההצהרות נגד רע\"ם: שירה שפירא תתמוך בממשלה",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018520-אחרי-ההצהרות-נגד-רעם-שירה-שפירא-תתמוך",
+    "published": "2026-12-10T15:42:17+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "צפו: נתניהו יוצא בפעם האחרונה מלשכת רה\"מ",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018519-צפו-נתניהו-יוצא-בפעם-האחרונה-מלשכת-רהמ",
+    "published": "2026-12-10T15:33:15+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "מכה לנתניהו: בג״ץ דחה את העתירה נגד איזנקוט",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018518-מכה-לנתניהו-בגץ-דחה-את-העתירה-נגד",
+    "published": "2026-12-10T15:30:24+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "בנט במסר לאיזנקוט: \"מהפכת המשרתים בוא תבוא\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018517-בנט-במסר-לאיזנקוט-מהפכת-המשרתים-בוא-תבוא",
+    "published": "2026-12-10T15:22:19+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "בן גביר חושף: כך אני מתכוון להפיל את ממשלת איזנקוט",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018516-בן-גביר-חושף-כך-אני-מתכוון-להפיל-את",
+    "published": "2026-12-10T14:58:21+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "דובר צה\"ל: אירוע חריג בגבול סוריה",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018515-דובר-צהל-אירוע-חריג-בגבול-סוריה",
+    "published": "2026-12-10T14:48:07+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "אחרי הפנייה מהליכוד: התפקיד שהוצע לאיש של איזנקוט",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018513-אחרי-הפנייה-מהליכוד-התפקיד-שהוצע-לאיש-של",
+    "published": "2026-12-10T14:39:41+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "דרמה בליכוד: \"אין לראש הממשלה זכות לעשות את זה\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018510-דרמה-בליכוד-אין-לראש-הממשלה-זכות-לעשות",
+    "published": "2026-12-10T14:30:31+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "טראמפ מתייחס לאיזנקוט: \"חושב שיעשה עבודה טובה״",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018512-טראמפ-מתייחס-לאיזנקוט-חושב-שיעשה-עבודה",
+    "published": "2026-12-10T14:27:17+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "השרה המיועדת בממשלת איזנקוט: \"מתנצלת בפני הבוחרים שלנו\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018511-השרה-המיועדת-בממשלת-איזנקוט-מתנצלת-בפני",
+    "published": "2026-12-10T14:19:18+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "שר ראשון מהליכוד נגד נתניהו: \"קח אחריות ותתפטר\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018508-שר-ראשון-מהליכוד-נגד-נתניהו-קח-אחריות",
+    "published": "2026-12-10T14:16:52+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "עשרה דברים שלא ידעתם על גדי איזנקוט",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018509-עשרה-דברים-שלא-ידעתם-על-גדי-איזנקוט",
+    "published": "2026-12-10T14:16:41+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "השר המיועד של איזנקוט מודה: \"לא אשקר; שילמנו מחיר״",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018507-השר-המיועד-של-איזנקוט-מודה-לא-אשקר",
+    "published": "2026-12-10T14:10:54+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "אאוץ': עזיבה נוספת אצל נפתלי בנט",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018505-אאוץ-עזיבה-נוספת-אצל-נפתלי-בנט",
+    "published": "2026-12-10T13:56:38+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "ברגע האחרון: איזנקוט שובר עוד מתנגד לממשלה",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018506-ברגע-האחרון-איזנקוט-שובר-עוד-מתנגד",
+    "published": "2026-12-10T13:54:33+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "מיכאל שמש: \"אפשר להעריך - הסיפור לא סגור לגמרי\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018504-מיכאל-שמש-אפשר-להעריך-הסיפור-לא-סגור",
+    "published": "2026-12-10T13:44:57+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "רגע לפני השבעת הממשלה - מכה קשה ליהדות התורה: \"קריסה\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018502-רגע-לפני-השבעת-הממשלה-מכה-קשה-ליהדות",
+    "published": "2026-12-10T13:36:23+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "המשפיענית בירכה על מספר הנשים בממשלה - וזו ההודעה שקיבלה",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018500-המשפיענית-בירכה-על-השרות-בממשלה-וזו",
+    "published": "2026-12-10T13:32:57+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "הפרשן חושף: \"איזנקוט בכלל לא רצה אותו במפלגה\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018501-הפרשן-חושף-איזנקוט-בכלל-לא-רצה-אותו",
+    "published": "2026-12-10T13:31:16+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "המומחה בתחזית מבעיתה: \"ילדים יצטרכו ליווי צבאי כדי ללכת לבית הספר\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018497-המומחה-בתחזית-מבעיתה-הילדים-שלי-יצטרכו",
+    "published": "2026-12-10T13:27:18+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "דובר הליכוד נשאל אם יש לבנט מקום במפלגה: זו תשובתו",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018499-דובר-הליכוד-נשאל-אם-יש-לבנט-מקום-במפלגה",
+    "published": "2026-12-10T13:25:12+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "מתכון לשבת: אורז חגיגי עם בצל מקורמל, גזר וצנוברים",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018498-מתכון-לשבת-אורז-חגיגי-עם-בצל-מקורמל-גזר",
+    "published": "2026-12-10T13:24:07+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "הרב יצחק יוסף לח\"כ מש\"ס: אתה חייב לבוא מהשבעה לכנסת",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018494-הרב-יצחק-יוסף-לחכ-משס-למרות-האבל-אתה",
+    "published": "2026-12-10T13:22:52+00:00"
+  },
+  {
+    "source": "srugim",
+    "lean": "right",
+    "lang": "he",
+    "title": "שעות לפני ההשבעה: \"נבחן מחדש את קיומה של הממשלה\"",
+    "title_orig": "",
+    "link": "https://www.srugim.co.il/101018496-שעות-לפני-ההשבעה-נבחן-מחדש-את-קיומה-של",
+    "published": "2026-12-10T13:18:28+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "אין רוב יהודי: ממשלת איזנקוט הושבעה בקולות תומכי הטרור",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2784093/",
+    "published": "2026-12-10T20:14:46+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "בחורי 'התקבצו' דקהילת ברסלב חיי עולם בהדלקה במעון הגה\"ח רבי עוזיהו אלכורת",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/flashes/2783653/",
+    "published": "2026-12-10T19:59:39+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "להודות ולהלל: הגאון רבי יגאל כהן בהדלקת נר חנוכה",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/flashes/2783831/",
+    "published": "2026-12-10T19:57:26+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "מאה שנה אחרי שידוך הסטייפלר: מי העלה את טענת ה״מקח טעות״?",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/j_world/2784082/",
+    "published": "2026-12-10T19:47:07+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "סוד הלבושים ואור הגנוז מעמד אדיר בנתיבות: אלפים קיבלו את פני הגאון הינוקא",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/gallery/2784099/",
+    "published": "2026-12-10T19:44:13+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "מלכיאלי: \"אנחנו לא ניכנע לסחטנות הפוליטית של אייזנקוט\"",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2784075/",
+    "published": "2026-12-10T19:29:20+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "לעכטיגע נחת • שמוליק סאפרין מאיר את החג, עם מחרוזת של נחת מהילדים • צפו",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/music/2784076/",
+    "published": "2026-12-10T19:05:37+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "גולדקנופף במליאה: \"כל מה שעשינו זה בשליחות גדולי ישראל\"",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2784069/",
+    "published": "2026-12-10T18:00:22+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "בית הנשיא נערך לצילום המסורתי של ממשלת ישראל ה-38",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/video/2784058/",
+    "published": "2026-12-10T17:19:35+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "מסתערבי מג\"ב עצרו שני מבוקשים בפעילות לילית בשכם",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2783970/",
+    "published": "2026-12-10T17:03:08+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "השבעת ממשלת איזנקוט במליאת הכנסת: הגלריה המלאה",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/gallery/2783975/",
+    "published": "2026-12-10T16:54:02+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "נתניהו תקף את השמאל: \"אתם שקר, מרמה והפרת אמונים\"!",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2783997/",
+    "published": "2026-12-10T16:30:09+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "איזנקוט הציג את חלוקת התיקים: פרוש ושטארק לא הוזכרו",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2783973/",
+    "published": "2026-12-10T16:20:54+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "רה\"מ המיועד לליכוד: אפשר בלעדיכם, אבל רוצים אתכם איתנו | השבעת הממשלה ה-38",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2783971/",
+    "published": "2026-12-10T15:52:32+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "ברגע האחרון: העליון דחה את הדרישה לעכב את השבעת הממשלה",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/news/2783967/",
+    "published": "2026-12-10T15:08:11+00:00"
+  },
+  {
+    "source": "jdn",
+    "lean": "right",
+    "lang": "he",
+    "title": "ריבה, ריבת חלב או קרם שוקולד: דיני חימום סופגניות בשבת",
+    "title_orig": "",
+    "link": "https://www.jdn.co.il/beit_hamidrash/2783963/",
+    "published": "2026-12-10T15:04:49+00:00"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "en",
+    "title": "תקיפה אוקראינית בעיר הרוסית טגנרוג גבתה 14 קורבנות",
+    "title_orig": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+    "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+    "published": "2026-12-10T19:23:11+00:00"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "en",
+    "title": "חברות AI דורשות משינוי חוקי זכויות יוצרים באוסטרליה - אמנים מתנגדים",
+    "title_orig": "AI firms want Australia to change copyright laws - artists are crying foul",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+    "published": "2026-12-10T19:28:58+00:00"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "en",
+    "title": "מחבלים רצחו מורה וחטפו תלמידים בבית ספר בניגריה",
+    "title_orig": "Gunmen kill teacher and abduct students in Nigeria school raid",
+    "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
+    "published": "2026-12-10T20:21:05+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "en",
+    "title": "ארצות הברית מסיימת הגנה מפני גירוש לאזרחים לבנונים, בטענה שהמצב הכלכלי השתפר",
+    "title_orig": "US ends deportation protections for Lebanese nationals, citing eased conflict",
+    "link": "https://www.timesofisrael.com/us-ends-deportation-protections-for-lebanese-nationals-citing-eased-conflict/",
+    "published": "2026-12-10T19:25:19+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "en",
+    "title": "סגירת בתי ספר ואוניברסיטאות במספר פרובינציות באיראן כדי לחסוך באנרגיה",
+    "title_orig": "Several Iranian provinces shutter schools and universities to save energy",
+    "link": "https://www.timesofisrael.com/several-iranian-provinces-shutter-schools-and-universities-to-save-energy/",
+    "published": "2026-12-10T18:56:01+00:00"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
+    "published": "2026-12-10T18:21:22+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "גדי אייזנקוט מפיל את בנימין נתניהו בהכרעה בכנסת: שידור חי",
+    "title_orig": "Gadi Eisenkot ousts Benjamin Netanyahu after winning Knesset vote to become prime minister – live",
+    "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "published": "2026-12-10T20:31:12+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "גדי אייזנקוט הושבע כראש ממשלת ישראל, מפיל את בנימין נתניהו",
+    "title_orig": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+    "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "published": "2026-12-10T20:28:53+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "לאחר שלושים שנה ושני קאמבקים: האם זו הסוף של הקריירה הפוליטית של נתניהו?",
+    "title_orig": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+    "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+    "published": "2026-12-10T20:24:24+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "US ends temporary protected status for eligible Lebanese people",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+    "published": "2026-12-10T19:50:03+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "ה'לוחמים החשאים' של איראן: הרשת הסודית מאחורי מזימות הטרור באירופה",
+    "title_orig": "Iran’s shadow soldiers: the secret network behind Europe terror plots - The Latest",
+    "link": "https://www.theguardian.com/news/video/2026/dec/10/irans-shadow-soldiers-the-secret-network-behind-europe-terror-plots-the-latest",
+    "published": "2026-12-10T19:00:52+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "חיילי הצל של איראן: טרור דרך הכלכלה החשאית?",
+    "title_orig": "Iran’s shadow soldiers: gig economy terrorism? – The Latest",
+    "link": "https://www.theguardian.com/news/audio/2026/dec/10/iran-shadow-soldiers-gig-economy-terrorism-the-latest",
+    "published": "2026-12-10T18:39:24+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "זהות הרוכש של השמלת ה",
+    "title_orig": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+    "published": "2026-12-10T20:13:00+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "קנדה משיקה סוכנות ביון ראשונה: צעד לקראת עצמאות אסטרטגית",
+    "title_orig": "Canada launches first foreign spy agency ‘to determine own destiny’",
+    "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+    "published": "2026-12-10T20:12:34+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "יתושים נמשכים יותר לאנשים 'פחות אחראיים' בפסטיבלים, כך עולה ממחקר",
+    "title_orig": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+    "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
+    "published": "2026-12-10T19:24:11+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "צרפת תשקיע 100 מיליארד יורו באנרגיה גרעינית",
+    "title_orig": "France to spend €100bn on nuclear power as EDF gives projects green light",
+    "link": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+    "published": "2026-12-10T18:59:41+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
+    "published": "2026-12-10T19:50:00+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "סוהרי זרים באנגליה וויילס ישמרו על משרתם בזכות מעורבות ממשלתית",
+    "title_orig": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+    "link": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+    "published": "2026-12-10T19:16:18+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "מנכ\"ל Nvidia הביע צער בעדות מול ועדה בכנסת: חשף החזקת אישורים ביטחוניים בעבר",
+    "title_orig": "Jensen Huang expresses regret in testimony before House intelligence committee",
+    "link": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
+    "published": "2026-12-10T20:24:42+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "ג'נסן הואנג טוען כי קשר רומנטי עם מרגלת סינית לכאורה 'שיקול דעת לקוי בנוגע לאבטחה'",
+    "title_orig": "Jensen Huang says affair with alleged Chinese spy ‘reflected poor judgment about security’ in statement to House committee – live",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+    "published": "2026-12-10T20:22:52+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "התוקף של سلمان רושדי ירצה עשר שנות מאסר נוספות",
+    "title_orig": "Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
+    "published": "2026-12-10T20:06:44+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "טראמפ דורש עונשים כבדים יותר לבצעי פשעים קטינים בעקבות רצח במטרו בניו יורק",
+    "title_orig": "Trump seeks harsher sentences for minors after New York subway killing",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
+    "published": "2026-12-10T19:03:15+00:00"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
+    "published": "2026-12-10T18:33:50+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
+    "published": "2026-12-10T19:37:42+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "חבר כנסת מהמפלגה של נתניהו קורא לו להתפטר",
+    "title_orig": "Lawmaker From Netanyahu’s Party Calls on Him to Resign",
+    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
+    "published": "2026-12-10T18:51:48+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+    "published": "2026-12-10T19:51:22+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "דיווח עדכני",
+    "title_orig": "Here’s the latest.",
+    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
+    "published": "2026-12-10T20:26:52+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "כיצד 'מלחמת הכלכלה' האמריקנית השתלטה על מערכת הבריאות של איראן",
+    "title_orig": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
+    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+    "published": "2026-12-10T19:22:50+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "עדכונים שוטפים: אייזנקוט מפיל את נתניהו בהצבעה פורצת דרך בישראל",
+    "title_orig": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+    "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+    "published": "2026-12-10T20:27:19+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "שני תקיפות רחפן בעיר קולומביה מציינות הגברת המטרה של ערים",
+    "title_orig": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+    "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+    "published": "2026-12-10T18:57:04+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "בריטניה אוסרת אשרות כניסה לאריתראים סביב מחלוקת על גירוש",
+    "title_orig": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+    "link": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+    "published": "2026-12-10T19:29:13+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
+    "published": "2026-12-10T18:22:45+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+    "published": "2026-12-10T19:44:30+00:00"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "en",
+    "title": "גננים מלכותיים מתאימים את פארקי לונדון לאקלים משתנה",
+    "title_orig": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
+    "link": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
+    "published": "2026-12-10T18:44:30+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "יהדות התורה: המפלגה הכי פחות אידיאולוגית בישראל?",
+    "title_orig": "Editor's Notes: United Torah Judaism may be the least ideological party in Israel - comment",
+    "link": "https://www.jpost.com/opinion/article-917821",
+    "published": "2026-12-10T19:05:09+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "ישראלים בורחים מהקור והגשם לטיולים בדרום בחנוכה",
+    "title_orig": "Reporter's Notebook: Israelis escape cold and rain to hike in the South on Hanukkah - comment",
+    "link": "https://www.jpost.com/opinion/article-917826",
+    "published": "2026-12-10T19:35:04+00:00"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Eisenkot-Trump meeting in US expected within weeks, source tells 'Post'",
+    "title_orig": "",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917822",
+    "published": "2026-12-10T18:28:55+00:00"
+  },
+  {
+    "source": "fox",
+    "lean": "right",
+    "lang": "en",
+    "title": "סוף עידן נתניהו: גדי אייזנקוט ראש הממשלה החדש",
+    "title_orig": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+    "link": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+    "published": "2026-12-10T20:15:51+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "en",
+    "title": "חיפושים נרחבים אחר נמר קטלני שנמלט: פילים מאומנים מסייעים במעקב",
+    "title_orig": "Massive search underway for killer tiger that escaped 6 days ago",
+    "link": "https://nypost.com/2026/12/10/world-news/search-underway-for-killer-tiger-that-escaped-in-india/",
+    "published": "2026-12-10T20:24:25+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "en",
+    "title": "נתניהו הודח: גדי אייזנקוט הקים קואליציה מפתיעה והפך ראש הממשלה",
+    "title_orig": "Netanyahu ousted as Israel’s prime minister after Gadi Eisenkot assembles oddball coalition",
+    "link": "https://nypost.com/2026/12/10/world-news/gadi-eisenkot-elected-new-israeli-pm-as-strange-bedfellows-boot-netanyahu/",
+    "published": "2026-12-10T20:18:52+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Hyrox athletes outraged over harsh new ban on private photographers: ‘Incredibly disappointing’",
+    "title_orig": "",
+    "link": "https://nypost.com/2026/12/10/world-news/hyrox-athletes-outraged-over-harsh-new-ban-on-private-photographers/",
+    "published": "2026-12-10T19:43:11+00:00"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "en",
+    "title": "טרנס פדופיל המואשם ברצח מזעזע מתחנן לשמור על בובות 'מרוחות'",
+    "title_orig": "Trans pedophile accused of gruesome murder begs to keep ‘evil’ haunted dolls",
+    "link": "https://nypost.com/2026/12/10/world-news/trans-pedophile-accused-of-gruesome-murder-begs-to-keep-evil-haunted-dolls/",
+    "published": "2026-12-10T19:18:18+00:00"
+  },
+  {
+    "source": "jns",
+    "lean": "right",
+    "lang": "en",
+    "title": "הכנסת אישרה את ממשלת אייזנקוט: נתניהו הודח",
+    "title_orig": "Knesset approves Eisenkot government, ousting Netanyahu",
+    "link": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
+    "published": "2026-12-10T20:20:09+00:00"
+  },
+  {
+    "source": "jns",
+    "lean": "right",
+    "lang": "en",
+    "title": "שתי חזונות לישראל: רק אחד מתמודד עם המציאות",
+    "title_orig": "Two visions of Israel, but only one faces reality",
+    "link": "https://www.jns.org/opinion/column/fiamma-nirenstein/two-visions-of-israel-but-only-one-faces-reality",
+    "published": "2026-12-10T20:02:26+00:00"
+  },
+  {
+    "source": "jns",
+    "lean": "right",
+    "lang": "en",
+    "title": "מה באמת אמרו החיילים ב'נאצה'?",
+    "title_orig": "What did the soldiers in ‘NAZA’ really say?",
+    "link": "https://www.jns.org/opinion/ariel-averbuch/what-did-the-soldiers-in-naza-really-say",
+    "published": "2026-12-10T20:00:00+00:00"
+  },
+  {
+    "source": "jns",
+    "lean": "right",
+    "lang": "en",
+    "title": "חמש שנים לאחר התחלה: דניאל גרנד השיג מיניאן בעקבות דיון בבית המשפט העליון",
+    "title_orig": "Five years later, Daniel Grand got his minyan after Supreme Court arguments",
+    "link": "https://www.jns.org/news/u-s-news/five-years-later-daniel-grand-got-his-minyan-after-supreme-court-arguments",
+    "published": "2026-12-10T19:33:47+00:00"
+  },
+  {
+    "source": "jns",
+    "lean": "right",
+    "lang": "en",
+    "title": "הצמיחה המואצת של הסוציאליסטים הדמוקרטיים צפויה להימשך",
+    "title_orig": "‘Super-fast growth’ of dem socialists likely to continue though AOC not running for president, experts say",
+    "link": "https://www.jns.org/news/u-s-news/super-fast-growth-of-dem-socialists-likely-to-continue-though-aoc-not-running-for-president-experts-say",
+    "published": "2026-12-10T18:53:19+00:00"
+  },
+  {
+    "source": "jns",
+    "lean": "right",
+    "lang": "he",
+    "title": "NVIDIA and Mellanox at the center of a great power competition",
+    "title_orig": "",
+    "link": "https://www.jns.org/opinion/joseph-rozen/nvidia-and-mellanox-at-the-center-of-a-great-power-competition",
+    "published": "2026-12-10T18:30:00+00:00"
+  },
+  {
+    "source": "jns",
+    "lean": "right",
+    "lang": "he",
+    "title": "‘I brought candy, cigarettes’ to Soviet Jews, congressman recalls in farewell address",
+    "title_orig": "",
+    "link": "https://www.jns.org/news/u-s-news/i-brought-candy-cigarettes-to-soviet-jews-congressman-recalls-in-farewell-address",
+    "published": "2026-12-10T18:22:11+00:00"
+  },
+  {
+    "source": "ih_en",
+    "lean": "right",
+    "lang": "en",
+    "title": "גדי אייזנקוט ראש הממשלה: טראמפ שיבח את מועמדותו",
+    "title_orig": "Gadi Eisenkot becomes PM as 38th Government wins Knesset approval",
+    "link": "https://www.israelhayom.com/2026/12/10/trump-backs-eisenkot-knesset-vote/",
+    "published": "2026-12-10T20:17:00+00:00"
+  },
+  {
+    "source": "ih_en",
+    "lean": "right",
+    "lang": "he",
+    "title": "The 'change' the government of change will bring is not what people expect",
+    "title_orig": "",
+    "link": "https://www.israelhayom.com/2026/12/10/the-change-the-government-of-change-will-bring-is-not-what-people-expect/",
+    "published": "2026-12-10T19:55:18+00:00"
+  },
+  {
+    "source": "ih_en",
+    "lean": "right",
+    "lang": "he",
+    "title": "Hezbollah's grip on Lebanon is slipping. Will Israel pay the price?",
+    "title_orig": "",
+    "link": "https://www.israelhayom.com/2026/12/10/hezbollahs-grip-on-lebanon-is-slipping-will-israel-pay-the-price/",
+    "published": "2026-12-10T19:41:14+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "en",
+    "title": "חברי הכנסת של 'ראעם' הצביעו בעד הקמת הממשלה",
+    "title_orig": "Ra'am MKs vote in favor of forming government",
+    "link": "https://www.israelnationalnews.com/flashes/700044",
+    "published": "2026-12-10T20:03:10+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "en",
+    "title": "חה\"כ טל אוחנה הצביע בעד הקמת הממשלה",
+    "title_orig": "MK Tal Ohana voted in favor of forming the government",
+    "link": "https://www.israelnationalnews.com/flashes/700043",
+    "published": "2026-12-10T20:02:56+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "he",
+    "title": "Outside the Knesset: \"A disastrous government - we'll take to the streets en masse\"",
+    "title_orig": "",
+    "link": "https://www.israelnationalnews.com/flashes/700042",
+    "published": "2026-12-10T19:50:51+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "he",
+    "title": "The new government’s goal - surrendering a million dunams of hills and farms",
+    "title_orig": "",
+    "link": "https://www.israelnationalnews.com/flashes/700041",
+    "published": "2026-12-10T19:49:44+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "en",
+    "title": "מזימת טרור איראנית באירופה",
+    "title_orig": "Iranian terror plot in Europe",
+    "link": "https://www.israelnationalnews.com/flashes/700040",
+    "published": "2026-12-10T19:02:40+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "en",
+    "title": "פורוש בכנסת: לא יקבל תפקיד ממשלתי עד שסטטוס של בחורי הישיבה ייפתר",
+    "title_orig": "Porush in Knesset: No government role until yeshiva students' status is resolved",
+    "link": "https://www.israelnationalnews.com/flashes/700039",
+    "published": "2026-12-10T18:45:25+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "en",
+    "title": "הרב עזריה: הם נלחמים בחוקי הכיפה",
+    "title_orig": "Rabbi Igra: They are fighting the state's kippah",
+    "link": "https://www.israelnationalnews.com/flashes/700038",
+    "published": "2026-12-10T18:37:59+00:00"
+  },
+  {
+    "source": "inn_en",
+    "lean": "right",
+    "lang": "en",
+    "title": "ח",
+    "title_orig": "Shas MK to Eisenkot: We are not for sale",
+    "link": "https://www.israelnationalnews.com/flashes/700037",
+    "published": "2026-12-10T18:34:28+00:00"
+  }
+]
