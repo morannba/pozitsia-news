@@ -22,13 +22,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 17,
-    "c": 33,
+    "l": 25,
+    "c": 25,
     "r": 50,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -96,10 +96,30 @@
       "author": "אהרן וסרמן",
       "published": "2026-12-08T18:52:52+00:00",
       "angle": "JDN מתמקד בהתפטרותו של טרופר ובהודעתו."
+    },
+    {
+      "source": "srugim",
+      "title": "רשמית: חילי טרופר התפטר מהכנסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018287-רשמית-חילי-טרופר-התפטר-מהכנסת",
+      "author": "",
+      "published": "2026-12-08T18:29:18+00:00",
+      "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "חבר הכנסת חילי טרופר התפטר מהכנסת; אל\"מ במיל' ניר חג'בי יחליף אותו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711478/",
+      "author": "",
+      "published": "2026-12-08T18:31:35+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-10T06:40",
-  "backfilled_at": "2026-12-10T06:40"
+  "updated_at": "2026-12-10T10:37",
+  "backfilled_at": "2026-12-10T10:37"
 }

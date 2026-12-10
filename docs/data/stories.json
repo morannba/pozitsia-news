@@ -1,5 +1,201 @@
 [
  {
+  "id": "2026-12-10-storm-halts-traffic-rescues-south",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-storm-halts-traffic-rescues-south.html",
+  "title": "מזג אוויר סוער: גשר צאלים נחסם, אדם חולץ באזור שדרות",
+  "tag": "חדשות · ישראל",
+  "entities": [
+   "גשר צאלים",
+   "כביש 234",
+   "שדרות",
+   "אתר החרמון",
+   "מפלסים",
+   "כבאות והצלה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "מזג אוויר סוער גרם לחסימת גשר צאלים בכביש 234, ובעקבותיו חולץ אדם מרכב שנקלע למים זורמים באזור שדרות. אתר החרמון נפתח למבקרים אך נרשמו עומסים כבדים בדרכי הגישה.",
+  "frames": {
+   "left": "",
+   "right": "הדיווחים מתמקדים בחילוץ האדם ובסגירת גשר צאלים, לצד עדכון על העומסים הכבדים באתר החרמון."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397166",
+    "published": "2026-12-10T05:50:31+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144925",
+    "published": "2026-12-10T08:20:22+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22034255",
+    "published": "2026-12-10T06:22:24+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-nvidia-ceo-waives-stock-options-amid-probes",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-nvidia-ceo-waives-stock-options-amid-probes.html",
+  "title": "מנכ\"ל אנבידיה ויתר על מניות בשווי כ-189 מיליון דולר, החברה חשפה סיכוני קנסות",
+  "tag": "כלכלה · טכנולוגיה",
+  "entities": [
+   "ג'נסן הואנג",
+   "אנבידיה",
+   "סין",
+   "רשות ניירות ערך האמריקנית (SEC)",
+   "קולט קרס",
+   "טים טיטר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "מנכ\"ל אנבידיה ג'נסן הואנג חזר לתפקיד לאחר התפטרות קודמת, ויתר על תגמול מנייתי בשווי כ-189 מיליון דולר. החברה חשפה סיכוני קנסות אפשריים עקב הפרת מגבלות יצוא וחקירות ממשלתיות בנוגע להעברת שבבים לסין, ודוח רבעוני מעוכב חושף מערכות יחסים אישיות של הואנג.",
+  "frames": {
+   "left": "",
+   "right": "החברה הגישה דוחות פיננסיים המפרטים את קיצוץ השכר השנתי של מנכ\"ל אנבידיה ג'נסן הואנג לדולר אחד, לצד הסכם לוותר על בונוסים במזומן עד שנת הכספים 2028 ולא לקבל הקצאות מנייתיות חדשות. בנוסף, החברה רשמה רווח נקי של יותר מ-65 מיליארד דולר."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-money/tech12/Article-5a5cb0371de52a1026.htm",
+    "published": "2026-12-10T07:21:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397149",
+    "published": "2026-12-10T00:32:37+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22033965",
+    "published": "2026-12-09T23:15:23+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-reservists-protest-liberman-trooper",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-reservists-protest-liberman-trooper.html",
+  "title": "מילואימניקים הפגינו מול בתיהם של ליברמן וטרופר",
+  "tag": "פוליטיקה · צבא",
+  "entities": [
+   "אביגדור ליברמן",
+   "חילי טרופר",
+   "המילואימניקים - דור הניצחון",
+   "נוקדים",
+   "נס הרים",
+   "כנסת ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "חיילי מילואים הציבו ארונות קבורה ושילטי מחאה מול בתיהם של אביגדור ליברמן וחילי טרופר, לנוכח הקמת הממשלה החדשה והסכם עם חרדים ותמיכה של חברי כנסת ערבים. ארגון 'המילואימניקים - דור הניצחון' אחראי למיצג המחאה.",
+  "frames": {
+   "left": "",
+   "right": "המחאה מתמקדת בהפרת הבטחות למשרתי המילואים, ומתנגדת להרכב הממשלה החדשה בתמיכת מפלגות ערביות. טרופר התפטר מהכנסת לאחר שהחזיר את המנדט."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965419",
+    "published": "2026-12-10T07:57:55+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144926",
+    "published": "2026-12-10T08:20:25+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1836111/",
+    "published": "2026-12-10T08:11:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-shas-opposes-population-authority-transfer-to-israel",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-shas-opposes-population-authority-transfer-to-israel.html",
+  "title": "ש\"ס מתנגדת להעברת רשות האוכלוסין לידי ישראל ביתנו, יהדות התורה מגיבה",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "אריה דרעי",
+   "יעקב אשר",
+   "אביגדור ליברמן",
+   "ש\"ס",
+   "יהדות התורה",
+   "ישראל ביתנו"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 5
+  },
+  "summary": "הסכמים קואליציוניים כוללים העברת רשות האוכלוסין וההגירה ממשרד הפנים למשרד הקליטה בראשות ישראל ביתנו. ש\"ס תקפה את המהלך, ואילו יהדות התורה הבהירו שהרשות תישאר במלואה במשרד הפנים בהתאם להסכמים.",
+  "frames": {
+   "left": "",
+   "right": "ש\"ס טוענת שהמהלך עלול להביא לשינוי בצביון היהודי של המדינה ולהצפת גויים, וקוראת להתנגד לו. הם מזכירים תקופות שבהן לא החזיקו בתיק הפנים והתרחשה עליה מסיבית."
+  },
+  "sources": [
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22034989",
+    "published": "2026-12-10T08:06:28+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1836129/",
+    "published": "2026-12-10T08:05:41+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783342/",
+    "published": "2026-12-10T07:36:35+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144920",
+    "published": "2026-12-10T07:35:02+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018430-יהדות-התורה-בתגובה-מהירה-לסערה-הפוליטית",
+    "published": "2026-12-10T07:49:51+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-10-nimer-khaik-murdered-in-arraba",
   "date": "2026-12-10",
   "url": "https://pozitsia.co.il/story/2026-12-10-nimer-khaik-murdered-in-arraba.html",
@@ -16,7 +212,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 0
   },
   "summary": "נמר חאיק, תושב דיר חנא בן 62, נורה למוות הבוקר בערארה. המשטרה פתחה בחקירה ומסרה כי הרקע לפשע הוא פלילי. צוות מד\"א ביצע בו פעולות החייאה ופינה אותו למרכז הרפואי צפון, שם נקבע מותו.",
@@ -42,6 +238,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383965236",
     "published": "2026-12-09T07:07:14+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396831",
+    "published": "2026-12-09T06:58:32+00:00"
    }
   ]
  },
@@ -109,7 +311,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 5
   },
   "summary": "ח״כ אליקים שטארק ממפלגת יהדות התורה קיבל הוראה מהאדמו\"ר מבעלזא להצביע נגד הקמת ממשלת איזנקוט. ח״כ מאיר פרוש גם הוא בוחן את עמדתו, ואף ייתכן שיתנגד. חלק מחברי הכנסת של יהדות התורה תומכים בממשלה.",
   "frames": {
@@ -152,6 +354,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018408-האדמור-מבעלזא-הכריע-כך-נציגו-יצביע-על",
     "published": "2026-12-09T21:51:20+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782533/",
+    "published": "2026-12-09T10:21:26+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144858",
+    "published": "2026-12-09T20:18:47+00:00"
    }
   ]
  },
@@ -171,9 +385,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "הערב (רביעי) התקיימו הפגנות מול הכנסת בהשתתפות כאלף מפגינים וכעשרת אלפים מפגינים, בדרישה להקמת ממשלת אחדות ציונית. חבר הכנסת חילי טרופר התפטר מהכנסת לקראת השבעת הממשלה, וראש הממשלת המעבר בנימין נתניהו הוקלט בהפגנה והבטיח שימשיך במאבק.",
   "frames": {
@@ -216,6 +430,18 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2782121/",
     "published": "2026-12-08T18:52:52+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018287-רשמית-חילי-טרופר-התפטר-מהכנסת",
+    "published": "2026-12-08T18:29:18+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711478/",
+    "published": "2026-12-08T18:31:35+00:00"
    }
   ]
  },
@@ -307,7 +533,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 5
+   "right": 6
   },
   "summary": "ממשלת ישראל ה-38 בראשות גדי איזנקוט תכיל 25 שרים. יוסי בן עטר ימונה לסגן שר הפנים.",
   "frames": {
@@ -356,6 +582,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22031177",
     "published": "2026-12-09T15:17:14+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699769",
+    "published": "2026-12-08T10:45:56+00:00"
    }
   ]
  },
@@ -433,8 +665,8 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 2,
+   "left": 2,
+   "center": 3,
    "right": 5
   },
   "summary": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
@@ -490,6 +722,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699927",
     "published": "2026-12-09T18:03:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711228/",
+    "published": "2026-12-07T12:05:22+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+    "published": "2026-12-10T05:49:20+00:00"
    }
   ]
  },
@@ -607,9 +851,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
-   "right": 2
+   "right": 4
   },
   "summary": "הועדה המסדרת דחתה את השבעת הממשלה שתתקיים מחר לשעה 17:30. הוועדה, בראשות ח״כ רועי פולקמן, קבעה סדרי דיון בישיבת הכנסת לצורך כינון הממשלה ה-38.",
   "frames": {
@@ -634,6 +878,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144801",
     "published": "2026-12-09T15:43:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018185-רגע-לפני-השבעת-הממשלה-דרמה-ביהדות-התורה",
+    "published": "2026-12-08T07:10:05+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-597c-dae2-a9af-7d7ee5d70000",
+    "published": "2026-12-09T06:49:30+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22034152",
+    "published": "2026-12-10T06:24:12+00:00"
    }
   ]
  },
@@ -2536,7 +2798,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 4
+   "right": 6
   },
   "summary": "חבר הכנסת אליסף פרץ ממפלגת ישר דורש בחירות או הצבעה נגד הממשלה החדשה, שאמורה לשבוע בראשות גדי איזנקוט. ח״כ חילי טרופר מישר שוקל להתפטר מהכנסת.",
   "frames": {
@@ -2591,6 +2853,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1835543/",
     "published": "2026-12-09T18:01:33+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699927",
+    "published": "2026-12-09T18:03:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
+    "published": "2026-12-09T18:14:19+00:00"
    }
   ]
  },

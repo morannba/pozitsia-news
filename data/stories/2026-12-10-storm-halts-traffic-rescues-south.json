@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-10-storm-halts-traffic-rescues-south",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-10",
+  "created": "2026-12-10T10:44",
+  "title": "מזג אוויר סוער: גשר צאלים נחסם, אדם חולץ באזור שדרות",
+  "tag": "חדשות · ישראל",
+  "summary_center": "מזג אוויר סוער גרם לחסימת גשר צאלים בכביש 234, ובעקבותיו חולץ אדם מרכב שנקלע למים זורמים באזור שדרות. אתר החרמון נפתח למבקרים אך נרשמו עומסים כבדים בדרכי הגישה.",
+  "summary_left": "",
+  "summary_right": "הדיווחים מתמקדים בחילוץ האדם ובסגירת גשר צאלים, לצד עדכון על העומסים הכבדים באתר החרמון.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על סגירת גשר צאלים בעקבות מזג אוויר סוער, חילוץ אדם מרכב שנקלע למים ועל עומסים כבדים בדרכי הגישה לאתר החרמון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גשר צאלים",
+    "כביש 234",
+    "שדרות",
+    "אתר החרמון",
+    "מפלסים",
+    "כבאות והצלה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1171498",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1397166"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "מזג אוויר סוער: גשר צאלים נחסם לתנועה, אדם חולץ מהצפה באזור שדרות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397166",
+      "author": "",
+      "published": "2026-12-10T05:50:31+00:00",
+      "angle": "מעריב מדווח על האירועים כחלק ממזג אוויר סוער בדרום."
+    },
+    {
+      "source": "inn",
+      "title": "גשר צאלים נפתח מחדש לתנועה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144925",
+      "author": "",
+      "published": "2026-12-10T08:20:22+00:00",
+      "angle": "ערוץ 7 מתמקד בעיקר בהודעה על פתיחת הגשר מחדש."
+    },
+    {
+      "source": "israelhayom",
+      "title": "חילוץ בדרום, גשר צאלים נחסם ועומסים כבדים בחרמון: עדכונים מהסערה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22034255",
+      "author": "הודיה בושרי",
+      "published": "2026-12-10T06:22:24+00:00",
+      "angle": "ישראל היום מדגיש את פעולות החילוץ ואת העומסים בחרמון כחלק מההשלכות של מזג האוויר הסוער."
+    }
+  ],
+  "published_at": "2026-12-10T10:44",
+  "auto": true
+}

@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 15,
-    "r": 71,
+    "l": 12,
+    "c": 13,
+    "r": 75,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -106,10 +106,20 @@
       "author": "",
       "published": "2026-12-09T15:17:14+00:00",
       "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "התיקים הפוליטיים הצפויים ליהדות התורה בממשלת אייזנקוט",
+      "title_orig": "UTJ's prospective ministerial portfolios in Eisenkot's government",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699769",
+      "author": "",
+      "published": "2026-12-08T10:45:56+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-10T06:40",
-  "backfilled_at": "2026-12-10T06:40"
+  "updated_at": "2026-12-10T10:37",
+  "backfilled_at": "2026-12-10T10:37"
 }

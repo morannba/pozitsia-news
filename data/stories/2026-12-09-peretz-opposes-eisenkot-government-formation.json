@@ -22,12 +22,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
-    "c": 26,
-    "r": 62,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
-      "left": 1,
-      "center": 2,
+      "left": 2,
+      "center": 3,
       "right": 5
     }
   },
@@ -116,10 +116,30 @@
       "author": "",
       "published": "2026-12-09T18:03:00+00:00",
       "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "דיווח: ח\"כ אליסף פרץ (ישר) דורש בחירות לאחר הקמת ממשלת מיעוט, או שיצביע נגדה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711228/",
+      "author": "",
+      "published": "2026-12-07T12:05:22+00:00",
+      "angle": ""
+    },
+    {
+      "source": "bbc",
+      "title": "הפרלמנט הישראלי צפוי לאשר ממשלה חדשה: אייזנקוט יחליף את נתניהו כראש הממשלה",
+      "title_orig": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+      "author": "",
+      "published": "2026-12-10T05:49:20+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-10T06:40",
-  "backfilled_at": "2026-12-10T06:40"
+  "updated_at": "2026-12-10T10:37",
+  "backfilled_at": "2026-12-10T10:37"
 }

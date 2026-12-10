@@ -18,13 +18,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 0,
-    "c": 33,
+    "l": 17,
+    "c": 16,
     "r": 67,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 1,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -62,9 +62,40 @@
       "author": "",
       "published": "2026-12-09T15:43:00+00:00",
       "angle": "הכתבה מציינת את שעת השבעת הממשלה."
+    },
+    {
+      "source": "srugim",
+      "title": "רגע לפני השבעת הממשלה: דרמה ביהדות התורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018185-רגע-לפני-השבעת-הממשלה-דרמה-ביהדות-התורה",
+      "author": "",
+      "published": "2026-12-08T07:10:05+00:00",
+      "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "יו\"ר הכנסת כהנא: השבעת הממשלה מתוכננת למחר בשעה 14:00",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-597c-dae2-a9af-7d7ee5d70000",
+      "author": "",
+      "published": "2026-12-09T06:49:30+00:00",
+      "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "יום השבעת הממשלה החדשה: הלו\"ז, סדר הנאומים וכל העדכונים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22034152",
+      "author": "",
+      "published": "2026-12-10T06:24:12+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T19:19",
   "auto": true,
-  "backfilled_at": "2026-12-10T06:40"
+  "backfilled_at": "2026-12-10T10:37",
+  "updated_at": "2026-12-10T10:37"
 }
