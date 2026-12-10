@@ -1,30 +1,1386 @@
 [
  {
-  "id": "2026-12-09-israelis-cross-syria-border",
-  "date": "2026-12-09",
-  "url": "https://pozitsia.co.il/story/2026-12-09-israelis-cross-syria-border.html",
-  "title": "אזרחים ישראלים חצו לסוריה, נעצרו על ידי צה\"ל",
-  "tag": "ביטחון · גבול סוריה",
+  "id": "2026-12-10-reservists-protest-liberman-trooper",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-reservists-protest-liberman-trooper.html",
+  "title": "מילואימניקים הפגינו מול בתיהם של ליברמן וטרופר",
+  "tag": "פוליטיקה · צבא",
   "entities": [
+   "אביגדור ליברמן",
+   "חילי טרופר",
+   "המילואימניקים - דור הניצחון",
+   "נוקדים",
+   "נס הרים",
+   "כנסת ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "חיילי מילואים הציבו ארונות קבורה ושילטי מחאה מול בתיהם של אביגדור ליברמן וחילי טרופר, לנוכח הקמת הממשלה החדשה והסכם עם חרדים ותמיכה של חברי כנסת ערבים. ארגון 'המילואימניקים - דור הניצחון' אחראי למיצג המחאה.",
+  "frames": {
+   "left": "",
+   "right": "המחאה מתמקדת בהפרת הבטחות למשרתי המילואים, ומתנגדת להרכב הממשלה החדשה בתמיכת מפלגות ערביות. טרופר התפטר מהכנסת לאחר שהחזיר את המנדט."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965419",
+    "published": "2026-12-10T07:57:55+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144926",
+    "published": "2026-12-10T08:20:25+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1836111/",
+    "published": "2026-12-10T08:11:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-shas-opposes-population-authority-transfer-to-israel",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-shas-opposes-population-authority-transfer-to-israel.html",
+  "title": "ש\"ס מתנגדת להעברת רשות האוכלוסין לידי ישראל ביתנו, יהדות התורה מגיבה",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "אריה דרעי",
+   "יעקב אשר",
+   "אביגדור ליברמן",
+   "ש\"ס",
+   "יהדות התורה",
+   "ישראל ביתנו"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 5
+  },
+  "summary": "הסכמים קואליציוניים כוללים העברת רשות האוכלוסין וההגירה ממשרד הפנים למשרד הקליטה בראשות ישראל ביתנו. ש\"ס תקפה את המהלך, ואילו יהדות התורה הבהירו שהרשות תישאר במלואה במשרד הפנים בהתאם להסכמים.",
+  "frames": {
+   "left": "",
+   "right": "ש\"ס טוענת שהמהלך עלול להביא לשינוי בצביון היהודי של המדינה ולהצפת גויים, וקוראת להתנגד לו. הם מזכירים תקופות שבהן לא החזיקו בתיק הפנים והתרחשה עליה מסיבית."
+  },
+  "sources": [
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22034989",
+    "published": "2026-12-10T08:06:28+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1836129/",
+    "published": "2026-12-10T08:05:41+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783342/",
+    "published": "2026-12-10T07:36:35+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144920",
+    "published": "2026-12-10T07:35:02+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018430-יהדות-התורה-בתגובה-מהירה-לסערה-הפוליטית",
+    "published": "2026-12-10T07:49:51+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-colombia-president-drone-attack",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-colombia-president-drone-attack.html",
+  "title": "ניסיון חיסול: נשיא קולומביה היה מטרת תקיפה באמצעות רחפן",
+  "tag": "חדשות בינלאומיות · דרום אמריקה",
+  "entities": [
+   "אבלארדו דה לה אספרייה",
+   "מרקו רוביו",
+   "פסטו",
+   "קולומביה",
+   "ארצות הברית",
+   "זלנסקי"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "בתאריך 10 בדצמבר 2026, התרחש אירוע בעיר פסטו בקולומביה בו נהרג אדם ואיש נפצע. הנשיא אבלארדו דה לה אספרייה טען כי מדובר בניסיון חיסול באמצעות רחפן חמוש והגדיר את האירוע כ'מתקפת טרור'. מזכיר המדינה האמריקני מרקו רוביו הביע את דאגתו.",
+  "frames": {
+   "left": "הנשיא אבלארדו דה לה אספרייה פנה ישירות ל'נרקוטרוריסטים' בהצהרה וטען כי הם אינם מצליחים 'להפחיד' אותו. ה-New York Times מדווח על האירוע כניסיון חיסול.",
+   "right": "Fox News מתאר את האירוע כ'ניסיון חיסול'. הכותרת של Fox News מדגישה את העובדה שהנשיא שרד את הפיצוץ. הכתבה מזכירה אירועים נוספים בעולם."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+    "published": "2026-12-10T03:05:39+00:00"
+   },
+   {
+    "outlet": "dw",
+    "lean": "center",
+    "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-10T04:04:00+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+    "published": "2026-12-09T23:21:04+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-jewish-home-opposes-stark-votes-against-izinkot",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-jewish-home-opposes-stark-votes-against-izinkot.html",
+  "title": "יהדות התורה מתנגדת: ח\"כ שטארק יצביע נגד ממשלת איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "אליקים שטארק",
+   "מאיר פרוש",
+   "גדי איזנקוט",
+   "הרב לנדו",
+   "יהדות התורה",
+   "האדמו\"ר מבעלזא"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 5
+  },
+  "summary": "ח״כ אליקים שטארק ממפלגת יהדות התורה קיבל הוראה מהאדמו\"ר מבעלזא להצביע נגד הקמת ממשלת איזנקוט. ח״כ מאיר פרוש גם הוא בוחן את עמדתו, ואף ייתכן שיתנגד. חלק מחברי הכנסת של יהדות התורה תומכים בממשלה.",
+  "frames": {
+   "left": "הארץ מדווח כי ההצבעה של ח״כ שטארק והתנגדותו האפשרית של פרוש עשויה להשפיע על יציבות הממשלה, אך עדיין צפויה להיות רוב תומכים בה. הכתבה מציינת שאליסף פרץ גם כן הודיע על התנגדות לממשלה.",
+   "right": "ישראל היום וסרוגים מדגישים את ההוראה של האדמו\"ר מבעלזא כגורם מכריע בהחלטת שטארק להתנגד. ישראל היום מציינת כי גם בנימין נתניהו מפעיל לחצים על ח״כ פינדרוס בנושא."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+    "published": "2026-12-09T18:05:26+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h17ypclexg",
+    "published": "2026-12-09T22:31:22+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397137",
+    "published": "2026-12-09T21:50:29+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22033918",
+    "published": "2026-12-09T22:14:48+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835866/",
+    "published": "2026-12-09T21:52:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018408-האדמור-מבעלזא-הכריע-כך-נציגו-יצביע-על",
+    "published": "2026-12-09T21:51:20+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782533/",
+    "published": "2026-12-09T10:21:26+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144858",
+    "published": "2026-12-09T20:18:47+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-protest-nesset-netanyahu-izencot-families",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-protest-nesset-netanyahu-izencot-families.html",
+  "title": "הפגנות מול הכנסת, התפטרות טרופר והודעות של נתניהו ואיזנקוט",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "חילי טרופר",
+   "כנסת ישראל",
+   "ממשלת ישראל",
+   "ישר (מפלגה)"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 4
+  },
+  "summary": "הערב (רביעי) התקיימו הפגנות מול הכנסת בהשתתפות כאלף מפגינים וכעשרת אלפים מפגינים, בדרישה להקמת ממשלת אחדות ציונית. חבר הכנסת חילי טרופר התפטר מהכנסת לקראת השבעת הממשלה, וראש הממשלת המעבר בנימין נתניהו הוקלט בהפגנה והבטיח שימשיך במאבק.",
+  "frames": {
+   "left": "הארץ מדווח כי ראש ממשלת המעבר בנימין נתניהו אמר שמטרתם של חברי הכנסת הערבים היא הקמת מדינת פלסטינית 'על חורבות המדינה היהודית', וכי יו״ר ישר גדי איזנקוט הגביר שסע ושנאה בחברה הישראלית באמצעות שימוש בשקרים.",
+   "right": "ירושלים מדווח כי ראש הממשלה בנימין נתניהו אמר שהוא ימשיך במאבק, וכי שר הביטחון איתמר בן גביר הזהיר מפני 'קפלן על סטרואידים'. ערוץ 14 מדווח כי המפגינים קראו להקמת ממשלת אחדות ציונית והגדירו את המפלגות הערביות כ'תומכות טרור'. ישראל היום מדווח כי נתניהו אמר שאיזנקוט הפר הבטחות לבוחרים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5c1e-de2c-a7f3-dd5e22580000",
+    "published": "2026-12-09T19:33:09+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396737",
+    "published": "2026-12-08T18:30:16+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjoq6zdl7x",
+    "published": "2026-12-09T18:34:26+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835731/",
+    "published": "2026-12-09T20:07:40+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22032271",
+    "published": "2026-12-09T18:09:08+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782121/",
+    "published": "2026-12-08T18:52:52+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018287-רשמית-חילי-טרופר-התפטר-מהכנסת",
+    "published": "2026-12-08T18:29:18+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711478/",
+    "published": "2026-12-08T18:31:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-kriv-rgev-cohen-cases-closed",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-kriv-rgev-cohen-cases-closed.html",
+  "title": "סגירת תיקים נגד קריב, רגב וכהן: החלטת היועמ״שית",
+  "tag": "פוליטי · משפט",
+  "entities": [
+   "גלי בהרב מיארה",
+   "גלעד קריב",
+   "מירי רגב",
+   "אלי כהן",
+   "ממשלת איזנקוט",
+   "אמיר אוחנה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "היועצת המשפטית לממשלה, גלי בהרב מיארה, הודיעה על סגירת התיקים נגד חברי הכנסת גלעד קריב, אלי כהן ומירי רגב. החלטות אלו התקבלו לאחר בחינת התשתית הראייתית שנאספה בכל אחד מהתיקים. קריב צפוי להתמנות לשר התרבות והספורט בממשלת איזנקוט.",
+  "frames": {
+   "left": "הכתבות מציינות כי החשדות נגד כהן עסקו בהנפקת דרכונים דיפלומטיים, נגד רגב ב'פרשת היהלומים', ונגד קריב הדלפת פרוטוקול של דיון בוועדת חוץ וביטחון.",
+   "right": "ישראל היום מציינת שההחלטה התקבלה שעות לפני השבעת הממשלה החדשה, ושקריב צפוי לכהן כשר."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711688/",
+    "published": "2026-12-09T19:19:47+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-09/ty-article/.premium/000001a2-5c22-d148-a9b7-debaab210000",
+    "published": "2026-12-09T18:49:52+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965371",
+    "published": "2026-12-09T19:07:53+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397089",
+    "published": "2026-12-09T18:50:51+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkjjwxpe7g",
+    "published": "2026-12-09T18:50:15+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22033156",
+    "published": "2026-12-09T19:13:44+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018402-גלעד-קריב-מודה-הוא-רדף-אותי-פוליטית",
+    "published": "2026-12-09T19:06:51+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-ayzankot-government-ministers-list-revealed",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-ayzankot-government-ministers-list-revealed.html",
+  "title": "הרשימה המלאה: הרכב ממשלת איזנקוט פורסם",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "אביגדור ליברמן",
+   "יאיר לפיד",
+   "יצחק גולדקנופף",
+   "מאיר פרוש",
+   "אליקים שטארק"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 6
+  },
+  "summary": "ממשלת ישראל ה-38 בראשות גדי איזנקוט תכיל 25 שרים. יוסי בן עטר ימונה לסגן שר הפנים.",
+  "frames": {
+   "left": "",
+   "right": "הקמת הממשלה לוותה במהפך של נפתלי בנט, התנגדות של אליסף פרץ והתפטרות של חילי טרופר."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711708/",
+    "published": "2026-12-09T20:44:52+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1zg84veme",
+    "published": "2026-12-09T20:13:38+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018405-מסתמן-כך-תיראה-הממשלה-בראשות-איזנקוט",
+    "published": "2026-12-09T20:15:51+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835751/",
+    "published": "2026-12-09T20:15:32+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782882/",
+    "published": "2026-12-09T15:15:04+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144856",
+    "published": "2026-12-09T20:12:37+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22031177",
+    "published": "2026-12-09T15:17:14+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699769",
+    "published": "2026-12-08T10:45:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-hamas-commander-eliminated-gaza",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-hamas-commander-eliminated-gaza.html",
+  "title": "חיסול שני מפקדי חמאס בעזה: ביניהם אחראי על פיתוח כטב”מים",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "מחמד אסעד דיב טביל",
+   "עבדאללטיף ערפאת אלעבד אבוקמר",
+   "חמאס",
    "צה\"ל",
-   "משטרת ישראל",
-   "רמת הגולן",
-   "סוריה",
-   "חלוצי הבשן",
-   "קוניטרה"
+   "שב\"כ",
+   "רצועת עזה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "צה\"ל ושב\"כ חיסלו שני מפקדים בארגון חמאס בשתי תקיפות נפרדות במרחב העיר עזה. אחד המפקדים שימש כמפקד במודיעין הצבאי של הארגון, והשני היה אחראי על פיתוח כלי טיס בלתי מאוישים בצפון הרצועה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מציינים כי השניים פעלו לקידום מתווי טרור נגד כוחותינו ואזרחי ישראל ולשיקום יכולות הארגון, תוך הפרה שיטתית של הפסקת האש. הם חוסלו במטרה להסיר את האיום שהיוו."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397060",
+    "published": "2026-12-09T17:03:24+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782986/",
+    "published": "2026-12-09T18:02:17+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835509/",
+    "published": "2026-12-09T17:05:40+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22032291",
+    "published": "2026-12-09T17:04:44+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018384-צהל-ושבכ-חיסלו-שני-מפקדים-בחמאס-בעיר-עזה",
+    "published": "2026-12-09T16:55:05+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-peretz-opposes-eisenkot-government-formation",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-peretz-opposes-eisenkot-government-formation.html",
+  "title": "ח״כ אליסף פרץ הודיע נגד הקמת ממשלת איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "אליסף פרץ",
+   "גדי איזנקוט",
+   "חילי טרופר",
+   "בנימין נתניהו",
+   "חמאס",
+   "מפלגת ישר"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 5
+  },
+  "summary": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
+  "frames": {
+   "left": "המקורות מציינים כי ההתנגדות של פרץ קשורה לכך שהממשלה החדשה נשענת על קולות של מי שלא מכירים בחמאס כארגון טרור, וכי הוא הזהיר מפני כך בישיבת הזום הסוערת של 'ישר'.",
+   "right": "המקורות מציינים כי פרץ בוחר להישאר ולהצביע נגד הממשלה של יו״ר מפלגתו, בניגוד לחילי טרופר שהתפטר. כמו כן, ראש הממשלה לשעבר בנימין נתניהו קרא לו לא להתנגד אלא לתמוך."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+    "published": "2026-12-09T18:05:26+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397072",
+    "published": "2026-12-09T18:04:16+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783062/",
+    "published": "2026-12-09T18:31:35+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018394-מכה-קשה-לאיזנקוט-החכ-ממפלגתו-יצביע-נגד",
+    "published": "2026-12-09T18:05:32+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835543/",
+    "published": "2026-12-09T18:01:33+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
+    "published": "2026-12-09T18:14:19+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyxh51pgme",
+    "published": "2026-12-09T18:01:17+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699927",
+    "published": "2026-12-09T18:03:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711228/",
+    "published": "2026-12-07T12:05:22+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+    "published": "2026-12-10T05:49:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-service-organizations-izencot-draft-plan",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-service-organizations-izencot-draft-plan.html",
+  "title": "ארגוני משרתים הביעו דאגה ממתווה גיוס חדש לאחר פגישה עם איזנקוט",
+  "tag": "פוליטי · צבא וביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "ארגוני המשרתים",
+   "יהדות התורה",
+   "צה\"ל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "נציגי קואליציית ארגוני המשרתים נפגשו עם ראש הממשלה המיועד גדי איזנקוט והביעו התנגדות למתווה הגיוס המסתמן בהסכם עם יהדות התורה. הארגונים טענו כי איזנקוט התחייב לבחון את תוצאות המתווה בתוך ארבעה חודשים ולא להמשיך בו אם לא יעבוד, והודיעו על כוונה למאבק נגד מתווה הפטור.",
+  "frames": {
+   "left": "ארגוני המשרתים הביעו דאגה רבה מהמתווה המתגבש וטענו כי הוא מנוגד לעקרון 'הגיוס לכל'.",
+   "right": "ארגוני המשרתים הזהירו מפני מאבק ציבורי נגד ההסכמות עם יהדות התורה, ודרשו לתעדף את הגיוס לוחמים ולמלא את השורות החסרות בצה\"ל לפני מתן פטורים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711599/",
+    "published": "2026-12-09T13:51:10+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22029928",
+    "published": "2026-12-09T12:58:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018355-ארגוני-המשרתים-לאיזנקוט-לא-נהיה-הכבש",
+    "published": "2026-12-09T12:42:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-lebanon-protests-hezbollah-roadblocks",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-lebanon-protests-hezbollah-roadblocks.html",
+  "title": "מחאה נרחבת בלבנון: תומכי חיזבאללה חוסמים כבישים",
+  "tag": "חדשות · לבנון",
+  "entities": [
+   "חיזבאללה",
+   "לבנון",
+   "נוואף סלאם",
+   "ג'וזף עאוון",
+   "ביירות",
+   "מועצה שיפוטית עליונה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "תומכי ארגון חיזבאללה חסמו כבישים מרכזיים בלבנון, כולל ביירות, בדרום המדינה ובצפונה. המחאה מתנגדת להחלטת ממשלת לבנון להעביר את תיק החקירה נגד 13 חשודים בהברחת חומרי נפץ לערכאה שיפוטית בכירה.",
+  "frames": {
+   "left": "הארגון הרחיב את חסימות הכבישים בניסיון להגביר את הלחץ על ממשלת לבנון, והצבא פועל לפתוח אותם. בעלי עסקים מדווחים על פגיעה בהכנסותיהם לקראת עונת החגים.",
+   "right": "פעילי חיזבאללה ממשיכים בחסימות הכבישים ובהפרות סדר, איימו על ראש הממשלה נוואף סלאם ונשיא לבנון ג'וזף עאוון. גורם לבנוני טען שהחסימות היו מתוזמנות וחלק מתוכנית שנקבעה מראש."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5a66-dae2-a9af-7e6e7c510000",
+    "published": "2026-12-09T13:01:43+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1p8mdlxxe",
+    "published": "2026-12-09T08:22:59+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22029147",
+    "published": "2026-12-09T12:00:12+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/pro-hezbollah-protesters-riot-block-roads-as-clashes-with-troops-escalate-across-lebanon/",
+    "published": "2026-12-09T11:03:59+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711558/",
+    "published": "2026-12-09T11:30:12+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-government-swearing-in-time-change",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-government-swearing-in-time-change.html",
+  "title": "השבעת הממשלה החדשה תתקיים מחר בשעה 17:30",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "רועי פולקמן"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "הועדה המסדרת דחתה את השבעת הממשלה שתתקיים מחר לשעה 17:30. הוועדה, בראשות ח״כ רועי פולקמן, קבעה סדרי דיון בישיבת הכנסת לצורך כינון הממשלה ה-38.",
+  "frames": {
+   "left": "",
+   "right": "ערוץ 14 הדגיש שהוועדה המסדרת בראשות ח״כ רועי פולקמן קבעה את סדרי הדיון בישיבת הכנסת, וכי ראש הממשלה המיועד גדי איזנקוט יציג את קווי היסוד של מדיניות הממשלה ואת הרכבה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397040",
+    "published": "2026-12-09T15:53:53+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835410/",
+    "published": "2026-12-09T15:59:58+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144801",
+    "published": "2026-12-09T15:43:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018185-רגע-לפני-השבעת-הממשלה-דרמה-ביהדות-התורה",
+    "published": "2026-12-08T07:10:05+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-597c-dae2-a9af-7d7ee5d70000",
+    "published": "2026-12-09T06:49:30+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22034152",
+    "published": "2026-12-10T06:24:12+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-israeli-government-settlement-management-transfer",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-israeli-government-settlement-management-transfer.html",
+  "title": "ממשלת איזנקוט מתכננת ביטול מנהלת ההתיישבות והחזרת סמכויות לשר הביטחון",
+  "tag": "פוליטי · התיישבות",
+  "entities": [
+   "בצלאל סמוטריץ'",
+   "גדי איזנקוט",
+   "הרשות הפלסטינית",
+   "מנהלת ההתיישבות",
+   "המנהל האזרחי",
+   "ישראל היום"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "הממשלה החדשה מתכננת לבטל את מנהלת ההתיישבות שהוקמה על ידי בצלאל סמוטריץ' ולהחזיר את הסמכויות המשפטיות למנהל האזרחי ולשר הביטחון. ההסכם הקואליציוני כולל גם התחייבות לשמירת יציבות הרשות הפלסטינית, וייתכן שינוי במדיניות כלפי מאחזים בלתי-חוקיים.",
+  "frames": {
+   "left": "",
+   "right": "בצלאל סמוטריץ' תוקף את התוכנית ואמר: \"מכבסת מילים להקמת מדינת טרור ערבית\". הוא הסביר בעבר כי המנהלת מהווה מנגנון ממשלתי שמאפשר לממש מדיניות."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rytbz5lg7x",
+    "published": "2026-12-09T12:05:32+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22029597",
+    "published": "2026-12-09T12:42:22+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018344-הקפאת-בנייה-ביוש-וביטול-רפורמת-סמוטריץ",
+    "published": "2026-12-09T11:39:35+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1834447/",
+    "published": "2026-12-09T11:59:51+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144803",
+    "published": "2026-12-09T15:50:34+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-herav-miara-public-service-government",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-herav-miara-public-service-government.html",
+  "title": "בהרב-מיארה התייחסה לניסיונות להכפיף שירות ציבורי לשלטון באירוע השקת ספרו של מזוז",
+  "tag": "פוליטי · משפט",
+  "entities": [
+   "גלי בהרב מיארה",
+   "דוד זיני",
+   "מני מזוז",
+   "שב\"כ",
+   "בית המשפט העליון",
+   "לשכת עורכי הדין"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "היועצת המשפטית לממשלה, גלי בהרב מיארה, התייחסה באירוע השקת ספרו של מני מזוז למה שתיארכה כניסיון להפוך את השירות הציבורי לנאמן לשלטון. היא הדגישה את חשיבות הקביעה בחוק שב\"כ לפיה השירות יפעל באורח ממלכתי ולא יקדם אינטרסים פוליטיים.",
+  "frames": {
+   "left": "הארץ מדווח כי בהרב-מיארה אמרה בכנס לכבודו של שופט העליון לשעבר מני מזוז, 'בעת הזו שבה נעשה ניסיון שיטתי להפוך את השירות הציבורי מנאמן הציבור לנאמן באופן אישי לשלטון'.",
+   "right": "ערוץ 7 מדווח כי בהרב-מיארה אמרה באירוע השקת ספרו של מזוז, לנוכח מה שתיארכה כניסיון להכפיף את השירות הציבורי לשלטון, גוברת חשיבותו של חוק שב\"כ."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-09/ty-article/.premium/000001a2-5b87-d148-a9b7-db9fe3fc0000",
+    "published": "2026-12-09T15:59:22+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkkk3gdl7l",
+    "published": "2026-12-09T16:12:24+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397046",
+    "published": "2026-12-09T16:05:56+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965349",
+    "published": "2026-12-09T16:02:58+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144805",
+    "published": "2026-12-09T16:07:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-shira-shirat-appointed-heritage-minister",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-shira-shirat-appointed-heritage-minister.html",
+  "title": "שירה שפירא תמונה לשרת המורשת, החוסן הלאומי והלכידות החברתית",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "שירה שפירא",
+   "חילי טרופר",
+   "ברק פרץ",
+   "גדי איזנקוט",
+   "ישר",
+   "הכנסת"
   ],
   "disagreement": 4,
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 6
+   "right": 2
   },
-  "summary": "מספר אזרחים ישראלים חצו את הגבול לסוריה באזור רמת הגולן, וצה\"ל השיב אותם לשטח ישראל. האזרחים עוכבו והועברו לטיפול משטרת ישראל, בעקבות גינוי של צה\"ל לאירוע.",
+  "summary": "חברת הכנסת שירה שפירא מסיעת ישר מונתה לשרה ותכהן כשרת המורשת, החוסן הלאומי והלכידות החברתית. במסגרת תפקידה תהיה אחראית גם על אירועי זיכרון ל-7 באוקטובר.",
   "frames": {
    "left": "",
-   "right": "הפעילים חצו את הגבול כתגובה לניסיון הפיגוע האחרון בגבול סוריה, בדרישה להחזקת התיישבות יהודית באזור הבשן כדי לשמור על ביטחון הכוחות הפועלים במרחב."
+   "right": "חברת הכנסת שירה שפירא מונתה לשרת המורשת. חילי טרופר התפטר מהכנסת כדי לא להצביע וברק פרץ צפוי להצביע נגד."
   },
   "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjozu3ilxg",
+    "published": "2026-12-09T12:12:05+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018347-בשביל-האצבע-שירה-שפירא-תמונה-לשרת-המורשת",
+    "published": "2026-12-09T12:03:54+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144731",
+    "published": "2026-12-09T11:53:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-herzliya-resident-charged-with-terror-plot",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-herzliya-resident-charged-with-terror-plot.html",
+  "title": "תושב הרצליה מואשם בתכנון פיגוע נגד ערבים, איים לבצע מעשה טרור",
+  "tag": "פלילים · איום",
+  "entities": [
+   "אילעי טיאר",
+   "הרצליה",
+   "עובדת סוציאלית",
+   "משטרת ישראל",
+   "בית משפט השלום בתל אביב",
+   "פרקליטות מחוז תל אביב"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "אילעי טיאר, בן 24 מהרצליה, מואשם באיום לבצע פיגוע נגד ערבים והחזקת סכין שלא כדין. הוא איים בפני עובדת סוציאלית, שותפו לדירה ואדם נוסף, וטען כי מתכוון להרוג כמה שיותר אנשים לפני כניסתו לכלא.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מדגישות את האיום לפיגוע נגד ערבים, תוך ציטוט ישיר של דברי הנאשם: 'אני מתכוון להרוג כמה ערבים שאני יכול לפני שאני נכנס לכלא'."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1qz00j8gxl",
+    "published": "2026-12-09T10:37:15+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22028203",
+    "published": "2026-12-09T10:29:03+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018333-כתב-אישום-נגד-תושב-הרצליה-שאיים-לבצע",
+    "published": "2026-12-09T09:53:25+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782873/",
+    "published": "2026-12-09T14:10:48+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-eisenkot-coalition-agreement-draft-law-inquiry-committee",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-eisenkot-coalition-agreement-draft-law-inquiry-committee.html",
+  "title": "ממשלת איזנקוט: הסכמים קואליציוניים כוללים הקמת ועדת חקירה, חקיקת חוק גיוס",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "יהדות התורה",
+   "יש עתיד",
+   "הכנסת",
+   "הרשות הפלשתינית",
+   "חמאס"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 6
+  },
+  "summary": "הסכמים קואליציוניים בין מפלגות 'ישר!', 'ביחד', 'יש עתיד', 'הדמוקרטים' ו'ישראל ביתנו' כוללים הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר בתוך שבועיים, חקיקת חוק פטור מגיוס תוך 90 יום ותיקון חוק הלאום. ההסכמים כוללים גם התחייבות לשמירת הסטטוס קוו בנושאי דת ומדינה וגיבוש תקציב של 1.4 מיליארד שקלים בשנה עבור המוסדות התורניים.",
+  "frames": {
+   "left": "הארץ מציין כי יהדות התורה אינה צד בהסכם הגג אך מחויבת לאותם עקרונות ויש לה זכות וטו בנושא דת ומדינה. דבר מדגישה הקמת ועדת חקירה ממלכתית בתוך 14 יום.",
+   "right": "ערוץ 14 מציין כי הוועדה תבחן את התנהלות הדרגים המדיניים, הביטחוניים והאזרחיים החל מ-2013 ותגיש דו”ח ביניים תוך שנה. ישראל היום מדגישה הקפאת תקציב 2027 עד להסדרה ומתייחסת לתוכנית כ'ממשלת השינוי והתיקון'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711578/",
+    "published": "2026-12-09T12:19:38+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-595a-de2c-a7f3-dd5e7a2e0000",
+    "published": "2026-12-09T11:14:33+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1834406/",
+    "published": "2026-12-09T11:36:11+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22028963",
+    "published": "2026-12-09T11:26:47+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782688/",
+    "published": "2026-12-09T12:01:59+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917626",
+    "published": "2026-12-09T12:02:05+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkbyy3ig7e",
+    "published": "2026-12-09T11:32:54+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699884",
+    "published": "2026-12-09T11:48:48+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018345-ממשלת-איזנקוט-מתחייבת-חוק-הלאום-ישונה",
+    "published": "2026-12-09T11:38:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-judicial-committee-composition-cancelled",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-judicial-committee-composition-cancelled.html",
+  "title": "כנסת מבטלת את שינוי הרכב הוועדה לבחירת שופטים",
+  "tag": "פוליטי · משפט",
+  "entities": [
+   "יריב לוין",
+   "גלעד קריב",
+   "יהדות התורה",
+   "פרוש",
+   "שטארק",
+   "אפרת רייטן מרום"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "הכנסת ביטלה סופית את חוק שינוי הרכב הוועדה לבחירת שופטים, ברוב של 65 תומכים מול 44 מתנגדים. התיקון היה חלק מהמהפכה המשפטית ושינה את אופן קבלת ההחלטות בוועדה. פרוש ושטארק יהדות התורה הצביעו נגד אחת ההצעות בחוק.",
+  "frames": {
+   "left": "הביטול מתואר כביטול של 'חוקי ההפיכה המשטרית' שמטרתם להחליש את מנגנוני האיזונים והבלמים. חברי הכנסת תומכי הצעת החוק רואים בהישג.",
+   "right": "הביטול מתואר כ\"הישג הגדול של לוין\" שנמחק, ומוצגת ביקורת על התנהלות ההצבעה. חברי הכנסת המתנגדים להצעת החוק רואים בהצלחה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711549/",
+    "published": "2026-12-09T09:31:24+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-59b4-d619-adb3-7dbe3e620000",
+    "published": "2026-12-09T08:53:25+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1np0000le7g",
+    "published": "2026-12-09T09:00:38+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782373/",
+    "published": "2026-12-09T09:58:02+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018325-אושר-סופית-הכנסת-ביטלה-את-שינוי-הוועדה",
+    "published": "2026-12-09T09:09:42+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/",
+    "published": "2026-12-09T11:25:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia.html",
+  "title": "תקיפת חות'ים על מגדל בממלכה הסעודית: 13 נפצעו",
+  "tag": "ביטחון · סעודיה · תימן",
+  "entities": [
+   "חות'ים",
+   "סעודיה",
+   "ריאד",
+   "אל-וליד בן טלאל",
+   "תימן",
+   "מגדל בורג אל-ממלכה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 4,
+   "center": 1,
+   "right": 6
+  },
+  "summary": "ארגון החות'ים שיגר טילים וכטב\"מים לעבר סעודיה, ופגע במגדל 'בורג' אל-ממלכה' בריאד. 13 בני אדם נפצעו בתקיפה, ביניהם שבעה אזרחים סעודים וששה תושבים זרים.",
+  "frames": {
+   "left": "הכתבות מתמקדות בהשלכות הביטחוניות של התקיפה ובתמיכה האיראנית בחות'ים. המגדל ניזוק, והמליארדר הסעודי אל-וליד בן טלאל הורו להתחיל בתיקון הנזקים.",
+   "right": "התקיפה מתוארת כחלק מהסלמה של תקיפות חות'ים על סעודיה."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+    "published": "2026-12-09T02:32:45+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711517/",
+    "published": "2026-12-09T04:53:58+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rydger8lqx",
+    "published": "2026-12-09T04:46:58+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+    "published": "2026-12-09T02:22:21+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699830",
+    "published": "2026-12-09T01:07:23+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018304-החותים-פגעו-במגדל-הענק-בסעודיה-13-נפצעו",
+    "published": "2026-12-09T06:21:01+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144649",
+    "published": "2026-12-09T02:33:23+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-917640",
+    "published": "2026-12-09T14:27:41+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1833452/",
+    "published": "2026-12-09T04:10:25+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5988-ddd5-afe6-5bda1e180000",
+    "published": "2026-12-09T07:03:31+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "published": "2026-12-08T02:59:17+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-izinkot-meets-peretz-influencing-son",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-izinkot-meets-peretz-influencing-son.html",
+  "title": "איזנקוט נפגש עם מרים פרץ בניסיון להשפיע על בנה, ח״כ אליסף פרץ",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "מרים פרץ",
+   "אליסף פרץ",
+   "מפלגת ישר",
+   "כנסת ישראל",
+   "ממשלה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 5
+  },
+  "summary": "גדי איזנקוט, יו”ר מפלגת ‘ישר’, נפגש עם מרים פרץ, אמו של חבר הכנסת אליסף פרץ. המטרה המוצהרת של הפגישה היא להשפיע על בנה לתמוך בממשלה או להתפטר מהכנסת.",
+  "frames": {
+   "left": "",
+   "right": "הפגישה מתרחשת רגע לפני ההשבעה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396723",
+    "published": "2026-12-08T17:57:16+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkcnxasexx",
+    "published": "2026-12-08T17:39:27+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018283-איזנקוט-נפגש-עם-מרים-פרץ-כדי-להשפיע-על",
+    "published": "2026-12-08T18:04:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22015816",
+    "published": "2026-12-07T15:00:56+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783062/",
+    "published": "2026-12-09T18:31:35+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835543/",
+    "published": "2026-12-09T18:01:33+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699927",
+    "published": "2026-12-09T18:03:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+    "published": "2026-12-09T18:05:26+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-us-senate-rejects-saudi-nuclear-deal-block",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-us-senate-rejects-saudi-nuclear-deal-block.html",
+  "title": "הסנאט האמריקני דחה ניסיון לחסום הסכם גרעין עם סעודיה",
+  "tag": "ביטחון · מזרח התיכון",
+  "entities": [
+   "דונלד טראמפ",
+   "סעודיה",
+   "איראן",
+   "הסנאט האמריקני",
+   "מוחמד בן סלמן",
+   "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "הסנאט האמריקני דחה ניסיון של הדמוקרטים לחסום הסכם גרעין אזרחי בין ארצות הברית לסעודיה, שהוחתם בתקופת ממשל טראמפ. ההצעה נדחתה ברוב 50 מול 49 קולות, כאשר שלושה סנאטורים רפובליקנים הצטרפו לדמוקרטים בעד חסימת ההסכם. ההסכם מאפשר לסעודיה להעשיר אורניום בשטחה.",
+  "frames": {
+   "left": "The Guardian מציין שההצבעה 'חוצה כמעט את הדרך' לאישור ההסכם, למרות אזהרות לגבי הסכמה שעלולה לאפשר לערב הסעודית לייצר נשק גרעיני אם איראן תפתח טיל גרעיני. הדמוקרטים ניסו לחסום את ההסכם.",
+   "right": "Jerusalem Post ו-New York Post מתארים את הרוב הדחוק שהושג בהצבעה, תוך ציון נוכחות משפחות קורבנות 11 בספטמבר בגלריה במהלך ההצבעה. ערוץ 7 מציין כי ההסכם עשוי להיכנס לתוקף בשבוע הבא."
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+    "published": "2026-12-09T00:07:34+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1vctxug7l",
+    "published": "2026-12-09T01:52:07+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-917565",
+    "published": "2026-12-09T01:49:47+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144647",
+    "published": "2026-12-09T01:42:08+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/08/us-news/senate-shoots-down-trumps-proposed-saudi-arabia-nuclear-deal/",
+    "published": "2026-12-09T00:24:21+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699832",
+    "published": "2026-12-09T02:11:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-israelis-cross-syria-border",
+  "date": "2026-12-09",
+  "url": "https://pozitsia.co.il/story/2026-12-09-israelis-cross-syria-border.html",
+  "title": "אזרחים ישראלים חצו את הגבול לסוריה, הוחזרו על ידי צה\"ל",
+  "tag": "ביטחון · רמת הגולן",
+  "entities": [
+   "צה\"ל",
+   "רמת הגולן",
+   "סוריה",
+   "משטרת ישראל",
+   "חלוצי הבשן",
+   "קוניטרה"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 6
+  },
+  "summary": "מספר אזרחים ישראלים חצו את הגבול לסוריה במרחב מזרח רמת הגולן, ואיתרו אותם כוחות צה\"ל שהשיבו אותם לשטח ישראל. האזרחים עוכבו והועברו לטיפול המשטרה. האירוע הוביל לגניעת צה\"ל.",
+  "frames": {
+   "left": "דבר מדווח על כך שישראלים חצו את הגבול לסוריה והוחזרו, אך לא מספק פרטים נוספים מעבר לכך.",
+   "right": "מקורות ימין מדגישים כי האירוע הוא תגובה לניסיון הפיגוע מיום שישי האחרון. ערוץ 14 מצלם את האירוע."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711427/",
+    "published": "2026-12-08T15:14:58+00:00"
+   },
    {
     "outlet": "walla",
     "lean": "center",
@@ -66,6 +1422,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699797",
     "published": "2026-12-08T15:13:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396674",
+    "published": "2026-12-08T15:39:03+00:00"
    }
   ]
  },
@@ -132,8 +1494,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 3
+   "center": 2,
+   "right": 6
   },
   "summary": "פורסם מסמך עקרונות למתווה פטור מגיוס בין מפלגת ישר של גדי איזנקוט ליהדות התורה. על פי המסמך, לומדי תורה יהיו פטורים משירות ויוטלו סנקציות על מי שאינם לומדים. מפלגת ישר מתנערת מהמסמך המודלף ומציינת שהוא אינו מוכר לה.",
   "frames": {
@@ -170,6 +1532,30 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018266-לחץ-במפלגת-ישר-לא-מכירים-מסמך-כזה",
     "published": "2026-12-08T14:48:26+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hks0011qrg7l",
+    "published": "2026-12-08T14:26:08+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699686",
+    "published": "2026-12-07T15:21:02+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22021930",
+    "published": "2026-12-08T14:17:59+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1832715/",
+    "published": "2026-12-08T14:53:12+00:00"
    }
   ]
  },
@@ -190,7 +1576,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "שנתיים חלפו מתפיסת השלטון של א־שרע בסוריה. למרות הסרת הסנקציות המערביות והתמיכה הבינלאומית, ההשקעות הזרות מתמהמהות, מחירי המוצרים עולים ו-90% מהתושבים חיים בעוני. המתיחות העדתית נמשכת.",
@@ -222,6 +1608,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/article-917486",
     "published": "2026-12-08T09:52:27+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/masses-rally-in-syria-to-celebrate-two-years-since-assads-fall/",
+    "published": "2026-12-08T23:14:41+00:00"
    }
   ]
  },
@@ -243,7 +1635,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "תושב אור יהודה, בן 20, עוכב לחקירה בחשד להסתה לאלימות נגד יו\"ר ישר גדי איזנקוט לאחר שפרסם ברשתות החברתיות קריאה לפעולה. הוא נשלח למעצר בית של חמישה ימים. המשטרה פתחה בחקירה בעקבות הדיווח וקיבלה אישור מהפרקליטות.",
   "frames": {
@@ -280,6 +1672,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-917466",
     "published": "2026-12-08T07:00:39+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israel-police-detains-suspect-over-incitement-to-violence-against-elected-official",
+    "published": "2026-12-08T10:23:17+00:00"
    }
   ]
  },
@@ -301,7 +1699,7 @@
   "coverage": {
    "left": 4,
    "center": 2,
-   "right": 5
+   "right": 6
   },
   "summary": "אולריך זיגמונד, מועמד מפלגת 'אלטרנטיבה לגרמניה' (AfD), נבחר לראש ממשלת מדינת סקסוני-אנהלט בסיבוב השני של ההצבעה בפרלמנט המקומי. זו הפעם הראשונה מאז מלחמת העולם השנייה שממשלת ימין קיצוני עולה לשלטון במדינת מחוז גרמנית. זיגמונד זכה ל-44 קולות.",
   "frames": {
@@ -374,6 +1772,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/711425/",
     "published": "2026-12-08T16:12:03+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22023326",
+    "published": "2026-12-08T17:11:25+00:00"
    }
   ]
  },
@@ -394,8 +1798,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 6
   },
   "summary": "גדי איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה, אך הרכב הקואליציה טרם סוכם. בצלאל סמוטריץ' טען כי בשבועות האחרונים הועלו כמה הצעות להקמת ממשלת אחדות לאומית, שלהן הסכים מחנהו באופן עקרוני - אך גדי איזנקוט דחה אותן.",
   "frames": {
@@ -450,6 +1854,30 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/hkoz26iyqe",
     "published": "2026-12-06T19:12:34+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1827376/",
+    "published": "2026-12-06T19:13:28+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101017632-איזנקוט-הודיע-עלה-בידי-להקים-ממשלה",
+    "published": "2026-12-06T19:13:38+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+    "published": "2026-12-06T19:10:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144349",
+    "published": "2026-12-07T07:41:09+00:00"
    }
   ]
  },
@@ -616,8 +2044,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 1,
-   "right": 3
+   "center": 2,
+   "right": 6
   },
   "summary": "חבר הכנסת אליסף פרץ ממפלגת ישר דורש בחירות או הצבעה נגד הממשלה החדשה, שאמורה לשבוע בראשות גדי איזנקוט. ח״כ חילי טרופר מישר שוקל להתפטר מהכנסת.",
   "frames": {
@@ -660,6 +2088,30 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-55cc-ddd5-afe6-5fde56860000",
     "published": "2026-12-08T14:10:05+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397072",
+    "published": "2026-12-09T18:04:16+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835543/",
+    "published": "2026-12-09T18:01:33+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699927",
+    "published": "2026-12-09T18:03:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
+    "published": "2026-12-09T18:14:19+00:00"
    }
   ]
  },
@@ -743,9 +2195,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 4
+   "right": 6
   },
   "summary": "הייעוץ המשפטי לממשלה מסר כי היועצת המשפטית לממשלה וצוותה לא מעורבים במשא ומתן להקמת הממשלה ולא מסרו חוות דעת בנושאים הקשורים אליו, לרבות מתווה הגיוס. ההבהרה פורסמה בעקבות פרסומים בתקשורת.",
   "frames": {
@@ -788,6 +2240,24 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699686",
     "published": "2026-12-07T15:21:02+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-4ffa-dad1-a3a7-dffe2fca0000",
+    "published": "2026-12-08T04:00:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835469/",
+    "published": "2026-12-09T16:24:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22024121",
+    "published": "2026-12-08T18:38:39+00:00"
    }
   ]
  },
@@ -7106,7 +8576,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 1
   },
   "summary": "השר לביטחון לאומי, איתמר בן גביר, אישר 16 מינויים במשטרה ובשב\"ס. המינויים אושרו על רקע יציאתו של מפכ״ל המשטרה דני לוי לכנס האינטרפול בהונג קונג שלא בתיאום עם השר. חלק מהמינויים נתפסים כדחופים, בעוד אחרים ממתינים לאישורו.",
@@ -7132,6 +8602,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/21956808",
     "published": "2026-11-29T12:25:44+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1393937",
+    "published": "2026-11-30T17:30:03+00:00"
    }
   ]
  },
@@ -7195,9 +8671,9 @@
   ],
   "disagreement": 8,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "הפגישה בין ראש הממשלה בנימין נתניהו ליו״ר מפלגת ישר גדי איזנקוט הסתיימה ללא פריצת דרך. איזנקוט אמר לנתניהו שהוא מחויב לגוש השינוי והציע לו להצטרף לממשלה בהתאם לקווי היסוד שלה, בעוד סביבת נתניהו תקפה את איזנקוט.",
   "frames": {
@@ -7234,6 +8710,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1143080",
     "published": "2026-11-29T12:59:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21965405",
+    "published": "2026-11-30T13:58:54+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+    "published": "2026-11-29T14:58:55+00:00"
    }
   ]
  },
@@ -7254,7 +8742,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 2
   },
   "summary": "בעקבות הערות השופטים בנוגע לשלושת התיקים נגד בנימין נתניהו, הנשיא יצחק הרצוג קרא לנתניהו וליועצת המשפטית לממשלה להיפגש בבית הנשיא. הפרקליטות ביקשה וקיבלה שבוע הפסקה בדיונים כדי לדון בהערות השופטים, ושני הצדדים הסכימו להשתתף בפגישה.",
@@ -7292,6 +8780,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-916436",
     "published": "2026-11-29T10:38:29+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-050776d311722a1026.htm",
+    "published": "2026-11-30T08:15:00+00:00"
    }
   ]
  },
@@ -7308,7 +8802,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 0
+   "right": 1
   },
   "summary": "פיצוץ התרחש בקרבת בית ספר באזור אסדבאד, בפרובינציית קונאר, אפגניסטן, ביום שבת. הפגיעה גבתה 10 הרוגים ויותר מ-110 פצועים, רובם ילדים. לפי דיווחים, הפיצוץ נגרם כתוצאה מטיפול לא נכון במחסן תחמושת סמוך.",
   "frames": {
@@ -7327,6 +8821,12 @@
     "lean": "center",
     "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
     "published": "2026-11-28T14:10:01+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+    "published": "2026-11-28T15:25:06+00:00"
    }
   ]
  },
@@ -7343,7 +8843,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 1
   },
   "summary": "ארבעה אזרחים אוסטרלים, ביניהם אחמד אל-אחמד שסיכל את הפיגוע, קיבלו אותות גבורה על מעשיהם במהלך פיגוע הטרור בחוף בונדי. שלושה מנרצחי הפיגוע קיבלו גם הם אותות גבורה לאחר מותם.",
@@ -7369,6 +8869,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1142984",
     "published": "2026-11-29T01:57:58+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o",
+    "published": "2026-11-29T05:44:25+00:00"
    }
   ]
  },
@@ -7421,7 +8927,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 0,
+   "center": 1,
    "right": 0
   },
   "summary": "ספרד עומדת בפני בחירות דחופות שיתקיימו ביום ראשון, לאחר שהצעת חוק ממשלתית לטיפול במשבר הדיור נדחתה. ראש הממשלה הסוציאליסט פדרו סנצ'ז מתמודד מול אתגר מצד מפלגות ימין, כולל מפלגת 'Vox'. הבחירות התעוררו בעקבות מחאות ציבוריות סביב פינוי של אישה מבוגרת מביתה.",
@@ -7441,6 +8947,12 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
     "published": "2026-11-28T05:01:10+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/conservative-and-far-right-parties-win-spain-election-defeating-anti-israel-sanchez/",
+    "published": "2026-11-30T02:51:46+00:00"
    }
   ]
  },
@@ -7597,9 +9109,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 2,
-   "right": 0
+   "right": 1
   },
   "summary": "יו\"ר רע\"ם, מנסור עבאס, הכריז כי חמאס הוא ארגון טרור. ההצהרה מגיעה לאחר תקופה של התלבטות, והיא עשויה להשפיע על מעמדה של מפלגתו בממשלה. עבאס העלה טענות על הבנות בין נתניהו ליחיא סינוואר.",
   "frames": {
@@ -7624,6 +9136,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1393157",
     "published": "2026-11-28T18:34:46+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-11-28/ty-article/.premium/000001a2-1bca-d809-adef-7bee23aa0000",
+    "published": "2026-11-28T18:40:22+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916440",
+    "published": "2026-11-29T11:59:24+00:00"
    }
   ]
  },
@@ -7642,8 +9166,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 3
   },
   "summary": "לפי מספר דיווחים, איראן השתמשה בשירות האינטרנט הלווייני סטארלינק של אילון מאסק כדי לסייע בתקיפת כוחות אמריקאים במזרח התיכון. בנוסף, צבא ארה\"ב השתמש בגרסה צבאית של סטארלינק (Starshield) להפעלת כטב\"מים, דבר שגרם לזעם מצד מאסק. האירוע התרחש בחודש מרץ.",
   "frames": {
@@ -7680,6 +9204,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21952236",
     "published": "2026-11-28T21:19:20+00:00"
+   },
+   {
+    "outlet": "sky",
+    "lean": "center",
+    "link": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+    "published": "2026-11-29T18:09:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-916522",
+    "published": "2026-11-29T21:31:35+00:00"
    }
   ]
  },

@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-09-houthis-attack-kingdom-tower-riyadh-saudi-arabia",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-09",
+  "created": "2026-12-09T10:53",
+  "title": "תקיפת חות'ים על מגדל בממלכה הסעודית: 13 נפצעו",
+  "tag": "ביטחון · סעודיה · תימן",
+  "summary_center": "ארגון החות'ים שיגר טילים וכטב\"מים לעבר סעודיה, ופגע במגדל 'בורג' אל-ממלכה' בריאד. 13 בני אדם נפצעו בתקיפה, ביניהם שבעה אזרחים סעודים וששה תושבים זרים.",
+  "summary_left": "הכתבות מתמקדות בהשלכות הביטחוניות של התקיפה ובתמיכה האיראנית בחות'ים. המגדל ניזוק, והמליארדר הסעודי אל-וליד בן טלאל הורו להתחיל בתיקון הנזקים.",
+  "summary_right": "התקיפה מתוארת כחלק מהסלמה של תקיפות חות'ים על סעודיה.",
+  "summary_center_frame": "סיקור עובדתי המתמקד בנזקים ובפצועים. הכתבות מציינות את המגדל כ'בורג' אל-ממלכה'.",
+  "common": "כל המקורות מדווחים על תקיפה של מגדל 'בורג' אל-ממלכה' בריאד, ועל מספר הפצועים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חות'ים",
+    "סעודיה",
+    "ריאד",
+    "אל-וליד בן טלאל",
+    "תימן",
+    "מגדל בורג אל-ממלכה"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 36,
+    "c": 9,
+    "r": 55,
+    "count": {
+      "left": 4,
+      "center": 1,
+      "right": 6
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-kqgw/08int-saudi-tower-kqgw-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "החوثים תקפו את מגדל הממלכה בסעודיה: 13 פצועים",
+      "title_orig": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "author": "Zane Irwin",
+      "published": "2026-12-09T02:32:45+00:00",
+      "angle": "מתמקדת בהשלכות הביטחוניות ובתמיכה האיראנית בחות'ים."
+    },
+    {
+      "source": "davar",
+      "title": "13 בני אדם נפצעו במתקפת חות'ים על מגדל הממלכה בסעודיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711517/",
+      "author": "",
+      "published": "2026-12-09T04:53:58+00:00",
+      "angle": "מדווחת על מספר הפצועים והנזקים למגדל ועל תגובת בעל המגדל."
+    },
+    {
+      "source": "ynet",
+      "title": "החות'ים איימו - ותקפו: 13 נפצעו במגדל \"מרכז הממלכה\" בריאד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rydger8lqx",
+      "author": "",
+      "published": "2026-12-09T04:46:58+00:00",
+      "angle": "מציינת את התקיפה כחלק מסדרה של תקיפות קודמות."
+    },
+    {
+      "source": "fox",
+      "title": "החות'ים תקפו את מגדל הממלכה בריאד: 13 פצועים",
+      "title_orig": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+      "author": "",
+      "published": "2026-12-09T02:22:21+00:00",
+      "angle": "מתמקדת בהשלכות הביטחוניות הרחבות יותר באזור."
+    },
+    {
+      "source": "inn_en",
+      "title": "חוטיים תקפו את מגדל המלך ריאד כשהתקיפות על סעודיה מתגברות",
+      "title_orig": "Houthis strike Riyadh's iconic Kingdom Centre Tower as attacks on Saudi Arabia escalate",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699830",
+      "author": "",
+      "published": "2026-12-09T01:07:23+00:00",
+      "angle": "מדווחת על התקיפה כעל חלק מהסלמה של תקיפות חות'ים."
+    },
+    {
+      "source": "srugim",
+      "title": "החות'ים פגעו במגדל הענק בסעודיה: 13 נפצעו בתקיפה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018304-החותים-פגעו-במגדל-הענק-בסעודיה-13-נפצעו",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-09T06:21:01+00:00",
+      "angle": "מציגה את האירוע כחלק מחדשות עולם ומתמקדת בפרטי הפצועים השונים."
+    },
+    {
+      "source": "inn",
+      "title": "13 פצועים בפגיעת טיל ששיגרו החות'ים לעבר גורד שחקים בריאד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144649",
+      "author": "",
+      "published": "2026-12-09T02:33:23+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "חות'יז תימן טוענים שפגעו במגדל בריאד ובנמל ג'דה",
+      "title_orig": "Yemen's Houthis say they targeted Riyadh tower and Jeddah port",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-917640",
+      "author": "",
+      "published": "2026-12-09T14:27:41+00:00",
+      "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "מתקפת החות'ים על ריאד: נזק נגרם לגורד השחקים האייקוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1833452/",
+      "author": "",
+      "published": "2026-12-09T04:10:25+00:00",
+      "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "החותים תקפו את אחד מגורדי השחקים הבולטים בריאד, 13 נפגעו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5988-ddd5-afe6-5bda1e180000",
+      "author": "",
+      "published": "2026-12-09T07:03:31+00:00",
+      "angle": ""
+    },
+    {
+      "source": "guardian",
+      "title": "הוּתִים פוגעים במגדל אל-פאיסליהh בריאד ובמפעל חשמל באי ספארי ערבי",
+      "title_orig": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "author": "",
+      "published": "2026-12-08T02:59:17+00:00",
+      "angle": ""
+    }
+  ],
+  "published_at": "2026-12-09T11:09",
+  "auto": true,
+  "updated_at": "2026-12-09T22:40",
+  "backfilled_at": "2026-12-10T10:37"
+}

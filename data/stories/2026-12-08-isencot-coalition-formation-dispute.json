@@ -22,13 +22,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 6
     }
   },
   "image": {
@@ -116,10 +116,50 @@
       "author": "",
       "published": "2026-12-06T19:12:34+00:00",
       "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "גדי איזנקוט הודיע לנשיא: הצלחתי להרכיב ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1827376/",
+      "author": "",
+      "published": "2026-12-06T19:13:28+00:00",
+      "angle": ""
+    },
+    {
+      "source": "srugim",
+      "title": "איזנקוט הודיע: עלה בידי להקים ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101017632-איזנקוט-הודיע-עלה-בידי-להקים-ממשלה",
+      "author": "",
+      "published": "2026-12-06T19:13:38+00:00",
+      "angle": ""
+    },
+    {
+      "source": "n12",
+      "title": "\"עלה בידי\": גדי איזנקוט הודיע לנשיא הרצוג שביכולתו להקים ממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-13e0dadc70a42a1032.htm",
+      "author": "",
+      "published": "2026-12-06T19:10:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn",
+      "title": "איזנקוט הודיע \"עלה בידי\": מתי תושבע הממשלה ומה צריך לקרות עד אז?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144349",
+      "author": "",
+      "published": "2026-12-07T07:41:09+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T12:09",
   "auto": true,
-  "updated_at": "2026-12-08T20:44",
-  "backfilled_at": "2026-12-08T20:44"
+  "updated_at": "2026-12-09T17:26",
+  "backfilled_at": "2026-12-10T10:37"
 }

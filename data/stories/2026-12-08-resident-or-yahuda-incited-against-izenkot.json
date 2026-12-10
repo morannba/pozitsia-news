@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -86,10 +86,20 @@
       "author": "",
       "published": "2026-12-08T07:00:39+00:00",
       "angle": ""
+    },
+    {
+      "source": "jns",
+      "title": "משטרת ישראל עצרה חשוד בהסתה לאלימות נגד פוליטיקאי",
+      "title_orig": "Israel Police detains suspect over incitement to violence against elected official",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/israel-police-detains-suspect-over-incitement-to-violence-against-elected-official",
+      "author": "",
+      "published": "2026-12-08T10:23:17+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T14:46",
   "auto": true,
-  "updated_at": "2026-12-08T20:44",
-  "backfilled_at": "2026-12-08T20:44"
+  "updated_at": "2026-12-09T09:18",
+  "backfilled_at": "2026-12-10T10:37"
 }

@@ -1,0 +1,125 @@
+{
+  "id": "2026-12-09-izinkot-meets-peretz-influencing-son",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-09",
+  "created": "2026-12-09T10:35",
+  "title": "איזנקוט נפגש עם מרים פרץ בניסיון להשפיע על בנה, ח״כ אליסף פרץ",
+  "tag": "פוליטי · ממשלה",
+  "summary_center": "גדי איזנקוט, יו”ר מפלגת ‘ישר’, נפגש עם מרים פרץ, אמו של חבר הכנסת אליסף פרץ. המטרה המוצהרת של הפגישה היא להשפיע על בנה לתמוך בממשלה או להתפטר מהכנסת.",
+  "summary_left": "",
+  "summary_right": "הפגישה מתרחשת רגע לפני ההשבעה.",
+  "summary_center_frame": "מקורות המרכז מדווחים על הפגישה ומציינים את המטרה המוצהרת של איזנקוט - להשפיע על מרים פרץ שתשכנע את בנה לתמוך בממשלה או שיפטר מהכנסת.",
+  "common": "כל המקורות מדווחים על הפגישה בין גדי איזנקוט ומרים פרץ ומציינים את הקשר המשפחתי ביניהם ואת המטרה המוצהרת של הפגישה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "מרים פרץ",
+    "אליסף פרץ",
+    "מפלגת ישר",
+    "כנסת ישראל",
+    "ממשלה"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 12,
+    "c": 26,
+    "r": 62,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1114594",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1396723"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "בניסיון להשפיע על בנה: גדי איזנקוט נפגש כעת עם מרים פרץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1396723",
+      "author": "",
+      "published": "2026-12-08T17:57:16+00:00",
+      "angle": "הכתבה מתמקדת בניסיון להשפיע על חבר הכנסת."
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט נפגש עם מרים פרץ, כדי שתשפיע על בנה לתמוך בממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rkcnxasexx",
+      "author": "",
+      "published": "2026-12-08T17:39:27+00:00",
+      "angle": "הכתבה מתארת את הפגישה כניסיון לגרום לחבר הכנסת לתמוך בממשלה או להתפטר."
+    },
+    {
+      "source": "srugim",
+      "title": "איזנקוט נפגש עם מרים פרץ כדי להשפיע על בנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018283-איזנקוט-נפגש-עם-מרים-פרץ-כדי-להשפיע-על",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-08T18:04:50+00:00",
+      "angle": "הכתבה מתארת את הפגישה כ'ניסיון אחרון' לפני ההשבעה."
+    },
+    {
+      "source": "israelhayom",
+      "title": "טרופר צפוי להתפטר, פרץ נפגש עם איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22015816",
+      "author": "",
+      "published": "2026-12-07T15:00:56+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jdn",
+      "title": "אליסף פרץ הודיע לאיזנקוט: אצביע נגד הקמת הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2783062/",
+      "author": "",
+      "published": "2026-12-09T18:31:35+00:00",
+      "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "אליסף פרץ הודיע לאיזנקוט: אצביע נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1835543/",
+      "author": "",
+      "published": "2026-12-09T18:01:33+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "יצחק פרץ לאייזנקוט: \"אני אצביע נגד הממשלה\"",
+      "title_orig": "Elyasaf Peretz to Eizenkot: \"I will vote against the government\"",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699927",
+      "author": "",
+      "published": "2026-12-09T18:03:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "אליסף פרץ הודיע לאיזנקוט כי יצביע נגד הממשלה בראשותו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+      "author": "",
+      "published": "2026-12-09T18:05:26+00:00",
+      "angle": ""
+    }
+  ],
+  "published_at": "2026-12-09T11:09",
+  "auto": true,
+  "updated_at": "2026-12-10T06:40",
+  "backfilled_at": "2026-12-10T10:37"
+}

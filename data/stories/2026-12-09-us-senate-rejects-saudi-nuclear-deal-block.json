@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-09-us-senate-rejects-saudi-nuclear-deal-block",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-09",
+  "created": "2026-12-09T10:11",
+  "title": "הסנאט האמריקני דחה ניסיון לחסום הסכם גרעין עם סעודיה",
+  "tag": "ביטחון · מזרח התיכון",
+  "summary_center": "הסנאט האמריקני דחה ניסיון של הדמוקרטים לחסום הסכם גרעין אזרחי בין ארצות הברית לסעודיה, שהוחתם בתקופת ממשל טראמפ. ההצעה נדחתה ברוב 50 מול 49 קולות, כאשר שלושה סנאטורים רפובליקנים הצטרפו לדמוקרטים בעד חסימת ההסכם. ההסכם מאפשר לסעודיה להעשיר אורניום בשטחה.",
+  "summary_left": "The Guardian מציין שההצבעה 'חוצה כמעט את הדרך' לאישור ההסכם, למרות אזהרות לגבי הסכמה שעלולה לאפשר לערב הסעודית לייצר נשק גרעיני אם איראן תפתח טיל גרעיני. הדמוקרטים ניסו לחסום את ההסכם.",
+  "summary_right": "Jerusalem Post ו-New York Post מתארים את הרוב הדחוק שהושג בהצבעה, תוך ציון נוכחות משפחות קורבנות 11 בספטמבר בגלריה במהלך ההצבעה. ערוץ 7 מציין כי ההסכם עשוי להיכנס לתוקף בשבוע הבא.",
+  "summary_center_frame": "ynet מדווח על הרוב הדחוק ועל האזהרות מפני מירוץ חימוש גרעיני במזרח התיכון. Israel National News מתמקד בחששות לגבי הפצת נשק גרעיני.",
+  "common": "כל המקורות מסכימים שהסנאט דחה ניסיון לחסום את ההסכם, ושההצבעה הייתה צמודה מאוד.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "סעודיה",
+    "איראן",
+    "הסנאט האמריקני",
+    "מוחמד בן סלמן",
+    "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 17,
+    "c": 16,
+    "r": 67,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/11/18/rk11gt49gbl/rk11gt49gbl_0_17_3000_1689_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/s1vctxug7l"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "ניסיונו של טראמפ לשיתוף טכנולוגיה גרעינית עם סעודיה מקודם בסנאט",
+      "title_orig": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+      "lang": "en",
+      "link": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+      "author": "",
+      "published": "2026-12-09T00:07:34+00:00",
+      "angle": "The Guardian מתמקד בהשלכות אפשריות של ההסכם על הפצת נשק גרעיני."
+    },
+    {
+      "source": "ynet",
+      "title": "על חודו של קול: סוכל ניסיון הדמוקרטים לבלום את הסכם הגרעין עם סעודיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1vctxug7l",
+      "author": "",
+      "published": "2026-12-09T01:52:07+00:00",
+      "angle": "ynet מציג את האירוע כהחלטה פוליטית צמודה עם השלכות אזוריות."
+    },
+    {
+      "source": "jpost",
+      "title": "הסנאט האמריקאי דחה בקושי ניסיון לעצור עסקה גרעינית של טראמפ עם סעודיה",
+      "title_orig": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-917565",
+      "author": "",
+      "published": "2026-12-09T01:49:47+00:00",
+      "angle": "Jerusalem Post מתאר את האירוע כניצחון לממשל טראמפ תוך ציון התנגדות מצד משפחות קורבנות."
+    },
+    {
+      "source": "inn",
+      "title": "הסנאט האמריקני דחה ניסיון לבלום את הסכם הגרעין עם סעודיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1144647",
+      "author": "",
+      "published": "2026-12-09T01:42:08+00:00",
+      "angle": "ערוץ 7 מתמקד בהיבט הדתי-לאומי של ההסכם ובהתניות הפוליטיות שלו."
+    },
+    {
+      "source": "nypost",
+      "title": "הסנאט דחה ניסיון לחסום עסקת גרעין בין טראמפ לסעודיה",
+      "title_orig": "Senate rejects effort to block Trump’s proposed Saudi Arabia nuclear deal",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/08/us-news/senate-shoots-down-trumps-proposed-saudi-arabia-nuclear-deal/",
+      "author": "Associated Press",
+      "published": "2026-12-09T00:24:21+00:00",
+      "angle": "New York Post מתאר את ההצבעה כאישור להסכם בין טראמפ לסעודים."
+    },
+    {
+      "source": "inn_en",
+      "title": "הסנאט האמריקאי אישר הסכם גרעיני בין טראמפ לסעודיה למרות חששות",
+      "title_orig": "US Senate clears path for Trump's Saudi nuclear deal despite proliferation concerns",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699832",
+      "author": "",
+      "published": "2026-12-09T02:11:20+00:00",
+      "angle": "Israel National News מדגיש את החששות מפני הפצת נשק גרעיני בעקבות ההסכם."
+    }
+  ],
+  "published_at": "2026-12-09T11:09",
+  "auto": true,
+  "updated_at": "2026-12-09T18:41",
+  "backfilled_at": "2026-12-10T10:36"
+}

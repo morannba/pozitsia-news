@@ -13,13 +13,13 @@
   "dispute": "ההבדל העיקרי הוא במיקוד: מקורות המרכז מתמקדים בהשלכות הפוליטיות של ההצהרה, בעוד שמקור שמאל מדגיש את הסיכון האישי לעבאס.",
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 67,
-    "r": 0,
+    "l": 40,
+    "c": 40,
+    "r": 20,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 2,
-      "right": 0
+      "right": 1
     }
   },
   "image": {
@@ -57,6 +57,26 @@
       "author": "",
       "published": "2026-11-28T18:34:46+00:00",
       "angle": "מעריב: מציג את ההצהרה כהתפתחות צפויה, ומדגיש את ההשלכות הפוליטיות."
+    },
+    {
+      "source": "haaretz",
+      "title": "מנסור עבאס הגדיר את חמאס ארגון טרור: \"תמיד ימצאו סיבות לדחוק אותנו לשוליים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-11-28/ty-article/.premium/000001a2-1bca-d809-adef-7bee23aa0000",
+      "author": "",
+      "published": "2026-11-28T18:40:22+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "אבו-ראם מהתנועה הערבית המשותפת מתגונן אחרי שהכריז לראשונה על חמאס כארגון טרור",
+      "title_orig": "'I gave nothing away for free': Ra'am's Abbas defends declaring Hamas terrorist org. for first time",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916440",
+      "author": "",
+      "published": "2026-11-29T11:59:24+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-29T10:14",
@@ -64,5 +84,7 @@
     "מנסור עבאס",
     "רע\"ם",
     "חמאס"
-  ]
+  ],
+  "updated_at": "2026-12-09T09:49",
+  "backfilled_at": "2026-12-09T09:49"
 }

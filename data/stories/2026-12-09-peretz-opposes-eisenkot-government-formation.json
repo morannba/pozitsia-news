@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-09-peretz-opposes-eisenkot-government-formation",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-09",
+  "created": "2026-12-09T22:43",
+  "title": "ח״כ אליסף פרץ הודיע נגד הקמת ממשלת איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "summary_center": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
+  "summary_left": "המקורות מציינים כי ההתנגדות של פרץ קשורה לכך שהממשלה החדשה נשענת על קולות של מי שלא מכירים בחמאס כארגון טרור, וכי הוא הזהיר מפני כך בישיבת הזום הסוערת של 'ישר'.",
+  "summary_right": "המקורות מציינים כי פרץ בוחר להישאר ולהצביע נגד הממשלה של יו״ר מפלגתו, בניגוד לחילי טרופר שהתפטר. כמו כן, ראש הממשלה לשעבר בנימין נתניהו קרא לו לא להתנגד אלא לתמוך.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות",
+  "common": "כל המקורות מדווחים על התנגדות ח״כ פרץ להקמת הממשלה בראשות איזנקוט ועל ניסיונות השכנוע מצד האחרון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אליסף פרץ",
+    "גדי איזנקוט",
+    "חילי טרופר",
+    "בנימין נתניהו",
+    "חמאס",
+    "מפלגת ישר"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 20,
+    "c": 30,
+    "r": 50,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-5bfb-dae2-a9af-7ffb50670000/b1/90/ca2f99ce42dbbf53356110bf124e/432182-3.jpg?precrop=2400,1395,x0,y142&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "אליסף פרץ הודיע לאיזנקוט כי יצביע נגד הממשלה בראשותו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+      "author": "מיכאל האוזר טוב",
+      "published": "2026-12-09T18:05:26+00:00",
+      "angle": "הארץ מתמקד בהצהרותיו של פרץ לפני ההכרזה על הקמת הממשלה."
+    },
+    {
+      "source": "maariv",
+      "title": "ח\"כ אליסף פרץ יצביע מחר נגד הקמת ממשלתו של גדי איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397072",
+      "author": "",
+      "published": "2026-12-09T18:04:16+00:00",
+      "angle": "מעריב מציג את האירוע כהודעה של ח״כ על הצבעתו השלילית."
+    },
+    {
+      "source": "jdn",
+      "title": "אליסף פרץ הודיע לאיזנקוט: אצביע נגד הקמת הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2783062/",
+      "author": "יענקי גולדברג",
+      "published": "2026-12-09T18:31:35+00:00",
+      "angle": "JDN מדגיש את האתגר שההתנגדות מהווה לאיזנקוט ואת העובדה שנתניהו קרא לו לתמוך."
+    },
+    {
+      "source": "srugim",
+      "title": "מכה קשה לאיזנקוט: הח\"כ ממפלגתו יצביע נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018394-מכה-קשה-לאיזנקוט-החכ-ממפלגתו-יצביע-נגד",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-09T18:05:32+00:00",
+      "angle": "הסרוגים מתארים את ההתנגדות של פרץ כמכה קשה לאיזנקוט."
+    },
+    {
+      "source": "c14",
+      "title": "אליסף פרץ הודיע לאיזנקוט: אצביע נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1835543/",
+      "author": "תהילה צ'קול",
+      "published": "2026-12-09T18:01:33+00:00",
+      "angle": "ערוץ 14 מדגיש את ההבדל בין התפטרות לבין הצבעה נגד ומציין כי פרץ הזהיר מפני ממשלת מיעוט."
+    },
+    {
+      "source": "jpost",
+      "title": "יאשר יצחק פרץ הודיע שיצביע נגד הממשלה בראשות אייזנקוט",
+      "title_orig": "Yashar MK Elyasaf Peretz announces he will vote against Eisenkot-led government",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
+      "author": "",
+      "published": "2026-12-09T18:14:19+00:00",
+      "angle": "The Jerusalem Post מתאר את האירוע כהודעה של ח״כ על התנגדותו להקמת הממשלה."
+    },
+    {
+      "source": "ynet",
+      "title": "אליסף פרץ לאיזנקוט: אצביע נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyxh51pgme",
+      "author": "",
+      "published": "2026-12-09T18:01:17+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "יצחק פרץ לאייזנקוט: \"אני אצביע נגד הממשלה\"",
+      "title_orig": "Elyasaf Peretz to Eizenkot: \"I will vote against the government\"",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699927",
+      "author": "",
+      "published": "2026-12-09T18:03:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "דיווח: ח\"כ אליסף פרץ (ישר) דורש בחירות לאחר הקמת ממשלת מיעוט, או שיצביע נגדה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711228/",
+      "author": "",
+      "published": "2026-12-07T12:05:22+00:00",
+      "angle": ""
+    },
+    {
+      "source": "bbc",
+      "title": "הפרלמנט הישראלי צפוי לאשר ממשלה חדשה: אייזנקוט יחליף את נתניהו כראש הממשלה",
+      "title_orig": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+      "author": "",
+      "published": "2026-12-10T05:49:20+00:00",
+      "angle": ""
+    }
+  ],
+  "published_at": "2026-12-09T22:51",
+  "auto": true,
+  "updated_at": "2026-12-10T10:37",
+  "backfilled_at": "2026-12-10T10:37"
+}

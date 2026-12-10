@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-10-colombia-president-drone-attack",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-10",
+  "created": "2026-12-10T06:45",
+  "title": "ניסיון חיסול: נשיא קולומביה היה מטרת תקיפה באמצעות רחפן",
+  "tag": "חדשות בינלאומיות · דרום אמריקה",
+  "summary_center": "בתאריך 10 בדצמבר 2026, התרחש אירוע בעיר פסטו בקולומביה בו נהרג אדם ואיש נפצע. הנשיא אבלארדו דה לה אספרייה טען כי מדובר בניסיון חיסול באמצעות רחפן חמוש והגדיר את האירוע כ'מתקפת טרור'. מזכיר המדינה האמריקני מרקו רוביו הביע את דאגתו.",
+  "summary_left": "הנשיא אבלארדו דה לה אספרייה פנה ישירות ל'נרקוטרוריסטים' בהצהרה וטען כי הם אינם מצליחים 'להפחיד' אותו. ה-New York Times מדווח על האירוע כניסיון חיסול.",
+  "summary_right": "Fox News מתאר את האירוע כ'ניסיון חיסול'. הכותרת של Fox News מדגישה את העובדה שהנשיא שרד את הפיצוץ. הכתבה מזכירה אירועים נוספים בעולם.",
+  "summary_center_frame": "DW מדווחת על האירוע כ'מתקפת רחפן' בה נהרגו פצועים. הדיווח מציין כי הנשיא דה לה אספרייה הגדיר את האירוע כ'מתקפת טרור'.",
+  "common": "כל המקורות מדווחים על אירוע בו נפגע אדם וטוענים שהנשיא היה המטרה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אבלארדו דה לה אספרייה",
+    "מרקו רוביו",
+    "פסטו",
+    "קולומביה",
+    "ארצות הברית",
+    "זלנסקי"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+      "author": "Annie Correal",
+      "published": "2026-12-10T03:05:39+00:00",
+      "angle": "ה-New York Times מתמקד בניסיון החיסול והצהרת הנשיא."
+    },
+    {
+      "source": "dw",
+      "title": "Colombia president says he was targeted by drone strike",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+      "author": "",
+      "published": "2026-12-10T04:04:00+00:00",
+      "angle": "DW מדווחת על האירוע כמתקפת טרור תוך ציטוט הצהרות של גורמים רשמיים."
+    },
+    {
+      "source": "fox",
+      "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+      "author": "",
+      "published": "2026-12-09T23:21:04+00:00",
+      "angle": "Fox News מדגישה את ניסיון החיסול המוצלח ומשלבת אירועים בינלאומיים נוספים."
+    }
+  ],
+  "published_at": "2026-12-10T06:47",
+  "auto": true,
+  "backfilled_at": "2026-12-10T10:36"
+}

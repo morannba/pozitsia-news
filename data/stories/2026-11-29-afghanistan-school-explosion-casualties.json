@@ -13,13 +13,13 @@
   "dispute": "הדגש של The Guardian על ההיבטים האנושיים והרגשיים של האירוע, בניגוד לדיווח היבש יותר של ה-BBC.",
   "disagreement": 3,
   "bias": {
-    "l": 50,
-    "c": 50,
-    "r": 0,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 0
+      "right": 1
     }
   },
   "image": {
@@ -47,10 +47,22 @@
       "author": "",
       "published": "2026-11-28T14:10:01+00:00",
       "angle": "BBC מציג דיווח ענייני המתמקד בפרטים העובדתיים של האירוע, תוך ציטוט גורמים רשמיים."
+    },
+    {
+      "source": "fox",
+      "title": "פיצוץ ליד בית ספר באפגניסטן: לפחות 10 הרוגים ועשרות פצועים",
+      "title_orig": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+      "author": "",
+      "published": "2026-11-28T15:25:06+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-11-29T10:14",
   "entities": [
     "אפגניסטן"
-  ]
+  ],
+  "updated_at": "2026-12-09T09:49",
+  "backfilled_at": "2026-12-09T09:49"
 }
