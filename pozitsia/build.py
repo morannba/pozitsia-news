@@ -120,13 +120,43 @@ def framing(s, srcs, big=False):
             f'{side("right", "איך הימין מציג", rgt)}</div>')
 
 
-def blindspot(b):
-    c = b["count"]
-    if c["left"] and not c["right"]:
-        return '<span class="blind">⚠ סוקר רק בצד שמאל ובמרכז</span>'
-    if c["right"] and not c["left"]:
-        return '<span class="blind">⚠ סוקר רק בצד ימין ובמרכז</span>'
-    return ""
+BS_LABEL = {("absence", "left"): "⚠ נקודה עיוורת: השמאל לא דיווח", ("absence", "right"): "⚠ נקודה עיוורת: הימין לא דיווח",
+            ("volume", "left"): "סוקר בעיקר בימין", ("volume", "right"): "סוקר בעיקר בשמאל",
+            ("one_sided", "left"): "לא סוקר בכלי השמאל שבמעקב", ("one_sided", "right"): "לא סוקר בכלי הימין שבמעקב"}
+GAPS = ("absence", "volume", "one_sided")
+
+
+def blindspot(s):
+    """Label from pozitsia.method.evaluate (base rates, not a bare yes/no count). Empty when no gap."""
+    b = s.get("_bs") or {}
+    lab = BS_LABEL.get((b.get("kind"), b.get("missing")))
+    return f'<span class="blind">{lab}</span>' if lab else ""
+
+
+def blindspot_explain(s, srcs):
+    """One plain paragraph on the story page: who covered, who was active and silent, how likely by chance."""
+    b = s.get("_bs") or {}
+    if b.get("kind") not in GAPS:
+        return ""
+    names = lambda ids: ", ".join(srcs[o]["name"] for o in ids if o in srcs) or "אף אחד"
+    quiet = b["sides"][b["missing"]]
+    heavy = b["sides"]["right" if b["missing"] == "left" else "left"]
+    side_he = {"left": "משמאל", "right": "מימין"}
+    txt = (f"דיווחו {side_he['right' if b['missing'] == 'left' else 'left']}: {names(heavy['covered'])}. "
+           f"כלי התקשורת {side_he[b['missing']]} שפעלו באותו יום: {names(quiet['covered'] + quiet['silent'])}, "
+           f"ומתוכם דיווחו: {names(quiet['covered'])}.")
+    if b["kind"] in ("absence", "one_sided"):
+        pct = b.get("p_chance", 0) * 100
+        txt += f" לפי שיעורי הסיקור הרגילים שלהם, הסיכוי שכולם פספסו את האירוע במקרה הוא {pct:.0f}%."
+        if b["kind"] == "one_sided":
+            txt += " זה סיכוי גבוה מדי כדי לקבוע שמדובר בנקודה עיוורת, ולכן אנחנו מציגים רק את העובדה."
+    else:
+        txt += (f" בדרך כלל הם מסקרים {quiet['expected']:.1f} מאירועים כאלה בממוצע, והפעם דיווחו "
+                f"{len(quiet['covered'])}.")
+    if b.get("shabbat"):
+        txt += " האירוע התחיל בשבת, ולכן כלי תקשורת שלא מפרסמים בשבת לא נספרו."
+    return (f'<div class="card" style="padding:12px 16px">{blindspot(s)}<p class="note" style="margin:6px 0 0">{esc(txt)} '
+            f'<a href="/about.html#blindspots">איך זה מחושב</a></p></div>')
 
 
 def pills(sources, srcs, limit=6):
@@ -308,7 +338,7 @@ def story_card(s, srcs, lead=False):
            '<div class="card-noimg"></div>')
     return f"""<a class="story-card{' lead' if lead else ''}" href="{url_story(s)}">{pic}
 <div class="card-body">
- <div class="card-head"><div class="card-meta"><span class="card-tag">{esc(s['tag'])}</span><span class="card-dot"></span><span class="card-time">{time_label(s)}</span>{blindspot(s['bias'])}</div>
+ <div class="card-head"><div class="card-meta"><span class="card-tag">{esc(s['tag'])}</span><span class="card-dot"></span><span class="card-time">{time_label(s)}</span>{blindspot(s)}</div>
  <h2 class="card-title">{esc(s['title'])}</h2>
  <p class="card-sum"><b>בקצרה:</b> {esc(s.get('summary_center', ''))}</p></div>
  {coverage(s, srcs)}
@@ -356,7 +386,7 @@ def render_story(s, srcs):
 <div class="hero-overlay"><div class="hero-inner"><div class="hero-date">{heb_date(s['date'])} · {esc(s['tag'])}</div><h1 class="hero-title">{esc(s['title'])}</h1></div></div></div>
 <main id="main"><div class="page"><article>
 {story_topics(s)}<div class="card first">{coverage(s, srcs, big=True)}</div>
-{f'<div class="card" style="padding:10px 16px">{blindspot(b)}</div>' if blindspot(b) else ''}
+{blindspot_explain(s, srcs)}
 {f'<div class="card">{framing(s, srcs, big=True)}</div>' if (s.get("summary_left") or s.get("summary_right") or center_frame(s, srcs)) else ''}
 <div class="card consensus"><div><div class="c-ok">✓ משותף לכל המקורות</div><div class="c-text">{esc(s['common'])}</div></div>
 <div><div class="c-no">✕ נקודת המחלוקת</div><div class="c-text">{esc(s['dispute'])}</div></div></div>
@@ -439,14 +469,15 @@ def story_row(s):
     lead = max(("left", "שמאל"), ("center", "מרכז"), ("right", "ימין"), key=lambda k: c[k[0]])
     pct = {"left": s["bias"]["l"], "center": s["bias"]["c"], "right": s["bias"]["r"]}[lead[0]]
     return f"""<a class="srow" href="{url_story(s)}">{thumb}<div class="srow-txt"><div class="srow-meta">{esc(s.get('tag', ''))} · {time_label(s)}</div>
-<div class="srow-title">{esc(s['title'])}</div><div class="srow-cov">{mini_bar(s['bias'])}<span>{pct}% {lead[1]} · {len(s['sources'])} מקורות</span>{blindspot(s['bias'])}</div></div></a>"""
+<div class="srow-title">{esc(s['title'])}</div><div class="srow-cov">{mini_bar(s['bias'])}<span>{pct}% {lead[1]} · {len(s['sources'])} מקורות</span>{blindspot(s)}</div></div></a>"""
 
 
 def blindspots(stories, days=7):
     cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
     recent = [s for s in stories if s["date"] >= cutoff]
-    right_only = [s for s in recent if s["bias"]["count"]["right"] and not s["bias"]["count"]["left"]]
-    left_only = [s for s in recent if s["bias"]["count"]["left"] and not s["bias"]["count"]["right"]]
+    gap = lambda s, side: (s.get("_bs") or {}).get("kind") in GAPS and s["_bs"].get("missing") == side
+    right_only = [s for s in recent if gap(s, "left")]   # the left did not report: "only the right reported"
+    left_only = [s for s in recent if gap(s, "right")]
     return left_only, right_only
 
 
@@ -459,7 +490,7 @@ def blindspot_box(stories):
                        for s in items[:3]) or '<span class="note">אין השבוע</span>'
         return f'<div class="bs-col {cls}"><div class="bs-head">{label}</div>{rows}</div>'
     return f"""<div class="sidebar-block"><div class="col-label"><span class="col-label-text">👁 נקודות עיוורות</span><div class="col-label-line"></div></div>
-<div class="bs-box"><p class="bs-intro">סיפורים שרק צד אחד של המפה סיקר השבוע.</p>
+<div class="bs-box"><p class="bs-intro">סיפורים שצד אחד של המפה סיקר והצד השני לא, השבוע.</p>
 {col(right_only, "bs-r", "רק הימין דיווח")}{col(left_only, "bs-l", "רק השמאל דיווח")}
 <a class="bs-all" href="/blindspot.html">לכל הנקודות העיוורות ←</a></div></div>"""
 
@@ -472,10 +503,11 @@ def render_blindspot(stories):
     desc = "סיפורים שרק צד אחד של התקשורת הישראלית סיקר: מה הימין לא סיפר, ומה השמאל לא סיפר. מתעדכן כל כמה שעות."
     return head("נקודות עיוורות: מה צד אחד לא סיפר לכם | פוזיציה", desc, "/blindspot.html") + nav("bs") + f"""
 <main id="main" class="text-page" style="max-width:860px"><h1>👁 נקודות עיוורות</h1>
-<p>סיפורים מ-30 הימים האחרונים שסוקרו רק בצד אחד של המפה. אם אתם קוראים בעיקר צד אחד, את אלה כנראה פספסתם.</p>
+<p>סיפורים מ-30 הימים האחרונים שצד אחד של המפה סיקר והצד השני כמעט לא. אם אתם קוראים בעיקר צד אחד, את אלה כנראה פספסתם.</p>
 <div class="share" style="margin:10px 0 18px"><button data-share>שיתוף</button></div>
-{sec(right_only, "רק הימין דיווח", "סוקר בכלי תקשורת מימין (ולפעמים במרכז), ולא באף כלי תקשורת משמאל.")}
-{sec(left_only, "רק השמאל דיווח", "סוקר בכלי תקשורת משמאל (ולפעמים במרכז), ולא באף כלי תקשורת מימין.")}</main>""" + footer()
+{sec(right_only, "הימין סיקר, השמאל כמעט לא", "דווח בכמה כלי תקשורת מימין, ובכלי התקשורת משמאל לא דווח או דווח הרבה פחות מהרגיל.")}
+{sec(left_only, "השמאל סיקר, הימין כמעט לא", "דווח בכמה כלי תקשורת משמאל, ובכלי התקשורת מימין לא דווח או דווח הרבה פחות מהרגיל.")}
+<p class="note">סיפור נכנס לכאן רק אם דיווחו עליו לפחות 4 כלי תקשורת ישראליים, 3 מהם בצד אחד, ואף כלי מהצד השני שפעל באותו יום לא דיווח. הוא נקרא "נקודה עיוורת" רק אם הסיכוי שזה קרה במקרה נמוך מ-5%. בכל סיפור מוצג החישוב. <a href="/about.html#blindspots">כך זה מחושב</a>.</p></main>""" + footer()
 
 
 def render_topic(name, items):
@@ -724,23 +756,52 @@ def render_archive(stories):
         f'<main id="main" class="text-page"><h1>ארכיון</h1>{"".join(out)}</main>' + footer()
 
 
+LEAN5_HE = {"left": "שמאל", "center-left": "מרכז-שמאל", "center": "מרכז", "center-right": "מרכז-ימין", "right": "ימין"}
+SECTOR_HE = {"general": "כללי", "religious-zionist": "דתי-לאומי", "haredi": "חרדי", "arab": "ערבי",
+             "international": "בינלאומי", "israeli-english": "ישראלי באנגלית"}
+CONF_HE = {"high": "גבוהה", "medium": "בינונית", "low": "נמוכה"}
+
+
 def render_about():
     srcs = sources_config()
-    rows = "".join(f'<tr><td>{esc(s["name"])}</td><td><span class="lean {s["lean"]}">{LEAN_HE[s["lean"]]}</span></td></tr>'
-                   for s in srcs["sources"])
+    from .method import SETTINGS as M
+    rows = "".join(
+        f'<tr><td>{esc(s["name"])}</td><td><span class="lean {s["lean"]}">{LEAN5_HE.get(s.get("lean5", s["lean"]), "")}</span></td>'
+        f'<td>{SECTOR_HE.get(s.get("sector", "general"), "")}</td><td>{CONF_HE.get(s.get("confidence", ""), "")}</td></tr>'
+        for s in srcs["sources"] if s.get("feeds") or s.get("site"))
     inst = "".join(f'<li><b>{esc(i["name"])}</b>, {esc(i["full"])}</li>' for i in srcs.get("institutes", []))
-    return head("איך זה עובד | פוזיציה", "איך פוזיציה בוחרת סיפורים, מסכמת אותם ומחשבת את פס הנטייה.", "/about.html") + nav("about") + f"""
+    return head("איך זה עובד | פוזיציה", "איך פוזיציה בוחרת סיפורים, מסכמת אותם, מחשבת את פס הנטייה ומזהה נקודות עיוורות.", "/about.html") + nav("about") + f"""
 <main id="main" class="text-page"><h1>איך פוזיציה עובדת</h1>
-<p>כל בוקר אנחנו אוספים את הכתבות האחרונות מכלי התקשורת המרכזיים בישראל ומכלי תקשורת בינלאומיים באנגלית (שמתורגמות לעברית), ומחפשים את האירועים שהכי הרבה כלי תקשורת, משני צידי המפה, מדווחים עליהם.</p>
+<p>כל כמה שעות אנחנו אוספים את הכתבות האחרונות מכלי התקשורת בישראל ומכלי תקשורת בינלאומיים (שמתורגמות לעברית), ומחפשים את האירועים שהכי הרבה כלי תקשורת, משני צידי המפה, מדווחים עליהם.</p>
+<h2>שלושה עקרונות</h2><ul>
+<li><b>נטייה, אמינות ואיכות הן שלושה דברים נפרדים.</b> כלי תקשורת יכול לנטות לצד אחד ולדווח בדייקנות, ולהפך.</li>
+<li><b>כל סימון ניתן להסבר ולשחזור.</b> פס הנטייה והנקודות העיוורות נספרים מטבלאות ונתונים שמפורסמים כאן, לא מניחוש של מודל.</li>
+<li><b>בינה מלאכותית מסכמת, לא שופטת.</b> המודל כותב את הסיכומים ומאשר אילו כתבות עוסקות באותו אירוע. הוא לא קובע את הנטייה של אף כלי תקשורת ולא מכריז על נקודה עיוורת.</li></ul>
 <h2>מה יש בכל סיפור</h2><ul>
 <li><b>סיכום עובדתי</b> של מה שקרה, רק עובדות שמופיעות ברוב הכתבות.</li>
 <li><b>איך השמאל ואיך הימין מציגים</b> את האירוע, על סמך הכתבות של המקורות מכל צד.</li>
 <li><b>מה מוסכם ומה במחלוקת</b> בין המקורות.</li>
 <li><b>קישור לכל כתבה</b> במקור. אנחנו לא מעתיקים כתבות, רק מסכמים ומפנים.</li></ul>
-<h2>פס הנטייה</h2><p>הפס מראה כמה מהמקורות שסיקרו את הסיפור נוטים שמאלה, למרכז או ימינה. הוא נספר אוטומטית לפי הטבלה למטה, ולא לפי ניחוש של מודל. כשסיפור מסוקר רק בצד אחד של המפה, מופיע סימון ⚠.</p>
-<h2>בינה מלאכותית</h2><p>הסיכומים נכתבים אוטומטית בעזרת מודל בינה מלאכותית, על סמך הכתבות המקושרות בלבד, ועוברים בדיקות איכות אוטומטיות לפני פרסום. המודל יכול לטעות, ולכן כל סיפור מקשר לכתבות המקור. אם מצאתם טעות, נשמח לתיקון.</p>
-<h2 id="sources">המקורות ונטייתם</h2><p>הנטייה היא הערכה כללית של הקו המערכתי של כלי התקשורת, לא של כל כתב או כתבה. אצל כלי התקשורת הבינלאומיים, הנטייה מתייחסת לקו שלהם בסיקור ישראל והמזרח התיכון.</p>
-<table class="src"><tr><th>מקור</th><th>נטייה</th></tr>{rows}</table>
+<h2>איך כתבות מקובצות לסיפור</h2><p>כתבות נחשבות לאותו סיפור אם הן מדווחות על אותה פעולה, של אותם גורמים, באותו מועד. התאמה ראשונית נעשית לפי מילים משותפות, ומודל מקומי מאשר כל כתבה. כתבה שייכת לסיפור אחד בלבד. מאמרי דעה וטורים מוצגים, אבל לא נספרים כסיקור חדשותי.</p>
+<h2>פס הנטייה</h2><p>הפס מראה כמה מהמקורות שסיקרו את הסיפור נוטים שמאלה, למרכז או ימינה. הוא נספר אוטומטית לפי הטבלה למטה.</p>
+<h2 id="blindspots">נקודות עיוורות</h2>
+<p>בישראל יש יותר כלי תקשורת דיגיטליים בצד הימני של המפה מאשר בשמאלי, ולכן ספירה פשוטה תמיד תראה ש"השמאל לא סיקר". במקום זה אנחנו בודקים אם השתיקה של צד אחד חריגה ביחס להרגלים שלו:</p>
+<ol>
+<li>לכל כלי תקשורת מחשבים שיעור סיקור בסיסי: באיזה חלק מהסיפורים של {M["window_days"]} הימים האחרונים הוא דיווח, מתוך הימים שבהם פעל.</li>
+<li>סיפור נבדק רק אם דיווחו עליו לפחות {M["min_israeli"]} כלי תקשורת ישראליים, ולפחות {M["min_heavy_side"]} מהם מאותו צד.</li>
+<li>אם אף כלי מהצד השני שפעל באותו יום לא דיווח, מחשבים את הסיכוי שכולם פספסו במקרה (מכפלת הסיכויים של כל אחד לא לסקר).</li>
+<li>אם הסיכוי נמוך מ-{int(M["p_absence"] * 100)}%, הסיפור מסומן "נקודה עיוורת". אחרת הוא מסומן רק "לא סוקר בכלי הצד השני שבמעקב", והחישוב מוצג.</li>
+<li>הסימון נקבע {M["settle_hours"]} שעות אחרי הדיווח הראשון, כדי לתת לכלי תקשורת לדווח באיחור. אירוע שהתחיל בשבת לא נספר מול כלי תקשורת שלא מפרסמים בשבת.</li>
+<li>כלי תקשורת בינלאומיים לא נכנסים לחישוב, כי הנטייה שלהם מתייחסת ליחס לישראל ולא למפה הפוליטית הישראלית.</li></ol>
+<p>הבדל בזווית, כשכל הצדדים דיווחו אבל הציגו את האירוע אחרת, הוא לא נקודה עיוורת. הוא מוצג בכל סיפור תחת "נקודת המחלוקת".</p>
+<h2 id="sources">המקורות ונטייתם</h2><p>הנטייה היא הערכה של הקו המערכתי הכללי, לא של כל כתב או כתבה. היא נקבעת לפי ארבעה צירים: ביטחון וסכסוך, ממשלה ומערכת המשפט, דת ומדינה, וקהל ובעלות. רמת הביטחון אומרת כמה הסיווג מבוסס: כשהיא נמוכה, "מרכז-שמאל" או "מרכז-ימין" נספרים כמרכז בחישוב הנקודות העיוורות.</p>
+<table class="src"><tr><th>מקור</th><th>נטייה</th><th>מגזר</th><th>ביטחון בסיווג</th></tr>{rows}</table>
+<h2>מגבלות</h2><ul>
+<li>אנחנו רואים רק כתבות שמופיעות בפידים (RSS) של כלי התקשורת. כתבה שלא הופיעה שם נראית אצלנו כאילו לא פורסמה.</li>
+<li>אנחנו לא יודעים איפה כתבה הוצבה באתר (ראשית או משנית), ולכן לא מודדים בולטות.</li>
+<li>הודעות של דובר צה"ל והצנזורה גורמות לכתבות ביטחון להיראות דומות בכל כלי התקשורת. דמיון כזה הוא לא הסכמה.</li>
+<li>המודל המקומי יכול לטעות בתרגום, בשיוך כתבה לסיפור ובניסוח המסגור. לכן כל סיפור מקשר לכתבות המקור.</li></ul>
+<h2>בינה מלאכותית</h2><p>הסיכומים נכתבים אוטומטית בעזרת מודל בינה מלאכותית, על סמך הכתבות המקושרות בלבד, ועוברים בדיקות איכות אוטומטיות לפני פרסום. אם מצאתם טעות, נשמח לתיקון.</p>
 <h2>תמונת מצב שבועית</h2><p>פעם בשבוע אנחנו משווים בין פרסומים של מכוני מחקר על נושא אחד:</p><ul>{inst}</ul>
 </main>""" + footer()
 
@@ -830,11 +891,11 @@ def render_data(stories, srcs):
         tiles = [t for t in tiles if t[1] != "כתבות בארכיון"]
     tiles_html = "".join(f'<div class="stat"><b>{n:,}</b><span>{esc(t)}</span></div>' for n, t in tiles)
 
-    blind = [s for s in stories if bool(s["bias"]["count"]["left"]) != bool(s["bias"]["count"]["right"])][:8]
+    blind = [s for s in stories if (s.get("_bs") or {}).get("kind") in GAPS][:8]
     blind_html = "".join(
         f'<a class="archive-item" href="{url_story(s)}">{esc(s["title"])}<br><span class="note">'
-        f'{"סוקר רק בשמאל ובמרכז" if s["bias"]["count"]["left"] else "סוקר רק בימין ובמרכז"} · {heb_date(s["date"])}</span></a>'
-        for s in blind) or '<p class="note">אין כרגע סיפורים שסוקרו רק בצד אחד.</p>'
+        f'{BS_LABEL[(s["_bs"]["kind"], s["_bs"]["missing"])]} · {heb_date(s["date"])}</span></a>'
+        for s in blind) or '<p class="note">אין כרגע סיפורים שסוקרו בעיקר בצד אחד.</p>'
 
     ents = entity_stats(stories)[:12]
     ent_rows = "".join(
@@ -1000,6 +1061,8 @@ c.querySelector('.xp-copy').addEventListener('click',function(){{var t=c.querySe
 def main():
     srcs = sources_by_id()
     stories = [s for s in load_all(STORIES) if s.get("type") == "story" and s.get("status") != "hidden"]
+    from .method import evaluate_all
+    evaluate_all(stories)
     analyses = load_all(ANALYSES)
     SITE.mkdir(exist_ok=True)
 

@@ -6,6 +6,7 @@ from collections import Counter
 
 from .common import http_get, log, short_hash, slugify_en, sources_by_id, strip_html
 from .llm import generate_json
+from .method import article_kind
 
 META_RE = r"""<meta[^>]+(?:property|name)=["']{name}["'][^>]+content=["']([^"']+)["']"""
 META_RE2 = r"""<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']{name}["']"""
@@ -157,7 +158,15 @@ def make_story(cluster):
     order = {"left": 0, "center": 1, "right": 2}
     srcs = sources_by_id()
     articles.sort(key=lambda a: order.get(srcs.get(a["source"], {}).get("lean"), 1))
-    articles = articles[:8]
+    if len(articles) > 8:
+        # take the 8 in turns from each side, so a long list never cuts one side off the end
+        lanes = [[a for a in articles if srcs.get(a["source"], {}).get("lean", "center") == k] for k in order]
+        pick = []
+        while len(pick) < 8 and any(lanes):
+            for lane in lanes:
+                if lane and len(pick) < 8:
+                    pick.append(lane.pop(0))
+        articles = sorted(pick, key=lambda a: order.get(srcs.get(a["source"], {}).get("lean"), 1))
     res = generate_json(build_prompt(articles), system=SYSTEM)
     res = fact_check(res, articles)
 
@@ -209,6 +218,7 @@ def make_story(cluster):
             "author": a.get("author", ""),
             "published": a.get("published"),
             "angle": angles.get(i, ""),
+            "kind": article_kind(a["link"], a.get("title_orig") or a["title"], a["source"]),
         } for i, a in enumerate(articles)],
     }
     if not story["summary_center"]:
