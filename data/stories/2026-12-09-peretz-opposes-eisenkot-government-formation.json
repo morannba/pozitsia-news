@@ -22,13 +22,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 16,
-    "r": 67,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
       "left": 1,
-      "center": 1,
-      "right": 4
+      "center": 2,
+      "right": 5
     }
   },
   "image": {
@@ -96,8 +96,30 @@
       "author": "",
       "published": "2026-12-09T18:14:19+00:00",
       "angle": "The Jerusalem Post מתאר את האירוע כהודעה של ח״כ על התנגדותו להקמת הממשלה."
+    },
+    {
+      "source": "ynet",
+      "title": "אליסף פרץ לאיזנקוט: אצביע נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyxh51pgme",
+      "author": "",
+      "published": "2026-12-09T18:01:17+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "יצחק פרץ לאייזנקוט: \"אני אצביע נגד הממשלה\"",
+      "title_orig": "Elyasaf Peretz to Eizenkot: \"I will vote against the government\"",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699927",
+      "author": "",
+      "published": "2026-12-09T18:03:00+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T22:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-10T06:40",
+  "backfilled_at": "2026-12-10T06:40"
 }

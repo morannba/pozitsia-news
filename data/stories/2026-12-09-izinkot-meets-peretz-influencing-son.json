@@ -22,13 +22,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 0,
-    "c": 40,
-    "r": 60,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 2,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -86,10 +86,40 @@
       "author": "",
       "published": "2026-12-09T18:31:35+00:00",
       "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "אליסף פרץ הודיע לאיזנקוט: אצביע נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1835543/",
+      "author": "",
+      "published": "2026-12-09T18:01:33+00:00",
+      "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "יצחק פרץ לאייזנקוט: \"אני אצביע נגד הממשלה\"",
+      "title_orig": "Elyasaf Peretz to Eizenkot: \"I will vote against the government\"",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/699927",
+      "author": "",
+      "published": "2026-12-09T18:03:00+00:00",
+      "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "אליסף פרץ הודיע לאיזנקוט כי יצביע נגד הממשלה בראשותו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+      "author": "",
+      "published": "2026-12-09T18:05:26+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T11:09",
   "auto": true,
-  "updated_at": "2026-12-09T22:40",
-  "backfilled_at": "2026-12-09T22:40"
+  "updated_at": "2026-12-10T06:40",
+  "backfilled_at": "2026-12-10T06:40"
 }

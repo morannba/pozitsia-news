@@ -1,28 +1,184 @@
 [
  {
+  "id": "2026-12-10-nimer-khaik-murdered-in-arraba",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-nimer-khaik-murdered-in-arraba.html",
+  "title": "נמר חאיק בן ה-62 נרצח בירי בעראבה",
+  "tag": "פשיעה · ערבים",
+  "entities": [
+   "נמר חאיק",
+   "דיר חנא",
+   "ערארה",
+   "פוריה",
+   "מד\"א",
+   "יוזמות אברהם"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 0
+  },
+  "summary": "נמר חאיק, תושב דיר חנא בן 62, נורה למוות הבוקר בערארה. המשטרה פתחה בחקירה ומסרה כי הרקע לפשע הוא פלילי. צוות מד\"א ביצע בו פעולות החייאה ופינה אותו למרכז הרפואי צפון, שם נקבע מותו.",
+  "frames": {
+   "left": "ארגון יוזמות אברהם מציין כי 216 ערבים קיפחו את חייהם מתחילת שנת 2026 בנסיבות הקשורות לפשיעה ואלימות. 'הארץ' מדווחים על 253 נרצחים בישראל מתחילת 2026, מהם 213 בחברה הערבית.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711609/",
+    "published": "2026-12-09T14:29:55+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-09/ty-article/000001a2-59c7-d148-a9b7-dbdffc7b0000",
+    "published": "2026-12-09T08:00:16+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965236",
+    "published": "2026-12-09T07:07:14+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-colombia-president-drone-attack",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-colombia-president-drone-attack.html",
+  "title": "ניסיון חיסול: נשיא קולומביה היה מטרת תקיפה באמצעות רחפן",
+  "tag": "חדשות בינלאומיות · דרום אמריקה",
+  "entities": [
+   "אבלארדו דה לה אספרייה",
+   "מרקו רוביו",
+   "פסטו",
+   "קולומביה",
+   "ארצות הברית",
+   "זלנסקי"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "בתאריך 10 בדצמבר 2026, התרחש אירוע בעיר פסטו בקולומביה בו נהרג אדם ואיש נפצע. הנשיא אבלארדו דה לה אספרייה טען כי מדובר בניסיון חיסול באמצעות רחפן חמוש והגדיר את האירוע כ'מתקפת טרור'. מזכיר המדינה האמריקני מרקו רוביו הביע את דאגתו.",
+  "frames": {
+   "left": "הנשיא אבלארדו דה לה אספרייה פנה ישירות ל'נרקוטרוריסטים' בהצהרה וטען כי הם אינם מצליחים 'להפחיד' אותו. ה-New York Times מדווח על האירוע כניסיון חיסול.",
+   "right": "Fox News מתאר את האירוע כ'ניסיון חיסול'. הכותרת של Fox News מדגישה את העובדה שהנשיא שרד את הפיצוץ. הכתבה מזכירה אירועים נוספים בעולם."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+    "published": "2026-12-10T03:05:39+00:00"
+   },
+   {
+    "outlet": "dw",
+    "lean": "center",
+    "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-10T04:04:00+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/colombian-president-survives-suspected-assassination-attempt-drone-strike-kills-one",
+    "published": "2026-12-09T23:21:04+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-jewish-home-opposes-stark-votes-against-izinkot",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-jewish-home-opposes-stark-votes-against-izinkot.html",
+  "title": "יהדות התורה מתנגדת: ח\"כ שטארק יצביע נגד ממשלת איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "אליקים שטארק",
+   "מאיר פרוש",
+   "גדי איזנקוט",
+   "הרב לנדו",
+   "יהדות התורה",
+   "האדמו\"ר מבעלזא"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "ח״כ אליקים שטארק ממפלגת יהדות התורה קיבל הוראה מהאדמו\"ר מבעלזא להצביע נגד הקמת ממשלת איזנקוט. ח״כ מאיר פרוש גם הוא בוחן את עמדתו, ואף ייתכן שיתנגד. חלק מחברי הכנסת של יהדות התורה תומכים בממשלה.",
+  "frames": {
+   "left": "הארץ מדווח כי ההצבעה של ח״כ שטארק והתנגדותו האפשרית של פרוש עשויה להשפיע על יציבות הממשלה, אך עדיין צפויה להיות רוב תומכים בה. הכתבה מציינת שאליסף פרץ גם כן הודיע על התנגדות לממשלה.",
+   "right": "ישראל היום וסרוגים מדגישים את ההוראה של האדמו\"ר מבעלזא כגורם מכריע בהחלטת שטארק להתנגד. ישראל היום מציינת כי גם בנימין נתניהו מפעיל לחצים על ח״כ פינדרוס בנושא."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+    "published": "2026-12-09T18:05:26+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h17ypclexg",
+    "published": "2026-12-09T22:31:22+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397137",
+    "published": "2026-12-09T21:50:29+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22033918",
+    "published": "2026-12-09T22:14:48+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835866/",
+    "published": "2026-12-09T21:52:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018408-האדמור-מבעלזא-הכריע-כך-נציגו-יצביע-על",
+    "published": "2026-12-09T21:51:20+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-09-protest-nesset-netanyahu-izencot-families",
   "date": "2026-12-09",
   "url": "https://pozitsia.co.il/story/2026-12-09-protest-nesset-netanyahu-izencot-families.html",
-  "title": "הפגנה מול הכנסת: נתניהו תקף את איזנקוט; משפחות שכולות ולוחמי מילואים השתתפו",
+  "title": "הפגנות מול הכנסת, התפטרות טרופר והודעות של נתניהו ואיזנקוט",
   "tag": "פוליטי · ממשלה",
   "entities": [
    "בנימין נתניהו",
    "גדי איזנקוט",
+   "חילי טרופר",
    "כנסת ישראל",
-   "ישר (ישראל)",
-   "תנועת תקומה",
-   "אם תרצו"
+   "ממשלת ישראל",
+   "ישר (מפלגה)"
   ],
-  "disagreement": 7,
+  "disagreement": 5,
   "coverage": {
    "left": 1,
-   "center": 0,
-   "right": 2
+   "center": 2,
+   "right": 3
   },
-  "summary": "הערב (רביעי) התקיימה הפגנה מול הכנסת. ראש הממשלה לשעבר בנימין נתניהו תקף את איזנקוט והבטיח להיאבק נגד הממשלה.",
+  "summary": "הערב (רביעי) התקיימו הפגנות מול הכנסת בהשתתפות כאלף מפגינים וכעשרת אלפים מפגינים, בדרישה להקמת ממשלת אחדות ציונית. חבר הכנסת חילי טרופר התפטר מהכנסת לקראת השבעת הממשלה, וראש הממשלת המעבר בנימין נתניהו הוקלט בהפגנה והבטיח שימשיך במאבק.",
   "frames": {
-   "left": "הארץ מדווח כי נתניהו האשים את איזנקוט בהגברת השסע והשנאה בחברה הישראלית, וטען שהוא משקר. הכתבה מציינת שהמפגינים קראו להקמת ממשלה בהובלת איזנקוט.",
-   "right": "ערוץ 14 ומקורות ימין מתארים את ההפגנה כ'עצרת חירום של הימין', שבה השתתפו משפחות שכולות, פצועי צה”ל ולוחמי מילואים. נתניהו שיגר נאום מוקלט ותקף את איזנקוט בטענה שהוא 'מקים ממשלה עם האחים המוסלמים'. ארגוני תקומה ואם תרצו הובילו את העצרת."
+   "left": "הארץ מדווח כי ראש ממשלת המעבר בנימין נתניהו אמר שמטרתם של חברי הכנסת הערבים היא הקמת מדינת פלסטינית 'על חורבות המדינה היהודית', וכי יו״ר ישר גדי איזנקוט הגביר שסע ושנאה בחברה הישראלית באמצעות שימוש בשקרים.",
+   "right": "ירושלים מדווח כי ראש הממשלה בנימין נתניהו אמר שהוא ימשיך במאבק, וכי שר הביטחון איתמר בן גביר הזהיר מפני 'קפלן על סטרואידים'. ערוץ 14 מדווח כי המפגינים קראו להקמת ממשלת אחדות ציונית והגדירו את המפלגות הערביות כ'תומכות טרור'. ישראל היום מדווח כי נתניהו אמר שאיזנקוט הפר הבטחות לבוחרים."
   },
   "sources": [
    {
@@ -30,6 +186,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5c1e-de2c-a7f3-dd5e22580000",
     "published": "2026-12-09T19:33:09+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396737",
+    "published": "2026-12-08T18:30:16+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjoq6zdl7x",
+    "published": "2026-12-09T18:34:26+00:00"
    },
    {
     "outlet": "c14",
@@ -42,6 +210,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22032271",
     "published": "2026-12-09T18:09:08+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2782121/",
+    "published": "2026-12-08T18:52:52+00:00"
    }
   ]
  },
@@ -63,7 +237,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "היועצת המשפטית לממשלה, גלי בהרב מיארה, הודיעה על סגירת התיקים נגד חברי הכנסת גלעד קריב, אלי כהן ומירי רגב. החלטות אלו התקבלו לאחר בחינת התשתית הראייתית שנאספה בכל אחד מהתיקים. קריב צפוי להתמנות לשר התרבות והספורט בממשלת איזנקוט.",
   "frames": {
@@ -106,6 +280,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/law/article/22033156",
     "published": "2026-12-09T19:13:44+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018402-גלעד-קריב-מודה-הוא-רדף-אותי-פוליטית",
+    "published": "2026-12-09T19:06:51+00:00"
    }
   ]
  },
@@ -113,28 +293,34 @@
   "id": "2026-12-09-ayzankot-government-ministers-list-revealed",
   "date": "2026-12-09",
   "url": "https://pozitsia.co.il/story/2026-12-09-ayzankot-government-ministers-list-revealed.html",
-  "title": "רשימת השרים בממשלת איזנקוט פורסמה: תפקידים ותיקים",
+  "title": "הרשימה המלאה: הרכב ממשלת איזנקוט פורסם",
   "tag": "פוליטיקה · ממשלה",
   "entities": [
    "גדי איזנקוט",
-   "נפתלי בנט",
-   "אליסף פרץ",
-   "חילי טרופר",
    "אביגדור ליברמן",
-   "יאיר לפיד"
+   "יאיר לפיד",
+   "יצחק גולדקנופף",
+   "מאיר פרוש",
+   "אליקים שטארק"
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
-   "right": 3
+   "right": 5
   },
-  "summary": "הרשימה המלאה של השרים בממשלת איזנקוט פורסמה. ימונו תשע נשים לשרות, ממלא מקום אחד יהיה לראש הממשלה ושני סגנים. חלק מהתיקים יועברו לימין ולדמוקרטים, וישראל ביתנו תקבל שלושה תיקים.",
+  "summary": "ממשלת ישראל ה-38 בראשות גדי איזנקוט תכיל 25 שרים. יוסי בן עטר ימונה לסגן שר הפנים.",
   "frames": {
    "left": "",
-   "right": "בתום שבועות של משא ומתן, ממשלת איזנקוט צפויה להכריז על הקמתה מחר. הממשלה תכלול מהפך של נפתלי בנט והתנגדות של אליסף פרץ."
+   "right": "הקמת הממשלה לוותה במהפך של נפתלי בנט, התנגדות של אליסף פרץ והתפטרות של חילי טרופר."
   },
   "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711708/",
+    "published": "2026-12-09T20:44:52+00:00"
+   },
    {
     "outlet": "ynet",
     "lean": "center",
@@ -158,6 +344,18 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2782882/",
     "published": "2026-12-09T15:15:04+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144856",
+    "published": "2026-12-09T20:12:37+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22031177",
+    "published": "2026-12-09T15:17:14+00:00"
    }
   ]
  },
@@ -236,8 +434,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 4
+   "center": 2,
+   "right": 5
   },
   "summary": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
   "frames": {
@@ -280,6 +478,18 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
     "published": "2026-12-09T18:14:19+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyxh51pgme",
+    "published": "2026-12-09T18:01:17+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699927",
+    "published": "2026-12-09T18:03:00+00:00"
    }
   ]
  },
@@ -445,7 +655,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "הממשלה החדשה מתכננת לבטל את מנהלת ההתיישבות שהוקמה על ידי בצלאל סמוטריץ' ולהחזיר את הסמכויות המשפטיות למנהל האזרחי ולשר הביטחון. ההסכם הקואליציוני כולל גם התחייבות לשמירת יציבות הרשות הפלסטינית, וייתכן שינוי במדיניות כלפי מאחזים בלתי-חוקיים.",
   "frames": {
@@ -476,6 +686,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1834447/",
     "published": "2026-12-09T11:59:51+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144803",
+    "published": "2026-12-09T15:50:34+00:00"
    }
   ]
  },
@@ -937,9 +1153,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 3
+   "right": 5
   },
   "summary": "גדי איזנקוט, יו”ר מפלגת ‘ישר’, נפגש עם מרים פרץ, אמו של חבר הכנסת אליסף פרץ. המטרה המוצהרת של הפגישה היא להשפיע על בנה לתמוך בממשלה או להתפטר מהכנסת.",
   "frames": {
@@ -976,6 +1192,24 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2783062/",
     "published": "2026-12-09T18:31:35+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835543/",
+    "published": "2026-12-09T18:01:33+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699927",
+    "published": "2026-12-09T18:03:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5bfb-dae2-a9af-7ffb50670000",
+    "published": "2026-12-09T18:05:26+00:00"
    }
   ]
  },
@@ -2302,7 +2536,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "חבר הכנסת אליסף פרץ ממפלגת ישר דורש בחירות או הצבעה נגד הממשלה החדשה, שאמורה לשבוע בראשות גדי איזנקוט. ח״כ חילי טרופר מישר שוקל להתפטר מהכנסת.",
   "frames": {
@@ -2351,6 +2585,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1397072",
     "published": "2026-12-09T18:04:16+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835543/",
+    "published": "2026-12-09T18:01:33+00:00"
    }
   ]
  },

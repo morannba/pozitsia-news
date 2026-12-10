@@ -22,13 +22,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 29,
-    "c": 28,
-    "r": 43,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -106,10 +106,20 @@
       "author": "",
       "published": "2026-12-09T18:04:16+00:00",
       "angle": ""
+    },
+    {
+      "source": "c14",
+      "title": "אליסף פרץ הודיע לאיזנקוט: אצביע נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1835543/",
+      "author": "",
+      "published": "2026-12-09T18:01:33+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-08T08:34",
   "auto": true,
-  "updated_at": "2026-12-09T22:41",
-  "backfilled_at": "2026-12-09T22:41"
+  "updated_at": "2026-12-10T06:40",
+  "backfilled_at": "2026-12-10T06:40"
 }
