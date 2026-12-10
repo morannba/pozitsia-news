@@ -18,12 +18,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 17,
-    "c": 16,
-    "r": 67,
+    "l": 22,
+    "c": 34,
+    "r": 44,
     "count": {
-      "left": 1,
-      "center": 1,
+      "left": 2,
+      "center": 3,
       "right": 4
     }
   },
@@ -92,10 +92,40 @@
       "author": "",
       "published": "2026-12-10T06:24:12+00:00",
       "angle": ""
+    },
+    {
+      "source": "ynet",
+      "title": "לקראת השבעת הממשלה: חילי טרופר התפטר מהכנסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bjtf9tbgxx",
+      "author": "",
+      "published": "2026-12-08T18:26:58+00:00",
+      "angle": ""
+    },
+    {
+      "source": "davar",
+      "title": "מהנאומים ועד הצהרת האמונים: השבעת הממשלה ה-38",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/711798/",
+      "author": "",
+      "published": "2026-12-10T10:44:34+00:00",
+      "angle": ""
+    },
+    {
+      "source": "bbc",
+      "title": "הפרלמנט הישראלי צפוי לאשר ממשלה חדשה: אייזנקוט יחליף את נתניהו כראש הממשלה",
+      "title_orig": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+      "author": "",
+      "published": "2026-12-10T05:49:20+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T19:19",
   "auto": true,
-  "backfilled_at": "2026-12-10T10:37",
-  "updated_at": "2026-12-10T10:37"
+  "backfilled_at": "2026-12-10T17:51",
+  "updated_at": "2026-12-10T17:51"
 }

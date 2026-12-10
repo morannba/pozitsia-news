@@ -22,13 +22,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 40,
-    "c": 40,
-    "r": 20,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -86,10 +86,20 @@
       "author": "",
       "published": "2026-12-09T11:30:12+00:00",
       "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "תומכי חיזבאללה חוסמים כבישים בניסיון לשבש ישיבת הממשלה הלבנונית",
+      "title_orig": "Hezbollah supporters block roads in bid to disrupt Lebanese cabinet meeting",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-917755",
+      "author": "",
+      "published": "2026-12-10T11:36:23+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T19:19",
   "auto": true,
-  "updated_at": "2026-12-09T22:40",
-  "backfilled_at": "2026-12-10T10:37"
+  "updated_at": "2026-12-10T17:33",
+  "backfilled_at": "2026-12-10T17:33"
 }

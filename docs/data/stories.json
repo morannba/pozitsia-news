@@ -1,5 +1,154 @@
 [
  {
+  "id": "2026-12-10-eisenkot-cabinet-composition-revealed",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-eisenkot-cabinet-composition-revealed.html",
+  "title": "הרכב הקבינט המדיני-ביטחוני של ממשלת איזנקוט פורסם",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "אביגדור ליברמן",
+   "יאיר לפיד",
+   "לירן אבישר בן-חורין",
+   "יאיר גולן",
+   "עודד פורר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "ראש הממשלה גדי איזנקוט החליט על הרכב הקבינט המדיני-ביטחוני, הכולל שמונה חברים. בין החברים: אביגדור ליברמן, יאיר לפיד, לירן אבישר בן-חורין, יאיר גולן, עודד פורר, יורם כהן וקרן טרנר.",
+  "frames": {
+   "left": "דבר הדגיש את הרכב הקבינט המדיני-ביטחוני של איזנקוט, הכולל 8 חברים.",
+   "right": "סרוגים דיווחו על פרסום רשימת חברי ועדת השרים לענייני ביטחון לאומי לקראת השבעת הממשלה ה-38."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711816/",
+    "published": "2026-12-10T12:01:15+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1abcg00e7e",
+    "published": "2026-12-10T10:29:55+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397271",
+    "published": "2026-12-10T10:21:33+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018463-סופי-זה-ההרכב-של-הקבינט-המדיני-בטחוני",
+    "published": "2026-12-10T10:25:48+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-bent-opposes-izinkot-abu-rokon-absent",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-bent-opposes-izinkot-abu-rokon-absent.html",
+  "title": "בנט יצביע נגד ממשלת איזנקוט, אבו רוקון לא ישתתף בהשבעה",
+  "tag": "פוליטי · בחירות",
+  "entities": [
+   "בנימין בנט",
+   "גדי איזנקוט",
+   "מפלגת ישר!",
+   "כנסת ישראל",
+   "כמיל אבו רוקון"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "רה\"מ לשעבר בנימין בנט הודיע שיתנגד להקמת הממשלה החדשה, ואילו ח״כ כמיל אבו רוקון ממפלגת ישר! לא ישתתף בהשבעה. ההסכם הקואליציוני עורר מחלוקות וגרם לבנט לטעון שמדובר ב\"הונאת ענק\".",
+  "frames": {
+   "left": "",
+   "right": "המפלוגות הימניות מציגות את הסירוב של אבו רוקון להשתתף בהשבעה כתוצאה מכך שלא הושגו עמו סיכומים בנוגע לתפקיד שיאפשר לו לקדם הבטחות לציבור הדרוזי."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hybvqeogqg",
+    "published": "2026-12-10T11:47:49+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1144955",
+    "published": "2026-12-10T11:51:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018474-קרע-נוסף-לפני-ההשבעה-החכ-של-איזנקוט",
+    "published": "2026-12-10T11:35:13+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10-ben-gvir-leaves-message-golan",
+  "date": "2026-12-10",
+  "url": "https://pozitsia.co.il/story/2026-12-10-ben-gvir-leaves-message-golan.html",
+  "title": "בן גביר השאיר מסר לאיתמר גולן לקראת העברת משרד הביטחון הלאומי",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "איתמר בן גביר",
+   "יאיר גולן",
+   "משרד לביטחון לאומי",
+   "המשרד לביטחון הפנים",
+   "גדי איזנקוט",
+   "עוצמה יהודית"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "השר לביטחון לאומי היוצא, איתמר בן גביר, קיים טקס פרידה מהמשרד לקראת העברת המושכות ליאיר גולן. במהלך הטקס תקף את השר הנכנס על שלא ערך חילופי שרים והשאיר לו כרזה עם מסר תקיף. המשרד צפוי לשוב ולהיקרא המשרד לביטחון הפנים.",
+  "frames": {
+   "left": "",
+   "right": "בן גביר תקף את השר הנכנס יאיר גולן על ביטול טקס חילופי שרים וניסה להציג עצמו כמי שמגן על ערכים לאומיים, תוך אזהרה מפני שינוי מדיניות בנוגע לאסירים ביטחוניים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1azarpe7g",
+    "published": "2026-12-10T09:24:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22035390",
+    "published": "2026-12-10T10:16:09+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783436/",
+    "published": "2026-12-10T10:14:57+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018455-מתנה-מבן-גביר-זה-מה-שיחכה-ליאיר-גולן-על",
+    "published": "2026-12-10T09:59:42+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-10-reservists-protest-liberman-trooper",
   "date": "2026-12-10",
   "url": "https://pozitsia.co.il/story/2026-12-10-reservists-protest-liberman-trooper.html",
@@ -16,7 +165,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "חיילי מילואים הציבו ארונות קבורה ושילטי מחאה מול בתיהם של אביגדור ליברמן וחילי טרופר, לנוכח הקמת הממשלה החדשה והסכם עם חרדים ותמיכה של חברי כנסת ערבים. ארגון 'המילואימניקים - דור הניצחון' אחראי למיצג המחאה.",
@@ -42,6 +191,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1836111/",
     "published": "2026-12-10T08:11:01+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-854a173be0f52a1032.htm",
+    "published": "2026-12-10T10:50:00+00:00"
    }
   ]
  },
@@ -167,7 +322,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 5
+   "right": 6
   },
   "summary": "ח״כ אליקים שטארק ממפלגת יהדות התורה קיבל הוראה מהאדמו\"ר מבעלזא להצביע נגד הקמת ממשלת איזנקוט. ח״כ מאיר פרוש גם הוא בוחן את עמדתו, ואף ייתכן שיתנגד. חלק מחברי הכנסת של יהדות התורה תומכים בממשלה.",
   "frames": {
@@ -222,6 +377,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144858",
     "published": "2026-12-09T20:18:47+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699909",
+    "published": "2026-12-09T15:00:30+00:00"
    }
   ]
  },
@@ -522,8 +683,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 5
+   "center": 5,
+   "right": 6
   },
   "summary": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
   "frames": {
@@ -590,6 +751,24 @@
     "lean": "center",
     "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
     "published": "2026-12-10T05:49:20+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22036038",
+    "published": "2026-12-10T09:53:42+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/beset-by-internal-dissent-eisenkots-own-party-may-yet-sink-his-hoped-for-government/",
+    "published": "2026-12-08T12:14:55+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383964932",
+    "published": "2026-12-07T11:53:54+00:00"
    }
   ]
  },
@@ -655,7 +834,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "תומכי ארגון חיזבאללה חסמו כבישים מרכזיים בלבנון, כולל ביירות, בדרום המדינה ובצפונה. המחאה מתנגדת להחלטת ממשלת לבנון להעביר את תיק החקירה נגד 13 חשודים בהברחת חומרי נפץ לערכאה שיפוטית בכירה.",
   "frames": {
@@ -692,6 +871,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/711558/",
     "published": "2026-12-09T11:30:12+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-917755",
+    "published": "2026-12-10T11:36:23+00:00"
    }
   ]
  },
@@ -707,8 +892,8 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 1,
-   "center": 1,
+   "left": 2,
+   "center": 3,
    "right": 4
   },
   "summary": "הועדה המסדרת דחתה את השבעת הממשלה שתתקיים מחר לשעה 17:30. הוועדה, בראשות ח״כ רועי פולקמן, קבעה סדרי דיון בישיבת הכנסת לצורך כינון הממשלה ה-38.",
@@ -752,6 +937,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22034152",
     "published": "2026-12-10T06:24:12+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjtf9tbgxx",
+    "published": "2026-12-08T18:26:58+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711798/",
+    "published": "2026-12-10T10:44:34+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+    "published": "2026-12-10T05:49:20+00:00"
    }
   ]
  },
@@ -1068,7 +1271,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 2,
+   "center": 3,
    "right": 2
   },
   "summary": "הכנסת ביטלה סופית את חוק שינוי הרכב הוועדה לבחירת שופטים, ברוב של 65 תומכים מול 44 מתנגדים. התיקון היה חלק מהמהפכה המשפטית ושינה את אופן קבלת ההחלטות בוועדה. פרוש ושטארק יהדות התורה הצביעו נגד אחת ההצעות בחוק.",
@@ -1112,6 +1315,12 @@
     "lean": "center",
     "link": "https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/",
     "published": "2026-12-09T11:25:56+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1396984",
+    "published": "2026-12-09T13:09:04+00:00"
    }
   ]
  },

@@ -22,13 +22,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 30,
-    "r": 50,
+    "l": 15,
+    "c": 39,
+    "r": 46,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 5
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -136,10 +136,40 @@
       "author": "",
       "published": "2026-12-10T05:49:20+00:00",
       "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"לא אהיה אופוזיציה אוטומטית\": בנט יצביע נגד בהשבעת ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22036038",
+      "author": "אילי זילברברג",
+      "published": "2026-12-10T09:53:42+00:00",
+      "angle": ""
+    },
+    {
+      "source": "toi",
+      "title": "חילוקי דעות פנימיים עשויים להפיל את הממשלה החדשה של אייזנקוט",
+      "title_orig": "Beset by internal dissent, Eisenkot’s own party may yet sink his hoped-for government",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/beset-by-internal-dissent-eisenkots-own-party-may-yet-sink-his-hoped-for-government/",
+      "author": "",
+      "published": "2026-12-08T12:14:55+00:00",
+      "angle": ""
+    },
+    {
+      "source": "walla",
+      "title": "סמוטריץ': \"איזנקוט דחה הצעות להקמת ממשלת אחדות\" | ישיר מהכנסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383964932",
+      "author": "",
+      "published": "2026-12-07T11:53:54+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-10T10:37",
-  "backfilled_at": "2026-12-10T10:37"
+  "updated_at": "2026-12-10T17:33",
+  "backfilled_at": "2026-12-10T17:33"
 }

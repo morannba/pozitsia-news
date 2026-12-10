@@ -23,11 +23,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
-      "center": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -66,8 +66,20 @@
       "author": "רפאל לוי",
       "published": "2026-12-10T08:11:01+00:00",
       "angle": "הכתבה מדגישה את המחאה כחלק משורת פעולות מחאה רחבות יותר."
+    },
+    {
+      "source": "n12",
+      "title": "ביום ההשבעה: מיצג ארונות קבורה מחוץ לבתיהם של ליברמן וטרופר; דגלי פלסטין מחוץ לביתו של איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-854a173be0f52a1032.htm",
+      "author": "",
+      "published": "2026-12-10T10:50:00+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-10T10:44",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-10T16:49",
+  "backfilled_at": "2026-12-10T16:49"
 }
