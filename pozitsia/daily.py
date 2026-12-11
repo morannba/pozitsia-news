@@ -28,25 +28,47 @@ def recent_stories(days=2):
     return titles, paths
 
 
-def update_story(path, cluster, regen_left):
+def used_links(exclude=None):
+    """Links already attached to a story: an article belongs to one story only."""
+    out = set()
+    for folder in (STORIES, DRAFTS):
+        for p in folder.glob("*.json"):
+            if exclude is not None and p == exclude:
+                continue
+            for x in (load_json(p, {}) or {}).get("sources", []):
+                out.add(x.get("link", "").split("?")[0])
+    return out
+
+
+def update_story(path, cluster, regen_left, verified=False):
     """An outlet reported an already-published story later: add it.
     If it brings a side (left/right/center) the story had no outlet from, regenerate the
-    summaries so that side's framing appears; otherwise just add the source."""
+    summaries so that side's framing appears; otherwise just add the source.
+    verified=False: the articles come from an unverified cluster, so the model confirms each one
+    reports the same event (same action, people, time) before it is added."""
     s = load_json(path, {})
     have = {x["source"] for x in s.get("sources", [])}
+    taken = used_links(exclude=path)
     srcs = sources_by_id()
     new, seen = [], set()
     for a in cluster:
         if a["source"] in have or a["source"] in seen or a["source"] not in srcs:
             continue
+        if a.get("link", "").split("?")[0] in taken:
+            continue
         seen.add(a["source"])
         new.append(a)
-    if new:
-        # the cluster was not verified by the model: keep only articles close to the story itself
-        from .cluster import cos, vectorize
+    if new and not verified:
+        from .cluster import cos, same_event, vectorize
         story_text = s["title"] + " " + " ".join(x["title"] for x in s["sources"])
         vecs = vectorize([{"title": story_text}] + [{"title": a["title"], "summary": a.get("summary", "")} for a in new])
         new = [a for a, v in zip(new, vecs[1:]) if cos(vecs[0], v) > 0.12]
+        if new:
+            hit = same_event(s["title"] + " | " + s.get("summary_center", "")[:200], [a["title"] for a in new])
+            dropped = [a["title"][:50] for i, a in enumerate(new) if i not in hit]
+            if dropped:
+                log(f"daily: not the same event as {s['id']}, left out: {dropped}")
+            new = [a for i, a in enumerate(new) if i in hit]
     if not new:
         return False
     leans_before = {k for k, v in s["bias"]["count"].items() if v}
@@ -74,10 +96,12 @@ def update_story(path, cluster, regen_left):
                 log(f"daily: updated {s['id']} with {names} (re-summarised, new side)")
                 return True
             log("daily: regenerated update failed quality check, adding sources only")
+    from .method import article_kind
     for a in new:
         s["sources"].append({"source": a["source"], "title": a["title"], "title_orig": a.get("title_orig", ""),
                              "lang": a.get("lang", "he"), "link": a["link"], "author": a.get("author", ""),
-                             "published": a.get("published"), "angle": ""})
+                             "published": a.get("published"), "angle": "",
+                             "kind": article_kind(a["link"], a.get("title_orig") or a["title"], a["source"])})
     s["bias"] = bias(s["sources"])
     s["updated_at"] = dt.datetime.now().isoformat(timespec="minutes")
     save_json(path, s)
@@ -113,7 +137,9 @@ def backfill(limit=15, regen_left=0):
         for k in (d - dt.timedelta(days=1), d, d + dt.timedelta(days=1)):
             pool += load_json(COVERAGE / f"{k.isoformat()}.json", []) or []
         have = {x["source"] for x in s["sources"]}
-        pool = [a for a in pool if a.get("source") in srcs and a["source"] not in have]
+        taken = used_links(exclude=p)
+        pool = [a for a in pool if a.get("source") in srcs and a["source"] not in have
+                and a.get("link", "").split("?")[0] not in taken and a.get("kind", "news") != "opinion"]
         cands = []
         if pool:
             text = s["title"] + " " + " ".join(x["title"] for x in s["sources"])
@@ -130,7 +156,7 @@ def backfill(limit=15, regen_left=0):
             if new:
                 try:
                     before = regen_left
-                    if update_story(p, new, regen_left):
+                    if update_story(p, new, regen_left, verified=True):
                         added += 1
                         regen_left = before - 1 if before else 0
                 except Exception as e:  # noqa: BLE001
@@ -161,6 +187,11 @@ def main():
 
     items, report = fetch_all("sources")
     print_report(report)
+    try:
+        from .method import save_health
+        save_health(report)
+    except Exception as e:  # noqa: BLE001
+        log("health: failed:", e)
     items = translate_items(items)
     try:
         save_coverage(items)
@@ -169,7 +200,10 @@ def main():
     log(f"daily: {len(items)} recent articles")
     titles, paths = recent_stories()
     updates = []
-    clusters = pick_stories(items, cfg.get("stories_per_day", 5), cfg.get("min_sources_per_story", 3),
+    taken = used_links()
+    fresh = [i for i in items if i.get("link", "").split("?")[0] not in taken]
+    log(f"daily: {len(items) - len(fresh)} articles already belong to a story, left out of clustering")
+    clusters = pick_stories(fresh, cfg.get("stories_per_day", 5), cfg.get("min_sources_per_story", 3),
                             skip_titles=titles, updates=updates)
     updated, regen_left, done_paths = 0, cfg.get("story_updates_per_run", 3), set()
     for idx, c in updates:

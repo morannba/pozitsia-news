@@ -1,5 +1,5 @@
 {
-  "_note": "lean = left | center | right. This is an editorial judgment of each outlet's general line, shown publicly on the methodology page. Edit freely. Sources with \"lang\": \"en\" are translated to Hebrew by the local model. For English outlets the lean is their general line on Israel and the Middle East.",
+  "_note": "lean = left | center | right (3-way, drives the bias bar). lean5 = left | center-left | center | center-right | right (drives blindspots; a low-confidence center-left/right counts as center). sector, type, owner, funding: facts to verify against public records (marked 'to verify'). confidence: high | medium | low, see docs/methodology. shabbat: false = the outlet does not publish on Shabbat, so its silence then is not counted. trial: feed added 2026-12-10, kept if it works. Edit freely.",
   "sources": [
     {
       "id": "ynet",
@@ -9,7 +9,14 @@
       "lean": "center",
       "feeds": [
         "https://www.ynet.co.il/Integration/StoryRss2.xml"
-      ]
+      ],
+      "lean5": "center",
+      "sector": "general",
+      "type": "news-site",
+      "owner": "Yedioth Ahronoth group (Mozes family)",
+      "funding": "ads",
+      "confidence": "medium",
+      "shabbat": true
     },
     {
       "id": "n12",
@@ -19,7 +26,14 @@
       "lean": "center",
       "feeds": [
         "https://rcs.mako.co.il/rss/31750a2610f26110VgnVCM1000005201000aRCRD.xml"
-      ]
+      ],
+      "lean5": "center",
+      "sector": "general",
+      "type": "tv",
+      "owner": "Keshet Media Group",
+      "funding": "ads",
+      "confidence": "medium",
+      "shabbat": true
     },
     {
       "id": "walla",
@@ -29,7 +43,14 @@
       "lean": "center",
       "feeds": [
         "https://rss.walla.co.il/feed/1"
-      ]
+      ],
+      "lean5": "center",
+      "sector": "general",
+      "type": "news-site",
+      "owner": "to verify",
+      "funding": "ads",
+      "confidence": "low",
+      "shabbat": true
     },
     {
       "id": "maariv",
@@ -39,7 +60,14 @@
       "lean": "center",
       "feeds": [
         "https://www.maariv.co.il/rss/rssfeedsmivzakichadashot"
-      ]
+      ],
+      "lean5": "center",
+      "sector": "general",
+      "type": "daily",
+      "owner": "Eli Azur group (to verify)",
+      "funding": "ads",
+      "confidence": "medium",
+      "shabbat": true
     },
     {
       "id": "haaretz",
@@ -49,7 +77,14 @@
       "lean": "left",
       "feeds": [
         "https://www.haaretz.co.il/srv/htz---all-articles"
-      ]
+      ],
+      "lean5": "left",
+      "sector": "general",
+      "type": "daily",
+      "owner": "Schocken family and partners",
+      "funding": "subscriptions, ads",
+      "confidence": "high",
+      "shabbat": true
     },
     {
       "id": "davar",
@@ -59,7 +94,14 @@
       "lean": "left",
       "feeds": [
         "https://www.davar1.co.il/feed/"
-      ]
+      ],
+      "lean5": "center-left",
+      "sector": "general",
+      "type": "news-site",
+      "owner": "Histadrut (labour federation)",
+      "funding": "organisation",
+      "confidence": "medium",
+      "shabbat": true
     },
     {
       "id": "mekomit",
@@ -69,7 +111,14 @@
       "lean": "left",
       "feeds": [
         "https://www.mekomit.co.il/feed/"
-      ]
+      ],
+      "lean5": "left",
+      "sector": "general",
+      "type": "opinion-activism",
+      "owner": "non-profit",
+      "funding": "donations",
+      "confidence": "high",
+      "shabbat": true
     },
     {
       "id": "israelhayom",
@@ -79,7 +128,14 @@
       "lean": "right",
       "feeds": [
         "https://www.israelhayom.co.il/rss.xml"
-      ]
+      ],
+      "lean5": "right",
+      "sector": "general",
+      "type": "daily",
+      "owner": "Adelson family",
+      "funding": "owner subsidy, ads",
+      "confidence": "medium",
+      "shabbat": true
     },
     {
       "id": "makor",
@@ -88,7 +144,14 @@
       "color": "#1A3A6B",
       "lean": "right",
       "feeds": [],
-      "_note": "feed blocks automated access (403), disabled 2026-11-28"
+      "_note": "feed blocks automated access (403), disabled 2026-11-28",
+      "lean5": "right",
+      "sector": "religious-zionist",
+      "type": "daily",
+      "owner": "Israel Hayom group (to verify)",
+      "funding": "subscriptions, ads",
+      "confidence": "high",
+      "shabbat": false
     },
     {
       "id": "c14",
@@ -101,7 +164,14 @@
         "https://www.c14.co.il/feed/?paged=2",
         "https://www.c14.co.il/feed/?paged=3",
         "https://www.now14.co.il/feed/"
-      ]
+      ],
+      "lean5": "right",
+      "sector": "general",
+      "type": "tv",
+      "owner": "private (to verify)",
+      "funding": "ads",
+      "confidence": "high",
+      "shabbat": false
     },
     {
       "id": "inn",
@@ -111,7 +181,14 @@
       "lean": "right",
       "feeds": [
         "https://www.inn.co.il/Rss.aspx"
-      ]
+      ],
+      "lean5": "right",
+      "sector": "religious-zionist",
+      "type": "news-site",
+      "owner": "to verify",
+      "funding": "ads, donations",
+      "confidence": "high",
+      "shabbat": false
     },
     {
       "id": "srugim",
@@ -122,7 +199,14 @@
       "feeds": [
         "https://www.srugim.co.il/feed",
         "https://www.srugim.co.il/feed?paged=2"
-      ]
+      ],
+      "lean5": "center-right",
+      "sector": "religious-zionist",
+      "type": "sector-site",
+      "owner": "private (to verify)",
+      "funding": "ads",
+      "confidence": "medium",
+      "shabbat": false
     },
     {
       "id": "jdn",
@@ -133,7 +217,14 @@
       "feeds": [
         "https://www.jdn.co.il/feed/",
         "https://www.jdn.co.il/feed/?paged=2"
-      ]
+      ],
+      "lean5": "right",
+      "sector": "haredi",
+      "type": "sector-site",
+      "owner": "to verify",
+      "funding": "ads",
+      "confidence": "low",
+      "shabbat": false
     },
     {
       "id": "kolyehudi",
@@ -143,7 +234,14 @@
       "lean": "right",
       "feeds": [
         "https://www.hakolhayehudi.co.il/feed/"
-      ]
+      ],
+      "lean5": "right",
+      "sector": "religious-zionist",
+      "type": "opinion-activism",
+      "owner": "to verify",
+      "funding": "donations (to verify)",
+      "confidence": "medium",
+      "shabbat": false
     },
     {
       "id": "bbc",
@@ -155,7 +253,11 @@
       "feeds": [
         "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
         "https://feeds.bbci.co.uk/news/world/rss.xml"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "center",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "toi",
@@ -166,7 +268,11 @@
       "lang": "en",
       "feeds": [
         "https://www.timesofisrael.com/feed/"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "center",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "dw",
@@ -177,7 +283,11 @@
       "lang": "en",
       "feeds": [
         "https://rss.dw.com/rdf/rss-en-world"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "center",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "sky",
@@ -188,7 +298,11 @@
       "lang": "en",
       "feeds": [
         "https://feeds.skynews.com/feeds/rss/world.xml"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "center",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "guardian",
@@ -200,7 +314,11 @@
       "feeds": [
         "https://www.theguardian.com/world/middleeast/rss",
         "https://www.theguardian.com/world/rss"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "left",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "nyt",
@@ -212,7 +330,11 @@
       "feeds": [
         "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml",
         "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "left",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "jpost",
@@ -223,7 +345,11 @@
       "lang": "en",
       "feeds": [
         "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "right",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "fox",
@@ -234,7 +360,11 @@
       "lang": "en",
       "feeds": [
         "https://moxie.foxnews.com/google-publisher/world.xml"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "right",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "nypost",
@@ -245,7 +375,11 @@
       "lang": "en",
       "feeds": [
         "https://nypost.com/world-news/feed/"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "right",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "jns",
@@ -256,7 +390,11 @@
       "lang": "en",
       "feeds": [
         "https://www.jns.org/feed/"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "right",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "ih_en",
@@ -267,7 +405,11 @@
       "lang": "en",
       "feeds": [
         "https://www.israelhayom.com/feed/"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "right",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
     },
     {
       "id": "inn_en",
@@ -278,7 +420,194 @@
       "lang": "en",
       "feeds": [
         "https://www.israelnationalnews.com/Rss.aspx"
-      ]
+      ],
+      "sector": "international",
+      "lean5": "right",
+      "confidence": "medium",
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane"
+    },
+    {
+      "id": "kan",
+      "name": "כאן חדשות",
+      "label": "כאן",
+      "color": "#1E88E5",
+      "lean": "center",
+      "lean5": "center",
+      "sector": "general",
+      "type": "public-broadcaster",
+      "owner": "Israeli Public Broadcasting Corporation",
+      "funding": "state budget",
+      "confidence": "medium",
+      "shabbat": true,
+      "site": "https://www.kan.org.il/",
+      "feeds": [],
+      "trial": true
+    },
+    {
+      "id": "n13",
+      "name": "חדשות 13",
+      "label": "13",
+      "color": "#E53935",
+      "lean": "center",
+      "lean5": "center",
+      "sector": "general",
+      "type": "tv",
+      "owner": "to verify",
+      "funding": "ads",
+      "confidence": "medium",
+      "shabbat": true,
+      "site": "https://13tv.co.il/",
+      "feeds": [],
+      "trial": true
+    },
+    {
+      "id": "zman",
+      "name": "זמן ישראל",
+      "label": "זמ",
+      "color": "#2E7D9A",
+      "lean": "center",
+      "lean5": "center-left",
+      "sector": "general",
+      "type": "news-site",
+      "owner": "Times of Israel group (to verify)",
+      "funding": "ads, donations",
+      "confidence": "low",
+      "shabbat": true,
+      "site": "https://www.zman.co.il/",
+      "feeds": [
+        "https://www.zman.co.il/feed/"
+      ],
+      "trial": true
+    },
+    {
+      "id": "calcalist",
+      "name": "כלכליסט",
+      "label": "כל",
+      "color": "#0B6E4F",
+      "lean": "center",
+      "lean5": "center",
+      "sector": "general",
+      "type": "economic",
+      "owner": "Yedioth Ahronoth group",
+      "funding": "ads",
+      "confidence": "medium",
+      "shabbat": true,
+      "site": "https://www.calcalist.co.il/",
+      "feeds": [
+        "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml"
+      ],
+      "trial": true
+    },
+    {
+      "id": "globes",
+      "name": "גלובס",
+      "label": "גל",
+      "color": "#B8860B",
+      "lean": "center",
+      "lean5": "center",
+      "sector": "general",
+      "type": "economic",
+      "owner": "to verify",
+      "funding": "subscriptions, ads",
+      "confidence": "medium",
+      "shabbat": true,
+      "site": "https://www.globes.co.il/",
+      "feeds": [
+        "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2"
+      ],
+      "trial": true
+    },
+    {
+      "id": "hamakom",
+      "name": "המקום הכי חם בגיהנום",
+      "label": "המ",
+      "color": "#C62828",
+      "lean": "left",
+      "lean5": "left",
+      "sector": "general",
+      "type": "opinion-activism",
+      "owner": "non-profit (to verify)",
+      "funding": "donations",
+      "confidence": "low",
+      "shabbat": true,
+      "site": "https://www.ha-makom.co.il/",
+      "feeds": [
+        "https://www.ha-makom.co.il/feed/"
+      ],
+      "trial": true
+    },
+    {
+      "id": "mida",
+      "name": "מידה",
+      "label": "מי",
+      "color": "#37474F",
+      "lean": "right",
+      "lean5": "right",
+      "sector": "general",
+      "type": "opinion-activism",
+      "owner": "non-profit (to verify)",
+      "funding": "donations",
+      "confidence": "medium",
+      "shabbat": false,
+      "site": "https://mida.org.il/",
+      "feeds": [
+        "https://mida.org.il/feed/"
+      ],
+      "trial": true
+    },
+    {
+      "id": "kikar",
+      "name": "כיכר השבת",
+      "label": "כש",
+      "color": "#4E342E",
+      "lean": "right",
+      "lean5": "right",
+      "sector": "haredi",
+      "type": "sector-site",
+      "owner": "to verify",
+      "funding": "ads",
+      "confidence": "low",
+      "shabbat": false,
+      "site": "https://www.kikar.co.il/",
+      "feeds": [],
+      "trial": true
+    },
+    {
+      "id": "bhol",
+      "name": "בחדרי חרדים",
+      "label": "בח",
+      "color": "#263238",
+      "lean": "right",
+      "lean5": "right",
+      "sector": "haredi",
+      "type": "sector-site",
+      "owner": "to verify",
+      "funding": "ads",
+      "confidence": "low",
+      "shabbat": false,
+      "site": "https://www.bhol.co.il/",
+      "feeds": [],
+      "trial": true
+    },
+    {
+      "id": "mag972",
+      "name": "+972 Magazine",
+      "label": "972",
+      "color": "#6A1B9A",
+      "lean": "left",
+      "lean5": "left",
+      "sector": "israeli-english",
+      "type": "opinion-activism",
+      "owner": "non-profit",
+      "funding": "donations",
+      "confidence": "medium",
+      "shabbat": true,
+      "lang": "en",
+      "site": "https://www.972mag.com/",
+      "feeds": [
+        "https://www.972mag.com/feed/"
+      ],
+      "trial": true
     }
   ],
   "institutes": [

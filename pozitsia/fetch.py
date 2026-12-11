@@ -10,7 +10,11 @@ import sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
-from .common import RAW, http_get, log, save_json, settings, sources_config, strip_html
+from .common import DATA, RAW, http_get, load_json, log, save_json, settings, sources_config, strip_html
+
+FOUND = DATA / "feeds_found.json"  # feeds discovered from a site's home page (<link rel="alternate">)
+ALT_RE = re.compile(r"""<link[^>]+type=["']application/(?:rss|atom)\+xml["'][^>]*>""", re.I)
+HREF_RE = re.compile(r"""href=["']([^"']+)["']""", re.I)
 
 MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -87,15 +91,44 @@ def parse_feed(xml_text):
     return [i for i in items if i["title"] and i["link"]]
 
 
-def fetch_source(src):
-    out, errors = [], []
-    for url in src.get("feeds", []):
+def discover(site):
+    """Feed addresses that a home page announces in <link rel="alternate" type="application/rss+xml">."""
+    import urllib.parse
+    page = http_get(site, timeout=15)
+    urls = []
+    for tag in ALT_RE.findall(page):
+        m = HREF_RE.search(tag)
+        if m:
+            urls.append(urllib.parse.urljoin(site, m.group(1)))
+    return list(dict.fromkeys(urls))[:3]
+
+
+def _read(src, urls, out, errors):
+    for url in urls:
         try:
             for it in parse_feed(http_get(url)):
                 it["source"] = src["id"]
                 out.append(it)
         except Exception as e:  # noqa: BLE001 - one bad feed must not stop the run
             errors.append(f"{url}: {type(e).__name__}: {e}")
+
+
+def fetch_source(src):
+    out, errors = [], []
+    found = load_json(FOUND, {}) or {}
+    _read(src, src.get("feeds", []) or found.get(src["id"], []), out, errors)
+    if not out and src.get("site"):
+        # listed feeds failed or none listed: look for the feed on the home page, remember it for next time
+        try:
+            urls = [u for u in discover(src["site"]) if u not in src.get("feeds", [])]
+            _read(src, urls, out, errors)
+            if out:
+                found = load_json(FOUND, {}) or {}
+                found[src["id"]] = urls
+                save_json(FOUND, found)
+                log(f"fetch: found feed for {src['id']}: {urls}")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"{src['site']}: discovery {type(e).__name__}: {e}")
     return src, out, errors
 
 

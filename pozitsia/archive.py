@@ -6,6 +6,7 @@ Files: data/coverage/YYYY-MM-DD.json (committed to git, unlike data/raw).
 import datetime as dt
 
 from .common import DATA, load_json, log, save_json, sources_by_id
+from .method import article_kind
 
 COVERAGE = DATA / "coverage"
 
@@ -30,6 +31,7 @@ def save_coverage(items):
             "title_orig": i.get("title_orig", ""),
             "link": link,
             "published": i.get("published"),
+            "kind": article_kind(link, i.get("title_orig") or i.get("title", ""), i.get("source")),
         })
         added += 1
     save_json(path, rows)
