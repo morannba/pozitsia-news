@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 60,
-    "r": 20,
+    "l": 17,
+    "c": 50,
+    "r": 33,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -86,9 +86,21 @@
       "author": "",
       "published": "2026-12-09T16:07:49+00:00",
       "angle": "ערוץ 7 מתמקד בחשיבות חוק שב\"כ כתוצאה מניסיונות הכפפת השירות הציבורי."
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"בלי שיניים - אין משמעות\": סימני השאלה סביב \"רשות השירות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22033461",
+      "author": "",
+      "published": "2026-12-09T19:57:26+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-09T19:19",
   "auto": true,
-  "backfilled_at": "2026-12-11T07:13"
+  "backfilled_at": "2026-12-11T14:10",
+  "updated_at": "2026-12-11T14:10"
 }

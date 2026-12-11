@@ -22,13 +22,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 18,
-    "c": 27,
-    "r": 55,
+    "l": 17,
+    "c": 25,
+    "r": 58,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -146,10 +146,21 @@
       "author": "",
       "published": "2026-12-10T04:21:00+00:00",
       "angle": ""
+    },
+    {
+      "source": "kikar",
+      "title": "מועצת חכמי התורה הכריעה: ש\"ס תצביע נגד הקמת הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/shas-council-votes-against-government",
+      "author": "",
+      "published": "2026-12-10T16:41:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-10T06:47",
   "auto": true,
-  "updated_at": "2026-12-11T00:36",
-  "backfilled_at": "2026-12-11T07:12"
+  "updated_at": "2026-12-11T14:01",
+  "backfilled_at": "2026-12-11T14:01"
 }

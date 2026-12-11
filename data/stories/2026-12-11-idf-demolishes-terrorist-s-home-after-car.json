@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-11-idf-demolishes-terrorist-s-home-after-car",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-11",
+  "created": "2026-12-11T14:59",
+  "title": "צה\"ל הרס בית מחבל בגוש עציון לאחר פיגוע דריסה",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "כוחות צה\"ל מיחידת יהל\"ם הרסו את בית המחבל אמגד גואד עא-פתאח נתשה בעיר חברון. הפיגוע בוצע בחודש מאי, ובו נפצעו שתי קטינות ישראליות בצומת גוש עציון.",
+  "summary_left": "",
+  "summary_right": "הפעולה הוצגה כהמשך לפעילות צבאית התקפית לסיכול טרור, וכי כוחות הביטחון ימשיכו לפעול ביוזמה. הכתבות הדגישו את העובדה שהפיגוע בוצע זמן קצר לאחר הקמת ממשלה חדשה.",
+  "summary_center_frame": "הדיווחים מתמקדים בעובדות: פעולת צה\"ל, זהות המחבל, מיקום ההרס ופרטי הפיגוע. הכותרות מציגות את האירוע כפעולה של צה\"ל בתגובה לפיגוע.",
+  "common": "כל המקורות מסכימים כי כוחות צה\"ל הרסו את בית המחבל אמגד גואד עא-פתאח נתשה, שביצע פיגוע דריסה בצומת גוש עציון בו נפצעו שתי קטינות.",
+  "dispute": "מקורות ימין הדגישו כי הפעולה התבצעה גם תחת ממשלת שמאל, בעוד מקור מעריב לא הזכיר את זה.",
+  "entities": [
+    "אמגד גואד עא-פתאח נתשה",
+    "גוש עציון",
+    "חברון",
+    "צה\"ל",
+    "יחידת יהלם",
+    "חטיבת יהודה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 20,
+    "r": 80,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1172066",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1397591"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "ביצע פיגוע דריסה קשה בגוש עציון: נהרס בית המחבל בחברון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397591",
+      "author": "",
+      "published": "2026-12-11T06:53:28+00:00",
+      "angle": "הכתבה מתארת את האירוע כפעולה שגרתית של צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "פיצוץ בלילה בחברון: צה\"ל הרס את ביתו של המחבל שדרס שתי קטינות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-demolishes-gush-etzion-attacker-home",
+      "author": "כיכר השבת",
+      "published": "2026-12-11T07:45:32+00:00",
+      "angle": "הכתבה מדגישה את הפעולה כפעולת תגמulin ומתארת אותה כתקיפה.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "גם תחת ממשלת השמאל: הצבא הרס חלק מבית מחבל בחברון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2784454/",
+      "author": "ישראל זאב לוונטהל לוונטהל",
+      "published": "2026-12-11T07:37:16+00:00",
+      "angle": "הכתבה מציינת שההרס בוצע למרות ממשלת שמאל.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "דרס ופצע שתי קטינות: זה הבית שצה\"ל הרס הלילה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018565-דרס-ופצע-שתי-קטינות-זה-הבית-שצהל-הרס",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-11T07:24:42+00:00",
+      "angle": "הכתבה מתמקדת בפיגוע עצמו ובקורבנות.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "צה\"ל הרוס בית מחבל בחברון שפצע שתי נערות בהתקפת גוש עציון",
+      "title_orig": "IDF demolishes Hebron home of terrorist who wounded two girls in Gush Etzion attack",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700089",
+      "author": "",
+      "published": "2026-12-11T07:19:27+00:00",
+      "angle": "הכתבה מציגה את האירוע כפעולה של צבא תוך שימוש במונחים כמו 'הרס'.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-11T16:59",
+  "auto": true
+}

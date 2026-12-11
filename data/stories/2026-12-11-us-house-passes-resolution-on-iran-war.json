@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
+    "l": 25,
     "c": 0,
-    "r": 67,
+    "r": 75,
     "count": {
       "left": 1,
       "center": 0,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -67,8 +67,21 @@
       "author": "",
       "published": "2026-12-11T02:39:21+00:00",
       "angle": "Israel National News מדגיש את העובדה שארבעה רפובליקנים תמכו בהצעה."
+    },
+    {
+      "source": "c14",
+      "title": "בית הנבחרים בארה\"ב אישר הצעת חוק למניעת השבתת הממשל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1836012/",
+      "author": "",
+      "published": "2026-12-10T04:00:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T07:17",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-11T14:01",
+  "backfilled_at": "2026-12-11T14:01"
 }

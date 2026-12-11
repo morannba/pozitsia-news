@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 67,
-    "r": 33,
+    "l": 20,
+    "c": 60,
+    "r": 20,
     "count": {
-      "left": 0,
-      "center": 2,
+      "left": 1,
+      "center": 3,
       "right": 1
     }
   },
@@ -67,8 +67,32 @@
       "author": "אילי זילברברג",
       "published": "2026-12-10T23:23:44+00:00",
       "angle": "הכתבה מתמקדת באווירה המתוחה בכנסת ובחששות בציבור הישראלי."
+    },
+    {
+      "source": "davar",
+      "title": "רה\"מ איזנקוט בישיבת הממשלה הראשונה: \"התחלה של מסע משותף\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712038/",
+      "author": "",
+      "published": "2026-12-11T00:18:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הממשלה ה-38 התכנסה לראשונה, איזנקוט הגיע לכותל: נפעל עבור כולם - אלו שבחרו בנו, ואלו שלא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1vce9ugml",
+      "author": "",
+      "published": "2026-12-10T23:54:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T07:17",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-11T14:01",
+  "backfilled_at": "2026-12-11T14:01"
 }

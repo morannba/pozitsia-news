@@ -22,12 +22,12 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 0,
-    "c": 0,
-    "r": 100,
+    "l": 14,
+    "c": 15,
+    "r": 71,
     "count": {
-      "left": 0,
-      "center": 0,
+      "left": 1,
+      "center": 1,
       "right": 5
     }
   },
@@ -86,9 +86,32 @@
       "author": "חדשות סרוגים",
       "published": "2026-12-10T07:49:51+00:00",
       "angle": "מתאר את תגובת יהדות התורה כהבהרה המפריכה טענות שקריות."
+    },
+    {
+      "source": "ynet",
+      "title": "עד שתצטרף גם ש\"ס: המשא ומתן על המשרד שתקבל יהדות התורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/byvviyheml",
+      "author": "",
+      "published": "2026-12-08T14:32:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "מקורות ביהדות התורה: המפלגה דורשת את תיק השיכון, ישר רוצה לשמור אותו לש\"ס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-5718-ddd5-afe6-5fdae3610000",
+      "author": "",
+      "published": "2026-12-09T04:07:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-10T10:44",
   "auto": true,
-  "backfilled_at": "2026-12-11T07:12"
+  "backfilled_at": "2026-12-11T14:01",
+  "updated_at": "2026-12-11T14:01"
 }

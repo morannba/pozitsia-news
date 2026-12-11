@@ -22,13 +22,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 33,
-    "r": 47,
+    "l": 19,
+    "c": 31,
+    "r": 50,
     "count": {
       "left": 3,
       "center": 5,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -186,10 +186,21 @@
       "author": "",
       "published": "2026-12-09T11:22:54+00:00",
       "angle": ""
+    },
+    {
+      "source": "ih_en",
+      "title": "מה הממשלה של אייזנקוט מתכוונת להשיג?",
+      "title_orig": "Here is what the Eisenkot government plans to accomplish",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/10/here-is-what-the-eisenkot-government-plans-to-accomplish/",
+      "author": "",
+      "published": "2026-12-10T06:15:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-11T07:13",
-  "backfilled_at": "2026-12-11T07:13"
+  "updated_at": "2026-12-11T14:10",
+  "backfilled_at": "2026-12-11T14:10"
 }

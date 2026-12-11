@@ -22,11 +22,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 13,
-    "r": 75,
+    "l": 22,
+    "c": 11,
+    "r": 67,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
       "right": 6
     }
@@ -116,10 +116,21 @@
       "author": "",
       "published": "2026-12-08T10:45:56+00:00",
       "angle": ""
+    },
+    {
+      "source": "haaretz",
+      "title": "מי השרים המיועדים ואילו משרדים ייסגרו? כך צפויה להיראות הממשלה ה־38",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5b41-d619-adb3-7f5bd1470000",
+      "author": "",
+      "published": "2026-12-09T15:35:24+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-10T10:37",
-  "backfilled_at": "2026-12-11T07:13"
+  "updated_at": "2026-12-11T14:10",
+  "backfilled_at": "2026-12-11T14:10"
 }
