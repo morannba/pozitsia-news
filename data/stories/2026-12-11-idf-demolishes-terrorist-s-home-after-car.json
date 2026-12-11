@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 20,
-    "r": 80,
+    "l": 17,
+    "c": 16,
+    "r": 67,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 1,
       "right": 4
     }
@@ -92,8 +92,21 @@
       "published": "2026-12-11T07:19:27+00:00",
       "angle": "הכתבה מציגה את האירוע כפעולה של צבא תוך שימוש במונחים כמו 'הרס'.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "צה\"ל תיאר עימות עם מחבל, הילדים ראו הוצאה להורג",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/twilightzone/2026-12-11/ty-article/.premium/000001a2-61a6-d148-a9b7-e3be408c0000",
+      "author": "",
+      "published": "2026-12-11T04:01:28+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T16:59",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-11T20:43",
+  "backfilled_at": "2026-12-11T20:43"
 }

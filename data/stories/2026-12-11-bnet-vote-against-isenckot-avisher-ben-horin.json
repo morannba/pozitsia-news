@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 0,
-    "r": 100,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
-      "center": 0,
+      "center": 1,
       "right": 3
     }
   },
@@ -70,8 +70,21 @@
       "published": "2026-12-11T06:20:20+00:00",
       "angle": "הכתבה מתמקדת בתגובה העוקצנית של לירן אבישר בן חורין לאחר שהריעו לבנט ומדגישה את מעבר הפורשים מ'ביחד' לאיזנקוט.",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "לצלילי מחיאות כפריים של הליכוד: נפתלי בנט הצביע נגד ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397522",
+      "author": "",
+      "published": "2026-12-10T20:01:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T16:59",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-11T20:43",
+  "backfilled_at": "2026-12-11T20:43"
 }

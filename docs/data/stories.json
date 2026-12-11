@@ -1,5 +1,243 @@
 [
  {
+  "id": "2026-12-12-pr-firm-minister-s-spouse-clients",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-pr-firm-minister-s-spouse-clients.html",
+  "title": "משרד יחסי הציבור של בן זוגה של שרת האוצר מפסיק לעבוד עם שלושה לקוחות",
+  "tag": "פוליטיקה · כלכלה",
+  "entities": [
+   "לירן אבישר בן חורין",
+   "איתי בן חורין",
+   "טל אלכסנדרוביץ'",
+   "בנק מזרחי-טפחות",
+   "קבוצת שטראוס",
+   "איגוד לשכות המסחר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "משרד יחסי הציבור 'בן חורין אלכסנדרוביץ', שאחד מבעליו הוא איתי בן חורין, בעלה של שרת האוצר לירן אבישר בן חורין, הודיע על הפסקת עבודה עם שלושה לקוחות מרכזיים: בנק מזרחי-טפחות, קבוצת שטראוס ואיגוד לשכות המסחר. ההחלטה התקבלה בעקבות מינויה של לירן אבישר בן חורין לשרה והחשש לניגוד עניינים.",
+  "frames": {
+   "left": "מקורות השמאל מציינים כי המהלך מגיע לאחר ביקורת ציבורית בנוגע לניגוד העניינים הפוטנציאלי, וכי המשרד פועל עוד לפני השלמת הסדר ניגוד עניינים רשמי.",
+   "right": "מקורות הימין מדגישים כי ההחלטה התקבלה מרצון החברה והלקוחות, בהסכמה הדדית, וכי המשרד שקל בעבר סיום העבודה עם הלקוחות הללו. כמו כן מציינים שהשרה אמורה לחתום על הסכם ניגוד עניינים מפורט."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712078/",
+    "published": "2026-12-11T12:23:54+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/economy/2784597/",
+    "published": "2026-12-11T11:05:13+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/ben-horin-pr-firm-drops-strauss-mizrahi-clients",
+    "published": "2026-12-11T09:28:14+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/business/article/22044115",
+    "published": "2026-12-11T08:00:59+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-izinkot-memorial-son-gal-ziv",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-izinkot-memorial-son-gal-ziv.html",
+  "title": "איזנקוט נשא דברים באזכרה לבנו גל ז״ל והתחייב להגדיל את צה״ל",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "גל ז״ל",
+   "צה״ל",
+   "יהדות התורה",
+   "כנסת ישראל",
+   "איל ברקוביץ' ז״ל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "ראש הממשלה גדי איזנקוט נשא דברים באזכרה במלאת שלוש שנים למותו של בנו, גל ז״ל. הוא התחייב להגדיל את הצבא הסדיר ואת מערך המילואים והדגיש ששיתוף הפעולה עם יהדות התורה לא ישפיע על מדיניותו בנושא השוויון בנטל.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מדגישות את הבטחתו של איזנקוט להמשיך ב'מהפכת המשרתים', תוך ציטוט ישיר שלו: 'אני האחרון שיוותר על שירות משמעותי בתמורה לאתנן פוליטי'."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1x9ydkeqg",
+    "published": "2026-12-11T13:29:18+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018594-איזנקוט-מתחייב-על-קבר-בנו-אני-האחרון",
+    "published": "2026-12-11T13:36:25+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22045732",
+    "published": "2026-12-11T13:24:56+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145242",
+    "published": "2026-12-11T13:24:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-izinkot-netanyahu-meeting-transition",
+  "date": "2026-12-11",
+  "url": "https://pozitsia.co.il/story/2026-12-11-izinkot-netanyahu-meeting-transition.html",
+  "title": "פגישה בין איזנקוט לנתניהו: החלה חילופי השלטון",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "בנימין נתניהו",
+   "גל איזנקוט",
+   "אביגדור ליברמן",
+   "לירן אבישר בן חורין",
+   "הרמטכ\"ל אייל זמיר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "גדי איזנקוט, ראש הממשלה הנכנס, פגש את בנימין נתניהו, ראש הממשלה היוצא. הפגישה החלה והסתיימה לאחר כשעתיים.",
+  "frames": {
+   "left": "",
+   "right": "במקביל לפגישת החפיפה, איזנקוט עלה לקברו של בנו גל איזנקוט ז”ל במלאת שלוש שנים לנפילתו בעזה. שר הביטחון הנכנס אביגדור ליברמן נפגש עם שרת האוצר הנכנסת לירן אבישר בן חורין."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397662",
+    "published": "2026-12-11T12:00:25+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkojivtgqg",
+    "published": "2026-12-11T12:19:10+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838747/",
+    "published": "2026-12-11T11:59:47+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22043650",
+    "published": "2026-12-11T05:28:10+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145245",
+    "published": "2026-12-11T13:44:59+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-prime-minister-appointments-israel",
+  "date": "2026-12-11",
+  "url": "https://pozitsia.co.il/story/2026-12-11-prime-minister-appointments-israel.html",
+  "title": "מינויים בלשכת ראש הממשלה: בן יוסף למזכיר, הבר למנכ\"ל",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "ירדן בן יוסף",
+   "קובי הבר",
+   "יוסי פוקס",
+   "גיא מרקיזנו",
+   "יורם טורבוביץ"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 5
+  },
+  "summary": "ראש הממשלה גדי איזנקוט מינה את ירדן בן יוסף למזכיר הממשלה ואת קובי הבר למנכ\"ל משרד ראש הממשלה. בן יוסף הוא משפטן ומומחה למדיניות ציבורית, בעל ניסיון בזירה הציבורית והבינלאומית.",
+  "frames": {
+   "left": "המינויים מגיעים לאחר השבעת הממשלה אמש (חמישי), ומתמקדים בהבאת אנשי מקצוע למשרדי ממשל מרכזיים. דווח כי איזנקוט צפוי להעביר מתפקידו את מזכירו הצבאי, אלוף גיא מרקיזנו.",
+   "right": "המינויים מהווים ניסיון להחזרת הממלכתיות והמקצועיות לדרג הציבורי. בן יוסף הוא סגן-אלוף במילואים בעל רקע במודיעין, ואיזנקוט הדגיש את החשיבות של ניסיונו בהובלת תהליכים ובשיתופי פעולה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712092/",
+    "published": "2026-12-11T14:28:19+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/000001a2-6489-d770-afb7-e4af18a50000",
+    "published": "2026-12-11T10:48:59+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1gpiiteqe",
+    "published": "2026-12-11T11:06:05+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838648/",
+    "published": "2026-12-11T10:52:46+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2784565/",
+    "published": "2026-12-11T11:08:29+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018585-איזנקוט-החליט-זה-מזכיר-הממשלה-החדש",
+    "published": "2026-12-11T11:04:58+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/eisenkot-names-yarden-ben-yosef-government",
+    "published": "2026-12-11T11:03:10+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22045095",
+    "published": "2026-12-11T10:59:25+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-11-security-ministry-ceo-resigns",
   "date": "2026-12-11",
   "url": "https://pozitsia.co.il/story/2026-12-11-security-ministry-ceo-resigns.html",
@@ -17,7 +255,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "מנכ״ל משרד הביטחון, אלוף (במיל') אמיר ברעם, הודיע לשר הביטחון הנכנס אביגדור ליברמן על כוונתו להתפטר מתפקידו. השניים סיכמו כי ברעם ימשיך בתפקיד עד לאיתור מנכ״ל חדש והשלמת חפיפה מסודרת. גם מנכ״ל משרד הפנים, ישראל אוזן, הודיע לראש הממשלה ושר הפנים גדי איזנקוט על פרישתו.",
   "frames": {
@@ -42,6 +280,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1838574/",
     "published": "2026-12-11T08:16:20+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145191",
+    "published": "2026-12-11T07:26:28+00:00"
    }
   ]
  },
@@ -62,7 +306,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 0,
+   "center": 1,
    "right": 3
   },
   "summary": "במהלך ההצבעה על הקמת ממשלת איזנקוט, נפתלי בנט הצביע נגד. לירן אבישר בן חורין, שרת האוצר הנכנסת לשעבר מסיעת 'ביחד', נראתה מסננת כמה מילים בחיוך לעברו של בנט, מה שהצית סערה ברשת. לאחר ההצבעה, שישה מחברי הכנסת של 'ביחד' הודיעו על מיזוג עם סיעתו של איזנקוט.",
@@ -88,6 +332,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/political-news/bennett-avishar-ben-horin-applause-vote",
     "published": "2026-12-11T06:20:20+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397522",
+    "published": "2026-12-10T20:01:15+00:00"
    }
   ]
  },
@@ -109,7 +359,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "גדי איזנקוט, ראש הממשלה החדש, ביקר בכותל המערבי לאחר השבעת הממשלה ה-38. במהלך הביקור התפלל לשלום ישראל ולשלום חיילי צה\"ל והדליק נר שביעי של חנוכה.",
   "frames": {
@@ -146,6 +396,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700088",
     "published": "2026-12-11T07:14:31+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835892/",
+    "published": "2026-12-09T22:36:15+00:00"
    }
   ]
  },
@@ -165,7 +421,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 4
   },
@@ -204,6 +460,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700089",
     "published": "2026-12-11T07:19:27+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/twilightzone/2026-12-11/ty-article/.premium/000001a2-61a6-d148-a9b7-e3be408c0000",
+    "published": "2026-12-11T04:01:28+00:00"
    }
   ]
  },
@@ -269,9 +531,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 1
+   "left": 2,
+   "center": 4,
+   "right": 2
   },
   "summary": "הממשלה ה-38 התכנסה לישיבתה הראשונה בראשות גדי איזנקוט, אשר הבטיח לפעול למען כל אזרחי ישראל, גם אלו שלא הצביעו עבור הממשלה. במהלך הישיבה אושרה הרכב הקבינט המדיני-ביטחוני והתקיימה שיחה בין איזנקוט לנשיא ארצות הברית דונלד טראמפ.",
   "frames": {
@@ -308,6 +570,24 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/s1vce9ugml",
     "published": "2026-12-10T23:54:42+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+    "published": "2026-12-11T14:40:37+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+    "published": "2026-12-10T20:15:51+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
+    "published": "2026-12-11T00:12:22+00:00"
    }
   ]
  },
@@ -327,7 +607,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 0,
    "right": 3
   },
@@ -360,6 +640,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1836012/",
     "published": "2026-12-10T04:00:53+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/000001a2-5d6f-d619-adb3-7d7ffe290000",
+    "published": "2026-12-10T01:08:36+00:00"
    }
   ]
  },
@@ -379,9 +665,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 2,
-   "right": 7
+   "left": 3,
+   "center": 4,
+   "right": 9
   },
   "summary": "הכנסת אישרה את הקמת הממשלה בראשות גדי איזנקוט, עם 58 חברי כנסת בעד ו-50 נגד. בין המתנגדים: נפתלי בנט, אליסף פרץ, מאיר פרוש ואליקים שטארק. הרשימה המשותפת נמנעה וח״כ ניר ברקת נעדר מההצבעה.",
   "frames": {
@@ -454,6 +740,36 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/gallery/2783975/",
     "published": "2026-12-10T16:54:02+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397428",
+    "published": "2026-12-10T16:32:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22034070",
+    "published": "2026-12-10T05:27:04+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/748845/",
+    "published": "2026-12-10T09:00:02+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917870",
+    "published": "2026-12-11T14:51:16+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "published": "2026-12-10T20:31:12+00:00"
    }
   ]
  },
@@ -620,7 +936,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "השר לביטחון לאומי היוצא, איתמר בן גביר, קיים טקס פרידה מהמשרד לקראת העברת המושכות ליאיר גולן. במהלך הטקס תקף את השר הנכנס על שלא ערך חילופי שרים והשאיר לו כרזה עם מסר תקיף. המשרד צפוי לשוב ולהיקרא המשרד לביטחון הפנים.",
   "frames": {
@@ -675,6 +991,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144734",
     "published": "2026-12-09T12:10:54+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/crime-in-israel/article-917872",
+    "published": "2026-12-11T14:11:47+00:00"
    }
   ]
  },
@@ -696,7 +1018,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "חיילי מילואים הציבו ארונות קבורה ושילטי מחאה מול בתיהם של אביגדור ליברמן וחילי טרופר, לנוכח הקמת הממשלה החדשה והסכם עם חרדים ותמיכה של חברי כנסת ערבים. ארגון 'המילואימניקים - דור הניצחון' אחראי למיצג המחאה.",
   "frames": {
@@ -727,6 +1049,12 @@
     "lean": "center",
     "link": "https://www.mako.co.il/news-politics/2026_q4/Article-854a173be0f52a1032.htm",
     "published": "2026-12-10T10:50:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22040051",
+    "published": "2026-12-10T14:41:34+00:00"
    }
   ]
  },
@@ -1115,7 +1443,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 6
   },
   "summary": "ממשלת ישראל ה-38 בראשות גדי איזנקוט תכיל 25 שרים. יוסי בן עטר ימונה לסגן שר הפנים.",
@@ -1177,6 +1505,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5b41-d619-adb3-7f5bd1470000",
     "published": "2026-12-09T15:35:24+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397124",
+    "published": "2026-12-09T20:37:18+00:00"
    }
   ]
  },
@@ -1256,7 +1590,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 8
+   "right": 9
   },
   "summary": "חבר הכנסת אליסף פרץ הודיע כי יצביע נגד הקמת הממשלה בראשות גדי איזנקוט. לפני ההכרזה, אמר פרץ בישיבת חברי מפלגתו שהקמת ממשלה בקולות של מי שלא מכירים בחמאס כארגון טרור תהיה אסון למדינה. איזנקוט ניסה לשכנע את אביו של פרץ.",
   "frames": {
@@ -1359,6 +1693,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/10/here-is-what-the-eisenkot-government-plans-to-accomplish/",
     "published": "2026-12-10T06:15:10+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/waltz-us-following-israeli-government-formation-sees-democracy-in-action",
+    "published": "2026-12-08T08:14:27+00:00"
    }
   ]
  },
@@ -1378,7 +1718,7 @@
   "coverage": {
    "left": 1,
    "center": 0,
-   "right": 3
+   "right": 4
   },
   "summary": "נציגי קואליציית ארגוני המשרתים נפגשו עם ראש הממשלה המיועד גדי איזנקוט והביעו התנגדות למתווה הגיוס המסתמן בהסכם עם יהדות התורה. הארגונים טענו כי איזנקוט התחייב לבחון את תוצאות המתווה בתוך ארבעה חודשים ולא להמשיך בו אם לא יעבוד, והודיעו על כוונה למאבק נגד מתווה הפטור.",
   "frames": {
@@ -1409,6 +1749,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/699974",
     "published": "2026-12-10T06:29:19+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1831535/",
+    "published": "2026-12-08T08:39:41+00:00"
    }
   ]
  },
@@ -1430,7 +1776,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "תומכי ארגון חיזבאללה חסמו כבישים מרכזיים בלבנון, כולל ביירות, בדרום המדינה ובצפונה. המחאה מתנגדת להחלטת ממשלת לבנון להעביר את תיק החקירה נגד 13 חשודים בהברחת חומרי נפץ לערכאה שיפוטית בכירה.",
   "frames": {
@@ -1479,6 +1825,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1834330/",
     "published": "2026-12-09T11:33:47+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018150-לבנון-בוערת-יותר-ממאה-חיילים-נפצעו",
+    "published": "2026-12-07T14:16:17+00:00"
    }
   ]
  },

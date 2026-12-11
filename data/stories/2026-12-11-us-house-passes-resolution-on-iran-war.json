@@ -23,11 +23,11 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
+    "l": 40,
     "c": 0,
-    "r": 75,
+    "r": 60,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 0,
       "right": 3
     }
@@ -78,10 +78,21 @@
       "published": "2026-12-10T04:00:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "מפקד סנטקום לפני המלחמה באיראן: עלולים להישאר עם איראן גרועה יותר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/000001a2-5d6f-d619-adb3-7d7ffe290000",
+      "author": "",
+      "published": "2026-12-10T01:08:36+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T07:17",
   "auto": true,
-  "updated_at": "2026-12-11T14:01",
-  "backfilled_at": "2026-12-11T14:01"
+  "updated_at": "2026-12-11T20:43",
+  "backfilled_at": "2026-12-11T20:43"
 }

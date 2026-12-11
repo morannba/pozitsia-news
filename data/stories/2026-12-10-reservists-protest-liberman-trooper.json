@@ -23,12 +23,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -76,10 +76,21 @@
       "author": "",
       "published": "2026-12-10T10:50:00+00:00",
       "angle": ""
+    },
+    {
+      "source": "israelhayom",
+      "title": "בובה ודגלי פלסטין: ארבעה עוכבו בעקבות מיצג מחאה מול ביתו של איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22040051",
+      "author": "",
+      "published": "2026-12-10T14:41:34+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-10T10:44",
   "auto": true,
-  "updated_at": "2026-12-10T16:49",
-  "backfilled_at": "2026-12-11T14:01"
+  "updated_at": "2026-12-11T20:43",
+  "backfilled_at": "2026-12-11T20:43"
 }

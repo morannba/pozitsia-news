@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-11-izinkot-netanyahu-meeting-transition",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-11",
+  "created": "2026-12-11T23:42",
+  "title": "פגישה בין איזנקוט לנתניהו: החלה חילופי השלטון",
+  "tag": "פוליטי · ממשל",
+  "arena": "ישראל",
+  "summary_center": "גדי איזנקוט, ראש הממשלה הנכנס, פגש את בנימין נתניהו, ראש הממשלה היוצא. הפגישה החלה והסתיימה לאחר כשעתיים.",
+  "summary_left": "",
+  "summary_right": "במקביל לפגישת החפיפה, איזנקוט עלה לקברו של בנו גל איזנקוט ז”ל במלאת שלוש שנים לנפילתו בעזה. שר הביטחון הנכנס אביגדור ליברמן נפגש עם שרת האוצר הנכנסת לירן אבישר בן חורין.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על פגישת החפיפה בין איזנקוט ונתניהו, והזמן המשוער שלה",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "בנימין נתניהו",
+    "גל איזנקוט",
+    "אביגדור ליברמן",
+    "לירן אבישר בן חורין",
+    "הרמטכ\"ל אייל זמיר"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1164135",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1397662"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "החלפת שלטון: החלה הפגישה בין גדי איזנקוט לבנימין נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397662",
+      "author": "",
+      "published": "2026-12-11T12:00:25+00:00",
+      "angle": "הכתבה מתארת את הפגישה כאירוע שגרתי במסגרת החלפת שלטון.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "אחרי כשעתיים: הסתיימה פגישת החפיפה בין נתניהו לאיזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rkojivtgqg",
+      "author": "",
+      "published": "2026-12-11T12:19:10+00:00",
+      "angle": "הכתבה מתארת את משך הפגישה, טקסים סמליים ואת תגובות נתניהו ותקשורת נוספת.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "החלה פגישת איזנקוט-נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1838747/",
+      "author": "אפרת ברינר",
+      "published": "2026-12-11T11:59:47+00:00",
+      "angle": "הכתבה מדווחת בצורה תמציתית על התחלת הפגישה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "חילופי מנכ\"לים וחפיפה עם נתניהו: ממשלת איזנקוט החלה לעבוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22043650",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-11T05:28:10+00:00",
+      "angle": "הכתבה מתארת את היום הראשון של הממשלה החדשה, כולל טקסים סמליים ומינויים ממשלתיים.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "הסתיימה הפגישה של איזנקוט ונתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1145245",
+      "author": "",
+      "published": "2026-12-11T13:44:59+00:00",
+      "angle": "הכתבה מתמקדת בהודעת סיום הפגישה ואירועים מקבילים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-12T01:32",
+  "auto": true
+}

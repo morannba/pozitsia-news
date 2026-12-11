@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 18,
-    "c": 18,
-    "r": 64,
+    "l": 19,
+    "c": 25,
+    "r": 56,
     "count": {
-      "left": 2,
-      "center": 2,
-      "right": 7
+      "left": 3,
+      "center": 4,
+      "right": 9
     }
   },
   "image": {
@@ -149,10 +149,65 @@
       "published": "2026-12-10T16:54:02+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "אירוע חריג בכנסת: יו\"ר הכנסת מבקש מראש הממשלה לסיים את דבריו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397428",
+      "author": "",
+      "published": "2026-12-10T16:32:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "58 תומכים ושלושה מתנדנדים: מי יצביע בעד ונגד ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22034070",
+      "author": "",
+      "published": "2026-12-10T05:27:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "ממשלת איזנקוט יוצאת לדרך עם טעם מר בפה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/748845/",
+      "author": "",
+      "published": "2026-12-10T09:00:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "הכירו את ראש ממשלת ישראל ה-15: גדי איזנקוט",
+      "title_orig": "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917870",
+      "author": "",
+      "published": "2026-12-11T14:51:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "גדי אייזנקוט מפיל את בנימין נתניהו בהכרעה בכנסת: שידור חי",
+      "title_orig": "Gadi Eisenkot ousts Benjamin Netanyahu after winning Knesset vote to become prime minister – live",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "author": "",
+      "published": "2026-12-10T20:31:12+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-11T01:48",
   "auto": true,
-  "updated_at": "2026-12-11T14:01",
-  "backfilled_at": "2026-12-11T14:01"
+  "updated_at": "2026-12-11T20:43",
+  "backfilled_at": "2026-12-11T20:43"
 }
