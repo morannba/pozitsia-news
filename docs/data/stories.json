@@ -1,28 +1,166 @@
 [
  {
+  "id": "2026-12-11-west-bank-car-ramming-incident",
+  "date": "2026-12-11",
+  "url": "https://pozitsia.co.il/story/2026-12-11-west-bank-car-ramming-incident.html",
+  "title": "דריסה בחטיבת עציון: ישראלי נפצע קל, חשוד נתפס",
+  "tag": "ביטחון · גוש עציון",
+  "entities": [
+   "צה״ל",
+   "שוטרי מחוז ש״י",
+   "אל-מניה",
+   "חטיבת עציון",
+   "מעלה עמוס",
+   "מד״א"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "כוחות צה״ל ושוטרי מחוז ש״י תפסו חשוד בדריסה בחטיבת עציון. ישראלי נפצע קל כתוצאה מהדריסה.",
+  "frames": {
+   "left": "",
+   "right": "ערוץ 14 ו'סרוגים' מתייחסים לאירוע כפיגוע דריסה, בעוד שמעריב מדווח על 'דריסה'."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397552",
+    "published": "2026-12-10T21:34:56+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838293/",
+    "published": "2026-12-10T21:47:13+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018555-פיגוע-ראשון-בממשלת-איזנקוט-דריסה-בגוש",
+    "published": "2026-12-10T21:08:57+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-isencot-government-meeting-first",
+  "date": "2026-12-11",
+  "url": "https://pozitsia.co.il/story/2026-12-11-isencot-government-meeting-first.html",
+  "title": "ישיבת ממשלה ראשונה: איזנקוט הבטיח פעולה לכל אזרחי ישראל",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "דונלד טראמפ",
+   "כנסת",
+   "ממשלת ישראל",
+   "קבינט המדיני-ביטחוני",
+   "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "הממשלה ה-38 התכנסה לישיבתה הראשונה בראשות גדי איזנקוט, אשר הבטיח לפעול למען כל אזרחי ישראל, גם אלו שלא הצביעו עבור הממשלה. במהלך הישיבה אושרה הרכב הקבינט המדיני-ביטחוני והתקיימה שיחה בין איזנקוט לנשיא ארצות הברית דונלד טראמפ.",
+  "frames": {
+   "left": "",
+   "right": "ראש הממשלה הנכנס גדי איזנקוט התייחס לאווירה הטעונה בתקופה הנוכחית והבטיח לפעול למען כל אזרחי ישראל."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965536",
+    "published": "2026-12-10T23:23:32+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397567",
+    "published": "2026-12-10T23:13:24+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22043197",
+    "published": "2026-12-10T23:23:44+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-us-house-passes-resolution-on-iran-war",
+  "date": "2026-12-11",
+  "url": "https://pozitsia.co.il/story/2026-12-11-us-house-passes-resolution-on-iran-war.html",
+  "title": "בית הנבחרים האמריקאי אישר הצעה להגבלת סמכויות טראמפ באיראן",
+  "tag": "ביטחון · ארה\"ב · איראן",
+  "entities": [
+   "טראמפ",
+   "איראן",
+   "בית הנבחרים האמריקאי",
+   "ארצות הברית",
+   "דמוקרטים",
+   "רפובליקנים"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "בית הנבחרים האמריקאי אישר הצעה להגבלת סמכויותיו הצבאיות של טראמפ נגד איראן ברוב 213 מול 208. ההצעה זכתה לתמיכה של כל חברי הדמוקרטים וארבעה רפובליקנים, והיא מהווה ככל הנראה גינוי סמלי לנשיא טראמפ.",
+  "frames": {
+   "left": "The Guardian מציינת שההחלטה היא 'גינוי סמלי' נוסף של בית הנבחרים לנשיא טראמפ. הכתבה מזכירה שלושה ניסיונות קודמים להצעה דומה, ומציינת את מותם של 23 אנשי צבא אמריקאים ואת השפעתה על הכלכלה העולמית.",
+   "right": "ערוץ 7 ו-Israel National News מתמקדים בתמיכה הרחבה בהצעה מצד הדמוקרטים, תוך ציון שהיא זכתה לתמיכת ארבעה רפובליקנים בלבד. Israel National News מדגיש את העובדה שארבעה חברי קונגרס מהמפלגה הרפובליקנית תמכו בהצעה."
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+    "published": "2026-12-10T23:43:53+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145155",
+    "published": "2026-12-11T03:08:22+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700074",
+    "published": "2026-12-11T02:39:21+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-11-izinkot-prime-minister-government-approved",
   "date": "2026-12-11",
   "url": "https://pozitsia.co.il/story/2026-12-11-izinkot-prime-minister-government-approved.html",
-  "title": "הממשלה החדשה הושבעה: איזנקוט ראש ממשלה ברוב של 58 תומכים",
-  "tag": "פוליטיקה · ממשל",
+  "title": "כנסת אישרה הקמת ממשלת איזנקוט: 58 תומכים, 50 מתנגדים",
+  "tag": "פוליטי · ממשלה",
   "entities": [
    "גדי איזנקוט",
    "נפתלי בנט",
-   "שרון שרעבי",
    "אליסף פרץ",
    "מאיר פרוש",
-   "אליקים שטארק"
+   "אליקים שטארק",
+   "מנסור עבאס"
   ],
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 0,
-   "right": 2
+   "center": 2,
+   "right": 5
   },
-  "summary": "הכנסת אישרה את הקמת הממשלה החדשה בראשות גדי איזנקוט, עם 58 תומכים ו-50 מתנגדים. חברי הכנסת מרע\"ם הצביעו בעד, ונפתלי בנט, שרון שרעבי, אליסף פרץ, מאיר פרוש ואליקים שטארק התנגדו. ניר ברקת נעדר מההצבעה.",
+  "summary": "הכנסת אישרה את הקמת הממשלה בראשות גדי איזנקוט, עם 58 חברי כנסת בעד ו-50 נגד. בין המתנגדים: נפתלי בנט, אליסף פרץ, מאיר פרוש ואליקים שטארק. הרשימה המשותפת נמנעה וח״כ ניר ברקת נעדר מההצבעה.",
   "frames": {
-   "left": "גדי איזנקוט פנה לנאום בכנסת למצביעי הימין בבקשה להבין את חששותיהם ולציבור הערבי אמר כי המתקפה עליהם היא מתקפה על מגילת העצמאות. מנסור עבאס קרא לליכוד לעשות חשבון נפש על הפקרת חיי האזרחים הערבים.",
-   "right": "חברי הכנסת מרע\"ם הצביעו בעד הקמת הממשלה. נתניהו הביע תמיכה בהשלמת המשימה מול איראן, אך טען כי הממשלה המיועדת נשלטת בידי תומכי טרור."
+   "left": "דבר והארץ מתמקדים בפנייתו של איזנקוט למצביעי הימין ולציבור הערבי. הארץ מציין את דברי מנסור עבאס על הצורך בליכוד לעשות חשבון נפש בעקבות הפקרת חיי אזרחים ערבים.",
+   "right": "ערוץ 7 וישראל ניוז מתמקדים בהצבעתם של חברי הכנסת מרע״מ בעד הממשלה. הסרוגים מציינים כי בנט, פרץ ופרוש הצביעו נגד והשיגו מחיאות כפיים מהימין."
   },
   "sources": [
    {
@@ -38,6 +176,18 @@
     "published": "2026-12-10T14:08:17+00:00"
    },
    {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sytgaeugme",
+    "published": "2026-12-10T21:07:07+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-cf3c4697b3162a1026.htm",
+    "published": "2026-12-10T20:24:00+00:00"
+   },
+   {
     "outlet": "inn",
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145102",
@@ -48,6 +198,24 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700044",
     "published": "2026-12-10T20:03:10+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018549-בנט-פרץ-ופרוש-הצביעו-נגד-וזכו-למחיאות",
+    "published": "2026-12-10T20:08:59+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
+    "published": "2026-12-10T20:20:09+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835882/",
+    "published": "2026-12-09T22:30:25+00:00"
    }
   ]
  },
@@ -69,7 +237,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 1
+   "right": 3
   },
   "summary": "ראש הממשלה גדי איזנקוט החליט על הרכב הקבינט המדיני-ביטחוני, הכולל שמונה חברים. בין החברים: אביגדור ליברמן, יאיר לפיד, לירן אבישר בן-חורין, יאיר גולן, עודד פורר, יורם כהן וקרן טרנר.",
   "frames": {
@@ -106,6 +274,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/.premium/000001a2-5e7d-ddd5-afe6-5fffbee80000",
     "published": "2026-12-10T06:26:34+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700068",
+    "published": "2026-12-10T23:22:58+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917837",
+    "published": "2026-12-11T00:04:55+00:00"
    }
   ]
  },
@@ -125,8 +305,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 3
+   "center": 2,
+   "right": 4
   },
   "summary": "רה\"מ לשעבר בנימין בנט הודיע שיתנגד להקמת הממשלה החדשה, ואילו ח״כ כמיל אבו רוקון ממפלגת ישר! לא ישתתף בהשבעה. ההסכם הקואליציוני עורר מחלוקות וגרם לבנט לטעון שמדובר ב\"הונאת ענק\".",
   "frames": {
@@ -163,6 +343,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22036038",
     "published": "2026-12-10T09:53:42+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397250",
+    "published": "2026-12-10T09:40:34+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/699906",
+    "published": "2026-12-09T14:41:30+00:00"
    }
   ]
  },
@@ -183,7 +375,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 4
   },
   "summary": "השר לביטחון לאומי היוצא, איתמר בן גביר, קיים טקס פרידה מהמשרד לקראת העברת המושכות ליאיר גולן. במהלך הטקס תקף את השר הנכנס על שלא ערך חילופי שרים והשאיר לו כרזה עם מסר תקיף. המשרד צפוי לשוב ולהיקרא המשרד לביטחון הפנים.",
@@ -227,6 +419,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383965438",
     "published": "2026-12-10T09:29:33+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397171",
+    "published": "2026-12-10T06:05:03+00:00"
    }
   ]
  },
@@ -782,7 +980,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 5,
    "right": 7
   },
@@ -875,6 +1073,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1144800",
     "published": "2026-12-09T15:42:27+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+    "published": "2026-12-09T11:22:54+00:00"
    }
   ]
  },
@@ -1384,7 +1588,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 2
+   "right": 3
   },
   "summary": "הכנסת ביטלה סופית את חוק שינוי הרכב הוועדה לבחירת שופטים, ברוב של 65 תומכים מול 44 מתנגדים. התיקון היה חלק מהמהפכה המשפטית ושינה את אופן קבלת ההחלטות בוועדה. פרוש ושטארק יהדות התורה הצביעו נגד אחת ההצעות בחוק.",
   "frames": {
@@ -1433,6 +1637,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1396984",
     "published": "2026-12-09T13:09:04+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1835236/",
+    "published": "2026-12-09T15:11:50+00:00"
    }
   ]
  },

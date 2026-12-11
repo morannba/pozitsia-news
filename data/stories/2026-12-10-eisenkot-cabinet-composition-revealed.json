@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 40,
-    "c": 40,
-    "r": 20,
+    "l": 29,
+    "c": 28,
+    "r": 43,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -87,10 +87,30 @@
       "author": "",
       "published": "2026-12-10T06:26:34+00:00",
       "angle": ""
+    },
+    {
+      "source": "inn_en",
+      "title": "הממשלה החדשה אישרה את הרכב הקבינט המדיני-ביטחוני",
+      "title_orig": "New government approves composition of Security Cabinet",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700068",
+      "author": "",
+      "published": "2026-12-10T23:22:58+00:00",
+      "angle": ""
+    },
+    {
+      "source": "jpost",
+      "title": "ראש הממשלה אייזנקוט מבטיח לשרת את כל אזרחי ישראל בפגישת הקבינט הראשונה",
+      "title_orig": "PM Eisenkot promises to serve all Israelis at new government's first cabinet meeting",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917837",
+      "author": "",
+      "published": "2026-12-11T00:04:55+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-10T20:09",
   "auto": true,
-  "updated_at": "2026-12-11T00:36",
-  "backfilled_at": "2026-12-11T00:36"
+  "updated_at": "2026-12-11T07:12",
+  "backfilled_at": "2026-12-11T07:12"
 }

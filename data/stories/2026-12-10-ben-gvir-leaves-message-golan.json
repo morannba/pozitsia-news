@@ -24,11 +24,11 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 4
     }
   },
@@ -97,10 +97,20 @@
       "author": "",
       "published": "2026-12-10T09:29:33+00:00",
       "angle": ""
+    },
+    {
+      "source": "maariv",
+      "title": "בן גביר יקיים טקס פרידה רשמי בלי השר שיחליף אותו - יאיר גולן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397171",
+      "author": "",
+      "published": "2026-12-10T06:05:03+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-10T20:09",
   "auto": true,
-  "updated_at": "2026-12-11T00:36",
-  "backfilled_at": "2026-12-11T00:36"
+  "updated_at": "2026-12-11T07:12",
+  "backfilled_at": "2026-12-11T07:12"
 }

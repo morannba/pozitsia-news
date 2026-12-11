@@ -22,11 +22,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 14,
-    "c": 36,
-    "r": 50,
+    "l": 20,
+    "c": 33,
+    "r": 47,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 5,
       "right": 7
     }
@@ -176,10 +176,20 @@
       "author": "",
       "published": "2026-12-09T15:42:27+00:00",
       "angle": ""
+    },
+    {
+      "source": "nyt",
+      "title": "אייזנקוט דוחף להקדמת הצבעה על ממשלה חדשה שתעיף את נתניהו",
+      "title_orig": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+      "author": "",
+      "published": "2026-12-09T11:22:54+00:00",
+      "angle": ""
     }
   ],
   "published_at": "2026-12-09T22:51",
   "auto": true,
-  "updated_at": "2026-12-11T00:40",
-  "backfilled_at": "2026-12-11T00:40"
+  "updated_at": "2026-12-11T07:13",
+  "backfilled_at": "2026-12-11T07:13"
 }

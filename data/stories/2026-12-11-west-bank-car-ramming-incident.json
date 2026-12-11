@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-11-west-bank-car-ramming-incident",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-11",
+  "created": "2026-12-11T07:16",
+  "title": "דריסה בחטיבת עציון: ישראלי נפצע קל, חשוד נתפס",
+  "tag": "ביטחון · גוש עציון",
+  "arena": "ישראל",
+  "summary_center": "כוחות צה״ל ושוטרי מחוז ש״י תפסו חשוד בדריסה בחטיבת עציון. ישראלי נפצע קל כתוצאה מהדריסה.",
+  "summary_left": "",
+  "summary_right": "ערוץ 14 ו'סרוגים' מתייחסים לאירוע כפיגוע דריסה, בעוד שמעריב מדווח על 'דריסה'.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על אירוע דריסה בחטיבת עציון בו נפצע ישראלי קל והחשוד נתפס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה״ל",
+    "שוטרי מחוז ש״י",
+    "אל-מניה",
+    "חטיבת עציון",
+    "מעלה עמוס",
+    "מד״א"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/894192",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1397552"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "הדיווח על דריסה בחטיבת עציון: ישראלי נפצע קל, כוחות צה\"ל תפסו את החשוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397552",
+      "author": "",
+      "published": "2026-12-10T21:34:56+00:00",
+      "angle": "מתאר את האירוע כדריסה ודיווח על תפיסת החשוד."
+    },
+    {
+      "source": "c14",
+      "title": "פיגוע הדריסה בגוש עציון: המחבל נתפס, ישראלי נפצע קל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1838293/",
+      "author": "דסק החדשות C14",
+      "published": "2026-12-10T21:47:13+00:00",
+      "angle": "מתאר את האירוע כפיגוע דריסה ומתמקד בתפיסת המחבל."
+    },
+    {
+      "source": "srugim",
+      "title": "פיגוע ראשון בממשלת איזנקוט: דריסה בגוש עציון, המחבל נתפס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018555-פיגוע-ראשון-בממשלת-איזנקוט-דריסה-בגוש",
+      "author": "סרוגים",
+      "published": "2026-12-10T21:08:57+00:00",
+      "angle": "מסגר את האירוע כ'פיגוע ראשון בממשלת איזנקוט'."
+    }
+  ],
+  "published_at": "2026-12-11T07:17",
+  "auto": true
+}
