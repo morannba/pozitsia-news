@@ -4448,5 +4448,825 @@
     "link": "https://www.kikar.co.il/daf-yomi/daily-page-arachin-24-25",
     "published": "2026-12-11T05:00:00+00:00",
     "kind": "news"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "מכוח פוליטי - להישגים: ממשלה חדשה, אתגר חדש עבור המפלגות הערביות",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bydcd3tlme",
+    "published": "2026-12-12T07:22:17+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "הבטחות של 15 מיליארד נמחקו: מקומו של הצפון בהסכם הקואליציוני",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bkwpnvflme",
+    "published": "2026-12-12T07:18:11+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "פיצוץ אדיר החריד את בירת סרביה: דיווח על הרוגים, כ-700 נפצעו",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bjhodpce7g",
+    "published": "2026-12-12T06:41:10+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "טראמפ מתעקש: \"הסכם הגרעין האזרחי עם סעודיה מותנה בהצטרפות להסכמי אברהם\"",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/bj11kruqxmg",
+    "published": "2026-12-12T06:28:34+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "ynet",
+    "lean": "center",
+    "lang": "he",
+    "title": "הפלסטינים: כדורסלן הנבחרת לשעבר נהרג בתקיפה ישראלית בעזה",
+    "title_orig": "",
+    "link": "https://www.ynet.co.il/news/article/rysdwwcgqg",
+    "published": "2026-12-12T06:11:35+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "איטודיס קיבל יד חופשית, מה הוא עשה איתה?",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-128b44e765962a1026.htm",
+    "published": "2026-12-12T08:27:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "הזמן אוזל: תמונת מצב החוזה של אליאל פרץ בהפועל באר שבע",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-e02da05b55962a1032.htm",
+    "published": "2026-12-12T08:26:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "ענקיות הלואו קוסט תחת מתקפת סייבר: \"פרטי תשלום לא הושפעו\"",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-026bab2cf3962a1026.htm",
+    "published": "2026-12-12T08:12:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "תומר גינת בפנים: סגל הפועל ת\"א להפועל העמק",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-e455a0acc3962a1032.htm",
+    "published": "2026-12-12T08:11:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "דסה וברוניניו חוזרים: ההרכב המשוער של מכבי חיפה להפועל רמת גן",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-b1dda0acc3962a1032.htm",
+    "published": "2026-12-12T08:03:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "מי קופחה ומי הרוויחה? טבלת טעויות השיפוט",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-360d9c4012962a1026.htm",
+    "published": "2026-12-12T07:23:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"זה היה פשוט מחריד\": פיורי וג`ושוע במוקד",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/sports_others-2026_q4/Article-0fa8d75570962a1032.htm",
+    "published": "2026-12-12T06:58:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "הרוגים ומאות פצועים בפיצוץ במפעל ביטחוני בסרביה: \"תועדו רעידות אדמה\"",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-4353fc6cec862a1032.htm",
+    "published": "2026-12-12T06:47:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "בכירים אמריקנים: משמרות המהפכה דחו הצעת סיוע הומניטרי של ממשל טראמפ",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-8cc748ee8d662a1026.htm",
+    "published": "2026-12-12T06:27:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "השחקן שוושינגטון תדרוש תמורת דייויס",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-f778e492de862a1032.htm",
+    "published": "2026-12-12T06:25:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "בפעם השלישית בקריירה: אנתוני ג`ושוע האלוף במשקל כבד",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/sports_others-2026_q4/Article-37954b4619862a1026.htm",
+    "published": "2026-12-12T06:21:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "אחרי עוד הפסד: מעמדו של עודד קטש יציב במכבי תל אביב",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-9d27fcf22b862a1032.htm",
+    "published": "2026-12-12T06:18:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "הדרישות הראשונות של השר גולן מהמפכ\"ל, והשינויים שמתכנן בדרג הבכיר",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-ec082b90a6662a1026.htm",
+    "published": "2026-12-12T06:00:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "גוטייה בתביעת ענק נגד דואצ'י: \"לא קיבלתי דולר אחד\"",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-entertainment/2026_q4/Article-073c4a6b50762a1026.htm",
+    "published": "2026-12-12T05:24:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"בוסטון הפייבוריטית במזרח. פול ג`ורג` חזר\"",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-02965240d9862a1032.htm",
+    "published": "2026-12-12T05:22:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"אלרגי לתארים\": המאזן של ויקטור וומבניאמה בגמרים",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-35303a3ca7862a1032.htm",
+    "published": "2026-12-12T05:21:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "n12",
+    "lean": "center",
+    "lang": "he",
+    "title": "\"עוד 5 דק` גם היינו מנצחים\". בטבריה חגגו",
+    "title_orig": "",
+    "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-dfe74b4619862a1026.htm",
+    "published": "2026-12-12T05:03:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "פיצוץ התרחש באזור מתחם תעשייתי כימי בסרביה, הרשויות קראו להתפנות | תיעוד",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397799",
+    "published": "2026-12-12T06:53:09+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "4 ימים של מחאה: סטודנטים פרו-פלסטינים מסרבים לעזוב את הלובי של האוניברסיטה בניו יורק",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397798",
+    "published": "2026-12-12T06:52:13+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "לאחר הדיווחים על ניסיון הסיוע של ארה\"ב - באיראן מכחישים: לא הייתה הצעה",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397795",
+    "published": "2026-12-12T06:41:12+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "גבר בן 63 נפצע באורח בינוני בעקבות באגי שהתהפך במשהד",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397794",
+    "published": "2026-12-12T06:26:01+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "הירי במילווקי: היורה - ספורטאי לשעבר, בן 19; בזירה נמצאו צלבי קרס",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397790",
+    "published": "2026-12-12T06:07:41+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "דיווח בעזה: ארבעה הרוגים בתקיפות ישראליות מהבוקר",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397787",
+    "published": "2026-12-12T05:28:30+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "גבר כבן 30 נפצע באורח בינוני באירוע אלימות ברחוב ברכיה בתל אביב",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397785",
+    "published": "2026-12-12T05:07:22+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "עמנואל מורנו שמר על סודות המדינה - אבל בבית הייתה לו שותפת סוד: \"זה היה מאוד של שנינו\"",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397783",
+    "published": "2026-12-12T04:55:07+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "maariv",
+    "lean": "center",
+    "lang": "he",
+    "title": "כ\"ץ, סער, לוין, כהן ואוחנה: השמות שמסומנים בליכוד- והמהלך שעשוי להפתיע אותם",
+    "title_orig": "",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397780",
+    "published": "2026-12-12T04:48:21+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "לפחות 700 פצועים בפיצוץ במפעל תעשייה ביטחונית בסרביה",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-12/ty-article/000001a2-6930-d4c5-a9aa-eb73c0490000",
+    "published": "2026-12-12T08:07:35+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "haaretz",
+    "lean": "left",
+    "lang": "he",
+    "title": "גנרל אוקראיני בכיר נהרג בפיצוץ רכב בקייב; טראמפ: פוטין הסכים להפסקת אש בתקופת החגים",
+    "title_orig": "",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-11/ty-article/.premium/000001a2-6587-d148-a9b7-e79fec7f0000",
+    "published": "2026-12-11T15:54:33+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "המשטרה עצרה צעירה שאיימה בפיגוע בהפגנת התמיכה באיזנקוט: \"אעשה רבין 2\"",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/712142/",
+    "published": "2026-12-12T07:53:35+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "בן 19 עם שכפ\"ץ ועליו צלב קרס פתח בירי ורצח אדם בכניסה למסגד במילווקי שבארה\"ב",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/712136/",
+    "published": "2026-12-12T07:10:49+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "davar",
+    "lean": "left",
+    "lang": "he",
+    "title": "מזג האוויר: מעונן עם סיכוי לטפטוף בדרום הארץ משעות הצהריים",
+    "title_orig": "",
+    "link": "https://www.davar1.co.il/712134/",
+    "published": "2026-12-12T05:36:36+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "יממה אחרי ריינאר: פריצת אבטחה בחברת לואו-קוסט נוספת",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/travel/aviation/article/22047365",
+    "published": "2026-12-12T08:15:45+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "עם 50 מיליון דולר: ברוקלין רוצה להנחית כוכב לצד דני וולף",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22047367",
+    "published": "2026-12-12T08:06:37+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "בצל הסערה: ערכות חורף חולקו ללוחמים בגבולות לבנון, סוריה ועזה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/local/article/22047305",
+    "published": "2026-12-12T07:35:53+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "\"למען יראו וייראו\": פיני גרשון במסר למכבי תל אביב",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22047303",
+    "published": "2026-12-12T07:29:38+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "סירב לריאיון עם אדם בתחפושת יונה: מייק טייסון ניצח בתביעת מיליונים שהוגשה נגדו",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22047301",
+    "published": "2026-12-12T07:26:03+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "פיצוץ קטלני במפעל ביטחוני בסרביה: דיווחים על הרוגים וכ־700 פצועים | צפו בתיעוד",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22047256",
+    "published": "2026-12-12T07:00:09+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "תחזית מדאיגה: 2027 צפויה להיות השנה החמה ביותר מאז תחילת המדידות",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/article/22047164",
+    "published": "2026-12-12T06:44:13+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ח\"כ אלמוג כהן קרא לאוהדי בית\"ר ירושלים: זרקו את השר מהיציע",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/offside/article/22047225",
+    "published": "2026-12-12T06:43:32+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "פוטין שכח את מילות ההמנון הרוסי בשידור חי | צפו",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/world-news/article/22047175",
+    "published": "2026-12-12T06:31:35+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "הקללה של ויקטור ומבניאמה: הנתון האכזרי שמלווה אותו מגיל 15",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22047184",
+    "published": "2026-12-12T06:30:22+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "אקס מכבי תל אביב פורח לאחר העזיבה - ומכוון לקאמבק מפתיע",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22047133",
+    "published": "2026-12-12T06:02:31+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "המחיר הכבד שעלול לסכל את הטרייד הגדול של פורטלנד",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22047099",
+    "published": "2026-12-12T05:46:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "ומבניאמה שוב נשאר בידיים ריקות: בוסטון זכתה בגביע ה-NBA",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22047077",
+    "published": "2026-12-12T05:34:14+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "israelhayom",
+    "lean": "right",
+    "lang": "he",
+    "title": "למה אנחנו משהקים? השריד האבולוציוני בן 400 מיליון שנה",
+    "title_orig": "",
+    "link": "https://www.israelhayom.co.il/news/trending-online/article/22047065",
+    "published": "2026-12-12T05:16:14+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "he",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "title_orig": "",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+    "published": "2026-12-12T07:37:42+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "he",
+    "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "title_orig": "",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+    "published": "2026-12-12T07:42:08+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "en",
+    "title": "אנחנו מרגישים זקנים אחרי תשע שנים ב-K-pop",
+    "title_orig": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
+    "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
+    "published": "2026-12-11T23:09:01+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "en",
+    "title": "אישה שהרגה את בעלה ברחה מבית הכלא בדמות בתה ונעלמה",
+    "title_orig": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
+    "published": "2026-12-12T00:32:35+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "en",
+    "title": "כיצד קרני מקנדה ומודִי מהודו מתקנים קשרים מתוחים",
+    "title_orig": "How Canada's Carney and India's Modi are mending ruptured ties",
+    "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
+    "published": "2026-12-11T23:37:14+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "bbc",
+    "lean": "center",
+    "lang": "he",
+    "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+    "title_orig": "",
+    "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
+    "published": "2026-12-12T03:26:49+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "Trump conditioning authorization of Saudi nuclear deal on Israel normalization – report",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/trump-conditioning-authorization-of-saudi-nuclear-deal-on-israel-normalization-report/",
+    "published": "2026-12-12T08:20:27+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "Lithuania grapples with fate of Soviet arena built atop country’s oldest Jewish cemetery",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/lithuania-grapples-with-fate-of-soviet-arena-built-atop-countrys-oldest-jewish-cemetery/",
+    "published": "2026-12-12T08:07:45+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "NY Young Republican leader wore Nazi uniform during delegation to South Africa",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/ny-young-republican-leader-wore-nazi-uniform-during-delegation-to-south-africa/",
+    "published": "2026-12-12T07:52:10+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "he",
+    "title": "Christmas treats go kosher as US consumers increasingly associate certification with quality",
+    "title_orig": "",
+    "link": "https://www.timesofisrael.com/christmas-treats-go-kosher-as-us-consumers-increasingly-associate-certification-with-quality/",
+    "published": "2026-12-12T07:25:16+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "en",
+    "title": "סופר מלבורן משתמש במלאכת קדומים ובטכנולוגיה מתקדמת כדי לשקם ספרי תורה שנשרפו",
+    "title_orig": "Melbourne scribe uses ancient craft, cutting-edge tech to restore Torahs damaged in arson",
+    "link": "https://www.timesofisrael.com/melbourne-scribe-uses-ancient-craft-cutting-edge-tech-to-restore-torahs-damaged-in-arson/",
+    "published": "2026-12-12T06:26:35+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "toi",
+    "lean": "center",
+    "lang": "en",
+    "title": "טראמפ: פוטין הסכים להפסקות שביתה של שני חגים עם אוקראינה וסיים חילופי שבויים",
+    "title_orig": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine, finalized prisoner exchange",
+    "link": "https://www.timesofisrael.com/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-finalized-prisoner-exchange/",
+    "published": "2026-12-12T06:25:54+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "dw",
+    "lean": "center",
+    "lang": "he",
+    "title": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+    "title_orig": "",
+    "link": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387",
+    "published": "2026-12-12T08:17:00+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "ההדחה של נתניהו עשויה להביא הקלה זמנית לפלסטינים אך הכיבוש אינו באופק",
+    "title_orig": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+    "link": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+    "published": "2026-12-12T06:00:30+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+    "published": "2026-12-12T05:41:26+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+    "published": "2026-12-12T07:45:14+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+    "published": "2026-12-12T05:00:25+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+    "published": "2026-12-12T07:00:30+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "מאקוולוטלים לשנאים: שוכרי דירות בבריטניה מבקשים מבעלי נכסים לאכלס חיות מחמד אקזוטיות יותר",
+    "title_orig": "Axolotls to pythons: UK tenants ask landlords to house increasingly exotic pets",
+    "link": "https://www.theguardian.com/money/2026/dec/12/axolotls-pythons-uk-tenants-landlords-exotic-pets-animals",
+    "published": "2026-12-12T07:00:29+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "en",
+    "title": "מורה שתיארה את סונאק וברייברמן כקוֹקוּנְוטים זומקה מכלום בהאשמה",
+    "title_orig": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
+    "link": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
+    "published": "2026-12-12T07:00:28+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "guardian",
+    "lean": "left",
+    "lang": "he",
+    "title": "Charles, ‘king of kitsch’, touts copies of his art for £10,000 a time",
+    "title_orig": "",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/12/charles-king-of-kitsch-touts-copies-of-his-art",
+    "published": "2026-12-12T06:00:27+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+    "published": "2026-12-12T05:55:30+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+    "published": "2026-12-12T05:01:17+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "nyt",
+    "lean": "left",
+    "lang": "he",
+    "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+    "title_orig": "",
+    "link": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+    "published": "2026-12-12T05:01:08+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Netanyahu eyes early Likud primaries to fend off potential leadership challengers",
+    "title_orig": "",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917912",
+    "published": "2026-12-12T05:59:10+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "צפו: מספר הרוגים ועוד 700 פצועים בעקבות פיצוץ עז במפעל תחמושת בסרביה",
+    "title_orig": "WATCH: Several killed, 700 injured after massive explosion rips through munitions factory in Serbia",
+    "link": "https://www.jpost.com/international/article-917913",
+    "published": "2026-12-12T06:46:35+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Antisemitism at the click of a button: How AI generates hate propaganda, false narratives",
+    "title_orig": "",
+    "link": "https://www.jpost.com/diaspora/antisemitism/article-917914",
+    "published": "2026-12-12T07:23:10+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "כשהניצולים השואת יהודי אירופה הולכים ופוחתים, מחקר ישראלי מזהיר ש-AI עלולה למחוק ראיות חיוניות",
+    "title_orig": "As Holocaust survivors dwindle, Israeli study warns AI could erase vital evidence",
+    "link": "https://www.jpost.com/history/article-917791",
+    "published": "2026-12-12T06:09:34+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "en",
+    "title": "הסמל המוכר ביותר ברפואה יכול להיות בעל שורשים מקראיים, כך מצביע מחקר ישראלי",
+    "title_orig": "Medicine's most recognizable symbol could have biblical roots, Israeli study suggests",
+    "link": "https://www.jpost.com/history/article-917795",
+    "published": "2026-12-12T06:09:58+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "jpost",
+    "lean": "right",
+    "lang": "he",
+    "title": "Iran rejects $300m US medical aid offer as drug prices soar up to 500% amid flu outbreak - report",
+    "title_orig": "",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-917910",
+    "published": "2026-12-12T04:36:14+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "nypost",
+    "lean": "right",
+    "lang": "en",
+    "title": "פיצוצים אדירים פגעו באזור תעשייה בסרביה ופצעו מעל 300",
+    "title_orig": "Powerful explosions rip through industrial area in Serbia injuring over 300",
+    "link": "https://nypost.com/2026/12/12/world-news/serbia-explosion-rips-through-industrial-complex-near-belgrade/",
+    "published": "2026-12-12T06:56:29+00:00",
+    "kind": "news"
+  },
+  {
+    "source": "zman",
+    "lean": "center",
+    "lang": "he",
+    "title": "פנחס ענברי: הדרך לריאד מתחילה באום אל-פחם",
+    "title_orig": "",
+    "link": "https://www.zman.co.il/748905/",
+    "published": "2026-12-12T08:00:03+00:00",
+    "kind": "news"
   }
 ]

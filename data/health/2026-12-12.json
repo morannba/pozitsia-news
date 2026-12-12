@@ -183,5 +183,190 @@
         "errors": 0
       }
     }
+  },
+  {
+    "time": "2026-12-12T10:38",
+    "sources": {
+      "ynet": {
+        "total": 30,
+        "fresh": 30,
+        "errors": 0
+      },
+      "n12": {
+        "total": 20,
+        "fresh": 20,
+        "errors": 0
+      },
+      "walla": {
+        "total": 30,
+        "fresh": 5,
+        "errors": 0
+      },
+      "maariv": {
+        "total": 20,
+        "fresh": 20,
+        "errors": 0
+      },
+      "haaretz": {
+        "total": 100,
+        "fresh": 46,
+        "errors": 0
+      },
+      "davar": {
+        "total": 15,
+        "fresh": 15,
+        "errors": 0
+      },
+      "mekomit": {
+        "total": 14,
+        "fresh": 0,
+        "errors": 0
+      },
+      "israelhayom": {
+        "total": 100,
+        "fresh": 100,
+        "errors": 0
+      },
+      "makor": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 0
+      },
+      "c14": {
+        "total": 40,
+        "fresh": 40,
+        "errors": 0
+      },
+      "inn": {
+        "total": 10,
+        "fresh": 10,
+        "errors": 0
+      },
+      "srugim": {
+        "total": 100,
+        "fresh": 78,
+        "errors": 0
+      },
+      "jdn": {
+        "total": 16,
+        "fresh": 16,
+        "errors": 0
+      },
+      "kolyehudi": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1
+      },
+      "bbc": {
+        "total": 56,
+        "fresh": 23,
+        "errors": 0
+      },
+      "toi": {
+        "total": 15,
+        "fresh": 15,
+        "errors": 0
+      },
+      "dw": {
+        "total": 12,
+        "fresh": 8,
+        "errors": 0
+      },
+      "sky": {
+        "total": 10,
+        "fresh": 2,
+        "errors": 0
+      },
+      "guardian": {
+        "total": 65,
+        "fresh": 45,
+        "errors": 0
+      },
+      "nyt": {
+        "total": 96,
+        "fresh": 42,
+        "errors": 0
+      },
+      "jpost": {
+        "total": 26,
+        "fresh": 20,
+        "errors": 0
+      },
+      "fox": {
+        "total": 25,
+        "fresh": 12,
+        "errors": 0
+      },
+      "nypost": {
+        "total": 20,
+        "fresh": 13,
+        "errors": 0
+      },
+      "jns": {
+        "total": 30,
+        "fresh": 30,
+        "errors": 0
+      },
+      "ih_en": {
+        "total": 10,
+        "fresh": 8,
+        "errors": 0
+      },
+      "inn_en": {
+        "total": 10,
+        "fresh": 10,
+        "errors": 0
+      },
+      "kan": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1
+      },
+      "n13": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1
+      },
+      "zman": {
+        "total": 10,
+        "fresh": 10,
+        "errors": 0
+      },
+      "calcalist": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2
+      },
+      "globes": {
+        "total": 15,
+        "fresh": 15,
+        "errors": 0
+      },
+      "hamakom": {
+        "total": 10,
+        "fresh": 2,
+        "errors": 0
+      },
+      "mida": {
+        "total": 100,
+        "fresh": 1,
+        "errors": 0
+      },
+      "kikar": {
+        "total": 50,
+        "fresh": 41,
+        "errors": 0
+      },
+      "bhol": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1
+      },
+      "mag972": {
+        "total": 10,
+        "fresh": 0,
+        "errors": 0
+      }
+    }
   }
 ]

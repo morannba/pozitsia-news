@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 10,
-    "c": 30,
-    "r": 60,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 3,
       "right": 6
     }
@@ -140,10 +140,21 @@
       "published": "2026-12-08T14:07:36+00:00",
       "angle": "",
       "kind": "opinion"
+    },
+    {
+      "source": "guardian",
+      "title": "המשרד לביטחון הפנים אוסר על כניסת אריתראים לבריטניה בהחלטה חסרת תקדים",
+      "title_orig": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "lang": "en",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "author": "",
+      "published": "2026-12-10T11:52:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-10T20:09",
   "auto": true,
-  "updated_at": "2026-12-12T06:43",
-  "backfilled_at": "2026-12-12T06:43"
+  "updated_at": "2026-12-12T13:00",
+  "backfilled_at": "2026-12-12T13:00"
 }

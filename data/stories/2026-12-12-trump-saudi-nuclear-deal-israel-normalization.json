@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-12-trump-saudi-nuclear-deal-israel-normalization",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-12",
+  "created": "2026-12-12T13:02",
+  "title": "טראמפ מתנה את הסכם הגרעין עם סעודיה בתנאי נורמליזציה עם ישראל",
+  "tag": "ישראל · יחסי חוץ · גרעיון",
+  "arena": "ארה",
+  "summary_center": "נשיא ארצות הברית דונלד טראמפ דרש מסעודיה לנרמל את היחסים עם ישראל כתנאי להשלמת הסכם גרעיני אזרחי. ההסכם, שנחתם ביולי בין ארה\"ב לסעודיה, עשוי להיכנס לתוקף בעוד יומיים ובארה\"ב משהים את השלמת ההליך האחרון שנדרש עד למילוי התנאי.",
+  "summary_left": "הארץ מדווח כי בכיר בממשל האמריקאי אישר שההסכם לא יתממש עד שסעודיה תעמוד בתנאים, למרות שהוא אינו כולל דרישה לנורמליזציה עם ישראל. סעודיה מסרבת לכונן יחסים דיפלומטיים עם ישראל כל עוד לא תוצג דרך להתקדמות לעבר הקמת מדינה פלסטינית.",
+  "summary_right": "ישראל היום ו-Jerusalem Post מציינים כי טראמפ הציג את הדרישה כבר בחודש יולי, והיא עלולה לעכב את ההסכם. ישראל היום מוסיף שההסכם עשוי היה להיכנס לתוקף ביום שני הקרוב אך השלב האחרון לא התקיים.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על דרישת טראמפ לסעודיה לנרמל את היחסים עם ישראל כתנאי להסכם גרעיני, ומציינים כי הסעודים דורשים בתמורה מסלול להקמת מדינה פלסטינית.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "סעודיה",
+    "ישראל",
+    "ארה\"ב",
+    "וול סטריט ג'ורנל",
+    "איזנקוט"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 25,
+    "c": 25,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-684a-d6f3-aff7-7eefa7ab0000/38/c8/e01e3c184e438fb482137ca96189/388605.jpg?&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-12/ty-article/.premium/000001a2-684a-d6f3-aff7-7eefa7ab0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "דיווח: ימים לפני כניסתו לתוקף, טראמפ חוזר ומתנה את הסכם הגרעין עם סעודיה בנורמליזציה עם ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-12/ty-article/.premium/000001a2-684a-d6f3-aff7-7eefa7ab0000",
+      "author": "הארץ",
+      "published": "2026-12-12T03:39:04+00:00",
+      "angle": "מציג את הדרישה של טראמפ כחלק מהמאמצים להרחיב את הסכמי אברהם.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "טראמפ מתעקש: \"הסכם הגרעין האזרחי עם סעודיה מותנה בהצטרפות להסכמי אברהם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bj11kruqxmg",
+      "author": "",
+      "published": "2026-12-12T06:28:34+00:00",
+      "angle": "מדגיש את התלות של הסכם הגרעין בתנאי פוליטי.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "טראמפ דורש מסעודיה להצטרף להסכמי אברהם לפני יישום הסכם גרעיני – דיווח",
+      "title_orig": "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-917898",
+      "author": "",
+      "published": "2026-12-11T22:46:35+00:00",
+      "angle": "מתאר את הדרישה כגורם פוטנציאלי לעיכוב בהסכם.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "טראמפ בולם את עסקת הגרעין עם סעודיה: \"רק אחרי נורמליזציה עם ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046799",
+      "author": "מערכת היום",
+      "published": "2026-12-11T21:00:00+00:00",
+      "angle": "מציין כי הסעודים התנגדו לכינון יחסים דיפלומטיים עם ישראל עד כה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-12T13:07",
+  "auto": true
+}

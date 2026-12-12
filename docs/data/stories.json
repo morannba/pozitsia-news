@@ -1,5 +1,103 @@
 [
  {
+  "id": "2026-12-12-kats-attacks-izanekot-coalition-deals",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-kats-attacks-izanekot-coalition-deals.html",
+  "title": "אופיר כץ תוקף את איזנקוט על הסכמי הקואליציה וחוסר ייצוג לאופוזיציה",
+  "tag": "פוליטי · הכנסת",
+  "entities": [
+   "אופיר כץ",
+   "גדי איזנקוט",
+   "הכנסת",
+   "יועמ\"שית הכנסת",
+   "סיעת הליכוד",
+   "ממשלת ישראל"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "יו\"ר סיעת הליכוד, אופיר כץ, התייחס להסכמים הקואליציוניים של ממשלת גדי איזנקוט וטען כי לא הוקצו ראשות ועדות כלשהן לאופוזיציה. כץ פנה ליועמ\"שית הכנסת בדרישה להתערב.",
+  "frames": {
+   "left": "",
+   "right": "המקורות הימניים מציגים את המהלך של איזנקוט כצעד חסר תקדים שמטרתו לצמצם את כוח האופוזיציה. אופיר כץ טוען כי איזנקוט משקר לציבור ופועל באופן שיטתי לפגוע באופוזיציה."
+  },
+  "sources": [
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018588-בליכוד-תופסים-את-הראש-מעולם-לא-היה-דבר",
+    "published": "2026-12-11T11:58:04+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/katz-eisenkot-knesset-committees-opposition",
+    "published": "2026-12-11T11:50:58+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838717/",
+    "published": "2026-12-11T11:40:30+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-trump-saudi-nuclear-deal-israel-normalization",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-trump-saudi-nuclear-deal-israel-normalization.html",
+  "title": "טראמפ מתנה את הסכם הגרעין עם סעודיה בתנאי נורמליזציה עם ישראל",
+  "tag": "ישראל · יחסי חוץ · גרעיון",
+  "entities": [
+   "דונלד טראמפ",
+   "סעודיה",
+   "ישראל",
+   "ארה\"ב",
+   "וול סטריט ג'ורנל",
+   "איזנקוט"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "נשיא ארצות הברית דונלד טראמפ דרש מסעודיה לנרמל את היחסים עם ישראל כתנאי להשלמת הסכם גרעיני אזרחי. ההסכם, שנחתם ביולי בין ארה\"ב לסעודיה, עשוי להיכנס לתוקף בעוד יומיים ובארה\"ב משהים את השלמת ההליך האחרון שנדרש עד למילוי התנאי.",
+  "frames": {
+   "left": "הארץ מדווח כי בכיר בממשל האמריקאי אישר שההסכם לא יתממש עד שסעודיה תעמוד בתנאים, למרות שהוא אינו כולל דרישה לנורמליזציה עם ישראל. סעודיה מסרבת לכונן יחסים דיפלומטיים עם ישראל כל עוד לא תוצג דרך להתקדמות לעבר הקמת מדינה פלסטינית.",
+   "right": "ישראל היום ו-Jerusalem Post מציינים כי טראמפ הציג את הדרישה כבר בחודש יולי, והיא עלולה לעכב את ההסכם. ישראל היום מוסיף שההסכם עשוי היה להיכנס לתוקף ביום שני הקרוב אך השלב האחרון לא התקיים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-12/ty-article/.premium/000001a2-684a-d6f3-aff7-7eefa7ab0000",
+    "published": "2026-12-12T03:39:04+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bj11kruqxmg",
+    "published": "2026-12-12T06:28:34+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-917898",
+    "published": "2026-12-11T22:46:35+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046799",
+    "published": "2026-12-11T21:00:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-12-lapid-foreign-policy-changes-embargo-ambassador",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-lapid-foreign-policy-changes-embargo-ambassador.html",
@@ -17,7 +115,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "שר החוץ יאיר לפיד ביטל את החרם על נציבת החוץ של האיחוד האירופי, קאיה קאלאס, ושיגר בחזרה להולנד את השגריר הישראלי בהאג, צבי אבינר ופני. קאלאס השווה בעבר בין מדיניות ישראל כלפי הפלסטינים למשטר האפרטהייד בדרום אפריקה.",
   "frames": {
@@ -42,6 +140,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/geopolitics/article/22045950",
     "published": "2026-12-11T15:23:14+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917877",
+    "published": "2026-12-11T14:55:24+00:00"
    }
   ]
  },
@@ -49,26 +153,26 @@
   "id": "2026-12-12-milwaukee-mosque-shooting-dead",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-milwaukee-mosque-shooting-dead.html",
-  "title": "ירי במרכז איסלאמי במילווקי: הרוג הוא שומר, היורה נשא צלב קרס",
-  "tag": "ארה\"ב · פשע",
+  "title": "ירי במרכז איסלאמי במילווקי: הרוג הוא שומר, היורה נהרג על ידי אזרח",
+  "tag": "ארה\"ב · פלילים",
   "entities": [
    "קיידן פיטרר",
-   "ג'פרי נורמן",
-   "מילווקי",
-   "וויסקונסין",
    "מרכז איסלאמי דעווה",
+   "מילווקי",
+   "ויסקונסין",
+   "ג'פרי נורמן",
    "צלב קרס"
   ],
-  "disagreement": 4,
+  "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 4,
-   "right": 0
+   "left": 2,
+   "center": 5,
+   "right": 1
   },
-  "summary": "התקיים ירי במרכז איסלאמי \"דעווה\" במילווקי, וויסקונסין. אדם אחד נהרג ואחר נפצע. היורה, בן 19, נורה למוות על ידי אזרח חמוש.",
+  "summary": "אירוע ירי התרחש במרכז איסלאמי 'דעווה' במילווקי, ויסקונסין. אדם אחד נהרג (שומר) ואדם נוסף נפצע. היורה, בן 19, נורה למוות על ידי אזרח חמוש.",
   "frames": {
-   "left": "התקיפה תוארה כ\"מתקפה ממוקדת על הקהילה המוסלמית\".",
-   "right": ""
+   "left": "התקפה ממוקדת: היורה לבש אפוד מגן עם סמלים וביצע את ההתקפה. פעולתו של האזרח החמוש מנעה נפגעים נוספים.",
+   "right": "הירי מתואר כאירוע חמור, והדגש מושם על מעשה הגבורה של האזרח שנטרל את התוקף. היורה היה בן 19."
   },
   "sources": [
    {
@@ -76,6 +180,12 @@
     "lean": "left",
     "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
     "published": "2026-12-12T02:48:22+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712136/",
+    "published": "2026-12-12T07:10:49+00:00"
    },
    {
     "outlet": "toi",
@@ -100,6 +210,18 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/ryxoprtl7l",
     "published": "2026-12-11T23:07:16+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397790",
+    "published": "2026-12-12T06:07:41+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22046721",
+    "published": "2026-12-11T20:22:34+00:00"
    }
   ]
  },
@@ -107,28 +229,34 @@
   "id": "2026-12-12-young-woman-arrested-threats-izencot",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-young-woman-arrested-threats-izencot.html",
-  "title": "צעירה נעצרה בחשד לאיומים נגד תומכי ממשלת איזנקוט",
+  "title": "צעירה נעצרה בחשד לאיומים נגד תומכי איזנקוט, שוחררה למעצר בית",
   "tag": "פלילים · איומים",
   "entities": [
-   "מפכ\"ל המשטרה",
+   "איזנקוט",
    "יאיר גולן",
    "אהוד ברק",
-   "אליסף פרץ",
-   "גוש איזנקוט",
-   "להב 433"
+   "מרדכי דוד",
+   "להב 433",
+   "אשקלון"
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 3,
    "right": 1
   },
-  "summary": "צעירה מאשקלון נעצרה בחשד שאיימה לבצע פיגועים ולדקור תומכי ממשלת איזנקוט. היא שוחררה למעצר בית עד יום שני לאחר שהודתה במיוחס לה.",
+  "summary": "צעירה מאשקלון נעצרה בחשד שאיימה לבצע פיגועים ולדקור תומכי ממשלת איזנקוט, לאחר שפרסמה הודעות כאלו ברשת חברתית. היא הודתה במיוחס לה ושוחררה למעצר בית עד יום שני בהנחיית קצין משטרה.",
   "frames": {
-   "left": "",
-   "right": "האירוע מתרחש על רקע התגברות השיח האלים ברשתות החברתיות בעקבות הקמת ממשלת איזנקוט, כפי שמעידים ניתוחים של סוכנות DABUR המצביעים על אחוז גבוה של ביטויי הסתה ואיחולי מוות."
+   "left": "הצעירה איימה ב'רבין 2', מה שמרמז על פיגוע דקירה בעל אופי פוליטי. הכתבות מציינות כי המקרה מגיע לאחר מעצר של תושב חולון בחשד להסתה נגד גורמים אחרים.",
+   "right": "המקרה מוצג כחלק מהתגברות השיח האלים ברשתות החברתיות בעקבות הקמת ממשלת איזנקוט, ומתייחס לממצאים של סוכנות DABUR המצביעים על הסתה. הכתבה מציינת כי בין יעדי המתקפות היו איזנקוט ומשפחתו השכולה."
   },
   "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712142/",
+    "published": "2026-12-12T07:53:35+00:00"
+   },
    {
     "outlet": "n12",
     "lean": "center",
@@ -346,7 +474,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט מינה את ירדן בן יוסף למזכיר הממשלה ואת קובי הבר למנכ\"ל משרד ראש הממשלה. בן יוסף הוא משפטן ומומחה למדיניות ציבורית, בעל ניסיון בזירה הציבורית והבינלאומית.",
@@ -408,6 +536,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145187",
     "published": "2026-12-11T07:16:41+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397600",
+    "published": "2026-12-11T07:12:42+00:00"
    }
   ]
  },
@@ -479,7 +613,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 4
   },
@@ -518,6 +652,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1838531/",
     "published": "2026-12-11T07:29:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/711851/",
+    "published": "2026-12-10T15:22:17+00:00"
    }
   ]
  },
@@ -793,7 +933,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
    "right": 3
   },
@@ -838,6 +978,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1836012/",
     "published": "2026-12-10T04:00:53+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+    "published": "2026-12-12T01:52:25+00:00"
    }
   ]
  },
@@ -1126,7 +1272,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
    "right": 6
   },
@@ -1195,6 +1341,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-55dd-db63-a7bf-5dfd09b00000",
     "published": "2026-12-08T14:07:36+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+    "published": "2026-12-10T11:52:03+00:00"
    }
   ]
  },

@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 67,
-    "r": 33,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -70,8 +70,21 @@
       "published": "2026-12-11T15:23:14+00:00",
       "angle": "ישראל היום מדגישה את שינוי הכיוון בהחלטות שהתקבלו בעבר על ידי גדעון סער.",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "לפיד מחזיר השגריר בהולנד לתפקידו לאחר זימון בעקבות ביקורת על סמוטריץ' ובן-גביר",
+      "title_orig": "Lapid returns ambassador to Netherlands recalled over criticism of Smotrich, Ben-Gvir, to post",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917877",
+      "author": "",
+      "published": "2026-12-11T14:55:24+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T06:48",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-12T13:00",
+  "backfilled_at": "2026-12-12T13:00"
 }
