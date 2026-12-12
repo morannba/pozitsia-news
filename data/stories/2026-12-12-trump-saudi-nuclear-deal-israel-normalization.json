@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -81,8 +81,21 @@
       "published": "2026-12-11T21:00:00+00:00",
       "angle": "מציין כי הסעודים התנגדו לכינון יחסים דיפלומטיים עם ישראל עד כה.",
       "kind": "news"
+    },
+    {
+      "source": "n12",
+      "title": "טראמפ מתנה את עסקת הגרעין האזרחי עם סעודיה בהצטרפותה להסכמי אברהם | דיווח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-a2deaa2491862a1032.htm",
+      "author": "",
+      "published": "2026-12-12T10:15:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T13:07",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-12T14:35",
+  "backfilled_at": "2026-12-12T14:35"
 }

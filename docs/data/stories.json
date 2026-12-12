@@ -1,30 +1,140 @@
 [
  {
+  "id": "2026-12-12-liberman-appoints-committee-for-conscription-law",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-liberman-appoints-committee-for-conscription-law.html",
+  "title": "ליברמן הקים ועדה לגיבוש חוק הגיוס, הטיל ראשות על אלוף (מיל) שקדי",
+  "tag": "פוליטי · גיוס",
+  "entities": [
+   "אביגדור ליברמן",
+   "אייל זמיר",
+   "איתי אופיר",
+   "אליעזר שקדי",
+   "צה\"ל",
+   "בג״ץ"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "שר הביטחון אביגדור ליברמן קיים פגישת עבודה עם הרמטכ״ל, רב-אלוף אייל זמיר, והפרקליט הצבאי הראשי, אלוף איתי אופיר. במסגרת הפגישה הודיע על הקמת ועדה לגיבוש חוק הגיוס בראשות אלוף (מיל') אליעזר שקדי. ליברמן הביע ביטחון כי ניתן לגבש חוק שיענה על צורכי צה״ל ויעמוד במבחן בג״ץ, תוך הכרה בערך לימוד התורה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מתארים את המינוי כצעד לבטול הפטור מגיוס והחלת 'חוק השתמטות של השמאל'."
+  },
+  "sources": [
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018589-לבקשת-החרדים-ליברמן-נפגש-עם-הרמטכל-לדון",
+    "published": "2026-12-11T12:08:31+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/liberman-zamir-shkedy-conscription-law",
+    "published": "2026-12-11T12:01:45+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838734/",
+    "published": "2026-12-11T11:58:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-palestinian-basketball-player-killed",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-palestinian-basketball-player-killed.html",
+  "title": "חיסול מפקד בג'יהאד הפלסטיני שהוצג כשחקן כדורסל",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "מוסה חאלד עומר מוסא",
+   "ג'יהאד האיסלאמי הפלסטיני",
+   "צה\"ל",
+   "רצועת עזה",
+   "נבחרת פלסטין בכדורסל",
+   "ארגון הטרור גא״פ"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "צה\"ל חיסל את מוסא חאלד עומר מוסא, סגן מפקד גזרה בג'יהאד האיסלאמי הפלסטיני. הוא הוצג בתקשורת ככדורסלן נבחרת פלסטין. התקיפה בוצעה במרחב מחנות המרכז ברצועת עזה.",
+  "frames": {
+   "left": "הדיווחים מצביעים על כך שאנשי ארגון הטרור ג'יהאד הפלסטיני מנסים להציג פעיליהם כאזרחים תמימים, כולל ספורטאים, כדי להגן עליהם.",
+   "right": "צה\"ל טוען כי מוסא חאלד עומר מוסא היה מעורב בקידום מתווי טרור ושיקום יכולות הארגון, והשתמש בהצגתו כשחקן כדורסל כדי להסתיר את פעילותו."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712155/",
+    "published": "2026-12-12T09:26:03+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-sport/basketball-2026_q4/Article-0dbe5dae78962a1032.htm",
+    "published": "2026-12-12T09:23:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rysdwwcgqg",
+    "published": "2026-12-12T09:10:49+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397813",
+    "published": "2026-12-12T09:06:36+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22047518",
+    "published": "2026-12-12T09:12:11+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-12-kats-attacks-izanekot-coalition-deals",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-kats-attacks-izanekot-coalition-deals.html",
-  "title": "אופיר כץ תוקף את איזנקוט על הסכמי הקואליציה וחוסר ייצוג לאופוזיציה",
-  "tag": "פוליטי · הכנסת",
+  "title": "הליכוד טוען כי ממשלת איזנקוט מפלה את האופוזיציה בחלוקת ועדות הכנסת",
+  "tag": "פוליטי · כנסת",
   "entities": [
    "אופיר כץ",
    "גדי איזנקוט",
-   "הכנסת",
    "יועמ\"שית הכנסת",
+   "הכנסת",
    "סיעת הליכוד",
    "ממשלת ישראל"
   ],
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 0,
+   "center": 1,
    "right": 3
   },
-  "summary": "יו\"ר סיעת הליכוד, אופיר כץ, התייחס להסכמים הקואליציוניים של ממשלת גדי איזנקוט וטען כי לא הוקצו ראשות ועדות כלשהן לאופוזיציה. כץ פנה ליועמ\"שית הכנסת בדרישה להתערב.",
+  "summary": "יו\"ר סיעת הליכוד, אופיר כץ, טוען כי במסגרת ההסכמים הקואליציוניים של ממשלת גדי איזנקוט חולקו כל ראשות ועדות הכנסת בין סיעות הקואליציה. כץ פנה ליועמ\"שית הכנסת בדרישה להתערב בטענה שמדובר במהלך חסר תקדים בתולדות הכנסת.",
   "frames": {
    "left": "",
-   "right": "המקורות הימניים מציגים את המהלך של איזנקוט כצעד חסר תקדים שמטרתו לצמצם את כוח האופוזיציה. אופיר כץ טוען כי איזנקוט משקר לציבור ופועל באופן שיטתי לפגוע באופוזיציה."
+   "right": "לפי יו\"ר סיעת הליכוד אופיר כץ, ראש הממשלה המיועד גדי איזנקוט משקר לציבור ורומס את האופוזיציה על ידי חילוק כל הוועדות לקואליציה ולא למתנגדים."
   },
   "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397504",
+    "published": "2026-12-10T19:43:58+00:00"
+   },
    {
     "outlet": "srugim",
     "lean": "right",
@@ -62,7 +172,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ דרש מסעודיה לנרמל את היחסים עם ישראל כתנאי להשלמת הסכם גרעיני אזרחי. ההסכם, שנחתם ביולי בין ארה\"ב לסעודיה, עשוי להיכנס לתוקף בעוד יומיים ובארה\"ב משהים את השלמת ההליך האחרון שנדרש עד למילוי התנאי.",
@@ -94,6 +204,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046799",
     "published": "2026-12-11T21:00:00+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-a2deaa2491862a1032.htm",
+    "published": "2026-12-12T10:15:00+00:00"
    }
   ]
  },
@@ -615,7 +731,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 4
+   "right": 5
   },
   "summary": "במהלך ההצבעה על הקמת ממשלת איזנקוט, נפתלי בנט הצביע נגד. לירן אבישר בן חורין, שרת האוצר הנכנסת לשעבר מסיעת 'ביחד', נראתה מסננת כמה מילים בחיוך לעברו של בנט, מה שהצית סערה ברשת. לאחר ההצבעה, שישה מחברי הכנסת של 'ביחד' הודיעו על מיזוג עם סיעתו של איזנקוט.",
   "frames": {
@@ -658,6 +774,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/711851/",
     "published": "2026-12-10T15:22:17+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783412/",
+    "published": "2026-12-10T09:57:22+00:00"
    }
   ]
  },
@@ -742,7 +864,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 4
   },
   "summary": "כוחות צה\"ל מיחידת יהל\"ם הרסו את בית המחבל אמגד גואד עא-פתאח נתשה בעיר חברון. הפיגוע בוצע בחודש מאי, ובו נפצעו שתי קטינות ישראליות בצומת גוש עציון.",
@@ -786,6 +908,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/twilightzone/2026-12-11/ty-article/.premium/000001a2-61a6-d148-a9b7-e3be408c0000",
     "published": "2026-12-11T04:01:28+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-military/2026_q4/Article-9ca0296877962a1026.htm",
+    "published": "2026-12-12T09:13:00+00:00"
    }
   ]
  },
@@ -934,7 +1062,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 3,
-   "center": 1,
+   "center": 2,
    "right": 3
   },
   "summary": "בית הנבחרים האמריקאי אישר הצעה להגבלת סמכויותיו הצבאיות של טראמפ בנושא איראן, ברוב 213 מול 208. ההצעה זכתה לתמיכה של כל הדמוקרטים וארבעה רפובליקנים. זוהי הפעם הרביעית שהבית התחתון מאשר הצעה כזו.",
@@ -984,6 +1112,12 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
     "published": "2026-12-12T01:52:25+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397148",
+    "published": "2026-12-09T23:51:15+00:00"
    }
   ]
  },
@@ -1274,7 +1408,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 6
+   "right": 7
   },
   "summary": "השר לביטחון לאומי היוצא, איתמר בן גביר, קיים טקס פרידה מהמשרד לקראת העברת המושכות ליאיר גולן. במהלך הטקס תקף את השר הנכנס על שלא ערך חילופי שרים והשאיר לו כרזה עם מסר תקיף. המשרד צפוי לשוב ולהיקרא המשרד לביטחון הפנים.",
   "frames": {
@@ -1347,6 +1481,12 @@
     "lean": "left",
     "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
     "published": "2026-12-10T11:52:03+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700003",
+    "published": "2026-12-10T11:30:19+00:00"
    }
   ]
  },

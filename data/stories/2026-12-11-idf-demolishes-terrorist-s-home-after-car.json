@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 16,
-    "r": 67,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 4
     }
   },
@@ -103,10 +103,21 @@
       "published": "2026-12-11T04:01:28+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n12",
+      "title": "שחקן כדורסל? צה\"ל עדכן: יעד החיסול בעזה היה מחבל הג'יהאד האיסלאמי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-military/2026_q4/Article-9ca0296877962a1026.htm",
+      "author": "",
+      "published": "2026-12-12T09:13:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T16:59",
   "auto": true,
-  "updated_at": "2026-12-11T20:43",
-  "backfilled_at": "2026-12-12T13:00"
+  "updated_at": "2026-12-12T14:38",
+  "backfilled_at": "2026-12-12T14:38"
 }

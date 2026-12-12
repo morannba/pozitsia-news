@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 18,
-    "c": 27,
-    "r": 55,
+    "l": 17,
+    "c": 25,
+    "r": 58,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -151,10 +151,21 @@
       "published": "2026-12-10T11:52:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "ליברמן מסרב למעבר תפקידים במשרד הביטחון",
+      "title_orig": "Liberman refuses handover at Defense Ministry",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700003",
+      "author": "",
+      "published": "2026-12-10T11:30:19+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-10T20:09",
   "auto": true,
-  "updated_at": "2026-12-12T13:00",
-  "backfilled_at": "2026-12-12T13:00"
+  "updated_at": "2026-12-12T14:39",
+  "backfilled_at": "2026-12-12T14:39"
 }
