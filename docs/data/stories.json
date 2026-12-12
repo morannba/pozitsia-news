@@ -1,5 +1,160 @@
 [
  {
+  "id": "2026-12-12-izinkot-meets-shin-bet-mossad-germany",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-izinkot-meets-shin-bet-mossad-germany.html",
+  "title": "איזנקוט נפגש עם ראשי השב\"כ והמוסד",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "דוד זיני",
+   "רומן גופמן",
+   "אביגדור ליברמן",
+   "פרידריך מרץ",
+   "שב\"כ"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "ראש הממשלה גדי איזנקוט נפגש עם ראשי השב\"כ (דוד זיני) והמוסד (רומן גופמן), וקיים שיחה טלפונית עם קנצלר גרמניה פרידריך מרץ. הפגישות עסקו בנושאים מקצועיים ולא כללו דרישה לפיטורי השניים, כך על פי מקורות המעורים בפרטים. הערב צפויה פגישה בין איזנקוט לשר הביטחון אביגדור ליברמן.",
+  "frames": {
+   "left": "הפגישות עסקו בנושאים מקצועיים ולא כללו דרישה לפיטורי ראשי השירותים, ואיזנקוט הדגיש כי המבחן היחיד בפני משרתי ציבור הוא נאמנות לממלכה ולאינטרס הלאומי.",
+   "right": "הפגישות הראשונות של איזנקוט כללו שיחות עם ראשי השב\"כ והמוסד, וכן פגישה עם הקנצלר הגרמני. הפעילות המואצת מצביעה על מעבר מיידי לשגרה מבצעת-ביטחונית."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-666a-d148-a9b7-e6fad9a80000",
+    "published": "2026-12-11T18:47:06+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018600-אחרי-החפיפה-עם-נתניהו-איזנקוט-נפגש-עם",
+    "published": "2026-12-12T16:08:20+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838888/",
+    "published": "2026-12-12T16:04:06+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145267",
+    "published": "2026-12-12T15:56:45+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-shiri-hints-likud-lawmakers-may-join-government",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-shiri-hints-likud-lawmakers-may-join-government.html",
+  "title": "שירי: עריקים מהליכוד עשויים להצטרף למהלך פוליטי",
+  "tag": "פוליטיקה · ליכוד",
+  "entities": [
+   "נאור שירי",
+   "בנימין נתניהו",
+   "ניר ברקת",
+   "יש עתיד",
+   "הליכוד"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "הח״כ לשעבר נאור שירי רמז כי חמישה עד שישה חברי כנסת מכהנים בליכוד אינם תומכים בראש הממשלה בנימין נתניהו. הוא קרא לאותם חברי כנסת להביע את עמדתם בפומבי, וטען שהוא מכיר היטב את עמדותיהם.",
+  "frames": {
+   "left": "",
+   "right": "ישראל היום הדגיש כי שירי קרא לחברי הכנסת הללו לגלות אומץ פוליטי ולהביע את דעתם, בעקבות אמירות של שר הכלכלה ניר ברקת."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397866",
+    "published": "2026-12-12T14:35:54+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22048305",
+    "published": "2026-12-12T14:05:04+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917939",
+    "published": "2026-12-12T16:04:36+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-idf-shin-bet-eliminate-hamas-terrorists",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-idf-shin-bet-eliminate-hamas-terrorists.html",
+  "title": "צה״ל ושב״כ חיסלו שמונה מחבלים מהזרוע הצבאית של חמאס ברצועת עזה",
+  "tag": "ביטחון · רצועת עזה",
+  "entities": [
+   "גדי איזנקוט",
+   "אביגדור ליברמן",
+   "חמאס",
+   "צה״ל",
+   "שב״כ",
+   "רצועת עזה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "צה״ל ושב״כ חיסלו שמונה מחבלים מהזרוע הצבאית של חמאס בתקיפות ברצועת עזה. בין המחוסלים פעילים במערכי צליפה ובים, ונמסרו שמות שישה מתוכם.",
+  "frames": {
+   "left": "",
+   "right": "החיסולים מתרחשים לאחר תקיפות נוספות במהלך הלילה. בצה״ל נטען כי המחבלים עסקו בקידום מתווי טרור ובשיקום יכולות הארגון, תוך הפרת הפסקת האש."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965659",
+    "published": "2026-12-12T13:49:55+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397852",
+    "published": "2026-12-12T13:35:39+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-shin-bet-eight-hamas-operatives-killed-gaza",
+    "published": "2026-12-12T15:24:56+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22048235",
+    "published": "2026-12-12T13:33:16+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700136",
+    "published": "2026-12-12T15:27:26+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-12-liberman-appoints-committee-for-conscription-law",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-liberman-appoints-committee-for-conscription-law.html",
@@ -16,7 +171,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 0,
-   "center": 0,
+   "center": 1,
    "right": 3
   },
   "summary": "שר הביטחון אביגדור ליברמן קיים פגישת עבודה עם הרמטכ״ל, רב-אלוף אייל זמיר, והפרקליט הצבאי הראשי, אלוף איתי אופיר. במסגרת הפגישה הודיע על הקמת ועדה לגיבוש חוק הגיוס בראשות אלוף (מיל') אליעזר שקדי. ליברמן הביע ביטחון כי ניתן לגבש חוק שיענה על צורכי צה״ל ויעמוד במבחן בג״ץ, תוך הכרה בערך לימוד התורה.",
@@ -42,6 +197,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1838734/",
     "published": "2026-12-11T11:58:49+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397597",
+    "published": "2026-12-11T07:05:34+00:00"
    }
   ]
  },
@@ -61,9 +222,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "צה\"ל חיסל את מוסא חאלד עומר מוסא, סגן מפקד גזרה בג'יהאד האיסלאמי הפלסטיני. הוא הוצג בתקשורת ככדורסלן נבחרת פלסטין. התקיפה בוצעה במרחב מחנות המרכז ברצועת עזה.",
   "frames": {
@@ -100,6 +261,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22047518",
     "published": "2026-12-12T09:12:11+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700137",
+    "published": "2026-12-12T15:31:05+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-66b2-dae2-a9af-6efafc330000",
+    "published": "2026-12-11T20:38:56+00:00"
    }
   ]
  },
@@ -120,8 +293,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 3
+   "center": 3,
+   "right": 6
   },
   "summary": "יו\"ר סיעת הליכוד, אופיר כץ, טוען כי במסגרת ההסכמים הקואליציוניים של ממשלת גדי איזנקוט חולקו כל ראשות ועדות הכנסת בין סיעות הקואליציה. כץ פנה ליועמ\"שית הכנסת בדרישה להתערב בטענה שמדובר במהלך חסר תקדים בתולדות הכנסת.",
   "frames": {
@@ -152,6 +325,36 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1838717/",
     "published": "2026-12-11T11:40:30+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917939",
+    "published": "2026-12-12T16:04:36+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22048305",
+    "published": "2026-12-12T14:05:04+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1511v7ye7e",
+    "published": "2026-12-11T08:05:16+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-19e8cf0912162a1032.htm",
+    "published": "2026-12-10T18:06:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2783971/",
+    "published": "2026-12-10T15:52:32+00:00"
    }
   ]
  },
@@ -173,7 +376,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 2
+   "right": 4
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ דרש מסעודיה לנרמל את היחסים עם ישראל כתנאי להשלמת הסכם גרעיני אזרחי. ההסכם, שנחתם ביולי בין ארה\"ב לסעודיה, עשוי להיכנס לתוקף בעוד יומיים ובארה\"ב משהים את השלמת ההליך האחרון שנדרש עד למילוי התנאי.",
   "frames": {
@@ -210,6 +413,18 @@
     "lean": "center",
     "link": "https://www.mako.co.il/news-world/2026_q4/Article-a2deaa2491862a1032.htm",
     "published": "2026-12-12T10:15:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838885/",
+    "published": "2026-12-12T16:12:22+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/trumps-demand-to-normalize-ties-with-israel-stalls-us-civil-nuclear-deal-with-riyadh",
+    "published": "2026-12-12T15:18:28+00:00"
    }
   ]
  },
@@ -231,7 +446,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "שר החוץ יאיר לפיד ביטל את החרם על נציבת החוץ של האיחוד האירופי, קאיה קאלאס, ושיגר בחזרה להולנד את השגריר הישראלי בהאג, צבי אבינר ופני. קאלאס השווה בעבר בין מדיניות ישראל כלפי הפלסטינים למשטר האפרטהייד בדרום אפריקה.",
   "frames": {
@@ -262,6 +477,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917877",
     "published": "2026-12-11T14:55:24+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145265",
+    "published": "2026-12-12T15:44:00+00:00"
    }
   ]
  },
@@ -532,8 +753,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 3
+   "center": 3,
+   "right": 5
   },
   "summary": "גדי איזנקוט, ראש הממשלה הנכנס, פגש את בנימין נתניהו, ראש הממשלה היוצא. הפגישה החלה והסתיימה לאחר כשעתיים.",
   "frames": {
@@ -570,6 +791,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145245",
     "published": "2026-12-11T13:44:59+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018596-פגישת-החפיפה-זה-מה-שנתניהו-אמר-לאיזנקוט",
+    "published": "2026-12-12T15:31:15+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-israel/2026_q4/Article-985582ed2c962a1026.htm",
+    "published": "2026-12-12T15:16:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2784765/",
+    "published": "2026-12-12T15:39:53+00:00"
    }
   ]
  },
@@ -731,7 +970,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 5
+   "right": 6
   },
   "summary": "במהלך ההצבעה על הקמת ממשלת איזנקוט, נפתלי בנט הצביע נגד. לירן אבישר בן חורין, שרת האוצר הנכנסת לשעבר מסיעת 'ביחד', נראתה מסננת כמה מילים בחיוך לעברו של בנט, מה שהצית סערה ברשת. לאחר ההצבעה, שישה מחברי הכנסת של 'ביחד' הודיעו על מיזוג עם סיעתו של איזנקוט.",
   "frames": {
@@ -780,6 +1019,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2783412/",
     "published": "2026-12-10T09:57:22+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145240",
+    "published": "2026-12-11T13:05:00+00:00"
    }
   ]
  },
@@ -1137,7 +1382,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 4,
    "right": 9
   },
@@ -1242,6 +1487,12 @@
     "lean": "left",
     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
     "published": "2026-12-10T20:31:12+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+    "published": "2026-12-10T23:36:17+00:00"
    }
   ]
  },
@@ -1408,7 +1659,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 7
+   "right": 8
   },
   "summary": "השר לביטחון לאומי היוצא, איתמר בן גביר, קיים טקס פרידה מהמשרד לקראת העברת המושכות ליאיר גולן. במהלך הטקס תקף את השר הנכנס על שלא ערך חילופי שרים והשאיר לו כרזה עם מסר תקיף. המשרד צפוי לשוב ולהיקרא המשרד לביטחון הפנים.",
   "frames": {
@@ -1487,6 +1738,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700003",
     "published": "2026-12-10T11:30:19+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/interviews/ben-gvir-attacks-yahadut-hatorah-coalition",
+    "published": "2026-12-10T15:50:43+00:00"
    }
   ]
  },

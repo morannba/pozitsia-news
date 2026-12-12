@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -92,10 +92,32 @@
       "published": "2026-12-12T10:15:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "ישראל כתנאי לעסקה: טראמפ בולם את הסכם הגרעין עם סעודיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1838885/",
+      "author": "",
+      "published": "2026-12-12T16:12:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "דרישת טראמפ לנרמל יחסים עם ישראל מעכבת הסכם גרעיני אזרחי בארה\"ב עם ריאד",
+      "title_orig": "Trump’s demand to normalize ties with Israel stalls US civil nuclear deal with Riyadh",
+      "lang": "en",
+      "link": "https://www.jns.org/news/u-s-news/trumps-demand-to-normalize-ties-with-israel-stalls-us-civil-nuclear-deal-with-riyadh",
+      "author": "",
+      "published": "2026-12-12T15:18:28+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T13:07",
   "auto": true,
-  "updated_at": "2026-12-12T14:35",
-  "backfilled_at": "2026-12-12T14:35"
+  "updated_at": "2026-12-12T20:01",
+  "backfilled_at": "2026-12-12T20:01"
 }

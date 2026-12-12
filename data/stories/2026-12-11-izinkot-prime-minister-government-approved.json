@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 19,
-    "c": 25,
-    "r": 56,
+    "l": 24,
+    "c": 23,
+    "r": 53,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 4,
       "right": 9
     }
@@ -204,10 +204,21 @@
       "published": "2026-12-10T20:31:12+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "nyt",
+      "title": "גדי אייזנקוט מחליף את בנימין נתניהו בתפקיד ראש הממשלה",
+      "title_orig": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+      "author": "",
+      "published": "2026-12-10T23:36:17+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T01:48",
   "auto": true,
-  "updated_at": "2026-12-11T20:43",
-  "backfilled_at": "2026-12-12T14:38"
+  "updated_at": "2026-12-12T20:01",
+  "backfilled_at": "2026-12-12T20:01"
 }

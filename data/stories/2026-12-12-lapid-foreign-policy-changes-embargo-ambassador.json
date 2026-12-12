@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -81,10 +81,21 @@
       "published": "2026-12-11T14:55:24+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "שר החוץ לפיד מחזיר להולנד את השגריר הישראלי שתקף את סמוטריץ ובן גביר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1145265",
+      "author": "",
+      "published": "2026-12-12T15:44:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T06:48",
   "auto": true,
-  "updated_at": "2026-12-12T13:00",
-  "backfilled_at": "2026-12-12T14:36"
+  "updated_at": "2026-12-12T20:01",
+  "backfilled_at": "2026-12-12T20:01"
 }

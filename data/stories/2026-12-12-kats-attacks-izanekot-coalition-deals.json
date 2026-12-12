@@ -24,12 +24,12 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 3
+      "center": 3,
+      "right": 6
     }
   },
   "image": {
@@ -81,10 +81,65 @@
       "published": "2026-12-11T11:40:30+00:00",
       "angle": "ערוץ 14 מתמקדים בחשיפה של אופיר כץ לפיה כל ראשות ועדות הכנסת חולקו בין סיעות הקואליציה.",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ח\"כ לשעבר רומז שחברי כנסת מהליכוד יצטרפו לממשלת אייזנקוט בעקבות קריאתו של ברקת לנתניהו להתפטר",
+      "title_orig": "Ex-MK hints Likud lawmakers could join Eisenkot government after Barkat urges Netanyahu to quit",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917939",
+      "author": "",
+      "published": "2026-12-12T16:04:36+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "האם חברי כנסת נוספים מהליכוד בדרך לממשלה? הרמז של נאור שירי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22048305",
+      "author": "",
+      "published": "2026-12-12T14:05:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הערכה בליכוד: התוכנית של ברקת נגד נתניהו רחבה יותר | זה הסיוע שיקבל מגוש השינוי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1511v7ye7e",
+      "author": "",
+      "published": "2026-12-11T08:05:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n12",
+      "title": "כנסת על ארגזים: נתניהו נכנס ללשכת ראש האופוזיציה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-politics/2026_q4/Article-19e8cf0912162a1032.htm",
+      "author": "",
+      "published": "2026-12-10T18:06:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "רה\"מ המיועד לליכוד: אפשר בלעדיכם, אבל רוצים אתכם איתנו | השבעת הממשלה ה-38",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2783971/",
+      "author": "",
+      "published": "2026-12-10T15:52:32+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T13:07",
   "auto": true,
-  "updated_at": "2026-12-12T14:38",
-  "backfilled_at": "2026-12-12T14:38"
+  "updated_at": "2026-12-12T20:01",
+  "backfilled_at": "2026-12-12T20:01"
 }

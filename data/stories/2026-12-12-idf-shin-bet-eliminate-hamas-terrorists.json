@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-12-idf-shin-bet-eliminate-hamas-terrorists",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-12",
+  "created": "2026-12-12T20:03",
+  "title": "צה״ל ושב״כ חיסלו שמונה מחבלים מהזרוע הצבאית של חמאס ברצועת עזה",
+  "tag": "ביטחון · רצועת עזה",
+  "arena": "עזה",
+  "summary_center": "צה״ל ושב״כ חיסלו שמונה מחבלים מהזרוע הצבאית של חמאס בתקיפות ברצועת עזה. בין המחוסלים פעילים במערכי צליפה ובים, ונמסרו שמות שישה מתוכם.",
+  "summary_left": "",
+  "summary_right": "החיסולים מתרחשים לאחר תקיפות נוספות במהלך הלילה. בצה״ל נטען כי המחבלים עסקו בקידום מתווי טרור ובשיקום יכולות הארגון, תוך הפרת הפסקת האש.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על חיסול שמונה מחבלים מהזרוע הצבאית של חמאס בתקיפות ברצועת עזה, ועל כך שנמסרו שמות חלקם.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "אביגדור ליברמן",
+    "חמאס",
+    "צה״ל",
+    "שב״כ",
+    "רצועת עזה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://image-resizer-walla.walla.cloud/image/2026/12/2/images/1797083366754_walla-media-picture_1600x900.webp?crop_w=1&crop_y=0&crop_x=0&aspectRatio=16%3A9&width=1200&quality=75",
+    "credit": "וואלה",
+    "credit_link": "https://www.walla.co.il/news/israel/383965659"
+  },
+  "sources": [
+    {
+      "source": "walla",
+      "title": "צה\"ל: חוסלו שמונה מחבלי חמאס ברצעות עזה | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383965659",
+      "author": "",
+      "published": "2026-12-12T13:49:55+00:00",
+      "angle": "מדווח על חיסול שמונה מחבלים מהזרוע הצבאית של חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "ביממה האחרונה: צה\"ל ושב\"כ חיסלו 8 מחבלי חמאס | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397852",
+      "author": "",
+      "published": "2026-12-12T13:35:39+00:00",
+      "angle": "מדווח על חיסול שמונה מחבלים מהזרוע הצבאית של חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "צה\"ל ושב\"כ חושפים: זו רשימת שמונת מחבלי חמאס שחוסלו היום ברצועה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-shin-bet-eight-hamas-operatives-killed-gaza",
+      "author": "כיכר השבת",
+      "published": "2026-12-12T15:24:56+00:00",
+      "angle": "מדגיש את החיסולים כחלק ממדיניות פעולה אינטנסיבית של צה״ל ושב״כ.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מדיניות החיסולים נמשכת גם תחת רה״מ איזנקוט: 8 מחבלי חמאס סוכלו ביממה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22048235",
+      "author": "לילך שובל",
+      "published": "2026-12-12T13:33:16+00:00",
+      "angle": "מדגיש את מדיניות החיסולים כנמשכת תחת ראש הממשלה איזנקוט.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "צה\"ל ושב\"כ חיסלו 8 מחיילי הזרוע הצבאית של חמאס ב-24 השעות האחרונות",
+      "title_orig": "IDF and Shin Bet kill 8 members of Hamas military wing in past 24 hours",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700136",
+      "author": "",
+      "published": "2026-12-12T15:27:26+00:00",
+      "angle": "מדווח על חיסול שמונה מחבלים מהזרוע הצבאית של חמאס.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-12T20:07",
+  "auto": true
+}
