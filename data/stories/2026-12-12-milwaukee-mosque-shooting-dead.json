@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-12-milwaukee-mosque-shooting-dead",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-12",
+  "created": "2026-12-12T06:45",
+  "title": "ירי במרכז איסלאמי במילווקי: הרוג הוא שומר, היורה נשא צלב קרס",
+  "tag": "ארה\"ב · פשע",
+  "arena": "ארה\"ב",
+  "summary_center": "התקיים ירי במרכז איסלאמי \"דעווה\" במילווקי, וויסקונסין. אדם אחד נהרג ואחר נפצע. היורה, בן 19, נורה למוות על ידי אזרח חמוש.",
+  "summary_left": "התקיפה תוארה כ\"מתקפה ממוקדת על הקהילה המוסלמית\".",
+  "summary_right": "",
+  "summary_center_frame": "מדובר באירוע חמור עם קווי מתאר של תקיפת שנאה, כאשר היורה הגיע חמוש בסמלים המזוהים עם עליונות לבנה.",
+  "common": "כל המקורות מדווחים על ירי במרכז איסלאמי, אדם אחד נהרג ואחר נפצע, והיורה נורה למוות על ידי אזרח חמוש.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "קיידן פיטרר",
+    "ג'פרי נורמן",
+    "מילווקי",
+    "וויסקונסין",
+    "מרכז איסלאמי דעווה",
+    "צלב קרס"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 20,
+    "c": 80,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/2f6f8b4c006276b8713d0db13610f853f2ed3907/416_0_1965_1574/master/1965.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a3f499216fc8b79eb8dcc1e917ab5c1c",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "אדם נהרג ואחר נפצע בפיגוע 'ממוקד' על מסגד במילווקי",
+      "title_orig": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+      "lang": "en",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+      "author": "Maya Yang and agencies",
+      "published": "2026-12-12T02:48:22+00:00",
+      "angle": "הכתבה מתמקדת בתיאור האירוע כ\"מתקפה ממוקדת על הקהילה המוסלמית\".",
+      "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "יורה חמוש בשריון עם סמל צלב קרב באדם אחד ופצע אחר בבית כנסת בעיר מילווקי",
+      "title_orig": "Shooter in swastika body armor kills one person, injures another at Milwaukee mosque",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/shooter-in-swastika-body-armor-kills-one-person-injures-another-at-milwaukee-mosque/",
+      "author": "",
+      "published": "2026-12-12T01:29:23+00:00",
+      "angle": "הכתבה מתארת את הירי כ\"התקפה ממוקדת\" ומתמקדת בפעולות האזרח החמוש.",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "אדם נהרג בתקיפה ממוקדת בקהילה המוסלמית במסגד במילווקי",
+      "title_orig": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-12T01:25:30+00:00",
+      "angle": "הכתבה מתארת את האירוע כ\"מתקפה מכוונת\", תוך הדגשת העובדה שהיורה תיעד את הירי בשידור חי.",
+      "kind": "news"
+    },
+    {
+      "source": "n12",
+      "title": "פיגוע ירי במרכז איסלאמי בארה\"ב: אדם אחד נרצח ואחר נפצע, התוקף נורה למוות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-world/2026_q4/Article-75bb3693b5762a1032.htm",
+      "author": "",
+      "published": "2026-12-11T23:20:00+00:00",
+      "angle": "הכתבה מתארת את האירוע כ\"מתקפה ממוקדת\", תוך הדגשת העובדה שהיורה תיעד את הירי בשידור חי.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הרוג ב\"מתקפה מכוונת\" במסגד בארה\"ב: היורה ענד צלב קרס, ו\"חוסל על ידי גיבור\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ryxoprtl7l",
+      "author": "",
+      "published": "2026-12-11T23:07:16+00:00",
+      "angle": "הכתבה מתמקדת בזהות הנפגעים ובמעשיו של האזרח החמוש שנטרל את התוקף.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-12T06:48",
+  "auto": true
+}

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 22,
+    "c": 45,
+    "r": 33,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -122,10 +122,21 @@
       "published": "2026-12-11T00:12:22+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "ראש הממשלה האנטי-ישראלי: \"אני מברך את גדי איזנקוט\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1838182/",
+      "author": "",
+      "published": "2026-12-10T21:09:56+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T07:17",
   "auto": true,
-  "updated_at": "2026-12-11T20:43",
-  "backfilled_at": "2026-12-11T20:43"
+  "updated_at": "2026-12-12T06:43",
+  "backfilled_at": "2026-12-12T06:43"
 }

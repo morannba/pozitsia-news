@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 25,
-    "c": 13,
-    "r": 62,
+    "l": 22,
+    "c": 11,
+    "r": 67,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -125,8 +125,21 @@
       "published": "2026-12-11T10:59:25+00:00",
       "angle": "דיווח על מינוי נוספים במשרדי ממשל שונים.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "שר החוץ לפיד החליט למנות את יאיר זיוון למנכ\"ל משרד החוץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1145187",
+      "author": "",
+      "published": "2026-12-11T07:16:41+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T01:32",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-12T06:42",
+  "backfilled_at": "2026-12-12T06:42"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
+    "l": 20,
     "c": 0,
-    "r": 75,
+    "r": 80,
     "count": {
       "left": 1,
       "center": 0,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -81,8 +81,21 @@
       "published": "2026-12-11T08:00:59+00:00",
       "angle": "הכתבה מדגישה את ההסכמה בין המשרד ללקוחות ואת הסדר ניגוד העניינים הצפוי.",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "לקוחות ענק נפרדים ממשרד היח\"צ שמנהל בעלה של שרת האוצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1838589/",
+      "author": "",
+      "published": "2026-12-11T08:33:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T01:32",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-12T06:41",
+  "backfilled_at": "2026-12-12T06:41"
 }

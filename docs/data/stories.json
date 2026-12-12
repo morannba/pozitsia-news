@@ -1,5 +1,161 @@
 [
  {
+  "id": "2026-12-12-lapid-foreign-policy-changes-embargo-ambassador",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-lapid-foreign-policy-changes-embargo-ambassador.html",
+  "title": "לפיד משנה מדיניות חוץ: ביטול החרם על שרתת החוץ האירופית והחזרת השגריר",
+  "tag": "פוליטי · יחסים בינלאומיים",
+  "entities": [
+   "יאיר לפיד",
+   "קאיה קאלאס",
+   "צבי אבינר ופני",
+   "גדעון סער",
+   "מרקו רוביו",
+   "האיחוד האירופי"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "שר החוץ יאיר לפיד ביטל את החרם על נציבת החוץ של האיחוד האירופי, קאיה קאלאס, ושיגר בחזרה להולנד את השגריר הישראלי בהאג, צבי אבינר ופני. קאלאס השווה בעבר בין מדיניות ישראל כלפי הפלסטינים למשטר האפרטהייד בדרום אפריקה.",
+  "frames": {
+   "left": "",
+   "right": "לפיד שינה שתי החלטות שקיבל משרד החוץ בתקופת קודמו, גדעון סער. הוא חידש את הקשר הישיר עם נציבת החוץ לקראת ביקורה בישראל והסיר החרם עליה."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkfuityxqg",
+    "published": "2026-12-11T15:03:34+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397702",
+    "published": "2026-12-11T14:15:33+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22045950",
+    "published": "2026-12-11T15:23:14+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-milwaukee-mosque-shooting-dead",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-milwaukee-mosque-shooting-dead.html",
+  "title": "ירי במרכז איסלאמי במילווקי: הרוג הוא שומר, היורה נשא צלב קרס",
+  "tag": "ארה\"ב · פשע",
+  "entities": [
+   "קיידן פיטרר",
+   "ג'פרי נורמן",
+   "מילווקי",
+   "וויסקונסין",
+   "מרכז איסלאמי דעווה",
+   "צלב קרס"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 0
+  },
+  "summary": "התקיים ירי במרכז איסלאמי \"דעווה\" במילווקי, וויסקונסין. אדם אחד נהרג ואחר נפצע. היורה, בן 19, נורה למוות על ידי אזרח חמוש.",
+  "frames": {
+   "left": "התקיפה תוארה כ\"מתקפה ממוקדת על הקהילה המוסלמית\".",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+    "published": "2026-12-12T02:48:22+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/shooter-in-swastika-body-armor-kills-one-person-injures-another-at-milwaukee-mosque/",
+    "published": "2026-12-12T01:29:23+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-12T01:25:30+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-75bb3693b5762a1032.htm",
+    "published": "2026-12-11T23:20:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ryxoprtl7l",
+    "published": "2026-12-11T23:07:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-young-woman-arrested-threats-izencot",
+  "date": "2026-12-12",
+  "url": "https://pozitsia.co.il/story/2026-12-12-young-woman-arrested-threats-izencot.html",
+  "title": "צעירה נעצרה בחשד לאיומים נגד תומכי ממשלת איזנקוט",
+  "tag": "פלילים · איומים",
+  "entities": [
+   "מפכ\"ל המשטרה",
+   "יאיר גולן",
+   "אהוד ברק",
+   "אליסף פרץ",
+   "גוש איזנקוט",
+   "להב 433"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "צעירה מאשקלון נעצרה בחשד שאיימה לבצע פיגועים ולדקור תומכי ממשלת איזנקוט. היא שוחררה למעצר בית עד יום שני לאחר שהודתה במיוחס לה.",
+  "frames": {
+   "left": "",
+   "right": "האירוע מתרחש על רקע התגברות השיח האלים ברשתות החברתיות בעקבות הקמת ממשלת איזנקוט, כפי שמעידים ניתוחים של סוכנות DABUR המצביעים על אחוז גבוה של ביטויי הסתה ואיחולי מוות."
+  },
+  "sources": [
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-law/2026_q4/Article-128eae383e662a1032.htm",
+    "published": "2026-12-11T21:10:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1vvzy9lmx",
+    "published": "2026-12-11T20:51:29+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397757",
+    "published": "2026-12-11T20:45:58+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22046825",
+    "published": "2026-12-11T21:22:06+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-12-pr-firm-minister-s-spouse-clients",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-pr-firm-minister-s-spouse-clients.html",
@@ -17,7 +173,7 @@
   "coverage": {
    "left": 1,
    "center": 0,
-   "right": 3
+   "right": 4
   },
   "summary": "משרד יחסי הציבור 'בן חורין אלכסנדרוביץ', שאחד מבעליו הוא איתי בן חורין, בעלה של שרת האוצר לירן אבישר בן חורין, הודיע על הפסקת עבודה עם שלושה לקוחות מרכזיים: בנק מזרחי-טפחות, קבוצת שטראוס ואיגוד לשכות המסחר. ההחלטה התקבלה בעקבות מינויה של לירן אבישר בן חורין לשרה והחשש לניגוד עניינים.",
   "frames": {
@@ -48,6 +204,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/business/article/22044115",
     "published": "2026-12-11T08:00:59+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838589/",
+    "published": "2026-12-11T08:33:33+00:00"
    }
   ]
  },
@@ -69,7 +231,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט נשא דברים באזכרה במלאת שלוש שנים למותו של בנו, גל ז״ל. הוא התחייב להגדיל את הצבא הסדיר ואת מערך המילואים והדגיש ששיתוף הפעולה עם יהדות התורה לא ישפיע על מדיניותו בנושא השוויון בנטל.",
   "frames": {
@@ -100,6 +262,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145242",
     "published": "2026-12-11T13:24:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838818/",
+    "published": "2026-12-11T13:26:15+00:00"
    }
   ]
  },
@@ -179,7 +347,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 5
+   "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט מינה את ירדן בן יוסף למזכיר הממשלה ואת קובי הבר למנכ\"ל משרד ראש הממשלה. בן יוסף הוא משפטן ומומחה למדיניות ציבורית, בעל ניסיון בזירה הציבורית והבינלאומית.",
   "frames": {
@@ -234,6 +402,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22045095",
     "published": "2026-12-11T10:59:25+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145187",
+    "published": "2026-12-11T07:16:41+00:00"
    }
   ]
  },
@@ -307,7 +481,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "במהלך ההצבעה על הקמת ממשלת איזנקוט, נפתלי בנט הצביע נגד. לירן אבישר בן חורין, שרת האוצר הנכנסת לשעבר מסיעת 'ביחד', נראתה מסננת כמה מילים בחיוך לעברו של בנט, מה שהצית סערה ברשת. לאחר ההצבעה, שישה מחברי הכנסת של 'ביחד' הודיעו על מיזוג עם סיעתו של איזנקוט.",
   "frames": {
@@ -338,6 +512,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1397522",
     "published": "2026-12-10T20:01:15+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838531/",
+    "published": "2026-12-11T07:29:00+00:00"
    }
   ]
  },
@@ -533,7 +713,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 2
+   "right": 3
   },
   "summary": "הממשלה ה-38 התכנסה לישיבתה הראשונה בראשות גדי איזנקוט, אשר הבטיח לפעול למען כל אזרחי ישראל, גם אלו שלא הצביעו עבור הממשלה. במהלך הישיבה אושרה הרכב הקבינט המדיני-ביטחוני והתקיימה שיחה בין איזנקוט לנשיא ארצות הברית דונלד טראמפ.",
   "frames": {
@@ -588,6 +768,12 @@
     "lean": "center",
     "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
     "published": "2026-12-11T00:12:22+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838182/",
+    "published": "2026-12-10T21:09:56+00:00"
    }
   ]
  },
@@ -595,26 +781,26 @@
   "id": "2026-12-11-us-house-passes-resolution-on-iran-war",
   "date": "2026-12-11",
   "url": "https://pozitsia.co.il/story/2026-12-11-us-house-passes-resolution-on-iran-war.html",
-  "title": "בית הנבחרים האמריקאי אישר הצעה להגבלת סמכויות טראמפ באיראן",
-  "tag": "ביטחון · ארה\"ב · איראן",
+  "title": "בית הנבחרים האמריקאי אישר הצעה להגבלת סמכויות טראמפ בנושא איראן",
+  "tag": "בינלאומי · ארה\"ב · איראן",
   "entities": [
    "טראמפ",
    "איראן",
    "בית הנבחרים האמריקאי",
    "ארצות הברית",
-   "דמוקרטים",
-   "רפובליקנים"
+   "ישראל",
+   "המזרח התיכון"
   ],
-  "disagreement": 4,
+  "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 0,
+   "center": 1,
    "right": 3
   },
-  "summary": "בית הנבחרים האמריקאי אישר הצעה להגבלת סמכויותיו הצבאיות של טראמפ נגד איראן ברוב 213 מול 208. ההצעה זכתה לתמיכה של כל חברי הדמוקרטים וארבעה רפובליקנים, והיא מהווה ככל הנראה גינוי סמלי לנשיא טראמפ.",
+  "summary": "בית הנבחרים האמריקאי אישר הצעה להגבלת סמכויותיו הצבאיות של טראמפ בנושא איראן, ברוב 213 מול 208. ההצעה זכתה לתמיכה של כל הדמוקרטים וארבעה רפובליקנים. זוהי הפעם הרביעית שהבית התחתון מאשר הצעה כזו.",
   "frames": {
-   "left": "The Guardian מציינת שההחלטה היא 'גינוי סמלי' נוסף של בית הנבחרים לנשיא טראמפ. הכתבה מזכירה שלושה ניסיונות קודמים להצעה דומה, ומציינת את מותם של 23 אנשי צבא אמריקאים ואת השפעתה על הכלכלה העולמית.",
-   "right": "ערוץ 7 ו-Israel National News מתמקדים בתמיכה הרחבה בהצעה מצד הדמוקרטים, תוך ציון שהיא זכתה לתמיכת ארבעה רפובליקנים בלבד. Israel National News מדגיש את העובדה שארבעה חברי קונגרס מהמפלגה הרפובליקנית תמכו בהצעה."
+   "left": "מקורות מציינים כי ההצעה היא 'תגובה סמלית' לנשיא טראמפ, לאחר תקיפות אמריקאיות באיראן. הדמוקרטים הצביעו בעד הצעות דומות בעבר.",
+   "right": "מקורות מציינים כי ההצעה אושרה בתמיכת ארבעה רפובליקנים, וכי היא נועדה להעביר מסר לציבור האמריקני."
   },
   "sources": [
    {
@@ -622,6 +808,18 @@
     "lean": "left",
     "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
     "published": "2026-12-10T23:43:53+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/000001a2-5d6f-d619-adb3-7d7ffe290000",
+    "published": "2026-12-10T01:08:36+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-world/2026_q4/Article-6bffcb56aae52a1032.htm",
+    "published": "2026-12-10T06:54:00+00:00"
    },
    {
     "outlet": "inn",
@@ -640,12 +838,6 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1836012/",
     "published": "2026-12-10T04:00:53+00:00"
-   },
-   {
-    "outlet": "haaretz",
-    "lean": "left",
-    "link": "https://www.haaretz.co.il/news/politics/2026-12-10/ty-article/000001a2-5d6f-d619-adb3-7d7ffe290000",
-    "published": "2026-12-10T01:08:36+00:00"
    }
   ]
  },
@@ -934,7 +1126,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 3,
    "right": 6
   },
@@ -997,6 +1189,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/crime-in-israel/article-917872",
     "published": "2026-12-11T14:11:47+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-55dd-db63-a7bf-5dfd09b00000",
+    "published": "2026-12-08T14:07:36+00:00"
    }
   ]
  },

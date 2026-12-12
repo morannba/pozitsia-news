@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 0,
-    "c": 33,
-    "r": 67,
+    "l": 10,
+    "c": 30,
+    "r": 60,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 3,
       "right": 6
     }
@@ -129,10 +129,21 @@
       "published": "2026-12-11T14:11:47+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "יאיר גולן, ביומך הראשון כשר לביטחון פנים: מנה מפכ\"ל משטרה ערבי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-55dd-db63-a7bf-5dfd09b00000",
+      "author": "",
+      "published": "2026-12-08T14:07:36+00:00",
+      "angle": "",
+      "kind": "opinion"
     }
   ],
   "published_at": "2026-12-10T20:09",
   "auto": true,
-  "updated_at": "2026-12-11T21:00",
-  "backfilled_at": "2026-12-11T21:00"
+  "updated_at": "2026-12-12T06:43",
+  "backfilled_at": "2026-12-12T06:43"
 }
