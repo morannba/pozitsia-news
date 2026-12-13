@@ -1,5 +1,5 @@
 {
-  "_note": "lean = left | center | right (3-way, drives the bias bar). lean5 = left | center-left | center | center-right | right (drives blindspots; a low-confidence center-left/right counts as center). sector, type, owner, funding: facts to verify against public records (marked 'to verify'). confidence: high | medium | low, see docs/methodology. shabbat: false = the outlet does not publish on Shabbat, so its silence then is not counted. trial: feed added 2026-12-10, kept if it works. Edit freely.",
+  "_note": "lean = left | center | right (3-way, drives the bias bar). lean5 = left | center-left | center | center-right | right (drives blindspots; a low-confidence center-left/right counts as center). sector, type, owner, funding: facts to verify against public records (marked 'to verify'). confidence: high | medium | low, see docs/methodology. shabbat: false = the outlet does not publish on Shabbat, so its silence then is not counted. trial: feed added 2026-12-10, kept if it works. Edit freely. gnews: domain read through a Google News search feed when the outlet's own feed fails (English outlets: Israel/Middle East items only).",
   "sources": [
     {
       "id": "ynet",
@@ -144,14 +144,16 @@
       "color": "#1A3A6B",
       "lean": "right",
       "feeds": [],
-      "_note": "feed blocks automated access (403), disabled 2026-11-28",
+      "_note": "own feed blocks automated access (403); read through Google News since 2026-12-13",
       "lean5": "right",
       "sector": "religious-zionist",
       "type": "daily",
       "owner": "Israel Hayom group (to verify)",
       "funding": "subscriptions, ads",
       "confidence": "high",
-      "shabbat": false
+      "shabbat": false,
+      "gnews": "makorrishon.co.il",
+      "trial": true
     },
     {
       "id": "c14",
@@ -241,7 +243,9 @@
       "owner": "to verify",
       "funding": "donations (to verify)",
       "confidence": "medium",
-      "shabbat": false
+      "shabbat": false,
+      "gnews": "hakolhayehudi.co.il",
+      "trial": true
     },
     {
       "id": "bbc",
@@ -439,9 +443,10 @@
       "funding": "state budget",
       "confidence": "medium",
       "shabbat": true,
-      "site": "https://www.kan.org.il/",
+      "site": "https://www.kan.org.il/lobby/news/",
       "feeds": [],
-      "trial": true
+      "trial": true,
+      "gnews": "kan.org.il"
     },
     {
       "id": "n13",
@@ -458,7 +463,8 @@
       "shabbat": true,
       "site": "https://13tv.co.il/",
       "feeds": [],
-      "trial": true
+      "trial": true,
+      "gnews": "13tv.co.il"
     },
     {
       "id": "zman",
@@ -496,7 +502,8 @@
       "feeds": [
         "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml"
       ],
-      "trial": true
+      "trial": true,
+      "gnews": "calcalist.co.il"
     },
     {
       "id": "globes",
@@ -553,7 +560,8 @@
       "feeds": [
         "https://mida.org.il/feed/"
       ],
-      "trial": true
+      "trial": true,
+      "gnews": "mida.org.il"
     },
     {
       "id": "kikar",
@@ -587,7 +595,8 @@
       "shabbat": false,
       "site": "https://www.bhol.co.il/",
       "feeds": [],
-      "trial": true
+      "trial": true,
+      "gnews": "bhol.co.il"
     },
     {
       "id": "mag972",
@@ -608,6 +617,322 @@
         "https://www.972mag.com/feed/"
       ],
       "trial": true
+    },
+    {
+      "id": "themarker",
+      "name": "TheMarker",
+      "label": "TM",
+      "color": "#00A19A",
+      "lean": "left",
+      "lean5": "center-left",
+      "sector": "general",
+      "type": "economic",
+      "owner": "Haaretz group (Schocken)",
+      "funding": "subscriptions, ads",
+      "confidence": "medium",
+      "shabbat": true,
+      "site": "https://www.themarker.com/",
+      "feeds": [],
+      "gnews": "themarker.com",
+      "trial": true
+    },
+    {
+      "id": "i24he",
+      "name": "i24NEWS",
+      "label": "i24",
+      "color": "#0D47A1",
+      "lean": "center",
+      "lean5": "center",
+      "sector": "general",
+      "type": "tv",
+      "owner": "Altice / Patrick Drahi (to verify)",
+      "funding": "ads",
+      "confidence": "low",
+      "shabbat": true,
+      "site": "https://www.i24news.tv/he",
+      "feeds": [],
+      "gnews": "i24news.tv/he",
+      "trial": true
+    },
+    {
+      "id": "news1",
+      "name": "News1 מחלקה ראשונה",
+      "label": "N1",
+      "color": "#455A64",
+      "lean": "center",
+      "lean5": "center-right",
+      "sector": "general",
+      "type": "news-site",
+      "owner": "Yoav Yitzhak (to verify)",
+      "funding": "ads",
+      "confidence": "low",
+      "shabbat": true,
+      "site": "https://www.news1.co.il/",
+      "feeds": [],
+      "gnews": "news1.co.il",
+      "trial": true
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "label": "AJ",
+      "color": "#C8961E",
+      "lean": "left",
+      "lean5": "left",
+      "feeds": [
+        "https://www.aljazeera.com/xml/rss/all.xml"
+      ],
+      "site": "https://www.aljazeera.com/",
+      "gnews": "aljazeera.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "mee",
+      "name": "Middle East Eye",
+      "label": "MEE",
+      "color": "#B71C1C",
+      "lean": "left",
+      "lean5": "left",
+      "feeds": [
+        "https://www.middleeasteye.net/rss"
+      ],
+      "site": "https://www.middleeasteye.net/",
+      "gnews": "middleeasteye.net"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "haaretz_en",
+      "name": "Haaretz English",
+      "label": "HZ",
+      "color": "#1a1a1a",
+      "lean": "left",
+      "lean5": "left",
+      "feeds": [],
+      "site": "https://www.haaretz.com/",
+      "gnews": "haaretz.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "cnn",
+      "name": "CNN",
+      "label": "CNN",
+      "color": "#CC0000",
+      "lean": "center",
+      "lean5": "center-left",
+      "feeds": [
+        "http://rss.cnn.com/rss/edition_meast.rss"
+      ],
+      "site": "https://edition.cnn.com/world/middle-east",
+      "gnews": "cnn.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "wapo",
+      "name": "Washington Post",
+      "label": "WP",
+      "color": "#231F20",
+      "lean": "center",
+      "lean5": "center-left",
+      "feeds": [
+        "https://feeds.washingtonpost.com/rss/world"
+      ],
+      "site": "https://www.washingtonpost.com/world/",
+      "gnews": "washingtonpost.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "npr",
+      "name": "NPR",
+      "label": "NPR",
+      "color": "#3266CC",
+      "lean": "center",
+      "lean5": "center-left",
+      "feeds": [
+        "https://feeds.npr.org/1004/rss.xml"
+      ],
+      "site": "https://www.npr.org/sections/world/",
+      "gnews": "npr.org"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "france24",
+      "name": "France 24",
+      "label": "F24",
+      "color": "#00A3E0",
+      "lean": "center",
+      "lean5": "center",
+      "feeds": [
+        "https://www.france24.com/en/middle-east/rss"
+      ],
+      "site": "https://www.france24.com/en/middle-east/",
+      "gnews": "france24.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "almonitor",
+      "name": "Al-Monitor",
+      "label": "ALM",
+      "color": "#8D6E63",
+      "lean": "center",
+      "lean5": "center",
+      "feeds": [
+        "https://www.al-monitor.com/rss"
+      ],
+      "site": "https://www.al-monitor.com/",
+      "gnews": "al-monitor.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "thenational",
+      "name": "The National (UAE)",
+      "label": "TN",
+      "color": "#7A6A4F",
+      "lean": "center",
+      "lean5": "center",
+      "feeds": [],
+      "site": "https://www.thenationalnews.com/",
+      "gnews": "thenationalnews.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "ynetnews",
+      "name": "Ynetnews",
+      "label": "YN",
+      "color": "#E8242E",
+      "lean": "center",
+      "lean5": "center",
+      "feeds": [
+        "https://www.ynetnews.com/Integration/StoryRss3089.xml"
+      ],
+      "site": "https://www.ynetnews.com/",
+      "gnews": "ynetnews.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "i24en",
+      "name": "i24NEWS English",
+      "label": "i24",
+      "color": "#0D47A1",
+      "lean": "center",
+      "lean5": "center",
+      "feeds": [],
+      "site": "https://www.i24news.tv/en",
+      "gnews": "i24news.tv/en"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "wsj",
+      "name": "Wall Street Journal",
+      "label": "WSJ",
+      "color": "#0274B6",
+      "lean": "center",
+      "lean5": "center-right",
+      "feeds": [
+        "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+      ],
+      "site": "https://www.wsj.com/world",
+      "gnews": "wsj.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "natreview",
+      "name": "National Review",
+      "label": "NR",
+      "color": "#B22234",
+      "lean": "right",
+      "lean5": "right",
+      "feeds": [
+        "https://www.nationalreview.com/feed/"
+      ],
+      "site": "https://www.nationalreview.com/",
+      "gnews": "nationalreview.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "wexaminer",
+      "name": "Washington Examiner",
+      "label": "WE",
+      "color": "#14284B",
+      "lean": "right",
+      "lean5": "right",
+      "feeds": [],
+      "site": "https://www.washingtonexaminer.com/",
+      "gnews": "washingtonexaminer.com"
+    },
+    {
+      "sector": "international",
+      "lang": "en",
+      "confidence": "medium",
+      "trial": true,
+      "_lean_note": "lean on Israel and the Middle East, shown in the international lane",
+      "id": "freebeacon",
+      "name": "Washington Free Beacon",
+      "label": "WFB",
+      "color": "#1B365D",
+      "lean": "right",
+      "lean5": "right",
+      "feeds": [
+        "https://freebeacon.com/feed/"
+      ],
+      "site": "https://freebeacon.com/",
+      "gnews": "freebeacon.com"
     }
   ],
   "institutes": [

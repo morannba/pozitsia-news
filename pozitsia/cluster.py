@@ -115,6 +115,7 @@ VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת יש
  "israeli": true אם זה אירוע פנים-ישראלי (פוליטיקה, ממשלה, משפט, חברה, ביטחון שוטף בישראל), false אם זה אירוע בעולם,
  "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע",
  "security": true אם האירוע עוסק בביטחון, מלחמה, צבא, טרור, מדיניות חוץ, יחסים בין מדינות או קונפליקט בעולם שנוגע לישראל, או בהחלטה פוליטית שמשפיעה ישירות על הביטחון (למשל חוק הגיוס). false לפוליטיקה פנימית רגילה (קואליציה, מינויים, כנסת), משפט, כלכלה וחברה,
+ "situation": מספר 0-10 עד כמה האירוע שייך לחדר מצב של ביטחון וגאופוליטיקה של ישראל והמזרח התיכון. 8-10: מלחמה, פעולה צבאית, טרור, איראן, חיזבאללה, חמאס, החות'ים, דיפלומטיה ולחץ בינלאומי על ישראל, החלטות ממשלה או קבינט בענייני ביטחון וחוץ, חוק הגיוס. 6-7: אירוע פוליטי לאומי גדול (הקמה או נפילה של ממשלה, בחירות, משבר קואליציוני, חוק מרכזי, מינוי ראשי מערכת הביטחון). 0-3: אירוע אישי של פוליטיקאי (ביקור, טקס, אזכרה, נאום כללי), סערה ברשתות, רכילות, מינויים זוטרים, עסקים של בני משפחה, פשע או ירי בחו"ל שאינו קשור לישראל, הפגנה שאינה על ביטחון,
  "arena": "הזירה העיקרית: איראן | לבנון | עזה | תימן | סוריה | יהודה ושומרון | ארה\"ב | רוסיה ואוקראינה | המפרץ | מצרים וירדן | ישראל | עולם"}}"""
 
 
@@ -249,6 +250,10 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
         if settings().get("security_only", True) and not is_sec and cat != "פוליטיקה":
             log(f"cluster: skip (not security, foreign policy or politics):", meta.get("event", "")[:60])
             continue
+        sit = _num(meta.get("situation"), 6)
+        if settings().get("security_only", True) and sit < settings().get("min_situation", 6):
+            log(f"cluster: skip (not situation-room, situation {sit}):", meta.get("event", "")[:60])
+            continue
         if dv < 5 or (cat in OFF_AGENDA and dv < 7):
             log(f"cluster: skip (not a public-agenda story, {cat}, divisive {dv}):", meta.get("event", "")[:60])
             continue
@@ -256,7 +261,7 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
             log("cluster: skip (model found no single event)")
             continue
         chosen.append({"articles": kept, "event": meta.get("event", ""),
-                       "category": meta.get("category", ""), "arena": str(meta.get("arena", "")).strip(), "newsworthy": nw, "divisive": dv,
+                       "category": meta.get("category", ""), "arena": str(meta.get("arena", "")).strip(), "newsworthy": nw, "divisive": dv, "situation": sit,
                        "rank": 2 * nw + dv + min(len(kept), 6)})
     # most important and most contested first; drop near-duplicates of the same event, then cut to n
     chosen.sort(key=lambda c: c["rank"], reverse=True)

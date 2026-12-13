@@ -23,6 +23,8 @@ def _meta(page, name):
 
 def enrich(article):
     """Fetch the article page for a better image, description and first paragraphs."""
+    if "news.google.com" in article.get("link", ""):
+        return article  # Google News redirect page: no article text or image to read
     try:
         page = http_get(article["link"], timeout=15)
     except Exception as e:  # noqa: BLE001

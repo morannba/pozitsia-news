@@ -66,7 +66,8 @@ def save_health(report):
     path = HEALTH / f"{dt.date.today():%Y-%m-%d}.json"
     rows = load_json(path, []) or []
     rows.append({"time": dt.datetime.now().isoformat(timespec="minutes"),
-                 "sources": {sid: {"total": total, "fresh": fresh, "errors": len(errs)}
+                 "sources": {sid: {"total": total, "fresh": fresh, "errors": len(errs),
+                                   **({"error": "; ".join(e[:160] for e in errs[:2])} if errs else {})}
                              for sid, total, fresh, errs in report}})
     save_json(path, rows)
     bad = [sid for sid, total, _, _ in report if not total]
