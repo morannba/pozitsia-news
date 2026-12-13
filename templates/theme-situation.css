@@ -1,0 +1,71 @@
+/* "Situation room" dark theme: loaded after style.css and overrides colors only. */
+:root {
+  --bg: #0b0f14; --card: #121922; --ink: #e6edf3; --ink2: #a9b4c0; --muted: #7d8894; --line: #223040; --soft: #17212c;
+  --brand: #4da3ff; --brand-dark: #2b7bd6; --left: #e0699b; --center: #8b96a3; --right: #4da3ff; --ok: #3fb950;
+  --alert: #ff4d4d; --amber: #f2b84b;
+}
+body { background: var(--bg) radial-gradient(1200px 500px at 50% -200px, rgba(77,163,255,.08), transparent); color: var(--ink); }
+nav.top { background: rgba(11,15,20,.92); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.nav-logo { color: var(--ink); letter-spacing: .5px; }
+.nav-logo::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--alert);
+  box-shadow: 0 0 0 0 rgba(255,77,77,.6); animation: pz-pulse 2s infinite; margin-inline-end: 8px; vertical-align: middle; }
+@keyframes pz-pulse { 0% { box-shadow: 0 0 0 0 rgba(255,77,77,.55); } 70% { box-shadow: 0 0 0 9px rgba(255,77,77,0); } 100% { box-shadow: 0 0 0 0 rgba(255,77,77,0); } }
+@media (prefers-reduced-motion: reduce) { .nav-logo::before { animation: none; } }
+.nav-link { color: var(--ink2); } .nav-link:hover, .nav-link.on { color: var(--brand); }
+.date-bar { background: #0e141b; border-bottom: 1px solid var(--line); color: var(--muted); font-family: ui-monospace, Menlo, monospace; letter-spacing: .5px; }
+.hero-sub, .ar-intro { color: var(--ink2); }
+.col-label-text { color: var(--amber); font-family: ui-monospace, Menlo, monospace; }
+.col-label-line { background: var(--line); }
+.story-card, .side-card, .card, .source-card, .dis-item, .archive-item, .door-box, .bs-box, .tp-sec, .srows, .ar-card, .ar-brief, .stat, .fr-side, .coverage-row, .side-list {
+  background: var(--card) !important; border-color: var(--line) !important; color: var(--ink); box-shadow: none; }
+.story-card:hover, .ar-card:hover, .ar-brief:hover { border-color: #33506e !important; box-shadow: 0 0 0 1px rgba(77,163,255,.25), 0 10px 30px rgba(0,0,0,.45); }
+.side-list a, .srow, .ar-row, .tp-chip, .source-pill, .source-badge, .bias-stat, .tab.active, .vs, .vs > div + div, .consensus > div + div, .dis-foot, .bottom, .kp li, .cv-src, .breadcrumb-bar {
+  background: transparent; border-color: var(--line) !important; color: var(--ink); }
+.tp-chip { background: var(--soft); }
+.card-title, .side-title, h1, h2, h3 { color: var(--ink); }
+.card-sum, .side-summary, p { color: var(--ink2); }
+.mbar, .meter i, .cv-bar { background: #1c2733; }
+table.src, table.src td, table.src th { background: var(--card); border-color: var(--line); color: var(--ink); }
+footer.site { background: #080b0f; border-top: 1px solid var(--line); color: var(--muted); }
+.share a, .share button, .door-box button[type=submit], #door-want { background: var(--soft); color: var(--ink); border-color: var(--line); }
+.ib-title { color: var(--ink); }
+.hero-title { color: var(--ink); }
+.ar-dot { background: #3b4754; } .ar-dot.hot { background: var(--alert); box-shadow: 0 0 0 3px rgba(255,77,77,.22); }
+.ar-card b { color: var(--ink); }
+.nav-logo .beta { background: var(--alert); color: #fff; }
+input, textarea, select { background: var(--soft); color: var(--ink); border: 1px solid var(--line); }
+.tab, .tab-content, .an-intro, .text-page p, .text-page li, .stat span, .card-sum, .fr-text, .srow-cov, .bs-intro, .hero-sub { color: var(--ink2) !important; }
+footer.site a { color: var(--ink2); }
+.cv-left { background: rgba(224,105,155,.10); } .cv-center { background: rgba(139,150,163,.10); } .cv-right { background: rgba(77,163,255,.10); }
+.cv-src { color: var(--ink) !important; } .cv-center .cv-head, .fr-center .fr-head { color: var(--center); } .cv-none { color: var(--muted); }
+.fr-side { background: #0f161e !important; }
+.fr-text { color: #c9d3dd !important; }
+.bottom, .bottom p { color: #c9d3dd; }
+.srow, .srow a { color: var(--ink); }
+
+/* every dark text color in style.css, made light */
+.an-intro,
+.blind,
+.bs-intro,
+.c-text,
+.card-sum,
+.cv-center .cv-head,
+.cv-src,
+.dis-foot,
+.door-badge,
+.door-box p,
+.fr-center .fr-head,
+.fr-text,
+.hero-sub,
+.lean.center,
+.nav-logo .beta,
+.side-summary,
+.srow-cov,
+.stat span,
+.tab,
+.tab-content,
+.text-page p, .text-page li,
+/* fake-door tests */
+.door .soon,
+footer.site a { color: var(--ink2) !important; }
+.card-title, .side-title, .hero-h1, h1, h2, .srow-title, .nav-logo { color: var(--ink) !important; }
