@@ -195,6 +195,7 @@ def head(title, desc, path, image="", kind="website", extra=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/theme-situation.css">
 {ga_tag}
 {extra}
 </head>
@@ -1071,6 +1072,7 @@ def main():
         shutil.copytree(legacy, SITE, dirs_exist_ok=True)
     (SITE / "assets").mkdir(exist_ok=True)
     shutil.copy(TEMPLATES / "style.css", SITE / "assets" / "style.css")
+    shutil.copy(TEMPLATES / "theme-situation.css", SITE / "assets" / "theme-situation.css")
     for extra in ("og-default.png", "favicon.ico"):
         if (TEMPLATES / extra).exists():
             shutil.copy(TEMPLATES / extra, SITE / ("assets/" + extra if extra.endswith("png") else extra))
