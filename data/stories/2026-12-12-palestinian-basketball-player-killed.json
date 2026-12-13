@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 29,
-    "c": 42,
-    "r": 29,
+    "l": 22,
+    "c": 34,
+    "r": 44,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -114,10 +114,32 @@
       "published": "2026-12-11T20:38:56+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "הפצוע בעזה היה מחבל ג'יהאד אסלאמי ולא 'שחקן כדורסל', כך צה\"ל",
+      "title_orig": "Slain Gazan was Islamic Jihad terrorist, not ‘basketball player,’ IDF says",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/slain-gazan-was-islamic-jihad-terrorist-not-basketball-player-idf-says",
+      "author": "JNS Staff",
+      "published": "2026-12-12T17:28:33+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "המחבל הבכיר שחוסל בעזה הוצג כשחקן בנבחרת הפלשתינית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1838844/",
+      "author": "בר חסידים",
+      "published": "2026-12-12T15:22:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T16:50",
   "auto": true,
-  "updated_at": "2026-12-12T20:01",
-  "backfilled_at": "2026-12-12T20:01"
+  "updated_at": "2026-12-13T02:27",
+  "backfilled_at": "2026-12-13T03:01"
 }

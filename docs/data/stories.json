@@ -1,5 +1,114 @@
 [
  {
+  "id": "2026-12-13-idf-kills-militants-gaza-border",
+  "date": "2026-12-13",
+  "url": "https://pozitsia.co.il/story/2026-12-13-idf-kills-militants-gaza-border.html",
+  "title": "צה\"ל חיסל מחבלים שחצו את הקו הצהוב והטמינו מטענים ברצועת עזה",
+  "tag": "ביטחון · רצועת עזה",
+  "entities": [
+   "צה\"ל",
+   "רצועת עזה",
+   "הקו הצהוב",
+   "חמאס",
+   "שב\"כ"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "במהלך סוף השבוע, צה\"ל חיסל מספר מחבלים ברצועת עזה שחצו את הקו הצהוב והטמינו מטענים. שלושה מהמחבלים הותקפו בצפון הרצועה ושניים נוספים בדרום.",
+  "frames": {
+   "left": "",
+   "right": "כוחות צה\"ל סיכלו ניסיונות פיגוע ברצועת עזה והגיבו נגד מחבלים שחצו את הקו הצהוב. שלושה מחבלים הותקפו מהאוויר בצפון הרצועה ושניים נוספים חוסלו בדרום."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712184/",
+    "published": "2026-12-12T17:33:25+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397908",
+    "published": "2026-12-12T17:21:54+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/militants-plant-bombs-cross-yellow-line-idf",
+    "published": "2026-12-12T17:41:57+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-protest-isencot-government-tel-aviv",
+  "date": "2026-12-13",
+  "url": "https://pozitsia.co.il/story/2026-12-13-protest-isencot-government-tel-aviv.html",
+  "title": "מחאה נגד ממשלת איזנקוט: אלפים הפגינו בתל אביב",
+  "tag": "פוליטי · מחאות",
+  "entities": [
+   "גדי איזנקוט",
+   "בנימין נתניהו",
+   "יאיר גולן",
+   "גלעד קריב",
+   "נעמה לזימי",
+   "מירב בן ארי"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "הערב התקיימה הפגנה בקפלן בתל אביב. במקביל, התקיימה עצרת תמיכה בממשלה בכיכר החטופים.",
+  "frames": {
+   "left": "המפגינים קראו 'מוות לערבים' ותקפו נהגים, בהם לפחות שני אזרחים ערבים. המשטרה הפעילה מכת\"זית והשתמשה ברימוני הלם. 30 נעצרו וחמישה שוטרים נפצעו.",
+   "right": "אלפים רבים משתתפים בהפגנת הענק בהובלת תנועת 'אם תרצו', המוחים נגד הקמת ממשלה. ראש האופוזיציה בנימין נתניהו קרא לתומכיו להגיע."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-12/ty-article/.premium/000001a2-6a96-d54c-aff7-ef9608340000",
+    "published": "2026-12-12T15:56:02+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712157/",
+    "published": "2026-12-12T11:08:09+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397919",
+    "published": "2026-12-12T17:46:17+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018610-מנכל-אם-תרצו-צאו-לרחובות-ותפילו-את",
+    "published": "2026-12-12T18:18:51+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22049480",
+    "published": "2026-12-12T17:57:34+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1839118/",
+    "published": "2026-12-12T19:40:25+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-12-izinkot-meets-shin-bet-mossad-germany",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-izinkot-meets-shin-bet-mossad-germany.html",
@@ -16,8 +125,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 0,
-   "right": 3
+   "center": 1,
+   "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט נפגש עם ראשי השב\"כ (דוד זיני) והמוסד (רומן גופמן), וקיים שיחה טלפונית עם קנצלר גרמניה פרידריך מרץ. הפגישות עסקו בנושאים מקצועיים ולא כללו דרישה לפיטורי השניים, כך על פי מקורות המעורים בפרטים. הערב צפויה פגישה בין איזנקוט לשר הביטחון אביגדור ליברמן.",
   "frames": {
@@ -48,6 +157,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145267",
     "published": "2026-12-12T15:56:45+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-917943",
+    "published": "2026-12-12T16:34:14+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkemphtxqx",
+    "published": "2026-12-11T18:21:43+00:00"
    }
   ]
  },
@@ -55,27 +176,34 @@
   "id": "2026-12-12-shiri-hints-likud-lawmakers-may-join-government",
   "date": "2026-12-12",
   "url": "https://pozitsia.co.il/story/2026-12-12-shiri-hints-likud-lawmakers-may-join-government.html",
-  "title": "שירי: עריקים מהליכוד עשויים להצטרף למהלך פוליטי",
+  "title": "שירי: ייתכן שחברי כנסת מהליכוד מצטרפים למהלך פוליטי",
   "tag": "פוליטיקה · ליכוד",
   "entities": [
    "נאור שירי",
-   "בנימין נתניהו",
-   "ניר ברקת",
    "יש עתיד",
-   "הליכוד"
+   "בנימין נתניהו",
+   "ליכוד",
+   "ניר ברקת",
+   "משען"
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 2
   },
-  "summary": "הח״כ לשעבר נאור שירי רמז כי חמישה עד שישה חברי כנסת מכהנים בליכוד אינם תומכים בראש הממשלה בנימין נתניהו. הוא קרא לאותם חברי כנסת להביע את עמדתם בפומבי, וטען שהוא מכיר היטב את עמדותיהם.",
+  "summary": "נאור שירי, חבר כנסת לשעבר מטעם יש עתיד, רמז כי ייתכן שחמישה עד שישה חברי כנסת מכהנים בליכוד אינם תומכים בראש הממשלה בנימין נתניהו כפי שהם מציגים בפומבי. הדברים נאמר במהלך אירוע 'שבת תרבות' של רשת משען, בהתייחס לדברי שר הכלכלה ניר ברקת.",
   "frames": {
    "left": "",
-   "right": "ישראל היום הדגיש כי שירי קרא לחברי הכנסת הללו לגלות אומץ פוליטי ולהביע את דעתם, בעקבות אמירות של שר הכלכלה ניר ברקת."
+   "right": "הכתבה בישראל היום מתמקדת בדבריו של שירי כחלק מדיון ציבורי סביב עתיד הממשלה, ומציגה את הדברים כאפשרות לשינויים במפה הפוליטית. שירי קרא לאותם חברי כנסת להביע את עמדתם בפומבי."
   },
   "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/magazine/panim/2026-12-10/ty-article-face/.highlight/000001a2-59f0-de2c-a7f3-ddfcc6f10000",
+    "published": "2026-12-10T07:30:01+00:00"
+   },
    {
     "outlet": "maariv",
     "lean": "center",
@@ -114,7 +242,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "צה״ל ושב״כ חיסלו שמונה מחבלים מהזרוע הצבאית של חמאס בתקיפות ברצועת עזה. בין המחוסלים פעילים במערכי צליפה ובים, ונמסרו שמות שישה מתוכם.",
   "frames": {
@@ -151,6 +279,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700136",
     "published": "2026-12-12T15:27:26+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2784888/",
+    "published": "2026-12-12T20:24:19+00:00"
    }
   ]
  },
@@ -170,9 +304,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "שר הביטחון אביגדור ליברמן קיים פגישת עבודה עם הרמטכ״ל, רב-אלוף אייל זמיר, והפרקליט הצבאי הראשי, אלוף איתי אופיר. במסגרת הפגישה הודיע על הקמת ועדה לגיבוש חוק הגיוס בראשות אלוף (מיל') אליעזר שקדי. ליברמן הביע ביטחון כי ניתן לגבש חוק שיענה על צורכי צה״ל ויעמוד במבחן בג״ץ, תוך הכרה בערך לימוד התורה.",
   "frames": {
@@ -203,6 +337,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1397597",
     "published": "2026-12-11T07:05:34+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-917850",
+    "published": "2026-12-11T07:12:39+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/000001a2-63e5-d148-a9b7-e3ffb8be0000",
+    "published": "2026-12-11T07:11:17+00:00"
    }
   ]
  },
@@ -224,7 +370,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 2
+   "right": 4
   },
   "summary": "צה\"ל חיסל את מוסא חאלד עומר מוסא, סגן מפקד גזרה בג'יהאד האיסלאמי הפלסטיני. הוא הוצג בתקשורת ככדורסלן נבחרת פלסטין. התקיפה בוצעה במרחב מחנות המרכז ברצועת עזה.",
   "frames": {
@@ -273,6 +419,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-66b2-dae2-a9af-6efafc330000",
     "published": "2026-12-11T20:38:56+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/slain-gazan-was-islamic-jihad-terrorist-not-basketball-player-idf-says",
+    "published": "2026-12-12T17:28:33+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838844/",
+    "published": "2026-12-12T15:22:20+00:00"
    }
   ]
  },
@@ -376,7 +534,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 4
+   "right": 6
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ דרש מסעודיה לנרמל את היחסים עם ישראל כתנאי להשלמת הסכם גרעיני אזרחי. ההסכם, שנחתם ביולי בין ארה\"ב לסעודיה, עשוי להיכנס לתוקף בעוד יומיים ובארה\"ב משהים את השלמת ההליך האחרון שנדרש עד למילוי התנאי.",
   "frames": {
@@ -425,6 +583,18 @@
     "lean": "right",
     "link": "https://www.jns.org/news/u-s-news/trumps-demand-to-normalize-ties-with-israel-stalls-us-civil-nuclear-deal-with-riyadh",
     "published": "2026-12-12T15:18:28+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2784862/",
+    "published": "2026-12-12T18:57:53+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/trump-saudi-nuclear-deal-abraham-accords-2",
+    "published": "2026-12-12T17:09:41+00:00"
    }
   ]
  },
@@ -754,7 +924,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "גדי איזנקוט, ראש הממשלה הנכנס, פגש את בנימין נתניהו, ראש הממשלה היוצא. הפגישה החלה והסתיימה לאחר כשעתיים.",
   "frames": {
@@ -809,6 +979,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2784765/",
     "published": "2026-12-12T15:39:53+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/netanyahu-demanded-eisenkot-act-against-iran",
+    "published": "2026-12-12T15:59:22+00:00"
    }
   ]
  },
@@ -1224,7 +1400,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 4,
    "right": 3
   },
@@ -1287,6 +1463,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1838182/",
     "published": "2026-12-10T21:09:56+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-619d-dc15-a3fb-fdffcefc0000",
+    "published": "2026-12-10T20:35:40+00:00"
    }
   ]
  },
@@ -1383,8 +1565,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 4,
-   "right": 9
+   "center": 5,
+   "right": 10
   },
   "summary": "הכנסת אישרה את הקמת הממשלה בראשות גדי איזנקוט, עם 58 חברי כנסת בעד ו-50 נגד. בין המתנגדים: נפתלי בנט, אליסף פרץ, מאיר פרוש ואליקים שטארק. הרשימה המשותפת נמנעה וח״כ ניר ברקת נעדר מההצבעה.",
   "frames": {
@@ -1493,6 +1675,18 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
     "published": "2026-12-10T23:36:17+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/10/world-news/gadi-eisenkot-elected-new-israeli-pm-as-strange-bedfellows-boot-netanyahu/",
+    "published": "2026-12-10T20:18:52+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+    "published": "2026-12-10T23:12:28+00:00"
    }
   ]
  },

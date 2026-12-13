@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 25,
-    "r": 75,
+    "l": 17,
+    "c": 16,
+    "r": 67,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 1,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -81,10 +81,32 @@
       "published": "2026-12-11T07:05:34+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "שר ההגנה ליברמן נפגש עם הרמטכ\"ל זאמר בפעם הראשונה לאחר השבעתו",
+      "title_orig": "Defense Minister Liberman holds first meeting with IDF chief Zamir following swearing-in",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-917850",
+      "author": "",
+      "published": "2026-12-11T07:12:39+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "שרי הממשלה החדשה החלו בעבודתם: ליברמן פגש את הרמטכ\"ל, גולן את המפכ\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/000001a2-63e5-d148-a9b7-e3ffb8be0000",
+      "author": "",
+      "published": "2026-12-11T07:11:17+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T16:50",
   "auto": true,
-  "updated_at": "2026-12-12T20:01",
-  "backfilled_at": "2026-12-12T20:01"
+  "updated_at": "2026-12-13T03:01",
+  "backfilled_at": "2026-12-13T03:01"
 }

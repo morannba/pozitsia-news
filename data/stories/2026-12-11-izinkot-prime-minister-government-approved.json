@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 24,
-    "c": 23,
+    "l": 21,
+    "c": 26,
     "r": 53,
     "count": {
       "left": 4,
-      "center": 4,
-      "right": 9
+      "center": 5,
+      "right": 10
     }
   },
   "image": {
@@ -215,10 +215,32 @@
       "published": "2026-12-10T23:36:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "נתניהו הודח: גדי אייזנקוט הקים קואליציה מפתיעה והפך ראש הממשלה",
+      "title_orig": "Netanyahu ousted as Israel’s prime minister after Gadi Eisenkot assembles oddball coalition",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/10/world-news/gadi-eisenkot-elected-new-israeli-pm-as-strange-bedfellows-boot-netanyahu/",
+      "author": "",
+      "published": "2026-12-10T20:18:52+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "גדי אייזנקוט נשבע אמונים כראש ממשלה ה-15 של ישראל, ומפיל את נתניהו",
+      "title_orig": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ousting Netanyahu",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+      "author": "",
+      "published": "2026-12-10T23:12:28+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T01:48",
   "auto": true,
-  "updated_at": "2026-12-12T20:01",
-  "backfilled_at": "2026-12-12T20:01"
+  "updated_at": "2026-12-13T03:12",
+  "backfilled_at": "2026-12-13T03:12"
 }

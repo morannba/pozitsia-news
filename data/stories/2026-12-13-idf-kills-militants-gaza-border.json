@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-13-idf-kills-militants-gaza-border",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-13",
+  "created": "2026-12-13T05:18",
+  "title": "צה\"ל חיסל מחבלים שחצו את הקו הצהוב והטמינו מטענים ברצועת עזה",
+  "tag": "ביטחון · רצועת עזה",
+  "arena": "יהודה ושומרון",
+  "summary_center": "במהלך סוף השבוע, צה\"ל חיסל מספר מחבלים ברצועת עזה שחצו את הקו הצהוב והטמינו מטענים. שלושה מהמחבלים הותקפו בצפון הרצועה ושניים נוספים בדרום.",
+  "summary_left": "",
+  "summary_right": "כוחות צה\"ל סיכלו ניסיונות פיגוע ברצועת עזה והגיבו נגד מחבלים שחצו את הקו הצהוב. שלושה מחבלים הותקפו מהאוויר בצפון הרצועה ושניים נוספים חוסלו בדרום.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות",
+  "common": "כל המקורות מדווחים על פעילות צה\"ל ברצועת עזה שבה חוסלו מחבלים שהטמינו מטענים וחצו את הקו הצהוב.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "רצועת עזה",
+    "הקו הצהוב",
+    "חמאס",
+    "שב\"כ"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1168540",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1397908"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "צה\"ל: חיסלנו 3 מחבלים שחצו את הקו הצהוב, חלקם הטמינו מטעני חבלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712184/",
+      "author": "",
+      "published": "2026-12-12T17:33:25+00:00",
+      "angle": "דבר מתמקד בחיסול המחבלים והטמנת מטעני חבלה.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "במהלך סוף השבוע: צה\"ל חיסל מחבלים שהטמינו מטענים וחצו את הקו הצהוב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397908",
+      "author": "",
+      "published": "2026-12-12T17:21:54+00:00",
+      "angle": "מעריב מדווח על האירוע כחלק מסדרת אירועים שהתרחשו במהלך סוף השבוע.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מחבלים הטמינו מטענים וחצו את הקו הצהוב | צה\"ל פעל מהאוויר ומהקרקע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/militants-plant-bombs-cross-yellow-line-idf",
+      "author": "כיכר השבת",
+      "published": "2026-12-12T17:41:57+00:00",
+      "angle": "כיכר השבת מדגיש את פעולת הכוחות וסיכול הפיגוע.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-13T06:47",
+  "auto": true
+}

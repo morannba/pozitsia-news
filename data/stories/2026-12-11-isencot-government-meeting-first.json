@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 22,
-    "c": 45,
-    "r": 33,
+    "l": 30,
+    "c": 40,
+    "r": 30,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 4,
       "right": 3
     }
@@ -133,10 +133,21 @@
       "published": "2026-12-10T21:09:56+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "הכנסת אישרה: גדי איזנקוט הוא ראש הממשלה ה־15",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-619d-dc15-a3fb-fdffcefc0000",
+      "author": "",
+      "published": "2026-12-10T20:35:40+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T07:17",
   "auto": true,
-  "updated_at": "2026-12-12T06:43",
-  "backfilled_at": "2026-12-12T20:02"
+  "updated_at": "2026-12-13T03:12",
+  "backfilled_at": "2026-12-13T03:12"
 }

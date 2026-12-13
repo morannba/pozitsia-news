@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 38,
-    "r": 62,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -125,10 +125,21 @@
       "published": "2026-12-12T15:39:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "זה מה שנתניהו דרש מאיזנקוט לעשות מיד מול איראן | שיחת החפיפה נחשפת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/netanyahu-demanded-eisenkot-act-against-iran",
+      "author": "",
+      "published": "2026-12-12T15:59:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T01:32",
   "auto": true,
-  "backfilled_at": "2026-12-12T20:01",
-  "updated_at": "2026-12-12T20:01"
+  "backfilled_at": "2026-12-13T03:12",
+  "updated_at": "2026-12-13T03:12"
 }
