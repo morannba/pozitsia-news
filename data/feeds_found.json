@@ -1,5 +1,8 @@
 {
   "kikar": [
     "https://www.kikar.co.il/feed"
+  ],
+  "i24he": [
+    "https://www.i24news.co.il/feed"
   ]
 }

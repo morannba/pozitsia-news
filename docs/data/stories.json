@@ -1,5 +1,115 @@
 [
  {
+  "id": "2026-12-13-shas-leader-criticizes-police-conduct-at-protest",
+  "date": "2026-12-13",
+  "url": "https://pozitsia.co.il/story/2026-12-13-shas-leader-criticizes-police-conduct-at-protest.html",
+  "title": "יו\"ר יהדות התורה מתח ביקורת על תפקוד המשטרה בהפגנת ימין",
+  "tag": "פוליטי · הפגנות",
+  "entities": [
+   "יעקב אשר",
+   "יהדות התורה",
+   "המשטרה",
+   "ממשלת איזנקוט",
+   "איילון",
+   "כנסת ישראל"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "יו\"ר יהדות התורה, יעקב אשר, ביקר את התנהלות המשטרה בהפגנת ימין שהתקיימה בתל אביב. הוא קרא למשטרה לנהוג באיפוק ובאופן שוויוני כלפי כל ציבור מפגינים, וציין כי ראתה מראות קשים במהלך ההפגנה.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו את העימותים האלימים בין מפגינים לשוטרים ואת חסימת נתיבי איילון, וציינו כי אשר השמיע דרישה דומה בעבר בנוגע לפיזור הפגנות של פלגים קיצוניים בציבור החרדי."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZTEwtRUF5TUhYQ0o4dlNUNTBPbFE1TDBjVjdkX3lxM2pRSWpRQ2xDeGNtWk1hTk1oY09ULWlwYWRSYUNwQzJySExWSV9WQzBWMDZVeFNxenRpWkxubVplRGpKUV9zZEpjODdEUmhn?oc=5",
+    "published": "2026-12-13T06:53:46+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.co.il/news/real-time-news/live-politics-2026-12-13",
+    "published": "2026-12-13T06:40:24+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/yaakov-asher-police-protest-equality",
+    "published": "2026-12-13T06:49:07+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sZFd1VVcyMHFrUzVtVndvSUZxMXhNRDFpQ211U3ZjWDR4UU5PRGVHUGNkR09CVzQteEhKelZTUFAwcVdWeW1DOFMtYw?oc=5",
+    "published": "2026-12-13T06:46:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1839572/",
+    "published": "2026-12-13T06:45:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-abbas-isaacot-government-stability",
+  "date": "2026-12-13",
+  "url": "https://pozitsia.co.il/story/2026-12-13-abbas-isaacot-government-stability.html",
+  "title": "מנסור עבאס: לא ניתן להבטיח המשך קיומה של ממשלת איזנקוט",
+  "tag": "פוליטי · ממשלה",
+  "entities": [
+   "מנסור עבאס",
+   "רע\"מ",
+   "איזנקוט",
+   "כנסת",
+   "רדיו נאס",
+   "ממשלת איזנקוט"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 4
+  },
+  "summary": "בריאיונות לרדיו 'נאס', יו״ר רע”מ חבר הכנסת מנסור עבאס הצהיר כי לא ניתן להבטיח את המשך קיומה של ממשלת איזנקוט. הוא הדגיש שמטרת הסיעה היא לקדם את האינטרסים של בוחריה, וציין שהקואליציה מתמודדת עם קשיים פרלמנטריים משמעותיים.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מציגים את הדברים כביטוי לחוסר היציבות של הממשלה, ומתייחסים להצהרותיו של עבאס כ’כוח סחיטה תקדימי’ שמוענק לרע״מ."
+  },
+  "sources": [
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/mansour-abbas-eisenkot-coalition-doubt",
+    "published": "2026-12-13T08:17:56+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1839586/",
+    "published": "2026-12-13T07:11:41+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018634-מנסור-עבאס-זו-המטרה-שלנו-בממשלת-איזנקוט",
+    "published": "2026-12-13T06:39:18+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VV1lCYnBHaHluS0tLYVVUenVDdy1NOUZ1THhlZFhSZE5vNHpubkxOVDJPczdCb1J0c1QzdUZXM1RRVEVLOGVNemxMZw?oc=5",
+    "published": "2026-12-12T17:39:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-13-idf-kills-militants-gaza-border",
   "date": "2026-12-13",
   "url": "https://pozitsia.co.il/story/2026-12-13-idf-kills-militants-gaza-border.html",
@@ -16,7 +126,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "במהלך סוף השבוע, צה\"ל חיסל מספר מחבלים ברצועת עזה שחצו את הקו הצהוב והטמינו מטענים. שלושה מהמחבלים הותקפו בצפון הרצועה ושניים נוספים בדרום.",
   "frames": {
@@ -41,6 +151,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/security-news/militants-plant-bombs-cross-yellow-line-idf",
     "published": "2026-12-12T17:41:57+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41NEpWWTluUjJheG5CRmg2bVBqcnFQNWpoU3poXy1UaDktVlNiNThGekZveF95VE9TeEc0cU9vV0lqSU4wMWlOdm5LQQ",
+    "published": "2026-12-12T18:23:00+00:00"
    }
   ]
  },
@@ -61,8 +177,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 1,
-   "right": 3
+   "center": 2,
+   "right": 7
   },
   "summary": "הערב התקיימה הפגנה בקפלן בתל אביב. במקביל, התקיימה עצרת תמיכה בממשלה בכיכר החטופים.",
   "frames": {
@@ -105,6 +221,36 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1839118/",
     "published": "2026-12-12T19:40:25+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Bb1RWR3RXZ3hXTk5FYWhUWFpiWlpkQlAzQkc0SW84M3VyYXJVdFpNMVVuVjJ3cmVlQ2NzQTNGZmpzeXFCMUVvZzljRXpVTzUtQm1PUjFSbTdBR3d1NmFzNzNIaVNaV0VwV3c",
+    "published": "2026-12-12T16:14:45+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/32-arrested-as-right-wing-rally-blocks-tel-aviv-highway",
+    "published": "2026-12-13T08:24:41+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2784875/",
+    "published": "2026-12-12T19:35:02+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.co.il/news/news/criminal/thinking-about-the-headline-face-to-face-protest",
+    "published": "2026-12-12T23:11:32+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/yaakov-asher-police-protest-equality",
+    "published": "2026-12-13T06:49:07+00:00"
    }
   ]
  },
@@ -125,7 +271,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט נפגש עם ראשי השב\"כ (דוד זיני) והמוסד (רומן גופמן), וקיים שיחה טלפונית עם קנצלר גרמניה פרידריך מרץ. הפגישות עסקו בנושאים מקצועיים ולא כללו דרישה לפיטורי השניים, כך על פי מקורות המעורים בפרטים. הערב צפויה פגישה בין איזנקוט לשר הביטחון אביגדור ליברמן.",
@@ -169,6 +315,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/rkemphtxqx",
     "published": "2026-12-11T18:21:43+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0QjFtSzd1RTlkYjFsT29XRjJaRllZazFaNXplYlBsR1plTll2LS16S2lFNkdRSXFhWTZPbDlOcFA3T0ZxYW96bW1sa28",
+    "published": "2026-12-12T09:06:11+00:00"
    }
   ]
  },
@@ -241,8 +393,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 4
+   "center": 3,
+   "right": 5
   },
   "summary": "צה״ל ושב״כ חיסלו שמונה מחבלים מהזרוע הצבאית של חמאס בתקיפות ברצועת עזה. בין המחוסלים פעילים במערכי צליפה ובים, ונמסרו שמות שישה מתוכם.",
   "frames": {
@@ -285,6 +437,18 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2784888/",
     "published": "2026-12-12T20:24:19+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.co.il/news/real-time-news/live-news-2026-12-12",
+    "published": "2026-12-12T17:15:56+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16WFp0VUZBYjM2eVdEMHVQYVR2cWdWdm8zVmZ0T1NjWHBqekNVNjVKb3BJUjNDdVhRSjZiZDM1N2pQTEtWZndJZjJMSQ",
+    "published": "2026-12-12T16:17:00+00:00"
    }
   ]
  },
@@ -369,7 +533,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 3,
+   "center": 5,
    "right": 4
   },
   "summary": "צה\"ל חיסל את מוסא חאלד עומר מוסא, סגן מפקד גזרה בג'יהאד האיסלאמי הפלסטיני. הוא הוצג בתקשורת ככדורסלן נבחרת פלסטין. התקיפה בוצעה במרחב מחנות המרכז ברצועת עזה.",
@@ -431,6 +595,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1838844/",
     "published": "2026-12-12T15:22:20+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.co.il/news/news/defense-news/idf-kills-islamic-jihad-commander-gaza",
+    "published": "2026-12-12T09:38:30+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmZrNUIwaTI5NXZiVGpoTXNqYVVWcXBTbHBTX1ZnajZHNzBUbU4yZkJ2UEZWVFlHdlhzNi1BUlBNcFRmMUxYRXZyNFhGS29FZFlwaEZkWVVKd0k1THRocFlTX0xaTmlnc2E3b1RlWGhNR3BjSjYwRkRUbUdFd2hkMHJB",
+    "published": "2026-12-12T09:16:11+00:00"
    }
   ]
  },
@@ -533,8 +709,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 6
+   "center": 3,
+   "right": 7
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ דרש מסעודיה לנרמל את היחסים עם ישראל כתנאי להשלמת הסכם גרעיני אזרחי. ההסכם, שנחתם ביולי בין ארה\"ב לסעודיה, עשוי להיכנס לתוקף בעוד יומיים ובארה\"ב משהים את השלמת ההליך האחרון שנדרש עד למילוי התנאי.",
   "frames": {
@@ -595,6 +771,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/political-news/trump-saudi-nuclear-deal-abraham-accords-2",
     "published": "2026-12-12T17:09:41+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hTjE3RTZFNFZObzJVb0VKT0NSeVU1X2ZxWUZGdjkxQ2pKeFNtQm9IaHd2Y3hzX3VTN0diX29IMzZlVmFIdUp1d2E4blcyT20tXzV5RE5fakFUaXAtM2g0Tzd3",
+    "published": "2026-12-12T11:49:41+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFRFlWTERfSDJUd05mZmVPTHdnUk5OZTMzRmY5aWQxTjJNNmRPN0lyVGtwc0MwelQ3WW8yZlJNRG9oNGlCLXNpb0JJTQ",
+    "published": "2026-12-12T15:29:00+00:00"
    }
   ]
  },
@@ -653,256 +841,6 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145265",
     "published": "2026-12-12T15:44:00+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-12-milwaukee-mosque-shooting-dead",
-  "date": "2026-12-12",
-  "url": "https://pozitsia.co.il/story/2026-12-12-milwaukee-mosque-shooting-dead.html",
-  "title": "ירי במרכז איסלאמי במילווקי: הרוג הוא שומר, היורה נהרג על ידי אזרח",
-  "tag": "ארה\"ב · פלילים",
-  "entities": [
-   "קיידן פיטרר",
-   "מרכז איסלאמי דעווה",
-   "מילווקי",
-   "ויסקונסין",
-   "ג'פרי נורמן",
-   "צלב קרס"
-  ],
-  "disagreement": 6,
-  "coverage": {
-   "left": 2,
-   "center": 5,
-   "right": 1
-  },
-  "summary": "אירוע ירי התרחש במרכז איסלאמי 'דעווה' במילווקי, ויסקונסין. אדם אחד נהרג (שומר) ואדם נוסף נפצע. היורה, בן 19, נורה למוות על ידי אזרח חמוש.",
-  "frames": {
-   "left": "התקפה ממוקדת: היורה לבש אפוד מגן עם סמלים וביצע את ההתקפה. פעולתו של האזרח החמוש מנעה נפגעים נוספים.",
-   "right": "הירי מתואר כאירוע חמור, והדגש מושם על מעשה הגבורה של האזרח שנטרל את התוקף. היורה היה בן 19."
-  },
-  "sources": [
-   {
-    "outlet": "guardian",
-    "lean": "left",
-    "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-    "published": "2026-12-12T02:48:22+00:00"
-   },
-   {
-    "outlet": "davar",
-    "lean": "left",
-    "link": "https://www.davar1.co.il/712136/",
-    "published": "2026-12-12T07:10:49+00:00"
-   },
-   {
-    "outlet": "toi",
-    "lean": "center",
-    "link": "https://www.timesofisrael.com/shooter-in-swastika-body-armor-kills-one-person-injures-another-at-milwaukee-mosque/",
-    "published": "2026-12-12T01:29:23+00:00"
-   },
-   {
-    "outlet": "bbc",
-    "lean": "center",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-12T01:25:30+00:00"
-   },
-   {
-    "outlet": "n12",
-    "lean": "center",
-    "link": "https://www.mako.co.il/news-world/2026_q4/Article-75bb3693b5762a1032.htm",
-    "published": "2026-12-11T23:20:00+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/ryxoprtl7l",
-    "published": "2026-12-11T23:07:16+00:00"
-   },
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1397790",
-    "published": "2026-12-12T06:07:41+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22046721",
-    "published": "2026-12-11T20:22:34+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-12-young-woman-arrested-threats-izencot",
-  "date": "2026-12-12",
-  "url": "https://pozitsia.co.il/story/2026-12-12-young-woman-arrested-threats-izencot.html",
-  "title": "צעירה נעצרה בחשד לאיומים נגד תומכי איזנקוט, שוחררה למעצר בית",
-  "tag": "פלילים · איומים",
-  "entities": [
-   "איזנקוט",
-   "יאיר גולן",
-   "אהוד ברק",
-   "מרדכי דוד",
-   "להב 433",
-   "אשקלון"
-  ],
-  "disagreement": 3,
-  "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 1
-  },
-  "summary": "צעירה מאשקלון נעצרה בחשד שאיימה לבצע פיגועים ולדקור תומכי ממשלת איזנקוט, לאחר שפרסמה הודעות כאלו ברשת חברתית. היא הודתה במיוחס לה ושוחררה למעצר בית עד יום שני בהנחיית קצין משטרה.",
-  "frames": {
-   "left": "הצעירה איימה ב'רבין 2', מה שמרמז על פיגוע דקירה בעל אופי פוליטי. הכתבות מציינות כי המקרה מגיע לאחר מעצר של תושב חולון בחשד להסתה נגד גורמים אחרים.",
-   "right": "המקרה מוצג כחלק מהתגברות השיח האלים ברשתות החברתיות בעקבות הקמת ממשלת איזנקוט, ומתייחס לממצאים של סוכנות DABUR המצביעים על הסתה. הכתבה מציינת כי בין יעדי המתקפות היו איזנקוט ומשפחתו השכולה."
-  },
-  "sources": [
-   {
-    "outlet": "davar",
-    "lean": "left",
-    "link": "https://www.davar1.co.il/712142/",
-    "published": "2026-12-12T07:53:35+00:00"
-   },
-   {
-    "outlet": "n12",
-    "lean": "center",
-    "link": "https://www.mako.co.il/news-law/2026_q4/Article-128eae383e662a1032.htm",
-    "published": "2026-12-11T21:10:00+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/h1vvzy9lmx",
-    "published": "2026-12-11T20:51:29+00:00"
-   },
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1397757",
-    "published": "2026-12-11T20:45:58+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/crime/article/22046825",
-    "published": "2026-12-11T21:22:06+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-12-pr-firm-minister-s-spouse-clients",
-  "date": "2026-12-12",
-  "url": "https://pozitsia.co.il/story/2026-12-12-pr-firm-minister-s-spouse-clients.html",
-  "title": "משרד יחסי הציבור של בן זוגה של שרת האוצר מפסיק לעבוד עם שלושה לקוחות",
-  "tag": "פוליטיקה · כלכלה",
-  "entities": [
-   "לירן אבישר בן חורין",
-   "איתי בן חורין",
-   "טל אלכסנדרוביץ'",
-   "בנק מזרחי-טפחות",
-   "קבוצת שטראוס",
-   "איגוד לשכות המסחר"
-  ],
-  "disagreement": 3,
-  "coverage": {
-   "left": 1,
-   "center": 0,
-   "right": 4
-  },
-  "summary": "משרד יחסי הציבור 'בן חורין אלכסנדרוביץ', שאחד מבעליו הוא איתי בן חורין, בעלה של שרת האוצר לירן אבישר בן חורין, הודיע על הפסקת עבודה עם שלושה לקוחות מרכזיים: בנק מזרחי-טפחות, קבוצת שטראוס ואיגוד לשכות המסחר. ההחלטה התקבלה בעקבות מינויה של לירן אבישר בן חורין לשרה והחשש לניגוד עניינים.",
-  "frames": {
-   "left": "מקורות השמאל מציינים כי המהלך מגיע לאחר ביקורת ציבורית בנוגע לניגוד העניינים הפוטנציאלי, וכי המשרד פועל עוד לפני השלמת הסדר ניגוד עניינים רשמי.",
-   "right": "מקורות הימין מדגישים כי ההחלטה התקבלה מרצון החברה והלקוחות, בהסכמה הדדית, וכי המשרד שקל בעבר סיום העבודה עם הלקוחות הללו. כמו כן מציינים שהשרה אמורה לחתום על הסכם ניגוד עניינים מפורט."
-  },
-  "sources": [
-   {
-    "outlet": "davar",
-    "lean": "left",
-    "link": "https://www.davar1.co.il/712078/",
-    "published": "2026-12-11T12:23:54+00:00"
-   },
-   {
-    "outlet": "jdn",
-    "lean": "right",
-    "link": "https://www.jdn.co.il/economy/2784597/",
-    "published": "2026-12-11T11:05:13+00:00"
-   },
-   {
-    "outlet": "kikar",
-    "lean": "right",
-    "link": "https://www.kikar.co.il/news/ben-horin-pr-firm-drops-strauss-mizrahi-clients",
-    "published": "2026-12-11T09:28:14+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/business/article/22044115",
-    "published": "2026-12-11T08:00:59+00:00"
-   },
-   {
-    "outlet": "c14",
-    "lean": "right",
-    "link": "https://www.c14.co.il/article/1838589/",
-    "published": "2026-12-11T08:33:33+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-12-izinkot-memorial-son-gal-ziv",
-  "date": "2026-12-12",
-  "url": "https://pozitsia.co.il/story/2026-12-12-izinkot-memorial-son-gal-ziv.html",
-  "title": "איזנקוט נשא דברים באזכרה לבנו גל ז״ל והתחייב להגדיל את צה״ל",
-  "tag": "פוליטי · ביטחון",
-  "entities": [
-   "גדי איזנקוט",
-   "גל ז״ל",
-   "צה״ל",
-   "יהדות התורה",
-   "כנסת ישראל",
-   "איל ברקוביץ' ז״ל"
-  ],
-  "disagreement": 4,
-  "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 4
-  },
-  "summary": "ראש הממשלה גדי איזנקוט נשא דברים באזכרה במלאת שלוש שנים למותו של בנו, גל ז״ל. הוא התחייב להגדיל את הצבא הסדיר ואת מערך המילואים והדגיש ששיתוף הפעולה עם יהדות התורה לא ישפיע על מדיניותו בנושא השוויון בנטל.",
-  "frames": {
-   "left": "",
-   "right": "הכתבות מדגישות את הבטחתו של איזנקוט להמשיך ב'מהפכת המשרתים', תוך ציטוט ישיר שלו: 'אני האחרון שיוותר על שירות משמעותי בתמורה לאתנן פוליטי'."
-  },
-  "sources": [
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/r1x9ydkeqg",
-    "published": "2026-12-11T13:29:18+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101018594-איזנקוט-מתחייב-על-קבר-בנו-אני-האחרון",
-    "published": "2026-12-11T13:36:25+00:00"
-   },
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/politics/article/22045732",
-    "published": "2026-12-11T13:24:56+00:00"
-   },
-   {
-    "outlet": "inn",
-    "lean": "right",
-    "link": "https://www.inn.co.il/flashes/1145242",
-    "published": "2026-12-11T13:24:00+00:00"
-   },
-   {
-    "outlet": "c14",
-    "lean": "right",
-    "link": "https://www.c14.co.il/article/1838818/",
-    "published": "2026-12-11T13:26:15+00:00"
    }
   ]
  },
@@ -1129,146 +1067,6 @@
   ]
  },
  {
-  "id": "2026-12-11-bnet-vote-against-isenckot-avisher-ben-horin",
-  "date": "2026-12-11",
-  "url": "https://pozitsia.co.il/story/2026-12-11-bnet-vote-against-isenckot-avisher-ben-horin.html",
-  "title": "בנט הצביע נגד ממשלת איזנקוט: תגובתה של אבישר בן חורין עוררה סערה ברשת",
-  "tag": "פוליטי · ממשלה",
-  "entities": [
-   "נפתלי בנט",
-   "גדי איזנקוט",
-   "לירן אבישר בן חורין",
-   "ממשלת ישראל",
-   "הרשימה המשותפת",
-   "ישר"
-  ],
-  "disagreement": 3,
-  "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 6
-  },
-  "summary": "במהלך ההצבעה על הקמת ממשלת איזנקוט, נפתלי בנט הצביע נגד. לירן אבישר בן חורין, שרת האוצר הנכנסת לשעבר מסיעת 'ביחד', נראתה מסננת כמה מילים בחיוך לעברו של בנט, מה שהצית סערה ברשת. לאחר ההצבעה, שישה מחברי הכנסת של 'ביחד' הודיעו על מיזוג עם סיעתו של איזנקוט.",
-  "frames": {
-   "left": "",
-   "right": "מקורות ימין מתמקדים בתגובתה של לירן אבישר בן חורין לבנט, ומתארים זאת כ'תגובה עוקצנית', 'צינית' או 'הערה עוקצנית'. הכתבות מדגישות את המחווה שהעניקו חברי כנסת מגוש נתניהו לבנט בעקבות ההצבעה."
-  },
-  "sources": [
-   {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/trending-online/article/22044137",
-    "published": "2026-12-11T07:53:14+00:00"
-   },
-   {
-    "outlet": "srugim",
-    "lean": "right",
-    "link": "https://www.srugim.co.il/101018564-הרשת-סוערת-זה-מה-שגרם-לבנט-להסתובב-אחורה",
-    "published": "2026-12-11T07:18:42+00:00"
-   },
-   {
-    "outlet": "kikar",
-    "lean": "right",
-    "link": "https://www.kikar.co.il/political-news/bennett-avishar-ben-horin-applause-vote",
-    "published": "2026-12-11T06:20:20+00:00"
-   },
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1397522",
-    "published": "2026-12-10T20:01:15+00:00"
-   },
-   {
-    "outlet": "c14",
-    "lean": "right",
-    "link": "https://www.c14.co.il/article/1838531/",
-    "published": "2026-12-11T07:29:00+00:00"
-   },
-   {
-    "outlet": "davar",
-    "lean": "left",
-    "link": "https://www.davar1.co.il/711851/",
-    "published": "2026-12-10T15:22:17+00:00"
-   },
-   {
-    "outlet": "jdn",
-    "lean": "right",
-    "link": "https://www.jdn.co.il/news/2783412/",
-    "published": "2026-12-10T09:57:22+00:00"
-   },
-   {
-    "outlet": "inn",
-    "lean": "right",
-    "link": "https://www.inn.co.il/flashes/1145240",
-    "published": "2026-12-11T13:05:00+00:00"
-   }
-  ]
- },
- {
-  "id": "2026-12-11-eisenkot-western-wall-visit-after-government-sworn",
-  "date": "2026-12-11",
-  "url": "https://pozitsia.co.il/story/2026-12-11-eisenkot-western-wall-visit-after-government-sworn.html",
-  "title": "ראש הממשלה איזנקוט ביקר בכותל לאחר השבעת הממשלה",
-  "tag": "פוליטי · דת",
-  "entities": [
-   "גדי איזנקוט",
-   "כותל המערבי",
-   "רב הכותל שמואל רבינוביץ",
-   "גל הי\"ד",
-   "הממשלה ה-38",
-   "צה\"ל"
-  ],
-  "disagreement": 4,
-  "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 4
-  },
-  "summary": "גדי איזנקוט, ראש הממשלה החדש, ביקר בכותל המערבי לאחר השבעת הממשלה ה-38. במהלך הביקור התפלל לשלום ישראל ולשלום חיילי צה\"ל והדליק נר שביעי של חנוכה.",
-  "frames": {
-   "left": "",
-   "right": "מקורות ימין הדגישו את המשמעות האישית של הביקור, תוך ציון כי רב הכותל הזכיר לאיזנקוט את בר המצווה שהתקיימה במקום לפני 15 שנה בנו גל הי\"ד."
-  },
-  "sources": [
-   {
-    "outlet": "maariv",
-    "lean": "center",
-    "link": "https://www.maariv.co.il/breaking-news/article-1397593",
-    "published": "2026-12-11T06:57:25+00:00"
-   },
-   {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/s1vce9ugml",
-    "published": "2026-12-10T23:54:42+00:00"
-   },
-   {
-    "outlet": "jdn",
-    "lean": "right",
-    "link": "https://www.jdn.co.il/video/2784474/",
-    "published": "2026-12-11T07:25:57+00:00"
-   },
-   {
-    "outlet": "kikar",
-    "lean": "right",
-    "link": "https://www.kikar.co.il/political-news/eisenkot-western-wall-first-day-pm",
-    "published": "2026-12-11T07:09:59+00:00"
-   },
-   {
-    "outlet": "inn_en",
-    "lean": "right",
-    "link": "https://www.israelnationalnews.com/flashes/700088",
-    "published": "2026-12-11T07:14:31+00:00"
-   },
-   {
-    "outlet": "c14",
-    "lean": "right",
-    "link": "https://www.c14.co.il/article/1835892/",
-    "published": "2026-12-09T22:36:15+00:00"
-   }
-  ]
- },
- {
   "id": "2026-12-11-idf-demolishes-terrorist-s-home-after-car",
   "date": "2026-12-11",
   "url": "https://pozitsia.co.il/story/2026-12-11-idf-demolishes-terrorist-s-home-after-car.html",
@@ -1401,8 +1199,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 3,
-   "center": 4,
-   "right": 3
+   "center": 5,
+   "right": 4
   },
   "summary": "הממשלה ה-38 התכנסה לישיבתה הראשונה בראשות גדי איזנקוט, אשר הבטיח לפעול למען כל אזרחי ישראל, גם אלו שלא הצביעו עבור הממשלה. במהלך הישיבה אושרה הרכב הקבינט המדיני-ביטחוני והתקיימה שיחה בין איזנקוט לנשיא ארצות הברית דונלד טראמפ.",
   "frames": {
@@ -1469,6 +1267,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-619d-dc15-a3fb-fdffcefc0000",
     "published": "2026-12-10T20:35:40+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/11/world-news/world-leaders-welcome-eisenkot-government-as-israeli-political-divisions-persist/",
+    "published": "2026-12-11T16:10:43+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-politics/2026_q4/Article-04e36c5a06562a1032.htm",
+    "published": "2026-12-11T14:10:00+00:00"
    }
   ]
  },
@@ -1566,7 +1376,7 @@
   "coverage": {
    "left": 4,
    "center": 5,
-   "right": 10
+   "right": 11
   },
   "summary": "הכנסת אישרה את הקמת הממשלה בראשות גדי איזנקוט, עם 58 חברי כנסת בעד ו-50 נגד. בין המתנגדים: נפתלי בנט, אליסף פרץ, מאיר פרוש ואליקים שטארק. הרשימה המשותפת נמנעה וח״כ ניר ברקת נעדר מההצבעה.",
   "frames": {
@@ -1687,6 +1497,12 @@
     "lean": "center",
     "link": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
     "published": "2026-12-10T23:12:28+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/10/trump-backs-eisenkot-knesset-vote/",
+    "published": "2026-12-10T20:17:00+00:00"
    }
   ]
  },

@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 18,
+    "c": 46,
+    "r": 36,
     "count": {
       "left": 2,
-      "center": 3,
+      "center": 5,
       "right": 4
     }
   },
@@ -136,10 +136,32 @@
       "published": "2026-12-12T15:22:20+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "צה\"ל חיסל מפקד גא\"פ שהוצג כשחקן בנבחרת הכדורסל הלאומית הפלסטינית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.co.il/news/news/defense-news/idf-kills-islamic-jihad-commander-gaza",
+      "author": "",
+      "published": "2026-12-12T09:38:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה״ל: חוסל בעזה מחבל ג׳יהאד איסלאמי שהוצג כשחקן כדורסל בנבחרת פלסטין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmZrNUIwaTI5NXZiVGpoTXNqYVVWcXBTbHBTX1ZnajZHNzBUbU4yZkJ2UEZWVFlHdlhzNi1BUlBNcFRmMUxYRXZyNFhGS29FZFlwaEZkWVVKd0k1THRocFlTX0xaTmlnc2E3b1RlWGhNR3BjSjYwRkRUbUdFd2hkMHJB",
+      "author": "",
+      "published": "2026-12-12T09:16:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T16:50",
   "auto": true,
-  "updated_at": "2026-12-13T02:27",
-  "backfilled_at": "2026-12-13T03:01"
+  "updated_at": "2026-12-13T13:47",
+  "backfilled_at": "2026-12-13T13:47"
 }

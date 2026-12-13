@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 11,
-    "c": 22,
-    "r": 67,
+    "l": 9,
+    "c": 27,
+    "r": 64,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 6
+      "center": 3,
+      "right": 7
     }
   },
   "image": {
@@ -136,10 +136,32 @@
       "published": "2026-12-12T17:09:41+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דיווח: טראמפ מתנה את הסכם הגרעין עם סעודיה בנורמליזציה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hTjE3RTZFNFZObzJVb0VKT0NSeVU1X2ZxWUZGdjkxQ2pKeFNtQm9IaHd2Y3hzX3VTN0diX29IMzZlVmFIdUp1d2E4blcyT20tXzV5RE5fakFUaXAtM2g0Tzd3",
+      "author": "",
+      "published": "2026-12-12T11:49:41+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "טראמפ מעכב את הסכם הגרעין עם סעודיה: קודם נורמליזציה עם ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFRFlWTERfSDJUd05mZmVPTHdnUk5OZTMzRmY5aWQxTjJNNmRPN0lyVGtwc0MwelQ3WW8yZlJNRG9oNGlCLXNpb0JJTQ",
+      "author": "",
+      "published": "2026-12-12T15:29:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T13:07",
   "auto": true,
-  "updated_at": "2026-12-13T02:27",
-  "backfilled_at": "2026-12-13T02:27"
+  "updated_at": "2026-12-13T13:47",
+  "backfilled_at": "2026-12-13T13:47"
 }

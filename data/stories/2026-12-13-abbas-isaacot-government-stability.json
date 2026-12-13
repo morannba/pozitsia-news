@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-13-abbas-isaacot-government-stability",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-13",
+  "created": "2026-12-13T15:23",
+  "title": "מנסור עבאס: לא ניתן להבטיח המשך קיומה של ממשלת איזנקוט",
+  "tag": "פוליטי · ממשלה",
+  "arena": "ישראל",
+  "summary_center": "בריאיונות לרדיו 'נאס', יו״ר רע”מ חבר הכנסת מנסור עבאס הצהיר כי לא ניתן להבטיח את המשך קיומה של ממשלת איזנקוט. הוא הדגיש שמטרת הסיעה היא לקדם את האינטרסים של בוחריה, וציין שהקואליציה מתמודדת עם קשיים פרלמנטריים משמעותיים.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין מציגים את הדברים כביטוי לחוסר היציבות של הממשלה, ומתייחסים להצהרותיו של עבאס כ’כוח סחיטה תקדימי’ שמוענק לרע״מ.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על הצהרותיו של חבר הכנסת מנסור עבאס לפיהן ממשלת איזנקוט לא יכולה לקבל ערובה להמשך קיומה, ועל כך שמטרתו היא קידום האינטרסים של בוחרי רע״מ.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מנסור עבאס",
+    "רע\"מ",
+    "איזנקוט",
+    "כנסת",
+    "רדיו נאס",
+    "ממשלת איזנקוט"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://i.kikar.co.il/2026/12/13/271aea80-f6cd-11f1-bf95-c1b1f0bd9125__h2863_w4294.jpg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+    "credit": "כיכר השבת",
+    "credit_link": "https://www.kikar.co.il/political-news/mansour-abbas-eisenkot-coalition-doubt"
+  },
+  "sources": [
+    {
+      "source": "kikar",
+      "title": "מנסור עבאס הסביר כיצד ישפיע על ממשלת איזנקוט: \"איני יכול להבטיח שתמשיך להתקיים; נגיע למטרותינו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/mansour-abbas-eisenkot-coalition-doubt",
+      "author": "כיכר השבת",
+      "published": "2026-12-13T08:17:56+00:00",
+      "angle": "כיכר השבת מציג את דבריו של עבאס כמתריסים ומאיימים על יציבות הממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "מנסור עבאס חושף כיצד בכוונתו להעמיק את השפעת רע\"מ על הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1839586/",
+      "author": "ציון בנג'ו",
+      "published": "2026-12-13T07:11:41+00:00",
+      "angle": "ערוץ 14 מדגיש את הטלת הספק של עבאס בהמשך כהונת הממשלה ואת האסטרטגיה שלו להרחיב את השפעת רע”מ.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "מנסור עבאס: זו המטרה שלנו בממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018634-מנסור-עבאס-זו-המטרה-שלנו-בממשלת-איזנקוט",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-13T06:39:18+00:00",
+      "angle": "הסרוגים מציג את הדברים כחלק מהאסטרטגיה של רע”מ בממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בלי תנאים מוקדמים: זו האסטרטגיה של מנסור עבאס מול ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VV1lCYnBHaHluS0tLYVVUenVDdy1NOUZ1THhlZFhSZE5vNHpubkxOVDJPczdCb1J0c1QzdUZXM1RRVEVLOGVNemxMZw?oc=5",
+      "author": "",
+      "published": "2026-12-12T17:39:00+00:00",
+      "angle": "'בחדרי חרדים' מתייחס להצהרותיו של עבאס כאל אסטרטגיה מחושבת לקידום האינטרסים של רע”מ.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-13T15:27",
+  "auto": true
+}

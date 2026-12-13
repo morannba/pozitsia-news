@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 16,
-    "r": 67,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 4
     }
   },
@@ -103,10 +103,21 @@
       "published": "2026-12-11T18:21:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "איזנקוט שוחח עם ראש המוסד וראש השב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0QjFtSzd1RTlkYjFsT29XRjJaRllZazFaNXplYlBsR1plTll2LS16S2lFNkdRSXFhWTZPbDlOcFA3T0ZxYW96bW1sa28",
+      "author": "",
+      "published": "2026-12-12T09:06:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T20:07",
   "auto": true,
-  "updated_at": "2026-12-13T03:01",
-  "backfilled_at": "2026-12-13T03:01"
+  "updated_at": "2026-12-13T14:02",
+  "backfilled_at": "2026-12-13T14:02"
 }

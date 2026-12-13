@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 20,
-    "r": 80,
+    "c": 17,
+    "r": 83,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -92,11 +92,22 @@
       "published": "2026-12-11T13:26:15+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בקול נסדק: ראש הממשלה איזנקוט ספד לבנו גל הי\"ד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ba0dxY3c5R0RGWUswRDByN19XdC1yQ2kxMVRnTWFEQVdGcHgtS0lzMHhrc2d1clpYbnAwQzNtV0VVSjZ2MnRSNmNGTQ",
+      "author": "",
+      "published": "2026-12-12T15:24:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T01:32",
   "auto": true,
-  "updated_at": "2026-12-12T06:41",
-  "backfilled_at": "2026-12-13T03:01",
+  "updated_at": "2026-12-13T14:02",
+  "backfilled_at": "2026-12-13T14:02",
   "hidden_reason": "off situation-room scope (2026-12-13)"
 }

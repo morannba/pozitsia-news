@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 33,
-    "c": 17,
-    "r": 50,
+    "l": 18,
+    "c": 18,
+    "r": 64,
     "count": {
       "left": 2,
-      "center": 1,
-      "right": 3
+      "center": 2,
+      "right": 7
     }
   },
   "image": {
@@ -103,8 +103,65 @@
       "published": "2026-12-12T19:40:25+00:00",
       "angle": "מדגיש את ההבדל בגודל בין הפגנת המחאה להפגנת התמיכה.",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "שידור חי: הפגנת הימין בקפלן נגד הקמת הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Bb1RWR3RXZ3hXTk5FYWhUWFpiWlpkQlAzQkc0SW84M3VyYXJVdFpNMVVuVjJ3cmVlQ2NzQTNGZmpzeXFCMUVvZzljRXpVTzUtQm1PUjFSbTdBR3d1NmFzNzNIaVNaV0VwV3c",
+      "author": "",
+      "published": "2026-12-12T16:14:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "32 עצורים אחרי הפגנת ימין חסמה כביש בתל אביב",
+      "title_orig": "32 arrested as right-wing rally blocks Tel Aviv highway",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/32-arrested-as-right-wing-rally-blocks-tel-aviv-highway",
+      "author": "",
+      "published": "2026-12-13T08:24:41+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "קפלן מחליף צד: אלפי פעילי ימין מפגינים בצומת קפלן בתל אביב נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2784875/",
+      "author": "",
+      "published": "2026-12-12T19:35:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "32 עצורים בהפגנת הימין נגד הממשלה; בליכוד תקפו את המשטרה: \"אכיפה בררנית על סטרואידים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.co.il/news/news/criminal/thinking-about-the-headline-face-to-face-protest",
+      "author": "",
+      "published": "2026-12-12T23:11:32+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "יעקב אשר על העימותים הקשים בהפגנת הימין: \"ראינו בצער את המראות הקשים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/yaakov-asher-police-protest-equality",
+      "author": "",
+      "published": "2026-12-13T06:49:07+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-13T06:47",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-13T13:46",
+  "backfilled_at": "2026-12-13T13:46"
 }

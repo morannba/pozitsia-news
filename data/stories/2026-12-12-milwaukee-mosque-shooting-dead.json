@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 63,
-    "r": 12,
+    "l": 20,
+    "c": 50,
+    "r": 30,
     "count": {
       "left": 2,
       "center": 5,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -125,11 +125,33 @@
       "published": "2026-12-11T20:22:34+00:00",
       "angle": "מציג את האירוע כפיגוע ירי ומתאר את מעשיו של התוקף.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ירי במרכז איסלאמי במילווקי: אדם נרצח, היורה נוטרל בידי אזרח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pYnJHbTNTNE5XNzZfZUhYOVZGTHJnaUNERjMwelREX3U5bjJiS1pJeXREVGxjNGZBVVQtUmRHODJUcXNZVFAxaUJSYw",
+      "author": "",
+      "published": "2026-12-12T16:04:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "פרטים חדשים על הירי במרכז איסלאמי בויסקונסין",
+      "title_orig": "New details released on shooting at Wisconsin Islamic center",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700144",
+      "author": "",
+      "published": "2026-12-12T16:06:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T06:48",
   "auto": true,
-  "updated_at": "2026-12-12T12:58",
-  "backfilled_at": "2026-12-13T03:01",
+  "updated_at": "2026-12-13T13:47",
+  "backfilled_at": "2026-12-13T13:47",
   "hidden_reason": "off situation-room scope (2026-12-13)"
 }
