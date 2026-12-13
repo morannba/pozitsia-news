@@ -103,11 +103,30 @@ def discover(site):
     return list(dict.fromkeys(urls))[:3]
 
 
+ME_TERMS = "(Israel OR Israeli OR Iran OR Gaza OR Hamas OR Hezbollah OR Lebanon OR Houthi OR Yemen OR Syria OR \"West Bank\" OR Netanyahu OR Eisenkot)"
+
+
+def gnews_url(src):
+    """Google News search feed for one outlet's domain: a fallback for outlets whose own RSS
+    is missing or blocks automated access. English outlets are limited to Israel / Middle East."""
+    import urllib.parse
+    dom = src["gnews"]
+    if src.get("lang", "he") == "en":
+        q, loc = f"site:{dom} {ME_TERMS} when:2d", "hl=en-US&gl=US&ceid=US:en"
+    else:
+        q, loc = f"site:{dom} when:2d", "hl=he&gl=IL&ceid=IL:he"
+    return f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&{loc}"
+
+
 def _read(src, urls, out, errors):
     for url in urls:
         try:
             for it in parse_feed(http_get(url)):
                 it["source"] = src["id"]
+                if "news.google.com" in url:
+                    # Google News titles end with " - <outlet name>"; the description is only a link
+                    it["title"] = re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", it["title"]).strip()
+                    it["summary"], it["via"] = "", "gnews"
                 out.append(it)
         except Exception as e:  # noqa: BLE001 - one bad feed must not stop the run
             errors.append(f"{url}: {type(e).__name__}: {e}")
@@ -129,6 +148,8 @@ def fetch_source(src):
                 log(f"fetch: found feed for {src['id']}: {urls}")
         except Exception as e:  # noqa: BLE001
             errors.append(f"{src['site']}: discovery {type(e).__name__}: {e}")
+    if not out and src.get("gnews"):
+        _read(src, [gnews_url(src)], out, errors)
     return src, out, errors
 
 

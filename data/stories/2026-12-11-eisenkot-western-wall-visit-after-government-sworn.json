@@ -1,7 +1,7 @@
 {
   "id": "2026-12-11-eisenkot-western-wall-visit-after-government-sworn",
   "type": "story",
-  "status": "published",
+  "status": "hidden",
   "date": "2026-12-11",
   "created": "2026-12-11T15:36",
   "title": "ראש הממשלה איזנקוט ביקר בכותל לאחר השבעת הממשלה",
@@ -108,5 +108,6 @@
   "published_at": "2026-12-11T16:59",
   "auto": true,
   "updated_at": "2026-12-11T20:43",
-  "backfilled_at": "2026-12-13T03:12"
+  "backfilled_at": "2026-12-13T03:12",
+  "hidden_reason": "off situation-room scope (2026-12-13)"
 }
