@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 18,
-    "c": 37,
-    "r": 45,
+    "l": 15,
+    "c": 31,
+    "r": 54,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 5
+      "right": 7
     }
   },
   "image": {
@@ -158,10 +158,32 @@
       "published": "2026-12-14T04:27:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "טראמפ: תקיפות מחודשות על איראן 'תלויות' בישראל",
+      "title_orig": "Trump says renewed strikes on Iran ‘up to’ Israel",
+      "lang": "en",
+      "link": "https://www.jns.org/news/u-s-news/trump-says-renewed-strikes-on-iran-up-to-israel",
+      "author": "",
+      "published": "2026-12-14T07:27:59+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הנשיא טראמפ: ישראל תחליט אם לחדש את התקיפות באיראן, גישת איזנקוט דומה לזו של ביבי נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/trump-iran-strike-eisenkot-saudi-abraham-accords",
+      "author": "",
+      "published": "2026-12-14T04:53:50+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T09:29",
   "auto": true,
-  "updated_at": "2026-12-14T10:38",
-  "backfilled_at": "2026-12-14T10:38"
+  "updated_at": "2026-12-14T14:43",
+  "backfilled_at": "2026-12-14T14:43"
 }

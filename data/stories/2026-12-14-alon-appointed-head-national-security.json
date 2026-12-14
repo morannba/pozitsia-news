@@ -23,12 +23,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 18,
+    "c": 46,
+    "r": 36,
     "count": {
-      "left": 1,
-      "center": 3,
+      "left": 2,
+      "center": 5,
       "right": 4
     }
   },
@@ -125,8 +125,43 @@
       "published": "2026-12-13T19:55:09+00:00",
       "angle": "ישראל היום מדווח על התקיפה של איריס חיים ומציג ציטוט שלה.",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט הודיע רשמית: ניצן אלון ימונה לראש המל\"ל הבא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/byaear3lmx",
+      "author": "",
+      "published": "2026-12-13T16:55:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "איזנקוט הודיע: מתכוון למנות את האלוף (מיל') ניצן אלון לראש המל\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEFPTmxsVXpRM2gtUHRSWWltN2cyTlNoQkVGSmVDNnZNNUR1Y09idkszRU05SkNwODg4OUMyTWxjTEh5TG9qMFNjc2VWTnZRQmlHNnB4X2JCSlhBQzUyT05ZR24xVE1OMS1TLWlQVGJrbW1OMGs0Sk1UQmJRQXFUdHJ3",
+      "author": "",
+      "published": "2026-12-13T18:25:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "איזנקוט הודיע על כוונתו למנות את האלוף במיל' ניצן אלון לראש המל\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712414/",
+      "author": "",
+      "published": "2026-12-13T18:07:46+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T14:43",
+  "backfilled_at": "2026-12-14T14:43"
 }

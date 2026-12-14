@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-14-jerusalem-old-city-hamas-arrests",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T14:50",
+  "title": "מעצרים בירושלים: תשעה תושבי העיר העתיקה נעצרו בחשד לתמיכה בחמאס",
+  "tag": "פוליטי · ירושלים",
+  "arena": "יהודה ושומרון",
+  "summary_center": "שוטרי משטרה, מג\"ב ושירות הביטחון הכללי (שב\"כ) עצרו תשעה תושבי העיר העתיקה בירושלים בפעילות למעצר חשודים המזוהים עם ארגון חמאס. במהלך הפשיטה נתפסו דגלי הארגון, חומרי הסתה ועשרות אלפי שקלים במזומן. שלושה מהחשודים יובאו היום לבית המשפט.",
+  "summary_left": "",
+  "summary_right": "הפעילות בוצעה על רקע התארגנות אפשרית לציון 'יום השנה להקמת ארגון הטרור חמאס', כחלק מהמאמצים לסיכול כוונות טרור ולמניעת גילויי תמיכה והזדהות עם ארגוני הטרור. המשטרה ושב\"כ מסרו כי 'לא נאפשר כל פעילות טרור לאומנית או גילויי תמיכה והזדהות עם ארגוני טרור'.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על מעצר תשעה חשודים בהזדהות עם חמאס בעיר העתיקה בירושלים ותפיסת דגלי הארגון וסכומי כסף.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חמאס",
+    "ירושלים",
+    "מג\"ב",
+    "שירות הביטחון הכללי (שב\"כ)",
+    "המשטרה",
+    "עיר העתיקה בירושלים"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://2.a7.org/files/pictures/000/1075218.jpg",
+    "credit": "ערוץ 7",
+    "credit_link": "https://www.inn.co.il/flashes/1145691"
+  },
+  "sources": [
+    {
+      "source": "inn",
+      "title": "תיעוד: מסתערבי מג\"ב בפעילות מעצרים בעיר העתיקה בירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1145691",
+      "author": "",
+      "published": "2026-12-14T12:16:17+00:00",
+      "angle": "מציג את הפעולה כפעולת אכיפת חוק נגד תומכי טרור.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "בעיר העתיקה: שב\"כ עצר תשעה חשודים בהזדהות עם חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2786038/",
+      "author": "מערכת JDN",
+      "published": "2026-12-14T10:51:10+00:00",
+      "angle": "מציג את הפעולה כפעולת אכיפת חוק משותפת של המשטרה ושב\"כ נגד תמיכה בחמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מבצע ממוקד בעיר העתיקה בירושלים: 9 נעצרו בפשיטה של מסתערבים ושב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/police/jerusalem-old-city-hamas-arrests",
+      "author": "כיכר השבת",
+      "published": "2026-12-14T10:21:31+00:00",
+      "angle": "מציג את הפעולה כפעולת אכיפת חוק ממוקדת נגד תומכי טרור.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "דגלי חמאס בירושלים: תשעה נעצרו בפשיטה בעיר העתיקה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0aXN5QkhIU0RHcDdnaGFub3NWUWd1RkV5N1ZCWU9yTEx3SUlBbW5maXdocDhwZTVRamRESHF0YTNCbTBvdjJqczRCZE5UeTIwcmZfcWZRWEVONTgwVkprdU5RTWFCdw?oc=5",
+      "author": "",
+      "published": "2026-12-14T08:52:47+00:00",
+      "angle": "מציג את הפעולה כפעולת אכיפת חוק נגד תומכי טרור.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "שוטרי גבול סמויים עצרו חשודים בעיר העתיקה בירושלים",
+      "title_orig": "Watch: Undercover Border Police carry out arrests in Jerusalem's Old City",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700357",
+      "author": "",
+      "published": "2026-12-14T12:27:49+00:00",
+      "angle": "מציג את הפעולה כפעולת אכיפת חוק נגד תומכי טרור.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T14:51",
+  "auto": true
+}

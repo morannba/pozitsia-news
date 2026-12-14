@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 0,
-    "r": 75,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
       "left": 1,
-      "center": 0,
-      "right": 3
+      "center": 2,
+      "right": 5
     }
   },
   "image": {
@@ -81,8 +81,54 @@
       "published": "2026-12-13T16:23:36+00:00",
       "angle": "הכתבה מתמקדת בבקשה של עמיר ובדחייתה על ידי בית המשפט.",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "דחיית בקשת יגאל עמיר לחופשה ראשונה - והאיום על איזנקוט שצוטט בהכרעה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1srf82xme",
+      "author": "",
+      "published": "2026-12-13T18:58:29+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "אחרי חשיפת i24NEWS: ביהמ\"ש דחה את בקשת היציאה של יגאל עמיר - \"קיים סיכון הנובע מתפיסותיו הקיצוניות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/court-rejects-yigal-amir-request-visit-ill-father",
+      "author": "",
+      "published": "2026-12-13T15:52:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "31 שנים אחרי רצח רבין: בית המשפט פסק בבקשה החריגה של יגאל עמיר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/laws/rabin-assassination-court-rules-yigal-amir-request",
+      "author": "",
+      "published": "2026-12-13T19:02:52+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מדוע התנגד השב\"כ לחופשת יגאל עמיר? המידע שנחשף בבית המשפט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZOGt5bUFGSUI5dW5acjZHaWNQbTRzZmFsYXY1STVFMVN5cXdRMGI5b1hyTnhvVHhqdGZCeWUyVER3LTY0NkNnNWJxVQ",
+      "author": "",
+      "published": "2026-12-13T19:14:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T14:43",
+  "backfilled_at": "2026-12-14T14:43"
 }

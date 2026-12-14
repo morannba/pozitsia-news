@@ -1,5 +1,225 @@
 [
  {
+  "id": "2026-12-14-jerusalem-old-city-hamas-arrests",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-jerusalem-old-city-hamas-arrests.html",
+  "title": "מעצרים בירושלים: תשעה תושבי העיר העתיקה נעצרו בחשד לתמיכה בחמאס",
+  "tag": "פוליטי · ירושלים",
+  "entities": [
+   "חמאס",
+   "ירושלים",
+   "מג\"ב",
+   "שירות הביטחון הכללי (שב\"כ)",
+   "המשטרה",
+   "עיר העתיקה בירושלים"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 5
+  },
+  "summary": "שוטרי משטרה, מג\"ב ושירות הביטחון הכללי (שב\"כ) עצרו תשעה תושבי העיר העתיקה בירושלים בפעילות למעצר חשודים המזוהים עם ארגון חמאס. במהלך הפשיטה נתפסו דגלי הארגון, חומרי הסתה ועשרות אלפי שקלים במזומן. שלושה מהחשודים יובאו היום לבית המשפט.",
+  "frames": {
+   "left": "",
+   "right": "הפעילות בוצעה על רקע התארגנות אפשרית לציון 'יום השנה להקמת ארגון הטרור חמאס', כחלק מהמאמצים לסיכול כוונות טרור ולמניעת גילויי תמיכה והזדהות עם ארגוני הטרור. המשטרה ושב\"כ מסרו כי 'לא נאפשר כל פעילות טרור לאומנית או גילויי תמיכה והזדהות עם ארגוני טרור'."
+  },
+  "sources": [
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145691",
+    "published": "2026-12-14T12:16:17+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2786038/",
+    "published": "2026-12-14T10:51:10+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/police/jerusalem-old-city-hamas-arrests",
+    "published": "2026-12-14T10:21:31+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0aXN5QkhIU0RHcDdnaGFub3NWUWd1RkV5N1ZCWU9yTEx3SUlBbW5maXdocDhwZTVRamRESHF0YTNCbTBvdjJqczRCZE5UeTIwcmZfcWZRWEVONTgwVkprdU5RTWFCdw?oc=5",
+    "published": "2026-12-14T08:52:47+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700357",
+    "published": "2026-12-14T12:27:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-government-approves-seven-deputy-ministers",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-government-approves-seven-deputy-ministers.html",
+  "title": "הממשלה אישרה מינוי שבעה סגני שרים לאחר ביקורת ציבורית",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "גדי איזנקוט",
+   "יוליה מלינובסקי",
+   "ענבר יחזקאלי",
+   "יעקב אשר",
+   "משה רוזנטל",
+   "כנסת ישראל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "ממשלת ישראל בראשות גדי איזנקוט אישרה מינוי של שבעה סגני שרים, לאחר ביקורת ציבורית ווויתור של שלוש חברות כנסת על התפקיד. העלות השנתית להפעלת לשכות הסגנים מוערכת בכ-3.5 מיליון שקל בשנת 2027.",
+  "frames": {
+   "left": "",
+   "right": "הממשלה אישרה את המינויים בניגוד להתחייבויות במצע של מפלגת 'ישר! עם איזנקוט' לצמצם את המנגנון הממשלתי, מהלך שמעורר סערה פוליטית ותקשורתית."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/government-approves-seven-deputy-ministers",
+    "published": "2026-12-14T11:05:56+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyzm4002eme",
+    "published": "2026-12-14T08:35:21+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2785872/",
+    "published": "2026-12-14T09:27:33+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/israel-cabinet-seven-deputy-ministers",
+    "published": "2026-12-14T09:09:52+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22059500",
+    "published": "2026-12-14T09:05:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-katz-accuses-eisenkot-of-blocking-joint-strike",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-katz-accuses-eisenkot-of-blocking-joint-strike.html",
+  "title": "כץ מאשים את איזנקוט במניעת תקיפה משותפת עם ארה\"ב באיראן",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "ישראל כץ",
+   "גדי איזנקוט",
+   "צה\"ל",
+   "פיקוד המרכז האמריקאי",
+   "איראן",
+   "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "השר לשעבר ישראל כץ מאשים את ראש הממשלה גדי איזנקוט במניעת תקיפה משותפת עם ארצות הברית באיראן. לדבריו, צה\"ל ופיקוד המרכז האמריקאי היו ערוכים לביצוע התקיפה, אך היא נבלמה על ידי איזנקוט עוד לפני כניסתו לתפקיד.",
+  "frames": {
+   "left": "",
+   "right": "כץ מתאר את הסיכול של התקיפה כ\"טעות אסטרטגית חמורה\", וקורא לאיזנקוט לשנות את מדיניותו לקראת פגישתו הצפויה בוושינגטון. הוא טוען שהדרג הצבאי משני צידי האוקיינוס היה מוכן לפעולה מיידית."
+  },
+  "sources": [
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KMnY4U05iYXFOOHJPcmRkbUNEOU9aTkdaZ1U1YXVoY1FvNi02eHdHOXY1WU14SjJZSjhwSEdwbUF0blJ2cXcyY3hkQQ?oc=5",
+    "published": "2026-12-14T10:11:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/trump-eisenkot-iran-strike-meeting",
+    "published": "2026-12-14T09:53:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018796-כץ-מאשים-את-איזנקוט-עצר-תקיפה-משותפת",
+    "published": "2026-12-14T09:45:22+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-lebanon-central-bank-hezbollah-protests",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-lebanon-central-bank-hezbollah-protests.html",
+  "title": "מחאה סמוך לבנק המרכזי של לבנון: תומכי חיזבאללה חוסמים דרכים",
+  "tag": "לבנון · הפגנות",
+  "entities": [
+   "חיזבאללה",
+   "לבנון",
+   "הבנק המרכזי של לבנון",
+   "קרים סואיד",
+   "ממשלת לבנון",
+   "ביירות"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "תומכי חיזבאללה חסמו דרכים סביב הבנק המרכזי של לבנון. המוטיבציה לחסימה היא התנגדות להחלטה של ממשלת לבנון לפתוח תיק נגד הארגון בנוגע להברחת אמצעי לחימה. ראש בנק הלבנון הביע חשש מהשפעת ההפגנות על יציבות כלכלית.",
+  "frames": {
+   "left": "מקורות השמאל מתמקדים בהחרפת המחאה ובהשלכותיה האפשריות על היציבות הכלכלית של לבנון, תוך ציון אזהרתו של ראש הבנק המרכזי.",
+   "right": "מקורות הימין מדגישים את העימות בין חיזבאללה לממשלת לבנון ואת תליית שלט עם הכיתוב 'הבנק סגור בהוראת ההתנגדות'."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPakZZUnFMU19wcDVpZGJ2QmdQT3ZPMUhtRWtVLVZoWWhfWEFoWGVSMnJlajlmWG1wRjNkNmk4cjhFMFNXdG0tc1MyWWROWFQzZ1pPOGh6V0U0c0piTWYxS0pYZzVkTHl0bXBoU2xVYktQT25qdEswUk9DRTlUVkkwRWdQWW40SmhlZUpkMUt5YldSRlNDa3FkdHFzaWxaRnVDQlNFODhwQzRaenJrSUswcGxiVm84d1ZHWFZjSUNqRnRYWTg2SUZqUmxaOXdtc3RicEFTNWUxZzNVclZJdkdrOGtqVnJzTkZod1RRWVlobTFvNGY2UjN3Tlp2LWhCcmE1dEQ1YVdGNGZDZ3lkMWdWLTJ5UWUwWmZK?oc=5",
+    "published": "2026-12-14T12:18:00+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanons-central-bank-head-warns-protests-could-affect-economic",
+    "published": "2026-12-14T11:39:40+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWklXYjBsV3FMaTJXUm8xbm0yV1RjV3VWRHdvS2RxU28yN2k1Wjd3enR0OTAyb0NfdnltazV0U3RrUXBFRUZpVlZneFNtQnI5NlhFVjYyb1I3LTRLSkIxTE40Qm1rc3FCSTN5elFRVlFRMVhYSi1VVkFycFVFQy1Yb2FnT1d4ZkZBWHNJZGszU3NXM29sT3ZUSHIzclZ1UUtObnQ3NDdWNS1aOVZLeFow?oc=5",
+    "published": "2026-12-14T10:29:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-protests-target-lebanon-central-bank",
+    "published": "2026-12-14T09:32:30+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/hezbollah-supporters-block-lebanon-central-bank",
+    "published": "2026-12-14T10:16:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-iran-claims-drone-attack-kuwait",
   "date": "2026-12-14",
   "url": "https://pozitsia.co.il/story/2026-12-14-iran-claims-drone-attack-kuwait.html",
@@ -15,9 +235,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "ארגון צבא השחרור האיסלאמי האיראני (IRGC) טען היום כי תכנן מרכז תקשורת של מל״ט אמריקאי בכווית. צבא כווית מסר כי מערכות ההגנה האווירית שלה הגיבו לאיום מיירט בלתי מזוהה, אך לא סיפק פרטים נוספים.",
   "frames": {
@@ -48,6 +268,18 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/iran-news/article-918087",
     "published": "2026-12-14T03:52:57+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/kuwait-condemns-iranian-attack-targeting-us-base",
+    "published": "2026-12-14T11:23:45+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145576",
+    "published": "2026-12-14T04:42:17+00:00"
    }
   ]
  },
@@ -67,8 +299,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 1,
+   "left": 2,
+   "center": 3,
    "right": 2
   },
   "summary": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ בשבוע הבא באחוזתו במאר-א-לאגו בפלורידה. הפגישה תתקיים לקראת סוף השנה, והנושאים שצפויים לעלות הם חשיבות הברית האסטרטגית בין ישראל לארה\"ב, התמודדות עם איום איראן וסוגיות נוספות.",
@@ -100,6 +332,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fa2lXS1dLRDcxQmpkazhwTV8yeGFmR3dsc1plRHkzLWc2QmVMY19FVVZ4LWNHVElSczNTNGttZF9BYVBqdkU4M2JSMnhkU3NuS2VJTHg4T05kMk5ybE9DSjN2VnA5bExQb0JsUXh3?oc=5",
     "published": "2026-12-13T16:49:40+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1ajii3eml",
+    "published": "2026-12-13T17:35:21+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-meeting-next-week",
+    "published": "2026-12-13T18:12:45+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ",
+    "published": "2026-12-14T00:10:43+00:00"
    }
   ]
  },
@@ -120,8 +370,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 0,
-   "right": 3
+   "center": 2,
+   "right": 5
   },
   "summary": "יגאל עמיר ביקש לצאת לחופשה כדי לבקר את אביו בן ה-85 החולה במחלה סופנית. בית המשפט המחוזי דחה את העתירה, בין השאר בשל חשש לפעילות של גורמים קיצוניים בהשראתו בעקבות חילופי השלטון.",
   "frames": {
@@ -152,6 +402,30 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rVm5TUXMzdUFmSnRma0tCOVk2TE1wMHRGSEViLWZha215c0hKbXdaNWIyVTQ5TlV2clB2Ml9vMDRmMEpseXkxUFBpZE9rbUZUQTJabGR0ckRyekM0T1FGZVhITQ?oc=5",
     "published": "2026-12-13T16:23:36+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1srf82xme",
+    "published": "2026-12-13T18:58:29+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/court-rejects-yigal-amir-request-visit-ill-father",
+    "published": "2026-12-13T15:52:22+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/laws/rabin-assassination-court-rules-yigal-amir-request",
+    "published": "2026-12-13T19:02:52+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZOGt5bUFGSUI5dW5acjZHaWNQbTRzZmFsYXY1STVFMVN5cXdRMGI5b1hyTnhvVHhqdGZCeWUyVER3LTY0NkNnNWJxVQ",
+    "published": "2026-12-13T19:14:00+00:00"
    }
   ]
  },
@@ -172,7 +446,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 2
+   "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט כינס את ישיבת הממשלה הראשונה והודיע על הקמת ועדת חקירה ממלכתית לבדיקת אירועי ה-7 באוקטובר. איזנקוט התחייב שתוך שנה וחצי יפורק חמאס, וציין כי זו אחריות הממשלה.",
   "frames": {
@@ -203,6 +477,30 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145614",
     "published": "2026-12-14T07:40:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/tq110f",
+    "published": "2026-12-14T08:43:08+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zMm4yZThJWjlESzRycHhiSUsxblhObUx0Z0RUQko5c0NRMWxMQlhLOW5BTjlNYXNjcGt0bUxhVS01UEk1azgwWjJQVDVrLWFUUU5sTDg1Sk03MTlyS1JSdFVkVjYtV1hiR0E",
+    "published": "2026-12-14T06:53:31+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2785870/",
+    "published": "2026-12-14T08:50:02+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700333",
+    "published": "2026-12-14T07:54:22+00:00"
    }
   ]
  },
@@ -222,8 +520,8 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
-   "center": 3,
+   "left": 2,
+   "center": 5,
    "right": 4
   },
   "summary": "ראש הממשלה הנכנס גדי איזנקוט ימנה את האלוף במיל' ניצן אלון לתפקיד ראש המטה לביטחון לאומי (מל״ל). שמואל בן עזרא, ראש המל״ל הנוכחי, יעזוב את התפקיד בשבועות הקרובים. אלון שימש בעבר כראש אגף מבצעים וכפרויקטור למאבק באיום האיראני.",
@@ -279,6 +577,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22057913",
     "published": "2026-12-13T19:55:09+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/byaear3lmx",
+    "published": "2026-12-13T16:55:56+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEFPTmxsVXpRM2gtUHRSWWltN2cyTlNoQkVGSmVDNnZNNUR1Y09idkszRU05SkNwODg4OUMyTWxjTEh5TG9qMFNjc2VWTnZRQmlHNnB4X2JCSlhBQzUyT05ZR24xVE1OMS1TLWlQVGJrbW1OMGs0Sk1UQmJRQXFUdHJ3",
+    "published": "2026-12-13T18:25:37+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712414/",
+    "published": "2026-12-13T18:07:46+00:00"
    }
   ]
  },
@@ -358,7 +674,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "שר הביטחון אביגדור ליברמן חידש את השימוש במעצרים מנהליים לפעילי טרור יהודי בגדה המערבית. ההחלטה נעשתה בתיאום עם ראש הממשלה הנכנס גדי איזנקוט, ומגיעה לאחר הקפאה של השימוש בהם על ידי השר היוצא ישראל כ\"ץ בנובמבר 2024.",
   "frames": {
@@ -389,6 +705,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/712107/",
     "published": "2026-12-11T16:00:30+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22050652",
+    "published": "2026-12-12T21:48:51+00:00"
    }
   ]
  },
@@ -410,7 +732,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 5
+   "right": 7
   },
   "summary": "נשיא ארה\"ב דונלד טראמפ הביע תקווה שסעודיה תצטרף בקרוב להסכמי אברהם בפגישתו עם שר ההגנה הסעודי חאלד בן סלמאן. הוא ציין כי ישראל תחליט אם לחדש את התקיפות באיראן.",
   "frames": {
@@ -483,6 +805,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdkdOLVRUUW5QMjQ3TUY1aFRqQ2NRR0tXeDM4cmRuc2dHd2R3M2dtUWdnT3VLMURJS2l4eWV3NVJNZy1GMFRYLVVpb2s0VERoM2hEV0dLRHBKRkxHT2hhdVJHZm9MbDZndFRjbzJVTWR5eVRIbW9icWE5Q3poenF2d3JNQVBMTURZd2lzMGFsdzltdjR3Q3VUb01zRWRfSjlQd2FrVjBwY3VpdXNWQkRscnRJVG95SUtfQkdHbUU0ZFREN3FmVkcyd3ktU0o",
     "published": "2026-12-14T04:27:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/trump-says-renewed-strikes-on-iran-up-to-israel",
+    "published": "2026-12-14T07:27:59+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/trump-iran-strike-eisenkot-saudi-abraham-accords",
+    "published": "2026-12-14T04:53:50+00:00"
    }
   ]
  },
@@ -503,8 +837,8 @@
   "disagreement": 0,
   "coverage": {
    "left": 3,
-   "center": 3,
-   "right": 5
+   "center": 4,
+   "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט מתכוון להחליף את מזכירו הצבאי, גיא מרקיזנו, בתת-אלוף אמיר פרחי. על פי הדיווחים, מרקיזנו קרוב לנתניהו ופרחי שירת כראש לשכתו של איזנקוט בעבר.",
   "frames": {
@@ -577,6 +911,18 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUnl3Sk0ydXp4dWlFSHFYOXpHNENLS25GQTdvU3FKdGZiRlI3OEk0eVgwMUVWT2YwV2ozY2VISzRvTWpWTm8ybWlVUENGT3o1OTN0bEdGU3hac3JId1hRZU5UWlpHUU1KVE1senVBSUhILVozaEdWVEgyWHhmdVBCSVFuQ25Ma3dJT2RDa0MzWW10eUlUWnR2NHdvX1FFd1lBNjdEbzJfLWJDLTdHTG9JaXRFSGdfdTFueFNlZExCdGhuazVMU3BQeWFrbDRxZEs5RTJJeWRKWUQtUkJRRHFDelBuZkFmdHREOHRFcVpRWWl3Wk1XaGdQRFA1Z243QjlXQ0RVRDlrOGxqMmRBWHFXVzhsWnkyUQ",
     "published": "2026-12-13T16:09:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83YzRNOEplSDh6S3JtUEVDeU1jS181VGM0bjN1OXFkUHBCMm1vampzbEhzVlpZa3ZaN2V4dXNyWmVqNmZpd3RsdVhzbw",
+    "published": "2026-12-13T12:19:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObXF4NjFTV0U4ZFNaVXNsTjViNjlmcGlmLWI5SUtTZHdIWWd5MVA5b1FYVmVGSnJRbEtRT2x5bXRKWUNGWm5BdnF5d2IwbVI5NEJYa1RZWU1CUmlsa1FyYjVQNUItR1VHcklTanJVdjhzSkZ6T0xOYVNjQ3NPNWFtVVRR",
+    "published": "2026-12-13T12:49:09+00:00"
    }
   ]
  },
@@ -691,8 +1037,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 4,
-   "right": 4
+   "center": 5,
+   "right": 5
   },
   "summary": "יאיר גולן נכנס לתפקידו כשר לביטחון פנים, והציג את שלושת המשימות המרכזיות של משרדו: שמירה על ביטחון הציבור, חיזוק שלטון החוק והגנה על הדמוקרטיה. הוא התחייב להגן על זכות ההפגנה ולאכוף את החוק ללא משוא פנים, וציין את הפשיעה בחברה הערבית ואת הפשיעה הלאומנית ביהודה ושומרון כאתגרים מרכזיים.",
   "frames": {
@@ -759,6 +1105,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/israel-news/yair-golan-red-carpet-ministry-ceremony",
     "published": "2026-12-13T12:15:33+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397915",
+    "published": "2026-12-12T17:43:30+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vdWFla1Nra1hoR0QwU3FCYUNMM1YweTV6V2JmZGlBNmU0X0ZwVlpTcDdPXzBSTkFaekxxZUwtblp2Smh1NGFZRThzWQ",
+    "published": "2026-12-12T17:05:00+00:00"
    }
   ]
  },
@@ -778,9 +1136,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 4,
-   "center": 6,
-   "right": 4
+   "left": 6,
+   "center": 9,
+   "right": 10
   },
   "summary": "הממשלה צפויה לאשר מחר הקמת ועדת חקירה ממלכתית לחקר אירועי ה-7 באוקטובר. ראש הממשלה גדי איזנקוט עדכן את נשיא העליון יצחק עמית על הכוונה, כפי שהבטיח בבחירות.",
   "frames": {
@@ -871,6 +1229,72 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNS2xKQUVRUl9nWHV3VENIeHFkMmtqM0FSY1g1NDFpcTNSanJ5ZEQ1MEV5cWZDZTE5VldWZjFXclB3bThTVERwRzNzbW90ZmZVQzRaUWZ1X1JkTHA0UmtzY3NDLUxiQ2lYczhGUUJDaXlzQ0lCbzJ6TE0yOTF0a25FQmlwdnVwdXhvdlNIM2t1S0E4UmcyX1lJazFIdWJGYTljemY2aXJxNHo4aWJkem1xd2k5NkFndnIzVGVBOUQ0Y0JEaHRGUVFNeG1zVFMtbDM2ajhybUdjRV9FZ0kxejllRkFxVmVHZ0NEaFJySGhBUVFoTHUzb05aTEtBcWgtV2g2SF9aRg",
     "published": "2026-12-14T07:35:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1398536",
+    "published": "2026-12-14T10:34:35+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2785925/",
+    "published": "2026-12-14T10:29:23+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03RF8yOFFyaV9kdE9LWS1HaG9fcEFjUWtrTW8tMFItNWhQSzlKUjJaR1VSMkQ0OWlKem9DV0ViMEJNTXJzNlIxUG9wQmVGUHozWTdnLW0ycjdRNjdRRzRNbV9OZGFyQQ?oc=5",
+    "published": "2026-12-14T07:46:37+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwWmMwZndRTWdiSTJWeVJhWnpid2IzLUVZZlE4d1BhWllpRGVidTByRXBlN2NkQUFWOHJnRjByb093UWZGaEdneGd6NA",
+    "published": "2026-12-12T15:49:00+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/former-high-court-chief-hayut-said-favored-to-chair-oct-7-state-inquiry/",
+    "published": "2026-12-11T22:13:58+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/14/state-commission-of-inquiry-draft-gaza-disengagement/",
+    "published": "2026-12-14T07:28:22+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-7-october-inquiry",
+    "published": "2026-12-14T11:44:44+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/likud-blasts-eisenkots-planned-oct-7-state-inquiry",
+    "published": "2026-12-14T07:43:53+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/14/world-news/israels-new-government-approves-official-inquiry-into-security-failures-around-the-oct-7-attacks/",
+    "published": "2026-12-14T10:41:52+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN1N1cUxoRmxpVWo3elRsdGo1X1I4U1g1azVaMDUwQzRLVXRCVk1MbDBxTTNUZU8zNkRKLTRWTmEzcGZTZnVqRUZPTkVGdDZyR1VHckNCVlhuNDlfYjRpRkNXcjc0cFZfR2pzaUMwcmZKcjZ3dEpNX2JBNng5U0NIblJreVNEakFWelZWQ0w1REFMQTZUSzFqcUpwd0IwUmd5SkhtR040c2Q4OXM0TzJZb20xZmNuRG8",
+    "published": "2026-12-14T12:15:44+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+    "published": "2026-12-14T11:57:13+00:00"
    }
   ]
  },
@@ -1441,7 +1865,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 6
+   "right": 7
   },
   "summary": "שר הביטחון אביגדור ליברמן קיים פגישת עבודה עם הרמטכ״ל, רב-אלוף אייל זמיר, והפרקליט הצבאי הראשי, אלוף איתי אופיר. במסגרת הפגישה הודיע על הקמת ועדה לגיבוש חוק הגיוס בראשות אלוף (מיל') אליעזר שקדי. ליברמן הביע ביטחון כי ניתן לגבש חוק שיענה על צורכי צה״ל ויעמוד במבחן בג״ץ, תוך הכרה בערך לימוד התורה.",
   "frames": {
@@ -1514,6 +1938,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/bk00hvzklxe",
     "published": "2026-12-11T07:15:23+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fYWZyY3U1cTI2QzR3dk8wc0VSNl9XQXNiRFQ0MWo2R0Jud0VmUzNFam9sMkVaTFd2SGY3bHRUUFJ4UGtlalpMSnJoOA",
+    "published": "2026-12-13T06:26:00+00:00"
    }
   ]
  },
@@ -1628,7 +2058,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 3,
+   "center": 4,
    "right": 6
   },
   "summary": "יו\"ר סיעת הליכוד, אופיר כץ, טוען כי במסגרת ההסכמים הקואליציוניים של ממשלת גדי איזנקוט חולקו כל ראשות ועדות הכנסת בין סיעות הקואליציה. כץ פנה ליועמ\"שית הכנסת בדרישה להתערב בטענה שמדובר במהלך חסר תקדים בתולדות הכנסת.",
@@ -1690,6 +2120,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2783971/",
     "published": "2026-12-10T15:52:32+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/thinking-about-the-headline-face-to-face-protest",
+    "published": "2026-12-12T23:11:32+00:00"
    }
   ]
  },

@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-14-government-approves-seven-deputy-ministers",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T14:49",
+  "title": "הממשלה אישרה מינוי שבעה סגני שרים לאחר ביקורת ציבורית",
+  "tag": "פוליטי · ממשל",
+  "arena": "ישראל",
+  "summary_center": "ממשלת ישראל בראשות גדי איזנקוט אישרה מינוי של שבעה סגני שרים, לאחר ביקורת ציבורית ווויתור של שלוש חברות כנסת על התפקיד. העלות השנתית להפעלת לשכות הסגנים מוערכת בכ-3.5 מיליון שקל בשנת 2027.",
+  "summary_left": "",
+  "summary_right": "הממשלה אישרה את המינויים בניגוד להתחייבויות במצע של מפלגת 'ישר! עם איזנקוט' לצמצם את המנגנון הממשלתי, מהלך שמעורר סערה פוליטית ותקשורתית.",
+  "summary_center_frame": "סיקור עובדתי המתמקד בפרטי המינויים ובעלות הכרוכה בהם. הכתבות מציינות את ביטול שינוי שם המשרד לביטחון לאומי כחלק מסדר היום של הממשלה.",
+  "common": "כל המקורות מדווחים על אישור המינויים, מספר הסגנים שאושרו (7), ועל העובדה ששלוש חברות כנסת ויתרו על התפקיד.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "יוליה מלינובסקי",
+    "ענבר יחזקאלי",
+    "יעקב אשר",
+    "משה רוזנטל",
+    "כנסת ישראל"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/14/5b9d3650-f79a-11f1-b84f-b38b33e90cf1__h1673_w2560.jpeg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/government-approves-seven-deputy-ministers"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "לאחר הביקורת הציבורית: הממשלה אישרה מינוי שבעה סגני שרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/government-approves-seven-deputy-ministers",
+      "author": "i24NEWS",
+      "published": "2026-12-14T11:05:56+00:00",
+      "angle": "i24NEWS מתאר את האירוע כחלק מישיבה שבועית של הממשלה העוסקת במספר נושאים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "שלוש חברות כנסת ויתרו - והממשלה אישרה מינוי של 7 סגני שרים | זו העלות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyzm4002eme",
+      "author": "",
+      "published": "2026-12-14T08:35:21+00:00",
+      "angle": "ynet מציג את עלות הפעלת לשכות סגני השרים כחלק מהמחיר של המינויים.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "המינויים נמשכים: אושרו שבעה סגני שרים במשרדי הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2785872/",
+      "author": "מערכת JDN",
+      "published": "2026-12-14T09:27:33+00:00",
+      "angle": "JDN מדגיש את מינוי חברי הכנסת ממפלגת דגל התורה.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הממשלה אישרה מינוי שבעה סגני שרים חדשים; נציגים חרדים במשרדי הפנים והחינוך",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/israel-cabinet-seven-deputy-ministers",
+      "author": "כיכר השבת",
+      "published": "2026-12-14T09:09:52+00:00",
+      "angle": "כיכר השבת מתמקד במינויים של נציגים חרדים לתפקידי מפתח ומתייחס לביקורת הציבורית.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"הבטחנו שינוי, לא לקיים\": חגיגת סגני השרים בממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22059500",
+      "author": "דין ברנדשטטר",
+      "published": "2026-12-14T09:05:35+00:00",
+      "angle": "ישראל היום מתאר את המינויים כסותרים הבטחות מצע ומעורר סערה פוליטית.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T14:51",
+  "auto": true
+}

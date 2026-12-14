@@ -24,11 +24,11 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
-      "center": 3,
+      "center": 4,
       "right": 6
     }
   },
@@ -136,10 +136,21 @@
       "published": "2026-12-10T15:52:32+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "32 עצורים בהפגנת הימין נגד הממשלה; בליכוד תקפו את המשטרה: \"אכיפה בררנית על סטרואידים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/criminal/thinking-about-the-headline-face-to-face-protest",
+      "author": "",
+      "published": "2026-12-12T23:11:32+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T13:07",
   "auto": true,
-  "updated_at": "2026-12-12T20:01",
-  "backfilled_at": "2026-12-14T10:39"
+  "updated_at": "2026-12-14T14:44",
+  "backfilled_at": "2026-12-14T14:44"
 }

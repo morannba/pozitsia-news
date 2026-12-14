@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-14-lebanon-central-bank-hezbollah-protests",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T14:46",
+  "title": "מחאה סמוך לבנק המרכזי של לבנון: תומכי חיזבאללה חוסמים דרכים",
+  "tag": "לבנון · הפגנות",
+  "arena": "לבנון",
+  "summary_center": "תומכי חיזבאללה חסמו דרכים סביב הבנק המרכזי של לבנון. המוטיבציה לחסימה היא התנגדות להחלטה של ממשלת לבנון לפתוח תיק נגד הארגון בנוגע להברחת אמצעי לחימה. ראש בנק הלבנון הביע חשש מהשפעת ההפגנות על יציבות כלכלית.",
+  "summary_left": "מקורות השמאל מתמקדים בהחרפת המחאה ובהשלכותיה האפשריות על היציבות הכלכלית של לבנון, תוך ציון אזהרתו של ראש הבנק המרכזי.",
+  "summary_right": "מקורות הימין מדגישים את העימות בין חיזבאללה לממשלת לבנון ואת תליית שלט עם הכיתוב 'הבנק סגור בהוראת ההתנגדות'.",
+  "summary_center_frame": "מקורות המרכז מדווחים באופן עובדתי על חסימת הדרכים ועל התייחסויות רשמיות בנוגע להשלכות כלכליות.",
+  "common": "כל המקורות מסכימים כי תומכי חיזבאללה חסמו דרכים סביב הבנק המרכזי של לבנון כחלק ממחאה נגד החלטת ממשלת לבנון לפתוח תיק בנושא הברחת אמצעי לחימה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חיזבאללה",
+    "לבנון",
+    "הבנק המרכזי של לבנון",
+    "קרים סואיד",
+    "ממשלת לבנון",
+    "ביירות"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 40,
+    "c": 40,
+    "r": 20,
+    "count": {
+      "left": 2,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-14T100235Z_362062523_RC2I7PA2TN2I_RTRMADP_3_IRAN-CRISIS-HORMUZ%20%281%29.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanons-central-bank-head-warns-protests-could-affect-economic"
+  },
+  "sources": [
+    {
+      "source": "haaretz_en",
+      "title": "תומכי חיזבאללה חוסמים כבישים ליד הבנק המרכזי של לבנון – ההפגנות מתרחבות",
+      "title_orig": "Hezbollah supporters block roads near Lebanon's Central Bank as rallies expand",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPakZZUnFMU19wcDVpZGJ2QmdQT3ZPMUhtRWtVLVZoWWhfWEFoWGVSMnJlajlmWG1wRjNkNmk4cjhFMFNXdG0tc1MyWWROWFQzZ1pPOGh6V0U0c0piTWYxS0pYZzVkTHl0bXBoU2xVYktQT25qdEswUk9DRTlUVkkwRWdQWW40SmhlZUpkMUt5YldSRlNDa3FkdHFzaWxaRnVDQlNFODhwQzRaenJrSUswcGxiVm84d1ZHWFZjSUNqRnRYWTg2SUZqUmxaOXdtc3RicEFTNWUxZzNVclZJdkdrOGtqVnJzTkZod1RRWVlobTFvNGY2UjN3Tlp2LWhCcmE1dEQ1YVdGNGZDZ3lkMWdWLTJ5UWUwWmZK?oc=5",
+      "author": "",
+      "published": "2026-12-14T12:18:00+00:00",
+      "angle": "Haaretz English מתמקדת בהחרפת המחאה והשלכותיה הכלכליות.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "ראש הבנק המרכזי של לבנון מזהיר: מחאות עלולות לפגוע ביציבות הכלכלית",
+      "title_orig": "Lebanon's central bank head warns protests could affect economic stability",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanons-central-bank-head-warns-protests-could-affect-economic",
+      "author": "Huthifa Fayyad",
+      "published": "2026-12-14T11:39:40+00:00",
+      "angle": "Middle East Eye מדגיש את אזהרתו של ראש הבנק המרכזי בנוגע ליציבות כלכלית.",
+      "kind": "live"
+    },
+    {
+      "source": "thenational",
+      "title": "תומכי חיזבאללה חוסמים כבישים מחוץ לבנק מרכזי בלבנון",
+      "title_orig": "Hezbollah supporters block roads outside Lebanon's central bank",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWklXYjBsV3FMaTJXUm8xbm0yV1RjV3VWRHdvS2RxU28yN2k1Wjd3enR0OTAyb0NfdnltazV0U3RrUXBFRUZpVlZneFNtQnI5NlhFVjYyb1I3LTRLSkIxTE40Qm1rc3FCSTN5elFRVlFRMVhYSi1VVkFycFVFQy1Yb2FnT1d4ZkZBWHNJZGszU3NXM29sT3ZUSHIzclZ1UUtObnQ3NDdWNS1aOVZLeFow?oc=5",
+      "author": "",
+      "published": "2026-12-14T10:29:00+00:00",
+      "angle": "The National (UAE) מדווח באופן עובדתי על חסימת הדרכים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "חיזבאללה מעלה הילוך: ההפגנות עוברות למוסדות המדינה, הבנק המרכזי נמצא על הכוונת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-protests-target-lebanon-central-bank",
+      "author": "i24NEWS",
+      "published": "2026-12-14T09:32:30+00:00",
+      "angle": "i24NEWS מתייחסת להפגנות כהעלאת מדרגה וציון שלט המאיים על הבנק.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי משאיות חומר נפץ: חיזבאללה חוסם את הבנק המרכזי בביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/hezbollah-supporters-block-lebanon-central-bank",
+      "author": "כיכר השבת",
+      "published": "2026-12-14T10:16:00+00:00",
+      "angle": "כיכר השבת מתארת את האירוע כהחרפת העימות בין חיזבאללה לממשלת לבנון ומתייחסת לפרשת משאית חומרי הנפץ.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T14:51",
+  "auto": true
+}

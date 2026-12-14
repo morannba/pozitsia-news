@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-14-katz-accuses-eisenkot-of-blocking-joint-strike",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T14:47",
+  "title": "כץ מאשים את איזנקוט במניעת תקיפה משותפת עם ארה\"ב באיראן",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "השר לשעבר ישראל כץ מאשים את ראש הממשלה גדי איזנקוט במניעת תקיפה משותפת עם ארצות הברית באיראן. לדבריו, צה\"ל ופיקוד המרכז האמריקאי היו ערוכים לביצוע התקיפה, אך היא נבלמה על ידי איזנקוט עוד לפני כניסתו לתפקיד.",
+  "summary_left": "",
+  "summary_right": "כץ מתאר את הסיכול של התקיפה כ\"טעות אסטרטגית חמורה\", וקורא לאיזנקוט לשנות את מדיניותו לקראת פגישתו הצפויה בוושינגטון. הוא טוען שהדרג הצבאי משני צידי האוקיינוס היה מוכן לפעולה מיידית.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על הטענה של ח\"כ ישראל כץ כלפי ראש הממשלה גדי איזנקוט, לפיה מנע תקיפה משותפת עם ארה\"ב באיראן.",
+  "dispute": "הימין מדגיש את ההשלכות האסטרטגיות השליליות של הסיכול לכאורה על ידי איזנקוט, בעוד שאין מסגור כזה במקורות אחרים.",
+  "entities": [
+    "ישראל כץ",
+    "גדי איזנקוט",
+    "צה\"ל",
+    "פיקוד המרכז האמריקאי",
+    "איראן",
+    "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://i.kikar.co.il/2026/12/14/f6e2e1b0-f7a3-11f1-9e0a-fb1498edb8df__h2641_w3960.jpg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+    "credit": "כיכר השבת",
+    "credit_link": "https://www.kikar.co.il/political-news/trump-eisenkot-iran-strike-meeting"
+  },
+  "sources": [
+    {
+      "source": "bhol",
+      "title": "ישראל כ\"ץ מאשים: איזנקוט מנע תקיפה משותפת עם ארה\"ב באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KMnY4U05iYXFOOHJPcmRkbUNEOU9aTkdaZ1U1YXVoY1FvNi02eHdHOXY1WU14SjJZSjhwSEdwbUF0blJ2cXcyY3hkQQ?oc=5",
+      "author": "",
+      "published": "2026-12-14T10:11:00+00:00",
+      "angle": "הכתבה מציגה את הטענה של כץ באופן ישיר ומבלי להוסיף פרטים נוספים.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "כ\"ץ מאשים: זה המהלך נגד איראן שאיזנקוט מנע לפני שנכנס לתפקיד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/trump-eisenkot-iran-strike-meeting",
+      "author": "כיכר השבת",
+      "published": "2026-12-14T09:53:00+00:00",
+      "angle": "הכתבה מתמקדת בטענה של כץ ומדגישה את ההשלכות הפוליטיות שלה.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "כ\"ץ מאשים את איזנקוט: עצר תקיפה משותפת באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018796-כץ-מאשים-את-איזנקוט-עצר-תקיפה-משותפת",
+      "author": "סרוגים",
+      "published": "2026-12-14T09:45:22+00:00",
+      "angle": "הכתבה מתייחסת לטענה של כץ ומצמידה אותה לקריאה שלו לאיזנקוט להקשיב למערכת הביטחון.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T14:51",
+  "auto": true
+}

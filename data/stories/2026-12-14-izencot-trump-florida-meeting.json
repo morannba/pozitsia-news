@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
-      "left": 1,
-      "center": 1,
+      "left": 2,
+      "center": 3,
       "right": 2
     }
   },
@@ -81,8 +81,43 @@
       "published": "2026-12-13T16:49:40+00:00",
       "angle": "הכתבה מתמקדת בנושא איראן כמרכז השיחה בין השניים.",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "עם כנף ציון: איזנקוט יטוס בשבוע הבא לפגישה עם טראמפ בפלורידה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1ajii3eml",
+      "author": "",
+      "published": "2026-12-13T17:35:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מסתמן: רה\"מ איזנקוט ימריא בשבוע הבא לפגישה עם הנשיא טראמפ בארה\"ב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-meeting-next-week",
+      "author": "",
+      "published": "2026-12-13T18:12:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "טראמפ יארח את ראש ממשלה הישראלי גדי אייזנקוט במאר-א-לאגו בשבוע הבא",
+      "title_orig": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ",
+      "author": "",
+      "published": "2026-12-14T00:10:43+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T14:43",
+  "backfilled_at": "2026-12-14T14:43"
 }
