@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-14-izencot-trump-florida-meeting",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T10:44",
+  "title": "איזנקוט צפוי להיפגש עם טראמפ בפלורידה בשבוע הבא",
+  "tag": "ביטחון · ארצות הברית",
+  "arena": "ארה\"ב",
+  "summary_center": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ בשבוע הבא באחוזתו במאר-א-לאגו בפלורידה. הפגישה תתקיים לקראת סוף השנה, והנושאים שצפויים לעלות הם חשיבות הברית האסטרטגית בין ישראל לארה\"ב, התמודדות עם איום איראן וסוגיות נוספות.",
+  "summary_left": "הארץ מדווח כי הפגישה צפויה הייתה להתקיים עוד לפני חג המולד. איזנקוט שוחח עם טראמפ גם בתחילת החודש ביוזמת האמריקאים, ואיזנקוט הודה לטראמפ על תמיכתו בישראל וכינה אותו 'ידיד טוב ביותר'.",
+  "summary_right": "כיכר השבת מדווח כי ההכנות לנסיעה בעיצומן, ואיזנקוט צפוי להמריא למיאמי במטוס כנף ציון. מקור בבית הלבן אישר את הפגישה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על פגישה בין ראש הממשלה איזנקוט לנשיא טראמפ בפלורידה בשבוע הבא, וכי הפגישה צפויה להתקיים במטוס 'כנף ציון'.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "דונלד טראמפ",
+    "ישראל",
+    "ארצות הברית",
+    "איראן",
+    "כנף ציון"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 25,
+    "c": 25,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-7073-d313-adbb-79fb5de60000/ef/53/da129af04349b98d0c31dd2b091b/456433-3.jpg?precrop=2400,1395,x0,y195&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7073-d313-adbb-79fb5de60000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איזנקוט צפוי להיפגש בשבוע הבא עם טראמפ בפלורידה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7073-d313-adbb-79fb5de60000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-13T17:30:58+00:00",
+      "angle": "הכתבה מתמקדת במועד הפגישה ובדברים שנאמרו בין השניים.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "רה\"מ איזנקוט נערך להיפגש עם נשיא ארה\"ב טראמפ במאר א-לאגו בשבוע הבא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80QW56ekx0V3IwWmJmRUNBQi1KTnRxLXk1TWFHTEJ1bjRFTzdub0FrSkFKQVpfelpvUmNJM19tZXZoaHJ1eEQtbVBLSUw4UnhHbDZLQWNBYXNrNThqVXVvQndSdDdCOGQ3S0wzcmtB?oc=5",
+      "author": "",
+      "published": "2026-12-14T07:41:11+00:00",
+      "angle": "הכתבה מציגה את הפגישה כעובדה מבוצעת ומדגישה את ההיערכות הנדרשת.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הבית הלבן מאשר: איזנקוט מוזמן לפגישה עם טראמפ בשבוע הבא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/white-house-confirms-eisenkot-meeting-trump",
+      "author": "כיכר השבת",
+      "published": "2026-12-13T17:43:56+00:00",
+      "angle": "הכתבה מדגישה את הנושאים שצפויים לעלות בפגישה ומתייחסת לאישור רשמי מצד הבית הלבן.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "איראן במוקד השיחה: רה\"מ איזנקוט והנשיא טראמפ יפגשו בשבוע הבא בפלורידה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fa2lXS1dLRDcxQmpkazhwTV8yeGFmR3dsc1plRHkzLWc2QmVMY19FVVZ4LWNHVElSczNTNGttZF9BYVBqdkU4M2JSMnhkU3NuS2VJTHg4T05kMk5ybE9DSjN2VnA5bExQb0JsUXh3?oc=5",
+      "author": "",
+      "published": "2026-12-13T16:49:40+00:00",
+      "angle": "הכתבה מתמקדת בנושא איראן כמרכז השיחה בין השניים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T10:51",
+  "auto": true
+}

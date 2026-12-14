@@ -4,32 +4,32 @@
   "status": "published",
   "date": "2026-12-14",
   "created": "2026-12-14T07:19",
-  "title": "טראמפ התייחס ליחסי ארה\"ב-סעודיה, תקיפות באיראן והסכמי אברהם",
-  "tag": "בינלאומיים · מזרח התיכון",
-  "arena": "איראן",
-  "summary_center": "דונלד טראמפ התייחס במפגש עם שר הביטחון הסעודי גדי איזנקוט למצב הכלכלי והגרעיני של איראן, לאפשרות של תקיפה ישראלית באיראן ולקשר בין נורמליזציה להסכמי אברהם. טראמפ ציין כי ישראל תחליט האם לחדש את התקיפות באיראן, הביע תקווה שסעודיה תצטרף בקרוב להסכמי אברהם והדגיש שאיראן נמצאת במצב מוחלש מאוד.",
-  "summary_left": "",
-  "summary_right": "מקורות ימין הדגישו את דברי טראמפ לפיהם ישראל תחליט האם לחדש תקיפות באיראן. כמו כן, הודגשה התייחסותו של הנשיא למצב הכלכלי והגרעיני המוחלש של איראן.",
-  "summary_center_frame": "",
-  "common": "הנשיא טראמפ הדגיש כי ישראל תחליט האם לחדש את התקיפות באיראן, וביטא תקווה שהסעודים יצטרפו בקרוב להסכמי אברהם.",
+  "title": "טראמפ התייחס להסכמי אברהם, תקיפות באיראן וההנהגה החדשה בישראל",
+  "tag": "ביטחון · יחסי חוץ",
+  "arena": "",
+  "summary_center": "נשיא ארה\"ב דונלד טראמפ הביע תקווה שסעודיה תצטרף בקרוב להסכמי אברהם בפגישתו עם שר ההגנה הסעודי חאלד בן סלמאן. הוא ציין כי ישראל תחליט אם לחדש את התקיפות באיראן.",
+  "summary_left": "Haaretz English מתמקדת בהצהרות טראמפ על תקיפות באיראן ועל הסכמי אברהם. הארץ מציינת כי הנשיא נמנע מלהתנות הסכם גרעין עם סעודיה בדרישה לנורמליזציה עם ישראל.",
+  "summary_right": "ערוץ 7 ו-Israel National News מדגישים את דברי טראמפ לפיהם ישראל תחליט אם לחדש את התקיפות באיראן, ואת השוואתו בין עמדת איזנקוט לעמדת נתניהו. ישראל היום מדווח כי הנשיא אמר ש\"אין להם נפט או כסף, ולעולם לא יהיה להם נשק גרעיני\".",
+  "summary_center_frame": "i24NEWS מציין את הפגישה הצפויה בין טראמפ לראש הממשלה גדי איזנקוט ומתייחסת גם למצב הכלכלי והגרעיני של איראן.",
+  "common": "לפי כל המקורות, הנשיא טראמפ הביע תקווה שסעודיה תצטרף להסכמי אברהם בקרוב.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "דונלד טראמפ",
     "גדי איזנקוט",
-    "בנימין נתניהו",
+    "חאלד בן סלמאן",
+    "ישראל",
     "איראן",
-    "סעודיה",
-    "הסכמי אברהם"
+    "סעודיה"
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 0,
-    "r": 80,
+    "l": 18,
+    "c": 37,
+    "r": 45,
     "count": {
-      "left": 1,
-      "center": 0,
-      "right": 4
+      "left": 2,
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -46,7 +46,29 @@
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Y1aTM5ZEdZaDBidHJrNF8xTkpzN2t1V3BEeW1Xa2xVTzR4M2FLMXMwOGRfYWZjVVpmVFJWQm1ZMDZVbzNMclpLV0UwcEJZX3JvbUJtb0hQSXU4bkhWSXBZUVhIcDVwanprN21TTEJna054b2ZfWEJ5Y3FSZklYRy1uUEdxRUZqc3l5X3hkSzk1WWozb3Y4UG9Fb2xieHh3a1RFS3BQUl95d1AyZkpaZ2tmd0VKQWt5dVBiR2pja1VGaHQ4dmhheFlZZW5QNDVYZjN1UXh0SDE1R28zVTlOU2liWXFudHZ3U05fekljcWhKQTctamUtMl9n?oc=5",
       "author": "",
       "published": "2026-12-14T01:05:00+00:00",
-      "angle": "Haaretz English מתמקד בהצהרות טראמפ על תקיפות באיראן ועל הסכמי אברהם.",
+      "angle": "Haaretz English מתמקדת בהצהרות טראמפ על תקיפות באיראן ועל הסכמי אברהם.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "טראמפ לצד שר ההגנה הסעודי: ההנהגה החדשה בישראל טובה יותר להרחבת הסכמי אברהם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-730c-de6e-a7a2-ff4e52af0000",
+      "author": "אי־פי",
+      "published": "2026-12-14T05:44:19+00:00",
+      "angle": "הארץ מדגיש את הימנעותו של טראמפ מלהתנות הסכם גרעין עם סעודיה בדרישה לנורמליזציה עם ישראל.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "טראמפ: \"הממשלה החדשה בישראל טובה יותר להסכמי אברהם, מאמין שסעודיה תצטרף בקרוב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/usa-canada/israel-iran-strikes-trump-depends-on-them",
+      "author": "i24NEWS",
+      "published": "2026-12-14T06:14:14+00:00",
+      "angle": "i24NEWS מתייחס לפגישה הצפויה בין טראמפ לאיזנקוט וגם למצב הכלכלי והגרעיני של איראן.",
       "kind": "news"
     },
     {
@@ -57,7 +79,7 @@
       "link": "https://www.inn.co.il/flashes/1145567",
       "author": "",
       "published": "2026-12-14T01:35:11+00:00",
-      "angle": "ערוץ 7 מדגיש את דברי טראמפ על כך שישראל תחליט האם לחדש תקיפות באיראן.",
+      "angle": "ערוץ 7 מדגיש את דברי טראמפ לפיהם ישראל תחליט אם לחדש את התקיפות באיראן.",
       "kind": "news"
     },
     {
@@ -68,7 +90,7 @@
       "link": "https://www.israelnationalnews.com/flashes/700308",
       "author": "",
       "published": "2026-12-14T01:12:09+00:00",
-      "angle": "Israel National News מציג את דברי טראמפ על כך שישראל צריכה להחליט האם לחדש תקיפות באיראן.",
+      "angle": "Israel National News מציג את דברי טראמפ על כך שישראל צריכה להחליט בנושא התקיפות.",
       "kind": "news"
     },
     {
@@ -79,7 +101,7 @@
       "link": "https://www.jpost.com/international/article-918082",
       "author": "",
       "published": "2026-12-14T01:01:46+00:00",
-      "angle": "Jerusalem Post מתמקד בהצהרות טראמפ על הסכמי אברהם ועל התנאים להצטרפות סעודיה.",
+      "angle": "The Jerusalem Post מתייחס לקשר בין נורמליזציה עם סעודיה להתקדמות ביהודה ושומרון.",
       "kind": "news"
     },
     {
@@ -90,10 +112,56 @@
       "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22058584",
       "author": "אור שקד, שליח \"היום\" בארה\"ב",
       "published": "2026-12-14T00:52:01+00:00",
-      "angle": "ישראל היום מדגיש את דברי טראמפ על כך שסעודיה תצטרף להסכמי אברהם ועל המצב הכלכלי והגרעיני של איראן.",
+      "angle": "ישראל היום מדווח על דברי טראמפ לפיהם איראן נמצאת במצב מוחלש מאוד.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "טראמפ: \"סעודיה תצטרף בקרוב להסכמי אברהם; הממשלה בישראל טובה יותר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tN1VOYXhMVGxuRnBfRWVjdm82Z2Y5bE10UnVnNXVwUVlhLU5RZ2gxQUdRSzNFUXpHWElaMTdqay1lRF9EOGJ3bnBVMA?oc=5",
+      "author": "",
+      "published": "2026-12-14T05:22:00+00:00",
+      "angle": "בחדרי חרדים מתייחס לדברי טראמפ על ההנהגה החדשה בישראל.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "טראמפ: מקווה שסעודיה תצטרף להסכמי אברהם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoa1BjU014OWhod3dtVFJvSFVxbUZ5MnhpSUdmMG05QW1MYVlYdmU0Tkg3WTI5SGtoWE5XNFdzN1Q0azNVdUhQbDBvNXZnbmplWWNSU2htMW1Ra0djUTA5eVByMU9OeEJNVFo1OHFoZUlBcmN2",
+      "author": "",
+      "published": "2026-12-14T05:05:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "טראמפ: \"סעודיה תצטרף בקרוב להסכמי אברהם - וכולם יבואו בעקבותיה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1hq9jaxmx",
+      "author": "",
+      "published": "2026-12-14T04:24:54+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "טראמפ: סעודיה עשויה להצטרף לתוספת אברהם",
+      "title_orig": "Trump Says He Believes Saudi Arabia Will Join Abraham Accords | LIVE BLOG",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdkdOLVRUUW5QMjQ3TUY1aFRqQ2NRR0tXeDM4cmRuc2dHd2R3M2dtUWdnT3VLMURJS2l4eWV3NVJNZy1GMFRYLVVpb2s0VERoM2hEV0dLRHBKRkxHT2hhdVJHZm9MbDZndFRjbzJVTWR5eVRIbW9icWE5Q3poenF2d3JNQVBMTURZd2lzMGFsdzltdjR3Q3VUb01zRWRfSjlQd2FrVjBwY3VpdXNWQkRscnRJVG95SUtfQkdHbUU0ZFREN3FmVkcyd3ktU0o",
+      "author": "",
+      "published": "2026-12-14T04:27:00+00:00",
+      "angle": "",
       "kind": "news"
     }
   ],
   "published_at": "2026-12-14T09:29",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T10:38",
+  "backfilled_at": "2026-12-14T10:38"
 }

@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 50,
+    "c": 25,
+    "r": 25,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
       "right": 1
     }
@@ -70,8 +70,21 @@
       "published": "2026-12-13T21:04:38+00:00",
       "angle": "JDN מתמקד בתגובה השלילית של גורמים בימין להחלטה ובהאשמות כלפי ליברמן.",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "ליברמן: אחזיר את הצווים המנהליים נגד האלימות ביו\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712107/",
+      "author": "",
+      "published": "2026-12-11T16:00:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T09:29",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T10:39",
+  "backfilled_at": "2026-12-14T10:39"
 }

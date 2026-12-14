@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 18,
+    "c": 37,
+    "r": 45,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -147,10 +147,21 @@
       "published": "2026-12-13T09:30:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kolyehudi",
+      "title": "הותר לפרסום: אנשי קבע דרוזים הבריחו מצבורי נשק אדירים מסוריה לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOT3kzTGQyVF9nc0JjLXB6LWxlZjdjaEdOd0IyaVJMbEVnQlBOWVVrNGMxMW1kM3dIV0JYVXBfR3FmVndOa2xjSUMwTlNmMHp5clViaUQzNUpsclNFd05CenFWMkNjRE1IN0VjbTZRR21MaWxCWnk3S2JTdUtKaUlhX3VNUlhuc0ctM3h1Ni02Z1VfbU9WYjFiWlJyV1I0d1FuTjlTRWVNQXNPOEUtVUVhOWZ3ekpHbWZOWm9nb2hsUzZGUEFRYzBnSXpuT1EtODBsMWJ2bkgxMjRBSFhxMW1QWmxDN2tBTTZZTTl3NkxjQ2hfektaRkVlZ1ZnLXBRbFNHM21iMFJpRWRmRmNlQ2Ixd3Q4T1plTzNEdnFLMXFXUDlhLTZhSUN1TE9oS3RhRU44OXhqZVMyWHlFOVl3VkRLSE44VEhpTkk4ekRLSTFZMEpuejYtbWtvQzAwQm1PNlR0Wkdrd1JQVE1nRktSamhmN3FuZ0phQ0JmWFZqVXhQWm9kWVhNaUYyQlp0NUNvRXBwakNUSXREcml3NWZHMnFVTWV1M045eld0NkdhTkFqNUZZbEtyWE02SldJa1o5ZlhweGs3TENSMDZnQlo0ZDJpcFBFazJKTG1vXzJ2NF90UVlQZko0X2RUWnF5azluM0xUaWdkYzlGS0VtNUVqRHJiYWE1M0pGNURhdF9YWC10akhkRUhMT2owT2M5a013bWZkZTNENDVkWGk",
+      "author": "",
+      "published": "2026-12-13T11:03:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T02:42",
   "auto": true,
-  "updated_at": "2026-12-14T07:15",
-  "backfilled_at": "2026-12-14T07:15"
+  "updated_at": "2026-12-14T10:39",
+  "backfilled_at": "2026-12-14T10:39"
 }

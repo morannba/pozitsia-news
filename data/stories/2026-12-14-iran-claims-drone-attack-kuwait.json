@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-14-iran-claims-drone-attack-kuwait",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T10:51",
+  "title": "איראן טוענת שתקפה מרכז תקשורת של מל״ט אמריקאי בכווית",
+  "tag": "ביטחון · המזרח התיכון",
+  "arena": "המפרץ",
+  "summary_center": "ארגון צבא השחרור האיסלאמי האיראני (IRGC) טען היום כי תכנן מרכז תקשורת של מל״ט אמריקאי בכווית. צבא כווית מסר כי מערכות ההגנה האווירית שלה הגיבו לאיום מיירט בלתי מזוהה, אך לא סיפק פרטים נוספים.",
+  "summary_left": "Al Jazeera מדווחת על הטענות האיראניות לגבי התקיפה, תוך שימת דגש על כך שמדובר בפעם הראשונה בשבועות האחרונים שאיראן מבצעת תקיפה נגד כווית.",
+  "summary_right": "New York Post ו-Jerusalem Post מתארים את האירוע כהסלמה של מתיחות אזוריות, תוך ציון שהתקיפה מכוונת למרכז תקשורת אמריקאי בבסיס אוויר.",
+  "summary_center_frame": "France 24 מסקר את האירוע באמצעות בלוג חי, ומציג עדכונים שוטפים.",
+  "common": "כל המקורות מדווחים על טענה איראנית לגבי תקיפה של מרכז תקשורת אמריקאי בכווית, ועל תגובת צבא כווית.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "איראן",
+    "ארגון צבא השחרור האיסלאמי (IRGC)",
+    "כווית",
+    "בסיס אוויר עלי אל סאלם",
+    "ארצות הברית",
+    "צבא כווית"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 25,
+    "c": 25,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://s.france24.com/media/display/173974b6-f776-11f1-aba1-250d84a13695/w:1024/p:16x9/AP22232639281674.jpg",
+    "credit": "France 24",
+    "credit_link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say"
+  },
+  "sources": [
+    {
+      "source": "aljazeera",
+      "title": "Iran claims drone attack on Kuwaiti airbase",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
+      "author": "",
+      "published": "2026-12-14T07:18:45+00:00",
+      "angle": "מציג את הטענות האיראניות ואת העובדה שמדובר בפעם הראשונה בשבועות שאיראן מבצעת תקיפה נגד כווית.",
+      "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+      "author": "FRANCE 24",
+      "published": "2026-12-14T06:10:48+00:00",
+      "angle": "מסקר את האירוע באמצעות בלוג חי ומציג עדכונים שוטפים.",
+      "kind": "live"
+    },
+    {
+      "source": "nypost",
+      "title": "Iran claims drone attack on Kuwait’s Ali Al Salem airbase used by the US military",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/",
+      "author": "Associated Press",
+      "published": "2026-12-14T08:09:25+00:00",
+      "angle": "מתאר את האירוע כהסלמה של מתיחות אזוריות.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "Iran's IRGC claims to have targeted US drone communication center in Kuwait - report",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-918087",
+      "author": "",
+      "published": "2026-12-14T03:52:57+00:00",
+      "angle": "מדווח על הטענות האיראניות תוך ציון תגובת צבא כווית ומתייחס לדיווחים קודמים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T10:51",
+  "auto": true
+}

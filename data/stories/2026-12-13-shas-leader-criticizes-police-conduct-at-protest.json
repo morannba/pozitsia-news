@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 8,
+    "c": 34,
+    "r": 58,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 4
+      "center": 4,
+      "right": 7
     }
   },
   "image": {
@@ -114,10 +114,65 @@
       "published": "2026-12-12T18:05:26+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "המשטרה הפעילה מכת\"זית על מפגיני הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018619-יד-קשה-באיילון-זה-מה-שהמשטרה-הפעילה-על",
+      "author": "",
+      "published": "2026-12-12T20:09:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "לילה סוער בקפלן: איילון נחסם לחמש שעות - 30 עצורים בהפגנת הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rY1JxcmZKRVJ5V2FqVUx1Z2o2VHdUTE45SnBDTi00VnVVZkR4VHJpdF80emJpdkIta1hBbU9qRXhOMjAwaXlNX25WNzBUdzUwbVcxdXRwQ0NSbEJ6MUwyR0xwZXFEVGJVVXc",
+      "author": "",
+      "published": "2026-12-13T03:26:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "מהומות בהפגנת הימין באיילון: 16 נעצרו וארבעה שוטרים נפצעו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397983",
+      "author": "",
+      "published": "2026-12-12T21:46:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "״אני בנס חי היום״: תושב טייבה משחזר את רגעי האימה בלינץ' בהפגנת הימין באיילון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383965757",
+      "author": "",
+      "published": "2026-12-13T11:52:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "פייגלין מזהיר את המשטרה: \"נמצה את הדין עם כל שוטר שינהג באלימות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1145326",
+      "author": "",
+      "published": "2026-12-12T20:02:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-13T15:27",
   "auto": true,
-  "updated_at": "2026-12-14T07:15",
-  "backfilled_at": "2026-12-14T07:15"
+  "updated_at": "2026-12-14T10:39",
+  "backfilled_at": "2026-12-14T10:39"
 }

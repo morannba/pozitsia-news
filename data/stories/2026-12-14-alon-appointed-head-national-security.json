@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-14-alon-appointed-head-national-security",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T10:41",
+  "title": "ניצן אלון ימונה לראש המל״ל, שמואל בן עזרא יעזוב את התפקיד",
+  "tag": "פוליטי · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "ראש הממשלה הנכנס גדי איזנקוט ימנה את האלוף במיל' ניצן אלון לתפקיד ראש המטה לביטחון לאומי (מל״ל). שמואל בן עזרא, ראש המל״ל הנוכחי, יעזוב את התפקיד בשבועות הקרובים. אלון שימש בעבר כראש אגף מבצעים וכפרויקטור למאבק באיום האיראני.",
+  "summary_left": "הארץ מציין כי איזנקוט רוחש הערכה לאלון, ששירת תחתיו, ורואה במל״ל גוף מרכזי הזקוק לשיקום. אלון קיבל אמון רב ממשפחות החטופים והשמיע ביקורת על התנהלות הממשלה בטיפול בסוגיה.",
+  "summary_right": "כיכר השבת וסרוגים מדווחים כי איריס חיים, אמה של יותם חיים ז״ל, תוקפת את המינוי ומאשימה את אלון באחריות למחדל שהוביל למותו של בנה ושני חטופים נוספים. מקור ראשון וכלכליסט מדווחים על התקיפה.",
+  "summary_center_frame": "i24NEWS מתארת את המינוי כצעד ביטחוני, ומציינת כי אלון נחשב לאיש אמונו של רה״מ. חדשות 13 מציין שהמינוי נובע מניסיונו יוצא הדופן.",
+  "common": "כל המקורות מדווחים על המינוי של ניצן אלון לראש המל״ל ועל עזיבתו של שמואל בן עזרא מהתפקיד בשבועות הקרובים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "ניצן אלון",
+    "שמואל בן עזרא",
+    "המטה לביטחון לאומי (מל״ל)",
+    "איריס חיים",
+    "יותם חיים ז״ל"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 12,
+    "c": 38,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-7053-d7a0-a3ae-70fbc6930000/23/1f/c33ae1c540679e35f0a5d57f8483/398719-4.jpg?precrop=2200,1279,x0,y94&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7053-d7a0-a3ae-70fbc6930000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "כפי שפורסם ב\"הארץ\": איזנקוט הודיע כי ימנה את ניצן אלון לראש המל\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7053-d7a0-a3ae-70fbc6930000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-13T16:55:28+00:00",
+      "angle": "הארץ מתמקד בהערכה של איזנקוט כלפי אלון ובתפקידו כפרויקטור למאבק באיום האיראני.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "איזנקוט ימנה את ניצן אלון לתפקיד ראש המל\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/eisenkot-to-appoint-nitzan-alon-national-security",
+      "author": "i24NEWS",
+      "published": "2026-12-13T19:59:51+00:00",
+      "angle": "i24NEWS מתארת את האירוע כצעד ביטחוני.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "איזנקוט מחליף את ראש המל\"ל: האלוף במיל' ניצן אלון ייכנס לתפקיד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYU04wUUJMdm82azNRTmtzUjZuc2VqLWhzQ21vd0ltTDVqRG5zLWZMd1VTNGQwQzI0WHJMZXlOck43WVBYMzIwcjZXdGNoOXgyRV9JZzRZRWJLU0I0RGVsZDk2b2NEb1Zn?oc=5",
+      "author": "",
+      "published": "2026-12-13T17:10:00+00:00",
+      "angle": "כלכליסט מציג את המינוי כהחלפת ראש מל״ל.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "איזנקוט ימנה את ניצן אלון לראש המל\"ל: \"ניסיון יוצא דופן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1T1d2eXlBT0RGeVF6dzN4WUlSZ1hIUjZuSndzaWVBMWY4Y2V3alFfbjg5blpPTm1icFVBT0c4bXB3eGJ4dUZ3WmJET3pGWWZDZnNOa25BMWlTUjJfdENVcGE4bUxLbG9FenU1LTAzeWU?oc=5",
+      "author": "",
+      "published": "2026-12-13T16:58:09+00:00",
+      "angle": "חדשות 13 מדגיש את הניסיון של אלון.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"בוקס בבטן\": איריס חיים נגד מינוי ניצן אלון לראש המל\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIZjh3bzdYQ3J3LW9oUDc1dzN2ZXBhUWlVLTUwREZvNjBWNWt4VGc4N1VnNkRZdV95b25nWjV0Y3dVYXBCbXhVVmxyOV9lc3ZNVVBRNHI1dnExS1FKMWIySnBmQ0pOdw?oc=5",
+      "author": "",
+      "published": "2026-12-14T05:51:40+00:00",
+      "angle": "מקור ראשון מתמקד בתגובה השלילית של איריס חיים.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "איריס חיים במתקפה חריפה על איזנקוט: \"מינוי של בושה וחרפה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/mother-of-slain-hostage-slams-eisenkot-appointment",
+      "author": "כיכר השבת",
+      "published": "2026-12-13T21:23:38+00:00",
+      "angle": "כיכר השבת מדווח על תקיפתה של איריס חיים את איזנקוט ואת המינוי.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אם החטוף תוקפת את המינוי של איזנקוט: הפקיר למוות את בני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018747-אם-החטוף-תוקפת-את-המינוי-של-איזנקוט",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-13T20:37:17+00:00",
+      "angle": "סרוגים מדווחים על תקיפתה של איריס חיים את המינוי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איריס חיים נגד מינוי ניצן אלון לראש המל\"ל: \"הפקיר למוות את בני\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22057913",
+      "author": "מערכת היום",
+      "published": "2026-12-13T19:55:09+00:00",
+      "angle": "ישראל היום מדווח על התקיפה של איריס חיים ומציג ציטוט שלה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T10:51",
+  "auto": true
+}

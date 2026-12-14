@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 4
     }
   },
@@ -114,11 +114,22 @@
       "published": "2026-12-13T13:55:23+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "עוד לקוח של בעלה, עוד כאב ראש לשרת האוצר: כאל נכנסת לתמונה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iZE1FdExUZEtiU1R6aTZ0T1V5VUN6QVl4U29mSDREMTdqcUY0ZTJjMVVWMkhGZVo0WDdBZXA5OGhpdmZqcHhKWmJZb0VyTVh5Tkp4cFFSTmxBRG44d2l0eDNabw",
+      "author": "",
+      "published": "2026-12-13T13:28:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T01:32",
   "auto": true,
-  "updated_at": "2026-12-14T07:15",
-  "backfilled_at": "2026-12-14T07:15",
+  "updated_at": "2026-12-14T10:39",
+  "backfilled_at": "2026-12-14T10:39",
   "hidden_reason": "off situation-room scope (2026-12-13)"
 }

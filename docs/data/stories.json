@@ -1,5 +1,288 @@
 [
  {
+  "id": "2026-12-14-iran-claims-drone-attack-kuwait",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-iran-claims-drone-attack-kuwait.html",
+  "title": "איראן טוענת שתקפה מרכז תקשורת של מל״ט אמריקאי בכווית",
+  "tag": "ביטחון · המזרח התיכון",
+  "entities": [
+   "איראן",
+   "ארגון צבא השחרור האיסלאמי (IRGC)",
+   "כווית",
+   "בסיס אוויר עלי אל סאלם",
+   "ארצות הברית",
+   "צבא כווית"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "ארגון צבא השחרור האיסלאמי האיראני (IRGC) טען היום כי תכנן מרכז תקשורת של מל״ט אמריקאי בכווית. צבא כווית מסר כי מערכות ההגנה האווירית שלה הגיבו לאיום מיירט בלתי מזוהה, אך לא סיפק פרטים נוספים.",
+  "frames": {
+   "left": "Al Jazeera מדווחת על הטענות האיראניות לגבי התקיפה, תוך שימת דגש על כך שמדובר בפעם הראשונה בשבועות האחרונים שאיראן מבצעת תקיפה נגד כווית.",
+   "right": "New York Post ו-Jerusalem Post מתארים את האירוע כהסלמה של מתיחות אזוריות, תוך ציון שהתקיפה מכוונת למרכז תקשורת אמריקאי בבסיס אוויר."
+  },
+  "sources": [
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
+    "published": "2026-12-14T07:18:45+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+    "published": "2026-12-14T06:10:48+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/14/world-news/iran-claims-drone-attack-on-kuwaits-ali-al-salem-airbase-used-by-the-us-military/",
+    "published": "2026-12-14T08:09:25+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-918087",
+    "published": "2026-12-14T03:52:57+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-izencot-trump-florida-meeting",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-izencot-trump-florida-meeting.html",
+  "title": "איזנקוט צפוי להיפגש עם טראמפ בפלורידה בשבוע הבא",
+  "tag": "ביטחון · ארצות הברית",
+  "entities": [
+   "גדי איזנקוט",
+   "דונלד טראמפ",
+   "ישראל",
+   "ארצות הברית",
+   "איראן",
+   "כנף ציון"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ בשבוע הבא באחוזתו במאר-א-לאגו בפלורידה. הפגישה תתקיים לקראת סוף השנה, והנושאים שצפויים לעלות הם חשיבות הברית האסטרטגית בין ישראל לארה\"ב, התמודדות עם איום איראן וסוגיות נוספות.",
+  "frames": {
+   "left": "הארץ מדווח כי הפגישה צפויה הייתה להתקיים עוד לפני חג המולד. איזנקוט שוחח עם טראמפ גם בתחילת החודש ביוזמת האמריקאים, ואיזנקוט הודה לטראמפ על תמיכתו בישראל וכינה אותו 'ידיד טוב ביותר'.",
+   "right": "כיכר השבת מדווח כי ההכנות לנסיעה בעיצומן, ואיזנקוט צפוי להמריא למיאמי במטוס כנף ציון. מקור בבית הלבן אישר את הפגישה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7073-d313-adbb-79fb5de60000",
+    "published": "2026-12-13T17:30:58+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80QW56ekx0V3IwWmJmRUNBQi1KTnRxLXk1TWFHTEJ1bjRFTzdub0FrSkFKQVpfelpvUmNJM19tZXZoaHJ1eEQtbVBLSUw4UnhHbDZLQWNBYXNrNThqVXVvQndSdDdCOGQ3S0wzcmtB?oc=5",
+    "published": "2026-12-14T07:41:11+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/white-house-confirms-eisenkot-meeting-trump",
+    "published": "2026-12-13T17:43:56+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fa2lXS1dLRDcxQmpkazhwTV8yeGFmR3dsc1plRHkzLWc2QmVMY19FVVZ4LWNHVElSczNTNGttZF9BYVBqdkU4M2JSMnhkU3NuS2VJTHg4T05kMk5ybE9DSjN2VnA5bExQb0JsUXh3?oc=5",
+    "published": "2026-12-13T16:49:40+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-amir-appeal-rejected-father-s-visit-denied",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-amir-appeal-rejected-father-s-visit-denied.html",
+  "title": "בית המשפט דחה עתירה של יגאל עמיר לבקר את אביו החולה",
+  "tag": "משפט · ביטחון",
+  "entities": [
+   "יגאל עמיר",
+   "יצחק רבין",
+   "גדי איזנקוט",
+   "אילה אורן",
+   "שב\"כ",
+   "בית המשפט המחוזי מרכז-לוד"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "יגאל עמיר ביקש לצאת לחופשה כדי לבקר את אביו בן ה-85 החולה במחלה סופנית. בית המשפט המחוזי דחה את העתירה, בין השאר בשל חשש לפעילות של גורמים קיצוניים בהשראתו בעקבות חילופי השלטון.",
+  "frames": {
+   "left": "דבר הדגישה כי הבקשה נדחתה בשל חשש ביטחוני מפעילות של גורמים קיצוניים בהשראת עמיר, על רקע חילופי השלטון. הכתבה מציינת קריאה לרצח ראש הממשלה גדי איזנקוט שפורסמה.",
+   "right": "ישראל היום וסרוגים הדגישו את החומרים מודיעיניים חסויים של שב\"כ שהובילו לדחיית העתירה. ישראל היום ציטטה את השופטת אילה אורן שאמרה כי מעשי הפשע שביצע עמיר קשורים לסיכון שלום הציבור וחוסנו של שלטון החוק, וסרוגים הדגישו שההחלטה סבירה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712420/",
+    "published": "2026-12-13T19:53:12+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22057208",
+    "published": "2026-12-13T17:31:20+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018729-בית-המשפט-דחה-את-בקשת-יגאל-עמיר-לבקר-את",
+    "published": "2026-12-13T17:17:54+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rVm5TUXMzdUFmSnRma0tCOVk2TE1wMHRGSEViLWZha215c0hKbXdaNWIyVTQ5TlV2clB2Ml9vMDRmMEpseXkxUFBpZE9rbUZUQTJabGR0ckRyekM0T1FGZVhITQ?oc=5",
+    "published": "2026-12-13T16:23:36+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-izinkot-hamas-inquiry-committee",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-izinkot-hamas-inquiry-committee.html",
+  "title": "איזנקוט התחייב לפירוק חמאס תוך שנה וחצי, אישר הקמת ועדת חקירה",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "חמאס",
+   "ממשלת ישראל",
+   "ועדת חקירה ממלכתית",
+   "אירועי ה-7 באוקטובר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "ראש הממשלה גדי איזנקוט כינס את ישיבת הממשלה הראשונה והודיע על הקמת ועדת חקירה ממלכתית לבדיקת אירועי ה-7 באוקטובר. איזנקוט התחייב שתוך שנה וחצי יפורק חמאס, וציין כי זו אחריות הממשלה.",
+  "frames": {
+   "left": "",
+   "right": "ראש הממשלה גדי איזנקוט אמר שההחלטה על הקמת ועדת החקירה מגיעה באיחור. הוא ציין את כאבי המלחמה וכשלי העבר שאי אפשר למחוק."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS2Z3MWxJcndzUzQ0UEVrOUNWMjJXVHgwYWg3aW9ERkRvdVkyNlh5dDFtOFFOaHRDeGtvbEpCejE5Skxsa2theTY1cmREVWlHZ2E3MlRUUUlGbHZxUTdHWllTVEU4dUwtZHdUYm9hMDRVOGxObl9SazFCTGdCdkg5c0hn?oc=5",
+    "published": "2026-12-14T07:45:09+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1sx0wpxml",
+    "published": "2026-12-14T07:38:10+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018772-איזנקוט-מתחייב-תוך-שנה-וחצי-יפורק-חמאס",
+    "published": "2026-12-14T07:59:39+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145614",
+    "published": "2026-12-14T07:40:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-alon-appointed-head-national-security",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-alon-appointed-head-national-security.html",
+  "title": "ניצן אלון ימונה לראש המל״ל, שמואל בן עזרא יעזוב את התפקיד",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "ניצן אלון",
+   "שמואל בן עזרא",
+   "המטה לביטחון לאומי (מל״ל)",
+   "איריס חיים",
+   "יותם חיים ז״ל"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 4
+  },
+  "summary": "ראש הממשלה הנכנס גדי איזנקוט ימנה את האלוף במיל' ניצן אלון לתפקיד ראש המטה לביטחון לאומי (מל״ל). שמואל בן עזרא, ראש המל״ל הנוכחי, יעזוב את התפקיד בשבועות הקרובים. אלון שימש בעבר כראש אגף מבצעים וכפרויקטור למאבק באיום האיראני.",
+  "frames": {
+   "left": "הארץ מציין כי איזנקוט רוחש הערכה לאלון, ששירת תחתיו, ורואה במל״ל גוף מרכזי הזקוק לשיקום. אלון קיבל אמון רב ממשפחות החטופים והשמיע ביקורת על התנהלות הממשלה בטיפול בסוגיה.",
+   "right": "כיכר השבת וסרוגים מדווחים כי איריס חיים, אמה של יותם חיים ז״ל, תוקפת את המינוי ומאשימה את אלון באחריות למחדל שהוביל למותו של בנה ושני חטופים נוספים. מקור ראשון וכלכליסט מדווחים על התקיפה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-7053-d7a0-a3ae-70fbc6930000",
+    "published": "2026-12-13T16:55:28+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/eisenkot-to-appoint-nitzan-alon-national-security",
+    "published": "2026-12-13T19:59:51+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYU04wUUJMdm82azNRTmtzUjZuc2VqLWhzQ21vd0ltTDVqRG5zLWZMd1VTNGQwQzI0WHJMZXlOck43WVBYMzIwcjZXdGNoOXgyRV9JZzRZRWJLU0I0RGVsZDk2b2NEb1Zn?oc=5",
+    "published": "2026-12-13T17:10:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1T1d2eXlBT0RGeVF6dzN4WUlSZ1hIUjZuSndzaWVBMWY4Y2V3alFfbjg5blpPTm1icFVBT0c4bXB3eGJ4dUZ3WmJET3pGWWZDZnNOa25BMWlTUjJfdENVcGE4bUxLbG9FenU1LTAzeWU?oc=5",
+    "published": "2026-12-13T16:58:09+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIZjh3bzdYQ3J3LW9oUDc1dzN2ZXBhUWlVLTUwREZvNjBWNWt4VGc4N1VnNkRZdV95b25nWjV0Y3dVYXBCbXhVVmxyOV9lc3ZNVVBRNHI1dnExS1FKMWIySnBmQ0pOdw?oc=5",
+    "published": "2026-12-14T05:51:40+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/mother-of-slain-hostage-slams-eisenkot-appointment",
+    "published": "2026-12-13T21:23:38+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018747-אם-החטוף-תוקפת-את-המינוי-של-איזנקוט",
+    "published": "2026-12-13T20:37:17+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22057913",
+    "published": "2026-12-13T19:55:09+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-trump-zelensky-phone-call-putin-meeting",
   "date": "2026-12-14",
   "url": "https://pozitsia.co.il/story/2026-12-14-trump-zelensky-phone-call-putin-meeting.html",
@@ -17,7 +300,7 @@
   "coverage": {
    "left": 1,
    "center": 0,
-   "right": 2
+   "right": 4
   },
   "summary": "שיחה טלפונית בין נשיא ארצות הברית דונלד טראמפ לנשיא אוקראינה וולודימיר זלנסקי התקיימה ביום שישי ונמשכה 50 דקות. לפי דיווחים, טראמפ גער בזלנסקי ודרש ממנו להתקדם לקראת הסכם עם רוסיה ואף הציע לו לנסוע למוסקבה לפגישה עם ולדימיר פוטין. טראמפ אמר כי השיחה הייתה 'טובה' והביע תסכול מכך שאינו קרוב להסכם.",
   "frames": {
@@ -42,6 +325,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9idHJBM0EzeU04Q2dtcW5wUDk2eTlCc3hIOUVacXdqWC1KdmpWTEhtUWhsTklpQTFReVo4N1ZJYUlWeV9uWVUyV0piQQ?oc=5",
     "published": "2026-12-13T06:29:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22049709",
+    "published": "2026-12-12T18:02:51+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/article-917950",
+    "published": "2026-12-12T18:20:39+00:00"
    }
   ]
  },
@@ -61,7 +356,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 1
   },
@@ -88,6 +383,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2785454/",
     "published": "2026-12-13T21:04:38+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712107/",
+    "published": "2026-12-11T16:00:30+00:00"
    }
   ]
  },
@@ -95,26 +396,26 @@
   "id": "2026-12-14-trump-iran-saudi-arabia-abraham-accords",
   "date": "2026-12-14",
   "url": "https://pozitsia.co.il/story/2026-12-14-trump-iran-saudi-arabia-abraham-accords.html",
-  "title": "טראמפ התייחס ליחסי ארה\"ב-סעודיה, תקיפות באיראן והסכמי אברהם",
-  "tag": "בינלאומיים · מזרח התיכון",
+  "title": "טראמפ התייחס להסכמי אברהם, תקיפות באיראן וההנהגה החדשה בישראל",
+  "tag": "ביטחון · יחסי חוץ",
   "entities": [
    "דונלד טראמפ",
    "גדי איזנקוט",
-   "בנימין נתניהו",
+   "חאלד בן סלמאן",
+   "ישראל",
    "איראן",
-   "סעודיה",
-   "הסכמי אברהם"
+   "סעודיה"
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 0,
-   "right": 4
+   "left": 2,
+   "center": 4,
+   "right": 5
   },
-  "summary": "דונלד טראמפ התייחס במפגש עם שר הביטחון הסעודי גדי איזנקוט למצב הכלכלי והגרעיני של איראן, לאפשרות של תקיפה ישראלית באיראן ולקשר בין נורמליזציה להסכמי אברהם. טראמפ ציין כי ישראל תחליט האם לחדש את התקיפות באיראן, הביע תקווה שסעודיה תצטרף בקרוב להסכמי אברהם והדגיש שאיראן נמצאת במצב מוחלש מאוד.",
+  "summary": "נשיא ארה\"ב דונלד טראמפ הביע תקווה שסעודיה תצטרף בקרוב להסכמי אברהם בפגישתו עם שר ההגנה הסעודי חאלד בן סלמאן. הוא ציין כי ישראל תחליט אם לחדש את התקיפות באיראן.",
   "frames": {
-   "left": "",
-   "right": "מקורות ימין הדגישו את דברי טראמפ לפיהם ישראל תחליט האם לחדש תקיפות באיראן. כמו כן, הודגשה התייחסותו של הנשיא למצב הכלכלי והגרעיני המוחלש של איראן."
+   "left": "Haaretz English מתמקדת בהצהרות טראמפ על תקיפות באיראן ועל הסכמי אברהם. הארץ מציינת כי הנשיא נמנע מלהתנות הסכם גרעין עם סעודיה בדרישה לנורמליזציה עם ישראל.",
+   "right": "ערוץ 7 ו-Israel National News מדגישים את דברי טראמפ לפיהם ישראל תחליט אם לחדש את התקיפות באיראן, ואת השוואתו בין עמדת איזנקוט לעמדת נתניהו. ישראל היום מדווח כי הנשיא אמר ש\"אין להם נפט או כסף, ולעולם לא יהיה להם נשק גרעיני\"."
   },
   "sources": [
    {
@@ -122,6 +423,18 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Y1aTM5ZEdZaDBidHJrNF8xTkpzN2t1V3BEeW1Xa2xVTzR4M2FLMXMwOGRfYWZjVVpmVFJWQm1ZMDZVbzNMclpLV0UwcEJZX3JvbUJtb0hQSXU4bkhWSXBZUVhIcDVwanprN21TTEJna054b2ZfWEJ5Y3FSZklYRy1uUEdxRUZqc3l5X3hkSzk1WWozb3Y4UG9Fb2xieHh3a1RFS3BQUl95d1AyZkpaZ2tmd0VKQWt5dVBiR2pja1VGaHQ4dmhheFlZZW5QNDVYZjN1UXh0SDE1R28zVTlOU2liWXFudHZ3U05fekljcWhKQTctamUtMl9n?oc=5",
     "published": "2026-12-14T01:05:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-730c-de6e-a7a2-ff4e52af0000",
+    "published": "2026-12-14T05:44:19+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/usa-canada/israel-iran-strikes-trump-depends-on-them",
+    "published": "2026-12-14T06:14:14+00:00"
    },
    {
     "outlet": "inn",
@@ -146,6 +459,30 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22058584",
     "published": "2026-12-14T00:52:01+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tN1VOYXhMVGxuRnBfRWVjdm82Z2Y5bE10UnVnNXVwUVlhLU5RZ2gxQUdRSzNFUXpHWElaMTdqay1lRF9EOGJ3bnBVMA?oc=5",
+    "published": "2026-12-14T05:22:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoa1BjU014OWhod3dtVFJvSFVxbUZ5MnhpSUdmMG05QW1MYVlYdmU0Tkg3WTI5SGtoWE5XNFdzN1Q0azNVdUhQbDBvNXZnbmplWWNSU2htMW1Ra0djUTA5eVByMU9OeEJNVFo1OHFoZUlBcmN2",
+    "published": "2026-12-14T05:05:15+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1hq9jaxmx",
+    "published": "2026-12-14T04:24:54+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdkdOLVRUUW5QMjQ3TUY1aFRqQ2NRR0tXeDM4cmRuc2dHd2R3M2dtUWdnT3VLMURJS2l4eWV3NVJNZy1GMFRYLVVpb2s0VERoM2hEV0dLRHBKRkxHT2hhdVJHZm9MbDZndFRjbzJVTWR5eVRIbW9icWE5Q3poenF2d3JNQVBMTURZd2lzMGFsdzltdjR3Q3VUb01zRWRfSjlQd2FrVjBwY3VpdXNWQkRscnRJVG95SUtfQkdHbUU0ZFREN3FmVkcyd3ktU0o",
+    "published": "2026-12-14T04:27:00+00:00"
    }
   ]
  },
@@ -165,9 +502,9 @@
   ],
   "disagreement": 0,
   "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 4
+   "left": 3,
+   "center": 3,
+   "right": 5
   },
   "summary": "ראש הממשלה גדי איזנקוט מתכוון להחליף את מזכירו הצבאי, גיא מרקיזנו, בתת-אלוף אמיר פרחי. על פי הדיווחים, מרקיזנו קרוב לנתניהו ופרחי שירת כראש לשכתו של איזנקוט בעבר.",
   "frames": {
@@ -204,6 +541,42 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsb3RHNEw0cjlETnlLUDUxalA4Sk1feWVxa2FZNmlZTWZlUjNJQzczTjVWb3FWVVN0VVJwR0kwWFRRYUhkcVF0Z2lWVlc3ZWlmaW16YzhsOUZEVkJfX3JXUlZkbjVoTUpU?oc=5",
     "published": "2026-12-13T11:05:07+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DX21Ic2xXMUZ6QkxQYlZZNWUtWWtOYTZ2VFlLTURFckpIQXBHZDh2X1NrbW1SNHZjX0x6WmM1N0NBVTJmRmtybFUydXFZODdldjRzbWZENUVmRV84aWpRVnItTUV4MzhGWG10c1hXOEs?oc=5",
+    "published": "2026-12-13T12:45:28+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22054562",
+    "published": "2026-12-13T12:46:48+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/eisenkot-names-rear-adm-amir-farhi-his-new-military-secretary/",
+    "published": "2026-12-13T14:23:13+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712341/",
+    "published": "2026-12-13T13:02:40+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6f6f-de6e-a7a2-ff6f8c140000",
+    "published": "2026-12-13T12:45:11+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUnl3Sk0ydXp4dWlFSHFYOXpHNENLS25GQTdvU3FKdGZiRlI3OEk0eVgwMUVWT2YwV2ozY2VISzRvTWpWTm8ybWlVUENGT3o1OTN0bEdGU3hac3JId1hRZU5UWlpHUU1KVE1senVBSUhILVozaEdWVEgyWHhmdVBCSVFuQ25Ma3dJT2RDa0MzWW10eUlUWnR2NHdvX1FFd1lBNjdEbzJfLWJDLTdHTG9JaXRFSGdfdTFueFNlZExCdGhuazVMU3BQeWFrbDRxZEs5RTJJeWRKWUQtUkJRRHFDelBuZkFmdHREOHRFcVpRWWl3Wk1XaGdQRFA1Z243QjlXQ0RVRDlrOGxqMmRBWHFXVzhsWnkyUQ",
+    "published": "2026-12-13T16:09:00+00:00"
    }
   ]
  },
@@ -225,7 +598,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 4
+   "right": 5
   },
   "summary": "חיילי קבע ומילואים ואזרחים נאשמים בהברחת אמצעי לחימה מסוריה לישראל. הכתב האישום מייחס להם עבירות של פגיעה בריבונות המדינה, ייבוא וסחר באמצעי לחימה. במהלך החקירה נערך מבצע בסוריה בו נעצרו אזרחים סורים.",
   "frames": {
@@ -292,6 +665,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81aENlQW5xeUJlZ2xFdGRsdmlRQ1RabXIwdk9HblBrNU00MlZjMUZ4T3h2NWwxTDV1MmNKaWlIVDhmMXdiZTc0NkNFSQ",
     "published": "2026-12-13T09:30:00+00:00"
+   },
+   {
+    "outlet": "kolyehudi",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOT3kzTGQyVF9nc0JjLXB6LWxlZjdjaEdOd0IyaVJMbEVnQlBOWVVrNGMxMW1kM3dIV0JYVXBfR3FmVndOa2xjSUMwTlNmMHp5clViaUQzNUpsclNFd05CenFWMkNjRE1IN0VjbTZRR21MaWxCWnk3S2JTdUtKaUlhX3VNUlhuc0ctM3h1Ni02Z1VfbU9WYjFiWlJyV1I0d1FuTjlTRWVNQXNPOEUtVUVhOWZ3ekpHbWZOWm9nb2hsUzZGUEFRYzBnSXpuT1EtODBsMWJ2bkgxMjRBSFhxMW1QWmxDN2tBTTZZTTl3NkxjQ2hfektaRkVlZ1ZnLXBRbFNHM21iMFJpRWRmRmNlQ2Ixd3Q4T1plTzNEdnFLMXFXUDlhLTZhSUN1TE9oS3RhRU44OXhqZVMyWHlFOVl3VkRLSE44VEhpTkk4ekRLSTFZMEpuejYtbWtvQzAwQm1PNlR0Wkdrd1JQVE1nRktSamhmN3FuZ0phQ0JmWFZqVXhQWm9kWVhNaUYyQlp0NUNvRXBwakNUSXREcml3NWZHMnFVTWV1M045eld0NkdhTkFqNUZZbEtyWE02SldJa1o5ZlhweGs3TENSMDZnQlo0ZDJpcFBFazJKTG1vXzJ2NF90UVlQZko0X2RUWnF5azluM0xUaWdkYzlGS0VtNUVqRHJiYWE1M0pGNURhdF9YWC10akhkRUhMT2owT2M5a013bWZkZTNENDVkWGk",
+    "published": "2026-12-13T11:03:00+00:00"
    }
   ]
  },
@@ -313,7 +692,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 3
+   "right": 4
   },
   "summary": "יאיר גולן נכנס לתפקידו כשר לביטחון פנים, והציג את שלושת המשימות המרכזיות של משרדו: שמירה על ביטחון הציבור, חיזוק שלטון החוק והגנה על הדמוקרטיה. הוא התחייב להגן על זכות ההפגנה ולאכוף את החוק ללא משוא פנים, וציין את הפשיעה בחברה הערבית ואת הפשיעה הלאומנית ביהודה ושומרון כאתגרים מרכזיים.",
   "frames": {
@@ -374,6 +753,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018617-יאיר-גולן-לא-נאפשר-קריאות-מוות-לערבים",
     "published": "2026-12-12T19:53:01+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/yair-golan-red-carpet-ministry-ceremony",
+    "published": "2026-12-13T12:15:33+00:00"
    }
   ]
  },
@@ -393,7 +778,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 6,
    "right": 4
   },
@@ -480,6 +865,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlRVU1pBYkV2QjVYazVGTVIwVGprSUxYdFlvN2dqNnNEVmpRRkRacUdVRHcyVVFOY214SVdyMVRXNFFHa2kyRVl1X2w2TVFNbGp4c2hNdjUyUVhwbGhJRUNvR3lBdXlOYWpOampXdmJvSktvV1FOYk4yYkJpM19sRjJhQkVmVGxvRlo5U2l2dmFOOG5GdE9sVlhvQURKRXRlcnBMUnk0SllVM1ZTSTQ40gG0AUFVX3lxTE9LOFdaaU5BdGFwZDZyRGVfVXRIWkpNMEZDQ3RNOUd4STZRZTVIQWNjMkNjcFlOQ3Q5TGZjWU5jQnRGUFM1TXNqaENWa3gzX1M5Y1NLZ2pRU2F1TmVLcTZsM1g4YVdZVjB4MzZrT3FMd01fLWdWTHJ4MU1jZFVib29XaXlRMUIxRThiTHNTTU1tejdIY3RnVEJoQnR1Qkl5LVdrZjBBVW1VX2huUmFOQ0k4QkdDVA",
     "published": "2026-12-13T14:29:55+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNS2xKQUVRUl9nWHV3VENIeHFkMmtqM0FSY1g1NDFpcTNSanJ5ZEQ1MEV5cWZDZTE5VldWZjFXclB3bThTVERwRzNzbW90ZmZVQzRaUWZ1X1JkTHA0UmtzY3NDLUxiQ2lYczhGUUJDaXlzQ0lCbzJ6TE0yOTF0a25FQmlwdnVwdXhvdlNIM2t1S0E4UmcyX1lJazFIdWJGYTljemY2aXJxNHo4aWJkem1xd2k5NkFndnIzVGVBOUQ0Y0JEaHRGUVFNeG1zVFMtbDM2ajhybUdjRV9FZ0kxejllRkFxVmVHZ0NEaFJySGhBUVFoTHUzb05aTEtBcWgtV2g2SF9aRg",
+    "published": "2026-12-14T07:35:00+00:00"
    }
   ]
  },
@@ -500,8 +891,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 4
+   "center": 4,
+   "right": 7
   },
   "summary": "יו\"ר יהדות התורה, יעקב אשר, ביקר את התנהלות המשטרה בהפגנת ימין שהתקיימה בתל אביב. הוא קרא למשטרה לנהוג באיפוק ובאופן שוויוני כלפי כל ציבור מפגינים, וציין כי ראתה מראות קשים במהלך ההפגנה.",
   "frames": {
@@ -550,6 +941,36 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/712189/",
     "published": "2026-12-12T18:05:26+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018619-יד-קשה-באיילון-זה-מה-שהמשטרה-הפעילה-על",
+    "published": "2026-12-12T20:09:09+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rY1JxcmZKRVJ5V2FqVUx1Z2o2VHdUTE45SnBDTi00VnVVZkR4VHJpdF80emJpdkIta1hBbU9qRXhOMjAwaXlNX25WNzBUdzUwbVcxdXRwQ0NSbEJ6MUwyR0xwZXFEVGJVVXc",
+    "published": "2026-12-13T03:26:35+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397983",
+    "published": "2026-12-12T21:46:22+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965757",
+    "published": "2026-12-13T11:52:48+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145326",
+    "published": "2026-12-12T20:02:45+00:00"
    }
   ]
  },
@@ -628,7 +1049,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "במהלך סוף השבוע, צה\"ל חיסל מספר מחבלים ברצועת עזה שחצו את הקו הצהוב והטמינו מטענים. שלושה מהמחבלים הותקפו בצפון הרצועה ושניים נוספים בדרום.",
   "frames": {
@@ -671,6 +1092,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hTTl3RVNYQkFTUnRTZm53WnZORjRQOEYtRHhJQkUySHJxVVNlaHdRUkc0TEJMQmNHMTBnYnNFZ3E4c0dmSjE2LVk3NFN0ZzVOVVpJQklKNDU3Q1NCVks0aEhjaG5QSlFTdm82cDJSY2pQLTJE",
     "published": "2026-12-13T17:05:09+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018621-חיל-הים-חיסל-מחבלים-שהתקרבו-לכוחות-צהל",
+    "published": "2026-12-12T20:49:51+00:00"
    }
   ]
  },
@@ -1013,7 +1440,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 3,
+   "center": 4,
    "right": 6
   },
   "summary": "שר הביטחון אביגדור ליברמן קיים פגישת עבודה עם הרמטכ״ל, רב-אלוף אייל זמיר, והפרקליט הצבאי הראשי, אלוף איתי אופיר. במסגרת הפגישה הודיע על הקמת ועדה לגיבוש חוק הגיוס בראשות אלוף (מיל') אליעזר שקדי. ליברמן הביע ביטחון כי ניתן לגבש חוק שיענה על צורכי צה״ל ויעמוד במבחן בג״ץ, תוך הכרה בערך לימוד התורה.",
@@ -1081,6 +1508,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-13",
     "published": "2026-12-13T13:41:46+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bk00hvzklxe",
+    "published": "2026-12-11T07:15:23+00:00"
    }
   ]
  },
