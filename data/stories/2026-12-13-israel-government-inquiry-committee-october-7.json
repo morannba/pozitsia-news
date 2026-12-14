@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 24,
-    "c": 36,
-    "r": 40,
+    "l": 28,
+    "c": 34,
+    "r": 38,
     "count": {
-      "left": 6,
-      "center": 9,
-      "right": 10
+      "left": 8,
+      "center": 10,
+      "right": 11
     }
   },
   "image": {
@@ -312,10 +312,54 @@
       "published": "2026-12-14T11:57:13+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "hamakom",
+      "title": "ההתנתקות בפנים, המשפט הבינלאומי בחוץ: מה ועדת החקירה ל-7 באוקטובר לא תחקור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ha-makom.co.il/state-commission-international-law/",
+      "author": "",
+      "published": "2026-12-14T14:38:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "הממשלה מצפה לדו\"ח תוך שנתיים, אך תקצבה את ועדת החקירה עד 2030",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGl5bWhKdUt3cmNYZnhXbGJYNGRuWkxGUl9Pbmo5b1MtTldEcWRzWkEydFFiYUZfdUQ4VEpZMG5jZ0IySHJuU0RjVzNkc1d1aHdrNlpxN1FYSlZyRjZNZkowSXlEZER6OGNWbDJ0M0t4LXBpOWE2MFh2UjM3d09kSkpNdWh4MU1xWjhqRHJZVzJfY3pMQ3lDTU16WDJiUQ",
+      "author": "",
+      "published": "2026-12-14T15:32:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "אייזנקוט נפגש עם משפחות הנרצצים בעקבות הצבעה על ועדת חקירה: \"גם אני אעמוד לרשות השאלות\"",
+      "title_orig": "Eisenkot meets Oct 7 families after vote on state inquiry, says he too will 'stand ready to answer questions'",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMFVRemxTTE51RTRqVU1xOTRuNUpLVTVXY3ppMGVQX2dhLVk4aUdQMkxyQVNZZ3dZdTdpak5ZYXZSbVBFdjhFZVBEU09MMU5VTnVxU3pLbTRNYnExU2JlVE00NzJJWFFNZlJzSmZQeTl6ZUNPQUdJS08xbTJOMXFGNGRqZVZSRHdpYXlMTmV4TF91Y1BJeWVFRmJFajRMQjRrd3M5S3JfdGtxU0lGdjFNN0hqQTJBUnVUYmJXd0JTUzFrU1hOR2lrTlhVWENHbWRUUHdfelY5TjUtWXZFZmwwTGlNM0dCWTBwMDhVR3dTaw",
+      "author": "",
+      "published": "2026-12-14T15:35:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "נתניהו: חקירת ה-7 באוקטובר היא 'ניסיון להלבנה פוליטית'",
+      "title_orig": "Netanyahu says Oct. 7 inquiry is a ‘political whitewash’",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGNhb0dndnFUQVJsV1FadzhUV1BlVXBIWmlNU2dhRDRpMGVhRW5yR1lDZ19oMVlyWkQ5TWRzSzJ2U3NkVnY5YnVjRG5NbzkzSk56UzZ5cTBuYS1pZ2hESzBnWHp1QXRlRXJUS0E4ak14cEVfQTRMM0tZeGo1MHdzQW5JNTVGN0tzZ0NaVW92NlVvUW9JSWpTSDNfRXhJNW8",
+      "author": "",
+      "published": "2026-12-14T15:57:14+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T02:42",
   "auto": true,
-  "updated_at": "2026-12-14T14:44",
-  "backfilled_at": "2026-12-14T14:44"
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }

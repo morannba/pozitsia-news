@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 15,
-    "c": 31,
-    "r": 54,
+    "l": 14,
+    "c": 36,
+    "r": 50,
     "count": {
       "left": 2,
-      "center": 4,
+      "center": 5,
       "right": 7
     }
   },
@@ -180,10 +180,21 @@
       "published": "2026-12-14T04:53:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "טראמפ: הסיכויים להרחבת הסכמי אברהם טובים יותר עם ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNGszWEo5UFRxc2x2UXIyNTlPUW84NTNHZkpTOWtDa0FRZGc4cmE1Y0VmZW9VSFQ5cnN4ZloyX3RzMm5tVlhhWjQ0R3l1dlZFbFdlQXA3bGNPWkNXQktEYngteXNHdw",
+      "author": "",
+      "published": "2026-12-14T07:01:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T09:29",
   "auto": true,
-  "updated_at": "2026-12-14T14:43",
-  "backfilled_at": "2026-12-14T14:43"
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }

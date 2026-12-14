@@ -23,11 +23,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 6
     }
   },
@@ -124,10 +124,21 @@
       "published": "2026-12-14T07:54:22+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n12",
+      "title": "לאחר כשנה וחצי: גולדהאר הגיע לבלומפילד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-c82aaf4309a62a1026.htm",
+      "author": "",
+      "published": "2026-12-12T20:11:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-14T14:43",
-  "backfilled_at": "2026-12-14T14:43"
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }

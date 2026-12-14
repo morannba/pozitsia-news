@@ -1,5 +1,200 @@
 [
  {
+  "id": "2026-12-14-turner-fires-ben-zaken-appoints-new-ceo",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-turner-fires-ben-zaken-appoints-new-ceo.html",
+  "title": "קרן טרנר פיטרה את משה בן זקן ומינתה את אורי אפלבום למנכ״ל משרד התחבורה",
+  "tag": "פוליטיקה · תחבורה",
+  "entities": [
+   "קרן טרנר",
+   "משה בן זקן",
+   "אורי אפלבום",
+   "משרד התחבורה",
+   "רגב"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "שרה התחבורה, קרן טרנר, פיטרה את מנכ״ל המשרד לשעבר, משה בן זקן. במקומו מונה אורי אפלבום למנכ״ל משרד התחבורה.",
+  "frames": {
+   "left": "TheMarker וחדשות 13 דיווחו על פיטורי משה בן זקן על ידי שרת התחבורה, קרן טרנר. חדשות 13 מציינת כי רגב הייתה השרה הממונה בעת מינויו של בן זקן.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnN6QkFIY3JaVG5DNk9WVlhvUEx4YlpCX1c5cWJ4X0poVVBzcnR0dl9odXppRkhOVW9JOUJyNE1lOEduUEEtb3NyRHFlLTBjNWRENWdkYlNmM0xLSUtEeVBha3REelVoaEphd1BDRzRZbDhpay1XOVVveVE4T0NCYmxRRGo3RFlmTl9fbHJlakFOTHdnS3VsNjdFZFM0VHVC?oc=5",
+    "published": "2026-12-13T19:16:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1398667",
+    "published": "2026-12-14T15:45:59+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLemcwQVBFZTMwRzVxSFpsNnhFVWlGUjFlNWs2ejEyYkZZc3ZuSHZlRVVkZWxYZk96bXBBaGtmeDQ4eEQ3TWhjRG5ZTVhHZWpaNFlwMkdPVEMzTDYwMTZwOExyVXBBeUY3?oc=5",
+    "published": "2026-12-14T07:54:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84NWxyNHAtcDBGc3p0Q2lEVmlSVm9icGxOWnNRX3B1b2tlRG1Zbjc4QWNXSk5iNndPV2t6b2t3bzUxQnVsVzVmb0F4bXFzVlZnMDhpNGliYTRiMTBObTgxTWRiVXhLTWp6MG45MGY4dUo?oc=5",
+    "published": "2026-12-13T18:54:25+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-government-approves-deputy-ministers-committees",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-government-approves-deputy-ministers-committees.html",
+  "title": "הממשלה אישרה מינוי סגני שרים והרכבי ועדות שרים",
+  "tag": "פוליטיקה · ממשל",
+  "entities": [
+   "יעקב אשר",
+   "ברוריה נעים ארמן",
+   "חמד עמאר",
+   "ענבר כמיל אבו רוקן",
+   "עודד פורר",
+   "גדי איזנקוט"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "הממשלה אישרה את מינוי 7 סגני שרים, ביניהם יעקב אשר (יהדות התורה) לסגן שר הפנים וברוריה נעים ארמן (ישראל ביתנו) לסגנית שרת האוצר. הממשלה גם אישרה הרכבים לוועדת השרים לענייני חקיקה ולענייני שב\"כ, ושניים מחברי הכנסת התפטרו במסגרת החוק הנורווגי.",
+  "frames": {
+   "left": "הכתבות מציינות כי שלושה חברי כנסת ויתרו על תפקידי סגנות שרים. הכתבות מפרטות את רשימת כל הסגנים החדשים ואת הרכב הוועדות, כולל שמות החברים.",
+   "right": "הכתבות מציינות כי ההרכבים אושרו בישיבת הממשלה הראשונה. ועדת השרים לענייני חקיקה תמנה 13 חברים, ובראשה יעמוד עודד פורר."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712540/",
+    "published": "2026-12-14T10:00:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/000001a2-738e-de6e-a7a2-ffce5a3c0000",
+    "published": "2026-12-14T08:47:46+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/legislation-committee-shabak-committee-government",
+    "published": "2026-12-14T11:39:39+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-ben-horin-resigns-bliak-returns",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-ben-horin-resigns-bliak-returns.html",
+  "title": "אבישר בן חורין התפטרה, בליאק צפוי לחזור לכנסת",
+  "tag": "פוליטיקה · כנסת",
+  "entities": [
+   "לירון אבישר בן חורין",
+   "ולדימיר בליאק",
+   "שרה טרנר",
+   "מתן כהנה",
+   "יונתן זינדל",
+   "כנסת ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "שרת האוצר לירן אבישר בן חורין התפטרה מהכנסת. במקומה צפויה לשוב ולכהן חברת הכנסת ולדימיר בליאק, ששימש בעבר מרכז האופוזיציה בוועדת הכספים.",
+  "frames": {
+   "left": "דבר מדווח כי לירן אבישר בן חורין ושרה טרנר התפטרו מהכנסת. במקומה של טרנר צפויה כהונה של זאבי, ובמקום אבישר בן חורין - בליאק.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712478/",
+    "published": "2026-12-14T14:40:55+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkkdltpe7g",
+    "published": "2026-12-14T15:09:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1398624",
+    "published": "2026-12-14T13:56:11+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-netanyahu-lion-jerusalem-muslim-mayor",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-netanyahu-lion-jerusalem-muslim-mayor.html",
+  "title": "נתניהו התייחס לליאון והזהיר מפני ראש עיר מוסלמי בירושלים",
+  "tag": "פוליטי · ירושלים",
+  "entities": [
+   "בנימין נתניהו",
+   "משה ליאון",
+   "גדי איזנקוט",
+   "ירושלים",
+   "הליכוד",
+   "הממשלה החדשה"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 4
+  },
+  "summary": "במסגרת ישיבת סיעת הליכוד, יו”ר האופוזיציה בנימין נתניהו התייחס למעורבות אפשרית של ראש עיריית ירושלים משה ליאון בהקמת ממשלת איזנקוט. הוא העריך כי ליאון צפוי לשלם מחיר פוליטי כבד בעתיד, וערך השוואה דמוגרפית ופוליטית לערים מרכזיות בעולם.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מדגישים את האפשרות שראש עיר מוסלמי יכהן בעתיד בירושלים, ואת ההשלכות הפוטנציאליות של מעורבות ליאון בהקמת הממשלה החדשה. נתניהו טען כי קיומה של המדינה היהודית בסכנה."
+  },
+  "sources": [
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2786370/",
+    "published": "2026-12-14T15:58:17+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018854-נתניהו-אולי-משה-ליאון-היה-שותף-לקנוניה",
+    "published": "2026-12-14T15:11:46+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/netanyahu-likud-faction-attack-coalition",
+    "published": "2026-12-14T14:41:02+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700375",
+    "published": "2026-12-14T15:35:53+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-jerusalem-old-city-hamas-arrests",
   "date": "2026-12-14",
   "url": "https://pozitsia.co.il/story/2026-12-14-jerusalem-old-city-hamas-arrests.html",
@@ -73,7 +268,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 2,
    "center": 2,
    "right": 3
   },
@@ -112,6 +307,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22059500",
     "published": "2026-12-14T09:05:35+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/000001a2-738e-de6e-a7a2-ffce5a3c0000",
+    "published": "2026-12-14T08:47:46+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712540/",
+    "published": "2026-12-14T10:00:00+00:00"
    }
   ]
  },
@@ -133,7 +340,7 @@
   "coverage": {
    "left": 0,
    "center": 0,
-   "right": 3
+   "right": 4
   },
   "summary": "השר לשעבר ישראל כץ מאשים את ראש הממשלה גדי איזנקוט במניעת תקיפה משותפת עם ארצות הברית באיראן. לדבריו, צה\"ל ופיקוד המרכז האמריקאי היו ערוכים לביצוע התקיפה, אך היא נבלמה על ידי איזנקוט עוד לפני כניסתו לתפקיד.",
   "frames": {
@@ -158,6 +365,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018796-כץ-מאשים-את-איזנקוט-עצר-תקיפה-משותפת",
     "published": "2026-12-14T09:45:22+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1839068/",
+    "published": "2026-12-12T19:30:31+00:00"
    }
   ]
  },
@@ -177,7 +390,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 2,
    "right": 1
   },
@@ -216,6 +429,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/world-news/hezbollah-supporters-block-lebanon-central-bank",
     "published": "2026-12-14T10:16:00+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFBsU1A0TU5mRjd1bF80a0tOTjN6ZmpMXzNFcXVoM05rMG81M1pUbVpyV3BkMGJGVWFpaU9UX3lpdHV1QzVsMGo0a0NGb1pQN2k4Q1VwVXI2OC02WlF2QTRBLU1ib2pMWHNORFJjSWNuaWFWemlXQmMzc0d2RXp5RlItTFRYT29xVTEtcGN0b3g2T1JIMjFJcjRURHFNQlRBU1VPNWZCbUPSAa4BQVVfeXFMTVhseXNSR3M1cnBiVlZqUF9ZQ1dBNUM1M2lQS3c1OWVpNGhHWjVkNU16R2JhaGFjZ0Z3cURhWktfVGtSZGcyRU0zYkJtSXh0aHUybGJRRS1zbVVFSWdSbUNUTHdreTBiNnB2TlNZV2R2RUE5T0QxR1VUcS10TXNpckhnMEVxX0ZTamQ0S2pOTm45azFuWl85NEt3VXNIV3ZBaVlDUWJwcENtVE9qc2RB",
+    "published": "2026-12-14T16:05:16+00:00"
    }
   ]
  },
@@ -237,7 +456,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "ארגון צבא השחרור האיסלאמי האיראני (IRGC) טען היום כי תכנן מרכז תקשורת של מל״ט אמריקאי בכווית. צבא כווית מסר כי מערכות ההגנה האווירית שלה הגיבו לאיום מיירט בלתי מזוהה, אך לא סיפק פרטים נוספים.",
   "frames": {
@@ -280,6 +499,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145576",
     "published": "2026-12-14T04:42:17+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700317",
+    "published": "2026-12-14T04:42:44+00:00"
    }
   ]
  },
@@ -301,7 +526,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 2
+   "right": 3
   },
   "summary": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ בשבוע הבא באחוזתו במאר-א-לאגו בפלורידה. הפגישה תתקיים לקראת סוף השנה, והנושאים שצפויים לעלות הם חשיבות הברית האסטרטגית בין ישראל לארה\"ב, התמודדות עם איום איראן וסוגיות נוספות.",
   "frames": {
@@ -350,6 +575,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFlRR0FpejZKNlo3dklZbWFwVno1QS12YkVQS1c5dG1jb3NhY3lwckJvcmh1VWs3b3pzWFZnZWw0M0NyajdncjdGRzVabHhUY0dheHZ5N09QbnFTZE1VdlNIcTUwZzA1MWYydnd3bDYtMU4tQTg4LUdlRHduVFZBRjRIR2R4TVM5bWhvSTZHdTFNeHNuV0t6YXhIZEF1cWx0dG1QSzg0Z1lQRWEzek55U250NFpLb2vSAbwBQVVfeXFMTk1BVjE0YTJ4bl9xc3VxVTdIdnJ0cElOcWRiZDkyUmlhUTFxc0tyWWFoUlpwaFBWLVBxM1A3U3dkWmRRdGZkbUIyUWRDa09wM1Z3bGlmUF8zZXRYVTFFT2todTY1NHRfdmJtTGMyU0gxa1FRZ0JWdEx5bkdoWmFDbk1seUQ1VGlGeWJXRnUxSzFqa011ODViMFgtQ1ZXZFB3MnplSG5oUktjczRTYWszTll6WnFzQnRKcjYwaUQ",
     "published": "2026-12-14T00:10:43+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018735-מהר-מהצפוי-איזנקוט-וטראמפ-במגעים-לפגישה",
+    "published": "2026-12-13T17:33:53+00:00"
    }
   ]
  },
@@ -445,7 +676,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט כינס את ישיבת הממשלה הראשונה והודיע על הקמת ועדת חקירה ממלכתית לבדיקת אירועי ה-7 באוקטובר. איזנקוט התחייב שתוך שנה וחצי יפורק חמאס, וציין כי זו אחריות הממשלה.",
@@ -501,6 +732,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700333",
     "published": "2026-12-14T07:54:22+00:00"
+   },
+   {
+    "outlet": "n12",
+    "lean": "center",
+    "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-c82aaf4309a62a1026.htm",
+    "published": "2026-12-12T20:11:00+00:00"
    }
   ]
  },
@@ -614,7 +851,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 0,
    "right": 4
   },
@@ -653,6 +890,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/international/article-917950",
     "published": "2026-12-12T18:20:39+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+    "published": "2026-12-14T12:05:59+00:00"
    }
   ]
  },
@@ -674,7 +917,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "שר הביטחון אביגדור ליברמן חידש את השימוש במעצרים מנהליים לפעילי טרור יהודי בגדה המערבית. ההחלטה נעשתה בתיאום עם ראש הממשלה הנכנס גדי איזנקוט, ומגיעה לאחר הקפאה של השימוש בהם על ידי השר היוצא ישראל כ\"ץ בנובמבר 2024.",
   "frames": {
@@ -711,6 +954,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22050652",
     "published": "2026-12-12T21:48:51+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018679-אחרי-המעצרים-בהפגנת-הימין-המהלך-החדש-של",
+    "published": "2026-12-13T11:58:27+00:00"
    }
   ]
  },
@@ -731,7 +980,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 4,
+   "center": 5,
    "right": 7
   },
   "summary": "נשיא ארה\"ב דונלד טראמפ הביע תקווה שסעודיה תצטרף בקרוב להסכמי אברהם בפגישתו עם שר ההגנה הסעודי חאלד בן סלמאן. הוא ציין כי ישראל תחליט אם לחדש את התקיפות באיראן.",
@@ -817,6 +1066,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/political-news/trump-iran-strike-eisenkot-saudi-abraham-accords",
     "published": "2026-12-14T04:53:50+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNGszWEo5UFRxc2x2UXIyNTlPUW84NTNHZkpTOWtDa0FRZGc4cmE1Y0VmZW9VSFQ5cnN4ZloyX3RzMm5tVlhhWjQ0R3l1dlZFbFdlQXA3bGNPWkNXQktEYngteXNHdw",
+    "published": "2026-12-14T07:01:27+00:00"
    }
   ]
  },
@@ -837,8 +1092,8 @@
   "disagreement": 0,
   "coverage": {
    "left": 3,
-   "center": 4,
-   "right": 6
+   "center": 5,
+   "right": 7
   },
   "summary": "ראש הממשלה גדי איזנקוט מתכוון להחליף את מזכירו הצבאי, גיא מרקיזנו, בתת-אלוף אמיר פרחי. על פי הדיווחים, מרקיזנו קרוב לנתניהו ופרחי שירת כראש לשכתו של איזנקוט בעבר.",
   "frames": {
@@ -923,6 +1178,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObXF4NjFTV0U4ZFNaVXNsTjViNjlmcGlmLWI5SUtTZHdIWWd5MVA5b1FYVmVGSnJRbEtRT2x5bXRKWUNGWm5BdnF5d2IwbVI5NEJYa1RZWU1CUmlsa1FyYjVQNUItR1VHcklTanJVdjhzSkZ6T0xOYVNjQ3NPNWFtVVRR",
     "published": "2026-12-13T12:49:09+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145616",
+    "published": "2026-12-14T07:53:55+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1398235",
+    "published": "2026-12-13T14:31:06+00:00"
    }
   ]
  },
@@ -1037,8 +1304,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 5,
-   "right": 5
+   "center": 6,
+   "right": 6
   },
   "summary": "יאיר גולן נכנס לתפקידו כשר לביטחון פנים, והציג את שלושת המשימות המרכזיות של משרדו: שמירה על ביטחון הציבור, חיזוק שלטון החוק והגנה על הדמוקרטיה. הוא התחייב להגן על זכות ההפגנה ולאכוף את החוק ללא משוא פנים, וציין את הפשיעה בחברה הערבית ואת הפשיעה הלאומנית ביהודה ושומרון כאתגרים מרכזיים.",
   "frames": {
@@ -1117,6 +1384,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vdWFla1Nra1hoR0QwU3FCYUNMM1YweTV6V2JmZGlBNmU0X0ZwVlpTcDdPXzBSTkFaekxxZUwtblp2Smh1NGFZRThzWQ",
     "published": "2026-12-12T17:05:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2785549/",
+    "published": "2026-12-14T06:28:05+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aWkI5Y2JuV1FPc2VTUnlUcWs4S1VZWlE5RWpjbmVVYnF2SjB4RjdQdEM0Qk9qSzZzcWpmNFJMdnNNeWlTdWNhc2dLOXBaakRleTljR2s0ZXgzZ2ZsaXo0OXZSUlg4WUJ4M1oxQjQ3NDI",
+    "published": "2026-12-14T08:32:58+00:00"
    }
   ]
  },
@@ -1136,9 +1415,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 6,
-   "center": 9,
-   "right": 10
+   "left": 8,
+   "center": 10,
+   "right": 11
   },
   "summary": "הממשלה צפויה לאשר מחר הקמת ועדת חקירה ממלכתית לחקר אירועי ה-7 באוקטובר. ראש הממשלה גדי איזנקוט עדכן את נשיא העליון יצחק עמית על הכוונה, כפי שהבטיח בבחירות.",
   "frames": {
@@ -1295,6 +1574,30 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
     "published": "2026-12-14T11:57:13+00:00"
+   },
+   {
+    "outlet": "hamakom",
+    "lean": "left",
+    "link": "https://www.ha-makom.co.il/state-commission-international-law/",
+    "published": "2026-12-14T14:38:26+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGl5bWhKdUt3cmNYZnhXbGJYNGRuWkxGUl9Pbmo5b1MtTldEcWRzWkEydFFiYUZfdUQ4VEpZMG5jZ0IySHJuU0RjVzNkc1d1aHdrNlpxN1FYSlZyRjZNZkowSXlEZER6OGNWbDJ0M0t4LXBpOWE2MFh2UjM3d09kSkpNdWh4MU1xWjhqRHJZVzJfY3pMQ3lDTU16WDJiUQ",
+    "published": "2026-12-14T15:32:00+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMFVRemxTTE51RTRqVU1xOTRuNUpLVTVXY3ppMGVQX2dhLVk4aUdQMkxyQVNZZ3dZdTdpak5ZYXZSbVBFdjhFZVBEU09MMU5VTnVxU3pLbTRNYnExU2JlVE00NzJJWFFNZlJzSmZQeTl6ZUNPQUdJS08xbTJOMXFGNGRqZVZSRHdpYXlMTmV4TF91Y1BJeWVFRmJFajRMQjRrd3M5S3JfdGtxU0lGdjFNN0hqQTJBUnVUYmJXd0JTUzFrU1hOR2lrTlhVWENHbWRUUHdfelY5TjUtWXZFZmwwTGlNM0dCWTBwMDhVR3dTaw",
+    "published": "2026-12-14T15:35:00+00:00"
+   },
+   {
+    "outlet": "wexaminer",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGNhb0dndnFUQVJsV1FadzhUV1BlVXBIWmlNU2dhRDRpMGVhRW5yR1lDZ19oMVlyWkQ5TWRzSzJ2U3NkVnY5YnVjRG5NbzkzSk56UzZ5cTBuYS1pZ2hESzBnWHp1QXRlRXJUS0E4ak14cEVfQTRMM0tZeGo1MHdzQW5JNTVGN0tzZ0NaVW92NlVvUW9JSWpTSDNfRXhJNW8",
+    "published": "2026-12-14T15:57:14+00:00"
    }
   ]
  },

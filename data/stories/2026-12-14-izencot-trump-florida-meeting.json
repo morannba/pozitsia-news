@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 29,
-    "c": 42,
-    "r": 29,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-14T00:10:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "מהר מהצפוי: איזנקוט וטראמפ במגעים לפגישה ראשונה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018735-מהר-מהצפוי-איזנקוט-וטראמפ-במגעים-לפגישה",
+      "author": "",
+      "published": "2026-12-13T17:33:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-14T14:43",
-  "backfilled_at": "2026-12-14T14:43"
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 17,
-    "r": 50,
+    "l": 29,
+    "c": 14,
+    "r": 57,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -103,10 +103,21 @@
       "published": "2026-12-14T04:42:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "איראן טוענת שתקפה בסיס אמריקני כוויתי",
+      "title_orig": "Iran claims to have attacked US base in Kuwait",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700317",
+      "author": "",
+      "published": "2026-12-14T04:42:44+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-14T14:43",
-  "backfilled_at": "2026-12-14T14:43"
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }

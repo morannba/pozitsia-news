@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-14-turner-fires-ben-zaken-appoints-new-ceo",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T19:05",
+  "title": "קרן טרנר פיטרה את משה בן זקן ומינתה את אורי אפלבום למנכ״ל משרד התחבורה",
+  "tag": "פוליטיקה · תחבורה",
+  "arena": "ישראל",
+  "summary_center": "שרה התחבורה, קרן טרנר, פיטרה את מנכ״ל המשרד לשעבר, משה בן זקן. במקומו מונה אורי אפלבום למנכ״ל משרד התחבורה.",
+  "summary_left": "TheMarker וחדשות 13 דיווחו על פיטורי משה בן זקן על ידי שרת התחבורה, קרן טרנר. חדשות 13 מציינת כי רגב הייתה השרה הממונה בעת מינויו של בן זקן.",
+  "summary_right": "",
+  "summary_center_frame": "מעריב מצטט את אורי אפלבום, המנכ”ל הנכנס, שאמר: 'אין לנו רגע לבזבז, המשימה ברורה'.",
+  "common": "כל המקורות מדווחים על פיטורי משה בן זקן ומינויו של אורי אפלבום למנכ״ל משרד התחבורה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "קרן טרנר",
+    "משה בן זקן",
+    "אורי אפלבום",
+    "משרד התחבורה",
+    "רגב"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 25,
+    "c": 75,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1173518",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1398667"
+  },
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "שרת התחבורה קרן טרנר פיטרה את מנכ\"ל המשרד של רגב, משה בן זקן - רכב ותחבורה - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMnN6QkFIY3JaVG5DNk9WVlhvUEx4YlpCX1c5cWJ4X0poVVBzcnR0dl9odXppRkhOVW9JOUJyNE1lOEduUEEtb3NyRHFlLTBjNWRENWdkYlNmM0xLSUtEeVBha3REelVoaEphd1BDRzRZbDhpay1XOVVveVE4T0NCYmxRRGo3RFlmTl9fbHJlakFOTHdnS3VsNjdFZFM0VHVC?oc=5",
+      "author": "",
+      "published": "2026-12-13T19:16:00+00:00",
+      "angle": "דיווח על הפיטורים והמינוי.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "אורי אפלבום מונה למנכ\"ל משרד התחבורה: \"אין לנו רגע לבזבז, המשימה ברורה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398667",
+      "author": "",
+      "published": "2026-12-14T15:45:59+00:00",
+      "angle": "דיווח על מינויו של אפלבום וציטוט ממנו.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "טרנר פיטרה את משה בן זקן ומינתה מנכ\"ל חדש למשרד התחבורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLemcwQVBFZTMwRzVxSFpsNnhFVWlGUjFlNWs2ejEyYkZZc3ZuSHZlRVVkZWxYZk96bXBBaGtmeDQ4eEQ3TWhjRG5ZTVhHZWpaNFlwMkdPVEMzTDYwMTZwOExyVXBBeUY3?oc=5",
+      "author": "",
+      "published": "2026-12-14T07:54:00+00:00",
+      "angle": "דיווח על הפיטורים והמינוי.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "שרת התחבורה קרן טרנר הדיחה את מנכ\"ל המשרד של רגב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84NWxyNHAtcDBGc3p0Q2lEVmlSVm9icGxOWnNRX3B1b2tlRG1Zbjc4QWNXSk5iNndPV2t6b2t3bzUxQnVsVzVmb0F4bXFzVlZnMDhpNGliYTRiMTBObTgxTWRiVXhLTWp6MG45MGY4dUo?oc=5",
+      "author": "",
+      "published": "2026-12-13T18:54:25+00:00",
+      "angle": "דיווח על הפיטורים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T19:06",
+  "auto": true
+}

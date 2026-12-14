@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 40,
-    "r": 60,
+    "l": 29,
+    "c": 28,
+    "r": 43,
     "count": {
-      "left": 0,
+      "left": 2,
       "center": 2,
       "right": 3
     }
@@ -92,8 +92,32 @@
       "published": "2026-12-14T09:05:35+00:00",
       "angle": "ישראל היום מתאר את המינויים כסותרים הבטחות מצע ומעורר סערה פוליטית.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "טרנר התפטרה מהכנסת במסגרת החוק הנורווגי; הממשלה אישרה למנות שבעה סגני שרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/000001a2-738e-de6e-a7a2-ffce5a3c0000",
+      "author": "",
+      "published": "2026-12-14T08:47:46+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "הממשלה אישרה למנות 7 סגני שרים, יעקב אשר ימונה לסגן שר הפנים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712540/",
+      "author": "",
+      "published": "2026-12-14T10:00:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }

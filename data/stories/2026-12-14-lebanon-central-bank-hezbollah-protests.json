@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 40,
-    "c": 40,
-    "r": 20,
+    "l": 50,
+    "c": 33,
+    "r": 17,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 2,
       "right": 1
     }
@@ -92,8 +92,21 @@
       "published": "2026-12-14T10:16:00+00:00",
       "angle": "כיכר השבת מתארת את האירוע כהחרפת העימות בין חיזבאללה לממשלת לבנון ומתייחסת לפרשת משאית חומרי הנפץ.",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "חיזבאללה מזהיר מפני מחאות נרחבות בלבנון אם הדרישות לא יתממשו",
+      "title_orig": "Hezbollah warns of expanding Lebanon protests if demands ignored",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFBsU1A0TU5mRjd1bF80a0tOTjN6ZmpMXzNFcXVoM05rMG81M1pUbVpyV3BkMGJGVWFpaU9UX3lpdHV1QzVsMGo0a0NGb1pQN2k4Q1VwVXI2OC02WlF2QTRBLU1ib2pMWHNORFJjSWNuaWFWemlXQmMzc0d2RXp5RlItTFRYT29xVTEtcGN0b3g2T1JIMjFJcjRURHFNQlRBU1VPNWZCbUPSAa4BQVVfeXFMTVhseXNSR3M1cnBiVlZqUF9ZQ1dBNUM1M2lQS3c1OWVpNGhHWjVkNU16R2JhaGFjZ0Z3cURhWktfVGtSZGcyRU0zYkJtSXh0aHUybGJRRS1zbVVFSWdSbUNUTHdreTBiNnB2TlNZV2R2RUE5T0QxR1VUcS10TXNpckhnMEVxX0ZTamQ0S2pOTm45azFuWl85NEt3VXNIV3ZBaVlDUWJwcENtVE9qc2RB",
+      "author": "",
+      "published": "2026-12-14T16:05:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }

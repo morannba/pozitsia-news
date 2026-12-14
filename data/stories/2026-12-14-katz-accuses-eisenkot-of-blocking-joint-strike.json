@@ -29,7 +29,7 @@
     "count": {
       "left": 0,
       "center": 0,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -70,8 +70,21 @@
       "published": "2026-12-14T09:45:22+00:00",
       "angle": "הכתבה מתייחסת לטענה של כץ ומצמידה אותה לקריאה שלו לאיזנקוט להקשיב למערכת הביטחון.",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "הרמטכ\"ל תמך, ארה\"ב אישרה – אך איזנקוט התנגד לתקיפה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1839068/",
+      "author": "",
+      "published": "2026-12-12T19:30:31+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T18:38",
+  "backfilled_at": "2026-12-14T18:38"
 }
