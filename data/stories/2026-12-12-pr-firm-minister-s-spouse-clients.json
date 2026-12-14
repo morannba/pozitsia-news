@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 16,
-    "r": 67,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 4
     }
   },
@@ -103,11 +103,22 @@
       "published": "2026-12-13T16:13:27+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "אחרי מינוי אשתו לשרת האוצר: בן חורין נפרד משטראוס ומזרחי טפחות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE13bmk4czJUTUdIb3dCdkJVNENfclJMQTF2dDZEOXRqNmw2ZnRzWWNNZXdrdXRnTi03TVp3WUtibjRINk5VMHhmdzBQNmM",
+      "author": "",
+      "published": "2026-12-13T13:55:23+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T01:32",
   "auto": true,
-  "updated_at": "2026-12-13T21:50",
-  "backfilled_at": "2026-12-13T21:50",
+  "updated_at": "2026-12-14T07:15",
+  "backfilled_at": "2026-12-14T07:15",
   "hidden_reason": "off situation-room scope (2026-12-13)"
 }

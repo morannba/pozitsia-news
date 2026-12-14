@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 76,
-    "r": 12,
+    "l": 23,
+    "c": 46,
+    "r": 31,
     "count": {
-      "left": 1,
+      "left": 3,
       "center": 6,
-      "right": 1
+      "right": 4
     }
   },
   "image": {
@@ -125,8 +125,65 @@
       "published": "2026-12-13T10:18:15+00:00",
       "angle": "הכתבה מתמקדת במינוי חברי הוועדה.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מהטבח ועד השבת החטוף האחרון: כך תיראה ועדת החקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/law/article/22057675",
+      "author": "אלינור שירקני-קופמן",
+      "published": "2026-12-14T03:17:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "הליכוד נגד ההחלטה של איזנקוט: \"תוצאותיה ידועות מראש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018736-הליכוד-נגד-ההחלטה-של-איזנקוט-תוצאותיה",
+      "author": "",
+      "published": "2026-12-13T17:46:23+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "הממשלה צפויה לאשר מחר: ועדת החקירה ל־7 באוקטובר תבדוק גם את מהלך המלחמה והחזרת החטופים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/.premium/000001a2-6ef6-d6e4-a3e3-6effe6120000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-13T10:54:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "ביום שני: הממשלה תאשר הקמת ועדת חקירה ממלכתית ל-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1145324",
+      "author": "",
+      "published": "2026-12-12T20:00:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "אייזנקוט יקים ועדת חקירה לבדיקת כשלים בתקיפה ב-7 באוקטובר",
+      "title_orig": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlRVU1pBYkV2QjVYazVGTVIwVGprSUxYdFlvN2dqNnNEVmpRRkRacUdVRHcyVVFOY214SVdyMVRXNFFHa2kyRVl1X2w2TVFNbGp4c2hNdjUyUVhwbGhJRUNvR3lBdXlOYWpOampXdmJvSktvV1FOYk4yYkJpM19sRjJhQkVmVGxvRlo5U2l2dmFOOG5GdE9sVlhvQURKRXRlcnBMUnk0SllVM1ZTSTQ40gG0AUFVX3lxTE9LOFdaaU5BdGFwZDZyRGVfVXRIWkpNMEZDQ3RNOUd4STZRZTVIQWNjMkNjcFlOQ3Q5TGZjWU5jQnRGUFM1TXNqaENWa3gzX1M5Y1NLZ2pRU2F1TmVLcTZsM1g4YVdZVjB4MzZrT3FMd01fLWdWTHJ4MU1jZFVib29XaXlRMUIxRThiTHNTTU1tejdIY3RnVEJoQnR1Qkl5LVdrZjBBVW1VX2huUmFOQ0k4QkdDVA",
+      "author": "",
+      "published": "2026-12-13T14:29:55+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T02:42",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T07:15",
+  "backfilled_at": "2026-12-14T07:15"
 }

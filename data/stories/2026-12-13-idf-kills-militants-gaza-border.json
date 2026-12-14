@@ -22,12 +22,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 20,
-    "r": 60,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 3
     }
   },
@@ -91,10 +91,21 @@
       "published": "2026-12-13T16:10:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "צה\"ל: 3 מחבלים שהתקרבו לכוחות חוסלו בצפון רצועת עזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hTTl3RVNYQkFTUnRTZm53WnZORjRQOEYtRHhJQkUySHJxVVNlaHdRUkc0TEJMQmNHMTBnYnNFZ3E4c0dmSjE2LVk3NFN0ZzVOVVpJQklKNDU3Q1NCVks0aEhjaG5QSlFTdm82cDJSY2pQLTJE",
+      "author": "",
+      "published": "2026-12-13T17:05:09+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-13T06:47",
   "auto": true,
-  "updated_at": "2026-12-13T21:50",
-  "backfilled_at": "2026-12-13T21:50"
+  "updated_at": "2026-12-14T07:15",
+  "backfilled_at": "2026-12-14T07:15"
 }

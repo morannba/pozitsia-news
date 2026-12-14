@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -125,8 +125,32 @@
       "published": "2026-12-13T14:56:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "נחשפה רשת להברחת נשק מסוריה: עשרות נעצרו - בהם חיילי צה\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22048291",
+      "author": "",
+      "published": "2026-12-13T15:48:44+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ניצלו את הגישה הצבאית לגבול: חיילים בצה\"ל הבריחו נשק מסוריה לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81aENlQW5xeUJlZ2xFdGRsdmlRQ1RabXIwdk9HblBrNU00MlZjMUZ4T3h2NWwxTDV1MmNKaWlIVDhmMXdiZTc0NkNFSQ",
+      "author": "",
+      "published": "2026-12-13T09:30:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T02:42",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-14T07:15",
+  "backfilled_at": "2026-12-14T07:15"
 }

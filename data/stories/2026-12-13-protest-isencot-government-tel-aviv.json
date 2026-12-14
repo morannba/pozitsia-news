@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 23,
-    "c": 23,
-    "r": 54,
+    "l": 21,
+    "c": 22,
+    "r": 57,
     "count": {
       "left": 3,
       "center": 3,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -180,10 +180,21 @@
       "published": "2026-12-11T17:22:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "יממה אחרי הפגנת הימין: מפגינים ניסו לחסום את איילון, 16 נעצרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WazFuVzJWazRoMFpHSXBld0NHRGw0WDRPejUwa2ZsdTNmRzJFdjJncnl6aFVSaTd1eVRlalNjYmZZQlM0ME9NSzZWcw",
+      "author": "",
+      "published": "2026-12-13T20:51:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-13T06:47",
   "auto": true,
-  "updated_at": "2026-12-13T21:50",
-  "backfilled_at": "2026-12-13T21:50"
+  "updated_at": "2026-12-14T07:15",
+  "backfilled_at": "2026-12-14T07:15"
 }
