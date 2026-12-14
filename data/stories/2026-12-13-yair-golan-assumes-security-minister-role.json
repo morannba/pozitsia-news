@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-13-yair-golan-assumes-security-minister-role",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-13",
+  "created": "2026-12-13T23:34",
+  "title": "יאיר גולן נכנס לתפקיד השר לביטחון פנים: הצגת משימות ודגשים",
+  "tag": "פוליטי · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "יאיר גולן נכנס לתפקידו כשר לביטחון פנים, והציג את שלושת המשימות המרכזיות של משרדו: שמירה על ביטחון הציבור, חיזוק שלטון החוק והגנה על הדמוקרטיה. הוא התחייב להגן על זכות ההפגנה ולאכוף את החוק ללא משוא פנים, וציין את הפשיעה בחברה הערבית ואת הפשיעה הלאומנית ביהודה ושומרון כאתגרים מרכזיים.",
+  "summary_left": "הכתבות מציינות כי גולן הבטיח להגן על הדמוקרטיה מפני 'אלימות נגדה' ולהחזיר את הממלכתיות למשרד. הכתבות מדגישות גם את הצורך בהתמודדות עם תקיפת שוטרים ועיתונאים והסתה נגד נבחרי ציבור.",
+  "summary_right": "הכתבות מציינות כי גולן הדגיש את החשיבות של שמירה על זכויותיהם הדמוקרטיות של האזרחים, וכי המשטרה תפעל בנחישות נגד הסתה ותקיפת שוטרים ועיתונאים. הכתבות מדגישות גם את הצורך בהחזרת הממלכתיות.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על כניסתו של יאיר גולן לתפקיד שר הביטחון פנים, והצגת שלושת המשימות המרכזיות: ביטחון הציבור, שלטון החוק והגנה על הדמוקרטיה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יאיר גולן",
+    "איתמר בן גביר",
+    "משטרת ישראל",
+    "יהודה ושומרון",
+    "החברה הערבית",
+    "משרד לביטחון פנים"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 29,
+    "c": 57,
+    "r": 14,
+    "count": {
+      "left": 2,
+      "center": 4,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/F261213CG427-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/712364/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "גולן בכניסתו לתפקיד השר לביטחון פנים: \"נגן בלי פשרות על הדמוקרטיה מפני אלימות נגדה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712364/",
+      "author": "",
+      "published": "2026-12-13T14:50:58+00:00",
+      "angle": "הכתבה מתמקדת בהבטחותיו של גולן להגן על הדמוקרטיה ולשמור על זכויות האזרחים.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "השר גולן: נפעל בנחישות נגד תקיפת שוטרים ועיתונאים, והסתה נגד נבחרי ציבור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6f62-d7a0-a3ae-6feb246a0000",
+      "author": "יהושע (ג'וש) בריינר",
+      "published": "2026-12-13T12:36:01+00:00",
+      "angle": "הכתבה מתמקדת בהבטחותיו של גולן להחזיר את הממלכתיות ולפעול בנחישות נגד פשיעה והסתה.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "יאיר גולן נכנס למשרד לביטחון פנים: \"נגן בלי פשרות על הדמוקרטיה מפני אלימות נגדה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wbkwyY3dCdXo4d1lNZXhyLXc5T2MwN3RnRHN2eG1vSU9vUUxnWTkwOXlLTUswY2gwNnhHRy1fd2wxcmxDZm83blV3OHVKTzFQWHVyRmN5TXN4Wlc5NFRSVldmazBxb0xI?oc=5",
+      "author": "",
+      "published": "2026-12-13T14:26:00+00:00",
+      "angle": "הכתבה מתארת את כניסתו לתפקיד של גולן ומציגה את שלושת המשימות המרכזיות.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "יאיר גולן: \"המשטרה תפעל בנחישות מול תקיפת שוטרים ועיתונאים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0ZJcHdkYU93VmlEMFBpRmR3aTNNLTlybjI1SkdtRWpySmpjeFNLSFN6RHFfcnZTbTdieFYtSmtjMEI2M1pPbi1aUWtRdzRqYkI4SWpEcVRaYXZhamdkMWtLODZrMDYzd3VtUENST05HT0lOWnVQOUhCTmpDbl9DbEtn?oc=5",
+      "author": "",
+      "published": "2026-12-13T12:30:36+00:00",
+      "angle": "הכתבה מתמקדת בהבטחותיו של גולן לפעול בנחישות מול תקיפת שוטרים ועיתונאים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "יאיר גולן: \"משטרת ישראל תפעל בנחישות נגד תקיפת שוטרים ועיתונאים - ותגן על זכותו של כל אדם להפגין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/yair-golan-police-act-against-attacks-on-officers",
+      "author": "i24NEWS",
+      "published": "2026-12-13T12:22:23+00:00",
+      "angle": "הכתבה מתארת את כניסתו לתפקיד של גולן ומציגה את שלושת המשימות המרכזיות.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "יאיר גולן נכנס לתפקיד: \"החוק ייאכף בנחישות, נחזיר את הממלכתיות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/byqr11b3xme",
+      "author": "",
+      "published": "2026-12-13T12:02:16+00:00",
+      "angle": "הכתבה מתמקדת בהבטחותיו של גולן לאכוף את החוק ולשמור על הדמוקרטיה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "יאיר גולן עם כניסתו לתפקיד: \"המשטרה תפעל בנחישות נגד הסתה ותקיפת שוטרים ועיתונאים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22054501",
+      "author": "מערכת היום",
+      "published": "2026-12-13T12:53:37+00:00",
+      "angle": "הכתבה מתמקדת בהבטחותיו של גולן להגן על חיי האזרחים ולשמור עליהם.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T02:42",
+  "auto": true
+}

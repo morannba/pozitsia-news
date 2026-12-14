@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 25,
-    "r": 55,
+    "l": 19,
+    "c": 29,
+    "r": 52,
     "count": {
       "left": 4,
-      "center": 5,
+      "center": 6,
       "right": 11
     }
   },
@@ -248,10 +248,21 @@
       "published": "2026-12-10T20:17:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "בין הקלה לספקנות: מה חושבים הפלסטינים ביו״ש על ממשלת איזנקוט?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383965653",
+      "author": "",
+      "published": "2026-12-12T12:55:50+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-11T01:48",
   "auto": true,
-  "updated_at": "2026-12-13T14:03",
-  "backfilled_at": "2026-12-13T14:03"
+  "updated_at": "2026-12-13T21:50",
+  "backfilled_at": "2026-12-13T21:50"
 }

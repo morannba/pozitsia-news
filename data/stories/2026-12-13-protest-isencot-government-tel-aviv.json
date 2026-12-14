@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 18,
-    "c": 18,
-    "r": 64,
+    "l": 23,
+    "c": 23,
+    "r": 54,
     "count": {
-      "left": 2,
-      "center": 2,
+      "left": 3,
+      "center": 3,
       "right": 7
     }
   },
@@ -158,10 +158,32 @@
       "published": "2026-12-13T06:49:07+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "אלפי ישראלים הפגינו בתל אביב נגד הממשלה החדשה – חלקם קריאות 'מוות לערבים'",
+      "title_orig": "‘Death to Arabs’: Thousands of Israelis take to Tel Aviv streets against new government",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new",
+      "author": "",
+      "published": "2026-12-13T16:40:35+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "ynet",
+      "title": "\"הצלת המדינה\" בקפלן, \"כן לשינוי\" בכיכר החטופים | ההפגנות הנגדיות בת\"א - ומפת החסימות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyeyxdtxqx",
+      "author": "",
+      "published": "2026-12-11T17:22:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-13T06:47",
   "auto": true,
-  "updated_at": "2026-12-13T13:46",
-  "backfilled_at": "2026-12-13T13:46"
+  "updated_at": "2026-12-13T21:50",
+  "backfilled_at": "2026-12-13T21:50"
 }

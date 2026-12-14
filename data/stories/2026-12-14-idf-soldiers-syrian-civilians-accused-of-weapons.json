@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-14-idf-soldiers-syrian-civilians-accused-of-weapons",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-14",
+  "created": "2026-12-14T01:03",
+  "title": "חיילי צה״ל ואזרחים נאשמים בהברחת אמצעי לחימה מסוריה לישראל",
+  "tag": "ביטחון · גבול סוריה",
+  "arena": "סוריה",
+  "summary_center": "חיילי קבע ומילואים ואזרחים נאשמים בהברחת אמצעי לחימה מסוריה לישראל. הכתב האישום מייחס להם עבירות של פגיעה בריבונות המדינה, ייבוא וסחר באמצעי לחימה. במהלך החקירה נערך מבצע בסוריה בו נעצרו אזרחים סורים.",
+  "summary_left": "הפרשה מדגישה ניצול פעילות צבאית בגבול הצפון ובסוריה להברחת רובים, אקדחים, רימונים וטילי RPG. מפקד ימ”ר צפון טען כי הנשק המוברח קשור למעשי רצח והטלת אימה בחברה הערבית בישראל.",
+  "summary_right": "הפרשה חושפת את הסכנות הטמונות בנוכחות הצבאית הישראלית בסוריה ומדגישה את הצורך באסטרטגיית גבול חדשה. הכתבות מתמקדות בנאשמים, ביניהם אב ובניו המשרתים בצה״ל.",
+  "summary_center_frame": "סיקור עובדתי המתמקד בהצגת העבירות המיוחסות לחיילים ואזרחים, כולל סוגי הנשק שהוברחו (רובים, אקדחים, רימונים, טילי RPG).",
+  "common": "כל המקורות מדווחים על כתב אישום נגד חיילים ואזרחים בחשד להברחת אמצעי לחימה מסוריה לישראל.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה״ל",
+    "סוריה",
+    "גבול סוריה",
+    "שב\"כ",
+    "ימ\"מ",
+    "פקיעין"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 25,
+    "c": 50,
+    "r": 25,
+    "count": {
+      "left": 2,
+      "center": 4,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-6e6f-d313-adbb-6fef14200000/e9/d4/f9e31f5b4530b947c47ea14b949b/eebbd88f-5eb1-4649-b395-69c5ea42fe7b.jfif?precrop=1600,930,x0,y120&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6e6f-d313-adbb-6fef14200000"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "חיילי קבע ומילואים חשודים בהברחת אמל\"ח נרחבת מסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712284/",
+      "author": "",
+      "published": "2026-12-13T11:06:17+00:00",
+      "angle": "הכתבה מתמקדת בניצול פעילות צה״ל בסוריה להברחת אמצעי לחימה.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "חיילים בקבע ובמילואים יואשמו בהברחת אמצעי לחימה מסוריה לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6e6f-d313-adbb-6fef14200000",
+      "author": "עדי חשמונאי",
+      "published": "2026-12-13T09:31:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "פרשה חריגה בצה\"ל: אנשי קבע ומילואים חשודים בהברחות נשק גדולות מסוריה לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tSUQ1SG93dDhONlZoSWdxV1ZKYnhEQm5VdWxMU3dWRmlhd2F3ZDBBS2Z4RGhEbjd3aFdYX05LMU1jWEFfU2ZLTzhJZzVEOFlnOTFjZHFhYjRRTXk5QklJNlpNNWNUM2c?oc=5",
+      "author": "",
+      "published": "2026-12-13T09:30:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "כפי שנחשף ב-i24NEWS: אישום נגד חשודים ברשת הברחות הנשק מסוריה - ביניהם חיילים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/syria-weapons-smuggling-indictment",
+      "author": "i24NEWS",
+      "published": "2026-12-13T09:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "\"בהיקפים גדולים\": חיילים ואזרחים יואשמו בהברחת אמל\"ח מסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44VGJLQ3JGdGpDQVUzUlRhSEM2b3k0QjlhMkJHV000U0tYM2NFWGlJV3VWM2h6SVZEMTBMSXNLQTFsRHNoT1ItWXBsekU2ekVjeTVGc0JIZ0EzbUpXUkVqZjh3bEhIZkxtZV9wdmUzbks?oc=5",
+      "author": "",
+      "published": "2026-12-13T09:29:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "צוותי טקילה פשטו מעבר לגבול: חיילי צה\"ל ואזרחים סורים נעצרו בפרשת הברחות אמל\"ח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1n6sciemx",
+      "author": "",
+      "published": "2026-12-13T09:28:19+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "אב ובניו המשרתים בצה\"ל נאשמים בפרשת הברחות נשק מסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jTnVRM2JFd2dic3FmYzQ1d2lLLTRGTmRYMklIMi1PX3RESUdxdWE0d2VFQm5LaEt6ZmF4anVicWlYQ2lqUUlLUzJJRWJ1aUhmWXZwUndOLWU4eElnbkZBOWRsTUJrdkZ6?oc=5",
+      "author": "",
+      "published": "2026-12-13T07:32:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "פרשות הברחת נשק בין סוריה לישראל, עם מעורבות חיילי צה\"ל ואזרחים סורים - אות אזהרה",
+      "title_orig": "Syria-Israel smuggling cases, involving IDF soldiers, Syrian civilians is a wake-up call - analysis",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-918032",
+      "author": "",
+      "published": "2026-12-13T14:56:17+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-14T02:42",
+  "auto": true
+}

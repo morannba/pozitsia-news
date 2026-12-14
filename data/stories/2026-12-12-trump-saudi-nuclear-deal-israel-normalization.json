@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 9,
-    "c": 27,
-    "r": 64,
+    "l": 8,
+    "c": 25,
+    "r": 67,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -158,10 +158,21 @@
       "published": "2026-12-12T15:29:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "עסקת הגרעין מסתבכת: טראמפ הציב תנאי שסעודיה מסרבת לקבל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlV0hSWGlkMWV2MnlJaGFkR2M5LUl0TU9SNUFua3F2TmdMMkRzcDJ0cFUyaWtGWDZTQXZJNVVDUWU0MjV2YjZMVkpfT3V4YnNtRjdGb0w3N3lkei0zdmRwMVNQT1FwblhGTzBUNg",
+      "author": "",
+      "published": "2026-12-13T06:58:58+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T13:07",
   "auto": true,
-  "updated_at": "2026-12-13T13:47",
-  "backfilled_at": "2026-12-13T13:47"
+  "updated_at": "2026-12-13T21:50",
+  "backfilled_at": "2026-12-13T21:50"
 }

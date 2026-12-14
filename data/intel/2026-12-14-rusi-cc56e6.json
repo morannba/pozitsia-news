@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-14-rusi-cc56e6",
+  "type": "intel",
+  "date": "2026-12-14",
+  "created": "2026-12-14T02:42",
+  "institute": "rusi",
+  "institute_name": "RUSI",
+  "institute_full": "Royal United Services Institute",
+  "title_orig": "The AI Cyber Security Hot Mess, and How to Read It",
+  "link": "https://www.rusi.org/explore-our-research/publications/commentary/ai-cyber-security-hot-mess-and-how-read-it",
+  "published": "2026-12-11T00:00:00+00:00",
+  "image": {
+    "url": "https://ik.imagekit.io/po8th4g4eqj/production/Failed-Code-SignpostImage-1080x720px.jpg?VersionId=bdXOR45pyFceyqTawCtisjnQRVd3eOT7",
+    "credit": "RUSI",
+    "credit_link": "https://www.rusi.org/explore-our-research/publications/commentary/ai-cyber-security-hot-mess-and-how-read-it"
+  },
+  "headline": "דיווחים על מתקפות סייבר מבוססות AI מטשטשים הבחנות חשובות",
+  "region": "גלובלי",
+  "bluf": "לפי RUSI, דיווחים תכופים על מתקפות סייבר המשתמשות ב-AI יוצרים בלבול ומקשים על קביעת סדרי עדיפויות בתגובה.",
+  "points": [
+    "RUSI מציין כי תחום הסייבור מרגיש כמו 'בלגן חם' בשל ריבוי מידע והדיווחים.",
+    "הוספת המונח AI לכל אירוע יוצרת תחושה של 'כוחות קסם' ופוטנציאל לפריצה למערכות מאובטחות.",
+    "RUSI מזהיר כי הטשטוש בין כשלים טכניים, אירועים המאפשרים שימוש ב-AI ואירועי סייבר עצמאיים (agentic incidents) פוגע ביכולת לתעדף תגובה.",
+    "הדיווח על איום אפשרי לסטנדרטים קריפטוגרפיים התברר כלא נכון, לפחות לא באופן מיידי."
+  ],
+  "watch": ""
+}

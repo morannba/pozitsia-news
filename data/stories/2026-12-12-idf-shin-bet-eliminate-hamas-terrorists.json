@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 38,
-    "r": 62,
+    "c": 44,
+    "r": 56,
     "count": {
       "left": 0,
-      "center": 3,
+      "center": 4,
       "right": 5
     }
   },
@@ -125,10 +125,21 @@
       "published": "2026-12-12T16:17:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "8 מחבלים מחמאס חוסלו בעזה, הרוגים ויותר מ-1,600 פצועים בפיצוץ בסרביה | כותרות השבת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sk72b0qxxe",
+      "author": "",
+      "published": "2026-12-12T14:55:39+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T20:07",
   "auto": true,
-  "updated_at": "2026-12-13T14:02",
-  "backfilled_at": "2026-12-13T14:02"
+  "updated_at": "2026-12-13T21:50",
+  "backfilled_at": "2026-12-13T21:50"
 }

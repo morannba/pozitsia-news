@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 16,
+    "l": 11,
+    "c": 22,
     "r": 67,
     "count": {
       "left": 1,
-      "center": 1,
-      "right": 4
+      "center": 2,
+      "right": 6
     }
   },
   "image": {
@@ -103,10 +103,43 @@
       "published": "2026-12-11T07:11:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "קידום חוק הגיוס: השר ליברמן נועד עם הרמטכ\"ל ועם יו\"ר ועדת המתווה אליעזר שקדי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2785258/",
+      "author": "",
+      "published": "2026-12-13T16:15:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ליברמן נפגש עם ראש הוועדה לגיבוש חוק הגיוס: מבקש שתגבש מתווה מוסכם תוך כ-60 יום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rbFZuRmE3WmtKOUZGSFNGbk5rSC1Dd2lqQldUcUtDWHc5dHRvRXFSdERRajFSakNoRXpLSmpIVTZ2aUpwcF9RZDRBQy1rc3pTMm9LX0VJWE9SaGQtUFNJUms2bGpVa2M5MTUyekpn",
+      "author": "",
+      "published": "2026-12-13T16:27:08+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "ליברמן קובע מועד של 60 יום לחוק גיוס חדש",
+      "title_orig": "Liberman sets 60-day deadline for new conscription law",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700261",
+      "author": "",
+      "published": "2026-12-13T16:09:51+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T16:50",
   "auto": true,
-  "updated_at": "2026-12-13T03:01",
-  "backfilled_at": "2026-12-13T13:47"
+  "updated_at": "2026-12-13T21:50",
+  "backfilled_at": "2026-12-13T21:50"
 }

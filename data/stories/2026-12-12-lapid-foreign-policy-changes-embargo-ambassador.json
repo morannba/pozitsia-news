@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
+    "l": 10,
     "c": 40,
-    "r": 60,
+    "r": 50,
     "count": {
-      "left": 0,
-      "center": 2,
-      "right": 3
+      "left": 1,
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -92,10 +92,65 @@
       "published": "2026-12-12T15:44:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "לפיד שוחח עם שר החוץ הירדני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnlZY1hHeU5jSW1qMmRic3ZzNFh4T19BZzE1aXo5R2JhaXB5MDNaWUEwYVJpTnBlb2VrS1FOeTA2TDF0Q01GYjVvVEFkMktOWnYzOWp5amZYSVVqVlRnRWJvLVNuSk12cDRFNXJJZF9rYTduczV2QUJkQVg4eW9pcTJ3",
+      "author": "",
+      "published": "2026-12-13T16:16:51+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "שר החוץ לפיד חילל שבת - כך הגיבה מפלגת ש\"ס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018602-שר-החוץ-לפיד-חילל-שבת-כך-הגיבה-מפלגת-שס",
+      "author": "",
+      "published": "2026-12-12T16:26:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "שרת החוץ של האיחוד האירופי תגיע לישראל; איזנקוט שוחח עם נשיאת הנציבות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/.premium/000001a2-6f83-daf6-a1ab-6f8b446f0000",
+      "author": "",
+      "published": "2026-12-13T13:34:47+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "לראשונה מאז 2023: שר החוץ יאיר לפיד שוחח עם מקבילו הירדני איימן א-ספדי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2785264/",
+      "author": "",
+      "published": "2026-12-13T16:22:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שר החוץ לפיד שוחח עם מקבילו הירדני - והודיע על חזרת השגרירים למדריד ודבלין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/israel-returns-ambassadors-spain-ireland",
+      "author": "",
+      "published": "2026-12-13T16:19:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T06:48",
   "auto": true,
-  "updated_at": "2026-12-12T20:01",
-  "backfilled_at": "2026-12-13T13:47"
+  "updated_at": "2026-12-13T21:50",
+  "backfilled_at": "2026-12-13T21:50"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 0,
-    "r": 80,
+    "l": 17,
+    "c": 16,
+    "r": 67,
     "count": {
       "left": 1,
-      "center": 0,
+      "center": 1,
       "right": 4
     }
   },
@@ -92,11 +92,22 @@
       "published": "2026-12-11T08:33:33+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "אחרי השבעת הממשלה: פגישת עבודה ראשונה של ראש הממשלה איזנקוט ושרת האוצר אבישר בן חורין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398271",
+      "author": "",
+      "published": "2026-12-13T16:13:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-12T01:32",
   "auto": true,
-  "updated_at": "2026-12-12T06:41",
-  "backfilled_at": "2026-12-13T13:47",
+  "updated_at": "2026-12-13T21:50",
+  "backfilled_at": "2026-12-13T21:50",
   "hidden_reason": "off situation-room scope (2026-12-13)"
 }

@@ -1,5 +1,227 @@
 [
  {
+  "id": "2026-12-14-idf-soldiers-syrian-civilians-accused-of-weapons",
+  "date": "2026-12-14",
+  "url": "https://pozitsia.co.il/story/2026-12-14-idf-soldiers-syrian-civilians-accused-of-weapons.html",
+  "title": "חיילי צה״ל ואזרחים נאשמים בהברחת אמצעי לחימה מסוריה לישראל",
+  "tag": "ביטחון · גבול סוריה",
+  "entities": [
+   "צה״ל",
+   "סוריה",
+   "גבול סוריה",
+   "שב\"כ",
+   "ימ\"מ",
+   "פקיעין"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 4,
+   "right": 2
+  },
+  "summary": "חיילי קבע ומילואים ואזרחים נאשמים בהברחת אמצעי לחימה מסוריה לישראל. הכתב האישום מייחס להם עבירות של פגיעה בריבונות המדינה, ייבוא וסחר באמצעי לחימה. במהלך החקירה נערך מבצע בסוריה בו נעצרו אזרחים סורים.",
+  "frames": {
+   "left": "הפרשה מדגישה ניצול פעילות צבאית בגבול הצפון ובסוריה להברחת רובים, אקדחים, רימונים וטילי RPG. מפקד ימ”ר צפון טען כי הנשק המוברח קשור למעשי רצח והטלת אימה בחברה הערבית בישראל.",
+   "right": "הפרשה חושפת את הסכנות הטמונות בנוכחות הצבאית הישראלית בסוריה ומדגישה את הצורך באסטרטגיית גבול חדשה. הכתבות מתמקדות בנאשמים, ביניהם אב ובניו המשרתים בצה״ל."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712284/",
+    "published": "2026-12-13T11:06:17+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6e6f-d313-adbb-6fef14200000",
+    "published": "2026-12-13T09:31:02+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tSUQ1SG93dDhONlZoSWdxV1ZKYnhEQm5VdWxMU3dWRmlhd2F3ZDBBS2Z4RGhEbjd3aFdYX05LMU1jWEFfU2ZLTzhJZzVEOFlnOTFjZHFhYjRRTXk5QklJNlpNNWNUM2c?oc=5",
+    "published": "2026-12-13T09:30:31+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/syria-weapons-smuggling-indictment",
+    "published": "2026-12-13T09:30:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44VGJLQ3JGdGpDQVUzUlRhSEM2b3k0QjlhMkJHV000U0tYM2NFWGlJV3VWM2h6SVZEMTBMSXNLQTFsRHNoT1ItWXBsekU2ekVjeTVGc0JIZ0EzbUpXUkVqZjh3bEhIZkxtZV9wdmUzbks?oc=5",
+    "published": "2026-12-13T09:29:15+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1n6sciemx",
+    "published": "2026-12-13T09:28:19+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jTnVRM2JFd2dic3FmYzQ1d2lLLTRGTmRYMklIMi1PX3RESUdxdWE0d2VFQm5LaEt6ZmF4anVicWlYQ2lqUUlLUzJJRWJ1aUhmWXZwUndOLWU4eElnbkZBOWRsTUJrdkZ6?oc=5",
+    "published": "2026-12-13T07:32:26+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-918032",
+    "published": "2026-12-13T14:56:17+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-yair-golan-assumes-security-minister-role",
+  "date": "2026-12-13",
+  "url": "https://pozitsia.co.il/story/2026-12-13-yair-golan-assumes-security-minister-role.html",
+  "title": "יאיר גולן נכנס לתפקיד השר לביטחון פנים: הצגת משימות ודגשים",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "יאיר גולן",
+   "איתמר בן גביר",
+   "משטרת ישראל",
+   "יהודה ושומרון",
+   "החברה הערבית",
+   "משרד לביטחון פנים"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 4,
+   "right": 1
+  },
+  "summary": "יאיר גולן נכנס לתפקידו כשר לביטחון פנים, והציג את שלושת המשימות המרכזיות של משרדו: שמירה על ביטחון הציבור, חיזוק שלטון החוק והגנה על הדמוקרטיה. הוא התחייב להגן על זכות ההפגנה ולאכוף את החוק ללא משוא פנים, וציין את הפשיעה בחברה הערבית ואת הפשיעה הלאומנית ביהודה ושומרון כאתגרים מרכזיים.",
+  "frames": {
+   "left": "הכתבות מציינות כי גולן הבטיח להגן על הדמוקרטיה מפני 'אלימות נגדה' ולהחזיר את הממלכתיות למשרד. הכתבות מדגישות גם את הצורך בהתמודדות עם תקיפת שוטרים ועיתונאים והסתה נגד נבחרי ציבור.",
+   "right": "הכתבות מציינות כי גולן הדגיש את החשיבות של שמירה על זכויותיהם הדמוקרטיות של האזרחים, וכי המשטרה תפעל בנחישות נגד הסתה ותקיפת שוטרים ועיתונאים. הכתבות מדגישות גם את הצורך בהחזרת הממלכתיות."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712364/",
+    "published": "2026-12-13T14:50:58+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6f62-d7a0-a3ae-6feb246a0000",
+    "published": "2026-12-13T12:36:01+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wbkwyY3dCdXo4d1lNZXhyLXc5T2MwN3RnRHN2eG1vSU9vUUxnWTkwOXlLTUswY2gwNnhHRy1fd2wxcmxDZm83blV3OHVKTzFQWHVyRmN5TXN4Wlc5NFRSVldmazBxb0xI?oc=5",
+    "published": "2026-12-13T14:26:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0ZJcHdkYU93VmlEMFBpRmR3aTNNLTlybjI1SkdtRWpySmpjeFNLSFN6RHFfcnZTbTdieFYtSmtjMEI2M1pPbi1aUWtRdzRqYkI4SWpEcVRaYXZhamdkMWtLODZrMDYzd3VtUENST05HT0lOWnVQOUhCTmpDbl9DbEtn?oc=5",
+    "published": "2026-12-13T12:30:36+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/yair-golan-police-act-against-attacks-on-officers",
+    "published": "2026-12-13T12:22:23+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/byqr11b3xme",
+    "published": "2026-12-13T12:02:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22054501",
+    "published": "2026-12-13T12:53:37+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-israel-government-inquiry-committee-october-7",
+  "date": "2026-12-13",
+  "url": "https://pozitsia.co.il/story/2026-12-13-israel-government-inquiry-committee-october-7.html",
+  "title": "הממשלה צפויה לאשר הקמת ועדת חקירה ממלכתית לחקר אירועי ה-7 באוקטובר",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "יצחק עמית",
+   "בנימין נתניהו",
+   "אביגדור ליברמן",
+   "יאיר לפיד",
+   "נעם סולברג"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 6,
+   "right": 1
+  },
+  "summary": "הממשלה צפויה לאשר מחר הקמת ועדת חקירה ממלכתית לחקר אירועי ה-7 באוקטובר. ראש הממשלה גדי איזנקוט עדכן את נשיא העליון יצחק עמית על הכוונה, כפי שהבטיח בבחירות.",
+  "frames": {
+   "left": "דבר מדווח כי בנימין נתניהו לא העלה לדיון סוגיית ועדת החקירה הממלכתית בשיחות עם איזנקוט. בנט ציין שהוא 'מברך על הקמת הוועדה' וממליץ שההרכב יוטל על השופטים עמית וסולברג במשותף.",
+   "right": "כיכר השבת מדווחת כי נשיא העליון יצחק עמית צפוי למנות חמישה חברים לוועדה בהיוועצות עם השופט נעם סולברג. הוועדה תבחן גם את הנושאים הפוליטיים והמדיניים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712265/",
+    "published": "2026-12-13T10:06:49+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bj11oq1ngmx",
+    "published": "2026-12-13T10:38:33+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/eisenkot-state-commission-inquiry-oct7",
+    "published": "2026-12-13T09:53:45+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tdkF4T1A1WEhYZ0RkdGVOQ0pCOWIya2NvNTFKRTNjYWNYSkt5dzdaSWkwRnB1dFFYSmZPejJxaFZPN29PT3hyRW80VThKNDZiRzJhcS1OYmk4SmJxa2U0NzEwdHpOLXduYUNQT2E0dEw?oc=5",
+    "published": "2026-12-13T09:52:04+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kcEZBNVBkSWRrNFkwVmtqNmh1RHBhOXFDVTVvbTVSR2RLeUhWdENLWWtYM2JIOWE2UHdZeWVaZ1V0ZHM1cXhlVFBhRmZPZjFYNUVmVGI1cTNiTE1jNk9vMGFXMjNOTjN3?oc=5",
+    "published": "2026-12-13T08:13:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zUFdyU0xGZlJYZlhDRURSVjFydkpqcjVlejdwdk5FTmw3ekkxUDFna1gxOHdyX040NmV5X08wM1RPdGcyeWNtazd3Mll4Z1IzeEpzNU84al9FbmFWWFluUmtIRHJoMEU?oc=5",
+    "published": "2026-12-12T17:52:24+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965672",
+    "published": "2026-12-12T16:14:36+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/eisenkot-amit-inquiry-committee-call",
+    "published": "2026-12-13T10:18:15+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-13-shas-leader-criticizes-police-conduct-at-protest",
   "date": "2026-12-13",
   "url": "https://pozitsia.co.il/story/2026-12-13-shas-leader-criticizes-police-conduct-at-protest.html",
@@ -17,7 +239,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "יו\"ר יהדות התורה, יעקב אשר, ביקר את התנהלות המשטרה בהפגנת ימין שהתקיימה בתל אביב. הוא קרא למשטרה לנהוג באיפוק ובאופן שוויוני כלפי כל ציבור מפגינים, וציין כי ראתה מראות קשים במהלך ההפגנה.",
   "frames": {
@@ -54,6 +276,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1839572/",
     "published": "2026-12-13T06:45:49+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2784952/",
+    "published": "2026-12-13T08:23:27+00:00"
    }
   ]
  },
@@ -74,7 +302,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 0,
+   "center": 1,
    "right": 4
   },
   "summary": "בריאיונות לרדיו 'נאס', יו״ר רע”מ חבר הכנסת מנסור עבאס הצהיר כי לא ניתן להבטיח את המשך קיומה של ממשלת איזנקוט. הוא הדגיש שמטרת הסיעה היא לקדם את האינטרסים של בוחריה, וציין שהקואליציה מתמודדת עם קשיים פרלמנטריים משמעותיים.",
@@ -106,6 +334,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VV1lCYnBHaHluS0tLYVVUenVDdy1NOUZ1THhlZFhSZE5vNHpubkxOVDJPczdCb1J0c1QzdUZXM1RRVEVLOGVNemxMZw?oc=5",
     "published": "2026-12-12T17:39:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjwsgpyexl",
+    "published": "2026-12-11T12:49:23+00:00"
    }
   ]
  },
@@ -126,7 +360,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "במהלך סוף השבוע, צה\"ל חיסל מספר מחבלים ברצועת עזה שחצו את הקו הצהוב והטמינו מטענים. שלושה מהמחבלים הותקפו בצפון הרצועה ושניים נוספים בדרום.",
   "frames": {
@@ -157,6 +391,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41NEpWWTluUjJheG5CRmg2bVBqcnFQNWpoU3poXy1UaDktVlNiNThGekZveF95VE9TeEc0cU9vV0lqSU4wMWlOdm5LQQ",
     "published": "2026-12-12T18:23:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145496",
+    "published": "2026-12-13T16:10:53+00:00"
    }
   ]
  },
@@ -176,8 +416,8 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 2,
+   "left": 3,
+   "center": 3,
    "right": 7
   },
   "summary": "הערב התקיימה הפגנה בקפלן בתל אביב. במקביל, התקיימה עצרת תמיכה בממשלה בכיכר החטופים.",
@@ -251,6 +491,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/israel-news/yaakov-asher-police-protest-equality",
     "published": "2026-12-13T06:49:07+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new",
+    "published": "2026-12-13T16:40:35+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyeyxdtxqx",
+    "published": "2026-12-11T17:22:18+00:00"
    }
   ]
  },
@@ -272,7 +524,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "ראש הממשלה גדי איזנקוט נפגש עם ראשי השב\"כ (דוד זיני) והמוסד (רומן גופמן), וקיים שיחה טלפונית עם קנצלר גרמניה פרידריך מרץ. הפגישות עסקו בנושאים מקצועיים ולא כללו דרישה לפיטורי השניים, כך על פי מקורות המעורים בפרטים. הערב צפויה פגישה בין איזנקוט לשר הביטחון אביגדור ליברמן.",
   "frames": {
@@ -321,6 +573,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0QjFtSzd1RTlkYjFsT29XRjJaRllZazFaNXplYlBsR1plTll2LS16S2lFNkdRSXFhWTZPbDlOcFA3T0ZxYW96bW1sa28",
     "published": "2026-12-12T09:06:11+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1INVFhTlBDeGFMekYySmlxbTF1bGNhX0dxQTJnRTFhQkhBRlpsOWlNRmVPSTktaGN4ZTZnNlgzOUpmT3RJYmprU2FlQQ",
+    "published": "2026-12-12T16:35:00+00:00"
    }
   ]
  },
@@ -393,7 +651,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 3,
+   "center": 4,
    "right": 5
   },
   "summary": "צה״ל ושב״כ חיסלו שמונה מחבלים מהזרוע הצבאית של חמאס בתקיפות ברצועת עזה. בין המחוסלים פעילים במערכי צליפה ובים, ונמסרו שמות שישה מתוכם.",
@@ -449,6 +707,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16WFp0VUZBYjM2eVdEMHVQYVR2cWdWdm8zVmZ0T1NjWHBqekNVNjVKb3BJUjNDdVhRSjZiZDM1N2pQTEtWZndJZjJMSQ",
     "published": "2026-12-12T16:17:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sk72b0qxxe",
+    "published": "2026-12-12T14:55:39+00:00"
    }
   ]
  },
@@ -469,8 +733,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 4
+   "center": 2,
+   "right": 6
   },
   "summary": "שר הביטחון אביגדור ליברמן קיים פגישת עבודה עם הרמטכ״ל, רב-אלוף אייל זמיר, והפרקליט הצבאי הראשי, אלוף איתי אופיר. במסגרת הפגישה הודיע על הקמת ועדה לגיבוש חוק הגיוס בראשות אלוף (מיל') אליעזר שקדי. ליברמן הביע ביטחון כי ניתן לגבש חוק שיענה על צורכי צה״ל ויעמוד במבחן בג״ץ, תוך הכרה בערך לימוד התורה.",
   "frames": {
@@ -513,6 +777,24 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/000001a2-63e5-d148-a9b7-e3ffb8be0000",
     "published": "2026-12-11T07:11:17+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2785258/",
+    "published": "2026-12-13T16:15:42+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rbFZuRmE3WmtKOUZGSFNGbk5rSC1Dd2lqQldUcUtDWHc5dHRvRXFSdERRajFSakNoRXpLSmpIVTZ2aUpwcF9RZDRBQy1rc3pTMm9LX0VJWE9SaGQtUFNJUms2bGpVa2M5MTUyekpn",
+    "published": "2026-12-13T16:27:08+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700261",
+    "published": "2026-12-13T16:09:51+00:00"
    }
   ]
  },
@@ -710,7 +992,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 7
+   "right": 8
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ דרש מסעודיה לנרמל את היחסים עם ישראל כתנאי להשלמת הסכם גרעיני אזרחי. ההסכם, שנחתם ביולי בין ארה\"ב לסעודיה, עשוי להיכנס לתוקף בעוד יומיים ובארה\"ב משהים את השלמת ההליך האחרון שנדרש עד למילוי התנאי.",
   "frames": {
@@ -783,6 +1065,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFRFlWTERfSDJUd05mZmVPTHdnUk5OZTMzRmY5aWQxTjJNNmRPN0lyVGtwc0MwelQ3WW8yZlJNRG9oNGlCLXNpb0JJTQ",
     "published": "2026-12-12T15:29:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlV0hSWGlkMWV2MnlJaGFkR2M5LUl0TU9SNUFua3F2TmdMMkRzcDJ0cFUyaWtGWDZTQXZJNVVDUWU0MjV2YjZMVkpfT3V4YnNtRjdGb0w3N3lkei0zdmRwMVNQT1FwblhGTzBUNg",
+    "published": "2026-12-13T06:58:58+00:00"
    }
   ]
  },
@@ -802,9 +1090,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 3
+   "left": 1,
+   "center": 4,
+   "right": 5
   },
   "summary": "שר החוץ יאיר לפיד ביטל את החרם על נציבת החוץ של האיחוד האירופי, קאיה קאלאס, ושיגר בחזרה להולנד את השגריר הישראלי בהאג, צבי אבינר ופני. קאלאס השווה בעבר בין מדיניות ישראל כלפי הפלסטינים למשטר האפרטהייד בדרום אפריקה.",
   "frames": {
@@ -841,6 +1129,36 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1145265",
     "published": "2026-12-12T15:44:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZnlZY1hHeU5jSW1qMmRic3ZzNFh4T19BZzE1aXo5R2JhaXB5MDNaWUEwYVJpTnBlb2VrS1FOeTA2TDF0Q01GYjVvVEFkMktOWnYzOWp5amZYSVVqVlRnRWJvLVNuSk12cDRFNXJJZF9rYTduczV2QUJkQVg4eW9pcTJ3",
+    "published": "2026-12-13T16:16:51+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018602-שר-החוץ-לפיד-חילל-שבת-כך-הגיבה-מפלגת-שס",
+    "published": "2026-12-12T16:26:18+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/.premium/000001a2-6f83-daf6-a1ab-6f8b446f0000",
+    "published": "2026-12-13T13:34:47+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2785264/",
+    "published": "2026-12-13T16:22:09+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/israel-returns-ambassadors-spain-ireland",
+    "published": "2026-12-13T16:19:21+00:00"
    }
   ]
  },
@@ -1200,7 +1518,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 4
+   "right": 5
   },
   "summary": "הממשלה ה-38 התכנסה לישיבתה הראשונה בראשות גדי איזנקוט, אשר הבטיח לפעול למען כל אזרחי ישראל, גם אלו שלא הצביעו עבור הממשלה. במהלך הישיבה אושרה הרכב הקבינט המדיני-ביטחוני והתקיימה שיחה בין איזנקוט לנשיא ארצות הברית דונלד טראמפ.",
   "frames": {
@@ -1279,6 +1597,12 @@
     "lean": "center",
     "link": "https://www.mako.co.il/news-politics/2026_q4/Article-04e36c5a06562a1032.htm",
     "published": "2026-12-11T14:10:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2784339/",
+    "published": "2026-12-11T06:16:25+00:00"
    }
   ]
  },
@@ -1375,7 +1699,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 5,
+   "center": 6,
    "right": 11
   },
   "summary": "הכנסת אישרה את הקמת הממשלה בראשות גדי איזנקוט, עם 58 חברי כנסת בעד ו-50 נגד. בין המתנגדים: נפתלי בנט, אליסף פרץ, מאיר פרוש ואליקים שטארק. הרשימה המשותפת נמנעה וח״כ ניר ברקת נעדר מההצבעה.",
@@ -1503,6 +1827,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/10/trump-backs-eisenkot-knesset-vote/",
     "published": "2026-12-10T20:17:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383965653",
+    "published": "2026-12-12T12:55:50+00:00"
    }
   ]
  },
