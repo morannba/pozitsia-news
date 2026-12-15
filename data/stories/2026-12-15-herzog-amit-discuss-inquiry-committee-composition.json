@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 17,
-    "c": 50,
-    "r": 33,
+    "l": 11,
+    "c": 45,
+    "r": 44,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 2
+      "center": 4,
+      "right": 4
     }
   },
   "image": {
@@ -103,8 +103,43 @@
       "published": "2026-12-15T08:22:16+00:00",
       "angle": "JDN מדגיש את חשיבות גיבוש הרכב מגוון והבטחת אמון הציבור.",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "הרצוג ועמית נפגשו: \"דנו בהרכב ועדת החקירה הממלכתית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIT3hvNHhKTlFzTTRCQ2FsTHJnU2g2ZmVScnVSR0RJS1lMNXA5M1R5Qlk4dTYxbHAyekZSSGFWTzVENHk3ZnotekNYMkdST2xuel9ZNk80d3lqZWhLQWpIbnJrSXhWTkE",
+      "author": "",
+      "published": "2026-12-15T08:13:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "עמית והרצוג ייפגשו לגיבוש הרכב ועדת החקירה הממלכתית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22061126",
+      "author": "",
+      "published": "2026-12-14T10:44:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "ועדת החקירה יוצאת לדרך: יצחק עמית יתייעץ עם הנשיא הרצוג",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018803-ועדת-החקירה-יוצאת-לדרך-יצחק-עמית-יתייעץ",
+      "author": "",
+      "published": "2026-12-14T10:25:31+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

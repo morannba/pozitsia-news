@@ -23,12 +23,12 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 20,
-    "c": 47,
-    "r": 33,
+    "l": 18,
+    "c": 53,
+    "r": 29,
     "count": {
       "left": 3,
-      "center": 7,
+      "center": 9,
       "right": 5
     }
   },
@@ -202,10 +202,32 @@
       "published": "2026-12-14T20:16:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "\"הזדמנות להעמיק את היחסים\": מלך מרוקו מינה שגרירה לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EYVotOTZUanAzenFLMmVzcU1pc05WanJmSFZjRExKZEk2TkplLXhER1A3VnNlMEItVXJIUURsVk1FQ241YkotVF9VV1ZnS3RyWldQMFltNHhUYVk1b3J6X1NfeE5OZ21Kejk4bEZIODlSNXJaT3c",
+      "author": "",
+      "published": "2026-12-14T19:49:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "היסטוריה ביחסים: מרוקו תשדרג את הנציגות בישראל למעמד של שגרירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/morocco-embassy-israel-upgrade",
+      "author": "",
+      "published": "2026-12-14T19:50:43+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-15T13:48",
-  "backfilled_at": "2026-12-15T13:48"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

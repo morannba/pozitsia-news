@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 40,
-    "c": 40,
-    "r": 20,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -92,10 +92,21 @@
       "published": "2026-12-14T13:27:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "3.5 מיליון ש\"ח, על חשבונכם: הממשלה תמנה 8 סגני שרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22058267",
+      "author": "",
+      "published": "2026-12-13T20:44:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T19:06",
   "auto": true,
-  "updated_at": "2026-12-15T14:05",
-  "backfilled_at": "2026-12-15T14:05"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

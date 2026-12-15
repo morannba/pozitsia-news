@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 27,
+    "c": 28,
+    "r": 45,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 3,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -125,10 +125,43 @@
       "published": "2026-12-13T17:33:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "טראמפ על אייזנקוט: \"לא יאפשר לאיראן נשק גרעיני – בדיוק כמו נתניהו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2787328/",
+      "author": "מערכת JDN",
+      "published": "2026-12-15T15:55:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "טראמפ צפוי לפגוש את אייזנקוט בשבוע הבא: מדיניות איראן דומה לזו של נתניהו",
+      "title_orig": "Trump to Meet Eisenkot Next Week, Says PM's Iran Policy Similar to Netanyahu's",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbVlhSWdud29oZDlqc2V5REktMFhyRHQ0djB0T2ZDWEhkRHVmTzY1X3NVUXRzblEtRVA4YTh2VUJyd2pKMUlONzI5RV9BLXBNZTRvMjBxdGpyZC1rMmF1ei1WNHpoSTJnUzFuRHJaSUFsRDQtWVo4S1J5WWlJYkt0TjJhNXFqc3ROSFliZFM1RnU1al8xUklRU3NjT0RsNzhkcDlxQU1sMGN3NExmVy1KR1lXR1RERXhBTDhBZUtoTUsxNXlabHJDZm5Vc2dCOFJtZmE4SnJpemJuM0JrSmJzWEp6RVh6aktxaWd5VGZMYlJEUXBWaC12bktB",
+      "author": "",
+      "published": "2026-12-15T15:58:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "טראמפ צופה שאייזנקוט יגיע בשבוע הבא: מדיניות איראן 'לא שונה בהרבה' מזו של נתניהו",
+      "title_orig": "Trump expects Eisenkot next week, says his Iran policy is ‘not much different’ from Netanyahu’s",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918312",
+      "author": "",
+      "published": "2026-12-15T15:49:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-14T18:38",
-  "backfilled_at": "2026-12-15T14:05"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 67,
-    "c": 0,
-    "r": 33,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
       "left": 2,
-      "center": 0,
-      "right": 1
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -70,8 +70,65 @@
       "published": "2026-12-14T12:06:32+00:00",
       "angle": "הכתבה מתמקדת בהשלכות הכלכליות של המינוי.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "יממה אחרי כניסתו לתפקיד: גלעד קריב מבטל את הטקס של מיקי זוהר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22070276",
+      "author": "",
+      "published": "2026-12-15T11:45:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "חילופי השרים כבר מורגשים: מיקי זוהר במתקפה על גלעד קריב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018971-חילופי-השרים-כבר-מורגשים-מיקי-זוהר",
+      "author": "",
+      "published": "2026-12-15T14:18:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שר התרבות קריב ביטל את טקס פרסי הקולנוע שיזם קודמו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jZmIxcnVqRUxmcktUV1NEeDQ5U2tuMmtoVzloaDlDWGo1MkZ2UllKakJwcnR2Nm8ya21rejROS2MyS3VYdVAxNGE3NVpoM3dOQXpHSXg1bW9GR1EtZnRJV0lCM3dEQ1E",
+      "author": "",
+      "published": "2026-12-15T11:44:52+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שר התרבות קריב מבטל את טקס פרסי הקולנוע האלטרנטיבי לפרס אופיר: \"יוצר אפליה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/culture/culture-minister-cancels-alternative-ofir-ceremony",
+      "author": "",
+      "published": "2026-12-15T12:03:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "קריב מבטל את טקס פרסי הקולנוע של מיקי זוהר: כמיליון שקל ייחסכו לקופה הציבורית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1heDJSTFJod01LOXAtdU5IX1EzaXF4NDNyaUJ3SVdNUXBhMW56WGcxV1JrMUE2TndJaTZjZm5qWjR0Q2oxV1BBVWRnMnVlc1Rubm1kNkRiMWZwcXpLUy15R0l3",
+      "author": "",
+      "published": "2026-12-15T13:07:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

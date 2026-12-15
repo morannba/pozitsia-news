@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 17,
-    "c": 16,
-    "r": 67,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
-      "left": 1,
-      "center": 1,
-      "right": 4
+      "left": 3,
+      "center": 3,
+      "right": 6
     }
   },
   "image": null,
@@ -99,10 +99,76 @@
       "published": "2026-12-14T17:31:58+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "משפחות שכולות בירכו על הקמת ועדת החקירה לטבח: \"סוף סוף המדינה לצידנו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/000001a2-73a4-d6e4-a3e3-73bf9d520000",
+      "author": "",
+      "published": "2026-12-14T09:41:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "משפחות שכולות חסמו את גולדקנופף: \"מכרת את המדינה לתומכי טרור\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018767-משפחות-שכולות-חסמו-את-גולדקנופף-מכרת-את",
+      "author": "",
+      "published": "2026-12-14T07:39:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "משפחות שכולות מפגינות: השרים נכנסים דרך כניסה אחורית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2785845/",
+      "author": "",
+      "published": "2026-12-14T07:42:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "איזנקוט למשפחות נפגעי 7 באוקטובר: \"להחזיר את המילה 'אחריות' לשפה העברית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712620/",
+      "author": "",
+      "published": "2026-12-14T16:30:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "נושמות לרווחה: משפחות חללים מברכות, ונשיא העליון מתחיל בהרכבת הוועדה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53RjJ0NnVjRmszY1JQSHByRFVYbUQzVDZGdlpFUVl5ZUF6eng0aHNmMHNlakJsS2prTjFYYzJVTkNNNFgwR3RjLWREOUdLbW9LUDc2WDNNR0xRdVNsRnZjZVEyWlJRaU1GSGt6UV80M3JCanhRLUE",
+      "author": "",
+      "published": "2026-12-14T18:22:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "תנועת \"קומו\" ומשפחות 7 באוקטובר: \"היום נעשה צעד משמעותי בדרך לתיקון של מדינת ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398546",
+      "author": "",
+      "published": "2026-12-14T10:53:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-15T13:49",
-  "backfilled_at": "2026-12-15T13:49"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

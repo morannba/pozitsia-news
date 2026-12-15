@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 38,
-    "c": 37,
-    "r": 25,
+    "l": 33,
+    "c": 45,
+    "r": 22,
     "count": {
       "left": 3,
-      "center": 3,
+      "center": 4,
       "right": 2
     }
   },
@@ -125,10 +125,21 @@
       "published": "2026-12-15T00:45:36+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "שגריר ארה\"ב בלבנון עוקץ את חיזבאללה: \"המדינה נגדכם, לאן אתם הולכים?\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1397867",
+      "author": "",
+      "published": "2026-12-12T14:37:37+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T13:49",
-  "backfilled_at": "2026-12-15T13:49"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -136,10 +136,21 @@
       "published": "2026-12-14T07:12:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "במסגרת החוק הנורווגי: שמונה שרים התפטרו – הח\"כים שייכנסו במקומם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52UWkwa2hGUEZGSE1INF8ya3hFUU8yZzRQT3JwUkFpZHRYSWFJd3UxdmpndnlSNGx1Z0ZKMTF1b0dRa3p1NU9LM1lsZzk0ME00ZDk3Rk5TeHBXclNNOU1kZFpJNA",
+      "author": "",
+      "published": "2026-12-13T07:55:19+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T14:05",
-  "backfilled_at": "2026-12-15T14:05"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

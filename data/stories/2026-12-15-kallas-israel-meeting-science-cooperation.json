@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-15-kallas-israel-meeting-science-cooperation",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T19:43",
+  "title": "קאיה קאלאס נפגשה עם גורמים ישראליים: דיונים על עזה, התנחלויות ושיתוף פעולה מדעי",
+  "tag": "פוליטי · איחוד האירופי",
+  "arena": "ישראל",
+  "summary_center": "שרת החוץ של האיחוד האירופי, קאיה קאלאס, ביקרה בישראל וקיימה פגישות עם שרי ממשלה. בפגישה הודגשה התמיכה בתוכנית השלום של טראמפ ובצורך בהגדלת הסיוע לרצועת עזה. האיחוד האירופי תומך בעמדה לפיה ההתנחלויות בגדה אינן חוקיות, והאיחוד מתכוון להקל על הגבלות שהוטלו על שיתופי פעולה מדעיים עם ישראל.",
+  "summary_left": "הארץ מדווח כי לפיד דחה את האשמות באפרטהייד וברצח עם, אך הודה בקיומה של 'טרגדיה אנושית קורעת לב' בעזה. כמו כן, דווח על התייחסות של שרת החוץ האירופית לשלטון אחמד א-שרע בסוריה.",
+  "summary_right": "",
+  "summary_center_frame": "i24NEWS מדווח כי קאיה קאלאס לא חזרה בה מההשוואה לאפרטהייד, וכי לפיד הדגיש את החשיבות של היחסים עם אירופה. i24News English מציין כי האיחוד האירופי מתכוון להקל על הגבלות שהוטלו על שיתופי הפעולה המדעיים עם ישראל בעקבות שיחה בין יואב גלנט לקאיה קאלאס.",
+  "common": "כל המקורות מדווחים על פגישה בין שרת החוץ של האיחוד האירופי, קאיה קאלאס, לגורמים ישראליים ועל התייחסויות בנושא עזה וההתנחלויות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יאיר לפיד",
+    "קאיה קאלאס",
+    "יאיר גולן",
+    "האיחוד האירופי",
+    "ישראל",
+    "עזה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 17,
+    "c": 83,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 5,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-78e3-d3e4-adb3-fdeb9ebd0000/22/b2/04a7ccbd4fa594edc30b8abb72da/500981.jpg?precrop=2200,1279,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-78e3-d3e4-adb3-fdeb9ebd0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "שרת החוץ של האיחוד האירופי לצד לפיד: מברכת על תוכניות הממשלה החדשה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-78e3-d3e4-adb3-fdeb9ebd0000",
+      "author": "ליזה רוזובסקי",
+      "published": "2026-12-15T09:17:46+00:00",
+      "angle": "הארץ מתמקד בהתייחסויות של לפיד בנוגע לטרגדיה בעזה ובהכחשת האשמות באפרטהייד.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "סער: לפיד מכיל את עלילות הכזב של נשיאת האיחוד האירופי קאלאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JN0tSSlpNcnM3WDU1OVdLWVR5OXBzUkhFbEtSV2RIbUFzdXNMbHFCS0I3WEJUckJDYzItUG5ha2lIMVlnQUx3a0hMdENCaVdLdWNnYkFRZ3BycDRmdVlzNlI0aFU0M3M?oc=5",
+      "author": "",
+      "published": "2026-12-15T14:48:20+00:00",
+      "angle": "כאן חדשות מתמקדת בטענה כי לפיד 'מכיל' את עמדותיה של שרת החוץ האירופית.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "השר לביטחון פנים יאיר גולן נפגש עם שרת החוץ של האיחוד האירופי קאיה קאלאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399001",
+      "author": "",
+      "published": "2026-12-15T13:32:47+00:00",
+      "angle": "מעריב מתמקד בפגישה בין השר גולן לקאיה קאלאס.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שרת החוץ של האיחוד האירופי לא חזרה בה מההשוואה לאפרטהייד; לפיד: \"היחסים עם אירופה חשובים לנו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/lapid-meets-eu-foreign-policy-chief",
+      "author": "i24NEWS",
+      "published": "2026-12-15T09:30:57+00:00",
+      "angle": "i24NEWS מציג את הפגישה כהזדמנות לפתיחת דף חדש ביחסים בין ישראל לאיחוד האירופי ומציין כי שרת החוץ האירופית לא חזרה בה מהשוואה לאפרטהייד.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "שרת החוץ של האיחוד: \"לשנות את המדיניות של הממשלה הקודמת\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Z01VX1ZBaV9SRldHdnNuSUNZTTVFejF4ajVra0xDY1ItRTE0WGx3S2FCcjJRSDdMeTJkR1E2SURSazlnSE8wMFM2SXJERHNKcTh3RWlhbEowRDA0SWRScVV0Zm56MTIyQ2czcmNaMXhGdDBXRmc?oc=5",
+      "author": "",
+      "published": "2026-12-15T09:16:52+00:00",
+      "angle": "חדשות 13 מתמקד בשינוי המדיניות שהאיחוד האירופי שואף לה.",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "האיחוד האירופי צפוי לבטל הגבלות על שיתוף פעולה מדעי עם ישראל בעקבות פגישה בין לפיד לקאלאס",
+      "title_orig": "EU Moves To Lift Proposed Horizon Europe Curbs On Israel After Lapid-Kallas Meeting - Report",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmg0WUFuZElLcU9rWGF4aV9TcFVCNWJoTktSMlpIb2x0aGZHRjBLSmp2SXZzSHlrRHZMUWYwLTNaZldMMW1tYTBremtUZXU2aDlKOHlCQnI5VTVZTWpFelhUdnFkYVNGUzdWOGN5Qy1rMUZsaWtEVndwWlBGTU9kSVA1eVR1U1hNR2JCYWljWFc3XzF4LWZ6eWpsSU9SN0NLVkwyN0o5bVd2YmNyMXBVTU9fYUprMjh5eHc1TlRBUFl6Vkpha1dWeDd1X2pzMlBhU2FTRG5WVG1VN2s?oc=5",
+      "author": "",
+      "published": "2026-12-15T15:59:00+00:00",
+      "angle": "i24NEWS English מתמקד בהקלת ההגבלות על שיתופי פעולה מדעיים בין ישראל לאיחוד האירופי.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T19:50",
+  "auto": true
+}

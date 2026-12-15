@@ -1,5 +1,127 @@
 [
  {
+  "id": "2026-12-15-kallas-israel-meeting-science-cooperation",
+  "date": "2026-12-15",
+  "url": "https://pozitsia.co.il/story/2026-12-15-kallas-israel-meeting-science-cooperation.html",
+  "title": "קאיה קאלאס נפגשה עם גורמים ישראליים: דיונים על עזה, התנחלויות ושיתוף פעולה מדעי",
+  "tag": "פוליטי · איחוד האירופי",
+  "entities": [
+   "יאיר לפיד",
+   "קאיה קאלאס",
+   "יאיר גולן",
+   "האיחוד האירופי",
+   "ישראל",
+   "עזה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 5,
+   "right": 0
+  },
+  "summary": "שרת החוץ של האיחוד האירופי, קאיה קאלאס, ביקרה בישראל וקיימה פגישות עם שרי ממשלה. בפגישה הודגשה התמיכה בתוכנית השלום של טראמפ ובצורך בהגדלת הסיוע לרצועת עזה. האיחוד האירופי תומך בעמדה לפיה ההתנחלויות בגדה אינן חוקיות, והאיחוד מתכוון להקל על הגבלות שהוטלו על שיתופי פעולה מדעיים עם ישראל.",
+  "frames": {
+   "left": "הארץ מדווח כי לפיד דחה את האשמות באפרטהייד וברצח עם, אך הודה בקיומה של 'טרגדיה אנושית קורעת לב' בעזה. כמו כן, דווח על התייחסות של שרת החוץ האירופית לשלטון אחמד א-שרע בסוריה.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-78e3-d3e4-adb3-fdeb9ebd0000",
+    "published": "2026-12-15T09:17:46+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JN0tSSlpNcnM3WDU1OVdLWVR5OXBzUkhFbEtSV2RIbUFzdXNMbHFCS0I3WEJUckJDYzItUG5ha2lIMVlnQUx3a0hMdENCaVdLdWNnYkFRZ3BycDRmdVlzNlI0aFU0M3M?oc=5",
+    "published": "2026-12-15T14:48:20+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399001",
+    "published": "2026-12-15T13:32:47+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/lapid-meets-eu-foreign-policy-chief",
+    "published": "2026-12-15T09:30:57+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Z01VX1ZBaV9SRldHdnNuSUNZTTVFejF4ajVra0xDY1ItRTE0WGx3S2FCcjJRSDdMeTJkR1E2SURSazlnSE8wMFM2SXJERHNKcTh3RWlhbEowRDA0SWRScVV0Zm56MTIyQ2czcmNaMXhGdDBXRmc?oc=5",
+    "published": "2026-12-15T09:16:52+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYmg0WUFuZElLcU9rWGF4aV9TcFVCNWJoTktSMlpIb2x0aGZHRjBLSmp2SXZzSHlrRHZMUWYwLTNaZldMMW1tYTBremtUZXU2aDlKOHlCQnI5VTVZTWpFelhUdnFkYVNGUzdWOGN5Qy1rMUZsaWtEVndwWlBGTU9kSVA1eVR1U1hNR2JCYWljWFc3XzF4LWZ6eWpsSU9SN0NLVkwyN0o5bVd2YmNyMXBVTU9fYUprMjh5eHc1TlRBUFl6Vkpha1dWeDd1X2pzMlBhU2FTRG5WVG1VN2s?oc=5",
+    "published": "2026-12-15T15:59:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-state-inquiry-commission-october-7th",
+  "date": "2026-12-15",
+  "url": "https://pozitsia.co.il/story/2026-12-15-state-inquiry-commission-october-7th.html",
+  "title": "הקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "הרצוג",
+   "עמית",
+   "נתניהו",
+   "הארץ",
+   "כאן חדשות",
+   "חדשות 13"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "הממשלה החליטה על הקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר. האופוזיציה צפויה שלא להחרים את הוועדה. ראש הממשלה נתניהו כינה את ההחלטה 'ועדת טיוח פוליטית'.",
+  "frames": {
+   "left": "הארץ מציינת שהקמת ועדת החקירה היא צעד ראשון בדרך להפקת לקחים, אך חוששת מהשפעה פוליטית על הרכבה. הכתבה מדגישה את החשיבות של מינוי אנשי מקצוע מתאימים.",
+   "right": "מקור ראשון מציג את ההחלטה כ'ועדת טיוח פוליטית', וכן מציין כי ועדת החקירה צפויה לעלות עשרות מיליוני שקלים בשנה. בחדרי חרדים מתייחס גם הוא למחיר הכלכלי של הוועדה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.premium/000001a2-7547-df23-afba-7fff82200000",
+    "published": "2026-12-15T04:00:08+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrSjFMeTkwRTZ3cTlLY0RKcmh2dHFaTmRkTldNZ0d5YXRoQUdEVlFiQWZ0TEtjTXNOaFlNRkphX1AxRU1ZNHFQZm5tYlotOXlVT3NXdF82empJT0dESGk5OTdIcl9XMzQ?oc=5",
+    "published": "2026-12-15T13:38:18+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50QVl1YktVSThwdXVKakJYNzJFX3ZhYXJoUFJpSkdDMzRGbmhyeWJySUt3Nlg4V1AtczlmbTVPWE9fYWF2V1JqWlpfS0syMWxHNUVaUlVQTE5sV1VBSWVPc01mc2tYQWVKaVV0WmEzT1pMc2pxbW1WaFAxaGs?oc=5",
+    "published": "2026-12-14T14:32:47+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBodElrRHNwbGNVcWN6X29ZdDdkQ201bm84LTV2TGlBazcyUlJ5bThIbGh2ZFljV2lzSlNQTzJmY2dZWS1pd2M4QzBqd2h2aDNmR2JvV2FVLVcyRU5jV3BuXzYyQjd3TGtLVmc?oc=5",
+    "published": "2026-12-14T12:41:23+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lWWlZQjZqa3E5LWwzV09rZFh6cGYwYTUtbENFakcxWGNhcjdmRktjTU5NQzJjNGp4azF0NUlNLV9jY3ZDUkc4dTFVSQ?oc=5",
+    "published": "2026-12-14T10:41:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-15-kriv-replaces-zohar-as-culture-minister",
   "date": "2026-12-15",
   "url": "https://pozitsia.co.il/story/2026-12-15-kriv-replaces-zohar-as-culture-minister.html",
@@ -16,8 +138,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 0,
-   "right": 1
+   "center": 3,
+   "right": 3
   },
   "summary": "גלעד קריב החליף את מיקי זוהר בתפקיד שר התרבות והספורט. השר הנכנס הדגיש את מחויבותו לחופש הביטוי, היצירה, השיוויון והפלורליזם, וסיכם עם השר לביטחון פנים יאיר גולן על פעולה משותפת למיגור הגזענות והאלימות במגרשי הספורט.",
   "frames": {
@@ -42,6 +164,36 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BckFfaDhpUnZSbzZjVXJMcDlyd0lvUmFwY21iWlNaLTR4QndpcHFPdVROaElLRElrY3MxLVZfRUNibThHc19jZm41WUtOQ2V3Sy00ZnNuQjIxeVZjNDl4TFhB?oc=5",
     "published": "2026-12-14T12:06:32+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/culture/films/article/22070276",
+    "published": "2026-12-15T11:45:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018971-חילופי-השרים-כבר-מורגשים-מיקי-זוהר",
+    "published": "2026-12-15T14:18:58+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jZmIxcnVqRUxmcktUV1NEeDQ5U2tuMmtoVzloaDlDWGo1MkZ2UllKakJwcnR2Nm8ya21rejROS2MyS3VYdVAxNGE3NVpoM3dOQXpHSXg1bW9GR1EtZnRJV0lCM3dEQ1E",
+    "published": "2026-12-15T11:44:52+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/culture/culture-minister-cancels-alternative-ofir-ceremony",
+    "published": "2026-12-15T12:03:30+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1heDJSTFJod01LOXAtdU5IX1EzaXF4NDNyaUJ3SVdNUXBhMW56WGcxV1JrMUE2TndJaTZjZm5qWjR0Q2oxV1BBVWRnMnVlc1Rubm1kNkRiMWZwcXpLUy15R0l3",
+    "published": "2026-12-15T13:07:00+00:00"
    }
   ]
  },
@@ -107,7 +259,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 2
   },
@@ -140,6 +292,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92azJRT3ZwVjZXd3BtMEFmVGltcU5CalBhY1hiWVEwNTR0eTJsb0pYZk9rNnF4ZlNXY2Q2X05BbG44X3RDMmlxUVV6dw?oc=5",
     "published": "2026-12-14T21:39:00+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNalZzUEkzZm9yUEhJbFFuYlpZdlZwVGtoSW5PU3NQNTZteC1KMFl4SEtJTE5LUkk5UFBBMEpNMFVpU2VvYkVzbzJ1LUUxYlVheDNhMWF6dFhBMHVrS1NDN0Q1MzFXTnZxcW9XVXJlMHdWY2lOZ3RPbnhCanFKY3ZxSXlpamY5YzFpLWtQM21TcUtGc0MxZ2xWbHNQU1dtUUFFQ2FYYmRZOUF5YkdFY2VaVUpKRTNKS3pidWZmLTBkYVdWUXppbGo5OF9tbHprWk54ODh6V3ZXQkVLRFJPazE1X3d2eUM4RlBUNXFYMDM4UUszX1M3N0trZjV0eDRCanhiN0JoVldSRlRuOHM0X0o3blRaYjRoc0hQdDB0aUJxUUNhVjR5",
+    "published": "2026-12-15T13:38:00+00:00"
    }
   ]
  },
@@ -160,8 +318,8 @@
   "disagreement": 0,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 2
+   "center": 4,
+   "right": 4
   },
   "summary": "נשיא בית המשפט העליון יצחק עמית נפגש עם נשיא המדינה יצחק הרצוג ויו\"ר הכנסת מתן כהנא לדיון בהרכב ועדת החקירה הממלכתית. השניים דנו בחשיבות כינון ועדה שתבטא מגוון רחב של השקפות, והוחלט על התייעצות עם המשנה לנשיא בית המשפט העליון נעם סולברג ומבקר המדינה יוסף אלרון.",
   "frames": {
@@ -204,6 +362,24 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2786934/",
     "published": "2026-12-15T08:22:16+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIT3hvNHhKTlFzTTRCQ2FsTHJnU2g2ZmVScnVSR0RJS1lMNXA5M1R5Qlk4dTYxbHAyekZSSGFWTzVENHk3ZnotekNYMkdST2xuel9ZNk80d3lqZWhLQWpIbnJrSXhWTkE",
+    "published": "2026-12-15T08:13:42+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22061126",
+    "published": "2026-12-14T10:44:07+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018803-ועדת-החקירה-יוצאת-לדרך-יצחק-עמית-יתייעץ",
+    "published": "2026-12-14T10:25:31+00:00"
    }
   ]
  },
@@ -224,8 +400,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 3,
-   "center": 3,
-   "right": 2
+   "center": 6,
+   "right": 3
   },
   "summary": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק להחלשת סמכויות היועץ המשפטי לממשלה. ההצעה עברה ברוב של 59 חברי כנסת מול 40 מתנגדים. החוק נועד לצמצם את סמכויות היועמ\"ש ולגרום לכך שחוות הדעת שלו לא יחייבו את הממשלה.",
   "frames": {
@@ -280,6 +456,30 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018886-הכנסת-אישרה-סופית-זה-החוק-שבוטל-הלילה",
     "published": "2026-12-15T04:27:03+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966047",
+    "published": "2026-12-15T03:30:02+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DRkJqUkp6c2c5MlE2dTluSThjNjNPME1lVG5idFBkWTlTUjhpLXZWcjNhSG1yUU4ySVBzMF9DRUw0LVJqOXRLaU1DUQ",
+    "published": "2026-12-15T05:20:00+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42b0NkeW9EY29FZmRveVoyTmtBVmFhTWN0TGloaEctZjZXb21VTVphMnByd3RkNFdsNmVURHdPYVBhdlo0RmlFSjhManRHcjBIZVk4N283V3JhX2o3Zjd3aFlMX3d3Y3c0",
+    "published": "2026-12-15T05:20:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRnRqbUMyaW5qbERUcTlNRHB1WC1FRjJUOFNFSzYxMU94ZHhIbFNZOFd5NWxsV3QtY0s2bDZIWjZfa2pRbTY1Y1RqZFRDdTdldFpoMVBCLUQ0Q0JVb2MxU3o0SVNORi1mZF9MR253",
+    "published": "2026-12-15T03:30:26+00:00"
    }
   ]
  },
@@ -351,9 +551,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 3,
-   "center": 2,
-   "right": 3
+   "left": 4,
+   "center": 5,
+   "right": 5
   },
   "summary": "פסגת ה-G20 התקיימה בפלורידה בהשתתפות נשיא ארה\"ב דונאלד טראמפ, ונשיא רוסיה ולדימיר פוטין. פוטין הכחיש את ביצועה של פלישה לאוקראינה בנאומו שנמסר באמצעות שיחת וידאו. על סדר היום היו גם מלחמות הסחר והתקדמות הבינה המלאכותית.",
   "frames": {
@@ -408,6 +608,42 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UeVJPOENHdGJQT1JCU1UtNkljckhjR1luU0RjT01yQjkzNXJzOG4yQUNrbXBmZ2lrVWRULWZIZXkxRzNjMnB6cTB3bw",
     "published": "2026-12-15T05:19:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145568",
+    "published": "2026-12-14T02:08:20+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3",
+    "published": "2026-12-15T06:06:34+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaHhqNmxWZF9fZW5mRzdTVFkzYnNIMW9OSlF6Nmw1QnBKa0o3ZWFIZWROOVROUVFfTGJLMDFPcGZwV3J5VXFWaE13T0d4Sy0tbHZKcUFoNlNNMUtsVmY5SURYSXo5TU9fSnN6LS14UUxuME5BdW5sejNzQ0x0bHh1dG9RbkF4NlA5al9ESzdHUnRYR2NEODlsUkJ4bzZ6MnFEUFJfODBRUDRucmlyUFFlVWRNMnpfQ2UzTjhoTUJKS3B0SlV5Z2NaU0d2NUxuMUJwQUJXcFRNZTI4UQ",
+    "published": "2026-12-14T19:48:04+00:00"
+   },
+   {
+    "outlet": "wexaminer",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnB2SXkyaVgwLVRfNGE2QlNBMllFTHpUZlNId0x5UzRSWkh5NmZkWlRVbzZfTHpPaU5zamRQR205SlJyQ1d3RFE3Sm5QbXNSZHE5bzYxeDhVb3VpRnBpMzQtM3g5S0JFRmU2c2lFV2hvajVkTzJpcjJPMlZJZXlQWERIdlZUM0NKN1JLOVJCU3owdEFWLUJpTWN3",
+    "published": "2026-12-14T12:00:00+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uY0t0dktYM2Y4c2otbWNZVFVMTldQTGV0cmRWeVU3YzdHbHF4VFFfTUVWaUdKdGNTZERNOVRGZnFYN3YwNVRRY09jdTI2ZE9xSlVIWmtDNlRJV1ZoazNYeG42X2RTTDlH",
+    "published": "2026-12-14T08:37:00+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+    "published": "2026-12-14T19:35:45+00:00"
    }
   ]
  },
@@ -427,9 +663,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 4
+   "left": 3,
+   "center": 3,
+   "right": 6
   },
   "summary": "ראש הממשלה אייזנקוט פגש משפחות שכולות מהאסון ב-7 באוקטובר והתחייב לנקוט בפעולות כנגד הגורמים שאחריו. מחאות של משפחות שכולות התקיימו מול הממשלה, ומשפחות נוספות הביעו ביקורת על ועדת החקירה.",
   "frames": {
@@ -472,6 +708,42 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/politics/gaza-border-residents-welcome-state-inquiry-ben",
     "published": "2026-12-14T17:31:58+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/000001a2-73a4-d6e4-a3e3-73bf9d520000",
+    "published": "2026-12-14T09:41:22+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018767-משפחות-שכולות-חסמו-את-גולדקנופף-מכרת-את",
+    "published": "2026-12-14T07:39:18+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2785845/",
+    "published": "2026-12-14T07:42:37+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712620/",
+    "published": "2026-12-14T16:30:35+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53RjJ0NnVjRmszY1JQSHByRFVYbUQzVDZGdlpFUVl5ZUF6eng0aHNmMHNlakJsS2prTjFYYzJVTkNNNFgwR3RjLWREOUdLbW9LUDc2WDNNR0xRdVNsRnZjZVEyWlJRaU1GSGt6UV80M3JCanhRLUE",
+    "published": "2026-12-14T18:22:43+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1398546",
+    "published": "2026-12-14T10:53:47+00:00"
    }
   ]
  },
@@ -493,7 +765,7 @@
   "coverage": {
    "left": 2,
    "center": 5,
-   "right": 2
+   "right": 3
   },
   "summary": "ממשל ארה\"ב אישר עסקה למכירת עד 48 מטוסים מסוג F-35 לסעודיה, בעסקה המוערכת ביותר מ-24.3 מיליארד דולר. סעודיה תהיה המדינה השנייה במזרח התיכון אחרי ישראל שתקבל את המטוסים המתקדמים. הממלכה חתמה על שלב מקדים לפני פתיחת משא ומתן עם לוקהיד מרטין.",
   "frames": {
@@ -554,6 +826,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/rk4t1stgql",
     "published": "2026-12-14T17:08:58+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/saudi-arabia-f35-deal-lockheed-martin",
+    "published": "2026-12-14T17:28:22+00:00"
    }
   ]
  },
@@ -574,7 +852,7 @@
   "disagreement": 0,
   "coverage": {
    "left": 3,
-   "center": 7,
+   "center": 9,
    "right": 5
   },
   "summary": "המלך מוחמד השישי הודיע על מינויה של זיינב בנתהילה לשגרירת מרוקו הראשונה בישראל. ראש הממשלה גדי איזנקוט ושר החוץ יאיר לפיד ברכו על המינוי, ואמרו כי היא מהווה הזדמנות לחיזוק היחסים בין שתי המדינות. מאז 2020 מפעילה מרוקו משרד קישור בישראל.",
@@ -672,6 +950,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSlo2dkhTRGJxMmUwWlBCOHVqQnNTUUhiUmZVclVMcFNuTDBKV3hva1ctakw1czg1NDFBOVp3NEsycDkxTV9fTlhfT2xaVnlFVXk2N2diYWFoZ3JuQUtoWmFqZ2ZLckdNX1RKYVVkSVRQXy12eFpmWllISk1GcE5td1E3cjdLYlhCbnBNTkFOX1JFVDNDVEtXR0tTLXFGMlpGWWNtWHRfZ2Zkc2Yyb2hqMjRJekltV2c",
     "published": "2026-12-14T20:16:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EYVotOTZUanAzenFLMmVzcU1pc05WanJmSFZjRExKZEk2TkplLXhER1A3VnNlMEItVXJIUURsVk1FQ241YkotVF9VV1ZnS3RyWldQMFltNHhUYVk1b3J6X1NfeE5OZ21Kejk4bEZIODlSNXJaT3c",
+    "published": "2026-12-14T19:49:25+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/morocco-embassy-israel-upgrade",
+    "published": "2026-12-14T19:50:43+00:00"
    }
   ]
  },
@@ -750,7 +1040,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "הממשלה אישרה את מינוי 7 סגני שרים, ביניהם יעקב אשר (יהדות התורה) לסגן שר הפנים וברוריה נעים ארמן (ישראל ביתנו) לסגנית שרת האוצר. הממשלה גם אישרה הרכבים לוועדת השרים לענייני חקיקה ולענייני שב\"כ, ושניים מחברי הכנסת התפטרו במסגרת החוק הנורווגי.",
   "frames": {
@@ -787,6 +1077,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1hObERzdkxUTGFXNHppQ1RleEtCdFNjUHAyYUhGdjhKbXNnUXZidm9Yekc1cVFpYjFlLW1tVXBwTDZFNXhyN2J4WUtuNDRSNGcxN0U5ZDNaeUtYbnExcnBjemx0dnA5a2VaVDZRcGpmcDE1b0hNcUszV2tfTnlYY3JBd0tRWDM2c1E",
     "published": "2026-12-14T13:27:18+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22058267",
+    "published": "2026-12-13T20:44:30+00:00"
    }
   ]
  },
@@ -988,7 +1284,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "ממשלת ישראל בראשות גדי איזנקוט אישרה מינוי של שבעה סגני שרים, לאחר ביקורת ציבורית ווויתור של שלוש חברות כנסת על התפקיד. העלות השנתית להפעלת לשכות הסגנים מוערכת בכ-3.5 מיליון שקל בשנת 2027.",
   "frames": {
@@ -1049,6 +1345,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTZDdsMWFRZFpkdWh1QTdSTEFIUGpuZEwxYWdFdDJpVWFjUUhYMF96TF9MdVpfOXVSZXRreW5YRk1lMXNXN3VrMzZKVQ",
     "published": "2026-12-14T07:12:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52UWkwa2hGUEZGSE1INF8ya3hFUU8yZzRQT3JwUkFpZHRYSWFJd3UxdmpndnlSNGx1Z0ZKMTF1b0dRa3p1NU9LM1lsZzk0ME00ZDk3Rk5TeHBXclNNOU1kZFpJNA",
+    "published": "2026-12-13T07:55:19+00:00"
    }
   ]
  },
@@ -1068,7 +1370,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 5
   },
@@ -1113,6 +1415,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKZ2FoVDVtcE1UelpIMVBTSUxab2JwZ3pPTHNSS2w5U3A3TjVzTDVLRlhzcjR6SmIwSUZhWmNkUXFlZFdfMmdYcG9VOFYxQnhxNGk5dFJNbUp4X21wV0RuVThOX2ZTcE9zVy1jOA",
     "published": "2026-12-12T02:32:17+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdExHNV9LelhvY1dWRE1LUHZ5QnpCYjAwSmVqdlF3R2VtdTlRa055NUhOcklVdEczb3BOR3pUcmFEV2dKSUVwcVc2SnJSMG1uTlJSMEtxM3lJZTFLMXIwdmZWc1NlR3N1cnRZRF9UcnBkZGxfVG9VWTZTQ2RmZFpneUY5Tkc2dUI1UnFOZVJwa051c0RuNWt3SElMeWcwejdJU0R3aFZhcXB5ekpZczJkbWdiNExUcHZ3QUFPQldoMlctVV9YUXJBd2JrdUZ3MGFYcGc",
+    "published": "2026-12-15T05:16:10+00:00"
    }
   ]
  },
@@ -1133,7 +1441,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 3,
-   "center": 3,
+   "center": 4,
    "right": 2
   },
   "summary": "תומכי חיזבאללה חסמו דרכים סביב הבנק המרכזי של לבנון. המוטיבציה לחסימה היא התנגדות להחלטה של ממשלת לבנון לפתוח תיק נגד הארגון בנוגע להברחת אמצעי לחימה. ראש בנק הלבנון הביע חשש מהשפעת ההפגנות על יציבות כלכלית.",
@@ -1189,6 +1497,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIb0N2SmtPVHd1NDJId19XSE1VVFk3WFdmemM1WU1IMG8tdHhXU0gwY2JLbTdSa1JmQXA4LUdSVlpOZTNYWHU4bVR0cjBQcHhJZnJXMDVqY0lUYVk",
     "published": "2026-12-15T00:45:36+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1397867",
+    "published": "2026-12-12T14:37:37+00:00"
    }
   ]
  },
@@ -1209,8 +1523,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 2,
-   "right": 5
+   "center": 3,
+   "right": 6
   },
   "summary": "ארגון צבא השחרור האיסלאמי האיראני (IRGC) טען היום כי תכנן מרכז תקשורת של מל״ט אמריקאי בכווית. צבא כווית מסר כי מערכות ההגנה האווירית שלה הגיבו לאיום מיירט בלתי מזוהה, אך לא סיפק פרטים נוספים.",
   "frames": {
@@ -1271,6 +1585,18 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
     "published": "2026-12-14T06:49:02+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUVyeDNXV0c1ZW5UNDFvNjFCNHQxV1JLVzV6amhnSkdpUnNjdzBibExpdzBoMDNIT1pCdzhzUFltSzBqZ1BtS3JfSG16aENYdTViZnZkUjBNTFhaTnVueThfU1puaFgtTnpxdGdTMEZGVGxqUUlVUHRxQnFnZEVPUndHd0w2Qk42SnUtWWpueEFwMXd2TnlidkR3R3pLdUJSeGFoZl9na0RSN25fSGhBZFlSQzBWelczYXc",
+    "published": "2026-12-14T12:15:44+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KNWp0ZlRYVGRmRFNZZG9jQ09xQzJjWDNEalBia0lDVWhGN1pnR2R0SkI0WU41Tl9YRTk4OVlpenR5cWtOVndOQlBXa05RaHR0V0p5T0xRcGZIRVIzWkpsdVFUdk9kdE5H",
+    "published": "2026-12-14T07:06:25+00:00"
    }
   ]
  },
@@ -1290,9 +1616,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 3,
-   "right": 3
+   "right": 5
   },
   "summary": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ בשבוע הבא באחוזתו במאר-א-לאגו בפלורידה. הפגישה תתקיים לקראת סוף השנה, והנושאים שצפויים לעלות הם חשיבות הברית האסטרטגית בין ישראל לארה\"ב, התמודדות עם איום איראן וסוגיות נוספות.",
   "frames": {
@@ -1347,6 +1673,24 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018735-מהר-מהצפוי-איזנקוט-וטראמפ-במגעים-לפגישה",
     "published": "2026-12-13T17:33:53+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2787328/",
+    "published": "2026-12-15T15:55:31+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbVlhSWdud29oZDlqc2V5REktMFhyRHQ0djB0T2ZDWEhkRHVmTzY1X3NVUXRzblEtRVA4YTh2VUJyd2pKMUlONzI5RV9BLXBNZTRvMjBxdGpyZC1rMmF1ei1WNHpoSTJnUzFuRHJaSUFsRDQtWVo4S1J5WWlJYkt0TjJhNXFqc3ROSFliZFM1RnU1al8xUklRU3NjT0RsNzhkcDlxQU1sMGN3NExmVy1KR1lXR1RERXhBTDhBZUtoTUsxNXlabHJDZm5Vc2dCOFJtZmE4SnJpemJuM0JrSmJzWEp6RVh6aktxaWd5VGZMYlJEUXBWaC12bktB",
+    "published": "2026-12-15T15:58:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918312",
+    "published": "2026-12-15T15:49:27+00:00"
    }
   ]
  },
@@ -1629,7 +1973,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
    "right": 5
   },
@@ -1686,6 +2030,12 @@
     "lean": "right",
     "link": "https://nypost.com/2026/12/12/world-news/zelensky-invites-trump-to-ukraine-again-hits-back-at-rubios-ungrateful-criticism/",
     "published": "2026-12-12T18:09:25+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+    "published": "2026-12-15T16:15:11+00:00"
    }
   ]
  },
@@ -2111,7 +2461,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 6,
    "right": 8
   },
@@ -2216,6 +2566,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1838681/",
     "published": "2026-12-11T11:21:57+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMU5PZEJwbnZJYlZEUmVsbUN6WUU3VlpZRTVUeXUxWmZWWW4xazQ3RWNDTlN6R0lONUUzTk10bkY5Xy1zRGJucTRGSGtmVERKbjBjNnFmZ2RVZkdXbHo5YXFGV3F3cjdobzQ3T3JqR1ladlRXRjNSN3doYTZYalk2STkwWmJwajdHanlmU0hxZWp2UlA4OHZoSFhzbkIzVjdiOG9uV2xPbTlBWWM",
+    "published": "2026-12-13T16:24:00+00:00"
    }
   ]
  },

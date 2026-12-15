@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 22,
-    "c": 22,
-    "r": 56,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
       "left": 2,
-      "center": 2,
-      "right": 5
+      "center": 3,
+      "right": 6
     }
   },
   "image": {
@@ -136,10 +136,32 @@
       "published": "2026-12-14T06:49:02+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "thenational",
+      "title": "ראש ממשלת עיראק מתחיל ביקור בכווית על רקע התקיפה האיראנית",
+      "title_orig": "Iraqi Prime Minister begins visit to Kuwait amid Iranian attacks",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUVyeDNXV0c1ZW5UNDFvNjFCNHQxV1JLVzV6amhnSkdpUnNjdzBibExpdzBoMDNIT1pCdzhzUFltSzBqZ1BtS3JfSG16aENYdTViZnZkUjBNTFhaTnVueThfU1puaFgtTnpxdGdTMEZGVGxqUUlVUHRxQnFnZEVPUndHd0w2Qk42SnUtWWpueEFwMXd2TnlidkR3R3pLdUJSeGFoZl9na0RSN25fSGhBZFlSQzBWelczYXc",
+      "author": "",
+      "published": "2026-12-14T12:15:44+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"הסלמה מסוכנת\": איראן טוענת כי השמידה מרכז שליטה אמריקני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KNWp0ZlRYVGRmRFNZZG9jQ09xQzJjWDNEalBia0lDVWhGN1pnR2R0SkI0WU41Tl9YRTk4OVlpenR5cWtOVndOQlBXa05RaHR0V0p5T0xRcGZIRVIzWkpsdVFUdk9kdE5H",
+      "author": "",
+      "published": "2026-12-14T07:06:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-15T14:05",
-  "backfilled_at": "2026-12-15T14:05"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-15-state-inquiry-commission-october-7th",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T19:42",
+  "title": "הקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר",
+  "tag": "פוליטי · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "הממשלה החליטה על הקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר. האופוזיציה צפויה שלא להחרים את הוועדה. ראש הממשלה נתניהו כינה את ההחלטה 'ועדת טיוח פוליטית'.",
+  "summary_left": "הארץ מציינת שהקמת ועדת החקירה היא צעד ראשון בדרך להפקת לקחים, אך חוששת מהשפעה פוליטית על הרכבה. הכתבה מדגישה את החשיבות של מינוי אנשי מקצוע מתאימים.",
+  "summary_right": "מקור ראשון מציג את ההחלטה כ'ועדת טיוח פוליטית', וכן מציין כי ועדת החקירה צפויה לעלות עשרות מיליוני שקלים בשנה. בחדרי חרדים מתייחס גם הוא למחיר הכלכלי של הוועדה.",
+  "summary_center_frame": "הכתבות בכאן חדשות ובחדשות 13 מדווחות על ההתפתחויות באופן עובדתי, תוך ציון התייחסות נתניהו.",
+  "common": "כל המקורות מדווחים על הקמת הוועדה והתייחסויות שונות אליה מצד גורמים פוליטיים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "הרצוג",
+    "עמית",
+    "נתניהו",
+    "הארץ",
+    "כאן חדשות",
+    "חדשות 13"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 20,
+    "c": 40,
+    "r": 40,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-7547-df23-afba-7fff82200000/e9/4a/be39aed849e190b8292c8e0817b1/452209.jpg?precrop=2400,1395,x0,y106&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.premium/000001a2-7547-df23-afba-7fff82200000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "הציבור מצפה בצדק מוועדת החקירה הממלכתית להגיע למסקנות אישיות. אל לה לאכזב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.premium/000001a2-7547-df23-afba-7fff82200000",
+      "author": "מרדכי קרמניצר",
+      "published": "2026-12-15T04:00:08+00:00",
+      "angle": "הארץ מדגישה את החשש מהפוליטיזציה של הוועדה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "האופוזיציה לא צפויה להחרים את ועדת החקירה הממלכתית לטבח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrSjFMeTkwRTZ3cTlLY0RKcmh2dHFaTmRkTldNZ0d5YXRoQUdEVlFiQWZ0TEtjTXNOaFlNRkphX1AxRU1ZNHFQZm5tYlotOXlVT3NXdF82empJT0dESGk5OTdIcl9XMzQ?oc=5",
+      "author": "",
+      "published": "2026-12-15T13:38:18+00:00",
+      "angle": "כאן חדשות מדווחת על כך שהאופוזיציה צפויה שלא להחרים את הוועדה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "הרצוג ועמית יתייעצו על ועדת 7.10; איזנקוט: יינקטו צעדים קשים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50QVl1YktVSThwdXVKakJYNzJFX3ZhYXJoUFJpSkdDMzRGbmhyeWJySUt3Nlg4V1AtczlmbTVPWE9fYWF2V1JqWlpfS0syMWxHNUVaUlVQTE5sV1VBSWVPc01mc2tYQWVKaVV0WmEzT1pMc2pxbW1WaFAxaGs?oc=5",
+      "author": "",
+      "published": "2026-12-14T14:32:47+00:00",
+      "angle": "חדשות 13 מדווחות על התייעצות הרצוג ועמית בנושא הוועדה.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "נתניהו על הקמת ועדת החקירה: \"ועדת טיוח פוליטית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBodElrRHNwbGNVcWN6X29ZdDdkQ201bm84LTV2TGlBazcyUlJ5bThIbGh2ZFljV2lzSlNQTzJmY2dZWS1pd2M4QzBqd2h2aDNmR2JvV2FVLVcyRU5jV3BuXzYyQjd3TGtLVmc?oc=5",
+      "author": "",
+      "published": "2026-12-14T12:41:23+00:00",
+      "angle": "מקור ראשון מציגים את ההחלטה כ'ועדת טיוח פוליטית'.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "עשרות מיליוני שקלים בשנה: זה המחיר של ועדת החקירה הממלכתית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lWWlZQjZqa3E5LWwzV09rZFh6cGYwYTUtbENFakcxWGNhcjdmRktjTU5NQzJjNGp4azF0NUlNLV9jY3ZDUkc4dTFVSQ?oc=5",
+      "author": "",
+      "published": "2026-12-14T10:41:00+00:00",
+      "angle": "בחדרי חרדים מתייחסים למחיר הכלכלי של הוועדה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T19:50",
+  "auto": true
+}

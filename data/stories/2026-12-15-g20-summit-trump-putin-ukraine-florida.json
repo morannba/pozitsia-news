@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 38,
-    "c": 24,
-    "r": 38,
+    "l": 29,
+    "c": 35,
+    "r": 36,
     "count": {
-      "left": 3,
-      "center": 2,
-      "right": 3
+      "left": 4,
+      "center": 5,
+      "right": 5
     }
   },
   "image": {
@@ -125,10 +125,76 @@
       "published": "2026-12-15T05:19:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "טראמפ לקראת פסגת ה-G20: המנהיגים יתייחסו לפוטין בכבוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1145568",
+      "author": "",
+      "published": "2026-12-14T02:08:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "פסגת ה-G20 נפתחה: מנהיגים חלוקים לגבי המלחמה באוקראינה והסחר הבינלאומי",
+      "title_orig": "G20 summit opens with leaders divided on Ukraine war, international trade",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTzBQeS0xa2I5bGVDZTgwbEpMOENnQldVMkRDR1pWUDZGZ3lXdVg4d2lMdjh0Q19vR0tXMVlGT0duQWFzNWNKS3Z0cmZUWGFRRkhYbnU2YmZmeUNzLXp3UzFDQmJSRmJQSFozSllDc0FKRjFVVDlGd1lYN0F0NmVkc3JMaExBNi1qLXBBenZNSW5RUk1yR01aWklZWFMxNHY5X1hIVElyUUpPM1Z0ZjJia3NKVVXSAboBQVVfeXFMTmJ1cVlwRDBlRkZxb1VmNG1QTHBKaUc4N25OZ21ITVJCcmZlZGJFU0hDZVptcDd3T09KYV9CdWpWMXVNejItMEFCck5KNTBxQ1YxVlN1Tkd3QWdIMUFoS1pzemNMaWpOWXFBMWxxejRET2xPR2I4TUxNUHFfUU1wU0ZBbDhLOS1UNlBmY2E5MlpobVNuLWxIVmkwekFrWGFtRXBOVFVOVE9nVm5pSUwtRkZjUWNWN1RBYUl3",
+      "author": "",
+      "published": "2026-12-15T06:06:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "טראמפ: פסגת G20 מתמקדת בעיקר 'בשקט' תוך הכרזה על הפסקת אש חדשה באוקראינה",
+      "title_orig": "Trump says G20 summit is focusing on 'mostly peace' as he announces new Ukraine ceasefire",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaHhqNmxWZF9fZW5mRzdTVFkzYnNIMW9OSlF6Nmw1QnBKa0o3ZWFIZWROOVROUVFfTGJLMDFPcGZwV3J5VXFWaE13T0d4Sy0tbHZKcUFoNlNNMUtsVmY5SURYSXo5TU9fSnN6LS14UUxuME5BdW5sejNzQ0x0bHh1dG9RbkF4NlA5al9ESzdHUnRYR2NEODlsUkJ4bzZ6MnFEUFJfODBRUDRucmlyUFFlVWRNMnpfQ2UzTjhoTUJKS3B0SlV5Z2NaU0d2NUxuMUJwQUJXcFRNZTI4UQ",
+      "author": "",
+      "published": "2026-12-14T19:48:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "טראמפ הוא חברו של פוטין? ידידים לא תופסים את הטנקים אחד של השני",
+      "title_orig": "Trump is Putin’s buddy? Friends don’t seize each other’s tankers",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMnB2SXkyaVgwLVRfNGE2QlNBMllFTHpUZlNId0x5UzRSWkh5NmZkWlRVbzZfTHpPaU5zamRQR205SlJyQ1d3RFE3Sm5QbXNSZHE5bzYxeDhVb3VpRnBpMzQtM3g5S0JFRmU2c2lFV2hvajVkTzJpcjJPMlZJZXlQWERIdlZUM0NKN1JLOVJCU3owdEFWLUJpTWN3",
+      "author": "",
+      "published": "2026-12-14T12:00:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "\"יבואו, יקשיבו לטראמפ, יחייכו ויעזבו\": פסגת מנהיגי ה-G20 נפתחת במיאמי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uY0t0dktYM2Y4c2otbWNZVFVMTldQTGV0cmRWeVU3YzdHbHF4VFFfTUVWaUdKdGNTZERNOVRGZnFYN3YwNVRRY09jdTI2ZE9xSlVIWmtDNlRJV1ZoazNYeG42X2RTTDlH",
+      "author": "",
+      "published": "2026-12-14T08:37:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "פוטין טוען במאמר שנאוצר אינו פלישה כשאורנסטיין קורא לו 'לסיים את ההרג עכשיו'",
+      "title_orig": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
+      "author": "",
+      "published": "2026-12-14T19:35:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-15T13:49",
-  "backfilled_at": "2026-12-15T13:49"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

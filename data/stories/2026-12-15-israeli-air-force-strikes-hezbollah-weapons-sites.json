@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 40,
+    "c": 20,
+    "r": 40,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
       "right": 2
     }
@@ -81,8 +81,21 @@
       "published": "2026-12-14T21:39:00+00:00",
       "angle": "בחדרי חרדים מדווח על התקיפה כפעולה צבאית.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "צה\"ל ערך תרגיל רחב היקף בדרום לבנון לתרחיש של התקפת פתע מצד חיזבאללה",
+      "title_orig": "IDF holds major drill in southern Lebanon simulating surprise Hezbollah attack",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNalZzUEkzZm9yUEhJbFFuYlpZdlZwVGtoSW5PU3NQNTZteC1KMFl4SEtJTE5LUkk5UFBBMEpNMFVpU2VvYkVzbzJ1LUUxYlVheDNhMWF6dFhBMHVrS1NDN0Q1MzFXTnZxcW9XVXJlMHdWY2lOZ3RPbnhCanFKY3ZxSXlpamY5YzFpLWtQM21TcUtGc0MxZ2xWbHNQU1dtUUFFQ2FYYmRZOUF5YkdFY2VaVUpKRTNKS3pidWZmLTBkYVdWUXppbGo5OF9tbHprWk54ODh6V3ZXQkVLRFJPazE1X3d2eUM4RlBUNXFYMDM4UUszX1M3N0trZjV0eDRCanhiN0JoVldSRlRuOHM0X0o3blRaYjRoc0hQdDB0aUJxUUNhVjR5",
+      "author": "",
+      "published": "2026-12-15T13:38:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

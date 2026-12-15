@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 38,
-    "c": 37,
+    "l": 25,
+    "c": 50,
     "r": 25,
     "count": {
       "left": 3,
-      "center": 3,
-      "right": 2
+      "center": 6,
+      "right": 3
     }
   },
   "image": {
@@ -125,8 +125,54 @@
       "published": "2026-12-15T04:27:03+00:00",
       "angle": "הסרוגים מתארים את האירוע כביטול של מהלך במערכת המשפט.",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "הכנסת אישרה סופית את ביטול החוק להחלשת היועמ\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966047",
+      "author": "",
+      "published": "2026-12-15T03:30:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "אושר סופית: הכנסת ביטלה את חוק היועץ המשפטי לממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DRkJqUkp6c2c5MlE2dTluSThjNjNPME1lVG5idFBkWTlTUjhpLXZWcjNhSG1yUU4ySVBzMF9DRUw0LVJqOXRLaU1DUQ",
+      "author": "",
+      "published": "2026-12-15T05:20:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "הכנסת ביטלה את החוק להחלשת היועמ\"שית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42b0NkeW9EY29FZmRveVoyTmtBVmFhTWN0TGloaEctZjZXb21VTVphMnByd3RkNFdsNmVURHdPYVBhdlo0RmlFSjhManRHcjBIZVk4N283V3JhX2o3Zjd3aFlMX3d3Y3c0",
+      "author": "",
+      "published": "2026-12-15T05:20:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק לפיצול תפקיד היועמ\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kRnRqbUMyaW5qbERUcTlNRHB1WC1FRjJUOFNFSzYxMU94ZHhIbFNZOFd5NWxsV3QtY0s2bDZIWjZfa2pRbTY1Y1RqZFRDdTdldFpoMVBCLUQ0Q0JVb2MxU3o0SVNORi1mZF9MR253",
+      "author": "",
+      "published": "2026-12-15T03:30:26+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }

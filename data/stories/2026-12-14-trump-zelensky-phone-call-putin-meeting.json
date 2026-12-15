@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 13,
-    "r": 62,
+    "l": 33,
+    "c": 11,
+    "r": 56,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 1,
       "right": 5
     }
@@ -125,10 +125,21 @@
       "published": "2026-12-12T18:09:25+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "טראמפ דורש מזלנסקי ופוטין \"להתקדם\" לסיום המלחמה באוקראינה לאחר שמובילי מדינות G20 גינו את פוטין – דיווח חיה",
+      "title_orig": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+      "lang": "en",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "author": "",
+      "published": "2026-12-15T16:15:11+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-14T09:29",
   "auto": true,
-  "updated_at": "2026-12-15T03:17",
-  "backfilled_at": "2026-12-15T13:49"
+  "updated_at": "2026-12-15T19:40",
+  "backfilled_at": "2026-12-15T19:40"
 }
