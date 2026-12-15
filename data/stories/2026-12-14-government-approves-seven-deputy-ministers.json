@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 30,
-    "r": 50,
+    "l": 18,
+    "c": 37,
+    "r": 45,
     "count": {
       "left": 2,
-      "center": 3,
+      "center": 4,
       "right": 5
     }
   },
@@ -147,10 +147,21 @@
       "published": "2026-12-13T07:55:19+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "המזכיר צבאי הודח, שגריר מונה ושרים חדשים: השבוע הראשון של ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kaEpUMVBSa2N6QzVNVlRBMUIyTmFnOTVyRktfOG5CNW5tN251YURJYmJoMkhVcnNwT2lmZkxMOUNsQ0FBVUVWM3JIMTFZNTRFYWY3U0szei12bEhxZ2VJQ3FzTXZTU1ZKZVZoZkJZdVpYaDlwMHc",
+      "author": "",
+      "published": "2026-12-13T18:02:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T19:40",
-  "backfilled_at": "2026-12-15T19:40"
+  "updated_at": "2026-12-15T22:41",
+  "backfilled_at": "2026-12-15T22:41"
 }

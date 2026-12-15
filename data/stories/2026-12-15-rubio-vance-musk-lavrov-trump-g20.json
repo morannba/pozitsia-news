@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-15-rubio-vance-musk-lavrov-trump-g20",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T22:48",
+  "title": "סנאטורים אמריקנים ומאסק נצפו עם לברוב בארוחת ערב שאירח טראמפ",
+  "tag": "פוליטיקה · ארה\"ב · רוסיה",
+  "arena": "ארה\"ב | רוסיה ואוקראינה",
+  "summary_center": "תמונות מראות את הסנאטורים מרקו רוביו וג'יי.די. ואנס, יחד עם אילון מאסק, משוחחים עם שר החוץ הרוסי סרגיי לברוב בארוחת ערב שאירח הנשיא טראמפ במאר-א-לאגו. האירוע עורר תגובות רבות.",
+  "summary_left": "התמונות עוררו מחלוקת, והובילו את טראמפ לקצר את יום הפגישות השני בועידת ה-G20. הכתבות מציינות כי לברוב הגיע לועידה לאחר שפוטין סירב להזמנה.",
+  "summary_right": "רוסיה פרסמה תמונות של הפגישה. הכתבות מציינות את התגובה הרוסית לפעולות המדיניות.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: מתמקד בתמונות ובתוצאות שלהן על סדר היום של ועידת ה-G20. הכתבות מציינות את הפגישה כעובדה מוגבלת.",
+  "common": "כל המקורות מדווחים על התמונה של לברוב עם רוביו, ואנס ומאסק בארוחת הערב שאירח טראמפ.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מרקו רוביו",
+    "ג'יי.די. ואנס",
+    "אילון מאסק",
+    "סרגיי לברוב",
+    "דונלד טראמפ",
+    "רוסיה"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 50,
+    "c": 25,
+    "r": 25,
+    "count": {
+      "left": 2,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/12/15/us/15g20-live-russia-rubio/15g20-live-russia-rubio-mediumSquareAt3X.png",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "רוביו, ואנס ומוסק השתתפו במסיבה עם לברוב באירוע שאירח טראמפ",
+      "title_orig": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+      "author": "Edward Wong",
+      "published": "2026-12-15T19:56:31+00:00",
+      "angle": "הכתבה מתמקדת במחלוקת הפוליטית ובקיצור יום הפגישות השני.",
+      "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "טראמפ מנסה להחזיר את פסגת ה-G20 למסלולה לאחר מחלוקת סביב לברוב",
+      "title_orig": "Trump scrambles to get G20 summit back on track after Lavrov controversy",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+      "author": "Andrew Roth Global affairs correspondent",
+      "published": "2026-12-15T19:16:15+00:00",
+      "angle": "הכתבה מתמקדת בתגובה הרוסית לפעולות המדיניות ובקיצור יום הפגישות השני.",
+      "kind": "news"
+    },
+    {
+      "source": "wsj",
+      "title": "פגישה בין בכירים בבית טראמפ עם לברוב הפכה לשיחת היום בפסגת ה-G20",
+      "title_orig": "Top Trump Officials Schmoozing With Lavrov Is the G-20’s Viral Moment",
+      "lang": "en",
+      "link": "https://www.wsj.com/politics/policy/top-trump-officials-schmoozing-with-lavrov-is-the-g-20s-viral-moment-3a870833?mod=rss_worldnews",
+      "author": "Damian Paletta",
+      "published": "2026-12-15T18:55:00+00:00",
+      "angle": "הכתבה מתמקדת בפגישה עצמה ובתגובות שהיא עוררה.",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "רוסיה מתגאה בתמונות של לברוב מצחקק עם ואנס ורוביו בפסגת ה-G20",
+      "title_orig": "Russia gloats as JD Vance, Marco Rubio yuk it up with Sergey Lavrov at G20 summit",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/15/us-news/russia-gloats-as-jd-vance-marco-rubio-yuk-it-up-with-sergey-lavrov-at-g20-summit/",
+      "author": "Ryan King, Emily Goodin",
+      "published": "2026-12-15T19:01:50+00:00",
+      "angle": "הכתבה מדגישה את התגובה הרוסית לפעולות המדיניות והתייחסות לתמונה כניצחון.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T22:49",
+  "auto": true
+}

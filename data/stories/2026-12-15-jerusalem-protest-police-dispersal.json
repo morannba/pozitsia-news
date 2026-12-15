@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-15-jerusalem-protest-police-dispersal",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T22:45",
+  "title": "מפגינים חרדים חסמו כניסה לירושלים, משטרה פעלה לפיזור – דיווח",
+  "tag": "חדשות · ירושלים",
+  "arena": "ישראל",
+  "summary_center": "מאות מפגינים חרדים חסמו את הכניסה לירושלים במחאה נגד הממשלה. כוחות משטרה ומג\"ב פעלו לפזר את ההפגנה, תוך שימוש באמצעים לפיזור הפרות סדר כמו מכת\"ז, ונעצר מפגין אחד בחשד שתקף שוטרת.",
+  "summary_left": "",
+  "summary_right": "המפגינים חסמו את הכניסה לירושלים כחלק מהמחאה נגד הממשלה. לטענת המשטרה, מפגינים השליכו חפצים.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על חסימת הכניסה לירושלים על ידי מפגינים חרדים ועל פעולת המשטרה לפיזור ההפגנה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ירושלים",
+    "משטרת ישראל",
+    "הממשלה",
+    "מג\"ב",
+    "שוטרת"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.srugim.co.il/cdn-cgi/image/format=jpeg,fit=cover,width=1200,height=675,quality=85/2026/12/15/c1900b70-f8c3-11f1-b9b6-2fd5cd5c3980__h3693_w5540.jpg",
+    "credit": "סרוגים",
+    "credit_link": "https://www.srugim.co.il/101019008-מחאה-בירושלים-המשטרה-מפעילה-מכתז-מפגין"
+  },
+  "sources": [
+    {
+      "source": "srugim",
+      "title": "עימותים בירושלים: המשטרה הפעילה מכת\"ז, מפגין נעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019008-מחאה-בירושלים-המשטרה-מפעילה-מכתז-מפגין",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-15T20:14:25+00:00",
+      "angle": "הכתבה מתמקדת בפיזור ההפגנה על ידי המשטרה ובמעצר מפגין.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "המחאה בכניסה לירושלים: המשטרה מפעילה מכת\"ז, מפגין נעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146027",
+      "author": "",
+      "published": "2026-12-15T20:03:43+00:00",
+      "angle": "הכתבה מתמקדת בפעולת כוחות הביטחון לפיזור ההפגנה ולטענתם על תקיפת עוברי אורח.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "פעילי ימין מפגינים נגד הממשלה וחוסמים את הכניסה לירושלים | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxNTJJcFpkLUpuVGs0MHBkM1UwM1JzeWlVVmFvQnpYYlRCQkpydXhwNXF0d0dQd0pHVm5FVG9EYUJWa3VCWW5SRzU5SQ?oc=5",
+      "author": "",
+      "published": "2026-12-15T19:27:00+00:00",
+      "angle": "הכתבה מתייחסת למפגינים כ'פעילי ימין'.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "מאות מוחים חוסמים את הכניסה לירושלים",
+      "title_orig": "Hundreds of anti-government protesters block entrance to Jerusalem",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700524",
+      "author": "",
+      "published": "2026-12-15T19:55:52+00:00",
+      "angle": "הכתבה מתארת את האירוע כחסימת דרכים על ידי מוחים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T22:49",
+  "auto": true
+}

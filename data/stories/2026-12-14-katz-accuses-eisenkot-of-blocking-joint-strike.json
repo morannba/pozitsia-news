@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 15,
-    "r": 71,
+    "l": 12,
+    "c": 13,
+    "r": 75,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-15T05:16:10+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "ישראל כ\"ץ נגד איזנקוט: \"ההודעה שעלה בידו סינדלה תקיפה באיראן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146024",
+      "author": "",
+      "published": "2026-12-15T19:52:57+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T19:40",
-  "backfilled_at": "2026-12-15T19:40"
+  "updated_at": "2026-12-15T22:41",
+  "backfilled_at": "2026-12-15T22:41"
 }

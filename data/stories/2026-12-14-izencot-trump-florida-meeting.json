@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 27,
-    "c": 28,
-    "r": 45,
+    "l": 24,
+    "c": 23,
+    "r": 53,
     "count": {
-      "left": 3,
-      "center": 3,
-      "right": 5
+      "left": 4,
+      "center": 4,
+      "right": 9
     }
   },
   "image": {
@@ -158,10 +158,76 @@
       "published": "2026-12-15T15:49:27+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "טראמפ: \"איזנקוט לא יאפשר לאיראן להשיג נשק גרעיני\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712867/",
+      "author": "",
+      "published": "2026-12-15T17:38:06+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "טראמפ מתחייב: \"איזנקוט לא ייתן לאיראן להשיג נשק גרעיני\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52dkswekM4Vy1aYUdPN3lILXBLY3MzQjN4V0dXRHdXd0ljTXNmb3dlX3hrSm03WjhvanFncVhZNXBtSmtlbmZsaHZZaw?oc=5",
+      "author": "",
+      "published": "2026-12-15T16:10:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "טראמפ כינה את אייזנקוט 'לוחם גדול' וצופה לשיחות עם איראן בשבוע הבא",
+      "title_orig": "Trump calls Eisenkot 'a great warrior,' expects Iran talks at meeting next week",
+      "lang": "en",
+      "link": "https://www.jns.org/news/u-s-news/trump-calls-eisenkot-a-great-warrior-expects-iran-talks-at-meeting-next-week",
+      "author": "",
+      "published": "2026-12-15T19:57:44+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "טראמפ משבח את אייזנקוט כ'לוחם גדול' שלא יאפשר לאיראן להשיג נשק גרעיני",
+      "title_orig": "Touting expected meeting, Trump calls Eisenkot ‘great warrior’ who won’t let Iran get nukes",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/touting-expected-meeting-trump-calls-eisenkot-great-warrior-who-wont-let-iran-get-nukes/",
+      "author": "",
+      "published": "2026-12-15T20:08:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "טראמפ, אייזנקוט והסוף הנעלם בנוגע לאיראן",
+      "title_orig": "Trump, Eisenkot, and the missing endgame in Iran",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEtDdW1CbUNMcks3WHM1M05HUjIwdWFWeUFGVWhTQTY0aHlCV1p4OWVod18zUUtjTkdqOUJreUdzeVZmRElNckljemtmTkpOcE9KVXNMYms0NzFLdWNCMV9fYWtiVzMxbUpjckt2WnNZdzhVS1NTOGtHbW1rNjJDQnJwOGFNVkNTRWRtSQ",
+      "author": "",
+      "published": "2026-12-14T18:42:59+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט וחלון ההזדמנויות החדש: המהלך האזורי הבא של טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22047933",
+      "author": "",
+      "published": "2026-12-12T12:27:44+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-15T19:40",
-  "backfilled_at": "2026-12-15T19:40"
+  "updated_at": "2026-12-15T22:41",
+  "backfilled_at": "2026-12-15T22:41"
 }

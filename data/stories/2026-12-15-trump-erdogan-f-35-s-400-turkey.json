@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-15-trump-erdogan-f-35-s-400-turkey",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T22:47",
+  "title": "טראמפ הבטיח לארדואן אספקת מטוסי F-35 לאחר הסכמה לוותר על S-400",
+  "tag": "ביטחון · טורקיה · ארה\"ב",
+  "arena": "ארה\"ב",
+  "summary_center": "נשיא ארצות הברית דונלד טראמפ הודיע לנשיא טורקיה רג'פ טאיפ ארדואן כי טורקיה תקבל מטוסי F-35 ו-F-16. ההודעה הגיעה לאחר שאנקרה הסכימה לוותר על מערכות הגנה אווירית רוסיות מסוג S-400.",
+  "summary_left": "Middle East Eye מדווח כי טורקיה תמכור את מערכת ה-S-400 לאינדונזיה. טראמפ אמר לארדואן שהיא 'מקבלת הרבה' מטוסים, ושהיא זכאית לקבל אותם במהירות.",
+  "summary_right": "ישראל היום מציינת כי ההצהרה של טראמפ מגיעה למרות התנגדות ישראל. סוכנות בלומברג דיווחה שטורקיה החלה להעביר את מערכות ה-S-400 לאינדונזיה, מהלך שמטרתו לסלול את דרכה לקבלת מטוסים אמריקניים ולהסרת הסנקציות.",
+  "summary_center_frame": "Times of Israel ומעריב מדווחים כי טראמפ אמר לארדואן שהנושא של מערכות הטילים הרוסיות S-400 טופל, מה שמאפשר לטורקיה לקבל את מטוס ה-F35.",
+  "common": "כל המקורות מציינים שטראמפ הבטיח לארדואן אספקת מטוסי F-35 ו-F-16 לאחר הסכמה לוותר על מערכות S-400, והעברתן לאינדונזיה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "רג'פ טאיפ ארדואן",
+    "טורקיה",
+    "ארה\"ב",
+    "F-35",
+    "S-400"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 17,
+    "c": 33,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261214__E2FN72G__v1__HighRes__PalestinianIsraelConflictGaza.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "טראמפ: טורקיה תקבל במהרה מטוסי קרב מסוג F-35",
+      "title_orig": "Turkey will 'quickly receive' F-35 warplanes, Trump says",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-will-quickly-receive-f-35-warplanes-trump-says",
+      "author": "Fleur Hargreaves",
+      "published": "2026-12-15T19:09:18+00:00",
+      "angle": "Middle East Eye מתמקד במכירת מערכת ה-S-400 לאינדונזיה.",
+      "kind": "live"
+    },
+    {
+      "source": "toi",
+      "title": "טראמפ: ארדואן 'טיפל' בסיפור מטוסיי ה-F-35 - טורקיה תקבל אותם במהרה",
+      "title_orig": "Trump tells Erdogan Turkey qualifies for F-35 jets, they’ll be delivered ‘quickly’",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/trump-tells-erdogan-turkey-qualifies-for-f-35-jets-theyll-be-delivered-quickly/",
+      "author": "",
+      "published": "2026-12-15T18:19:23+00:00",
+      "angle": "Times of Israel מציג את האירוע כהסכם בין טראמפ לארדואן.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "טראמפ לארדואן: \"מטוסי F-35 ו-F-16 שלכם מוכנים, אתם זכאים להם לגמרי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399047",
+      "author": "",
+      "published": "2026-12-15T15:24:26+00:00",
+      "angle": "'מעריב' מדווח על ההצהרה של טראמפ באופן עובדתי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "למרות התנגדות ישראל: טראמפ הבטיח לארדואן אספקה מהירה של מטוסי F-35",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21991098",
+      "author": "אור שקד, שליח \"היום\" בארה\"ב",
+      "published": "2026-12-15T15:41:30+00:00",
+      "angle": "ישראל היום מדגישה שההסכם מתרחש למרות התנגדות ישראל.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "טראמפ במסר לארדואן: \"המטוסים שלכם מוכנים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018983-טראמפ-במסר-לארדואן-המטוסים-שלכם-מוכנים",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-15T15:38:38+00:00",
+      "angle": "'סרוגים' מדגישים את ההבטחה של טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "טראמפ הכריז: ארה\"ב תמכור לטורקיה מטוסי F-35 מתקדמים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iYUlDTE5XSmZQY0llUC1GeWNLYWZCQUxlZFdMVXlFYzNVWW52OUh0d0tBelR4dkpmYnNLdVc3M0x6WWJKOUQ4UVFWVQ?oc=5",
+      "author": "",
+      "published": "2026-12-14T21:00:00+00:00",
+      "angle": "'בחדרי חרדים' מדווח על המכירה כהישג.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T22:49",
+  "auto": true
+}

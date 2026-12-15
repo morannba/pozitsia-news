@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 22,
+    "c": 45,
+    "r": 33,
     "count": {
-      "left": 1,
-      "center": 2,
-      "right": 2
+      "left": 2,
+      "center": 4,
+      "right": 3
     }
   },
   "image": {
@@ -92,8 +92,54 @@
       "published": "2026-12-14T10:41:00+00:00",
       "angle": "בחדרי חרדים מתייחסים למחיר הכלכלי של הוועדה.",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "פה אחד: הממשלה אישרה הקמת ועדת חקירה ממלכתית ל-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018790-פה-אחד-הממשלה-אישרה-הקמת-ועדת-חקירה",
+      "author": "",
+      "published": "2026-12-14T09:27:29+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "פה אחד: אושרה הקמת ועדת חקירה ממלכתית בעניין טבח ה-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398498",
+      "author": "",
+      "published": "2026-12-14T09:24:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "הצעה להקמת ועדת חקירה ממלכתית לאירועי 7 באוקטובר תובא לאישור הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712435/",
+      "author": "",
+      "published": "2026-12-13T22:20:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "יותר משלוש שנים לאחר הטבח: הממשלה אישרה הקמה של ועדת חקירה ממלכתית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Sc2NIVkllZHQ2OHpJbkcydHJubHFuc2NDc3hHcHEtWmNMREJHaXdIcjNjMGhvR3ZUX3BjLUI0WGxSLUpGN0k1dFNpSDdYZmgxbk5yMGJBaEVaVnJLaWRVYnc1Q0RRM2w0",
+      "author": "",
+      "published": "2026-12-14T09:23:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T22:40",
+  "backfilled_at": "2026-12-15T22:40"
 }

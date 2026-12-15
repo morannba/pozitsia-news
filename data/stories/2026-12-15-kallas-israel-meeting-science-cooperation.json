@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 83,
-    "r": 0,
+    "l": 10,
+    "c": 60,
+    "r": 30,
     "count": {
       "left": 1,
-      "center": 5,
-      "right": 0
+      "center": 6,
+      "right": 3
     }
   },
   "image": {
@@ -103,8 +103,54 @@
       "published": "2026-12-15T15:59:00+00:00",
       "angle": "i24NEWS English מתמקד בהקלת ההגבלות על שיתופי פעולה מדעיים בין ישראל לאיחוד האירופי.",
       "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "אייזנקוט מבקש מהאיחוד האירופי לבטל סנקציות על ישראל; האיחוד מוכן לאיפוס היחסים",
+      "title_orig": "Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says ‘ready to reset’ ties",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/eisenkot-asks-eu-to-scrap-planned-sanctions-on-israel-as-bloc-says-ready-to-reset-ties/",
+      "author": "",
+      "published": "2026-12-14T03:05:50+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"הזדמנות לשינוי\" ו\"אתחול ביחסים\": האיחוד האירופי נערך לביקור שרת החוץ בישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22060872",
+      "author": "",
+      "published": "2026-12-14T10:26:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "אייזנקוט מבקש מהאיחוד האירופי לעצור את הטלת הסנקציות על ישראל; ירושלים עובדת לתיקון היחסים עם אירופה",
+      "title_orig": "Eisenkot asks EU to halt moves to sanction Israel as Jerusalem works to repair Europe ties",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918084",
+      "author": "",
+      "published": "2026-12-14T02:57:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "בכירת האיחוד האירופי שוחחה עם איזנקוט: \"מוכנים לפתוח פרק חדש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018706-בכירת-האיחוד-האירופי-שוחחה-עם-איזנקוט",
+      "author": "",
+      "published": "2026-12-13T14:45:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T22:40",
+  "backfilled_at": "2026-12-15T22:40"
 }
