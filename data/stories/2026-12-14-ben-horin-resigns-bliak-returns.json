@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 67,
-    "r": 0,
+    "l": 40,
+    "c": 40,
+    "r": 20,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 2,
-      "right": 0
+      "right": 1
     }
   },
   "image": {
@@ -70,8 +70,32 @@
       "published": "2026-12-14T13:56:11+00:00",
       "angle": "מעריב מתאר את האירוע כהתפטרות שרת האוצר וחזרה של פנים מוכרות.",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "המורדת ממפלגתו של בנט התפטרה מהכנסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018840-המורדת-ממפלגתו-של-בנט-התפטרה-מהכנסת",
+      "author": "",
+      "published": "2026-12-14T14:03:19+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "השרים לפיד, תיבון ואלטשולר התפטרו מהכנסת במסגרת החוק הנורווגי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/.premium/000001a2-6ea9-d6e4-a3e3-6ebbaddc0000",
+      "author": "",
+      "published": "2026-12-13T09:20:37+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T19:06",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T03:34",
+  "backfilled_at": "2026-12-15T03:34"
 }

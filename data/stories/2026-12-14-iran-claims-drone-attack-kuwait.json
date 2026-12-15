@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 29,
-    "c": 14,
-    "r": 57,
+    "l": 25,
+    "c": 13,
+    "r": 62,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-14T04:42:44+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "כטבמ\"ים עוינים: במשמרות המהפכה טוענים שתקפו בסיס אמריקאי בכווית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/iran-attacks-kuwait-al-salem-base",
+      "author": "",
+      "published": "2026-12-14T18:12:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-14T18:38",
-  "backfilled_at": "2026-12-14T18:38"
+  "updated_at": "2026-12-15T03:34",
+  "backfilled_at": "2026-12-15T03:34"
 }

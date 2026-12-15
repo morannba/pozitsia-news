@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 13,
+    "c": 40,
+    "r": 47,
     "count": {
       "left": 2,
       "center": 6,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -191,10 +191,21 @@
       "published": "2026-12-14T08:32:58+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kolyehudi",
+      "title": "נער שנפצע מאלימות שוטרים בהרס בשומרון נזקק לניתוח בראשו: \"רוח יאיר גולן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxOM3ZxOU5aOFI5VjNHWFZoYkZNdEswSWFhZm40eU11N29XVktuTElMbHc3alpKVHhCcnBYanFVMDk4czVYTEFqX1p1dndmcnJhWVRybldYQmRrQlZMTDgyTTNYM1BncDdYWWJydm1tZHFBbmFHMG9vV3gtd2tJNXpLb3pYQi1XNk8zS3k4aTY3VEl1aFpxQ3Jtd1IzYlo4Yzc0cWpSUy1sU2lYYmdUU1YtVlE1dlNFRjdCTzN0WjJmRDkwYUUyT0ZGNlNHcVZOZ3ZXOHI0WmxwYVNyY0xIT1g2YnpHLXozcjJoc1M0bzdLN0JocGtTMmxVZmpLN19CeDJyNzM5OHFCemZJcXJTM0RrbkMtQlRqMFZDMGxfTVROb21tMHB3Z1FzLTlEWEFyS2tjM2RoaldZSVR1bGp1VmJqODI5dHhRd21QSWFEQzZYQVlnT1doRkwyU2lSUEY3Wlg4Ql9FNXV1c0lZZWFhMTc0dFphS0E5REIxazdrOENtY2p6VUNteTM5WDRrSVZSVjZHQXJubU8xSlVBM3hDVEVxYlRiMkRhc1pyZWRlZXdqQjNVaXVTVW5XUjJjdnBMRy0xME45TGQweWxXTzJiRzR0T2Y5clI5aHhIZ3pWZTJyRldBRURjc18xQ0toWFJGUVI4R3diT1U4ZmpndEc5TkxVTU1ObDAzMmllb2loSml3T3BraldRRl9YZE43SDlQQkNTV3drOENaVVF2VDVsbEpoT2ZVWTl5SWpBQlFPcg",
+      "author": "",
+      "published": "2026-12-14T12:27:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T02:42",
   "auto": true,
-  "updated_at": "2026-12-14T18:38",
-  "backfilled_at": "2026-12-14T18:38"
+  "updated_at": "2026-12-15T03:34",
+  "backfilled_at": "2026-12-15T03:34"
 }

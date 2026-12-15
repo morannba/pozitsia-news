@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 29,
-    "c": 28,
-    "r": 43,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
       "left": 2,
-      "center": 2,
+      "center": 3,
       "right": 3
     }
   },
@@ -114,10 +114,21 @@
       "published": "2026-12-14T10:00:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "הכוורת של איזנקוט והקרבות בקואליציה על תפקידי סגני השרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfcDRHZmVmWTIyT2FlRHZBNS1RX2pnTVZQT3VpdlU4Vk10RUd0QkVCSWg2Mk5wTTdmbE9KR2NJN1Z0b1htbTJaSHNrdm8",
+      "author": "",
+      "published": "2026-12-12T09:03:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-14T18:38",
-  "backfilled_at": "2026-12-14T18:38"
+  "updated_at": "2026-12-15T03:34",
+  "backfilled_at": "2026-12-15T03:34"
 }

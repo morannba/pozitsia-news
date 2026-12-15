@@ -22,12 +22,12 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 25,
-    "c": 75,
+    "l": 20,
+    "c": 80,
     "r": 0,
     "count": {
       "left": 1,
-      "center": 3,
+      "center": 4,
       "right": 0
     }
   },
@@ -80,8 +80,21 @@
       "published": "2026-12-13T18:54:25+00:00",
       "angle": "דיווח על הפיטורים.",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מינוי המנכ\"ל החדש במשרד התחבורה - והעקיצה לרגב: \"רפורמות - משיקולים ענייניים בלבד\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/transport/new-transport-ministry-director-general-appointed",
+      "author": "",
+      "published": "2026-12-14T16:22:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T19:06",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T02:28",
+  "backfilled_at": "2026-12-15T02:28"
 }

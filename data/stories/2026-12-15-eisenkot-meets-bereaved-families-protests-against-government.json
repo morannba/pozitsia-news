@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-15-eisenkot-meets-bereaved-families-protests-against-government",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T06:25",
+  "title": "ראש הממשלה פגש משפחות שכולות, מחאות נגד הממשלה וביקורת על ועדת החקירה",
+  "tag": "פוליטיקה · 7 באוקטובר",
+  "arena": "ישראל",
+  "summary_center": "ראש הממשלה אייזנקוט פגש משפחות שכולות מהאסון ב-7 באוקטובר והתחייב לנקוט בפעולות כנגד הגורמים שאחריו. מחאות של משפחות שכולות התקיימו מול הממשלה, ומשפחות נוספות הביעו ביקורת על ועדת החקירה.",
+  "summary_left": "Haaretz English מתאר את הפגישה כניסיון להציג שינוי משמעותי מצד אייזנקוט.",
+  "summary_right": "בחדרי חרדים מדווח על מחאת המשפחות השכולות, תוך ציטוט של אמירת \"הילדים שלנו נרצחו, אתם דורכים על הדם שלהם\". מקור ראשון מציג ביקורת מצד משפחות שכולות כלפי ועדת החקירה, בטענה שהיא חוקרת את עצמה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מתייחסים לפגישה בין ראש הממשלה אייזנקוט למשפחות שכולות ולמחאות המתנגדות לממשלה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אייזנקוט",
+    "משפחות שכולות",
+    "הממשלה",
+    "ועדת החקירה",
+    "7 באוקטובר",
+    "בחדרי חרדים"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 33,
+    "c": 0,
+    "r": 67,
+    "count": {
+      "left": 1,
+      "center": 0,
+      "right": 2
+    }
+  },
+  "image": null,
+  "sources": [
+    {
+      "source": "haaretz_en",
+      "title": "אייזנקוט נפגש עם משפחות שכולות מה-7 באוקטובר ומתחייב לפעולה נגד האחראים",
+      "title_orig": "'Investigating the truth' • Eisenkot meets October 7 bereaved families, vows action against those liable",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUmhCc3F2bndUZEtLWDVwWm1KTHQ0dnkxTGJORWt3YWtLbEtBbUlIM1ZfZ3ZOdEJxVTMzYW9qRUZUVWludDA4LUhKMUhGQXg3MVZZX09IaWdYQy1PWHlRbFJZdFB2aV94QVZXdHhaQnRnaDNyNzdyancxRWhKT21DUkQzVWlMYWh1WVcxTUYxMVltUUptWjNpZ1BGUUp6RTdGaVV1d2ZDdzJDUnBiLTljbF9HNklhejFVWnlwa28yZUZDd0VCR3R6TklOY2g5SmZDZWNFNjBWUzR4RVVyUnBmOFg4dXdpcnd6V2NqOEJlVUpHUV90eDRfaVMxOXJVZEItWUZPZFdubWhFYjk4azhwam1KbVNSSElYM3ZuRGVYMnk?oc=5",
+      "author": "",
+      "published": "2026-12-14T19:16:00+00:00",
+      "angle": "הכתבה מתארת את הפגישה כחלק מניסיון להציג שינוי מצד אייזנקוט.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מחאת המשפחות השכולות מול הממשלה: \"הילדים שלנו נרצחו, אתם דורכים על הדם שלהם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43LUVmMl8wTWwwb2N6MzRnX1hySExxU2RDR2Q2MmJJNk42TnJsOTJpdkd5eEswN1FWVy1jUFZGNmRVRHgzcUIzMmFVVQ?oc=5",
+      "author": "",
+      "published": "2026-12-14T09:39:00+00:00",
+      "angle": "הכתבה מתמקדת במחאה של המשפחות השכולות וציטוטים מהמחאה.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "משפחות שכולות נגד ועדת החקירה: \"לא ניתן לעליון לחקור את עצמו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFcmRuNnRJWWVXdUUzeU90ZmdqNWpqaUllcTRoWUZUczlfN0NqdlFEbXpxVW1xSDZJeG1qbDc4bTRxNVJRVTdYaEw5TFUtbE43UWNSaW5WU1dvcGlhS196eE1PV3RFMGdLclE?oc=5",
+      "author": "",
+      "published": "2026-12-14T05:30:04+00:00",
+      "angle": "הכתבה מתמקדת בביקורת מצד משפחות שכולות כלפי ועדת החקירה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T07:04",
+  "auto": true
+}

@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 67,
-    "c": 0,
-    "r": 33,
+    "l": 50,
+    "c": 25,
+    "r": 25,
     "count": {
       "left": 2,
-      "center": 0,
+      "center": 1,
       "right": 1
     }
   },
@@ -70,8 +70,21 @@
       "published": "2026-12-14T11:39:39+00:00",
       "angle": "הכתבה מדגישה את הישיבות הראשונות של הממשלה ואת הקמת ועדה חקירה.",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "הממשלה אישרה את הרכב ועדות השרים לענייני חקיקה ושב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398550",
+      "author": "",
+      "published": "2026-12-14T11:14:43+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T19:06",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T03:34",
+  "backfilled_at": "2026-12-15T03:34"
 }

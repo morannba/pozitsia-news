@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-15-g20-summit-trump-putin-ukraine-florida",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T07:00",
+  "title": "פסגת ה-G20: טראמפ מארח, פוטין מכחיש פלישה באוקראינה",
+  "tag": "בינלאומיים · דיפלומטיה",
+  "arena": "רוסיה ואוקראינה",
+  "summary_center": "פסגת ה-G20 התקיימה בפלורידה בהשתתפות נשיא ארה\"ב דונאלד טראמפ, ונשיא רוסיה ולדימיר פוטין. פוטין הכחיש את ביצועה של פלישה לאוקראינה בנאומו שנמסר באמצעות שיחת וידאו. על סדר היום היו גם מלחמות הסחר והתקדמות הבינה המלאכותית.",
+  "summary_left": "מקורות השמאל מתמקדים בהכחשת הפלישה מצדו של פוטין ובתגובות מנהיגים אירופיים לפיהם רק רוסיה יכולה לסיים את המלחמה. כמו כן, הם מדגישים את תמיכת זלנסקי במנהיגים שהיו 'כנים' כלפיו.",
+  "summary_right": "",
+  "summary_center_frame": "מקורות המרכז מציגים את האירוע כפסגה שבה נדונו נושאים בינלאומיים מרכזיים, כולל המלחמה באוקראינה ומתיחות בין ארה\"ב לסין. הם מציינים גם התראה מפני 'קטסטרופה בבינה מלאכותית'.",
+  "common": "כל המקורות מדווחים על כך שנשיא רוסיה הכחיש פלישה לאוקראינה בפסגת ה-G20, ועל כך שנערכו שיחות בנושא הסכסוך.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונאלד טראמפ",
+    "ולדימיר פוטין",
+    "אוקראינה",
+    "רוסיה",
+    "סין",
+    "זלנסקי"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 67,
+    "c": 33,
+    "r": 0,
+    "count": {
+      "left": 2,
+      "center": 1,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-carousel--vbmk/14g20-carousel--vbmk-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "עדכונים חיים מה-G20: מחלוקות סביב המלחמה באוקראינה בצל נאומו של פוטין",
+      "title_orig": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+      "lang": "en",
+      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "author": "The New York Times",
+      "published": "2026-12-14T20:25:45+00:00",
+      "angle": "ה-New York Times מתמקד בחילוקי הדעות בנוגע למלחמה באוקראינה ובנאומו של פוטין.",
+      "kind": "live"
+    },
+    {
+      "source": "guardian",
+      "title": "עדכונים חיים מה-G20: פוטין מכחיש את הפלישה לאוקראינה בנאום מרחוק כשטראמפ מארח מנהיגים עולמיים בפלורידה",
+      "title_orig": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+      "author": "Lucy Campbell (now); Maya Yang and Tom Ambrose (earlier)",
+      "published": "2026-12-14T20:13:24+00:00",
+      "angle": "The Guardian מדגיש את ההכחשה מצד פוטין ואת הביקורת מצד מנהיגים אירופיים.",
+      "kind": "live"
+    },
+    {
+      "source": "ynet",
+      "title": "מול מנהיגי העולם, פוטין טען על מסך: \"זו לא פלישה\" | הפסגה במועדון הגולף של טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/byw2zoalme",
+      "author": "",
+      "published": "2026-12-14T19:43:38+00:00",
+      "angle": "ynet מתאר את הפסגה כאירוע שבו טראמפ ניסה לתווך בסכסוכים בינלאומיים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T07:04",
+  "auto": true
+}
