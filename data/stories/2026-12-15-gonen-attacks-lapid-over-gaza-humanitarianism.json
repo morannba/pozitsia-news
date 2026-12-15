@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-15-gonen-attacks-lapid-over-gaza-humanitarianism",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T16:52",
+  "title": "רומי גונן תוקפת את לפיד בעקבות דבריו על עזה",
+  "tag": "פוליטיקה · עזה",
+  "arena": "עזה",
+  "summary_center": "רומי גונן, שורדת השבי, הגיבה לדבריו של שר החוץ יאיר לפיד בנוגע למצב ההומניטרי ברצועת עזה. לפיד טען כי מצבם של תושבי הרצועה אינו תורם לביטחון ישראל וכי סבל אנושי אינו נשק. גונן תקפה את דבריו, תוך שימוש בדימויים חריפים.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין הדגישו את העובדה שלפיד הציג מדיניות חדשה ואת הטענה שלו שאומר האמת. הם מתמקדים בתגובה החריפה של גונן לדבריו.",
+  "summary_center_frame": "הכתבות מדווחות על התקרית באופן עובדתי, תוך הצגת דברי השר לפיד ותגובתה של רומי גונן. אין ניסיון למסגר את האירוע בצורה מסוימת מעבר לדיווח.",
+  "common": "כל המקורות מדווחים על תגובתה של רומי גונן לדבריו של יאיר לפיד, תוך ציטוט דבריהם.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יאיר לפיד",
+    "רומי גונן",
+    "רצועת עזה",
+    "ישראל",
+    "חמאס",
+    "מסיבת הנובה"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://image-resizer-walla.walla.cloud/image/2026/12/2/images/1797282311005_walla-media-picture_1600x900.webp?crop_w=1&crop_y=0&crop_x=0&aspectRatio=16%3A9&width=1200&quality=75",
+    "credit": "וואלה",
+    "credit_link": "https://www.walla.co.il/news/israel/383966029"
+  },
+  "sources": [
+    {
+      "source": "walla",
+      "title": "רומי גונן תוקפת את לפיד בעקבות דבריו על עזה: \"מרצים עכשיו את העונש שמגיע להם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966029",
+      "author": "",
+      "published": "2026-12-14T21:05:26+00:00",
+      "angle": "הכתבה מתמקדת בתגובה החריפה של גונן לדבריו של שר החוץ.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "שורדת השבי הזדעזעה מדבריו של לפיד: \"זה העונש שמגיע להם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/hostage-survivor-shocked-by-lapid-remarks",
+      "author": "כיכר השבת",
+      "published": "2026-12-14T20:48:11+00:00",
+      "angle": "הכתבה מתמקדת בתגובה החריפה של גונן לדבריו של שר החוץ.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "רומי גונן נגד יאיר לפיד: \"אלוהים רואה הכל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22065604",
+      "author": "אביב דרורי",
+      "published": "2026-12-14T18:42:11+00:00",
+      "angle": "הכתבה מתמקדת בתגובה החריפה של גונן לדבריו של שר החוץ.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T17:52",
+  "auto": true
+}

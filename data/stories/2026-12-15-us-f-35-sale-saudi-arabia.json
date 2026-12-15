@@ -23,12 +23,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 22,
+    "c": 56,
+    "r": 22,
     "count": {
       "left": 2,
-      "center": 4,
+      "center": 5,
       "right": 2
     }
   },
@@ -125,8 +125,21 @@
       "published": "2026-12-14T16:54:19+00:00",
       "angle": "מקור ימין מציין את החוק האמריקני המחייב שמירה על עליונות צבאית של ישראל.",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "\"הצעד האחרון לפני מו\"מ על החוזה\": ארה\"ב בדרך למכירת 48 מטוסי F-35 לסעודיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rk4t1stgql",
+      "author": "",
+      "published": "2026-12-14T17:08:58+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T13:48",
+  "backfilled_at": "2026-12-15T13:48"
 }

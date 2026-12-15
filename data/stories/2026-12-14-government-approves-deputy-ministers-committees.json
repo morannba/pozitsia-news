@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 40,
+    "c": 40,
+    "r": 20,
     "count": {
       "left": 2,
-      "center": 1,
+      "center": 2,
       "right": 1
     }
   },
@@ -81,10 +81,21 @@
       "published": "2026-12-14T11:14:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "ועדת השרים לענייני חקיקה החלטה ל ה הצע למנות ועדת שרים לענייני חקיקה ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1hObERzdkxUTGFXNHppQ1RleEtCdFNjUHAyYUhGdjhKbXNnUXZidm9Yekc1cVFpYjFlLW1tVXBwTDZFNXhyN2J4WUtuNDRSNGcxN0U5ZDNaeUtYbnExcnBjemx0dnA5a2VaVDZRcGpmcDE1b0hNcUszV2tfTnlYY3JBd0tRWDM2c1E",
+      "author": "",
+      "published": "2026-12-14T13:27:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T19:06",
   "auto": true,
-  "updated_at": "2026-12-15T03:34",
-  "backfilled_at": "2026-12-15T03:34"
+  "updated_at": "2026-12-15T14:05",
+  "backfilled_at": "2026-12-15T14:05"
 }

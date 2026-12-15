@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-15-israeli-air-force-strikes-hezbollah-weapons-sites",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T16:07",
+  "title": "חיל האוויר תקף אתרי אמצעי לחימה וייצור טילים של חיזבאללה בדרום לבנון",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "חיל האוויר תקף אתרי אחסון ואתר ייצור טילים תת-קרקעיים של חיזבאללה במרחב הבקעא שבדרום לבנון. צה\"ל מסר כי התקיפה בוצעה לאחר זיהוי פעילות מחבלים באתרים, וכי דיווחים מתושבים לבנונים סייעו לביצועה.",
+  "summary_left": "",
+  "summary_right": "צה\"ל תקף את האתרים במטרה למנוע את שיקום יכולות ייצור הנשק של חיזבאללה. דובר צה\"ל הדגיש כי אחד האתרים ממוקם בסביבה אזרחית, וכי הדבר מעיד על ניצול תשתיות אזרחיות לצורך קידום פעילות טרור.",
+  "summary_center_frame": "ynet מציין כי דיווחים רבים של תושבים לבנונים המתגוררים בסמוך לאחד האתרים סייעו לביצוע התקיפה. דבר מתאר את האירוע כהתקפת צה\"ל על אתרי אמצעי לחימה ולייצור טילים.",
+  "common": "כל המקורות מדווחים על תקיפה של חיל האוויר הישראלי באזור הבקעא שבלבנון, שמטרתה היא אתרי אחסון ואתר ייצור טילים של חיזבאללה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "חיל האוויר",
+    "חיזבאללה",
+    "לבנון",
+    "אמ\"ן",
+    "הבקעא"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 25,
+    "c": 25,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/02/09/Hy3bnKLF1l/Hy3bnKLF1l_0_0_441_248_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/bkvaxyalme"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "צה\"ל: חיל האוויר תקף אתרים לאחסון אמצעי לחימה ולייצור טילים של חיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712681/",
+      "author": "",
+      "published": "2026-12-14T21:56:13+00:00",
+      "angle": "דבר מתאר את התקיפה כפעולה צבאית של צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "צה\"ל תקף בעומק לבנון: \"התקבלו דיווחים מתושבים, שתרמו לביצוע\" | אלה המטרות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bkvaxyalme",
+      "author": "",
+      "published": "2026-12-14T23:09:17+00:00",
+      "angle": "ynet מציג את האירוע כפעולה צבאית תוך ציון תרומת דיווחים של תושבים לבנונים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בניסיון למנוע את שיקום חיזבאללה: הותקפו אתרי נשק בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22066626",
+      "author": "שחר קליימן",
+      "published": "2026-12-14T21:47:36+00:00",
+      "angle": "ישראל היום מדגישה את ההכוונת אמ\"ן ואת המטרה למנוע שיקום יכולות ייצור הנשק של חיזבאללה.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "חיל האוויר תקף אתרי אמל\"ח וייצור טילים של חיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92azJRT3ZwVjZXd3BtMEFmVGltcU5CalBhY1hiWVEwNTR0eTJsb0pYZk9rNnF4ZlNXY2Q2X05BbG44X3RDMmlxUVV6dw?oc=5",
+      "author": "",
+      "published": "2026-12-14T21:39:00+00:00",
+      "angle": "בחדרי חרדים מדווח על התקיפה כפעולה צבאית.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T17:52",
+  "auto": true
+}

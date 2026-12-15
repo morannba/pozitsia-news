@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
-    "c": 13,
-    "r": 62,
+    "l": 22,
+    "c": 22,
+    "r": 56,
     "count": {
       "left": 2,
-      "center": 1,
+      "center": 2,
       "right": 5
     }
   },
@@ -125,10 +125,21 @@
       "published": "2026-12-14T18:12:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מתקפת כטב\"מים איראנית לעבר כווית; דיווח: הושמד מרכז תקשורת אמריקני במדינה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
+      "author": "",
+      "published": "2026-12-14T06:49:02+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-14T10:51",
   "auto": true,
-  "updated_at": "2026-12-15T03:34",
-  "backfilled_at": "2026-12-15T03:34"
+  "updated_at": "2026-12-15T14:05",
+  "backfilled_at": "2026-12-15T14:05"
 }

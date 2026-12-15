@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 38,
-    "c": 37,
-    "r": 25,
+    "l": 20,
+    "c": 47,
+    "r": 33,
     "count": {
       "left": 3,
-      "center": 3,
-      "right": 2
+      "center": 7,
+      "right": 5
     }
   },
   "image": {
@@ -125,8 +125,87 @@
       "published": "2026-12-14T20:03:38+00:00",
       "angle": "הכתבה מדגישה את ההתלהבות במרוקו מבחירתו של איזנקוט ואת המשמעות הפוליטית של המינוי.",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "היסטוריה ביחסים עם מרוקו: מונתה שגרירה ראשונה בישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966018",
+      "author": "",
+      "published": "2026-12-14T20:00:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "לראשונה בהיסטוריה: מלך מרוקו מינה שגרירה רשמית לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/morocco-king-appoints-first-ambassador-israel",
+      "author": "",
+      "published": "2026-12-14T19:52:53+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שש שנים לאחר נרמול היחסים: מרוקו החליטה לשלוח שגרירה לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41NHIyaEx0Q1k3VzVJbmRqcXdLR3VnY0FXdW5BblZ6WmYteU1DZEtYME1sZVVyUnBSRjFtcWZoSXJTVVpjNVE2YTc0SWduc3FkdTdxMElRS3BsdVNGMmRwSVlvVnJqS2s?oc=5",
+      "author": "",
+      "published": "2026-12-14T19:35:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "מרוקו מכריזה על מינוי שגרירה רשמית לישראל",
+      "title_orig": "Morocco announces appointment of official ambassador to Israel",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700402",
+      "author": "",
+      "published": "2026-12-14T19:56:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "מרוקו ממנה את שגרירה ראשון לישראל",
+      "title_orig": "Morocco appoints its first ambassador to Israel",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhkREtwZEtkcG5mQl9maDB0ZlJ4V2wzbmZrVkcteTFSNkRXTS1DWjZNSjFPOVNWSTFaQkxCNnpickNFMjlpaV9iWXNMUFNrWW1VQVQxTlNTTnQ4R2dPNDdENk1nQm4zQzhiSVJxbVl5LTVneUJobVE3RGFsb1ptbmN6a3FTTk0zckNjYm0tNkh5OVp1UE94aEhjU01jNVow",
+      "author": "",
+      "published": "2026-12-15T02:37:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "מלך מרוקו מכריז על מינוי השגרירה הראשונה לישראל",
+      "title_orig": "King of Morocco announces first appointment of official ambassador to Israel",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918199",
+      "author": "",
+      "published": "2026-12-14T20:16:50+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "מרוקו ממנה את זינב בנטהילה כשגרירתה הראשונה לישראל",
+      "title_orig": "Morocco Names Zineb Bentahila As Its First Ambassador To Israel",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSlo2dkhTRGJxMmUwWlBCOHVqQnNTUUhiUmZVclVMcFNuTDBKV3hva1ctakw1czg1NDFBOVp3NEsycDkxTV9fTlhfT2xaVnlFVXk2N2diYWFoZ3JuQUtoWmFqZ2ZLckdNX1RKYVVkSVRQXy12eFpmWllISk1GcE5td1E3cjdLYlhCbnBNTkFOX1JFVDNDVEtXR0tTLXFGMlpGWWNtWHRfZ2Zkc2Yyb2hqMjRJekltV2c",
+      "author": "",
+      "published": "2026-12-14T20:16:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T13:48",
+  "backfilled_at": "2026-12-15T13:48"
 }

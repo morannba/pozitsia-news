@@ -1,5 +1,289 @@
 [
  {
+  "id": "2026-12-15-kriv-replaces-zohar-as-culture-minister",
+  "date": "2026-12-15",
+  "url": "https://pozitsia.co.il/story/2026-12-15-kriv-replaces-zohar-as-culture-minister.html",
+  "title": "גלעד קריב החליף את מיקי זוהר כשר התרבות והספורט",
+  "tag": "פוליטיקה · תרבות",
+  "entities": [
+   "גלעד קריב",
+   "מיקי זוהר",
+   "יאיר גולן",
+   "יאיר לפיד",
+   "משרד התרבות והספורט",
+   "התנועה הרפורמית בישראל"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "גלעד קריב החליף את מיקי זוהר בתפקיד שר התרבות והספורט. השר הנכנס הדגיש את מחויבותו לחופש הביטוי, היצירה, השיוויון והפלורליזם, וסיכם עם השר לביטחון פנים יאיר גולן על פעולה משותפת למיגור הגזענות והאלימות במגרשי הספורט.",
+  "frames": {
+   "left": "הכתבות מציינות כי קריב הקים מינהל דמוקרטיה במשרד, וקידם עם שר החוץ יאיר לפיד את התרבות הישראלית בעולם והתמודדות עם החרמתה. קריב ציין כי העובדה שלא נערך טקס חילופין בין השרים מעידה על דרכו של השר היוצא.",
+   "right": "מקור ראשון מציג את המינוי כצעד שעלול להוביל להפניית מיליונים לקהילות מסוימות."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712644/",
+    "published": "2026-12-14T18:00:43+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/sport/israel-soccer/2026-12-14/ty-article/000001a2-7499-df23-afba-7efda3b50000",
+    "published": "2026-12-14T13:01:36+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BckFfaDhpUnZSbzZjVXJMcDlyd0lvUmFwY21iWlNaLTR4QndpcHFPdVROaElLRElrY3MxLVZfRUNibThHc19jZm41WUtOQ2V3Sy00ZnNuQjIxeVZjNDl4TFhB?oc=5",
+    "published": "2026-12-14T12:06:32+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-gonen-attacks-lapid-over-gaza-humanitarianism",
+  "date": "2026-12-15",
+  "url": "https://pozitsia.co.il/story/2026-12-15-gonen-attacks-lapid-over-gaza-humanitarianism.html",
+  "title": "רומי גונן תוקפת את לפיד בעקבות דבריו על עזה",
+  "tag": "פוליטיקה · עזה",
+  "entities": [
+   "יאיר לפיד",
+   "רומי גונן",
+   "רצועת עזה",
+   "ישראל",
+   "חמאס",
+   "מסיבת הנובה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "רומי גונן, שורדת השבי, הגיבה לדבריו של שר החוץ יאיר לפיד בנוגע למצב ההומניטרי ברצועת עזה. לפיד טען כי מצבם של תושבי הרצועה אינו תורם לביטחון ישראל וכי סבל אנושי אינו נשק. גונן תקפה את דבריו, תוך שימוש בדימויים חריפים.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין הדגישו את העובדה שלפיד הציג מדיניות חדשה ואת הטענה שלו שאומר האמת. הם מתמקדים בתגובה החריפה של גונן לדבריו."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966029",
+    "published": "2026-12-14T21:05:26+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/hostage-survivor-shocked-by-lapid-remarks",
+    "published": "2026-12-14T20:48:11+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22065604",
+    "published": "2026-12-14T18:42:11+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-israeli-air-force-strikes-hezbollah-weapons-sites",
+  "date": "2026-12-15",
+  "url": "https://pozitsia.co.il/story/2026-12-15-israeli-air-force-strikes-hezbollah-weapons-sites.html",
+  "title": "חיל האוויר תקף אתרי אמצעי לחימה וייצור טילים של חיזבאללה בדרום לבנון",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "צה\"ל",
+   "חיל האוויר",
+   "חיזבאללה",
+   "לבנון",
+   "אמ\"ן",
+   "הבקעא"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "חיל האוויר תקף אתרי אחסון ואתר ייצור טילים תת-קרקעיים של חיזבאללה במרחב הבקעא שבדרום לבנון. צה\"ל מסר כי התקיפה בוצעה לאחר זיהוי פעילות מחבלים באתרים, וכי דיווחים מתושבים לבנונים סייעו לביצועה.",
+  "frames": {
+   "left": "",
+   "right": "צה\"ל תקף את האתרים במטרה למנוע את שיקום יכולות ייצור הנשק של חיזבאללה. דובר צה\"ל הדגיש כי אחד האתרים ממוקם בסביבה אזרחית, וכי הדבר מעיד על ניצול תשתיות אזרחיות לצורך קידום פעילות טרור."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712681/",
+    "published": "2026-12-14T21:56:13+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkvaxyalme",
+    "published": "2026-12-14T23:09:17+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22066626",
+    "published": "2026-12-14T21:47:36+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92azJRT3ZwVjZXd3BtMEFmVGltcU5CalBhY1hiWVEwNTR0eTJsb0pYZk9rNnF4ZlNXY2Q2X05BbG44X3RDMmlxUVV6dw?oc=5",
+    "published": "2026-12-14T21:39:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-herzog-amit-discuss-inquiry-committee-composition",
+  "date": "2026-12-15",
+  "url": "https://pozitsia.co.il/story/2026-12-15-herzog-amit-discuss-inquiry-committee-composition.html",
+  "title": "הרצוג ועמית דנו בהרכב ועדת החקירה הממלכתית",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "יצחק הרצוג",
+   "יצחק עמית",
+   "מתן כהנא",
+   "יוסף אלרון",
+   "ועדת החקירה הממלכתית",
+   "ממשלת ישראל"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "נשיא בית המשפט העליון יצחק עמית נפגש עם נשיא המדינה יצחק הרצוג ויו\"ר הכנסת מתן כהנא לדיון בהרכב ועדת החקירה הממלכתית. השניים דנו בחשיבות כינון ועדה שתבטא מגוון רחב של השקפות, והוחלט על התייעצות עם המשנה לנשיא בית המשפט העליון נעם סולברג ומבקר המדינה יוסף אלרון.",
+  "frames": {
+   "left": "הדגש הושם על חשיבות הרכב הוועדה ככזה שיבטא מגוון רחב של השקפות וייצוג למגוון הקולות בחברה הישראלית, בהתאם להמלצת יו\"ר הכנסת מתן כהנא.",
+   "right": "הפגישה התקיימה במסגרת ההתייעצויות לגיבוש הרכב הוועדה בעקבות החלטת הממשלה על הקמתה, תוך שימת דגש על ביסוס אמון הציבור בעבודתה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-78b7-d04e-adbf-79bf51960000",
+    "published": "2026-12-15T08:09:32+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1398852",
+    "published": "2026-12-15T08:34:04+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3YU1TMUZhNmFhREtETlZXVEZCekJMUG9qa0hva3JURlgxVVlaTTZsRTU5SzhZUDBZc3FvanlRODlUYl9HbDhaWjE4RmpOR0FMZ0FvRmRnSWpZQzdrS1Rra3l6dTBXeFI5LVpGaU56aGpGOWxJbnpVd3RJRF9zV3M?oc=5",
+    "published": "2026-12-15T07:57:58+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-15",
+    "published": "2026-12-15T06:24:50+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145880",
+    "published": "2026-12-15T08:31:43+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2786934/",
+    "published": "2026-12-15T08:22:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-knesset-scraps-law-weakening-attorney-general",
+  "date": "2026-12-15",
+  "url": "https://pozitsia.co.il/story/2026-12-15-knesset-scraps-law-weakening-attorney-general.html",
+  "title": "הכנסת ביטלה את החוק להחלשת היועץ המשפטי לממשלה",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "יונתן זינדל",
+   "שר המשפטים לשעבר יריב לוין",
+   "ח\"כ שמחה רוטמן",
+   "מליאת הכנסת",
+   "הכנסת ה-25",
+   "אחמד טיבי"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 3,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק להחלשת סמכויות היועץ המשפטי לממשלה. ההצעה עברה ברוב של 59 חברי כנסת מול 40 מתנגדים. החוק נועד לצמצם את סמכויות היועמ\"ש ולגרום לכך שחוות הדעת שלו לא יחייבו את הממשלה.",
+  "frames": {
+   "left": "הביטול נתפס כצעד שמבטל חקיקה שהייתה חלק ממהפכה משפטית, ומחזיר את המצב לקווי היסוד של הפרדת הרשויות. חברי הכנסת תומכי הביטול הצהירו על כוונה לבטל חוקים נוספים ולקדם הסדרה מחודשת של היחסים בין רשויות השלטון.",
+   "right": "מדובר בביטול של חוק שהיה נועד להסדיר את סמכויות היועץ המשפטי לממשלה, ובכך לפגוע בעצמאותו וביכולתו לפקח על פעולות הממשלה. יוזמי הביטול טענו שהחוק הקודם פגע במנגנון האיזונים והבלמים במשטר הישראלי."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZHU4QUFmcWxBWWo0R2JBR3A3ZWRfQnZNQi1hdUQzUHJCWExjeDRiZWlfSmdkdFQxbHNvZGlOZG1wTkZodmhCMzF1MjBoaHJ2dnFFVld6MVB4X0xUeUtNbVRQUzdfS2trYUt3S1g4RjQ4RzQtMXVDMlFqdnM1TFhNSDJoN21ncU1WNDhoeGp0dXJFOXgwaFIyeFgyZ3MzVHNDR3V0NVY0VDNyTW8yRm9iS3JQQWdJQllkTGNtN254a1Nqa1FSMkNfN3Z1dWp3Q016LWlNLU5tTVFYQ1JHVk9RMTVjdHdsaVdrWkt3Wk0xYlJncHJOdkRELWNYMzI4QW5vd0RLTVNNVDVhOEJFenE4ZG1WMERBSkRxUkR6WnZKQQ?oc=5",
+    "published": "2026-12-15T03:31:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712697/",
+    "published": "2026-12-15T05:04:19+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74fa-df23-afba-7efec6ae0000",
+    "published": "2026-12-14T18:07:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKUktjRjVjZ1haekE0b3U4UjFrTzNzRFRmSHRfdWNmei1VWWVhTGlRWHlnMHFOQ2UyVksxajhpUEV0UGk3dFVPc01faVJDS1RRelQ1N1YyN1AxNGViUzB5UDJNYkRiZFlYLWVYWFVB?oc=5",
+    "published": "2026-12-15T05:07:39+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1398782",
+    "published": "2026-12-15T04:39:46+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjedrq0xmg",
+    "published": "2026-12-15T03:13:14+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2786649/",
+    "published": "2026-12-15T07:59:49+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101018886-הכנסת-אישרה-סופית-זה-החוק-שבוטל-הלילה",
+    "published": "2026-12-15T04:27:03+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-15-palestinian-police-training-gaza-egypt",
   "date": "2026-12-15",
   "url": "https://pozitsia.co.il/story/2026-12-15-palestinian-police-training-gaza-egypt.html",
@@ -67,9 +351,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 1,
-   "right": 0
+   "left": 3,
+   "center": 2,
+   "right": 3
   },
   "summary": "פסגת ה-G20 התקיימה בפלורידה בהשתתפות נשיא ארה\"ב דונאלד טראמפ, ונשיא רוסיה ולדימיר פוטין. פוטין הכחיש את ביצועה של פלישה לאוקראינה בנאומו שנמסר באמצעות שיחת וידאו. על סדר היום היו גם מלחמות הסחר והתקדמות הבינה המלאכותית.",
   "frames": {
@@ -94,6 +378,36 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/byw2zoalme",
     "published": "2026-12-14T19:43:38+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-14/ty-article/.premium/000001a2-7505-d61b-a7ef-f75ff40b0000",
+    "published": "2026-12-14T16:34:16+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzRmdHVhVTNjX0dnMUJzSHdRa0hwSEo4MEJtUXVjWXhjSVg5SkNDUF9yUEN2TTdqSHhSTDFaalBoRnlvc1FBQ0paZ1NiSkNxNnRHMWdOSkFDSEhDSWxpLTVBSFpDdmlkelVoWTlhRk9wVDAtcWhrZkZKd3NNMnpRNVVRVExCMGtMM3pSV21xRG96Z1lPb3lOeWg1cURFNWZUejhWQVJXM3R2d2hmMlp4MVpRVGhlZ0E",
+    "published": "2026-12-15T07:30:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/g20-summit-florida-putin-video-zelensky-excluded",
+    "published": "2026-12-13T13:56:12+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+    "published": "2026-12-14T20:25:31+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UeVJPOENHdGJQT1JCU1UtNkljckhjR1luU0RjT01yQjkzNXJzOG4yQUNrbXBmZ2lrVWRULWZIZXkxRzNjMnB6cTB3bw",
+    "published": "2026-12-15T05:19:00+00:00"
    }
   ]
  },
@@ -114,8 +428,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 1,
-   "center": 0,
-   "right": 2
+   "center": 1,
+   "right": 4
   },
   "summary": "ראש הממשלה אייזנקוט פגש משפחות שכולות מהאסון ב-7 באוקטובר והתחייב לנקוט בפעולות כנגד הגורמים שאחריו. מחאות של משפחות שכולות התקיימו מול הממשלה, ומשפחות נוספות הביעו ביקורת על ועדת החקירה.",
   "frames": {
@@ -140,6 +454,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFcmRuNnRJWWVXdUUzeU90ZmdqNWpqaUllcTRoWUZUczlfN0NqdlFEbXpxVW1xSDZJeG1qbDc4bTRxNVJRVTdYaEw5TFUtbE43UWNSaW5WU1dvcGlhS196eE1PV3RFMGdLclE?oc=5",
     "published": "2026-12-14T05:30:04+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22064342",
+    "published": "2026-12-14T15:55:23+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918183",
+    "published": "2026-12-14T17:52:26+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/gaza-border-residents-welcome-state-inquiry-ben",
+    "published": "2026-12-14T17:31:58+00:00"
    }
   ]
  },
@@ -160,7 +492,7 @@
   "disagreement": 1,
   "coverage": {
    "left": 2,
-   "center": 4,
+   "center": 5,
    "right": 2
   },
   "summary": "ממשל ארה\"ב אישר עסקה למכירת עד 48 מטוסים מסוג F-35 לסעודיה, בעסקה המוערכת ביותר מ-24.3 מיליארד דולר. סעודיה תהיה המדינה השנייה במזרח התיכון אחרי ישראל שתקבל את המטוסים המתקדמים. הממלכה חתמה על שלב מקדים לפני פתיחת משא ומתן עם לוקהיד מרטין.",
@@ -216,6 +548,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22064853",
     "published": "2026-12-14T16:54:19+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rk4t1stgql",
+    "published": "2026-12-14T17:08:58+00:00"
    }
   ]
  },
@@ -236,8 +574,8 @@
   "disagreement": 0,
   "coverage": {
    "left": 3,
-   "center": 3,
-   "right": 2
+   "center": 7,
+   "right": 5
   },
   "summary": "המלך מוחמד השישי הודיע על מינויה של זיינב בנתהילה לשגרירת מרוקו הראשונה בישראל. ראש הממשלה גדי איזנקוט ושר החוץ יאיר לפיד ברכו על המינוי, ואמרו כי היא מהווה הזדמנות לחיזוק היחסים בין שתי המדינות. מאז 2020 מפעילה מרוקו משרד קישור בישראל.",
   "frames": {
@@ -292,6 +630,48 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066210",
     "published": "2026-12-14T20:03:38+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966018",
+    "published": "2026-12-14T20:00:13+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/morocco-king-appoints-first-ambassador-israel",
+    "published": "2026-12-14T19:52:53+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41NHIyaEx0Q1k3VzVJbmRqcXdLR3VnY0FXdW5BblZ6WmYteU1DZEtYME1sZVVyUnBSRjFtcWZoSXJTVVpjNVE2YTc0SWduc3FkdTdxMElRS3BsdVNGMmRwSVlvVnJqS2s?oc=5",
+    "published": "2026-12-14T19:35:11+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700402",
+    "published": "2026-12-14T19:56:00+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhkREtwZEtkcG5mQl9maDB0ZlJ4V2wzbmZrVkcteTFSNkRXTS1DWjZNSjFPOVNWSTFaQkxCNnpickNFMjlpaV9iWXNMUFNrWW1VQVQxTlNTTnQ4R2dPNDdENk1nQm4zQzhiSVJxbVl5LTVneUJobVE3RGFsb1ptbmN6a3FTTk0zckNjYm0tNkh5OVp1UE94aEhjU01jNVow",
+    "published": "2026-12-15T02:37:30+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918199",
+    "published": "2026-12-14T20:16:50+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSlo2dkhTRGJxMmUwWlBCOHVqQnNTUUhiUmZVclVMcFNuTDBKV3hva1ctakw1czg1NDFBOVp3NEsycDkxTV9fTlhfT2xaVnlFVXk2N2diYWFoZ3JuQUtoWmFqZ2ZLckdNX1RKYVVkSVRQXy12eFpmWllISk1GcE5td1E3cjdLYlhCbnBNTkFOX1JFVDNDVEtXR0tTLXFGMlpGWWNtWHRfZ2Zkc2Yyb2hqMjRJekltV2c",
+    "published": "2026-12-14T20:16:00+00:00"
    }
   ]
  },
@@ -369,7 +749,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 1
   },
   "summary": "הממשלה אישרה את מינוי 7 סגני שרים, ביניהם יעקב אשר (יהדות התורה) לסגן שר הפנים וברוריה נעים ארמן (ישראל ביתנו) לסגנית שרת האוצר. הממשלה גם אישרה הרכבים לוועדת השרים לענייני חקיקה ולענייני שב\"כ, ושניים מחברי הכנסת התפטרו במסגרת החוק הנורווגי.",
@@ -401,6 +781,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1398550",
     "published": "2026-12-14T11:14:43+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1hObERzdkxUTGFXNHppQ1RleEtCdFNjUHAyYUhGdjhKbXNnUXZidm9Yekc1cVFpYjFlLW1tVXBwTDZFNXhyN2J4WUtuNDRSNGcxN0U5ZDNaeUtYbnExcnBjemx0dnA5a2VaVDZRcGpmcDE1b0hNcUszV2tfTnlYY3JBd0tRWDM2c1E",
+    "published": "2026-12-14T13:27:18+00:00"
    }
   ]
  },
@@ -422,7 +808,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "שרת האוצר לירן אבישר בן חורין התפטרה מהכנסת. במקומה צפויה לשוב ולכהן חברת הכנסת ולדימיר בליאק, ששימש בעבר מרכז האופוזיציה בוועדת הכספים.",
   "frames": {
@@ -459,6 +845,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/.premium/000001a2-6ea9-d6e4-a3e3-6ebbaddc0000",
     "published": "2026-12-13T09:20:37+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1839874/",
+    "published": "2026-12-13T09:10:37+00:00"
    }
   ]
  },
@@ -596,7 +988,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "ממשלת ישראל בראשות גדי איזנקוט אישרה מינוי של שבעה סגני שרים, לאחר ביקורת ציבורית ווויתור של שלוש חברות כנסת על התפקיד. העלות השנתית להפעלת לשכות הסגנים מוערכת בכ-3.5 מיליון שקל בשנת 2027.",
   "frames": {
@@ -651,6 +1043,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfcDRHZmVmWTIyT2FlRHZBNS1RX2pnTVZQT3VpdlU4Vk10RUd0QkVCSWg2Mk5wTTdmbE9KR2NJN1Z0b1htbTJaSHNrdm8",
     "published": "2026-12-12T09:03:12+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTZDdsMWFRZFpkdWh1QTdSTEFIUGpuZEwxYWdFdDJpVWFjUUhYMF96TF9MdVpfOXVSZXRreW5YRk1lMXNXN3VrMzZKVQ",
+    "published": "2026-12-14T07:12:00+00:00"
    }
   ]
  },
@@ -671,8 +1069,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 0,
-   "right": 4
+   "center": 1,
+   "right": 5
   },
   "summary": "השר לשעבר ישראל כץ מאשים את ראש הממשלה גדי איזנקוט במניעת תקיפה משותפת עם ארצות הברית באיראן. לדבריו, צה\"ל ופיקוד המרכז האמריקאי היו ערוכים לביצוע התקיפה, אך היא נבלמה על ידי איזנקוט עוד לפני כניסתו לתפקיד.",
   "frames": {
@@ -703,6 +1101,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/1839068/",
     "published": "2026-12-12T19:30:31+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3MjJDUVhXUFZ5bGJZdzNLalFqX1ZCc0xab3o4MEN0eFhRYV9vSmo1bXJtQWhrT3Z5cEFqU2NPcmY1NEJJc3QwWE5KR3RyMURXN3QzdHJGZGFLUkMtYmZuanpoWGxPVDkzMHF2RTh3",
+    "published": "2026-12-14T05:44:11+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKZ2FoVDVtcE1UelpIMVBTSUxab2JwZ3pPTHNSS2w5U3A3TjVzTDVLRlhzcjR6SmIwSUZhWmNkUXFlZFdfMmdYcG9VOFYxQnhxNGk5dFJNbUp4X21wV0RuVThOX2ZTcE9zVy1jOA",
+    "published": "2026-12-12T02:32:17+00:00"
    }
   ]
  },
@@ -724,7 +1134,7 @@
   "coverage": {
    "left": 3,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "תומכי חיזבאללה חסמו דרכים סביב הבנק המרכזי של לבנון. המוטיבציה לחסימה היא התנגדות להחלטה של ממשלת לבנון לפתוח תיק נגד הארגון בנוגע להברחת אמצעי לחימה. ראש בנק הלבנון הביע חשש מהשפעת ההפגנות על יציבות כלכלית.",
   "frames": {
@@ -773,6 +1183,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/r15kta9lml",
     "published": "2026-12-12T14:47:29+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIb0N2SmtPVHd1NDJId19XSE1VVFk3WFdmemM1WU1IMG8tdHhXU0gwY2JLbTdSa1JmQXA4LUdSVlpOZTNYWHU4bVR0cjBQcHhJZnJXMDVqY0lUYVk",
+    "published": "2026-12-15T00:45:36+00:00"
    }
   ]
  },
@@ -793,7 +1209,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 5
   },
   "summary": "ארגון צבא השחרור האיסלאמי האיראני (IRGC) טען היום כי תכנן מרכז תקשורת של מל״ט אמריקאי בכווית. צבא כווית מסר כי מערכות ההגנה האווירית שלה הגיבו לאיום מיירט בלתי מזוהה, אך לא סיפק פרטים נוספים.",
@@ -849,6 +1265,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/security-news/iran-attacks-kuwait-al-salem-base",
     "published": "2026-12-14T18:12:53+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-14",
+    "published": "2026-12-14T06:49:02+00:00"
    }
   ]
  },
@@ -1021,7 +1443,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 6
+   "right": 7
   },
   "summary": "ראש הממשלה גדי איזנקוט כינס את ישיבת הממשלה הראשונה והודיע על הקמת ועדת חקירה ממלכתית לבדיקת אירועי ה-7 באוקטובר. איזנקוט התחייב שתוך שנה וחצי יפורק חמאס, וציין כי זו אחריות הממשלה.",
   "frames": {
@@ -1082,6 +1504,12 @@
     "lean": "center",
     "link": "https://www.mako.co.il/news-sport/israel_soccer-2026_q4/Article-c82aaf4309a62a1026.htm",
     "published": "2026-12-12T20:11:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22068045",
+    "published": "2026-12-15T08:06:42+00:00"
    }
   ]
  },
@@ -1279,7 +1707,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "שר הביטחון אביגדור ליברמן חידש את השימוש במעצרים מנהליים לפעילי טרור יהודי בגדה המערבית. ההחלטה נעשתה בתיאום עם ראש הממשלה הנכנס גדי איזנקוט, ומגיעה לאחר הקפאה של השימוש בהם על ידי השר היוצא ישראל כ\"ץ בנובמבר 2024.",
   "frames": {
@@ -1322,6 +1750,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018679-אחרי-המעצרים-בהפגנת-הימין-המהלך-החדש-של",
     "published": "2026-12-13T11:58:27+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/general/goldknopf-jab-ministers-surprising-response",
+    "published": "2026-12-14T11:31:40+00:00"
    }
   ]
  },
@@ -1455,7 +1889,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 7
+   "right": 8
   },
   "summary": "ראש הממשלה גדי איזנקוט מתכוון להחליף את מזכירו הצבאי, גיא מרקיזנו, בתת-אלוף אמיר פרחי. על פי הדיווחים, מרקיזנו קרוב לנתניהו ופרחי שירת כראש לשכתו של איזנקוט בעבר.",
   "frames": {
@@ -1558,6 +1992,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/rkz5zaogqx",
     "published": "2026-12-13T11:18:13+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-917980",
+    "published": "2026-12-13T07:36:24+00:00"
    }
   ]
  },
@@ -1673,7 +2113,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 7
+   "right": 8
   },
   "summary": "יאיר גולן נכנס לתפקידו כשר לביטחון פנים, והציג את שלושת המשימות המרכזיות של משרדו: שמירה על ביטחון הציבור, חיזוק שלטון החוק והגנה על הדמוקרטיה. הוא התחייב להגן על זכות ההפגנה ולאכוף את החוק ללא משוא פנים, וציין את הפשיעה בחברה הערבית ואת הפשיעה הלאומנית ביהודה ושומרון כאתגרים מרכזיים.",
   "frames": {
@@ -1770,6 +2210,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxOM3ZxOU5aOFI5VjNHWFZoYkZNdEswSWFhZm40eU11N29XVktuTElMbHc3alpKVHhCcnBYanFVMDk4czVYTEFqX1p1dndmcnJhWVRybldYQmRrQlZMTDgyTTNYM1BncDdYWWJydm1tZHFBbmFHMG9vV3gtd2tJNXpLb3pYQi1XNk8zS3k4aTY3VEl1aFpxQ3Jtd1IzYlo4Yzc0cWpSUy1sU2lYYmdUU1YtVlE1dlNFRjdCTzN0WjJmRDkwYUUyT0ZGNlNHcVZOZ3ZXOHI0WmxwYVNyY0xIT1g2YnpHLXozcjJoc1M0bzdLN0JocGtTMmxVZmpLN19CeDJyNzM5OHFCemZJcXJTM0RrbkMtQlRqMFZDMGxfTVROb21tMHB3Z1FzLTlEWEFyS2tjM2RoaldZSVR1bGp1VmJqODI5dHhRd21QSWFEQzZYQVlnT1doRkwyU2lSUEY3Wlg4Ql9FNXV1c0lZZWFhMTc0dFphS0E5REIxazdrOENtY2p6VUNteTM5WDRrSVZSVjZHQXJubU8xSlVBM3hDVEVxYlRiMkRhc1pyZWRlZXdqQjNVaXVTVW5XUjJjdnBMRy0xME45TGQweWxXTzJiRzR0T2Y5clI5aHhIZ3pWZTJyRldBRURjc18xQ0toWFJGUVI4R3diT1U4ZmpndEc5TkxVTU1ObDAzMmllb2loSml3T3BraldRRl9YZE43SDlQQkNTV3drOENaVVF2VDVsbEpoT2ZVWTl5SWpBQlFPcg",
     "published": "2026-12-14T12:27:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1838681/",
+    "published": "2026-12-11T11:21:57+00:00"
    }
   ]
  },

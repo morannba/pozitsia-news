@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 13,
-    "c": 40,
-    "r": 47,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 6,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -202,10 +202,21 @@
       "published": "2026-12-14T12:27:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "שטיח אדום, אופנועים ותזמורת – הדרישות של יאיר גולן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/1838681/",
+      "author": "",
+      "published": "2026-12-11T11:21:57+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T02:42",
   "auto": true,
-  "updated_at": "2026-12-15T03:34",
-  "backfilled_at": "2026-12-15T03:34"
+  "updated_at": "2026-12-15T14:05",
+  "backfilled_at": "2026-12-15T14:05"
 }

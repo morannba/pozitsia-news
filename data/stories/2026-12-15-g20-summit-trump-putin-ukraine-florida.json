@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 67,
-    "c": 33,
-    "r": 0,
+    "l": 38,
+    "c": 24,
+    "r": 38,
     "count": {
-      "left": 2,
-      "center": 1,
-      "right": 0
+      "left": 3,
+      "center": 2,
+      "right": 3
     }
   },
   "image": {
@@ -70,8 +70,65 @@
       "published": "2026-12-14T19:43:38+00:00",
       "angle": "ynet מתאר את הפסגה כאירוע שבו טראמפ ניסה לתווך בסכסוכים בינלאומיים.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "בלי פוטין וזלנסקי אבל עם הפסקת אש באוקראינה: טראמפ פותח את פסגת ה-G20",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-14/ty-article/.premium/000001a2-7505-d61b-a7ef-f75ff40b0000",
+      "author": "",
+      "published": "2026-12-14T16:34:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "מנהיגים מערביים מפעילים לחץ על פוטין לסיים את המלחמה באוקראינה בפסגת G20 בהנחיית טראמפ",
+      "title_orig": "Western Leaders Press Putin To End Ukraine War At Trump-hosted G20",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzRmdHVhVTNjX0dnMUJzSHdRa0hwSEo4MEJtUXVjWXhjSVg5SkNDUF9yUEN2TTdqSHhSTDFaalBoRnlvc1FBQ0paZ1NiSkNxNnRHMWdOSkFDSEhDSWxpLTVBSFpDdmlkelVoWTlhRk9wVDAtcWhrZkZKd3NNMnpRNVVRVExCMGtMM3pSV21xRG96Z1lPb3lOeWg1cURFNWZUejhWQVJXM3R2d2hmMlp4MVpRVGhlZ0E",
+      "author": "",
+      "published": "2026-12-15T07:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "פוטין הוזמן לפסגה של טראמפ בפלורידה – אבל הוא יגיע דרך המסך | זה מה שצפוי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/g20-summit-florida-putin-video-zelensky-excluded",
+      "author": "",
+      "published": "2026-12-13T13:56:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "ברנהם הזהיר את פוטין מפני מתקפת סייבר 'חדשנית מסוגה', בעוד מנהיג רוסיה מגונן על המלחמה באוקראינה ב-G20",
+      "title_orig": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+      "author": "",
+      "published": "2026-12-14T20:25:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מנהיגי אירופה תקפו את פוטין, טראמפ האשים את שני הצדדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UeVJPOENHdGJQT1JCU1UtNkljckhjR1luU0RjT01yQjkzNXJzOG4yQUNrbXBmZ2lrVWRULWZIZXkxRzNjMnB6cTB3bw",
+      "author": "",
+      "published": "2026-12-15T05:19:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T13:49",
+  "backfilled_at": "2026-12-15T13:49"
 }

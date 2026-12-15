@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 0,
-    "r": 100,
+    "c": 17,
+    "r": 83,
     "count": {
       "left": 0,
-      "center": 0,
-      "right": 4
+      "center": 1,
+      "right": 5
     }
   },
   "image": {
@@ -81,10 +81,32 @@
       "published": "2026-12-12T19:30:31+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "טראמפ על אפשרות של תקיפה באיראן: זה תלוי בישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3MjJDUVhXUFZ5bGJZdzNLalFqX1ZCc0xab3o4MEN0eFhRYV9vSmo1bXJtQWhrT3Z5cEFqU2NPcmY1NEJJc3QwWE5KR3RyMURXN3QzdHJGZGFLUkMtYmZuanpoWGxPVDkzMHF2RTh3",
+      "author": "",
+      "published": "2026-12-14T05:44:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "פחות מחודשיים נותרו: חלון התקיפה האמריקנית באיראן על סף סגירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKZ2FoVDVtcE1UelpIMVBTSUxab2JwZ3pPTHNSS2w5U3A3TjVzTDVLRlhzcjR6SmIwSUZhWmNkUXFlZFdfMmdYcG9VOFYxQnhxNGk5dFJNbUp4X21wV0RuVThOX2ZTcE9zVy1jOA",
+      "author": "",
+      "published": "2026-12-12T02:32:17+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-14T18:38",
-  "backfilled_at": "2026-12-15T03:17"
+  "updated_at": "2026-12-15T14:04",
+  "backfilled_at": "2026-12-15T14:04"
 }

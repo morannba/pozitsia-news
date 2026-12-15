@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-15-knesset-scraps-law-weakening-attorney-general",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-15",
+  "created": "2026-12-15T15:22",
+  "title": "הכנסת ביטלה את החוק להחלשת היועץ המשפטי לממשלה",
+  "tag": "פוליטי · ממשל",
+  "arena": "ישראל",
+  "summary_center": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק להחלשת סמכויות היועץ המשפטי לממשלה. ההצעה עברה ברוב של 59 חברי כנסת מול 40 מתנגדים. החוק נועד לצמצם את סמכויות היועמ\"ש ולגרום לכך שחוות הדעת שלו לא יחייבו את הממשלה.",
+  "summary_left": "הביטול נתפס כצעד שמבטל חקיקה שהייתה חלק ממהפכה משפטית, ומחזיר את המצב לקווי היסוד של הפרדת הרשויות. חברי הכנסת תומכי הביטול הצהירו על כוונה לבטל חוקים נוספים ולקדם הסדרה מחודשת של היחסים בין רשויות השלטון.",
+  "summary_right": "מדובר בביטול של חוק שהיה נועד להסדיר את סמכויות היועץ המשפטי לממשלה, ובכך לפגוע בעצמאותו וביכולתו לפקח על פעולות הממשלה. יוזמי הביטול טענו שהחוק הקודם פגע במנגנון האיזונים והבלמים במשטר הישראלי.",
+  "summary_center_frame": "הסיקור עובדתי, מתמקד בתוצאת ההצבעה ובמספר הח\"כים שתמכו בהתנגדו לה. חלק מהכתבות מציינות עימותים במהלך ההצבעה והוצאתו של חבר הכנסת אלמוג כהן.",
+  "common": "כל המקורות מדווחים על אישור ביטול החוק ברוב 59-40, ועל כך שהחוק נועד להחליש את מעמדו של היועץ המשפטי לממשלה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יונתן זינדל",
+    "שר המשפטים לשעבר יריב לוין",
+    "ח\"כ שמחה רוטמן",
+    "מליאת הכנסת",
+    "הכנסת ה-25",
+    "אחמד טיבי"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 38,
+    "c": 37,
+    "r": 25,
+    "count": {
+      "left": 3,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/WhatsApp-Image-2026-12-14-at-09.53.51-688x387.jpeg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/712697/"
+  },
+  "sources": [
+    {
+      "source": "haaretz_en",
+      "title": "הכנסת ביטלה חוק שנחלש את תפקיד היועצת המשפטית לממשלה",
+      "title_orig": "Knesset scraps Netanyahu-era law weakening attorney general in heated vote",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZHU4QUFmcWxBWWo0R2JBR3A3ZWRfQnZNQi1hdUQzUHJCWExjeDRiZWlfSmdkdFQxbHNvZGlOZG1wTkZodmhCMzF1MjBoaHJ2dnFFVld6MVB4X0xUeUtNbVRQUzdfS2trYUt3S1g4RjQ4RzQtMXVDMlFqdnM1TFhNSDJoN21ncU1WNDhoeGp0dXJFOXgwaFIyeFgyZ3MzVHNDR3V0NVY0VDNyTW8yRm9iS3JQQWdJQllkTGNtN254a1Nqa1FSMkNfN3Z1dWp3Q016LWlNLU5tTVFYQ1JHVk9RMTVjdHdsaVdrWkt3Wk0xYlJncHJOdkRELWNYMzI4QW5vd0RLTVNNVDVhOEJFenE4ZG1WMERBSkRxUkR6WnZKQQ?oc=5",
+      "author": "",
+      "published": "2026-12-15T03:31:00+00:00",
+      "angle": "Haaretz English מתארת את האירוע כביטול חוק שהגביל את סמכויות היועץ המשפטי לממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "הכנסת אישרה סופית את ביטול החוק להחלשת סמכויות היועץ המשפטי לממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712697/",
+      "author": "",
+      "published": "2026-12-15T05:04:19+00:00",
+      "angle": "דבר מדגישה את ההצבעה המספרית ואת הצהרתו של ח\"כ מירב כהן על ביטול חוקים נוספים.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "הכנסת אישרה סופית את ביטול החוק להחלשת היועץ המשפטי לממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74fa-df23-afba-7efec6ae0000",
+      "author": "נעה שפיגל",
+      "published": "2026-12-14T18:07:00+00:00",
+      "angle": "הארץ מתמקדת בהצבעה ובתוצאותיה, וכן בעימותים שהתרחשו במהלך ההצבעה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "סוף למהפכה המשפטית: הכנסת ביטלה את החוק להחלשת היועמ\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKUktjRjVjZ1haekE0b3U4UjFrTzNzRFRmSHRfdWNmei1VWWVhTGlRWHlnMHFOQ2UyVksxajhpUEV0UGk3dFVPc01faVJDS1RRelQ1N1YyN1AxNGViUzB5UDJNYkRiZFlYLWVYWFVB?oc=5",
+      "author": "",
+      "published": "2026-12-15T05:07:39+00:00",
+      "angle": "חדשות 13 מתארות זאת כסוף למהפכה המשפטית.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "D-9 על הרפורמה המשפטית: בוטל חוק היועץ המשפטי לממשלה שחוקקה ממשלת נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398782",
+      "author": "",
+      "published": "2026-12-15T04:39:46+00:00",
+      "angle": "מעריב מתייחסת לאירוע כחלק מהרפורמה המשפטית.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "המהפכה של לוין נמחקת: בוטל סופית גם החוק להחלשת היועמ\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hjedrq0xmg",
+      "author": "",
+      "published": "2026-12-15T03:13:14+00:00",
+      "angle": "ynet מתאר את האירוע כביטול סופי נוסף לאחר שינוי הרכב הוועדה לבחירת שופטים.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "הרפורמה המשפטית מבוטלת: חוק היועמ\"ש בוטל סופית במליאה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2786649/",
+      "author": "מערכת JDN",
+      "published": "2026-12-15T07:59:49+00:00",
+      "angle": "JDN מתאר את האירוע כביטול חוק שנועד להסדיר את סמכויות היועץ המשפטי לממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "הכנסת אישרה סופית: חוק היועמ\"ש בוטל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018886-הכנסת-אישרה-סופית-זה-החוק-שבוטל-הלילה",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-15T04:27:03+00:00",
+      "angle": "הסרוגים מתארים את האירוע כביטול של מהלך במערכת המשפט.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-15T17:52",
+  "auto": true
+}

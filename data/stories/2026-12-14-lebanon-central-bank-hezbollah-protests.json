@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 43,
-    "c": 43,
-    "r": 14,
+    "l": 38,
+    "c": 37,
+    "r": 25,
     "count": {
       "left": 3,
       "center": 3,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-12T14:47:29+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "חיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIb0N2SmtPVHd1NDJId19XSE1VVFk3WFdmemM1WU1IMG8tdHhXU0gwY2JLbTdSa1JmQXA4LUdSVlpOZTNYWHU4bVR0cjBQcHhJZnJXMDVqY0lUYVk",
+      "author": "",
+      "published": "2026-12-15T00:45:36+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T03:17",
-  "backfilled_at": "2026-12-15T03:17"
+  "updated_at": "2026-12-15T13:49",
+  "backfilled_at": "2026-12-15T13:49"
 }

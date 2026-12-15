@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 33,
-    "c": 0,
+    "l": 17,
+    "c": 16,
     "r": 67,
     "count": {
       "left": 1,
-      "center": 0,
-      "right": 2
+      "center": 1,
+      "right": 4
     }
   },
   "image": null,
@@ -66,8 +66,43 @@
       "published": "2026-12-14T05:30:04+00:00",
       "angle": "הכתבה מתמקדת בביקורת מצד משפחות שכולות כלפי ועדת החקירה.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"אנחנו חייבים להבין מה קרה\": איזנקוט נפגש עם משפחות נפגעי 7.10",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22064342",
+      "author": "",
+      "published": "2026-12-14T15:55:23+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "אייזנקוט נפגש עם משפחות הנרצחים ב-7 באוקטובר: 'אין לי שמחה', דרישה להעיד את נתניהו",
+      "title_orig": "Eisenkot meets October 7 victims' families after government approves state commission of inquiry",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918183",
+      "author": "",
+      "published": "2026-12-14T17:52:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "איזנקוט נפגש עם משפחות שנפגעו ב-7.10: \"הרצון שלנו זה להיות ראויים למחיר הענק שכל אחד שילם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/gaza-border-residents-welcome-state-inquiry-ben",
+      "author": "",
+      "published": "2026-12-14T17:31:58+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-15T13:49",
+  "backfilled_at": "2026-12-15T13:49"
 }
