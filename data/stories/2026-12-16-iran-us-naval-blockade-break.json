@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-16-iran-us-naval-blockade-break",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-16",
+  "created": "2026-12-16T06:43",
+  "title": "איראן: החלו צעדים לשבירת מצור ימי אמריקני",
+  "tag": "ביטחון · מזרח התיכון",
+  "arena": "איראן",
+  "summary_center": "ראש מנגנון הביטחון באיראן, מוחסן רזאי, טוען כי איראן פועלת לשבירת המצור הימי האמריקני. הוא איים בתגובה אם ארצות הברית תחדש את התקיפות.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין מדגישים את האיום מצד איראן, כולל הצהרות על תקיפת ספינות מלחמה אמריקניות ואיום בתקיפה של בסיסים אמריקניים וישראליים. הכתבות מתייחסות גם לטענה כי לכוחות הימיים ניתנה הוראה לפתוח באש לעבר ספינות מלחמה אמריקניות אם יתקרבו מעבר למרחק מוגדר.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על טענתו של מוחסן רזאי לפיה איראן נוקטת צעדים לשבירת המצור הימי האמריקני.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מוחסן רזאאי",
+    "ארצות הברית",
+    "איראן",
+    "ישראל",
+    "הגולן",
+    "מנגנון הביטחון באיראן"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://2.a7.org/files/pictures/000/1075218.jpg",
+    "credit": "ערוץ 7",
+    "credit_link": "https://www.inn.co.il/flashes/1146057"
+  },
+  "sources": [
+    {
+      "source": "inn",
+      "title": "איראן טוענת: המאמצים לשבירת המצור הימי האמריקני כבר החלו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146057",
+      "author": "",
+      "published": "2026-12-16T02:35:14+00:00",
+      "angle": "ערוץ 7 מתמקד בהצהרות האיום של רזאי.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "טהראן טוענת כי ננקדים צעדים לשבירת מצור ימי אמריקאי",
+      "title_orig": "Iran claims steps to break US naval blockade are underway",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700541",
+      "author": "",
+      "published": "2026-12-16T02:08:09+00:00",
+      "angle": "Israel National News מדווח על ההצהרה באופן עובדתי תוך הדגשת האיום.",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "איראן מצווה על הצבא 'לנטרל' את המצור האמריקאי, מזהירה כי תוכל לתפוס מטוסים אמריקאים",
+      "title_orig": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/iran-orders-military-neutralize-us-blockade-warns-can-seize-us-warplanes",
+      "author": "",
+      "published": "2026-12-16T01:58:26+00:00",
+      "angle": "Fox News מדגיש את האיום הצבאי ומציין טענות נוספות של איראן בנוגע לטכנולוגיה צבאית.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "איראן הודיעה כי החלה בצעדים לשבירת המצור הימי האמריקני ומאיימת לתקוף ספינות מלחמה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2787458/",
+      "author": "מערכת JDN",
+      "published": "2026-12-15T20:39:44+00:00",
+      "angle": "JDN מדווח על ההצהרות תוך הדגשת האיום בתקיפת ספינות מלחמה אמריקניות ובתקיפה של בסיסים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-16T06:46",
+  "auto": true
+}

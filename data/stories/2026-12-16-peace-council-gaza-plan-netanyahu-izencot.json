@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-16-peace-council-gaza-plan-netanyahu-izencot",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-16",
+  "created": "2026-12-16T06:45",
+  "title": "מועצת השלום: תוכנית עזה אושרה על ידי ממשלת נתניהו, יימשך עם איזנקוט",
+  "tag": "פוליטי · עזה",
+  "arena": "עזה",
+  "summary_center": "מועצת השלום טוענת כי תוכנית ליישום של מתווה טראמפ סוכמה עם ממשלת נתניהו. המועצה מתכוונת להמשיך לעבוד עם ממשלת איזנקוט, תוך שמירה על התוכנית והסכמות הקודמות.",
+  "summary_left": "",
+  "summary_right": "ישראל היום מדווחת שהמועצה הדגישה כי תוכנית השלום המקיפה של טראמפ סוכמה עם ממשלת נתניהו, וכי העבודה המתבצעת כעת תואמת את ההסכמות.",
+  "summary_center_frame": "מקורות המרכז מדווחים על חילופי האשמות בין הליכוד למפלגת ישר סביב מדיניות הממשלה החדשה בנוגע לעתיד רצועת עזה.",
+  "common": "כל המקורות מציינים כי מועצת השלום טוענת שהתוכנית אושרה בתקופת נתניהו, ומצפים להמשיך ליישם אותה גם עם איזנקוט.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בנימין נתניהו",
+    "גדי איזנקוט",
+    "מועצת השלום",
+    "תוכנית טראמפ",
+    "חמאס",
+    "ישראל"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 75,
+    "r": 25,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1172213",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1399165"
+  },
+  "sources": [
+    {
+      "source": "kan",
+      "title": "מועצת השלום: התוכנית בעזה אושרה בידי ממשלת נתניהו, היישום יימשך עם ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kZ01NRWRoOFVpcXV4TGo4NmVnV2xBQ0J6QkpXZGd4anJxMk5BQ1Q2OUtYN0RaWXZhQmFyRnc5VXFSQXpMWml5RVJGRWlnV2gxbkRNUFNKaHdGZzZ1VFBhZk9wbXotUU0?oc=5",
+      "author": "",
+      "published": "2026-12-16T01:10:22+00:00",
+      "angle": "מתארת את הטענה של מועצת השלום כעובדה ומתמקדת בהמשך היישום.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "מועצת השלום נגד ממשלת נתניהו: \"ישראל הסכימה לתוכנית עזה תחתיו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399165",
+      "author": "",
+      "published": "2026-12-15T22:17:33+00:00",
+      "angle": "מציגה את הטענה של מועצת השלום כהגעה לישראל הסכימה לתוכנית עזה תחת נתניהו.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "בין 20 הנקודות למפת הדרכים: מועצת השלום לעזה לוחצת על ישראל - שמסירה חסמים | פרשנות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/opinion-and-analysis/gaza-peace-board-pressures-israel",
+      "author": "i24NEWS",
+      "published": "2026-12-15T09:27:07+00:00",
+      "angle": "מתמקדת בשאלה האם ממשלת איזנקוט תמשיך ליישם את התוכנית.",
+      "kind": "opinion"
+    },
+    {
+      "source": "israelhayom",
+      "title": "המסר של מועצת השלום לישראל: ההסכמות עם נתניהו נותרות בתוקף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22075379",
+      "author": "דני זקן",
+      "published": "2026-12-15T22:28:06+00:00",
+      "angle": "מדגישה את ההתחייבות ליישום תוכנית טראמפ ומציינת ביקורת של הליכוד.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-16T06:46",
+  "auto": true
+}

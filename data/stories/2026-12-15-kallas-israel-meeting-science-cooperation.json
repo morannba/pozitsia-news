@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 10,
-    "c": 60,
-    "r": 30,
+    "l": 18,
+    "c": 55,
+    "r": 27,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 6,
       "right": 3
     }
@@ -147,10 +147,21 @@
       "published": "2026-12-13T14:45:33+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "האיחוד האירופי הטיל סנקציות חדשות על איראן בגין פריצות לסופרמרקטים",
+      "title_orig": "EU imposes new sanctions on Iran citing supermarket hacks",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVVaSWZ3eEhyUkhFeVB0bVlrMTc5WldoZ01wcV9fVVVlaGU1aGkxWjJuU1lkZEVxZGlSLWtsTFdYNFBpY2hkT054WXdGM3VGeGJULWt3a2I2amxFWTNQX0lEby1Jb2Nqb0JvRUJ5Z2hZLUJEODRHcVoyQ1FzWWNoYVZmV0xTUHQ1Z1VOT1ZTaDNCLVVrNzlJWEtsY2pQbF9f0gGmAUFVX3lxTE9qd2N5d29NX3NmY29DUDZnc0pDWnlaa3FCVXNISTVRWnRjbG9nZm1qdVBiSWZBMHdZd3pGYWpQSGUta092TnJZUUpVYU5fMHVaRGxEdzI2OXFLTEhpMHZWNHNaYVJoSEplNENGamhxZWpIZHU5Y3paM0JiSm9LSF9tZGVhR2pyRk1CVEdwOFROTVdQcGZXQjdwemU0MmdFV1J1ZnhYY1E",
+      "author": "",
+      "published": "2026-12-14T18:58:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-15T22:40",
-  "backfilled_at": "2026-12-15T22:40"
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }

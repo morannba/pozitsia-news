@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 25,
-    "c": 0,
-    "r": 75,
+    "l": 17,
+    "c": 16,
+    "r": 67,
     "count": {
       "left": 1,
-      "center": 0,
-      "right": 3
+      "center": 1,
+      "right": 4
     }
   },
   "image": {
@@ -81,8 +81,32 @@
       "published": "2026-12-15T18:50:24+00:00",
       "angle": "כיכר השבת מציג את ההודעה של הרב יוסף כהתייחסות פומבית וחריגה.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"בשום פנים ואופן\": הרב יוסף שם סוף לשמועות על כניסת ש\"ס לממשלה | האזינו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22074139",
+      "author": "",
+      "published": "2026-12-15T18:51:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "מנהיגה הרוחני של ש\"ס שם סוף לשמועות: \"בשום פנים ואופן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399114",
+      "author": "",
+      "published": "2026-12-15T19:18:43+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }

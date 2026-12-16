@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 13,
-    "r": 75,
+    "l": 11,
+    "c": 22,
+    "r": 67,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 6
     }
   },
@@ -125,10 +125,21 @@
       "published": "2026-12-15T19:52:57+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "איראן, או לא איראן? השאלה הגדולה שעלתה על שולחן הקבינט של איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/iran-question-new-cabinet-agenda",
+      "author": "",
+      "published": "2026-12-15T20:00:14+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T22:41",
-  "backfilled_at": "2026-12-15T22:41"
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }

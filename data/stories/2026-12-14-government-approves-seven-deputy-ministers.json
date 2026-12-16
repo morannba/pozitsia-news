@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 18,
-    "c": 37,
-    "r": 45,
+    "l": 25,
+    "c": 33,
+    "r": 42,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 4,
       "right": 5
     }
@@ -158,10 +158,21 @@
       "published": "2026-12-13T18:02:30+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "הממשלה בנויה בעיקר משרים חדשים. בלי מנכ\"לים מקצועיים היא תתקשה להצליח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVFBeDBTYWFyYzMzVExkcmExSVAxNVBmdmtRYk1DTGIwb2tpQ244dlNTSGVjcDM3WjhpQmZZakdwYk50T21mbW5GN1RZbVNKbWY1Y2NqMWVBdkxWRmtFRjhKODVzWmRuUXVoSW1VMHVxVTktN25MdzRkM05YWG43ZXNyaVM0TFB1RXdmdS1QSkVwTDdvX01mX05HUUdnVVk",
+      "author": "",
+      "published": "2026-12-12T15:00:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T22:41",
-  "backfilled_at": "2026-12-15T22:41"
+  "updated_at": "2026-12-16T06:40",
+  "backfilled_at": "2026-12-16T06:40"
 }

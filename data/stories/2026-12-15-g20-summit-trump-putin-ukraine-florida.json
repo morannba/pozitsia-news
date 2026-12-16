@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 29,
-    "c": 35,
-    "r": 36,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 4,
-      "center": 5,
-      "right": 5
+      "center": 8,
+      "right": 8
     }
   },
   "image": {
@@ -191,10 +191,76 @@
       "published": "2026-12-14T19:35:45+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "וויטקוף וקושנר מסרבים לכנות את המלחמה באוקראינה פלישה בעקבות הערות פוטין",
+      "title_orig": "Witkoff, Kushner refuse to call Russia's war in Ukraine an invasion following Putin's G20 remarks",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918348",
+      "author": "",
+      "published": "2026-12-16T00:27:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wsj",
+      "title": "טראמפ מגונן על יחסיו עם פוטין כשהפסגה ה-G20 מסתיימת",
+      "title_orig": "Trump Defends Putin Relationship as G-20 Summit Ends",
+      "lang": "en",
+      "link": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda",
+      "author": "",
+      "published": "2026-12-16T02:32:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "הנשיא טראמפ החליט: הפסקת אש קצרה בין רוסיה לאוקראינה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2786464/",
+      "author": "",
+      "published": "2026-12-14T19:08:39+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "פסגת ה-G20 בפלורידה: ראש ממשלת בריטניה מבטיח להוקיע את רוסיה, טראמפ: \"בטוח שינהגו בכבוד\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398394",
+      "author": "",
+      "published": "2026-12-14T00:30:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "רוסיה הודיעה על הפסקת אש זמנית באוקראינה לכבוד חג המולד הקתולי",
+      "title_orig": "Russia says it will observe Ukraine ceasefire for Western Christmas",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/14/world-news/russia-will-observe-temporary-ceasefire-on-ukraine-for-christmas/",
+      "author": "",
+      "published": "2026-12-14T15:25:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "וואלה פוטין ונאט״ו מה זה לא בטוב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OdUU1RzJOR2tZWE1xZDZYMUNRSU12RFB6R3pUdmF3dUp6Qmx1VnNsdWtGTkdTWXpwd3BnWF92Zm14d1dvNUJFZ3BvMVlzTFhaWlVkYm42MkFCNVh3SFBWMjdJWVpzTXpPV2luRzJqSmQ",
+      "author": "",
+      "published": "2026-12-15T17:07:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-15T19:40",
-  "backfilled_at": "2026-12-15T22:41"
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }

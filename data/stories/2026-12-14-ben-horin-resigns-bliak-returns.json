@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 29,
-    "c": 28,
-    "r": 43,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-15T07:35:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "בית הכנסת במרכז שניידר נסגר לטובת בית כנסת חדש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/health-news/schneider-hospital-synagogue-closure-kohanim",
+      "author": "",
+      "published": "2026-12-14T18:41:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T19:06",
   "auto": true,
-  "updated_at": "2026-12-15T22:41",
-  "backfilled_at": "2026-12-15T22:41"
+  "updated_at": "2026-12-16T06:40",
+  "backfilled_at": "2026-12-16T06:40"
 }

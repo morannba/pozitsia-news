@@ -23,12 +23,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 20,
-    "c": 50,
-    "r": 30,
+    "l": 18,
+    "c": 55,
+    "r": 27,
     "count": {
       "left": 2,
-      "center": 5,
+      "center": 6,
       "right": 3
     }
   },
@@ -147,10 +147,21 @@
       "published": "2026-12-14T17:28:22+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "טראמפ מוכר F-35 לסעודיה: האם זו סכנה אמיתית ליתרון של ישראל?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iN2ExX1J4YVJITXExUTNtZ0tkSDJxaVV3bDRSaXN6YUctNy1CaWFVYW80SWhqVkh4M0pFTzJGbW5ieE9sSFFick5aVndrVlJpR0Z2NmRnQ1VPaWdDcjh6ek5qSXB3Z1dSak51UjJneHhRejdNVmc",
+      "author": "",
+      "published": "2026-12-15T18:02:37+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-15T19:40",
-  "backfilled_at": "2026-12-15T22:40"
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }

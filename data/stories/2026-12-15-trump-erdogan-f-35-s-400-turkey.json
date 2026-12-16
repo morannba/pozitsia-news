@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 9,
+    "c": 55,
+    "r": 36,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 3
+      "center": 6,
+      "right": 4
     }
   },
   "image": {
@@ -103,8 +103,65 @@
       "published": "2026-12-14T21:00:00+00:00",
       "angle": "'בחדרי חרדים' מדווח על המכירה כהישג.",
       "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "טראמפ הבטיח לארדואן מסירת מהירה של מטוסים מדגם F-35 למרות התנגדות ישראלית",
+      "title_orig": "Trump promises Erdogan swift delivery of F-35s despite Israeli opposition",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/15/trump-promises-erdogan-swift-delivery-of-f-35s-despite-israeli-opposition/",
+      "author": "",
+      "published": "2026-12-15T15:40:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "טראמפ לארדואן על עסקת ה-F-35 וה-F-16: \"מוכנים לצאת לדרך\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnV3Q3V2tDSzhrUzZXeHRoMUlhSTFXcU1zeXcxQ1BmSXlTbjRmWlBlcHZEMmJTMV9XZmpGWG9QN0ZJeWVMUHFyWWVuckRreDBqTF90U3B0WmpSZzQ0ajM0c0ZJWkUtNkJTcUQwRVhqOFM",
+      "author": "",
+      "published": "2026-12-15T15:36:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "טראמפ מאשר סופית: \"הגענו להסכם על מכירת מטוסי F-35 לטורקיה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/trump-f35-turkey-deal",
+      "author": "",
+      "published": "2026-12-14T20:56:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "טראמפ: טורקיה תקבל מטוסים F-35 לאחר הסכמה לוותר על מערכות טילים רוסיות",
+      "title_orig": "Trump says Turkey to get F-35s after agreeing to ditch Russian missile systems",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObFB4NzNHM3ZmbzNENi0wdEU5TnFuN0w2WG9mbFNCbjI5OUplRHNvMmRDM3I4blFVZ0dpMXFqRFVVTlhoajd6cUFhVDVySUM3ZlVDNG1FZFcwNktGcm96UnBvR3VEc1FuNktybVZQTzJFaXZzdlljSGlTLTVBajVNOUtUcUstcGFTY1MtTHRVSWFtVl9aYUJmTm0wMG1FSFF5SHpFX25BOTExUEJablVYcVJJcnlhQWhSbE5hVTNyTGkyMnZqYnFmcVotczA",
+      "author": "",
+      "published": "2026-12-15T05:41:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "טראמפ: נספק מהר F-35 לטורקיה. אדון עם איזנקוט על איראן - הוא לא ייתן להם נשק גרעיני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rkbcta0eme",
+      "author": "",
+      "published": "2026-12-15T15:47:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }

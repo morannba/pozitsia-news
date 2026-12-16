@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 21,
-    "c": 50,
-    "r": 29,
+    "l": 20,
+    "c": 47,
+    "r": 33,
     "count": {
       "left": 3,
       "center": 7,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -191,10 +191,21 @@
       "published": "2026-12-14T16:47:09+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"נקדם חקיקה חדשה\": ביטול חוק היועמ״ש עבר במליאה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2dGh5Y1dlUzBXbExPVDVIZnlmN3JteTBxd04zWTd4TFdNemR5VUFUWFpDbVdEV0pqQnpaS3hOLXJYUmFRdFpObzJyN2ROUmVLcEpXVWplV3RLMXVj",
+      "author": "",
+      "published": "2026-12-15T03:50:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
   "auto": true,
-  "updated_at": "2026-12-15T22:40",
-  "backfilled_at": "2026-12-15T22:40"
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }

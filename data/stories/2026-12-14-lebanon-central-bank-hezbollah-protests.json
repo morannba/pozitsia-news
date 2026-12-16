@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 30,
-    "c": 40,
-    "r": 30,
+    "l": 27,
+    "c": 46,
+    "r": 27,
     "count": {
       "left": 3,
-      "center": 4,
+      "center": 5,
       "right": 3
     }
   },
@@ -147,10 +147,21 @@
       "published": "2026-12-15T12:39:36+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "בלבנון מדברים על נורמליזציה עם ישראל",
+      "title_orig": "As Lebanon’s fault lines shift, talk of peace with Israel breaks into the open",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/as-lebanons-fault-lines-shift-talk-of-peace-with-israel-breaks-into-the-open/",
+      "author": "",
+      "published": "2026-12-15T07:34:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-15T22:41",
-  "backfilled_at": "2026-12-15T22:41"
+  "updated_at": "2026-12-16T06:39",
+  "backfilled_at": "2026-12-16T06:39"
 }
