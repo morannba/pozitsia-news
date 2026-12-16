@@ -23,12 +23,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 23,
+    "c": 54,
+    "r": 23,
     "count": {
       "left": 3,
-      "center": 6,
+      "center": 7,
       "right": 3
     }
   },
@@ -169,10 +169,21 @@
       "published": "2026-12-15T18:41:30+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "מפקד צבא ארה\"ב לשעבר: \"אנחנו משחדים את הטורקים במטוסי F-35 - בגלל דבר אחד\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399278",
+      "author": "",
+      "published": "2026-12-16T10:02:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-16T14:46",
-  "backfilled_at": "2026-12-16T14:46"
+  "updated_at": "2026-12-16T21:42",
+  "backfilled_at": "2026-12-16T21:42"
 }

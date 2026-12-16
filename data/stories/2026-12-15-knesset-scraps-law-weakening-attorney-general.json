@@ -23,12 +23,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 19,
-    "c": 43,
-    "r": 38,
+    "l": 18,
+    "c": 47,
+    "r": 35,
     "count": {
       "left": 3,
-      "center": 7,
+      "center": 8,
       "right": 6
     }
   },
@@ -213,10 +213,21 @@
       "published": "2026-12-13T08:53:46+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "כנסת - ממשלה יומן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBITlpEVXI4MWZiVkdhV2FlYWtJcWpNeEdUck9vTGk0TmtrbGhqLS1LMTc2ZFhTMTV4aXlKTnNYVnE3a0MxczdudVdMcjZUSEdPX1YteGhoNFVXbG1lU1NyRjR5UGx0S2QzLXc",
+      "author": "",
+      "published": "2026-12-16T15:58:39+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
   "auto": true,
-  "updated_at": "2026-12-16T10:51",
-  "backfilled_at": "2026-12-16T14:47"
+  "updated_at": "2026-12-16T21:59",
+  "backfilled_at": "2026-12-16T21:59"
 }

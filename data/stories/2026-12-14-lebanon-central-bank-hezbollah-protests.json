@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 31,
-    "c": 38,
-    "r": 31,
+    "l": 29,
+    "c": 35,
+    "r": 36,
     "count": {
       "left": 4,
       "center": 5,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -180,10 +180,21 @@
       "published": "2026-12-15T04:00:13+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "לבנון על סף פיצוץ: הנשיא מסרב לסגת מחקירת משאית הנפץ של חיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BdU1va0NwUmIxSFVReEdRX3JEbWxFRExjdDBiNjl6cDZyTkxCVVVIdTNsTjhaZFpXNUZSa2VRU05DbTVkVHZsc0YtOA",
+      "author": "",
+      "published": "2026-12-14T10:58:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-16T14:48",
-  "backfilled_at": "2026-12-16T14:48"
+  "updated_at": "2026-12-16T21:59",
+  "backfilled_at": "2026-12-16T21:59"
 }

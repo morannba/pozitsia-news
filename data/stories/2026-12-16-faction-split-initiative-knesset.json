@@ -23,12 +23,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 17,
+    "r": 83,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -80,10 +80,32 @@
       "published": "2026-12-16T12:29:21+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "החוק של ליברמן שמוסגר כחוק נגד הליכוד: אופיר כץ רמז: אולי נתמוך בו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/lieberman-law-against-likud-katz-may-support",
+      "author": "",
+      "published": "2026-12-16T12:30:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הצעת החוק שעשויה לפרק את הליכוד מבפנים - ולסבך את איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRX0FVcU9vTlUyaU1tM1VVWFJFc3A5Q2ZrUS1oZmMtbnVfWlYyMkx4NnR2ZFFoQjBkV1g5cVRKRmZTdVAzVXBhX2ozcw",
+      "author": "",
+      "published": "2026-12-16T09:03:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T11:05",
   "auto": true,
-  "updated_at": "2026-12-16T14:46",
-  "backfilled_at": "2026-12-16T14:46"
+  "updated_at": "2026-12-16T21:42",
+  "backfilled_at": "2026-12-16T21:42"
 }

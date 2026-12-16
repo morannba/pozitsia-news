@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 18,
-    "c": 37,
-    "r": 45,
+    "l": 21,
+    "c": 36,
+    "r": 43,
     "count": {
-      "left": 2,
-      "center": 4,
-      "right": 5
+      "left": 3,
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -158,10 +158,43 @@
       "published": "2026-12-15T23:41:12+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "jpost",
+      "title": "מפגינים ימין תוקפים אזרחים ערבים בעת הפגנה אלימה בירושלים",
+      "title_orig": "Right-wing protesters target Arab citizens as Jerusalem anti-government rally turns violent",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918347",
+      "author": "",
+      "published": "2026-12-16T01:13:47+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "מפגינים ישראלים תוקפים פלסטינים בירושלים",
+      "title_orig": "Israeli anti-government protesters attack Palestinians in Jerusalem",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-anti-government-protesters-attack-palestinians-jerusalem",
+      "author": "",
+      "published": "2026-12-16T14:37:49+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "i24he",
+      "title": "האלימות במחאה בירושלים: המשטרה הקימה צוות חקירה מיוחד; השר גולן: \"נפעיל את מלוא הכלים העומדים לרשותנו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-16",
+      "author": "",
+      "published": "2026-12-16T07:26:50+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-16T06:46",
   "auto": true,
-  "updated_at": "2026-12-16T14:46",
-  "backfilled_at": "2026-12-16T14:46"
+  "updated_at": "2026-12-16T21:07",
+  "backfilled_at": "2026-12-16T21:07"
 }

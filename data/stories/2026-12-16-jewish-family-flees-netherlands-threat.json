@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-16-jewish-family-flees-netherlands-threat",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-16",
+  "created": "2026-12-16T23:44",
+  "title": "משפחה יהודית נמלטה מהולנד לאחר אזהרה על איום מסכן חיים",
+  "tag": "ביטחון · הולנד",
+  "arena": "ישראל",
+  "summary_center": "משפחה יהודית מאמסטלפיין, הולנד, נאלצה לעזוב את המדינה בעקבות אזהרה על איום מסכן חיים וחשש לניסיון התנקשות. אבי המשפחה קיבל אזהרות מהמשטרה והמטה הלאומי ללוחמה בטרור.",
+  "summary_left": "",
+  "summary_right": "האירוע הוצג כ\"אירוע ביטחוני חריג בקהילה היהודית בהולנד\", כאשר אבי המשפחה, יזם בן 41, זומן בדחיפות לתחנת המשטרה וקיבל אזהרות חוזרות על סכנה מיידית לחייו.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות. הדיווחים מתמקדים באזהרת המשפחה ובנסיבות הבריחה שלהם.",
+  "common": "כל המקורות מדווחים על בריחת משפחה יהודית מהולנד בעקבות אזהרה קונקרטית מאיימת, ועל כך שהמשטרה לא יכלה להבטיח את ביטחון המשפחה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אמסטלפיין",
+    "הולנד",
+    "משטרה הולנדית",
+    "המטה הלאומי ללוחמה בטרור",
+    "צה\"ל",
+    "בראם (שם בדוי)"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 17,
+    "r": 83,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/07/6823e290-f225-11f1-a883-2f4edf61e769__h900_w1600.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/international/europe/jewish-family-flees-netherlands-credible-threat"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "מסתתרים במדינה שלישית: משפחה יהודית נמלטה מהולנד בשל איום קונקרטי על חייהם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/europe/jewish-family-flees-netherlands-credible-threat",
+      "author": "i24NEWS",
+      "published": "2026-12-16T16:27:46+00:00",
+      "angle": "הדיווח מתמקד באיום הקונקרטי על חייו של אבי המשפחה ובנסיבות הבריחה.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "אירוע חריג בהולנד: משפחה יהודית נמלטה בעקבות אזהרה על \"איום מסכן חיים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2788338/",
+      "author": "מערכת JDN",
+      "published": "2026-12-16T16:24:36+00:00",
+      "angle": "הדיווח מדגיש את האירוע החריג בקהילה היהודית ואת האזהרות הקשות שקיבל אבי המשפחה.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מחשש להתנקשות: משפחה יהודית נמלטה מהולנד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146190",
+      "author": "",
+      "published": "2026-12-16T16:04:01+00:00",
+      "angle": "הדיווח מתאר את האירוע כ\"חריג\" ומדגיש את האזהרות מהמשטרה.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "משפחה יהודית ברחה מהולנד לאחר אזהרה על סכנת חיים",
+      "title_orig": "Jewish family flees Netherlands after authorities warn of threat to their lives",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700629",
+      "author": "",
+      "published": "2026-12-16T15:48:13+00:00",
+      "angle": "הדיווח מתייחס לאיום על חיי המשפחה וקובע שהאב חושד ששירותו בצה\"ל קשור לאירוע.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אב ממשפחה יהודית בהולנד נאלץ לברוח: \"המשטרה לא מסוגלת להגן עלינו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/dutch-jewish-family-flees-threat",
+      "author": "כיכר השבת",
+      "published": "2026-12-16T14:17:11+00:00",
+      "angle": "הדיווח מתמקד באזהרה הקונקרטית שהתקבלה ובחשש של אבי המשפחה ששירותו הצבאי הוא הגורם.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בגלל שהאב שירת בצה\"ל: משפחה יהודית ברחה מהולנד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22078069",
+      "author": "מערכת היום",
+      "published": "2026-12-16T11:17:58+00:00",
+      "angle": "הדיווח מתמקד בשירותו הצבאי של האב כגורם אפשרי לאיום וציטוטים משיחות טלפון עם המשטרה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T01:40",
+  "auto": true
+}

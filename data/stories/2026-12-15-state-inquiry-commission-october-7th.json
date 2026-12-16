@@ -23,12 +23,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 13,
-    "c": 40,
-    "r": 47,
+    "l": 12,
+    "c": 47,
+    "r": 41,
     "count": {
       "left": 2,
-      "center": 6,
+      "center": 8,
       "right": 7
     }
   },
@@ -202,10 +202,32 @@
       "published": "2026-12-16T11:48:07+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "האיום של נתניהו להחרים את ועדת החקירה לא מחזיק מים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/750476/",
+      "author": "",
+      "published": "2026-12-16T09:00:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "ועדת החקירה של ה-7 באוקטובר יכולה להוציא פסק דין אמיתי על אחת הטראומות הגדולות ביותר של ישראל",
+      "title_orig": "Oct. 7 inquiry has all the tools to deliver a true verdict on one of Israel’s greatest traumas",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/oct-7-inquiry-has-all-the-tools-to-deliver-a-true-verdict-on-one-of-israels-greatest-traumas/",
+      "author": "",
+      "published": "2026-12-14T19:23:59+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-16T14:47",
-  "backfilled_at": "2026-12-16T14:47"
+  "updated_at": "2026-12-16T21:42",
+  "backfilled_at": "2026-12-16T21:42"
 }

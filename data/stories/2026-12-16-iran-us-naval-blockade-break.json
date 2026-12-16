@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
+    "l": 17,
     "c": 0,
-    "r": 80,
+    "r": 83,
     "count": {
       "left": 1,
       "center": 0,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -92,10 +92,21 @@
       "published": "2026-12-15T20:12:37+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "bhol",
+      "title": "איראן מאיימת לתקוף ספינות אמריקניות: \"הפעולות לשבירת המצור החלו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wNkVsRllIelFyRlZ3MTV5WS1WZnhJM0dFS0Q2ZDhabl9CMFlHNGRMYlZEeFJhTzJEZnUwc1M2SHlEWkVVb1VseTh2RQ",
+      "author": "",
+      "published": "2026-12-16T05:31:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T06:46",
   "auto": true,
-  "updated_at": "2026-12-16T10:50",
-  "backfilled_at": "2026-12-16T14:46"
+  "updated_at": "2026-12-16T21:42",
+  "backfilled_at": "2026-12-16T21:42"
 }

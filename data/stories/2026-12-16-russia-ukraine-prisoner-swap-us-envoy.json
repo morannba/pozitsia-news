@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 29,
+    "c": 28,
+    "r": 43,
     "count": {
-      "left": 1,
-      "center": 1,
-      "right": 1
+      "left": 2,
+      "center": 2,
+      "right": 3
     }
   },
   "image": {
@@ -70,8 +70,54 @@
       "published": "2026-12-16T11:00:38+00:00",
       "angle": "הכתבה מדגישה את השתתפותם של השליחים האמריקאים באירוע חילופי שבויים.",
       "kind": "news"
+    },
+    {
+      "source": "npr",
+      "title": "רוסיה ואוקראינה החליפו 500 שבויים מכל צד",
+      "title_orig": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "author": "",
+      "published": "2026-12-16T06:48:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "זלנסקי: אפרוש אם זה יביא לידי סיום המלחמה; רוסיה ואוקראינה החליפו שבויים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/.premium/000001a2-7ef5-df23-afba-7efdc3360000",
+      "author": "",
+      "published": "2026-12-16T13:39:14+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "עסקת חילופי השבויים הגדולה מתחילת המלחמה: יותר מאלף כבר שוחררו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53YWxiaklTdVZUaGhlYVo2Mk0wYloxSjFwZy1qVzV6MDZWbXZLZ19oUVdvdmFabmlHNndvZFBfR1EyWGRMYk9xbWw0Zw",
+      "author": "",
+      "published": "2026-12-15T17:57:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "עסקת השבויים הגדולה יוצאת לדרך; טראמפ תוקף את זלנסקי: \"צריך להתפטר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22077572",
+      "author": "",
+      "published": "2026-12-16T10:08:38+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T14:58",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-16T21:07",
+  "backfilled_at": "2026-12-16T21:07"
 }

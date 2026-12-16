@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-16-idf-artillery-hit-un-facility-in-syria",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-16",
+  "created": "2026-12-16T23:01",
+  "title": "ירי ארטילרי של צה\"ל פגע במוצב או\"ם בסוריה: שלושה הרוגים",
+  "tag": "ביטחון · סוריה",
+  "arena": "סוריה",
+  "summary_center": "פגז ארטילרי של צה\"ל פגע במוצב של כוח האו\"ם באזור החרמון, בדרום סוריה. שלושה חיילי או\"ם מנפאל נהרגו וכעשרה נפצעו. צה\"ל מסייע במתן מענה רפואי ופינוי הפצועים.",
+  "summary_left": "הדיווח מציין כי הירי בוצע במסגרת 'הפגנת נוכחות' ולא כוון ליעד מסוים.",
+  "summary_right": "צה\"ל פעל וסטה ממסלולו, מה שהביא לפגיעה במוצב האו\"ם (ישראל היום). הרמטכ”ל הנחה לתחקר את נסיבות האירוע ולהפיק לקחים.",
+  "summary_center_frame": "הדיווחים מתמקדים בפגיעה השוגעת, בסיוע הניתן לאו״ם ובחקירה הצפויה (ynet, מעריב). שר החוץ לפיד הביע צער ואיזנקוט הורה על תחקיר יסודי.",
+  "common": "כל המקורות מדווחים על הפגיעה במוצב האו\"ם, מספר ההרוגים והפצועים, סיוע רפואי מצד ישראל ותחילת חקירה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צבא ההגנה לישראל",
+    "כוח אונדו\"ף",
+    "סוריה",
+    "נפאל",
+    "אזור החרמון",
+    "גדי איזנקוט"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 38,
+    "c": 37,
+    "r": 25,
+    "count": {
+      "left": 3,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-7f47-d2a0-a7f3-7fe7d6380000/c4/5c/b14191b344c2b8a8d69fc33461b5/513417.jpg?precrop=2400,1395,x0,y133&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "שני חיילים של האו\"ם נהרגו ועוד כמה נפצעו מירי ארטילרי של צה\"ל בסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000",
+      "author": "יניב קובוביץ",
+      "published": "2026-12-16T14:35:44+00:00",
+      "angle": "הארץ מתמקד בהשלכות הפוליטיות של האירוע על יציבות האזור.",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "פגז צה\"לי פגע בשוגג במתקן או\"ם בדרום סוריה, לפחות 3 הרוגים מהכוח הבינלאומי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713090/",
+      "author": "",
+      "published": "2026-12-16T14:46:08+00:00",
+      "angle": "דבר מדגיש את תגובת שר החוץ לפיד והסיוע הניתן לכוחות או״ם.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "צה\"ל: פגז ארטילרי פגע בטעות במתקן של האו\"ם בדרום סוריה",
+      "title_orig": "IDF Says It Accidentally Hit UN Facility With Artillery Fire in Southern Syria",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOejZJQktRaWdjdXlocVBuQS14TXN4RlB2SmxnMU9YNXpmcVlyQnBRbW1PZTdGZWhuSU90YU9FYjQyVm16UDJhZFVZN1hmdUlXTkEtdkpDeWRab0lxLWU3R2NoSF8tSlpGWHRtSjg2Mmg1NnAyS3ZQUnYzZUJXT0h5NXR6T0I2UGdLVUh6YTByb2R3RkRDS0J2TG5KWGR4OXQ2YnNBeXVmSk5wRWNsYTJkUXZCX01sZE5oZE5jR3JXVlFWMUItWVc5WmJQaEFKVWZncEtJZTFCeDFjTUwzdkVVWERPN1p1VXF6S0V1cE9UOXF5ZkU?oc=5",
+      "author": "",
+      "published": "2026-12-16T14:51:00+00:00",
+      "angle": "Haaretz English מציג דיווח עובדתי על הפגיעה במתקן האו\"ם.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "תקרית חריגה: שלושה הרוגים בעקבות ירי ארטילרי של צה\"ל לעבר מוצב האו\"ם בגולן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-16",
+      "author": "i24NEWS",
+      "published": "2026-12-16T16:11:51+00:00",
+      "angle": "i24NEWS מתמקד במספר ההרוגים והפצועים ומציין את הוראת הרמטכ",
+      "kind": "live"
+    },
+    {
+      "source": "ynet",
+      "title": "פגז ארטילרי של צה\"ל פגע במוצב או\"ם בסוריה: 3 הרוגים ופצועים מהכוח הבינלאומי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjidwqlwme",
+      "author": "",
+      "published": "2026-12-16T14:37:56+00:00",
+      "angle": "ynet מדווח על הפגיעה במוצב ועל תגובות של גורמים רשמיים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "דיווח ראשוני: ירי ארטילרי שסטה ממסלולו פגע במוצב או\"ם בסוריה, מספר נפגעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399389",
+      "author": "",
+      "published": "2026-12-16T14:31:19+00:00",
+      "angle": "מעריב מציג דיווח ראשוני על האירוע ומציין את מספר הנפגעים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "ירי ארטילרי של צה\"ל פגע במוצב או\"ם באזור החרמון: שני חיילי או\"ם נהרגו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22081128",
+      "author": "לילך שובל",
+      "published": "2026-12-16T14:39:31+00:00",
+      "angle": "ישראל היום מדגיש את התחקיר הראשוני של פיקוד הצפון ואת הנחייתו של הרמטכ\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "דרמטי: חשד לירי שוגג של צה\"ל לעבר מוצב בסוריה | שני חיילי או\"ם מנפאל נהרגו: \"אירוע חמור, נתחקר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/syria-border-un-post-idf-friendly-fire",
+      "author": "כיכר השבת",
+      "published": "2026-12-16T14:33:41+00:00",
+      "angle": "כיכר השבת מתאר את האירוע כ'תקרית חמורה של ירי בשוגג'.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T01:40",
+  "auto": true
+}

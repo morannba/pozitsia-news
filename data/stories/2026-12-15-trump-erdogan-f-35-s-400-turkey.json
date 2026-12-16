@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 8,
-    "c": 54,
-    "r": 38,
+    "l": 7,
+    "c": 50,
+    "r": 43,
     "count": {
       "left": 1,
       "center": 7,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -180,10 +180,21 @@
       "published": "2026-12-14T21:08:07+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "רומניה הזניקה מטוסי קרב בעקבות חדירת שתי מטרות אוויריות לשטחה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146063",
+      "author": "",
+      "published": "2026-12-16T04:22:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-16T14:47",
-  "backfilled_at": "2026-12-16T14:47"
+  "updated_at": "2026-12-16T21:42",
+  "backfilled_at": "2026-12-16T21:42"
 }
