@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 18,
-    "c": 55,
-    "r": 27,
+    "l": 17,
+    "c": 58,
+    "r": 25,
     "count": {
       "left": 2,
-      "center": 6,
+      "center": 7,
       "right": 3
     }
   },
@@ -158,10 +158,21 @@
       "published": "2026-12-14T18:58:48+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "ראש ממשל האיחוד האירופי מגיע לישראל כשהממשלה החדשה שואפת לתקן את היחסים עם המערב",
+      "title_orig": "EU top chief visits Israel as new government seeks to mend ties with West",
+      "lang": "en",
+      "link": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+      "author": "",
+      "published": "2026-12-15T07:01:28+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-16T06:39",
-  "backfilled_at": "2026-12-16T06:39"
+  "updated_at": "2026-12-16T10:51",
+  "backfilled_at": "2026-12-16T10:51"
 }

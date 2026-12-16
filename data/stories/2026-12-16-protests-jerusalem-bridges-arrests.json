@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 4
     }
   },
   "image": {
@@ -92,8 +92,43 @@
       "published": "2026-12-15T19:54:00+00:00",
       "angle": "JDN מתמקד בחסימת גשר המיתרים ובהכנות המשטרתיות לפיזור ההפגנה.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מאות מפגינים נגד הממשלה חוסמים את הכניסה לירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146025",
+      "author": "",
+      "published": "2026-12-15T19:53:50+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "המחאה נגד הממשלה מתרחבת: עימותים וחסימות בכניסה לירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wRUh1eGJzUkxXSV9rRXdTTkdjX0RYd3JobDhKUXpkbGtPSkhvQ3dneHZ3YVZaZndnVDVwVWozRE9TUWpDekVfZDhWNmM0M3dRQTQ1aGZQU3k1bHZDZ3pCMmxwdG5pVG5KT0E",
+      "author": "",
+      "published": "2026-12-16T03:42:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "\"גזענות - קו אדום\": רה\"מ איזנקוט גינה את האלימות בהפגנה בירושלים, נעצרו 4 מפגינים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966245",
+      "author": "",
+      "published": "2026-12-16T06:26:14+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T06:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-16T10:50",
+  "backfilled_at": "2026-12-16T10:50"
 }

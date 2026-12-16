@@ -1,30 +1,145 @@
 [
  {
+  "id": "2026-12-16-faction-split-initiative-knesset",
+  "date": "2026-12-16",
+  "url": "https://pozitsia.co.il/story/2026-12-16-faction-split-initiative-knesset.html",
+  "title": "יוזמה לפיצול סיעות בכנסת: ליברמן, הליכוד וישראל ביתנו",
+  "tag": "פוליטי · חקיקה",
+  "entities": [
+   "אופיר כץ",
+   "ישראל ביתנו",
+   "הליכוד",
+   "כנסת ישראל",
+   "יונתן זינדל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "חברי כנסת מישראל ביתנו יזמו תיקון לחוק שיאפשר התפצלות של שני חברי כנסת ממפלגה, גם אם אינם מהווים שליש מהסיעה. יו״ר סיעת הליכוד אופיר כץ הצהיר כי הליכוד עשוי לתמוך בהצעת החוק.",
+  "frames": {
+   "left": "",
+   "right": "אופיר כץ הפתיע כאשר אמר שהליכוד ייתכן שיצביע בעד החוק, למרות שאמרו שלא יצביעים על חוקי הקואליציה. הוא תיאר את החוק כ'מעניין'."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skyzvckz7x",
+    "published": "2026-12-16T06:10:50+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019028-החכ-מהליכוד-מפתיע-ייתכן-שנתמוך-בחוק-של",
+    "published": "2026-12-16T08:26:02+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146101",
+    "published": "2026-12-16T08:14:26+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-security-netanyahu-izencot-review",
+  "date": "2026-12-16",
+  "url": "https://pozitsia.co.il/story/2026-12-16-security-netanyahu-izencot-review.html",
+  "title": "בחינת אבטחת משפחת נתניהו על ידי איזנקוט מעוררת מחלוקת",
+  "tag": "ביטחון · פוליטיקה",
+  "entities": [
+   "גדי איזנקוט",
+   "בנימין נתניהו",
+   "שרה נתניהו",
+   "שב\"כ",
+   "לשכת ראש הממשלה",
+   "הוועדה המייעצת לוועדת השרים לענייני שב\"כ"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "ראש הממשלה הנכנס, גדי איזנקוט, בוחן את היקף האבטחה הניתנת לראש הממשלה לשעבר בנימין נתניהו ולבני משפחתו. הבחינה כוללת גם הסדרי אבטחה של משפחת איזנקוט. נתניהו אמר כי מי שיפגע בהסדרי הביטחון יפקיר את בני משפחתו לסכנת מוות.",
+  "frames": {
+   "left": "מקורות שמאל מדווחים על כך שלשכת ראש הממשלה מבקשת לבחון מחדש את האבטחה הניתנת לראש הממשלה לשעבר ולבני משפחתו, וכי שינוי ההסדרים יסכן את חיי המשפחה.",
+   "right": "מקורות ימין מתארים את הבחינה כ'מסלול התנגשות' בין איזנקוט לנתניהו ומציינים כי נתניהו אמר מי שיפגע בהסדרי הביטחון 'יפקיר את בני משפחת נתניהו לסכנת מוות'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712930/",
+    "published": "2026-12-16T06:25:24+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1VCam9wM2kxZ29DMVdpY0x4bmdzUTNfUDU4RzNUN3Y3dUItWHBvdjRjNjFWMEt6dm5vdUNvM0xZNkt5Zkt3LTV0LUVXUlJZVmwwWlBZekV3anBianJnUkR6Z3NxTkh5dkdZVkNqMnQ5cDdHSW51RVVWMk9COVdZMXVXSndhYVhNeFFJZDh4dVNWT3FaalQwUkQwcmozU1VwTDF6VA?oc=5",
+    "published": "2026-12-15T04:05:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjpm1g111ml",
+    "published": "2026-12-15T20:52:20+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019015-מסלול-התנגשות-נתניהו-ואיזנקוט-על-סף",
+    "published": "2026-12-16T06:28:41+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Rc1JyWkNCWFhQMEhBMUhHUS1sSnlpZmY2ZlhGWVVSWjFPU2NoQ0lWWGgweEFBSzZ0V2NIdC1vWEZtN2MyWTNQYl83dw?oc=5",
+    "published": "2026-12-15T18:31:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/eisenkot-orders-netanyahu-security-review",
+    "published": "2026-12-15T18:25:27+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-16-peace-council-gaza-plan-netanyahu-izencot",
   "date": "2026-12-16",
   "url": "https://pozitsia.co.il/story/2026-12-16-peace-council-gaza-plan-netanyahu-izencot.html",
-  "title": "מועצת השלום: תוכנית עזה אושרה על ידי ממשלת נתניהו, יימשך עם איזנקוט",
+  "title": "מועצת השלום: תוכנית עזה סוכמה עם ממשלת נתניהו",
   "tag": "פוליטי · עזה",
   "entities": [
    "בנימין נתניהו",
    "גדי איזנקוט",
    "מועצת השלום",
-   "תוכנית טראמפ",
    "חמאס",
+   "רצועת עזה",
    "ישראל"
   ],
-  "disagreement": 4,
+  "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 3,
-   "right": 1
+   "right": 5
   },
-  "summary": "מועצת השלום טוענת כי תוכנית ליישום של מתווה טראמפ סוכמה עם ממשלת נתניהו. המועצה מתכוונת להמשיך לעבוד עם ממשלת איזנקוט, תוך שמירה על התוכנית והסכמות הקודמות.",
+  "summary": "מועצת השלום טוענת כי תוכנית ליישומה בעזה אושרה על ידי ממשלת נתניהו הקודמת, והיישום שלה ימשיך עם ממשלת איזנקוט. המועצה הדגישה כי פירוק חמאס מנשקו וסיום שלטונו ברצועה נותרו יעדים מרכזיים בתוכנית.",
   "frames": {
-   "left": "",
-   "right": "ישראל היום מדווחת שהמועצה הדגישה כי תוכנית השלום המקיפה של טראמפ סוכמה עם ממשלת נתניהו, וכי העבודה המתבצעת כעת תואמת את ההסכמות."
+   "left": "דבר מדווח כי המועצה הדגישה שהצעדים הננקטים כעת תואמים את ההסכמות עם הממשלה הקודמת, תוך שימת דגש על פירוק חמאס וסיום שלטונו ברצועה.",
+   "right": "ישראל היום מדווח כי מועצת השלום פרסמה הצהרה שבה הובהר שהתוכנית ומתווה היישום שלה סוכמו עם ישראל בתקופת ממשלת נתניהו, וכי המועצה מכבדת את התהליך הדמוקרטי בישראל."
   },
   "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712922/",
+    "published": "2026-12-16T06:01:29+00:00"
+   },
    {
     "outlet": "kan",
     "lean": "center",
@@ -48,6 +163,30 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/geopolitics/article/22075379",
     "published": "2026-12-15T22:28:06+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyZ0laNWtTMzB2OE53VEphOFV0VWNwclZadG9XNVloNFpHVjRzcGpWNURLclBBbGF4T2JJRW5wSTdSeVZNczN5SUZBYw?oc=5",
+    "published": "2026-12-16T05:22:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxTVpqYzRzWjhRZUNRVXZ0M0Y2MVNuSjVZUEIwSVVQZWVIWEFjb19SeFhBQlV6STdfcFlaalJpTUxCNDFOOXV2S2xBcnpyYjFsVEhBdDJtTUlVMDdyYlJvR1EtY0N0dWhYYmFacVV3?oc=5",
+    "published": "2026-12-16T03:22:49+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2787491/",
+    "published": "2026-12-16T06:21:57+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918346",
+    "published": "2026-12-15T22:48:37+00:00"
    }
   ]
  },
@@ -67,7 +206,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 0,
    "right": 4
   },
@@ -100,6 +239,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2787458/",
     "published": "2026-12-15T20:39:44+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says",
+    "published": "2026-12-15T20:12:37+00:00"
    }
   ]
  },
@@ -120,8 +265,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 4
   },
   "summary": "התקיימה הפגנה נגד ממשלת איזנקוט סמוך לגשר המיתרים בירושלים, שהובילה לחסימת הכניסה לעיר. שלושה אנשים נעצרו בהפגנה.",
   "frames": {
@@ -158,6 +303,24 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/flashes/2787445/",
     "published": "2026-12-15T19:54:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146025",
+    "published": "2026-12-15T19:53:50+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wRUh1eGJzUkxXSV9rRXdTTkdjX0RYd3JobDhKUXpkbGtPSkhvQ3dneHZ3YVZaZndnVDVwVWozRE9TUWpDekVfZDhWNmM0M3dRQTQ1aGZQU3k1bHZDZ3pCMmxwdG5pVG5KT0E",
+    "published": "2026-12-16T03:42:12+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966245",
+    "published": "2026-12-16T06:26:14+00:00"
    }
   ]
  },
@@ -179,7 +342,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "תמונות מראות את הסנאטורים מרקו רוביו וג'יי.די. ואנס, יחד עם אילון מאסק, משוחחים עם שר החוץ הרוסי סרגיי לברוב בארוחת ערב שאירח הנשיא טראמפ במאר-א-לאגו. האירוע עורר תגובות רבות.",
   "frames": {
@@ -216,6 +379,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/international/article-918080",
     "published": "2026-12-13T23:49:58+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/lavrov-outfit-surprises-g20-miami-arrival",
+    "published": "2026-12-14T10:00:00+00:00"
    }
   ]
  },
@@ -236,7 +405,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 6,
+   "center": 7,
    "right": 4
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ הודיע לנשיא טורקיה רג'פ טאיפ ארדואן כי טורקיה תקבל מטוסי F-35 ו-F-16. ההודעה הגיעה לאחר שאנקרה הסכימה לוותר על מערכות הגנה אווירית רוסיות מסוג S-400.",
@@ -310,6 +479,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/rkbcta0eme",
     "published": "2026-12-15T15:47:25+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HT1JnaHoyNnBpMjlBdGozOUo2LS1nRzlGS2MwWTJVRTVQLTk4ZFRnNWlLLXZtclc5cTI3eXA1bUZsOVVZV2dOa2dWWFJ3TDRhQkxqQnVnZlV0S2V0eHdDYkxvY2lMaTNZM1RZ",
+    "published": "2026-12-14T20:43:00+00:00"
    }
   ]
  },
@@ -328,8 +503,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 1,
+   "left": 2,
+   "center": 3,
    "right": 5
   },
   "summary": "מאות מפגינים חרדים חסמו את הכניסה לירושלים במחאה נגד הממשלה. כוחות משטרה ומג\"ב פעלו לפזר את ההפגנה, תוך שימוש באמצעים לפיזור הפרות סדר כמו מכת\"ז, ונעצר מפגין אחד בחשד שתקף שוטרת.",
@@ -379,6 +554,24 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HNW5EenBPS2ttVmJ5ejFDenJKWENGekFkY1FMZVhYTk5STWtTRHY5eXY5aTdLTlhYRW9ZajR0eFpUekF2SmE0X1QtZ1pGVkNncC1CZktvMnFMa1RSaFVwZHVFaTc",
     "published": "2026-12-15T20:14:59+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399115",
+    "published": "2026-12-15T19:21:37+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/000001a2-7b53-df23-afba-7bff17880000",
+    "published": "2026-12-15T20:24:02+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/syjs9fk117g",
+    "published": "2026-12-15T20:05:48+00:00"
    }
   ]
  },
@@ -463,8 +656,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 5
+   "center": 3,
+   "right": 6
   },
   "summary": "הליכוד מאשימה את ממשלת איזנקוט בכך שהיא 'נכנעת ללחצים בינלאומיים ומפוררת את הישגי המלחמה' בעקבות יישום תוכנית טראמפ ברצועת עזה. לדברי הליכוד, הקבינט המדיני-ביטחוני של נתניהו הציב חמש מגבלות להתקדמות בתוכנית.",
   "frames": {
@@ -513,6 +706,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRSXpveExsNmhvRGRENXZyY1ZHdEZzOGVKZUl3Wm1hU2hVa3FsN29LN3NvU0hhY3FQdTB6b0tSNHdVVWtWQWRuLUFOTnZLeUFSdFV1aE16YkgwNml6N1l5aGg3cUJMd1U",
     "published": "2026-12-15T12:40:31+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146101",
+    "published": "2026-12-16T08:14:26+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skyzvckz7x",
+    "published": "2026-12-16T06:10:50+00:00"
    }
   ]
  },
@@ -533,7 +738,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 6,
+   "center": 7,
    "right": 3
   },
   "summary": "שרת החוץ של האיחוד האירופי, קאיה קאלאס, ביקרה בישראל וקיימה פגישות עם שרי ממשלה. בפגישה הודגשה התמיכה בתוכנית השלום של טראמפ ובצורך בהגדלת הסיוע לרצועת עזה. האיחוד האירופי תומך בעמדה לפיה ההתנחלויות בגדה אינן חוקיות, והאיחוד מתכוון להקל על הגבלות שהוטלו על שיתופי פעולה מדעיים עם ישראל.",
@@ -607,6 +812,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVVaSWZ3eEhyUkhFeVB0bVlrMTc5WldoZ01wcV9fVVVlaGU1aGkxWjJuU1lkZEVxZGlSLWtsTFdYNFBpY2hkT054WXdGM3VGeGJULWt3a2I2amxFWTNQX0lEby1Jb2Nqb0JvRUJ5Z2hZLUJEODRHcVoyQ1FzWWNoYVZmV0xTUHQ1Z1VOT1ZTaDNCLVVrNzlJWEtsY2pQbF9f0gGmAUFVX3lxTE9qd2N5d29NX3NmY29DUDZnc0pDWnlaa3FCVXNISTVRWnRjbG9nZm1qdVBiSWZBMHdZd3pGYWpQSGUta092TnJZUUpVYU5fMHVaRGxEdzI2OXFLTEhpMHZWNHNaYVJoSEplNENGamhxZWpIZHU5Y3paM0JiSm9LSF9tZGVhR2pyRk1CVEdwOFROTVdQcGZXQjdwemU0MmdFV1J1ZnhYY1E",
     "published": "2026-12-14T18:58:48+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+    "published": "2026-12-15T07:01:28+00:00"
    }
   ]
  },
@@ -627,7 +838,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 6,
    "right": 5
   },
   "summary": "הממשלה החליטה על הקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר. האופוזיציה צפויה שלא להחרים את הוועדה. ראש הממשלה נתניהו כינה את ההחלטה 'ועדת טיוח פוליטית'.",
@@ -707,6 +918,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2785922/",
     "published": "2026-12-14T09:32:34+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hy4rkzteqg",
+    "published": "2026-12-14T09:22:32+00:00"
    }
   ]
  },
@@ -912,7 +1129,7 @@
   ],
   "disagreement": 0,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 5,
    "right": 5
   },
@@ -987,6 +1204,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/hjr00wvtlxe",
     "published": "2026-12-14T13:25:53+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712723/",
+    "published": "2026-12-15T14:18:52+00:00"
    }
   ]
  },
@@ -1008,7 +1231,7 @@
   "coverage": {
    "left": 3,
    "center": 7,
-   "right": 5
+   "right": 6
   },
   "summary": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק להחלשת סמכויות היועץ המשפטי לממשלה. ההצעה עברה ברוב של 59 חברי כנסת מול 40 מתנגדים. החוק נועד לצמצם את סמכויות היועמ\"ש ולגרום לכך שחוות הדעת שלו לא יחייבו את הממשלה.",
   "frames": {
@@ -1105,6 +1328,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2dGh5Y1dlUzBXbExPVDVIZnlmN3JteTBxd04zWTd4TFdNemR5VUFUWFpDbVdEV0pqQnpaS3hOLXJYUmFRdFpObzJyN2ROUmVLcEpXVWplV3RLMXVj",
     "published": "2026-12-15T03:50:47+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/1839844/",
+    "published": "2026-12-13T08:53:46+00:00"
    }
   ]
  },
@@ -1183,8 +1412,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 8,
-   "right": 8
+   "center": 10,
+   "right": 9
   },
   "summary": "פסגת ה-G20 התקיימה בפלורידה בהשתתפות נשיא ארה\"ב דונאלד טראמפ, ונשיא רוסיה ולדימיר פוטין. פוטין הכחיש את ביצועה של פלישה לאוקראינה בנאומו שנמסר באמצעות שיחת וידאו. על סדר היום היו גם מלחמות הסחר והתקדמות הבינה המלאכותית.",
   "frames": {
@@ -1311,6 +1540,24 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OdUU1RzJOR2tZWE1xZDZYMUNRSU12RFB6R3pUdmF3dUp6Qmx1VnNsdWtGTkdTWXpwd3BnWF92Zm14d1dvNUJFZ3BvMVlzTFhaWlVkYm42MkFCNVh3SFBWMjdJWVpzTXpPV2luRzJqSmQ",
     "published": "2026-12-15T17:07:33+00:00"
+   },
+   {
+    "outlet": "sky",
+    "lean": "center",
+    "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+    "published": "2026-12-13T22:20:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81eUJfdFBNMEVLbUFRa2pPZnhKaVJRSnloZUxvaWhmNFVkTUwyMjMxYzRmMkdQOWxxTHJDNThOOXg3dVYxMEZMRnBOVmMwaVBJQ1pNeEhoaXp0dFhGTWZKNk1B",
+    "published": "2026-12-15T18:51:21+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/article/22066070",
+    "published": "2026-12-14T19:47:36+00:00"
    }
   ]
  },
@@ -2163,7 +2410,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 3
+   "right": 4
   },
   "summary": "תומכי חיזבאללה חסמו דרכים סביב הבנק המרכזי של לבנון. המוטיבציה לחסימה היא התנגדות להחלטה של ממשלת לבנון לפתוח תיק נגד הארגון בנוגע להברחת אמצעי לחימה. ראש בנק הלבנון הביע חשש מהשפעת ההפגנות על יציבות כלכלית.",
   "frames": {
@@ -2236,6 +2483,12 @@
     "lean": "center",
     "link": "https://www.timesofisrael.com/as-lebanons-fault-lines-shift-talk-of-peace-with-israel-breaks-into-the-open/",
     "published": "2026-12-15T07:34:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22054703",
+    "published": "2026-12-13T13:29:35+00:00"
    }
   ]
  },

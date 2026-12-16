@@ -22,12 +22,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 15,
-    "r": 71,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
-      "left": 1,
-      "center": 1,
+      "left": 2,
+      "center": 3,
       "right": 5
     }
   },
@@ -113,10 +113,43 @@
       "published": "2026-12-15T20:14:59+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "החלה מחאה בכניסה לירושלים בסמוך לגשר המיתרים - שכוללת את חסימת צירי הנסיעה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399115",
+      "author": "",
+      "published": "2026-12-15T19:21:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "המשטרה: פעילי ימין חסמו את התנועה בכניסה לירושלים ותקפו עוברי אורח, הופעלה מכתז\"ית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/000001a2-7b53-df23-afba-7bff17880000",
+      "author": "",
+      "published": "2026-12-15T20:24:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הכניסה לירושלים נחסמה: מכת\"זית מפזרת מתפרעים, הסתה ונזק לאוטובוסים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/syjs9fk117g",
+      "author": "",
+      "published": "2026-12-15T20:05:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-16T06:39",
-  "backfilled_at": "2026-12-16T06:39"
+  "updated_at": "2026-12-16T10:51",
+  "backfilled_at": "2026-12-16T10:51"
 }

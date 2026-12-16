@@ -23,11 +23,11 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 9,
-    "c": 46,
-    "r": 45,
+    "l": 17,
+    "c": 41,
+    "r": 42,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 5,
       "right": 5
     }
@@ -158,10 +158,21 @@
       "published": "2026-12-14T13:25:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "תחקור יותר מעשור של מדיניות ביטחונית: כך תיראה ועדת החקירה הממלכתית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712723/",
+      "author": "",
+      "published": "2026-12-15T14:18:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
   "auto": true,
-  "updated_at": "2026-12-16T06:39",
-  "backfilled_at": "2026-12-16T06:39"
+  "updated_at": "2026-12-16T10:51",
+  "backfilled_at": "2026-12-16T10:51"
 }

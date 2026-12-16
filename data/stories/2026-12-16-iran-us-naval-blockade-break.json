@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 0,
+    "l": 20,
     "c": 0,
-    "r": 100,
+    "r": 80,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 0,
       "right": 4
     }
@@ -81,8 +81,21 @@
       "published": "2026-12-15T20:39:44+00:00",
       "angle": "JDN מדווח על ההצהרות תוך הדגשת האיום בתקיפת ספינות מלחמה אמריקניות ובתקיפה של בסיסים.",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "טהרן נוקטת בצעדים קונקרטיים כדי לשבור את מצור ארה\"ב",
+      "title_orig": "Iran taking concrete steps to break US blockade, top security official says",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says",
+      "author": "",
+      "published": "2026-12-15T20:12:37+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-16T06:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-16T10:50",
+  "backfilled_at": "2026-12-16T10:50"
 }

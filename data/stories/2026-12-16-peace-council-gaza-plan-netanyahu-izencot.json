@@ -4,32 +4,32 @@
   "status": "published",
   "date": "2026-12-16",
   "created": "2026-12-16T06:45",
-  "title": "מועצת השלום: תוכנית עזה אושרה על ידי ממשלת נתניהו, יימשך עם איזנקוט",
+  "title": "מועצת השלום: תוכנית עזה סוכמה עם ממשלת נתניהו",
   "tag": "פוליטי · עזה",
-  "arena": "עזה",
-  "summary_center": "מועצת השלום טוענת כי תוכנית ליישום של מתווה טראמפ סוכמה עם ממשלת נתניהו. המועצה מתכוונת להמשיך לעבוד עם ממשלת איזנקוט, תוך שמירה על התוכנית והסכמות הקודמות.",
-  "summary_left": "",
-  "summary_right": "ישראל היום מדווחת שהמועצה הדגישה כי תוכנית השלום המקיפה של טראמפ סוכמה עם ממשלת נתניהו, וכי העבודה המתבצעת כעת תואמת את ההסכמות.",
-  "summary_center_frame": "מקורות המרכז מדווחים על חילופי האשמות בין הליכוד למפלגת ישר סביב מדיניות הממשלה החדשה בנוגע לעתיד רצועת עזה.",
-  "common": "כל המקורות מציינים כי מועצת השלום טוענת שהתוכנית אושרה בתקופת נתניהו, ומצפים להמשיך ליישם אותה גם עם איזנקוט.",
+  "arena": "",
+  "summary_center": "מועצת השלום טוענת כי תוכנית ליישומה בעזה אושרה על ידי ממשלת נתניהו הקודמת, והיישום שלה ימשיך עם ממשלת איזנקוט. המועצה הדגישה כי פירוק חמאס מנשקו וסיום שלטונו ברצועה נותרו יעדים מרכזיים בתוכנית.",
+  "summary_left": "דבר מדווח כי המועצה הדגישה שהצעדים הננקטים כעת תואמים את ההסכמות עם הממשלה הקודמת, תוך שימת דגש על פירוק חמאס וסיום שלטונו ברצועה.",
+  "summary_right": "ישראל היום מדווח כי מועצת השלום פרסמה הצהרה שבה הובהר שהתוכנית ומתווה היישום שלה סוכמו עם ישראל בתקופת ממשלת נתניהו, וכי המועצה מכבדת את התהליך הדמוקרטי בישראל.",
+  "summary_center_frame": "כאן חדשות מתארת את הטענה של מועצת השלום כעובדה ומתמקדת בהמשך היישום. מעריב מדווח כי המועצה טוענת שישראל הסכימה לתוכנית עזה תחת ממשלת נתניהו.",
+  "common": "כל המקורות מציינים שמערכת יחסים בין מועצת השלום לממשלות ישראל קודמת ונוכחית, ומסכימים שהתוכנית סוכמה עם ממשלת נתניהו.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "בנימין נתניהו",
     "גדי איזנקוט",
     "מועצת השלום",
-    "תוכנית טראמפ",
     "חמאס",
+    "רצועת עזה",
     "ישראל"
   ],
-  "disagreement": 4,
+  "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 75,
-    "r": 25,
+    "l": 11,
+    "c": 33,
+    "r": 56,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 3,
-      "right": 1
+      "right": 5
     }
   },
   "image": {
@@ -39,6 +39,17 @@
   },
   "sources": [
     {
+      "source": "davar",
+      "title": "מועצת השלום: המתווה לעזה סוכם עם ישראל בתקופת ממשלת נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/712922/",
+      "author": "",
+      "published": "2026-12-16T06:01:29+00:00",
+      "angle": "דבר מתמקד בהבהרת ההמשכיות בין המדיניות של ממשלת נתניהו למדיניות הנוכחית.",
+      "kind": "news"
+    },
+    {
       "source": "kan",
       "title": "מועצת השלום: התוכנית בעזה אושרה בידי ממשלת נתניהו, היישום יימשך עם ממשלת איזנקוט",
       "title_orig": "",
@@ -46,7 +57,7 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kZ01NRWRoOFVpcXV4TGo4NmVnV2xBQ0J6QkpXZGd4anJxMk5BQ1Q2OUtYN0RaWXZhQmFyRnc5VXFSQXpMWml5RVJGRWlnV2gxbkRNUFNKaHdGZzZ1VFBhZk9wbXotUU0?oc=5",
       "author": "",
       "published": "2026-12-16T01:10:22+00:00",
-      "angle": "מתארת את הטענה של מועצת השלום כעובדה ומתמקדת בהמשך היישום.",
+      "angle": "כאן חדשות מתמקדת בהמשך היישום של התוכנית.",
       "kind": "news"
     },
     {
@@ -57,7 +68,7 @@
       "link": "https://www.maariv.co.il/breaking-news/article-1399165",
       "author": "",
       "published": "2026-12-15T22:17:33+00:00",
-      "angle": "מציגה את הטענה של מועצת השלום כהגעה לישראל הסכימה לתוכנית עזה תחת נתניהו.",
+      "angle": "מעריב מציג את הטענה כהאשמה כלפי ממשלת נתניהו.",
       "kind": "news"
     },
     {
@@ -68,7 +79,7 @@
       "link": "https://www.i24news.tv/he/news/opinion-and-analysis/gaza-peace-board-pressures-israel",
       "author": "i24NEWS",
       "published": "2026-12-15T09:27:07+00:00",
-      "angle": "מתמקדת בשאלה האם ממשלת איזנקוט תמשיך ליישם את התוכנית.",
+      "angle": "i24NEWS מתמקד בשאלה מהי עמדת ממשלת איזנקוט כלפי המסמך.",
       "kind": "opinion"
     },
     {
@@ -79,10 +90,56 @@
       "link": "https://www.israelhayom.co.il/news/geopolitics/article/22075379",
       "author": "דני זקן",
       "published": "2026-12-15T22:28:06+00:00",
-      "angle": "מדגישה את ההתחייבות ליישום תוכנית טראמפ ומציינת ביקורת של הליכוד.",
+      "angle": "ישראל היום מדגיש את מחויבות המועצה ליישם תוכנית טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מועצת השלום מגיבה: ישראל אישרה את המתווה תחת נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyZ0laNWtTMzB2OE53VEphOFV0VWNwclZadG9XNVloNFpHVjRzcGpWNURLclBBbGF4T2JJRW5wSTdSeVZNczN5SUZBYw?oc=5",
+      "author": "",
+      "published": "2026-12-16T05:22:00+00:00",
+      "angle": "בחדרי חרדים מדווח באופן תמציתי על הודעת המועצה.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "מועצת השלום בהודעה חריגה: המהלכים בעזה סוכמו כבר בתקופת נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxTVpqYzRzWjhRZUNRVXZ0M0Y2MVNuSjVZUEIwSVVQZWVIWEFjb19SeFhBQlV6STdfcFlaalJpTUxCNDFOOXV2S2xBcnpyYjFsVEhBdDJtTUlVMDdyYlJvR1EtY0N0dWhYYmFacVV3?oc=5",
+      "author": "",
+      "published": "2026-12-16T03:22:49+00:00",
+      "angle": "מקור ראשון מדגיש שהמהלכים בעזה סוכמו בתקופת נתניהו.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "בעקבות העימות בין הליכוד לרה\"מ איזנקוט: מועצת השלום לעזה מפרסמת הבהרה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2787491/",
+      "author": "",
+      "published": "2026-12-16T06:21:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "גוף השלום: ישראל הסכימה לתכנית עזה תחת נתניהו ומדגיש את הדרישה לאי-חמוש חמאס",
+      "title_orig": "Board of Peace says Israel agreed to Gaza plan under Netanyahu, reaffirms demand to disarm Hamas",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918346",
+      "author": "",
+      "published": "2026-12-15T22:48:37+00:00",
+      "angle": "",
       "kind": "news"
     }
   ],
   "published_at": "2026-12-16T06:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-16T10:50",
+  "backfilled_at": "2026-12-16T10:50"
 }
