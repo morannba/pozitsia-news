@@ -1,5 +1,103 @@
 [
  {
+  "id": "2026-12-16-russia-ukraine-prisoner-swap-us-envoy",
+  "date": "2026-12-16",
+  "url": "https://pozitsia.co.il/story/2026-12-16-russia-ukraine-prisoner-swap-us-envoy.html",
+  "title": "חילופי שבויים בין רוסיה לאוקראינה בהשתתפות שליחים אמריקאים",
+  "tag": "בינלאומי · מלחמה באוקראינה",
+  "entities": [
+   "ג'ארד קושנר",
+   "סטיב ויטקוף",
+   "רוסיה",
+   "אוקראינה",
+   "בלרוס",
+   "Tass"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "היום (רביעי) נמשך יום שני של חילופי שבויים בין רוסיה לאוקראינה, בהשתתפות השליחים האמריקאים ג'ארד קושנר וסטיב ויטקוף. סוכנות הידיעות הרוסית Tass דיווחה כי עד לסוף השנה יוחלפו כ-3,404 שבויים בסך הכל.",
+  "frames": {
+   "left": "ג'ארד קושנר וסטיב ויטקוף מנסים להציג תוצאות חיוביות בשיחות השלום לאחר ביקורת על גישה רכה כלפי רוסיה, במטרה להוכיח שהמאמצים שלהם משנים את הסטטוס קוו.",
+   "right": "הכתבות מתמקדות בנוכחות השליחים האמריקאים באירוע חילופי השבויים."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+    "published": "2026-12-16T12:04:02+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-16T11:36:02+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/16/world-news/steve-witkoff-jared-kushner-arrive-in-belarus-for-major-russia-ukraine-prisoner-exchange/",
+    "published": "2026-12-16T11:00:38+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-knesset-budget-deadline-eisenkot",
+  "date": "2026-12-16",
+  "url": "https://pozitsia.co.il/story/2026-12-16-knesset-budget-deadline-eisenkot.html",
+  "title": "הממשלה חייבת לאשר תקציב עד מאי, אחרת הכנסת תתפזר",
+  "tag": "פוליטיקה · תקציב המדינה",
+  "entities": [
+   "שגית אפיק",
+   "גדי איזנקוט",
+   "כנסת ישראל",
+   "ממשלת ישראל",
+   "תקציב 2027",
+   "תקציב 2028"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "היועצת המשפטית לכנסת, עו\"ד שגית אפיק, הודיעה לחברי הכנסת כי על הממשלה להניח את הצעת חוק התקציב לשנת 2027 עד ה-6 במרץ ולאשר אותו עד ה-8 או 9 במאי. אם לא יאושר התקציב, ב-10 במאי תיראה הכנסת כאילו החליטה להתפזר. הממשלה רשאית להגיש גם את הצעת התקציב לשנת 2028.",
+  "frames": {
+   "left": "דבר מתמקדת באפשרות של פיזור הכנסת כתוצאה מאי-אישור התקציב, ומציינת כי הממשלה תוכל להגיש במקביל את הצעת התקציב לשנת 2028.",
+   "right": "ישראל היום וסרוגים מדגישות את המועדים הקבועים בחוק לאישור התקציב, כולל ההשלכות של אי-עמידה בהם וההתייחסות לפיזור הכנסת. סרוגים מתמקדת בקושי העומד בפני הממשלה החדשה תחת הנהגתו של גדי איזנקוט."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/712994/",
+    "published": "2026-12-16T11:10:20+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22078653",
+    "published": "2026-12-16T11:09:49+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019050-מכשול-ראשון-לאיזנקוט-הכנסת-תתפזר-ונלך",
+    "published": "2026-12-16T11:00:38+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700606",
+    "published": "2026-12-16T12:06:47+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-16-faction-split-initiative-knesset",
   "date": "2026-12-16",
   "url": "https://pozitsia.co.il/story/2026-12-16-faction-split-initiative-knesset.html",
@@ -16,7 +114,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "חברי כנסת מישראל ביתנו יזמו תיקון לחוק שיאפשר התפצלות של שני חברי כנסת ממפלגה, גם אם אינם מהווים שליש מהסיעה. יו״ר סיעת הליכוד אופיר כץ הצהיר כי הליכוד עשוי לתמוך בהצעת החוק.",
   "frames": {
@@ -41,6 +139,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1146101",
     "published": "2026-12-16T08:14:26+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700609",
+    "published": "2026-12-16T12:29:21+00:00"
    }
   ]
  },
@@ -264,9 +368,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 4
+   "left": 2,
+   "center": 4,
+   "right": 5
   },
   "summary": "התקיימה הפגנה נגד ממשלת איזנקוט סמוך לגשר המיתרים בירושלים, שהובילה לחסימת הכניסה לעיר. שלושה אנשים נעצרו בהפגנה.",
   "frames": {
@@ -321,6 +425,24 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383966245",
     "published": "2026-12-16T06:26:14+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fTEprWGpBVzUtV2ZqVkxhSnk0ZlBob1l1WWxFOEhkVWtOMnVFSUFZWDBQVjhySGV5bUdvU0pGTWI4Mk15TzlrYmtJWQ",
+    "published": "2026-12-15T19:11:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/000001a2-7dc6-de8a-abe2-7dd6051c0000",
+    "published": "2026-12-16T07:36:01+00:00"
+   },
+   {
+    "outlet": "toi",
+    "lean": "center",
+    "link": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+    "published": "2026-12-15T23:41:12+00:00"
    }
   ]
  },
@@ -340,7 +462,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
    "right": 3
   },
@@ -385,6 +507,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/world-news/lavrov-outfit-surprises-g20-miami-arrival",
     "published": "2026-12-14T10:00:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/000001a2-7c23-d2a0-a7f3-7fa72f620000",
+    "published": "2026-12-16T01:02:10+00:00"
    }
   ]
  },
@@ -406,7 +534,7 @@
   "coverage": {
    "left": 1,
    "center": 7,
-   "right": 4
+   "right": 5
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ הודיע לנשיא טורקיה רג'פ טאיפ ארדואן כי טורקיה תקבל מטוסי F-35 ו-F-16. ההודעה הגיעה לאחר שאנקרה הסכימה לוותר על מערכות הגנה אווירית רוסיות מסוג S-400.",
   "frames": {
@@ -485,6 +613,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HT1JnaHoyNnBpMjlBdGozOUo2LS1nRzlGS2MwWTJVRTVQLTk4ZFRnNWlLLXZtclc5cTI3eXA1bUZsOVVZV2dOa2dWWFJ3TDRhQkxqQnVnZlV0S2V0eHdDYkxvY2lMaTNZM1RZ",
     "published": "2026-12-14T20:43:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/trump-announces-arms-deal-turkey",
+    "published": "2026-12-14T21:08:07+00:00"
    }
   ]
  },
@@ -505,7 +639,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "מאות מפגינים חרדים חסמו את הכניסה לירושלים במחאה נגד הממשלה. כוחות משטרה ומג\"ב פעלו לפזר את ההפגנה, תוך שימוש באמצעים לפיזור הפרות סדר כמו מכת\"ז, ונעצר מפגין אחד בחשד שתקף שוטרת.",
   "frames": {
@@ -572,6 +706,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/syjs9fk117g",
     "published": "2026-12-15T20:05:48+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/right-wing-protesters-block-modiin-illit-entrance",
+    "published": "2026-12-14T20:53:19+00:00"
    }
   ]
  },
@@ -656,8 +796,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 3,
-   "right": 6
+   "center": 4,
+   "right": 7
   },
   "summary": "הליכוד מאשימה את ממשלת איזנקוט בכך שהיא 'נכנעת ללחצים בינלאומיים ומפוררת את הישגי המלחמה' בעקבות יישום תוכנית טראמפ ברצועת עזה. לדברי הליכוד, הקבינט המדיני-ביטחוני של נתניהו הציב חמש מגבלות להתקדמות בתוכנית.",
   "frames": {
@@ -718,6 +858,18 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/skyzvckz7x",
     "published": "2026-12-16T06:10:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22079199",
+    "published": "2026-12-16T11:47:29+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966305",
+    "published": "2026-12-16T11:40:59+00:00"
    }
   ]
  },
@@ -737,7 +889,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 7,
    "right": 3
   },
@@ -818,6 +970,12 @@
     "lean": "center",
     "link": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
     "published": "2026-12-15T07:01:28+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eus-kallas-says-israeli-settlement-expansion-eroding-foundations-future",
+    "published": "2026-12-15T20:28:55+00:00"
    }
   ]
  },
@@ -839,7 +997,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 5
+   "right": 7
   },
   "summary": "הממשלה החליטה על הקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר. האופוזיציה צפויה שלא להחרים את הוועדה. ראש הממשלה נתניהו כינה את ההחלטה 'ועדת טיוח פוליטית'.",
   "frames": {
@@ -924,6 +1082,18 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/hy4rkzteqg",
     "published": "2026-12-14T09:22:32+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/eisenkot-oct7-state-commission-inquiry-amit",
+    "published": "2026-12-13T18:28:54+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israeli-supreme-court-head-meets-candidates-to-chair-oct-7-inquiry",
+    "published": "2026-12-16T11:48:07+00:00"
    }
   ]
  },
@@ -1021,7 +1191,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "רומי גונן, שורדת השבי, הגיבה לדבריו של שר החוץ יאיר לפיד בנוגע למצב ההומניטרי ברצועת עזה. לפיד טען כי מצבם של תושבי הרצועה אינו תורם לביטחון ישראל וכי סבל אנושי אינו נשק. גונן תקפה את דבריו, תוך שימוש בדימויים חריפים.",
   "frames": {
@@ -1046,6 +1216,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22065604",
     "published": "2026-12-14T18:42:11+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019026-יאיר-לפיד-מודה-בבוקר-הזה-אני-מתבייש",
+    "published": "2026-12-16T08:12:53+00:00"
    }
   ]
  },
@@ -1130,7 +1306,7 @@
   "disagreement": 0,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 7,
    "right": 5
   },
   "summary": "נשיא בית המשפט העליון יצחק עמית נפגש עם נשיא המדינה יצחק הרצוג ויו\"ר הכנסת מתן כהנא לדיון בהרכב ועדת החקירה הממלכתית. השניים דנו בחשיבות כינון ועדה שתבטא מגוון רחב של השקפות, והוחלט על התייעצות עם המשנה לנשיא בית המשפט העליון נעם סולברג ומבקר המדינה יוסף אלרון.",
@@ -1210,6 +1386,18 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/712723/",
     "published": "2026-12-15T14:18:52+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966287",
+    "published": "2026-12-16T10:09:43+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oQ3Y3eXp1THNTcDF2aW5GUzVmU05PVjJYZkJoWEJzSmQ1Wk95c2oxNkNsdWtJcEhkWVA0cTBlMWFJaXVGb3RYYldsano3VzdickhwWjhJQkVMcHBEY01hMEZYYllZaERq",
+    "published": "2026-12-15T13:26:00+00:00"
    }
   ]
  },
@@ -1683,7 +1871,7 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 6,
    "right": 3
   },
@@ -1758,6 +1946,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iN2ExX1J4YVJITXExUTNtZ0tkSDJxaVV3bDRSaXN6YUctNy1CaWFVYW80SWhqVkh4M0pFTzJGbW5ieE9sSFFick5aVndrVlJpR0Z2NmRnQ1VPaWdDcjh6ek5qSXB3Z1dSak51UjJneHhRejdNVmc",
     "published": "2026-12-15T18:02:37+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/turkey-will-quickly-receive-f-35-warplanes-trump-says",
+    "published": "2026-12-15T18:41:30+00:00"
    }
   ]
  },
@@ -2408,7 +2602,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 5,
    "right": 4
   },
@@ -2489,6 +2683,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22054703",
     "published": "2026-12-13T13:29:35+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-15/ty-article/.premium/000001a2-762e-df23-afba-7efe9bd20000",
+    "published": "2026-12-15T04:00:13+00:00"
    }
   ]
  },

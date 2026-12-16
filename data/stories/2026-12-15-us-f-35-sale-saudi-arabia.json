@@ -23,11 +23,11 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 18,
-    "c": 55,
-    "r": 27,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 6,
       "right": 3
     }
@@ -158,10 +158,21 @@
       "published": "2026-12-15T18:02:37+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "טראמפ: טורקיה תקבל במהרה מטוסי קרב מסוג F-35",
+      "title_orig": "Turkey will 'quickly receive' F-35 warplanes, Trump says",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/news/turkey-will-quickly-receive-f-35-warplanes-trump-says",
+      "author": "",
+      "published": "2026-12-15T18:41:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-16T06:39",
-  "backfilled_at": "2026-12-16T10:50"
+  "updated_at": "2026-12-16T14:46",
+  "backfilled_at": "2026-12-16T14:46"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 15,
-    "c": 47,
-    "r": 38,
+    "l": 13,
+    "c": 40,
+    "r": 47,
     "count": {
       "left": 2,
       "center": 6,
-      "right": 5
+      "right": 7
     }
   },
   "image": {
@@ -180,10 +180,32 @@
       "published": "2026-12-14T09:22:32+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "חצי מהעם לא איתו: הממשלה בראשות איזנקוט תקים מחר ועדת חקירה ממלכתית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/eisenkot-oct7-state-commission-inquiry-amit",
+      "author": "",
+      "published": "2026-12-13T18:28:54+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "ראש בית המשפט העליון נפגש עם מועמדים לעמוד בראשות ועדת החקירה בנושא ה-7 באוקטובר",
+      "title_orig": "Israeli Supreme Court head meets candidates to chair Oct. 7 inquiry",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/israeli-supreme-court-head-meets-candidates-to-chair-oct-7-inquiry",
+      "author": "",
+      "published": "2026-12-16T11:48:07+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-16T10:50",
-  "backfilled_at": "2026-12-16T10:50"
+  "updated_at": "2026-12-16T14:47",
+  "backfilled_at": "2026-12-16T14:47"
 }

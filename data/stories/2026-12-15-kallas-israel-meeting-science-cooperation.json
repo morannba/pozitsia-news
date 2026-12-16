@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 58,
-    "r": 25,
+    "l": 23,
+    "c": 54,
+    "r": 23,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 7,
       "right": 3
     }
@@ -169,10 +169,21 @@
       "published": "2026-12-15T07:01:28+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "גורמי האיחוד האירופי: התפשטות ההתנחלויות הישראליות מערערת את יסודות מדינה פלסטינית עתידית",
+      "title_orig": "EU's Kallas says Israeli settlement expansion eroding foundations of future Palestinian State",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eus-kallas-says-israeli-settlement-expansion-eroding-foundations-future",
+      "author": "",
+      "published": "2026-12-15T20:28:55+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-16T10:51",
-  "backfilled_at": "2026-12-16T10:51"
+  "updated_at": "2026-12-16T14:47",
+  "backfilled_at": "2026-12-16T14:47"
 }

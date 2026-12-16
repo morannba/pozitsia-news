@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-16-russia-ukraine-prisoner-swap-us-envoy",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-16",
+  "created": "2026-12-16T14:55",
+  "title": "חילופי שבויים בין רוסיה לאוקראינה בהשתתפות שליחים אמריקאים",
+  "tag": "בינלאומי · מלחמה באוקראינה",
+  "arena": "רוסיה ואוקראינה",
+  "summary_center": "היום (רביעי) נמשך יום שני של חילופי שבויים בין רוסיה לאוקראינה, בהשתתפות השליחים האמריקאים ג'ארד קושנר וסטיב ויטקוף. סוכנות הידיעות הרוסית Tass דיווחה כי עד לסוף השנה יוחלפו כ-3,404 שבויים בסך הכל.",
+  "summary_left": "ג'ארד קושנר וסטיב ויטקוף מנסים להציג תוצאות חיוביות בשיחות השלום לאחר ביקורת על גישה רכה כלפי רוסיה, במטרה להוכיח שהמאמצים שלהם משנים את הסטטוס קוו.",
+  "summary_right": "הכתבות מתמקדות בנוכחות השליחים האמריקאים באירוע חילופי השבויים.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על השתתפותם של ג'ארד קושנר וסטיב ויטקוף בחילופי שבויים בין רוסיה לאוקראינה, והזכרת מספר כולל של 3,404 שבויים שצפויים להיות מוחזרים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ג'ארד קושנר",
+    "סטיב ויטקוף",
+    "רוסיה",
+    "אוקראינה",
+    "בלרוס",
+    "Tass"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "שגרירים של טראמפ, ויטקוף וכושנר, צפו בהחלפת שבויים רוסית-אוקראינית",
+      "title_orig": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "author": "Anton Troianovski",
+      "published": "2026-12-16T12:04:02+00:00",
+      "angle": "הכתבה מתמקדת בניסיון של השליחים האמריקאים להציג תוצאות חיוביות.",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "קושנר וויטקוף האמריקאים השתתפו בהחלפת שבויים בין רוסיה לאוקראינה",
+      "title_orig": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-16T11:36:02+00:00",
+      "angle": "הכתבה מדווחת על האירוע בצורה עובדתית כחלק מחילופי שבויים מתמשכים.",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "סטיב ויטקוף וג'ארד קושנר הגיעו לבלארוס לקראת חילופי שבויים מרכזיים בין רוסיה לאוקראינה",
+      "title_orig": "Steve Witkoff, Jared Kushner arrive in Belarus for major Russia-Ukraine prisoner exchange",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/16/world-news/steve-witkoff-jared-kushner-arrive-in-belarus-for-major-russia-ukraine-prisoner-exchange/",
+      "author": "Associated Press",
+      "published": "2026-12-16T11:00:38+00:00",
+      "angle": "הכתבה מדגישה את השתתפותם של השליחים האמריקאים באירוע חילופי שבויים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-16T14:58",
+  "auto": true
+}

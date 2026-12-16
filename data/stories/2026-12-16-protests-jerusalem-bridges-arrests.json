@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 18,
+    "c": 37,
+    "r": 45,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 4
+      "left": 2,
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -125,10 +125,43 @@
       "published": "2026-12-16T06:26:14+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מחאת הימין מתרחבת: גשר המיתרים בירושלים נחסם, המשטרה נערכת לפיזור המפגינים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fTEprWGpBVzUtV2ZqVkxhSnk0ZlBob1l1WWxFOEhkVWtOMnVFSUFZWDBQVjhySGV5bUdvU0pGTWI4Mk15TzlrYmtJWQ",
+      "author": "",
+      "published": "2026-12-15T19:11:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "המשטרה הקימה צוות לחקירת התקיפות נגד ערבים בהפגנה בירושלים, ארבעה נעצרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/000001a2-7dc6-de8a-abe2-7dd6051c0000",
+      "author": "",
+      "published": "2026-12-16T07:36:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "מעצרים בהפגנה נגד הממשלה בירושלים; מהומות ומטרות כלפי נהגים ערבים",
+      "title_orig": "Three arrested amid anti-government protest in Jerusalem; rioters said to target Arab drivers",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+      "author": "",
+      "published": "2026-12-15T23:41:12+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-16T06:46",
   "auto": true,
-  "updated_at": "2026-12-16T10:50",
-  "backfilled_at": "2026-12-16T10:50"
+  "updated_at": "2026-12-16T14:46",
+  "backfilled_at": "2026-12-16T14:46"
 }

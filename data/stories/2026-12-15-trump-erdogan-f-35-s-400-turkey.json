@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 8,
-    "c": 59,
-    "r": 33,
+    "c": 54,
+    "r": 38,
     "count": {
       "left": 1,
       "center": 7,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -169,10 +169,21 @@
       "published": "2026-12-14T20:43:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "כלי נשק מתקדמים: טראמפ הכריז על עסקה מסוכנת עם טורקיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/trump-announces-arms-deal-turkey",
+      "author": "",
+      "published": "2026-12-14T21:08:07+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-16T10:50",
-  "backfilled_at": "2026-12-16T10:50"
+  "updated_at": "2026-12-16T14:47",
+  "backfilled_at": "2026-12-16T14:47"
 }

@@ -23,12 +23,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -69,8 +69,21 @@
       "published": "2026-12-16T08:14:26+00:00",
       "angle": "ערוץ 7 מדווח על האפשרות שתמיכת הליכוד בחוק תתרחש.",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "חבר כנסת מהליכוד דורש ביטול חוק יסוד ישן ||",
+      "title_orig": "Coalition MK seeks to repeal key law from Israel's founding years",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700609",
+      "author": "",
+      "published": "2026-12-16T12:29:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T11:05",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-16T14:46",
+  "backfilled_at": "2026-12-16T14:46"
 }

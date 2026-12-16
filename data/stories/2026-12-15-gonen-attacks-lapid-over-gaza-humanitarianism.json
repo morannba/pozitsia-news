@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -70,9 +70,21 @@
       "published": "2026-12-14T18:42:11+00:00",
       "angle": "הכתבה מתמקדת בתגובה החריפה של גונן לדבריו של שר החוץ.",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "יאיר לפיד: \"בבוקר הזה, אני מתבייש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019026-יאיר-לפיד-מודה-בבוקר-הזה-אני-מתבייש",
+      "author": "",
+      "published": "2026-12-16T08:12:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
   "auto": true,
-  "backfilled_at": "2026-12-16T10:51"
+  "backfilled_at": "2026-12-16T14:47",
+  "updated_at": "2026-12-16T14:47"
 }

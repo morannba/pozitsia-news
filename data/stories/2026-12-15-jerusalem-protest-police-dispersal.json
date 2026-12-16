@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 30,
-    "r": 50,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -146,10 +146,21 @@
       "published": "2026-12-15T20:05:48+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "\"נקמה\" בחרדים: מפגיני ימין חסמו את הכניסה למודיעין עילית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/right-wing-protesters-block-modiin-illit-entrance",
+      "author": "",
+      "published": "2026-12-14T20:53:19+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-16T10:51",
-  "backfilled_at": "2026-12-16T10:51"
+  "updated_at": "2026-12-16T14:47",
+  "backfilled_at": "2026-12-16T14:47"
 }

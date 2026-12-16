@@ -24,12 +24,12 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 36,
+    "r": 64,
     "count": {
       "left": 0,
-      "center": 3,
-      "right": 6
+      "center": 4,
+      "right": 7
     }
   },
   "image": {
@@ -136,10 +136,32 @@
       "published": "2026-12-16T06:10:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"נכנעת ללחצים\", \"מסע שקרים\": קרב גרסאות בין הליכוד לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22079199",
+      "author": "",
+      "published": "2026-12-16T11:47:29+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "בליכוד האשימו, ובישר עלו למתקפה: חילופי מהלומות בנוגע לאיראן ולעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966305",
+      "author": "",
+      "published": "2026-12-16T11:40:59+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-16T10:51",
-  "backfilled_at": "2026-12-16T10:51"
+  "updated_at": "2026-12-16T14:47",
+  "backfilled_at": "2026-12-16T14:47"
 }
