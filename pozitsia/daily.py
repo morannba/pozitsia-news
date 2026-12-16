@@ -23,7 +23,7 @@ def recent_stories(days=2):
         for p in folder.glob("*.json"):
             s = load_json(p, {})
             if s.get("type") == "story" and s.get("date", "") >= cutoff:
-                titles.append(" ".join(x["title"] for x in s.get("sources", [])))
+                titles.append(s.get("title", "") + " | " + " ".join(x["title"] for x in s.get("sources", [])))
                 paths.append(p)
     return titles, paths
 

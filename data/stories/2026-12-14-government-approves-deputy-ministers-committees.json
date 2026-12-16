@@ -1,7 +1,7 @@
 {
   "id": "2026-12-14-government-approves-deputy-ministers-committees",
   "type": "story",
-  "status": "published",
+  "status": "hidden",
   "date": "2026-12-14",
   "created": "2026-12-14T19:04",
   "title": "הממשלה אישרה מינוי סגני שרים והרכבי ועדות שרים",
@@ -108,5 +108,6 @@
   "published_at": "2026-12-14T19:06",
   "auto": true,
   "updated_at": "2026-12-15T19:40",
-  "backfilled_at": "2026-12-16T06:40"
+  "backfilled_at": "2026-12-16T06:40",
+  "hidden_reason": "duplicate of 2026-12-14-government-approves-seven-deputy-ministers (2026-12-16)"
 }

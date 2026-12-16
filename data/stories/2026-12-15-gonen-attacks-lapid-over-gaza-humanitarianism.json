@@ -1,7 +1,7 @@
 {
   "id": "2026-12-15-gonen-attacks-lapid-over-gaza-humanitarianism",
   "type": "story",
-  "status": "published",
+  "status": "hidden",
   "date": "2026-12-15",
   "created": "2026-12-15T16:52",
   "title": "רומי גונן תוקפת את לפיד בעקבות דבריו על עזה",
@@ -74,5 +74,6 @@
   ],
   "published_at": "2026-12-15T17:52",
   "auto": true,
-  "backfilled_at": "2026-12-16T06:39"
+  "backfilled_at": "2026-12-16T06:39",
+  "hidden_reason": "off situation-room scope (2026-12-16)"
 }

@@ -1,7 +1,7 @@
 {
   "id": "2026-12-14-amir-appeal-rejected-father-s-visit-denied",
   "type": "story",
-  "status": "published",
+  "status": "hidden",
   "date": "2026-12-14",
   "created": "2026-12-14T10:43",
   "title": "בית המשפט דחה עתירה של יגאל עמיר לבקר את אביו החולה",
@@ -130,5 +130,6 @@
   "published_at": "2026-12-14T10:51",
   "auto": true,
   "updated_at": "2026-12-14T14:43",
-  "backfilled_at": "2026-12-16T06:40"
+  "backfilled_at": "2026-12-16T06:40",
+  "hidden_reason": "off situation-room scope (2026-12-16)"
 }

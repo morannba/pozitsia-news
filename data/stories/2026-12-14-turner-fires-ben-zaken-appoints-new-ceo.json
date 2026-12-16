@@ -1,7 +1,7 @@
 {
   "id": "2026-12-14-turner-fires-ben-zaken-appoints-new-ceo",
   "type": "story",
-  "status": "published",
+  "status": "hidden",
   "date": "2026-12-14",
   "created": "2026-12-14T19:05",
   "title": "קרן טרנר פיטרה את משה בן זקן ומינתה את אורי אפלבום למנכ״ל משרד התחבורה",
@@ -96,5 +96,6 @@
   "published_at": "2026-12-14T19:06",
   "auto": true,
   "updated_at": "2026-12-15T02:28",
-  "backfilled_at": "2026-12-16T06:39"
+  "backfilled_at": "2026-12-16T06:39",
+  "hidden_reason": "off situation-room scope (2026-12-16)"
 }
