@@ -1,7 +1,7 @@
 {
   "id": "2026-12-15-kriv-replaces-zohar-as-culture-minister",
   "type": "story",
-  "status": "published",
+  "status": "hidden",
   "date": "2026-12-15",
   "created": "2026-12-15T17:09",
   "title": "גלעד קריב החליף את מיקי זוהר כשר התרבות והספורט",
@@ -130,5 +130,6 @@
   "published_at": "2026-12-15T17:52",
   "auto": true,
   "updated_at": "2026-12-15T19:40",
-  "backfilled_at": "2026-12-16T06:39"
+  "backfilled_at": "2026-12-16T06:39",
+  "hidden_reason": "off situation-room scope (2026-12-16)"
 }

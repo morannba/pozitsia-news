@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 33,
-    "r": 42,
+    "l": 21,
+    "c": 43,
+    "r": 36,
     "count": {
       "left": 3,
-      "center": 4,
+      "center": 6,
       "right": 5
     }
   },
@@ -169,10 +169,32 @@
       "published": "2026-12-12T15:00:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "הממשלה אישרה את הרכב ועדות השרים לענייני חקיקה ושב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1398550",
+      "author": "",
+      "published": "2026-12-14T11:14:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "ועדת השרים לענייני חקיקה החלטה ל ה הצע למנות ועדת שרים לענייני חקיקה ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1hObERzdkxUTGFXNHppQ1RleEtCdFNjUHAyYUhGdjhKbXNnUXZidm9Yekc1cVFpYjFlLW1tVXBwTDZFNXhyN2J4WUtuNDRSNGcxN0U5ZDNaeUtYbnExcnBjemx0dnA5a2VaVDZRcGpmcDE1b0hNcUszV2tfTnlYY3JBd0tRWDM2c1E",
+      "author": "",
+      "published": "2026-12-14T13:27:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-14T14:51",
   "auto": true,
-  "updated_at": "2026-12-16T06:40",
+  "updated_at": "2026-12-16T06:34",
   "backfilled_at": "2026-12-16T06:40"
 }

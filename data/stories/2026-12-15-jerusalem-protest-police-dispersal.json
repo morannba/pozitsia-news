@@ -1,7 +1,7 @@
 {
   "id": "2026-12-15-jerusalem-protest-police-dispersal",
   "type": "story",
-  "status": "published",
+  "status": "hidden",
   "date": "2026-12-15",
   "created": "2026-12-15T22:45",
   "title": "מפגינים חרדים חסמו כניסה לירושלים, משטרה פעלה לפיזור – דיווח",
@@ -118,5 +118,6 @@
   "published_at": "2026-12-15T22:49",
   "auto": true,
   "updated_at": "2026-12-16T06:39",
-  "backfilled_at": "2026-12-16T06:39"
+  "backfilled_at": "2026-12-16T06:39",
+  "hidden_reason": "off situation-room scope (2026-12-16)"
 }

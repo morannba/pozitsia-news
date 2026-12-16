@@ -115,7 +115,7 @@ VERIFY_PROMPT = """לפניך רשימת כותרות מכלי תקשורת יש
  "israeli": true אם זה אירוע פנים-ישראלי (פוליטיקה, ממשלה, משפט, חברה, ביטחון שוטף בישראל), false אם זה אירוע בעולם,
  "category": "ביטחון | פוליטיקה | משפט | כלכלה | עולם | חברה | בריאות | חינוך | פשע | סביבה | מדע",
  "security": true אם האירוע עוסק בביטחון, מלחמה, צבא, טרור, מדיניות חוץ, יחסים בין מדינות או קונפליקט בעולם שנוגע לישראל, או בהחלטה פוליטית שמשפיעה ישירות על הביטחון (למשל חוק הגיוס). false לפוליטיקה פנימית רגילה (קואליציה, מינויים, כנסת), משפט, כלכלה וחברה,
- "situation": מספר 0-10 עד כמה האירוע שייך לחדר מצב של ביטחון וגאופוליטיקה של ישראל והמזרח התיכון. 8-10: מלחמה, פעולה צבאית, טרור, איראן, חיזבאללה, חמאס, החות'ים, דיפלומטיה ולחץ בינלאומי על ישראל, החלטות ממשלה או קבינט בענייני ביטחון וחוץ, חוק הגיוס. 6-7: אירוע פוליטי לאומי גדול (הקמה או נפילה של ממשלה, בחירות, משבר קואליציוני, חוק מרכזי, מינוי ראשי מערכת הביטחון). 0-3: אירוע אישי של פוליטיקאי (ביקור, טקס, אזכרה, נאום כללי), סערה ברשתות, רכילות, מינויים זוטרים, עסקים של בני משפחה, פשע או ירי בחו"ל שאינו קשור לישראל, הפגנה שאינה על ביטחון,
+ "situation": מספר 0-10 עד כמה האירוע שייך לחדר מצב של ביטחון וגאופוליטיקה של ישראל והמזרח התיכון. 8-10: מלחמה, פעולה צבאית, טרור, איראן, חיזבאללה, חמאס, החות'ים, דיפלומטיה ולחץ בינלאומי על ישראל, החלטות ממשלה או קבינט בענייני ביטחון וחוץ, חוק הגיוס. 6-7: אירוע פוליטי לאומי גדול (הקמה או נפילה של ממשלה, בחירות, משבר קואליציוני, חוק מרכזי, מינוי ראשי מערכת הביטחון). 0-3: אירוע אישי של פוליטיקאי (ביקור, טקס, אזכרה, נאום כללי), התקפה מילולית או ציוץ של פוליטיקאי נגד פוליטיקאי אחר, סערה ברשתות, רכילות, התפטרות או כניסה של חבר כנסת, מינוי שר או מנכ"ל במשרד אזרחי (תחבורה, תרבות, חינוך וכו'), עתירה או משפט של אדם פרטי, עסקים של בני משפחה, פשע או ירי בחו"ל שאינו קשור לישראל, הפגנה או חסימת כביש שאינה על ביטחון,
  "arena": "הזירה העיקרית: איראן | לבנון | עזה | תימן | סוריה | יהודה ושומרון | ארה\"ב | רוסיה ואוקראינה | המפרץ | מצרים וירדן | ישראל | עולם"}}"""
 
 
@@ -187,6 +187,11 @@ def dedupe(chosen, threshold=0.3):
     return kept
 
 
+def _story_title(text):
+    """skip_titles entries are 'story title | outlet headlines...': the model compares against the story title."""
+    return text.split(" | ", 1)[0][:200]
+
+
 def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
     """skip_titles: titles of stories already published. Clusters that match one are not new
     stories; if updates is a list, (index into skip_titles, articles) is appended to it so the
@@ -208,7 +213,7 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
                 # weaker match: ask the model whether it is the same event as one of the closest stories
                 near = sorted((i for i in range(len(sims)) if sims[i] > 0.15), key=sims.__getitem__, reverse=True)[:4]
                 if near:
-                    hit = same_event(c[0]["title"], [skip_titles[i][:200] for i in near])
+                    hit = same_event(" / ".join(a["title"] for a in c[:3]), [_story_title(skip_titles[i]) for i in near])
                     if hit:
                         best, covered = near[min(hit)], True
             if covered:
@@ -251,7 +256,9 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
             log(f"cluster: skip (not security, foreign policy or politics):", meta.get("event", "")[:60])
             continue
         sit = _num(meta.get("situation"), 6)
-        if settings().get("security_only", True) and sit < settings().get("min_situation", 6):
+        # security stories need 6+, plain politics needs 7+ (only major national events)
+        need = settings().get("min_situation", 6) + (0 if is_sec else 1)
+        if settings().get("security_only", True) and sit < need:
             log(f"cluster: skip (not situation-room, situation {sit}):", meta.get("event", "")[:60])
             continue
         if dv < 5 or (cat in OFF_AGENDA and dv < 7):
@@ -260,6 +267,18 @@ def pick_stories(items, n, min_sources, skip_titles=(), updates=None):
         if not str(meta.get("event", "")).strip() and meta is not None and "members" in meta:
             log("cluster: skip (model found no single event)")
             continue
+        if skip_vecs and str(meta.get("event", "")).strip():
+            # second check, now that the model has named the event: is it a story we already have?
+            ev = str(meta["event"]).strip()
+            cv = vectorize([{"title": ev + " " + " ".join(a["title"] for a in kept)}] + [{"title": t} for t in skip_titles])
+            sims = [cos(cv[0], v) for v in cv[1:]]
+            near = sorted((i for i in range(len(sims)) if sims[i] > 0.15), key=sims.__getitem__, reverse=True)[:4]
+            hit = same_event(ev, [_story_title(skip_titles[i]) for i in near]) if near else set()
+            if hit:
+                log("cluster: already covered (by event):", ev[:60])
+                if updates is not None:
+                    updates.append((near[min(hit)], kept))
+                continue
         chosen.append({"articles": kept, "event": meta.get("event", ""),
                        "category": meta.get("category", ""), "arena": str(meta.get("arena", "")).strip(), "newsworthy": nw, "divisive": dv, "situation": sit,
                        "rank": 2 * nw + dv + min(len(kept), 6)})
