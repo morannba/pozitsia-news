@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 0,
-    "c": 33,
-    "r": 67,
+    "l": 7,
+    "c": 29,
+    "r": 64,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 4,
-      "right": 8
+      "right": 9
     }
   },
   "image": {
@@ -169,10 +169,32 @@
       "published": "2026-12-16T02:55:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ש\"ס לא תצטרף לממשלה: \"ההסכם של יהדות התורה בנושא הגיוס מלא חורים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzS3lrYnJkckVwLURMdV9tWlJSRjc4ckdadjc3WHR2cFFMQ0Y3aXk1ZHBJT1g1VE5VNG02Zl8zYUJrV3VqTkp1VFoxTQ",
+      "author": "",
+      "published": "2026-12-16T16:44:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "ראש המנהל הרוחני של מפלגת השס החרדית מתנגד להצטרפות לממשלת אייזנקוט",
+      "title_orig": "Rabbinical Leader of Haredi Party Shas Opposes Joining Eisenkot Government",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkhQVGw3dl9XdE1yajVOalpySU1QOWwySlBYcXpvWFFkSjJ3MmNXNzlhZlVwVFZ4UUFFRVhSNzdCMzVkMjdCYjFTUGR1d1FCOGFkZEFzRDVSVFJGa2huUTlhU1JTbU5DREN0SGdzRmpmVG03Zkd0M3lHZ0U5UlJwUkFTbXgxUFFuVjI3ejA2TEZaa3podHRqZVdOSXNHai1YVndNa0VCUmNjd01Nd0w5Y3BSN2ppbURzbGVoRjVzNGFBdXpMamEtUzdFaFJURUNyQ2lldlduYi11UjRpMFZSMjE1OHB5a0FueE55elNNZ3Y0b1dCa0RueGtyR0gyTU9oM1AtaENFSHdUOVRVbnE1QXJrT05kaHg2WDROVXFjbw",
+      "author": "",
+      "published": "2026-12-15T21:27:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-17T19:55",
-  "backfilled_at": "2026-12-17T19:55"
+  "updated_at": "2026-12-17T22:48",
+  "backfilled_at": "2026-12-17T22:48"
 }

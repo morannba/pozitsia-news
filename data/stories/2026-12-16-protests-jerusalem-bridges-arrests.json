@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 39,
-    "r": 44,
+    "l": 16,
+    "c": 37,
+    "r": 47,
     "count": {
       "left": 3,
       "center": 7,
-      "right": 8
+      "right": 9
     }
   },
   "image": {
@@ -235,10 +235,21 @@
       "published": "2026-12-16T08:07:23+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט מגנה את האלימות נגד ערבים במחאה בירושלים: \"תוצאה של רעל ההסתה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22076050",
+      "author": "",
+      "published": "2026-12-16T06:21:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T06:46",
   "auto": true,
-  "updated_at": "2026-12-17T19:55",
-  "backfilled_at": "2026-12-17T19:55"
+  "updated_at": "2026-12-17T22:49",
+  "backfilled_at": "2026-12-17T22:49"
 }

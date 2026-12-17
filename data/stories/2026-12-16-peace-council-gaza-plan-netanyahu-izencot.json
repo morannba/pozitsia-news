@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 15,
+    "c": 31,
+    "r": 54,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -169,10 +169,21 @@
       "published": "2026-12-17T14:54:48+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "דיווח: התוכנית של נתניהו להפלת ממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019086-דיווח-התוכנית-של-נתניהו-להפלת-ממשלת",
+      "author": "",
+      "published": "2026-12-16T15:28:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T06:46",
   "auto": true,
-  "updated_at": "2026-12-17T19:55",
-  "backfilled_at": "2026-12-17T19:55"
+  "updated_at": "2026-12-17T22:49",
+  "backfilled_at": "2026-12-17T22:49"
 }

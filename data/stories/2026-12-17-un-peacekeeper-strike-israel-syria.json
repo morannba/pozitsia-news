@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 38,
-    "c": 37,
-    "r": 25,
+    "l": 21,
+    "c": 36,
+    "r": 43,
     "count": {
       "left": 3,
-      "center": 3,
-      "right": 2
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -125,10 +125,76 @@
       "published": "2026-12-16T18:12:13+00:00",
       "angle": "הכתבה מתמקדת בתחקיר ראשוני וסטיית הפגז מהמטרה.",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "טעות נתונים וגשם הובילו לפגיעת קרגוס במוצב של האו\"ם בסוריה - דובר צה\"ל",
+      "title_orig": "IDF official to JNS: Data error, storm led to shell hitting UN post in Syria",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-official-to-jns-data-error-storm-led-to-shell-hitting-un-post-in-syria",
+      "author": "Akiva Van Koningsveld",
+      "published": "2026-12-17T19:57:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "תחקיר צה\"ל: הפגז חצה את הרכס ונחת במוצב האו\"ם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019230-תחקיר-צהל-הפגז-חצה-את-הרכס-ונחת-במוצב",
+      "author": "",
+      "published": "2026-12-17T17:58:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הפגיעה הקטלנית במוצב האו\"ם: כיווני החקירה והשאלות שנותרו פתוחות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wV1RHZmJwVF9ZQ3Q1M09qc2ItdEVhN0V0YUNKVjhhWmc5ZE9oSlFKQ1RRbXlQRTktNjlmV1pIdXRhUEFxMmpKMThQVQ?oc=5",
+      "author": "",
+      "published": "2026-12-16T21:36:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מהירות לא מתאימה של הפגז - והמטרה המקורית: כך נפגע מוצב האו\"ם | תחקיר צה\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyltpqbbqx",
+      "author": "",
+      "published": "2026-12-17T17:49:32+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "ועדת חקירה בראשות תא\"ל: המסקנות הראשוניות מתחקיר הרמטכ\"ל על האירוע בסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399466",
+      "author": "",
+      "published": "2026-12-16T18:13:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "אייזנקוט הורה על חקירה מעמיקה ומקיפה של האירוע בסוריה",
+      "title_orig": "Eisenkot orders thorough, in-depth incestigation of Syria incident",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700630",
+      "author": "",
+      "published": "2026-12-16T15:59:34+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-17T19:55",
-  "backfilled_at": "2026-12-17T19:55"
+  "updated_at": "2026-12-17T22:48",
+  "backfilled_at": "2026-12-17T22:48"
 }

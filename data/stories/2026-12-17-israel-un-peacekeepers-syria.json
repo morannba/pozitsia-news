@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 11,
-    "r": 56,
+    "l": 42,
+    "c": 8,
+    "r": 50,
     "count": {
-      "left": 3,
+      "left": 5,
       "center": 1,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -136,10 +136,43 @@
       "published": "2026-12-16T16:02:02+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "nyt",
+      "title": "נפאל דורשת תשובות לאחר תקיפה ישראלית שבה נהרגו ארבעת שומרי שלום",
+      "title_orig": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+      "author": "",
+      "published": "2026-12-17T18:57:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "תחקיר ראשוני בצה\"ל: הפגז שהרג את אנשי האו\"ם בסוריה כוון למטרה סמוכה למוצבם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8533-d04e-adbf-c53b675f0000",
+      "author": "",
+      "published": "2026-12-17T19:58:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "הפגז סטה ממסלולו, חלף מעל הרכס ופגע במוצב האו\"ם: תחקיר ראשוני על האירוע הקשה בסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22091149",
+      "author": "",
+      "published": "2026-12-17T17:35:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
-  "updated_at": "2026-12-17T19:55",
+  "updated_at": "2026-12-17T22:48",
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "backfilled_at": "2026-12-17T19:55"
+  "backfilled_at": "2026-12-17T22:48"
 }

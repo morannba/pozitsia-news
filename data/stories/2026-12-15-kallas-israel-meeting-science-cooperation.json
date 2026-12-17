@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 31,
-    "c": 50,
-    "r": 19,
+    "l": 29,
+    "c": 47,
+    "r": 24,
     "count": {
       "left": 5,
       "center": 8,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -213,10 +213,21 @@
       "published": "2026-12-14T18:26:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "הונגריה וסלובקיה חוסמות את הסיכוי של אוקראינה ומולדובה להצטרף לאיחוד האירופי",
+      "title_orig": "Hungary and Slovakia block Ukraine, Moldova EU membership bids in last-minute standoff",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/hungary-slovakia-block-ukraine-moldova-eu-membership-bids-last-minute-standoff",
+      "author": "",
+      "published": "2026-12-16T01:53:29+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-17T19:56",
-  "backfilled_at": "2026-12-17T19:56"
+  "updated_at": "2026-12-17T22:49",
+  "backfilled_at": "2026-12-17T22:49"
 }

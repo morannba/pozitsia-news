@@ -1,5 +1,81 @@
 [
  {
+  "id": "2026-12-17-lapid-abu-dhabi-nagiv-forum",
+  "date": "2026-12-17",
+  "url": "https://pozitsia.co.il/story/2026-12-17-lapid-abu-dhabi-nagiv-forum.html",
+  "title": "לפיד נפגש עם שר החוץ האמירתי וסיכם על חידוש פורום הנגב",
+  "tag": "פוליטי · יחסים בינלאומיים",
+  "entities": [
+   "יאיר לפיד",
+   "עבדאללה בן זאיד",
+   "רין אל-האשמי",
+   "פורום הנגב",
+   "I2U2",
+   "איחוד האמירויות"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 4
+  },
+  "summary": "שר החוץ יאיר לפיד ביקר באיחוד האמירויות ונועד עם שר החוץ עבדאללה בן זאיד. השניים סיכמו לפעול לחידוש פורום הנגב, הפורום הכלכלי-אסטרטגי I2U2 ולקידום הסכמים בין המדינות. הביקור התקיים לאחר הזמנתו של בן זאיד.",
+  "frames": {
+   "left": "הארץ מציינת כי פורום הנגב נחשב למהלך דיפלומטי משמעותי במסגרת הסכמי אברהם, וכי האמירויות ממלאת תפקיד מרכזי ביישום השלבים הבאים בתוכנית טראמפ לעזה וממנת הקמת שכונה בדרום הרצועה.",
+   "right": "וואלה וסרוגים מציינים כי לפיד הגיע לאיחוד האמירויות במטוס פרטי מטעמי אבטחה, וכי הוא התקבל על ידי השרה לשיתוף פעולה בינלאומי רים אל-האשמי. ישראל היום מדגישה את ההזמנה של בן זאיד."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-84e9-d04e-adbf-c5fb8d760000",
+    "published": "2026-12-17T16:55:31+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/lapid-meets-uae-foreign-minister-abu-dhabi",
+    "published": "2026-12-17T16:57:41+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjfsakb11xl",
+    "published": "2026-12-17T16:53:08+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966564",
+    "published": "2026-12-17T16:53:05+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2789278/",
+    "published": "2026-12-17T17:52:49+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/lapid-secret-visit-uae",
+    "published": "2026-12-17T17:44:01+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019223-שבוע-אחרי-שנכנס-לתפקיד-לפיד-בביקור-מדיני",
+    "published": "2026-12-17T16:58:08+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22090974",
+    "published": "2026-12-17T16:51:05+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-17-liberman-appoints-shaked-as-defense-ministry-director",
   "date": "2026-12-17",
   "url": "https://pozitsia.co.il/story/2026-12-17-liberman-appoints-shaked-as-defense-ministry-director.html",
@@ -15,9 +91,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 2
+   "left": 3,
+   "center": 5,
+   "right": 3
   },
   "summary": "השרה לשעבר איילת שקד תמונה למנכ״לית משרד הביטחון על ידי השר אביגדור ליברמן. שקד תהיה האישה הראשונה שתחזיק בתפקיד.",
   "frames": {
@@ -60,6 +136,36 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95SHR5OXoxOXItYjJKU0dleU1XQUdSel93bnI5TTNZbkZ0TXFpOGg5SGhENi1Cdlpqd00taWI2Wm9ialBuVWxmM1FJclNVZTM1NHdCVXoydHo5RWdsTHNtR1FBV05wdUJq?oc=5",
     "published": "2026-12-17T04:01:30+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84Uy1KR2VEYVlabDVQb3hQUU1mY0QwWjdJNmxtT1NNTGJ4N0hIS0Q2aTFPdE1aTGw1YmQ4dU1uaDhnRXUzU0s0U2FFeks4dG1zeGppYmE2ZXlKOG5Cdm9UYWo0TWZHTjJPWUx1bUd0blMySUg5Y2c",
+    "published": "2026-12-17T19:00:32+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1lqZDZSeTRzVmRYU3ZWTGtHcS15ZjRDYVpGWGQ3YWFFTjJqeTR3OGZFNDVFQWFHbklDZHBXZ3JvLXlXQm5CZnctOEZzOWRUNXQ4MXFoVHc1SUtRcGV0eEEwbndlTGtUOWVFcHZ6a0xGX1VuUUZPSU1BbEh3Q1UyU1BJUE5SVnNmUmt2SzVRLWEwWUdUWExUSXVqUjVHbUd0Y2x2Y1gyZWI5eVE",
+    "published": "2026-12-17T06:48:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hksbvw11117l",
+    "published": "2026-12-17T09:22:02+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/settler-friendly-former-minister-appointed-top-defence-ministry-post",
+    "published": "2026-12-17T14:01:30+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019184-חבר-מפלגתו-של-בנט-לשעבר-איילת-שקד-שוב",
+    "published": "2026-12-17T11:28:25+00:00"
    }
   ]
  },
@@ -80,8 +186,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 4,
-   "right": 1
+   "center": 5,
+   "right": 2
   },
   "summary": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ ביום שלישי הקרוב בפלורידה, במאר א-לאגו. הפגישה תתקיים לצורך היכרות ועבודה, ואיזנקוט יחזור לישראל מיד בתום הפגישה. ראש הממשלה צפוי לטוס לארה\"ב בכנף ציון.",
   "frames": {
@@ -130,6 +236,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5haXlneG1aMlJFeUZQZXhxc2JiajBsYzJDNERvWnZCZ1hqbGl6Y0dWTTRDTS02TkNnMEFWaFY0aWc3RnczLW5lQTB4VQ?oc=5",
     "published": "2026-12-17T09:44:00+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
+    "published": "2026-12-16T23:14:34+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMUJGS09wQUpKT2FiQUVWa3c5ME03TS1hd0NlSURCSFdFVmRBVFEyazVSUlRtQzRfbGdMcDRLZnJQazRHUWVVMGVQalh1czBqaTZVaEc2TktiTlFlRFRZak9ZTUExYnZUMXBqdlRveUlpM3dwV1B4TnF3MG5Fb19BLXllQS1udHZjNmo2VkRTNVR0OVJwOWtaVjQ4Z1F0YU14VDlTS3kxM0M4clNzN2RBWE5lU1BJVVNHMi00cUtvbkk",
+    "published": "2026-12-17T16:23:42+00:00"
    }
   ]
  },
@@ -150,8 +268,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 3
+   "center": 3,
+   "right": 5
   },
   "summary": "תשתית טרור של חמאס תכננה פיגועים ביהודה ושומרון, תוך שימוש באדם מתוך הכלא לניהול הפעילות. 25 חשודים נעצרו והוגשו נגדם 20 כתבי אישום, ונתפסו כלי נשק ואמצעי לחימה.",
   "frames": {
@@ -188,6 +306,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1146380",
     "published": "2026-12-17T16:00:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6dmw0X2xpVzdWSC1YS1doa1hYU0lQREk3bVJLWlpFSDF1Ykg2WmhZazNNa19FVThia2hmaGVxZkNqUHBPeWJPal91RTZIcGpQTVl6cnZCSXRBSTRGS0s2SWluNlBtVkVa",
+    "published": "2026-12-17T14:31:47+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GNExZLS1JQmJ6QlJMTnZXT0NLQ21reV8wNTRfcEdscFF0ajlRNHRFUFVEQzdQaWJNbHlaanZ4LTRGeUxWWmpqY3M0dw",
+    "published": "2026-12-17T16:09:00+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcUtLY0xYdTdTY2RYS1pHT29Eb1lJb1ptOFVSVDAyQlhIb0ZkOV94WFdBaml5MGhSdEdsMnphWG5Hcjd2dFhFbEUtUkg1RDQ0SUNMZ3VRYU1pRXpzclBLYjZOUV9tTkswT08wdHhRaUR3SnVLa1V4QkI2QmZieVdCOUhXLTN6b3cydmhlMTRYNzVBVFBZRFF4NzZxVkwxcFc0YlhydnNmZjhyMTU1cTFtUzJmbk8yUktJbHpXNDJtM0tTX1BaQk9aQXZB",
+    "published": "2026-12-17T16:16:22+00:00"
    }
   ]
  },
@@ -195,26 +331,26 @@
   "id": "2026-12-17-liberman-administrative-detention-settlements",
   "date": "2026-12-17",
   "url": "https://pozitsia.co.il/story/2026-12-17-liberman-administrative-detention-settlements.html",
-  "title": "ליברמן הנחה על מעצרים מנהליים ופינוי מאחזים בשטחי יהודה ושומרון",
+  "title": "ליברמן הנחה לפעול נגד פשיעה לאומנית: מעצרים מנהליים ופינוי מאחזים",
   "tag": "ביטחון · יהודה ושומרון",
   "entities": [
    "אביגדור ליברמן",
+   "שב\"כ",
+   "הרמטכ״ל",
    "יהודה ושומרון",
-   "הרמטכ\"ל",
-   "ראש השב\"כ",
-   "אהוד ברק",
-   "עודד פורר"
+   "שר המשפטים עודד פורר",
+   "ראש השב\"כ דוד זיני"
   ],
-  "disagreement": 5,
+  "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 0,
-   "right": 4
+   "center": 3,
+   "right": 5
   },
-  "summary": "שר הביטחון אביגדור ליברמן כינס דיון חירום בנושא הפשיעה הלאומנית ביהודה ושומרון, במסגרתו הנחה לפנות מאחזים בלתי חוקיים בשטחי A ו-B והורה על הצגת רשימה של מחוללי פשיעה לאומנית להוצאת צווי מעצרים מנהליים. הדרגים המקצועיים דרשו את החזרת השימוש במעצרים מנהליים.",
+  "summary": "שר הביטחון, אביגדור ליברמן, הנחה לפנות מאחזים בלתי חוקיים בשטחי A ו-B ביהודה ושומרון ולהציג רשימה של 'מחוללי פשיעה לאומנית' להוצאת צווי מעצר מנהליים. הוא קיים דיון בנושא, בהשתתפות גורמי ביטחון שונים.",
   "frames": {
-   "left": "הארץ מתייחס לצעדים כחלק מהפעולה של הממשלה החדשה, ומציין כי ההודעה על כוונה להחזיר צווי מעצר מנהליים נגד פורעים יהודים זכתה לתמיכה מצד ראש הממשלה לשעבר אהוד ברק וחברי ממשלה אחרים.",
-   "right": "סרוגים וערוץ 7 מדגישים את ההנחיות של ליברמן לפעולה כנגד המתפרעים. JDN מתייחס לצעדים כמענה למצב חירום ומדגיש את הנזק שגורמת הפשיעה הלאומנית."
+   "left": "הארץ מציינת את הכוונה להחזיר צווי מעצרים מנהליים נגד פורעים יהודים כצעד המקבל 'ברכה' מחלק מחברי הממשלה הנכנסת ותומכיה, ומציין כי זה בא לאחר שנים של 'גיבוי שלטוני' למבצעי טרור היהודי.",
+   "right": "סרוגים, ערוץ 7 ו-JDN מדגישים את הדרישה לפיצויים מהמתפרעים ואת ההנחיה לפעול נגד ההסתה ברשתות. JDN רואה בהחלטה סדירת שימוש בצווי מעצרים מנהליים כדי להתמודד עם פשיעה לאומנית, ומציין כי היא חשובה יותר מהטיפול באיראן."
   },
   "sources": [
    {
@@ -222,6 +358,24 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-7f4d-d04e-adbf-7f5f6b960000",
     "published": "2026-12-16T16:00:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4R0tDcWZWbFhuZzFmMmtQWnd5eXRjb05ycndEeURBZDhwT19DaW9ZYVJUY0gtN0xzeWpsUVlkWk5FYVRNZWVsQ25CYUh3dzNPWEdndEdlLTU4LTJSOWUwQUxZUUdTdWVGN0J4UGRJSndVMzZz?oc=5",
+    "published": "2026-12-17T16:30:52+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyoetf11zml",
+    "published": "2026-12-17T16:30:34+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/liberman-orders-evacuation-illegal-outposts",
+    "published": "2026-12-17T16:29:06+00:00"
    },
    {
     "outlet": "srugim",
@@ -246,6 +400,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22088718",
     "published": "2026-12-17T13:35:27+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2YXhjX3pId2paWTc0SHl3Z3c4X3JTQ3Z6ekhYTmJXODJ4dGpreFpKX1pqTGJfZWFWYUZ3ZVJzQkkyLXFWVXhCNmtXSQ",
+    "published": "2026-12-17T16:50:00+00:00"
    }
   ]
  },
@@ -266,7 +426,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 3,
+   "center": 4,
    "right": 2
   },
   "summary": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק השידורים, ברוב של 58 מול 42. השרה אפרת רייטן מסרה כי יוחלף ברפורמה שתחזק את הרשות הרביעית, בעוד ששר לשעבר קרעי טען שהרפורמה לא נבחנה לעומק.",
@@ -316,6 +476,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa2V4NHUxdmV4WkU3V3RyVlJwUXNFeGx1cWQyMVZkQWU4TUVKVjhGZndCbjhZTlN1bVBYcXpCcVd3Y0RMeVYxSXlEbFRqTTF5clU0eXVSeTFCQmU3VmVuenVkT0VlaTJJelNRZk1sLW9MMkxWTnRXdEs4M1RLWGRpMk5UdHJMQmh5cjE0aTNlSVBwTFFFQXI0azRjc3ozb3FzUXZVc2ZFOHhLX2dNOWxaOVdzNENac1lqVVlKamdETjhlVjNibkJvWHY2ZkFuNTNrb05xUWdlaE5wUGJJR1FKOWE4WDBGdXRTMU8tZE03bGxmWUJfZnZpVGQtRUMtcTZBbzVHUURBUW40WlVXb0ZLLWZoYm9ibWUy",
     "published": "2026-12-16T23:33:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UcU5jX2RVT1otb25iT0Yxc3RhUExCb0RtaDY0Z2tJVl9hb053V3hsR0NaTXV2aDRvekUxZFdwUjBwZ3VQTzdtUC1OdlU4S0dMa0tIekdRcDRRMGlEVEtrUXFUTEVIVUF4LVlXc184OTA",
+    "published": "2026-12-16T18:56:40+00:00"
    }
   ]
  },
@@ -398,9 +564,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 4,
-   "right": 8
+   "right": 9
   },
   "summary": "מועצת חכמי התורה של ש״ס הודיעה כי המפלגה לא תצטרף לממשלתו של גדי איזנקוט. ההחלטה הושפעה מדאגות בנוגע לצעדים והצהרות של שרי ממשלה חדשה, כולל פרצות חילולי שבת והכרה ברפורמים.",
   "frames": {
@@ -479,6 +645,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700544",
     "published": "2026-12-16T02:55:17+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzS3lrYnJkckVwLURMdV9tWlJSRjc4ckdadjc3WHR2cFFMQ0Y3aXk1ZHBJT1g1VE5VNG02Zl8zYUJrV3VqTkp1VFoxTQ",
+    "published": "2026-12-16T16:44:00+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkhQVGw3dl9XdE1yajVOalpySU1QOWwySlBYcXpvWFFkSjJ3MmNXNzlhZlVwVFZ4UUFFRVhSNzdCMzVkMjdCYjFTUGR1d1FCOGFkZEFzRDVSVFJGa2huUTlhU1JTbU5DREN0SGdzRmpmVG03Zkd0M3lHZ0U5UlJwUkFTbXgxUFFuVjI3ejA2TEZaa3podHRqZVdOSXNHai1YVndNa0VCUmNjd01Nd0w5Y3BSN2ppbURzbGVoRjVzNGFBdXpMamEtUzdFaFJURUNyQ2lldlduYi11UjRpMFZSMjE1OHB5a0FueE55elNNZ3Y0b1dCa0RueGtyR0gyTU9oM1AtaENFSHdUOVRVbnE1QXJrT05kaHg2WDROVXFjbw",
+    "published": "2026-12-15T21:27:00+00:00"
    }
   ]
  },
@@ -563,8 +741,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 3,
-   "center": 3,
-   "right": 2
+   "center": 5,
+   "right": 6
   },
   "summary": "פגז של צה\"ל, שנורה במסגרת פעילות שגרתית בגזרה, פגע במוצב של כוח האו״ם (אונדו״ף) בחרמון הסורי. ארבעה חיילי נפאל נהרגו ושמונה נוספים נפצעו. הרמטכ\"ל אייל זמיר הורה על הקמת ועדת חקירה בראשות תא\"ל גדי דרור.",
   "frames": {
@@ -619,6 +797,42 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22083191",
     "published": "2026-12-16T18:12:13+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-official-to-jns-data-error-storm-led-to-shell-hitting-un-post-in-syria",
+    "published": "2026-12-17T19:57:12+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019230-תחקיר-צהל-הפגז-חצה-את-הרכס-ונחת-במוצב",
+    "published": "2026-12-17T17:58:37+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wV1RHZmJwVF9ZQ3Q1M09qc2ItdEVhN0V0YUNKVjhhWmc5ZE9oSlFKQ1RRbXlQRTktNjlmV1pIdXRhUEFxMmpKMThQVQ?oc=5",
+    "published": "2026-12-16T21:36:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyltpqbbqx",
+    "published": "2026-12-17T17:49:32+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399466",
+    "published": "2026-12-16T18:13:22+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700630",
+    "published": "2026-12-16T15:59:34+00:00"
    }
   ]
  },
@@ -638,9 +852,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 3,
+   "left": 5,
    "center": 1,
-   "right": 5
+   "right": 6
   },
   "summary": "צה\"ל פגע במתקן של האו\"ם בדרום סוריה, כתוצאה מהפגיעה נהרגו ארבעה שומרי שלום מנפאלי. צבא ההגנה לישראל טען כי הפגיעה הייתה \"בטעות\". ראש הממשלה לשעבר ושר החוץ היוצא גדי איזנקוט הביע את צערו.",
   "frames": {
@@ -701,6 +915,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1146189",
     "published": "2026-12-16T16:02:02+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+    "published": "2026-12-17T18:57:04+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8533-d04e-adbf-c53b675f0000",
+    "published": "2026-12-17T19:58:43+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22091149",
+    "published": "2026-12-17T17:35:15+00:00"
    }
   ]
  },
@@ -773,7 +1005,7 @@
   "disagreement": 0,
   "coverage": {
    "left": 1,
-   "center": 3,
+   "center": 5,
    "right": 3
   },
   "summary": "ראש הממשלה גדי איזנקוט החליט למנות את שלום תורג'מן ליועצו המדיני. תורג'מן כיהן בעבר כיועץ מדיני של אריאל שרון ואהוד אולמרט, ובעל ניסיון של 30 שנה בזירה הבינלאומית והמדינית. המינוי מצטרף לשורה של מינויים שאותם איזנקוט הודיע עליהם לאחרונה.",
@@ -823,6 +1055,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOY29EZkhyUnQ0Qkh3UlFjcGduMUM2NzFRUWR2M2V1Y0k5VVRzeFVkZGgyM2I4ajhwUEx5RmZzSXIwZ294b3FEdnl4a3JFN1BnV3dJdG9QMnpKTWF0UlRmaXI3N1pDb21oSWpYSERQTmtEQUo1ZXJPWURyY3FLTFVIUnNCVVVDMTNOdjFXS1ltV2gwZUpSZ29DNW1xWHBscEFhbXctOW5tcmRyc1lCc1NpN2NQZVRJRC1KSGp0S18tcE5JWnpGUnlPWWZ6dXFHS1pJdHh5dXdBbUFHSnhWa1VSYWNGalFnbXgyWGNHcGw4dDdVLTdMRUpGUldMZHphLU1wdXloTkpjZTItRDFDSHQ5eUw4SVhmNkcxRUh2elVxeGlDSkZhaVFCdm1lenVuNW5qbjRra1pfZUo1NEpWYVVzaGNzYUtlV3lEOTVPLVVEdzhVT3BFZjZ4TUdUS2NOOGp6NW5YNi1hRXR3czZCT25ueTNiWFJDZEdsUnVkMHc3X3BvOW5WZU1MRkpXVlczM29sclVWbHZDY0p2NHNLMHNyS3lhaExicHlXWEJTOWFud2Z0OHdPc3V0WmhyUGJBWEZNWjJTQzNOS0Y4VWk0c2FCWjJHbGQ",
     "published": "2026-12-16T15:57:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrVnA5dHJKSjdLNzRoSkRNNEEtOGJ5VEpQekcyZWNpT3o2UldpT3J0SnJRVUNFV3NUMHltNllXLWhFa18wV0FsNlVPOWhNdHgyWHliQUFXRlJTM2o2MnJteXNkT0sxY0o4Q1l4aE9xN1FRVkhqX0E",
+    "published": "2026-12-16T18:34:34+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399123",
+    "published": "2026-12-15T19:39:33+00:00"
    }
   ]
  },
@@ -918,7 +1162,7 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 6,
    "right": 8
   },
@@ -1029,6 +1273,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYN04tY0dOME5HYVhVLXpZS3hWM0lnRHlIRjVuYWRRMEh1dU9ZOUhfNldKQUp3V295ZHNmQ193OEZQVDBDS0g1anJQNEtDUHFiSURWbWhCMUJ3bkwtUG1ONWp0N2U5NkRj",
     "published": "2026-12-16T12:55:12+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-strongly-condemns-killing-peacekeepers-syria",
+    "published": "2026-12-17T19:31:17+00:00"
    }
   ]
  },
@@ -1329,7 +1579,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 6
+   "right": 7
   },
   "summary": "מועצת השלום טוענת כי תוכנית ליישומה בעזה אושרה על ידי ממשלת נתניהו הקודמת, והיישום שלה ימשיך עם ממשלת איזנקוט. המועצה הדגישה כי פירוק חמאס מנשקו וסיום שלטונו ברצועה נותרו יעדים מרכזיים בתוכנית.",
   "frames": {
@@ -1408,6 +1658,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-83fd-d3e4-adb3-f7fdac3d0000",
     "published": "2026-12-17T14:54:48+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019086-דיווח-התוכנית-של-נתניהו-להפלת-ממשלת",
+    "published": "2026-12-16T15:28:18+00:00"
    }
   ]
  },
@@ -1493,7 +1749,7 @@
   "coverage": {
    "left": 3,
    "center": 7,
-   "right": 8
+   "right": 9
   },
   "summary": "התקיימה הפגנה נגד ממשלת איזנקוט סמוך לגשר המיתרים בירושלים, שהובילה לחסימת הכניסה לעיר. שלושה אנשים נעצרו בהפגנה.",
   "frames": {
@@ -1608,6 +1864,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700575",
     "published": "2026-12-16T08:07:23+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22076050",
+    "published": "2026-12-16T06:21:48+00:00"
    }
   ]
  },
@@ -1815,7 +2077,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 6,
    "right": 7
   },
   "summary": "מאות מפגינים חרדים חסמו את הכניסה לירושלים במחאה נגד הממשלה. כוחות משטרה ומג\"ב פעלו לפזר את ההפגנה, תוך שימוש באמצעים לפיזור הפרות סדר כמו מכת\"ז, ונעצר מפגין אחד בחשד שתקף שוטרת.",
@@ -1907,6 +2169,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GR19NYnlZM1h5dU1XMUZFY0tnRHdtNzZCWGR5SnFUY1I5Tjcya3RXQXFtVHFxRExnbFE0OUpmdFFlSmROak5wc01SLVAzaURsOHMzYUx6ZVFkV2JITklFemxnVGVhaWtyTTg1UEduTERrOVE",
     "published": "2026-12-14T12:28:13+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EY1JqLVRaUTNmVVJuU2lpbE9lbWJrMFRtNHMyQ0h3czFHU2lFd1NjYnd5M0FTckJPUndxaGJIaVI3ZDhGc3I1RjVOdjN6STJ5VXVsY3dTaUJQVjNtaU9QdHRSVQ",
+    "published": "2026-12-15T13:46:00+00:00"
    }
   ]
  },
@@ -2098,7 +2366,7 @@
   "coverage": {
    "left": 5,
    "center": 8,
-   "right": 3
+   "right": 4
   },
   "summary": "שרת החוץ של האיחוד האירופי, קאיה קאלאס, ביקרה בישראל וקיימה פגישות עם שרי ממשלה. בפגישה הודגשה התמיכה בתוכנית השלום של טראמפ ובצורך בהגדלת הסיוע לרצועת עזה. האיחוד האירופי תומך בעמדה לפיה ההתנחלויות בגדה אינן חוקיות, והאיחוד מתכוון להקל על הגבלות שהוטלו על שיתופי פעולה מדעיים עם ישראל.",
   "frames": {
@@ -2201,6 +2469,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdUJxLXpIMHVWMjg4R2lpZUlOeEVaeWt1Z3JWa0c1bUNiWlRiUFJlUjJ1d1k0NVVhSVFyZUZiWFA5a0djUkpYODhsbEUtV1VTTUcyMUNXZ3c3NDdoMTRUS3J1dmlZMkJBQmNpeUFOSmJLQ2xoTkFfS1NiOTlHNmtxMFRkRUg0S1BRU1Z0ZVZWZktBX0x0eVRFR0lOOVJISWhjM1NaUkdKTG0xSUt0SENDS3o2VUlLUGpoZmNHOENvNnh4VzVONkZna2lSNkx2RW5TbzVMWGpFU0pZU2gxeGt6MG55Nk5GNF9CbGJKN0lUdXpRQlI3MEE",
     "published": "2026-12-14T18:26:00+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/hungary-slovakia-block-ukraine-moldova-eu-membership-bids-last-minute-standoff",
+    "published": "2026-12-16T01:53:29+00:00"
    }
   ]
  },
@@ -2820,7 +3094,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 2,
    "right": 5
   },
@@ -2877,6 +3151,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3bHFEa0hGblhKc29rOWJ5RmlqNExjQWFRcTItUWJ0UlYxVUM2OFZPTk9yMlo0OUM5ZmQ0OGFENnhhbVV1WDV2YmJTSQ",
     "published": "2026-12-15T06:42:00+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdlh1Q2dyTG9mazJJelFjMVZTOVprZ0FMYmtRTlVYcmdQMVNTNmhZcDlJc3QwX2RkOXIycjI3cEY4bzgzaGlhcjZTTDdqVFB6UzNzZnpxV3NBakV0b0F4dzA5NnlQMUwtMXczSG9VVjZwYlJ3VER1Q3NtcDZDQTJEUTNseTVCbWt4Mkg5RnVDd1Y0Y0d2OWhjNnVGTHdXdzBfa1AxUkFtY1V5S0stVXhMM0txT2NEZVJsVGVNX3VUOXRNMWhvYW9IeXQtR1czTkpVbUdiVEM3YWU1bUN3eXZwZFNjZm1zbXo4RE9qVEZwT0EwSmVqQ0R1dTlEU2lDZw?oc=5",
+    "published": "2026-12-17T18:04:00+00:00"
    }
   ]
  },
@@ -3170,7 +3450,7 @@
   "coverage": {
    "left": 3,
    "center": 7,
-   "right": 6
+   "right": 7
   },
   "summary": "ממשל ארה\"ב אישר עסקה למכירת עד 48 מטוסים מסוג F-35 לסעודיה, בעסקה המוערכת ביותר מ-24.3 מיליארד דולר. סעודיה תהיה המדינה השנייה במזרח התיכון אחרי ישראל שתקבל את המטוסים המתקדמים. הממלכה חתמה על שלב מקדים לפני פתיחת משא ומתן עם לוקהיד מרטין.",
   "frames": {
@@ -3273,6 +3553,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018763-טראמפ-במסר-לסעודיה-עם-איזנקוט-הסיכויים",
     "published": "2026-12-14T07:13:37+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2eGREUXJkWk1LVkNSUnFoZ0w0d25OeGJUY0lBV1pIZHR3V2JDQ3V6azBHUWcxa1BKelEybVFtTHFEanZvMXUteXRxcHN3bGRTNk9pcFIyek9yV0ZyU3l2bU5MU2pvakVZN1EwaHQxNFkzZw",
+    "published": "2026-12-14T06:20:49+00:00"
    }
   ]
  },

@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
-    "c": 26,
-    "r": 62,
+    "l": 22,
+    "c": 22,
+    "r": 56,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 2,
       "right": 5
     }
@@ -125,10 +125,21 @@
       "published": "2026-12-15T06:42:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "כוח משטרה חדש לעזה יתאמן במצרים תחת פיקוד 'לוח המעבר' של טראמפ",
+      "title_orig": "New Gaza Police Force to Train in Egypt Under Trump's Board of Peace",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdlh1Q2dyTG9mazJJelFjMVZTOVprZ0FMYmtRTlVYcmdQMVNTNmhZcDlJc3QwX2RkOXIycjI3cEY4bzgzaGlhcjZTTDdqVFB6UzNzZnpxV3NBakV0b0F4dzA5NnlQMUwtMXczSG9VVjZwYlJ3VER1Q3NtcDZDQTJEUTNseTVCbWt4Mkg5RnVDd1Y0Y0d2OWhjNnVGTHdXdzBfa1AxUkFtY1V5S0stVXhMM0txT2NEZVJsVGVNX3VUOXRNMWhvYW9IeXQtR1czTkpVbUdiVEM3YWU1bUN3eXZwZFNjZm1zbXo4RE9qVEZwT0EwSmVqQ0R1dTlEU2lDZw?oc=5",
+      "author": "",
+      "published": "2026-12-17T18:04:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "backfilled_at": "2026-12-17T19:56",
-  "updated_at": "2026-12-17T19:56"
+  "backfilled_at": "2026-12-17T22:49",
+  "updated_at": "2026-12-17T22:44"
 }

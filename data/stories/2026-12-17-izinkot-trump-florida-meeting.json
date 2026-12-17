@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 29,
-    "c": 57,
-    "r": 14,
+    "l": 22,
+    "c": 56,
+    "r": 22,
     "count": {
       "left": 2,
-      "center": 4,
-      "right": 1
+      "center": 5,
+      "right": 2
     }
   },
   "image": {
@@ -114,8 +114,32 @@
       "published": "2026-12-17T09:44:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "האקבי מצא את ראש הממשלה החדש אייזנקוט לקראת פגישה עם טראמפ במאר-א-לאגו",
+      "title_orig": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
+      "author": "",
+      "published": "2026-12-16T23:14:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "טראמפ יארח את ראש הממשלה הישראלי גדי אייזנקוט בפלורידה בשבוע הבא",
+      "title_orig": "Trump to host Israeli Prime Minister Gadi Eisenkot in Florida next week",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMUJGS09wQUpKT2FiQUVWa3c5ME03TS1hd0NlSURCSFdFVmRBVFEyazVSUlRtQzRfbGdMcDRLZnJQazRHUWVVMGVQalh1czBqaTZVaEc2TktiTlFlRFRZak9ZTUExYnZUMXBqdlRveUlpM3dwV1B4TnF3MG5Fb19BLXllQS1udHZjNmo2VkRTNVR0OVJwOWtaVjQ4Z1F0YU14VDlTS3kxM0M4clNzN2RBWE5lU1BJVVNHMi00cUtvbkk",
+      "author": "",
+      "published": "2026-12-17T16:23:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T22:48",
+  "backfilled_at": "2026-12-17T22:48"
 }

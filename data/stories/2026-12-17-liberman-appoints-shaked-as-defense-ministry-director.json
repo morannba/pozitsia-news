@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 50,
-    "r": 33,
+    "l": 27,
+    "c": 46,
+    "r": 27,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 2
+      "left": 3,
+      "center": 5,
+      "right": 3
     }
   },
   "image": {
@@ -103,8 +103,65 @@
       "published": "2026-12-17T04:01:30+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "האישה הראשונה בתפקיד: ליברמן מינה את איילת שקד למנכ\"לית משרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84Uy1KR2VEYVlabDVQb3hQUU1mY0QwWjdJNmxtT1NNTGJ4N0hIS0Q2aTFPdE1aTGw1YmQ4dU1uaDhnRXUzU0s0U2FFeks4dG1zeGppYmE2ZXlKOG5Cdm9UYWo0TWZHTjJPWUx1bUd0blMySUg5Y2c",
+      "author": "",
+      "published": "2026-12-17T19:00:32+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "מינוי פוליטי: ליברמן צירף את איילת שקד לקואליציה – בדרך מפתיעה - כלכלת ביטחון - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1lqZDZSeTRzVmRYU3ZWTGtHcS15ZjRDYVpGWGQ3YWFFTjJqeTR3OGZFNDVFQWFHbklDZHBXZ3JvLXlXQm5CZnctOEZzOWRUNXQ4MXFoVHc1SUtRcGV0eEEwbndlTGtUOWVFcHZ6a0xGX1VuUUZPSU1BbEh3Q1UyU1BJUE5SVnNmUmt2SzVRLWEwWUdUWExUSXVqUjVHbUd0Y2x2Y1gyZWI5eVE",
+      "author": "",
+      "published": "2026-12-17T06:48:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "תגיע לקומה ה-14: הקאמבק של איילת שקד - והאתגרים שמחכים לה במשרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hksbvw11117l",
+      "author": "",
+      "published": "2026-12-17T09:22:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "השרה לשעבר איילט שקד, תומכת ההתיישבות, ממונה לתפקיד בכיר במשרד הביטחון",
+      "title_orig": "Pro-settler former minister Ayelet Shaked appointed to top Israeli defence ministry post",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/news/settler-friendly-former-minister-appointed-top-defence-ministry-post",
+      "author": "",
+      "published": "2026-12-17T14:01:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "חבר מפלגתו של בנט לשעבר: \"איילת שקד שוב עושה היסטוריה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019184-חבר-מפלגתו-של-בנט-לשעבר-איילת-שקד-שוב",
+      "author": "",
+      "published": "2026-12-17T11:28:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T22:48",
+  "backfilled_at": "2026-12-17T22:48"
 }

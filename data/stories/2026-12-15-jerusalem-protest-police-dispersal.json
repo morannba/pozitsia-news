@@ -22,12 +22,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 36,
-    "r": 50,
+    "l": 13,
+    "c": 40,
+    "r": 47,
     "count": {
       "left": 2,
-      "center": 5,
+      "center": 6,
       "right": 7
     }
   },
@@ -190,10 +190,21 @@
       "published": "2026-12-14T12:28:13+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "חברת ענן וחג'ג' אירופה בוחנות כניסה לתחום הדאטה סנטרים באירופה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EY1JqLVRaUTNmVVJuU2lpbE9lbWJrMFRtNHMyQ0h3czFHU2lFd1NjYnd5M0FTckJPUndxaGJIaVI3ZDhGc3I1RjVOdjN6STJ5VXVsY3dTaUJQVjNtaU9QdHRSVQ",
+      "author": "",
+      "published": "2026-12-15T13:46:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-17T19:56",
-  "backfilled_at": "2026-12-17T19:56"
+  "updated_at": "2026-12-17T22:49",
+  "backfilled_at": "2026-12-17T22:49"
 }

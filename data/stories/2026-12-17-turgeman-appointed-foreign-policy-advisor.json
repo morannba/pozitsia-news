@@ -23,12 +23,12 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 11,
+    "c": 56,
+    "r": 33,
     "count": {
       "left": 1,
-      "center": 3,
+      "center": 5,
       "right": 3
     }
   },
@@ -114,10 +114,32 @@
       "published": "2026-12-16T15:57:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "איראן על הפרק: הקבינט המדיני-ביטחוני החדש התכנס לראשונה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrVnA5dHJKSjdLNzRoSkRNNEEtOGJ5VEpQekcyZWNpT3o2UldpT3J0SnJRVUNFV3NUMHltNllXLWhFa18wV0FsNlVPOWhNdHgyWHliQUFXRlJTM2o2MnJteXNkT0sxY0o4Q1l4aE9xN1FRVkhqX0E",
+      "author": "",
+      "published": "2026-12-16T18:34:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "ראש הממשלה גדי איזנקוט כינס לראשונה את הקבינט המדיני-ביטחוני בלשכתו בירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399123",
+      "author": "",
+      "published": "2026-12-15T19:39:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T01:40",
   "auto": true,
-  "updated_at": "2026-12-17T19:55",
-  "backfilled_at": "2026-12-17T19:55"
+  "updated_at": "2026-12-17T22:48",
+  "backfilled_at": "2026-12-17T22:48"
 }
