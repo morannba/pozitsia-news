@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 29,
-    "c": 28,
-    "r": 43,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-16T10:08:38+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי חמש שנות מלחמה, פוטין וזלנסקי הסכימו: אלפי שבויים - בדרך הביתה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/russia-ukraine-prisoner-exchange-record",
+      "author": "",
+      "published": "2026-12-15T14:00:41+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T14:58",
   "auto": true,
-  "updated_at": "2026-12-16T21:07",
-  "backfilled_at": "2026-12-16T21:07"
+  "updated_at": "2026-12-17T10:26",
+  "backfilled_at": "2026-12-17T10:26"
 }

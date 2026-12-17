@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-17-court-deadline-haredi-exemptions",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T12:01",
+  "title": "בג״ץ מקצה לממשלה 30 יום להחלטה על הטבות למשתמטים חרדים",
+  "tag": "פוליטיקה · דת",
+  "arena": "ישראל",
+  "summary_center": "בג״ץ נתן לממשלה 30 יום בלבד להגיש עדכון בנושא ההנחות וההטבות למשתמטים חרדים, במקום 45 ימים שביקשה הממשלה. השופט נעם סולברג קבע את הדדליין בהחלטתו.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין טוענים כי בג״ץ מקצה לממשלה 30 יום בלבד להחליט בנוגע לסנקציות על המשתמטים, וכי מדובר במבחן לשותפות בין גדי איזנקוט ליהדות התורה.",
+  "summary_center_frame": "מקורות המרכז מתארים את ההתפתחויות כהמשך למאבק משפטי בנושא הטבות למשתמטים, ומציינים כי השופט נעם סולברג ביקר את התמשכות ההליך והעניק ארכה מוגבלת.",
+  "common": "כל המקורות מסכימים שבג״ץ קבע דדליין של 30 יום לממשלה בנושא הטבות למשתמטים חרדים, ושהממשלה ביקשה ארכה ארוכה יותר.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "נועם סולברג",
+    "יועמ״שית",
+    "בג״ץ",
+    "הממשלה",
+    "יהדות התורה"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/11/05/562d2a30-de4b-11f1-8711-6b64b509e970__h1125_w2000.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/law/deputy-supreme-court-president-haredi-draft"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "\"ולא עוד\": סולברג מקציב לממשלה 30 יום בלבד להחלטה על ביטול ההנחות למשתמטים חרדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/law/deputy-supreme-court-president-haredi-draft",
+      "author": "i24NEWS",
+      "published": "2026-12-16T18:09:24+00:00",
+      "angle": "i24NEWS מדווח על ההחלטה של השופט סולברג לתת לממשלה חודש להכריע בנושא.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "\"העמדות נטחנו עד דק\": הדדליין של בג\"ץ לממשלה בנושא ההנחות וההטבות למשתמטים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399465",
+      "author": "",
+      "published": "2026-12-16T18:08:33+00:00",
+      "angle": "מעריב מתאר את ההתפתחויות כ\"דדליין של בג״ץ לממשלה בנושא ההנחות וההטבות\".",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "הסנקציות על החרדים: סולברג מציב אולטימטום של 30 יום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2788591/",
+      "author": "יענקי כהן",
+      "published": "2026-12-16T18:36:02+00:00",
+      "angle": "JDN מתייחס להחלטת בג״ץ כ\"סנקציות על החרדים: סולברג מציב אולטימטום של 30 יום\".",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"30 יום - ולא עוד\": סולברג מציב דדליין בסוגיית הסנקציות על משתמטים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/law/article/22083205",
+      "author": "אלינור שירקני-קופמן",
+      "published": "2026-12-16T18:32:48+00:00",
+      "angle": "ישראל היום מתאר את ההחלטה כ\"דדליין בסוגיית הסנקציות על משתמטים\".",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "\"נטחנו עד דק\": המסר החריף של המשנה לנשיא סולברג על הנחות לחרדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/solberg-rejects-haredi-benefits-delay",
+      "author": "כיכר השבת",
+      "published": "2026-12-16T18:22:33+00:00",
+      "angle": "כיכר השבת מתאר את ההחלטה כ\"מסר חריף של המשנה לנשיא סולברג\".",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T14:30",
+  "auto": true
+}

@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -70,8 +70,21 @@
       "published": "2026-12-16T12:48:53+00:00",
       "angle": "מקור ראשון מדגיש את הסתירה בין דבריו של הרב הירש למתווה הפטור מגיוס.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "תיעוד חריג: הרב הירש מעודד צעיר חרדי להתגייס לחטיבת החשמונאים | צפו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22072508",
+      "author": "",
+      "published": "2026-12-15T15:38:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T01:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T10:26",
+  "backfilled_at": "2026-12-17T10:26"
 }

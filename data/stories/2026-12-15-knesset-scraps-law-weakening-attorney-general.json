@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 18,
-    "c": 47,
-    "r": 35,
+    "l": 17,
+    "c": 44,
+    "r": 39,
     "count": {
       "left": 3,
       "center": 8,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -224,10 +224,21 @@
       "published": "2026-12-16T15:58:39+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "בתמיכת ח\"כים חרדים: בוטל 'חוק היועמ\"ש'; הליכוד זועם: \"החזרתם לה את הכוח לפגוע בלומדי התורה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim-news/haredi-mks-help-repeal-attorney-general-law",
+      "author": "",
+      "published": "2026-12-15T05:00:01+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T17:52",
   "auto": true,
-  "updated_at": "2026-12-16T21:59",
-  "backfilled_at": "2026-12-16T21:59"
+  "updated_at": "2026-12-17T10:27",
+  "backfilled_at": "2026-12-17T10:27"
 }

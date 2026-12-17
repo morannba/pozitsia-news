@@ -1,5 +1,364 @@
 [
  {
+  "id": "2026-12-17-broadcast-law-repealed-knesset",
+  "date": "2026-12-17",
+  "url": "https://pozitsia.co.il/story/2026-12-17-broadcast-law-repealed-knesset.html",
+  "title": "חוק השידורים של קרעי בוטל סופית בהצבעת הכנסת",
+  "tag": "פוליטי · תקשורת",
+  "entities": [
+   "אפרת רייטן",
+   "קרעי",
+   "הכנסת",
+   "חוק השידורים",
+   "הרשות הרביעית",
+   "אחמד טיבי"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק השידורים, ברוב של 58 מול 42. השרה אפרת רייטן מסרה כי יוחלף ברפורמה שתחזק את הרשות הרביעית, בעוד ששר לשעבר קרעי טען שהרפורמה לא נבחנה לעומק.",
+  "frames": {
+   "left": "הניסיון להכניע את התקשורת החופשית בישראל – נכשל, כך אמרה השרה אפרת רייטן.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPald0OEhadC1GNXVwdEpQRUE0X294V0N4TDdTUGl1M21RSTNDN2NOUWMyLWdqTTVaM0tJZGI1WExnMXl2bzBJVlpJZzhybElwMUNuQWlkeVZHV1Bpby13aWFpVVpKcTc1emxXSHdXR2x1R3ZOOS1YNUpDQVloRU1MXzIzeURyRkZWSVo1VTVxY2d6T3IzMVVHLUp0eDYtM1k?oc=5",
+    "published": "2026-12-16T17:55:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rynswiewmg",
+    "published": "2026-12-17T00:12:26+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399541",
+    "published": "2026-12-16T23:47:44+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/knesset-scraps-karhi-communications-law",
+    "published": "2026-12-16T23:30:36+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-hit-and-run-yitzhar-samaria",
+  "date": "2026-12-17",
+  "url": "https://pozitsia.co.il/story/2026-12-17-hit-and-run-yitzhar-samaria.html",
+  "title": "דריסה בצומת יצהר: צעיר נפצע קשה, נהג פלסטיני הסגיר את עצמו",
+  "tag": "ביטחון · שומרון",
+  "entities": [
+   "יצהר",
+   "שומרון",
+   "צבא ההגנה לישראל (צה\"ל)",
+   "משטרת ישראל",
+   "דוברות איחוד הצלה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "צעיר ישראלי נפצע קשה מפגיעת רכב בצומת יצהר שבשומרון. הנהג הפלסטיני עזב את הזירה והסגיר את עצמו למשטרה, וטוען כי מדובר בתאונה שגויה. הקצין שנפגע פונה במצב בינוני עד קשה.",
+  "frames": {
+   "left": "",
+   "right": "האירוע עורר חשש לפיגוע דריסה על רקע לאומני. כוחות צה\"ל סרקו את האזור ולאחר מכן אותר הרכב הפוגע."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1ndreezxx",
+    "published": "2026-12-16T16:40:30+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1d1JfVXk5MDNZLTZlU0dSc2EzbWJyUXVPc3lhNDhSWE1ZS3hwdTZ4d25JNjNUU2w5U0tlOFZfdDBCQ0xYX2l6OG1RTQ?oc=5",
+    "published": "2026-12-16T17:05:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/yitzhar-junction-ramming-attack-israeli-critical",
+    "published": "2026-12-16T16:48:58+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019095-דיווח-ראשוני-אירוע-דריסה-בצומת-יצהר",
+    "published": "2026-12-16T16:37:17+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-shas-council-rejects-izinkot-government",
+  "date": "2026-12-17",
+  "url": "https://pozitsia.co.il/story/2026-12-17-shas-council-rejects-izinkot-government.html",
+  "title": "מועצת חכמי התורה של ש״ס: לא נצטרף לממשלת איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "entities": [
+   "גדי איזנקוט",
+   "אריה דרעי",
+   "ש\"ס",
+   "מועצת חכמי התורה",
+   "רפורמים",
+   "יהדות התורה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "מועצת חכמי התורה של ש״ס הודיעה כי המפלגה לא תצטרף לממשלתו של גדי איזנקוט. ההחלטה הושפעה מדאגות בנוגע לצעדים והצהרות של שרי ממשלה חדשה, כולל פרצות חילולי שבת והכרה ברפורמים.",
+  "frames": {
+   "left": "",
+   "right": "מועצת חכמי התורה הביעה תמיכה ביו״ר ש״ס, אריה דרעי, וקראה לבני הישיבות להתחזק בלימוד התורה."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/shas-council-rules-out-joining-eisenkot-government",
+    "published": "2026-12-16T17:13:40+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1qhysxbqg",
+    "published": "2026-12-16T16:54:34+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4waHp6MWNpeVBZMFJIdXpMcHVVbHpKdk9TVFJ4b0hUdGd5RGFzMVNSbXA5YnM0WFZQSFN6R01xZFY3ekNUMndPNnVKV0kzOUNQTExvZTdwN2RPZHFWSzRwWnBjM1pIdW1FOUplR3dVWGY?oc=5",
+    "published": "2026-12-16T16:48:09+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22082327",
+    "published": "2026-12-16T16:54:41+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/haredim-news/council-of-torah-sages-reject-joining-government",
+    "published": "2026-12-16T16:34:45+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IQkstaDNKREsxa3hPTkg5WXRxdUg0OFNvSkdzeXZiRjc0NWJmdkpkaUlEajFEdlpMVENURUtXRkk3ekd5bUJHam4zbjNLbkdBTEJrS1dVXzIzb0ZFM1g3TmFjbXgzRVpYb1E?oc=5",
+    "published": "2026-12-16T14:56:11+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-court-deadline-haredi-exemptions",
+  "date": "2026-12-17",
+  "url": "https://pozitsia.co.il/story/2026-12-17-court-deadline-haredi-exemptions.html",
+  "title": "בג״ץ מקצה לממשלה 30 יום להחלטה על הטבות למשתמטים חרדים",
+  "tag": "פוליטיקה · דת",
+  "entities": [
+   "גדי איזנקוט",
+   "נועם סולברג",
+   "יועמ״שית",
+   "בג״ץ",
+   "הממשלה",
+   "יהדות התורה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "בג״ץ נתן לממשלה 30 יום בלבד להגיש עדכון בנושא ההנחות וההטבות למשתמטים חרדים, במקום 45 ימים שביקשה הממשלה. השופט נעם סולברג קבע את הדדליין בהחלטתו.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין טוענים כי בג״ץ מקצה לממשלה 30 יום בלבד להחליט בנוגע לסנקציות על המשתמטים, וכי מדובר במבחן לשותפות בין גדי איזנקוט ליהדות התורה."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/law/deputy-supreme-court-president-haredi-draft",
+    "published": "2026-12-16T18:09:24+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399465",
+    "published": "2026-12-16T18:08:33+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2788591/",
+    "published": "2026-12-16T18:36:02+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22083205",
+    "published": "2026-12-16T18:32:48+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/solberg-rejects-haredi-benefits-delay",
+    "published": "2026-12-16T18:22:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-un-peacekeeper-strike-israel-syria",
+  "date": "2026-12-17",
+  "url": "https://pozitsia.co.il/story/2026-12-17-un-peacekeeper-strike-israel-syria.html",
+  "title": "פגיעה במוצב או״ם בסוריה: הרמטכ״ל הורה על הקמת ועדת חקירה",
+  "tag": "ביטחון · סוריה",
+  "entities": [
+   "אייל זמיר",
+   "גדי איזנקוט",
+   "הרמטכ״ל",
+   "צה\"ל",
+   "או״ם (אונדו״ף)",
+   "נפאל"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 4,
+   "right": 2
+  },
+  "summary": "פגז של צה\"ל פגע במוצב או״ם בשטח סוריה והרג ארבעה חיילים נפאלים. הרמטכ״ל אייל זמיר הורה על הקמת ועדת חקירה לבדיקת נסיבות האירוע. הפגז, שנורה בידי סוללת תותחנים במילואים, סטה ממסלולו בכ-1.3 קילומטרים.",
+  "frames": {
+   "left": "",
+   "right": "התקרית הוצגה כאירוע חמור שגרם למותו של חיילי או״ם, וכי ממשלת נפאל דרשה לחקור את האירוע ולמצות את הדין עם האחראים."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-un-post-shell-missed-target",
+    "published": "2026-12-16T18:23:30+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SQ1N1QUdnNDcycUVheExoVHFHUEp1bG1ScEZZbWNHejZ6UWc5N1NuSkhvUnVmeEd2cXBWVWpSMlRSZUZ0cjlsMmF5cXZfU3BhaE4xeXQwVlp1U1pBUjR5VXZ0UktsYTBtZGsyTVZEamo?oc=5",
+    "published": "2026-12-16T18:20:01+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fX3o0dHJWNzZiVENhOG91c2d2Y1dRMkN5bTJHNXpBcS0wN0w1RHQ1REhTUENROXJCVnFqS3lFV2I5cGQzTER0LTlYeHZtY0QtUzdRWHhyeFhib0JpNTR1Q0dqdGFUelk?oc=5",
+    "published": "2026-12-16T18:07:25+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rylwnhebqe",
+    "published": "2026-12-16T17:21:40+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/shell-strays-un-soldiers-killed-syria",
+    "published": "2026-12-16T19:12:07+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22083191",
+    "published": "2026-12-16T18:12:13+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-israel-un-peacekeepers-syria",
+  "date": "2026-12-17",
+  "url": "https://pozitsia.co.il/story/2026-12-17-israel-un-peacekeepers-syria.html",
+  "title": "פגיעת צה\"ל במתקן שמירה של האו\"ם בסוריה: לפחות ארבעה הרוגים",
+  "tag": "ביטחון · סוריה",
+  "entities": [
+   "צה\"ל",
+   "האו\"ם",
+   "גדי איזנקוט",
+   "נפאלי",
+   "דרום סוריה",
+   "צבא ההגנה לישראל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 3,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "צה\"ל פגע במתקן של האו\"ם בדרום סוריה, כתוצאה מהפגיעה נהרגו ארבעה שומרי שלום מנפאלי. צבא ההגנה לישראל טען כי הפגיעה הייתה \"בטעות\". ראש הממשלה לשעבר ושר החוץ היוצא גדי איזנקוט הביע את צערו.",
+  "frames": {
+   "left": "מקורות שמאל מתמקדים בתגובה הבינלאומית בזעם הנגרם מהפגיעה בשומרי השלום של האו\"ם. חלק מהדיווחים מציינים כי ישראל מפעילה \"אזור ביטחון דה פקטו\" בדרום סוריה.",
+   "right": "מקורות ימין מדגישים את תחילת חקירה צבאית ראשונית שהעלתה כי הפגז סטה מהיעד המיועד, וכי ישראל מסייעת לטיפול בפצועים ולפינויים. איזנקוט הביע את צערו."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcGVwMGt2TUswX0tjd1dzZFRtaHhJWFgzZEh3UE1fcWVyckNOdUVqNm1YODMyLW0ycUZjYVBkMzdTV2N4ejhJeVN0WXRPV3ZseGh4ZXNFQXFIQVUtQ0hSSkdWQzNVN1Rjd1B2d05HVkJvSm81eGlxMEpMSXlLajgxNVQ5UnNoWU5JRzFYX0IwN0pxLXBQN0w3WTEzWlFfSTBqdTJuN0dLTHlzaV9GTThrWFdNS2duRDA5enlsVWRKSGthVnJnUHhiZDJIZm9GVnFoR1ZMZGk3R01WNGR1SUZQNmJYOTk5aHZhQnI0?oc=5",
+    "published": "2026-12-16T14:51:00+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-peacekeepers-strike-un-facility-syria",
+    "published": "2026-12-16T15:38:47+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVNTeG0tTWV4WXQ0UWVucEZUakdMNEduUFNCMWNoeUFkb2w0cU9OTDFncjRObW02YTFjdUtWZXNteTgyLWVoSnhzU3YzdjhzVDczY0tLc3VaQlhVUjRNTFlGUlNhVVhZMndvOTNuSC1JMU5nWU5RLThNT25NUTZ3Y256R0NadG84aFdLVHZSM3VVSFVsWkVxYWl1X2RHWUhQd2xhbE1mTXpGSkozTnRuMdIBtgFBVV95cUxQa1lwaThlU0g1RGlGaXdseHN5RVRvUW5rZ0JwTThBa0V1UWVESEEzWlg2N19fZWJLZU0zOWFSLTZCZjlGeHhCSmp3R3hSNFl2MnhhcC1pb3ZZLWVlandScmt1RGN1SFBkOC1WWDlsWnVxNXloaUdnekxic2ZRYVBlb0x2MEVaNHU3U1kwTjlSMGhhV19fbkZzclFYWGhKSFhQS0szVDd6bFV1MXprVVlidUNQZEd3Zw?oc=5",
+    "published": "2026-12-17T00:05:42+00:00"
+   },
+   {
+    "outlet": "wapo",
+    "lean": "center",
+    "link": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
+    "published": "2026-12-16T23:11:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/syria-idf-offers-assistance-after-errant-shell-hits-un-facility",
+    "published": "2026-12-16T15:00:04+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/16/idf-mistaken-fire-un-outpost-syria/",
+    "published": "2026-12-16T14:45:12+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+    "published": "2026-12-16T22:36:49+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-17-rabbi-hirsch-opposes-haredi-army-enlistment",
   "date": "2026-12-17",
   "url": "https://pozitsia.co.il/story/2026-12-17-rabbi-hirsch-opposes-haredi-army-enlistment.html",
@@ -17,7 +376,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "הרב משה הלל הירש, אחד ממנהיגי דגל התורה, אמר כי \"אין מקום לשום אדם חרדי בצבא\". ההצהרה פורסמה בתגובה להקלטה שפורסמה בכאן 11 בה נראה הרב מעודד צעיר חרדי להתגייס לחטיבת החשמונאים בצה\"ל. המתווה הקואליציוני קובע כי מי שאינו לומד בישיבות יתגייס לצבא.",
   "frames": {
@@ -42,6 +401,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4T0FoU0dGX29LcENSVzJleldHNWNsSW1MZlItLUJ2RWh1UTJpekdXWm5HcDRqeWpLckNFN1BUNDlybzlCcFU0OVFpMEcwYnFRN3RnV2F6WExnN05zNFpUeXFRVVF6ZFFQNVE?oc=5",
     "published": "2026-12-16T12:48:53+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22072508",
+    "published": "2026-12-15T15:38:47+00:00"
    }
   ]
  },
@@ -62,7 +427,7 @@
   "disagreement": 0,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 2
   },
   "summary": "ראש הממשלה גדי איזנקוט החליט למנות את שלום תורג'מן ליועצו המדיני. תורג'מן כיהן בעבר כיועץ מדיני של אריאל שרון ואהוד אולמרט, ובעל ניסיון של 30 שנה בזירה הבינלאומית והמדינית. המינוי מצטרף לשורה של מינויים שאותם איזנקוט הודיע עליהם לאחרונה.",
@@ -100,6 +465,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CeFNoemZ1bXR0SjZGcFVsN3B2cUJBOWl2TjhFcFZmRVNQaUxsNExzam9iaEJobFd4VVlXbDlmNWd2R2hxTVV0LUp1bHNWYkQwVTRKSlpScTMwVzk4MGtMbTFpazNOT0dsN09IQ1JR?oc=5",
     "published": "2026-12-16T11:16:53+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBad0tTWHYtTDhYV2ExQ3IyZDdCZTRNa2twSk5wa0dabnJhcFV0Um40YjRxNEprcWdkazlCQ0xNa2NNakJUV0dfeFJFdUVwanNiUEI1LXQzNENIYVUzb1BYWEo2aEJiY0ZjbkJKRlhTTVpDYmFMZUE",
+    "published": "2026-12-16T13:11:17+00:00"
    }
   ]
  },
@@ -120,8 +491,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 5
+   "center": 2,
+   "right": 6
   },
   "summary": "משפחה יהודית מאמסטלפיין, הולנד, נאלצה לעזוב את המדינה בעקבות אזהרה על איום מסכן חיים וחשש לניסיון התנקשות. אבי המשפחה קיבל אזהרות מהמשטרה והמטה הלאומי ללוחמה בטרור.",
   "frames": {
@@ -164,6 +535,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22078069",
     "published": "2026-12-16T11:17:58+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmRV9WV3RJb1E0N2ZnRGNLTzNEREZTd0VLWG1WWDRmajFsT053RWFWQ2hsalo1dlpvZEltMldvMnBGVkx3VUMzRjFUdw?oc=5",
+    "published": "2026-12-16T13:32:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NUHdKMXFUZ0hIbS1IWDBlbkUtMWl5VlJ6WjAwOXQ4YmhWRlh1UkxJa2ZBRmNpYWdvaDVGSFpqbGRlYXF5UUt1dU92NGFGRFBwLWpHWGt6clItZUJSNV9UVUhhWG85Zw?oc=5",
+    "published": "2026-12-16T13:03:30+00:00"
    }
   ]
  },
@@ -184,8 +567,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 3,
-   "center": 3,
-   "right": 2
+   "center": 6,
+   "right": 8
   },
   "summary": "פגז ארטילרי של צה\"ל פגע במוצב של כוח האו\"ם באזור החרמון, בדרום סוריה. שלושה חיילי או\"ם מנפאל נהרגו וכעשרה נפצעו. צה\"ל מסייע במתן מענה רפואי ופינוי הפצועים.",
   "frames": {
@@ -240,6 +623,60 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/security-news/syria-border-un-post-idf-friendly-fire",
     "published": "2026-12-16T14:33:41+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146258",
+    "published": "2026-12-17T04:20:33+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10VldvRFZPdmxIaldLTlpzYkRBU0syZXU3b3pOZElCNlhXMXJUVnlfaXRnX0dmYmtuZndOMlFIVC1fdmowWWZuc0NuQmJueFFiZDlITFN3ZmY4WHlfVWVPQWZNUU96U2FxRGUzVmp1MmM?oc=5",
+    "published": "2026-12-16T14:36:19+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019081-תקלה-מבצעית-חמורה-בגבול-הצפון-ירי-פגזים",
+    "published": "2026-12-16T14:34:47+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRmw3VDg1d2Y0cHJyOWxuZTZ2TlpQTjgxOXl1T2NTY3Q0blB2WDFBdVJaRXBNUGMxNVFBb0dlbzRlb2lWaG1kN1FUWFhhOE54QVdNc0kzXzVzckgyUlZ6QkR2RVhLQkZRclNsM2I5R1dIbTNxNFdFVGNpZjFiVVBiM21uSjYtdS12QVdCNDcwZjdrS0NGbEFfdVc3cE5pTmx0cXVMTFBrNDVZOF9DalFnOWxxekRZUC1Jd2xjY0ZveUxick9VcXh0VHZfU2h1ak5TT1JFX1Rn",
+    "published": "2026-12-16T14:59:36+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-918425",
+    "published": "2026-12-16T14:42:26+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2788282/",
+    "published": "2026-12-16T14:45:55+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaZXlpM285M19rdWw3cFhTcXlzYzFRdUxzeXplWUF3elVyamMxOHo3aV9GaWVGUlJIQkNvS1VrVE1YLURMQ293dUxlUQ",
+    "published": "2026-12-16T14:43:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fX3o0dHJWNzZiVENhOG91c2d2Y1dRMkN5bTJHNXpBcS0wN0w1RHQ1REhTUENROXJCVnFqS3lFV2I5cGQzTER0LTlYeHZtY0QtUzdRWHhyeFhib0JpNTR1Q0dqdGFUelk",
+    "published": "2026-12-16T18:07:25+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYN04tY0dOME5HYVhVLXpZS3hWM0lnRHlIRjVuYWRRMEh1dU9ZOUhfNldKQUp3V295ZHNmQ193OEZQVDBDS0g1anJQNEtDUHFiSURWbWhCMUJ3bkwtUG1ONWp0N2U5NkRj",
+    "published": "2026-12-16T12:55:12+00:00"
    }
   ]
  },
@@ -261,7 +698,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "היום (רביעי) נמשך יום שני של חילופי שבויים בין רוסיה לאוקראינה, בהשתתפות השליחים האמריקאים ג'ארד קושנר וסטיב ויטקוף. סוכנות הידיעות הרוסית Tass דיווחה כי עד לסוף השנה יוחלפו כ-3,404 שבויים בסך הכל.",
   "frames": {
@@ -310,6 +747,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22077572",
     "published": "2026-12-16T10:08:38+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/russia-ukraine-prisoner-exchange-record",
+    "published": "2026-12-15T14:00:41+00:00"
    }
   ]
  },
@@ -331,7 +774,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 3
+   "right": 5
   },
   "summary": "היועצת המשפטית לכנסת, שגית אפיק, הודיעה לחברי הכנסת כי על הממשלה להניח את התקציב עד 6 במרס ולאשר אותו עד ה-8 או ה-9 במאי. אם לא יאושר התקציב עד מועד זה, ב-10 במאי תראה הכנסת כאילו החליטה להתפזר.",
   "frames": {
@@ -368,6 +811,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700606",
     "published": "2026-12-16T12:06:47+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2787406/",
+    "published": "2026-12-15T18:35:20+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146030",
+    "published": "2026-12-15T20:12:12+00:00"
    }
   ]
  },
@@ -515,8 +970,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 5
+   "center": 4,
+   "right": 6
   },
   "summary": "מועצת השלום טוענת כי תוכנית ליישומה בעזה אושרה על ידי ממשלת נתניהו הקודמת, והיישום שלה ימשיך עם ממשלת איזנקוט. המועצה הדגישה כי פירוק חמאס מנשקו וסיום שלטונו ברצועה נותרו יעדים מרכזיים בתוכנית.",
   "frames": {
@@ -577,6 +1032,18 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/article-918346",
     "published": "2026-12-15T22:48:37+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1qhysxbqg",
+    "published": "2026-12-16T16:54:34+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/haredim-news/council-of-torah-sages-reject-joining-government",
+    "published": "2026-12-16T16:34:45+00:00"
    }
   ]
  },
@@ -661,8 +1128,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 3,
-   "center": 5,
-   "right": 6
+   "center": 6,
+   "right": 7
   },
   "summary": "התקיימה הפגנה נגד ממשלת איזנקוט סמוך לגשר המיתרים בירושלים, שהובילה לחסימת הכניסה לעיר. שלושה אנשים נעצרו בהפגנה.",
   "frames": {
@@ -753,6 +1220,18 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-16",
     "published": "2026-12-16T07:26:50+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14dURFekd5WXktR2Y3aS1YbHFBeHhoa3JQUWZqMGUzckQ2MFE1amtCTEFFYkJjMzYybzFvWGFuZ00zc1JGRHVpZ214ZEJhbnk3YjUzMHppc2N2VzBNa1pwYWctVzk",
+    "published": "2026-12-16T07:36:39+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019024-אחרי-ההתפרעויות-בירושלים-המשטרה-הקימה",
+    "published": "2026-12-16T07:55:41+00:00"
    }
   ]
  },
@@ -961,7 +1440,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 6
+   "right": 7
   },
   "summary": "מאות מפגינים חרדים חסמו את הכניסה לירושלים במחאה נגד הממשלה. כוחות משטרה ומג\"ב פעלו לפזר את ההפגנה, תוך שימוש באמצעים לפיזור הפרות סדר כמו מכת\"ז, ונעצר מפגין אחד בחשד שתקף שוטרת.",
   "frames": {
@@ -1040,6 +1519,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/politics/turner-transport-minister-inauguration-speech",
     "published": "2026-12-15T09:17:28+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/culture/stage/article/22059180",
+    "published": "2026-12-14T07:21:49+00:00"
    }
   ]
  },
@@ -1061,7 +1546,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "הראשון לציון הרב יצחק יוסף, מנהיגה הרוחני של ש״ס, התנגד להצטרפות המפלגה לממשלת איזנקוט ופרסם הודעה קולית נגדית. הוא טען כי הממשלה הנשענת על רפורמים ותומכי טרור אינה מקובלת עליו, והכחיש פרסומים לפיהם תמך בחבירה לממשלה.",
   "frames": {
@@ -1110,6 +1595,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/politics/yitzhak-yosef-eisenkot-government",
     "published": "2026-12-14T18:59:57+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWEVqdlRwZFpLRUpkMzRmUEN6QzN5TWR5TWdtMFpuZGFnSjlxTEtUbG5KUU1iWXpwOUM3YmlQeXozOFBUa2lBT0FDaw",
+    "published": "2026-12-16T13:17:00+00:00"
    }
   ]
  },
@@ -1223,7 +1714,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 8,
    "right": 3
   },
@@ -1316,6 +1807,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BR1NRM0Vab3U3RGU1Y01EaHlkY014RmhzT3hpbEVqbmNmNEdPVzB0anJqZUtpaUNwQkF6clhrOW1jLUgwSldmREx5UXpHak4zWDBSdWhCQVNFVGFKUGlKTXpWaDZ5aGdYTl93",
     "published": "2026-12-15T14:09:00+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+    "published": "2026-12-14T11:58:56+00:00"
    }
   ]
  },
@@ -1337,7 +1834,7 @@
   "coverage": {
    "left": 2,
    "center": 8,
-   "right": 7
+   "right": 9
   },
   "summary": "הממשלה החליטה על הקמת ועדת חקירה ממלכתית לאירועי ה-7 באוקטובר. האופוזיציה צפויה שלא להחרים את הוועדה. ראש הממשלה נתניהו כינה את ההחלטה 'ועדת טיוח פוליטית'.",
   "frames": {
@@ -1446,6 +1943,18 @@
     "lean": "center",
     "link": "https://www.timesofisrael.com/oct-7-inquiry-has-all-the-tools-to-deliver-a-true-verdict-on-one-of-israels-greatest-traumas/",
     "published": "2026-12-14T19:23:59+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700455",
+    "published": "2026-12-15T08:32:20+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1145878",
+    "published": "2026-12-15T08:24:01+00:00"
    }
   ]
  },
@@ -1783,7 +2292,7 @@
   "coverage": {
    "left": 3,
    "center": 8,
-   "right": 6
+   "right": 7
   },
   "summary": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק להחלשת סמכויות היועץ המשפטי לממשלה. ההצעה עברה ברוב של 59 חברי כנסת מול 40 מתנגדים. החוק נועד לצמצם את סמכויות היועמ\"ש ולגרום לכך שחוות הדעת שלו לא יחייבו את הממשלה.",
   "frames": {
@@ -1892,6 +2401,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBITlpEVXI4MWZiVkdhV2FlYWtJcWpNeEdUck9vTGk0TmtrbGhqLS1LMTc2ZFhTMTV4aXlKTnNYVnE3a0MxczdudVdMcjZUSEdPX1YteGhoNFVXbG1lU1NyRjR5UGx0S2QzLXc",
     "published": "2026-12-16T15:58:39+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/haredim-news/haredi-mks-help-repeal-attorney-general-law",
+    "published": "2026-12-15T05:00:01+00:00"
    }
   ]
  },
@@ -2249,7 +2764,7 @@
   "coverage": {
    "left": 3,
    "center": 7,
-   "right": 3
+   "right": 5
   },
   "summary": "ממשל ארה\"ב אישר עסקה למכירת עד 48 מטוסים מסוג F-35 לסעודיה, בעסקה המוערכת ביותר מ-24.3 מיליארד דולר. סעודיה תהיה המדינה השנייה במזרח התיכון אחרי ישראל שתקבל את המטוסים המתקדמים. הממלכה חתמה על שלב מקדים לפני פתיחת משא ומתן עם לוקהיד מרטין.",
   "frames": {
@@ -2334,6 +2849,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1399278",
     "published": "2026-12-16T10:02:11+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority/",
+    "published": "2026-12-16T09:44:03+00:00"
+   },
+   {
+    "outlet": "kolyehudi",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPVVZOQW9aWHktcVh3THZGTFpJZjFvRzhaWHpTZmUweTMxNGd2elpPLVZpNjBEWDNPcFpIaVNBaFVabHY1MVVGdXR0SDRuUmFWUWJfYXZaN3JtZ1Jid2tOWEFEZE5QcjdzLWtBLS1xZHZZdnNzTHdtcm13elhQS05XaXBFelRFbW1YWnh4Q3BrVXBwNFUzREVXclVXSEk1QnFhZHJhNnVDc2JqS2RCZDQwT0JPMnBoWUZFa1NVNl9FMUc0T3VoNmhkTnFoVldCLUItZURIc2hsUGlTRDQ1YjFVam95MTlKQVhWaHJVM3JwX013OFpQT1pUd3d0T2JCX2lUREJTYjNFYkxCcU5KTFZndXA2S3lGU1lfSFJfVFI0ZXVoVUtTTWEtQzFtaUd2TDNOTS1kVTdFVUVraFNrWGp1aHZPR3NfZE1jWThnOHVpbkR1V2pjTF9hSnliVmFaR0htSEpoWW5NYnFOR1ZaR1g4eXJxR0RXRHRYV0tvcFJjZ2ctR2RxcldGdzEyeXBnbjFGZVZaVjhadmVkYW54aS1fdHFJQVNuNC1WVW12NFlNYWJhamFuWThQeHZnT2dvSGJlNm5JOHV3Uzg2OUlHOG1HOTJoR1Y0OFJ6V1JiVHZ3WEREWWxIQXNJMmw0S29USFJJeDJseHNOaFRsSDEwRTNjU2FyaUg3V1N2ZDlGbFVKd2ExMGtZMXNSLWRyTzRtUEdfbk1DN0wyZU01ZEx4a3JxbkRwX3NxSktsMWUyOTJfTTNFY096YnRjeVVDTm44dGRVcGc",
+    "published": "2026-12-15T11:30:00+00:00"
    }
   ]
  },

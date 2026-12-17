@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-14T18:59:57+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בוסו מבהיר: \"יכולנו להיכנס לממשלה הזו עם שלל רב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fWEVqdlRwZFpLRUpkMzRmUEN6QzN5TWR5TWdtMFpuZGFnSjlxTEtUbG5KUU1iWXpwOUM3YmlQeXozOFBUa2lBT0FDaw",
+      "author": "",
+      "published": "2026-12-16T13:17:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-16T21:43",
-  "backfilled_at": "2026-12-16T21:43"
+  "updated_at": "2026-12-17T10:27",
+  "backfilled_at": "2026-12-17T10:27"
 }

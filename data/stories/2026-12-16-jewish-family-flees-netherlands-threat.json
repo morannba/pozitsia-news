@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 17,
-    "r": 83,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 5
+      "center": 2,
+      "right": 6
     }
   },
   "image": {
@@ -103,8 +103,32 @@
       "published": "2026-12-16T11:17:58+00:00",
       "angle": "הדיווח מתמקד בשירותו הצבאי של האב כגורם אפשרי לאיום וציטוטים משיחות טלפון עם המשטרה.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "\"זה מזעזע\": משפחה יהודית נאלצה להימלט מהולנד בהמלצת שירותי הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmRV9WV3RJb1E0N2ZnRGNLTzNEREZTd0VLWG1WWDRmajFsT053RWFWQ2hsalo1dlpvZEltMldvMnBGVkx3VUMzRjFUdw?oc=5",
+      "author": "",
+      "published": "2026-12-16T13:32:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "בעקבות איום על חייהם: משפחה יהודית נאלצה לעזוב את הולנד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NUHdKMXFUZ0hIbS1IWDBlbkUtMWl5VlJ6WjAwOXQ4YmhWRlh1UkxJa2ZBRmNpYWdvaDVGSFpqbGRlYXF5UUt1dU92NGFGRFBwLWpHWGt6clItZUJSNV9UVUhhWG85Zw?oc=5",
+      "author": "",
+      "published": "2026-12-16T13:03:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T01:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T10:26",
+  "backfilled_at": "2026-12-17T10:27"
 }

@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-17-shas-council-rejects-izinkot-government",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T12:45",
+  "title": "מועצת חכמי התורה של ש״ס: לא נצטרף לממשלת איזנקוט",
+  "tag": "פוליטיקה · ממשלה",
+  "arena": "ישראל",
+  "summary_center": "מועצת חכמי התורה של ש״ס הודיעה כי המפלגה לא תצטרף לממשלתו של גדי איזנקוט. ההחלטה הושפעה מדאגות בנוגע לצעדים והצהרות של שרי ממשלה חדשה, כולל פרצות חילולי שבת והכרה ברפורמים.",
+  "summary_left": "",
+  "summary_right": "מועצת חכמי התורה הביעה תמיכה ביו״ר ש״ס, אריה דרעי, וקראה לבני הישיבות להתחזק בלימוד התורה.",
+  "summary_center_frame": "הכתבות מציגות את ההודעה כהחלטה סופית של המועצה, בניגוד ליהדות התורה שנכנסת לממשלה.",
+  "common": "כל המקורות מדווחים על החלטת מועצת חכמי התורה שלא להצטרף לממשלת איזנקוט ועל הדאגה בנוגע לחילולי שבת והכרה ברפורמים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "אריה דרעי",
+    "ש\"ס",
+    "מועצת חכמי התורה",
+    "רפורמים",
+    "יהדות התורה"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/16/f0475d00-f973-11f1-9ece-37ff20971d64__h1006_w1600.jpeg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/shas-council-rules-out-joining-eisenkot-government"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "מועצת חכמי התורה הכריעה סופית: ש\"ס לא תצטרף לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/shas-council-rules-out-joining-eisenkot-government",
+      "author": "i24NEWS",
+      "published": "2026-12-16T17:13:40+00:00",
+      "angle": "i24NEWS מדווח על ההחלטה תוך ציון הדאגה והכאב לנוכח צעדי הממשלה החדשה.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מועצת חכמי התורה של ש\"ס קבעה: לא מצטרפים לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/h1qhysxbqg",
+      "author": "",
+      "published": "2026-12-16T16:54:34+00:00",
+      "angle": "ynet מציג את ההחלטה כחותם הסופי ומדגיש את השוני בינה לבין יהדות התורה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "מועצת חכמי התורה של ש\"ס: לא נצטרף לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4waHp6MWNpeVBZMFJIdXpMcHVVbHpKdk9TVFJ4b0hUdGd5RGFzMVNSbXA5YnM0WFZQSFN6R01xZFY3ekNUMndPNnVKV0kzOUNQTExvZTdwN2RPZHFWSzRwWnBjM1pIdW1FOUplR3dVWGY?oc=5",
+      "author": "",
+      "published": "2026-12-16T16:48:09+00:00",
+      "angle": "חדשות 13 מדווח על ההחלטה באופן תמציתי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "רבני ש\"ס מודיעים רשמית: לא נצטרף לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22082327",
+      "author": "יעקב הרשקוביץ",
+      "published": "2026-12-16T16:54:41+00:00",
+      "angle": "ישראל היום מדגיש את הדאגה בנוגע לסוגיות דת ומדינה ואת הקריאה לבני הישיבות.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "\"לא להצטרף לממשלה הנוכחית\": המסר החד-משמעי של מועצת חכמי התורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim-news/council-of-torah-sages-reject-joining-government",
+      "author": "כיכר השבת",
+      "published": "2026-12-16T16:34:45+00:00",
+      "angle": "כיכר השבת מתמקד בהחלטה כביטוי לעקרונות היסוד שהנחיל הרב עובדיה יוסף.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "רבני ש\"ס הכריעו: המפלגה לא תצטרף לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IQkstaDNKREsxa3hPTkg5WXRxdUg0OFNvSkdzeXZiRjc0NWJmdkpkaUlEajFEdlpMVENURUtXRkk3ekd5bUJHam4zbjNLbkdBTEJrS1dVXzIzb0ZFM1g3TmFjbXgzRVpYb1E?oc=5",
+      "author": "",
+      "published": "2026-12-16T14:56:11+00:00",
+      "angle": "מקור ראשון מתאר את ההחלטה כסופית ומדגיש את הדאגה לנוכח צעדי הממשלה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T14:30",
+  "auto": true
+}

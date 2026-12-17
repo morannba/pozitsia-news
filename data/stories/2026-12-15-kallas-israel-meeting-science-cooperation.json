@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 21,
-    "c": 58,
-    "r": 21,
+    "l": 27,
+    "c": 53,
+    "r": 20,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 8,
       "right": 3
     }
@@ -191,10 +191,21 @@
       "published": "2026-12-15T14:09:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "פינלנד ונורבגיה קוראות להטיל איסור על ויזות תיירים לרוסים כשהאיחוד האירופי מתכנס לדון בסנקציות – עדכונים מאירופה",
+      "title_orig": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+      "author": "",
+      "published": "2026-12-14T11:58:56+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-16T21:59",
-  "backfilled_at": "2026-12-16T21:59"
+  "updated_at": "2026-12-17T10:27",
+  "backfilled_at": "2026-12-17T10:27"
 }

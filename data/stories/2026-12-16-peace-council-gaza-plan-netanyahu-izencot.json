@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 11,
-    "c": 33,
-    "r": 56,
+    "l": 9,
+    "c": 36,
+    "r": 55,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 5
+      "center": 4,
+      "right": 6
     }
   },
   "image": {
@@ -136,10 +136,32 @@
       "published": "2026-12-15T22:48:37+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מועצת חכמי התורה של ש\"ס קבעה: לא מצטרפים לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/h1qhysxbqg",
+      "author": "",
+      "published": "2026-12-16T16:54:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "\"לא להצטרף לממשלה הנוכחית\": המסר החד-משמעי של מועצת חכמי התורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim-news/council-of-torah-sages-reject-joining-government",
+      "author": "",
+      "published": "2026-12-16T16:34:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T06:46",
   "auto": true,
-  "updated_at": "2026-12-16T10:50",
-  "backfilled_at": "2026-12-16T21:07"
+  "updated_at": "2026-12-17T10:27",
+  "backfilled_at": "2026-12-17T10:27"
 }

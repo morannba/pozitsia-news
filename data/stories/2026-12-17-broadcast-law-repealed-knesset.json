@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-17-broadcast-law-repealed-knesset",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T14:03",
+  "title": "חוק השידורים של קרעי בוטל סופית בהצבעת הכנסת",
+  "tag": "פוליטי · תקשורת",
+  "arena": "ישראל",
+  "summary_center": "מליאת הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק השידורים, ברוב של 58 מול 42. השרה אפרת רייטן מסרה כי יוחלף ברפורמה שתחזק את הרשות הרביעית, בעוד ששר לשעבר קרעי טען שהרפורמה לא נבחנה לעומק.",
+  "summary_left": "הניסיון להכניע את התקשורת החופשית בישראל – נכשל, כך אמרה השרה אפרת רייטן.",
+  "summary_right": "",
+  "summary_center_frame": "מקורות המרכז מציגים את האירוע כביטול חוק שידורים והצהרת כוונות להחליפו ברפורמה.",
+  "common": "כל המקורות מדווחים על ביטול חוק השידורים בהצבעת הכנסת, תוך ציון מספר הקולות בעד ונגד.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אפרת רייטן",
+    "קרעי",
+    "הכנסת",
+    "חוק השידורים",
+    "הרשות הרביעית",
+    "אחמד טיבי"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 25,
+    "c": 75,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/BJFeXNueQe/BJFeXNueQe_644_126_1917_1080_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/rynswiewmg"
+  },
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "חוק קרעי — הסוף: הכנסת ביטלה סופית את חוק השידורים - תקשורת ומדיה - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPald0OEhadC1GNXVwdEpQRUE0X294V0N4TDdTUGl1M21RSTNDN2NOUWMyLWdqTTVaM0tJZGI1WExnMXl2bzBJVlpJZzhybElwMUNuQWlkeVZHV1Bpby13aWFpVVpKcTc1emxXSHdXR2x1R3ZOOS1YNUpDQVloRU1MXzIzeURyRkZWSVo1VTVxY2d6T3IzMVVHLUp0eDYtM1k?oc=5",
+      "author": "",
+      "published": "2026-12-16T17:55:00+00:00",
+      "angle": "TheMarker מתאר את האירוע כביטול סופי של חוק השידורים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "\"הניסיון להכניע את התקשורת החופשית - נכשל\": בוטל חוק השידורים של קרעי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rynswiewmg",
+      "author": "",
+      "published": "2026-12-17T00:12:26+00:00",
+      "angle": "ynet מציג את האירוע ככישלון 'ניסיון להכניע את התקשורת החופשית'.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "שרת התקשורת אפרת רייטן: \"הניסיון להכניע את התקשורת החופשית בישראל - נכשל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399541",
+      "author": "",
+      "published": "2026-12-16T23:47:44+00:00",
+      "angle": "מעריב מתמקד בהצהרתה של שרת התקשורת אפרת רייטן.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "הכנסת הכריעה: חוק התקשורת של קרעי בוטל סופית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/knesset-scraps-karhi-communications-law",
+      "author": "i24NEWS",
+      "published": "2026-12-16T23:30:36+00:00",
+      "angle": "i24NEWS מדווח על ההצבעה בכנסת ועל תמיכה בהצעת חוק לביטול הרפורמה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T14:30",
+  "auto": true
+}

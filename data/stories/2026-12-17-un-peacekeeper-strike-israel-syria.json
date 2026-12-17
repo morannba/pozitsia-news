@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-17-un-peacekeeper-strike-israel-syria",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T11:19",
+  "title": "פגיעה במוצב או״ם בסוריה: הרמטכ״ל הורה על הקמת ועדת חקירה",
+  "tag": "ביטחון · סוריה",
+  "arena": "סוריה",
+  "summary_center": "פגז של צה\"ל פגע במוצב או״ם בשטח סוריה והרג ארבעה חיילים נפאלים. הרמטכ״ל אייל זמיר הורה על הקמת ועדת חקירה לבדיקת נסיבות האירוע. הפגז, שנורה בידי סוללת תותחנים במילואים, סטה ממסלולו בכ-1.3 קילומטרים.",
+  "summary_left": "",
+  "summary_right": "התקרית הוצגה כאירוע חמור שגרם למותו של חיילי או״ם, וכי ממשלת נפאל דרשה לחקור את האירוע ולמצות את הדין עם האחראים.",
+  "summary_center_frame": "סיקור עובדתי המתמקד בנסיבות הפגיעה ובחקירה שתוכנה. דווח כי הירי בוצע במסגרת פעילות שגרתית להפגנת נוכחות ולשיבוש תוכניות.",
+  "common": "כל המקורות מדווחים על פגיעה במוצב או״ם, מוות של ארבעה חיילים נפאלים והוראה של הרמטכ\"ל להקים ועדת חקירה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אייל זמיר",
+    "גדי איזנקוט",
+    "הרמטכ״ל",
+    "צה\"ל",
+    "או״ם (אונדו״ף)",
+    "נפאל"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 4,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2024/03/31/0e78f940-ba82-11f1-815f-8b53a6fa9c9b__h1333_w2000.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-un-post-shell-missed-target"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "תחקיר התקרית במוצב האו\"ם: ירי פגז של צה\"ל סטה מהמטרה - ופגע במבנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-un-post-shell-missed-target",
+      "author": "i24NEWS",
+      "published": "2026-12-16T18:23:30+00:00",
+      "angle": "i24NEWS מדווח על תחקיר ראשוני שהורה עליו הרמטכ\"ל וקיום הערכת מצב של רה״מ.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "הפגיעה במוצב האו\"ם בסוריה: פגז סטה מהמטרה, תוקם ועדת חקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SQ1N1QUdnNDcycUVheExoVHFHUEp1bG1ScEZZbWNHejZ6UWc5N1NuSkhvUnVmeEd2cXBWVWpSMlRSZUZ0cjlsMmF5cXZfU3BhaE4xeXQwVlp1U1pBUjR5VXZ0UktsYTBtZGsyTVZEamo?oc=5",
+      "author": "",
+      "published": "2026-12-16T18:20:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "הפגיעה במוצב האו\"ם: הרמטכ\"ל הורה על הקמת ועדת חקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fX3o0dHJWNzZiVENhOG91c2d2Y1dRMkN5bTJHNXpBcS0wN0w1RHQ1REhTUENROXJCVnFqS3lFV2I5cGQzTER0LTlYeHZtY0QtUzdRWHhyeFhib0JpNTR1Q0dqdGFUelk?oc=5",
+      "author": "",
+      "published": "2026-12-16T18:07:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הפגז סטה 1.3 ק\"מ, 4 נפאלים נהרגו בחרמון הסורי: התקרית החריגה, והחשש מלחץ אמריקני לנסיגה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rylwnhebqe",
+      "author": "",
+      "published": "2026-12-16T17:21:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הפגז סטה ממסלולו, ארבעה חיילי או\"ם נהרגו: פרטי התקרית בסוריה והגינויים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/shell-strays-un-soldiers-killed-syria",
+      "author": "כיכר השבת",
+      "published": "2026-12-16T19:12:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "התקרית הקטלנית בסוריה: הרמטכ\"ל הורה על ועדת חקירה | התחקיר הראשוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22083191",
+      "author": "לילך שובל",
+      "published": "2026-12-16T18:12:13+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T14:30",
+  "auto": true
+}

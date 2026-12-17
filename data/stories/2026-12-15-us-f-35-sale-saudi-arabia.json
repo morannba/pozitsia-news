@@ -23,13 +23,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 23,
-    "c": 54,
-    "r": 23,
+    "l": 20,
+    "c": 47,
+    "r": 33,
     "count": {
       "left": 3,
       "center": 7,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -180,10 +180,32 @@
       "published": "2026-12-16T10:02:11+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "הסוף לשליטה של ישראל במטוסי F-35: החלטת טראמפ משנה את הדינמיקה האזורית",
+      "title_orig": "Game over for Israel's F-35 superiority: How Trump's decision complicates regional dynamics",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/16/f-35-sales-saudi-arabia-turkey-israel-air-superiority/",
+      "author": "",
+      "published": "2026-12-16T09:44:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kolyehudi",
+      "title": "ארבעה ימים לאחר חילופי השלטון בישראל: הציר הסוני מתחמש במטוסי קרב חמקניים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPVVZOQW9aWHktcVh3THZGTFpJZjFvRzhaWHpTZmUweTMxNGd2elpPLVZpNjBEWDNPcFpIaVNBaFVabHY1MVVGdXR0SDRuUmFWUWJfYXZaN3JtZ1Jid2tOWEFEZE5QcjdzLWtBLS1xZHZZdnNzTHdtcm13elhQS05XaXBFelRFbW1YWnh4Q3BrVXBwNFUzREVXclVXSEk1QnFhZHJhNnVDc2JqS2RCZDQwT0JPMnBoWUZFa1NVNl9FMUc0T3VoNmhkTnFoVldCLUItZURIc2hsUGlTRDQ1YjFVam95MTlKQVhWaHJVM3JwX013OFpQT1pUd3d0T2JCX2lUREJTYjNFYkxCcU5KTFZndXA2S3lGU1lfSFJfVFI0ZXVoVUtTTWEtQzFtaUd2TDNOTS1kVTdFVUVraFNrWGp1aHZPR3NfZE1jWThnOHVpbkR1V2pjTF9hSnliVmFaR0htSEpoWW5NYnFOR1ZaR1g4eXJxR0RXRHRYV0tvcFJjZ2ctR2RxcldGdzEyeXBnbjFGZVZaVjhadmVkYW54aS1fdHFJQVNuNC1WVW12NFlNYWJhamFuWThQeHZnT2dvSGJlNm5JOHV3Uzg2OUlHOG1HOTJoR1Y0OFJ6V1JiVHZ3WEREWWxIQXNJMmw0S29USFJJeDJseHNOaFRsSDEwRTNjU2FyaUg3V1N2ZDlGbFVKd2ExMGtZMXNSLWRyTzRtUEdfbk1DN0wyZU01ZEx4a3JxbkRwX3NxSktsMWUyOTJfTTNFY096YnRjeVVDTm44dGRVcGc",
+      "author": "",
+      "published": "2026-12-15T11:30:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-16T21:42",
-  "backfilled_at": "2026-12-16T21:42"
+  "updated_at": "2026-12-17T10:27",
+  "backfilled_at": "2026-12-17T10:27"
 }

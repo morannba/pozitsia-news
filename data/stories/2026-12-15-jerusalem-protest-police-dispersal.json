@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 15,
+    "c": 31,
+    "r": 54,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -168,10 +168,21 @@
       "published": "2026-12-15T09:17:28+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "רגע לפני הכניסה לפוליטיקה: שר הבריאות איתן גינזבורג נצפה עם כוכבים גדולים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/culture/stage/article/22059180",
+      "author": "",
+      "published": "2026-12-14T07:21:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-16T21:59",
-  "backfilled_at": "2026-12-16T21:59"
+  "updated_at": "2026-12-17T10:27",
+  "backfilled_at": "2026-12-17T10:27"
 }

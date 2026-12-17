@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-17-hit-and-run-yitzhar-samaria",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T13:19",
+  "title": "דריסה בצומת יצהר: צעיר נפצע קשה, נהג פלסטיני הסגיר את עצמו",
+  "tag": "ביטחון · שומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "צעיר ישראלי נפצע קשה מפגיעת רכב בצומת יצהר שבשומרון. הנהג הפלסטיני עזב את הזירה והסגיר את עצמו למשטרה, וטוען כי מדובר בתאונה שגויה. הקצין שנפגע פונה במצב בינוני עד קשה.",
+  "summary_left": "",
+  "summary_right": "האירוע עורר חשש לפיגוע דריסה על רקע לאומני. כוחות צה\"ל סרקו את האזור ולאחר מכן אותר הרכב הפוגע.",
+  "summary_center_frame": "סיקור עובדתי המתמקד בפציעת הקורבן, בריחת הנהג והסגרתו למשטרה, תוך ציון החששות הראשוניים לגבי היות האירוע פיגוע.",
+  "common": "כל המקורות מדווחים על דריסה בצומת יצהר, פציעת צעיר ישראלי, בריחת הנהג הפלסטיני והסגרתו למשטרה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יצהר",
+    "שומרון",
+    "צבא ההגנה לישראל (צה\"ל)",
+    "משטרת ישראל",
+    "דוברות איחוד הצלה"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2017/04/06/7701797/7701797_560_12_473_266_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/r1ndreezxx"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "דריסה ליד יצהר: נהג פלסטיני נמלט מפורעים יהודים, פגע בקצין - והסגיר עצמו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1ndreezxx",
+      "author": "",
+      "published": "2026-12-16T16:40:30+00:00",
+      "angle": "ynet מתאר את האירוע כדריסה שבה נהג פלסטיני נמלט מפורעים יהודים ופגע בקצין צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "דריסה בשומרון: ישראלי נפצע קשה, הנהג הפלסטיני הסגיר את עצמו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1d1JfVXk5MDNZLTZlU0dSc2EzbWJyUXVPc3lhNDhSWE1ZS3hwdTZ4d25JNjNUU2w5U0tlOFZfdDBCQ0xYX2l6OG1RTQ?oc=5",
+      "author": "",
+      "published": "2026-12-16T17:05:00+00:00",
+      "angle": "בחדרי חרדים מתאר את האירוע כדריסה בה ישראלי נפצע קשה.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נהג פלסטיני דרס צעיר ישראלי, ברח ואז הסגיר עצמו: \"יחשבו שאני מחבל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/yitzhar-junction-ramming-attack-israeli-critical",
+      "author": "כיכר השבת",
+      "published": "2026-12-16T16:48:58+00:00",
+      "angle": "כיכר השבת מתאר את האירוע כדריסה שבה נהג פלסטיני ברח ואז הסגיר את עצמו וטען שמדובר בטעות מחשש שיחשוב שהוא מחבל.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "בן 20 נפצע קשה באירוע דריסה בצומת יצהר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019095-דיווח-ראשוני-אירוע-דריסה-בצומת-יצהר",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-16T16:37:17+00:00",
+      "angle": "הסרוגים מתאר את האירוע כדריסה שבה צעיר נפצע קשה והנהג הפלסטיני עזב את הזירה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T14:30",
+  "auto": true
+}

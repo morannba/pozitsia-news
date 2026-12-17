@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-17-israel-un-peacekeepers-syria",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T01:06",
+  "title": "פגיעת צה\"ל במתקן שמירה של האו\"ם בסוריה: לפחות ארבעה הרוגים",
+  "tag": "ביטחון · סוריה",
+  "arena": "",
+  "summary_center": "צה\"ל פגע במתקן של האו\"ם בדרום סוריה, כתוצאה מהפגיעה נהרגו ארבעה שומרי שלום מנפאלי. צבא ההגנה לישראל טען כי הפגיעה הייתה \"בטעות\". ראש הממשלה לשעבר ושר החוץ היוצא גדי איזנקוט הביע את צערו.",
+  "summary_left": "מקורות שמאל מתמקדים בתגובה הבינלאומית בזעם הנגרם מהפגיעה בשומרי השלום של האו\"ם. חלק מהדיווחים מציינים כי ישראל מפעילה \"אזור ביטחון דה פקטו\" בדרום סוריה.",
+  "summary_right": "מקורות ימין מדגישים את תחילת חקירה צבאית ראשונית שהעלתה כי הפגז סטה מהיעד המיועד, וכי ישראל מסייעת לטיפול בפצועים ולפינויים. איזנקוט הביע את צערו.",
+  "summary_center_frame": "מקורות המרכז מדווחים על האירוע באופן עובדתי, תוך ציון טענת הצבא הישראלי לפיה הפגיעה הייתה בשוגג וכי מתנהלת חקירה.",
+  "common": "כל המקורות מסכימים כי צה\"ל פגע במתקן של האו\"ם בדרום סוריה, כתוצאה מהפגיעה נהרגו ארבעה שומרי שלום מנפאלי וכי הצבא הישראלי טוען שהפגיעה הייתה בשוגג.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "האו\"ם",
+    "גדי איזנקוט",
+    "נפאלי",
+    "דרום סוריה",
+    "צבא ההגנה לישראל"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 43,
+    "c": 14,
+    "r": 43,
+    "count": {
+      "left": 3,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-peacekeepers-strike-un-facility-syria"
+  },
+  "sources": [
+    {
+      "source": "haaretz_en",
+      "title": "שני שומרי שלום של האו\"ם נהרגו מירי צה\"לי בדרום סוריה",
+      "title_orig": "Two UN Peacekeepers Killed by IDF in Southern Syria",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcGVwMGt2TUswX0tjd1dzZFRtaHhJWFgzZEh3UE1fcWVyckNOdUVqNm1YODMyLW0ycUZjYVBkMzdTV2N4ejhJeVN0WXRPV3ZseGh4ZXNFQXFIQVUtQ0hSSkdWQzNVN1Rjd1B2d05HVkJvSm81eGlxMEpMSXlLajgxNVQ5UnNoWU5JRzFYX0IwN0pxLXBQN0w3WTEzWlFfSTBqdTJuN0dLTHlzaV9GTThrWFdNS2duRDA5enlsVWRKSGthVnJnUHhiZDJIZm9GVnFoR1ZMZGk3R01WNGR1SUZQNmJYOTk5aHZhQnI0?oc=5",
+      "author": "",
+      "published": "2026-12-16T14:51:00+00:00",
+      "angle": "הכתבה מתמקדת בתגובה הבינלאומית וביקורת על הפגיעה בשומרי השלום.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "ישראל הרגה שני שומרי שלום בתקיפה על מתקן של האו",
+      "title_orig": "Israel kills two peacekeepers in strike on UN facility in Syria",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-peacekeepers-strike-un-facility-syria",
+      "author": "Oscar Rickett",
+      "published": "2026-12-16T15:38:47+00:00",
+      "angle": "הכתבה מציינת את ההקשר של הנוכחות הישראלית בדרום סוריה ואת הקריאות הסוריות לסוגר.",
+      "kind": "live"
+    },
+    {
+      "source": "aljazeera",
+      "title": "אש ישראלית הרגה לפחות ארבעה שומרי שלום של האו\"ם בדרום סוריה",
+      "title_orig": "Israeli fire kills at least four UN peacekeepers in southern Syria",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVNTeG0tTWV4WXQ0UWVucEZUakdMNEduUFNCMWNoeUFkb2w0cU9OTDFncjRObW02YTFjdUtWZXNteTgyLWVoSnhzU3YzdjhzVDczY0tLc3VaQlhVUjRNTFlGUlNhVVhZMndvOTNuSC1JMU5nWU5RLThNT25NUTZ3Y256R0NadG84aFdLVHZSM3VVSFVsWkVxYWl1X2RHWUhQd2xhbE1mTXpGSkozTnRuMdIBtgFBVV95cUxQa1lwaThlU0g1RGlGaXdseHN5RVRvUW5rZ0JwTThBa0V1UWVESEEzWlg2N19fZWJLZU0zOWFSLTZCZjlGeHhCSmp3R3hSNFl2MnhhcC1pb3ZZLWVlandScmt1RGN1SFBkOC1WWDlsWnVxNXloaUdnekxic2ZRYVBlb0x2MEVaNHU3U1kwTjlSMGhhV19fbkZzclFYWGhKSFhQS0szVDd6bFV1MXprVVlidUNQZEd3Zw?oc=5",
+      "author": "",
+      "published": "2026-12-17T00:05:42+00:00",
+      "angle": "הכתבה מדווחת על הפגיעה בשומרי השלום של האו\"ם ללא פרטים נוספים.",
+      "kind": "news"
+    },
+    {
+      "source": "wapo",
+      "title": "ארבעה שומרי שלום נהרגו בהתקפה ישראלית על מתקן של האו",
+      "title_orig": "Four peacekeepers killed by Israeli strike on U.N. facility in Syria",
+      "lang": "en",
+      "link": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
+      "author": "Lior Soroka",
+      "published": "2026-12-16T23:11:00+00:00",
+      "angle": "הכתבה מדווחת על האירוע באופן עובדתי תוך ציון טענת הצבא הישראלי.",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "לפיד הביע את תנחומיו לנפל לאחר שפגז של צה\"ל הרג שומרי שלום",
+      "title_orig": "Lapid offers condolences to Nepal after errant IDF shell kills peacekeepers",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/syria-idf-offers-assistance-after-errant-shell-hits-un-facility",
+      "author": "Akiva Van Koningsveld",
+      "published": "2026-12-16T15:00:04+00:00",
+      "angle": "הכתבה מתמקדת בחקירה צבאית ראשונית ובהבעת הצער של גורמים ישראליים.",
+      "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "ירי שגוי של צה\"ל פגע בעמדת שמירת שלום של האו",
+      "title_orig": "IDF errant fire on UN post kills 2 peacekeepers in Golan buffer zone",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/16/idf-mistaken-fire-un-outpost-syria/",
+      "author": "ErezL",
+      "published": "2026-12-16T14:45:12+00:00",
+      "angle": "הכתבה מתארת את נסיבות הפגיעה ומציינת סיוע מצד הצבא הישראלי.",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "טעות של כוחות צה\"ל: ארבעה שומרי שלום של האו\"ם נהרגו בתקיפה בסוריה",
+      "title_orig": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+      "author": "",
+      "published": "2026-12-16T22:36:49+00:00",
+      "angle": "הכתבה מדווחת על הפגיעה ומציינת גורמים נוספים הקשורים לאירועים.",
+      "kind": "news"
+    }
+  ],
+  "updated_at": "2026-12-17T10:26",
+  "published_at": "2026-12-17T14:30",
+  "auto": true
+}
