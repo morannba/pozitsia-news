@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 15,
-    "r": 71,
+    "l": 25,
+    "c": 13,
+    "r": 62,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
       "right": 5
     }
@@ -114,10 +114,21 @@
       "published": "2026-12-15T20:12:12+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "\"הייתי מחייב את חברי הכנסת לקרוא את אריסטופנס\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7b4e-d3e4-adb3-ffcf15760000",
+      "author": "",
+      "published": "2026-12-16T10:27:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T14:58",
   "auto": true,
-  "updated_at": "2026-12-17T10:27",
-  "backfilled_at": "2026-12-17T10:27"
+  "updated_at": "2026-12-17T19:55",
+  "backfilled_at": "2026-12-17T19:55"
 }

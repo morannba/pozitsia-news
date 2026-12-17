@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 27,
-    "c": 53,
-    "r": 20,
+    "l": 31,
+    "c": 50,
+    "r": 19,
     "count": {
-      "left": 4,
+      "left": 5,
       "center": 8,
       "right": 3
     }
@@ -202,10 +202,21 @@
       "published": "2026-12-14T11:58:56+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "מדינות האיחוד הפרלמנטאי באירופה הטילו סנקציות על חבר מפלגה צרפתית בעקבות הסרת דגל ישראל",
+      "title_orig": "EU Parliament Sanctions French MEP Over Israeli Flag Removal",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdUJxLXpIMHVWMjg4R2lpZUlOeEVaeWt1Z3JWa0c1bUNiWlRiUFJlUjJ1d1k0NVVhSVFyZUZiWFA5a0djUkpYODhsbEUtV1VTTUcyMUNXZ3c3NDdoMTRUS3J1dmlZMkJBQmNpeUFOSmJLQ2xoTkFfS1NiOTlHNmtxMFRkRUg0S1BRU1Z0ZVZWZktBX0x0eVRFR0lOOVJISWhjM1NaUkdKTG0xSUt0SENDS3o2VUlLUGpoZmNHOENvNnh4VzVONkZna2lSNkx2RW5TbzVMWGpFU0pZU2gxeGt6MG55Nk5GNF9CbGJKN0lUdXpRQlI3MEE",
+      "author": "",
+      "published": "2026-12-14T18:26:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T19:50",
   "auto": true,
-  "updated_at": "2026-12-17T10:27",
-  "backfilled_at": "2026-12-17T10:27"
+  "updated_at": "2026-12-17T19:56",
+  "backfilled_at": "2026-12-17T19:56"
 }

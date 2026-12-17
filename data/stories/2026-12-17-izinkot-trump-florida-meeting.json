@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-17-izinkot-trump-florida-meeting",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T20:07",
+  "title": "ראש הממשלה איזנקוט ייפגש עם נשיא ארה\"ב טראמפ בפלורידה",
+  "tag": "ביטחון · ארצות הברית",
+  "arena": "ארה\"ב",
+  "summary_center": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ ביום שלישי הקרוב בפלורידה, במאר א-לאגו. הפגישה תתקיים לצורך היכרות ועבודה, ואיזנקוט יחזור לישראל מיד בתום הפגישה. ראש הממשלה צפוי לטוס לארה\"ב בכנף ציון.",
+  "summary_left": "לפי דבר והארץ, איזנקוט ייפגוש את טראמפ בביתו במאר א־לאגו בפלורידה. הארץ מציין כי לשכת איזנקוט מסרה שמדובר בביקור בזק.",
+  "summary_right": "בחדרי חרדים מציינים שבמוקד השיחות תהיה איראן.",
+  "summary_center_frame": "חדשות 13 וכאן חדשות מדווחות על הפגישה כ\"ביקור בזק לצורך היכרות ועבודה\". ynet מציין כי הפגישה היא \"טבילת האש במאר א-לאגו\".",
+  "common": "כל המקורות מדווחים על פגישת ראש הממשלה איזנקוט עם נשיא ארה\"ב טראמפ בפלורידה, שתתקיים ביום שלישי הקרוב ובה הפגישה תהיה קצרה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "דונלד טראמפ",
+    "ארצות הברית",
+    "ישראל",
+    "פלורידה",
+    "כנף ציון"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 29,
+    "c": 57,
+    "r": 14,
+    "count": {
+      "left": 2,
+      "center": 4,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-8356-d04e-adbf-c35f55f60000/69/1a/5dcf507d42219e8b513c6e5792d1/494342.jpg?precrop=2400,1395,x0,y102&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8356-d04e-adbf-c35f55f60000"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "איזנקוט צפוי להיפגש עם טראמפ ביום שלישי הבא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713247/",
+      "author": "",
+      "published": "2026-12-17T09:58:33+00:00",
+      "angle": "הכתבה מתמקדת בזמן הפגישה ובחזרתו המיידית של איזנקוט לישראל.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט יפגוש את טראמפ בפלורידה ביום שלישי וישוב לישראל מייד לאחר מכן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8356-d04e-adbf-c35f55f60000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-17T09:40:16+00:00",
+      "angle": "הכתבה מדגישה את אופי הביקור הזמני ואת המסר הרשמי מלשכת ראש הממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "לצורך היכרות ועבודה: פגישת איזנקוט וטראמפ נקבעה ליום שלישי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNRlQydnRXZjJMdlZLa3o3NktWUzM2TTZoWGpmeldmZl9yREZ2V0VSV3NCX0ZhSDJDZW01dF8wSUE5cW11RTdKRFhzalI?oc=5",
+      "author": "",
+      "published": "2026-12-17T13:09:56+00:00",
+      "angle": "הכתבה מציגה את הפגישה כאירוע שגרתי לצורך היכרות ועבודה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "איזנקוט ייפגש עם טראמפ בשלישי - ויחזור לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PQzRaTDd2SkVxSHQxelNqVlQxb296N2UwTFptajNTN0F3WnZHU0NsVUZYd3ZibjB5QkJzMGNOVGMzSUtiN0lvQi1xaVdDOXJwcndvR2YySlk1d3ZKSjdPcEtUbXNjNGM?oc=5",
+      "author": "",
+      "published": "2026-12-17T09:55:19+00:00",
+      "angle": "הכתבה מציינת את נושא איראן כמוקד מרכזי בשיחות.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "הביקור המדיני הראשון: רה\"מ איזנקוט יטוס לארה\"ב וייפגש עם טראמפ בשלישי הבא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-to-meet-trump-in-us-next-tuesday",
+      "author": "i24NEWS",
+      "published": "2026-12-17T09:40:42+00:00",
+      "angle": "הכתבה מתארת את הפגישה כ\"ביקור בזק דחוף\", ומציינת כי רעייתו של איזנקוט לא תלווה אותו וכי עיתונאים יצורפו למטוס.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "טבילת האש במאר א-לאגו: איזנקוט ייפגש עם טראמפ - כשאיראן ועזה על הפרק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1dhc7ww7x",
+      "author": "",
+      "published": "2026-12-17T09:30:54+00:00",
+      "angle": "הכתבה מתמקדת בנושאים שעשויים לעלות לדיון בפגישה: איראן ועזה.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איזנקוט וטראמפ ייפגשו במאר א-לאגו בשלישי הבא, במוקד השיחות - איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5haXlneG1aMlJFeUZQZXhxc2JiajBsYzJDNERvWnZCZ1hqbGl6Y0dWTTRDTS02TkNnMEFWaFY0aWc3RnczLW5lQTB4VQ?oc=5",
+      "author": "",
+      "published": "2026-12-17T09:44:00+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T20:12",
+  "auto": true
+}

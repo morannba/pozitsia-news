@@ -24,12 +24,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 40,
-    "r": 60,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -92,8 +92,21 @@
       "published": "2026-12-16T18:22:33+00:00",
       "angle": "כיכר השבת מתאר את ההחלטה כ\"מסר חריף של המשנה לנשיא סולברג\".",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הממשלה ביקשה דחייה בשלילת ההטבות לחרדים, סולברג הציב גבול",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LRkVDQzZxaEE3RHVIZF91Mkd0VFBzOGoxTktrbjFwcTRKaWx0b0wtbTZKVWFPdVpqWDI0Tng1YVVDU1hNN2M4LXJYUQ",
+      "author": "",
+      "published": "2026-12-16T19:02:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T19:55",
+  "backfilled_at": "2026-12-17T19:55"
 }

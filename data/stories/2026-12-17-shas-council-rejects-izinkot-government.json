@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 8
     }
   },
   "image": {
@@ -103,8 +103,76 @@
       "published": "2026-12-16T14:56:11+00:00",
       "angle": "מקור ראשון מתאר את ההחלטה כסופית ומדגיש את הדאגה לנוכח צעדי הממשלה.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מועצת חכמי התורה ש\"ס שבה ואישררה את החלטתה שלא להצטרף לממשלת השמאל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146195",
+      "author": "",
+      "published": "2026-12-16T16:38:32+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "סופית ורשמית: מועצת חכמי התורה של ש\"ס א בהחלטה שלא להצטרף לממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2788364/",
+      "author": "",
+      "published": "2026-12-16T16:38:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "רב של שס' אומר שהמפלגה לא תצטרף לממשלת אייזנקוט",
+      "title_orig": "Shas rabbi says party won't join Eisenkot government",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/shas-rabbi-says-party-wont-join-eisenkot-government",
+      "author": "",
+      "published": "2026-12-16T07:58:14+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "מבוכה ענקית לממשלת איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019003-מבוכה-ענקית-לממשלת-איזנקוט",
+      "author": "",
+      "published": "2026-12-15T18:53:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "toi",
+      "title": "הישיבה הרוחנית של ש\"ס מתעקשת שהמפלגה לא תצטרף לממשלת אייזנקוט ומכחישה 'שקרים מהשמאל'",
+      "title_orig": "Shas spiritual chief insists party won’t join Eisenkot government, blasts ‘leftist lies’",
+      "lang": "en",
+      "link": "https://www.timesofisrael.com/shas-spiritual-chief-insists-party-wont-join-eisenkot-government-blasts-leftist-lies/",
+      "author": "",
+      "published": "2026-12-16T00:43:47+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "משבר ראשון בממשלת אייזנקוט?",
+      "title_orig": "First crisis in Eisenkot's coalition?",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700544",
+      "author": "",
+      "published": "2026-12-16T02:55:17+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T19:55",
+  "backfilled_at": "2026-12-17T19:55"
 }

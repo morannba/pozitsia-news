@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
-    "c": 75,
-    "r": 0,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 3,
-      "right": 0
+      "right": 2
     }
   },
   "image": {
@@ -81,8 +81,43 @@
       "published": "2026-12-16T23:30:36+00:00",
       "angle": "i24NEWS מדווח על ההצבעה בכנסת ועל תמיכה בהצעת חוק לביטול הרפורמה.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"הניסיון לרסק את התקשורת החופשית נכשל\": הסוף לחוק של קרעי יגיע היום?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22076319",
+      "author": "",
+      "published": "2026-12-16T06:59:19+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"שכרון כוח\": בוטל חוק התקשורת של הממשלה הקודמת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15MVZnWVRYSjBHN0ZMdUZ2ZkxLUGg4c1gxcnNVODhQalJYUnlZZVlnSnJVa2c4aUd1NkJWTlBwN1VpaUFrem9TWHBXdGliVVRkbWFsalVRQW9MZkI5VmNtZjB6V240TWdWTVE",
+      "author": "",
+      "published": "2026-12-17T03:32:27+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "הכנסת מבטלת חוק מתקופת נתניהו להשתלטות פוליטית על התקשורת",
+      "title_orig": "Knesset Repeals Netanyahu-Era Law for Political Takeover of the Media",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa2V4NHUxdmV4WkU3V3RyVlJwUXNFeGx1cWQyMVZkQWU4TUVKVjhGZndCbjhZTlN1bVBYcXpCcVd3Y0RMeVYxSXlEbFRqTTF5clU0eXVSeTFCQmU3VmVuenVkT0VlaTJJelNRZk1sLW9MMkxWTnRXdEs4M1RLWGRpMk5UdHJMQmh5cjE0aTNlSVBwTFFFQXI0azRjc3ozb3FzUXZVc2ZFOHhLX2dNOWxaOVdzNENac1lqVVlKamdETjhlVjNibkJvWHY2ZkFuNTNrb05xUWdlaE5wUGJJR1FKOWE4WDBGdXRTMU8tZE03bGxmWUJfZnZpVGQtRUMtcTZBbzVHUURBUW40WlVXb0ZLLWZoYm9ibWUy",
+      "author": "",
+      "published": "2026-12-16T23:33:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T19:55",
+  "backfilled_at": "2026-12-17T19:55"
 }

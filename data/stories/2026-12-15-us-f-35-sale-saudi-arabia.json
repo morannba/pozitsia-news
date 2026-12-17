@@ -23,13 +23,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 20,
-    "c": 47,
-    "r": 33,
+    "l": 19,
+    "c": 43,
+    "r": 38,
     "count": {
       "left": 3,
       "center": 7,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -202,10 +202,21 @@
       "published": "2026-12-15T11:30:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "טראמפ במסר לסעודיה: \"עם איזנקוט הסיכויים טובים יותר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018763-טראמפ-במסר-לסעודיה-עם-איזנקוט-הסיכויים",
+      "author": "",
+      "published": "2026-12-14T07:13:37+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T07:04",
   "auto": true,
-  "updated_at": "2026-12-17T10:27",
-  "backfilled_at": "2026-12-17T10:27"
+  "updated_at": "2026-12-17T19:55",
+  "backfilled_at": "2026-12-17T19:55"
 }

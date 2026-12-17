@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-17-liberman-appoints-shaked-as-defense-ministry-director",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T20:10",
+  "title": "ליברמן מינה את איילת שקד למנכ״לית משרד הביטחון",
+  "tag": "פוליטיקה · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "השרה לשעבר איילת שקד תמונה למנכ״לית משרד הביטחון על ידי השר אביגדור ליברמן. שקד תהיה האישה הראשונה שתחזיק בתפקיד.",
+  "summary_left": "ליברמן הדגיש כי חיפש את האדם המתאים ביותר לתפקיד ולא אישה ספציפית, וציין שלשקד אין ניסיון ביטחוני מבצעי בגופים אלה. הכתבה מציינת שהיא שימשה במשך שנים כחברת קבינט וממשלה.",
+  "summary_right": "שקד הצהירה \"ביטחון ישראל מעל הכול\". הכתבות מציינות כי היא השרה הראשונה לשעבר המתמנה לתפקיד מנכ״לי.",
+  "summary_center_frame": "סיקור עובדתי המציג את המינוי כאירוע יוצא דופן, תוך ציון העובדה ששקד אינה בעלת ניסיון ביטחוני מבצעי. הכתבות מציינות כי היא שימשה בעבר חברת קבינט וממשלה.",
+  "common": "כל המקורות מדווחים על המינוי של איילת שקד למנכ״לית משרד הביטחון, ועל העובדה שמדובר באישה הראשונה בתפקיד זה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "איילת שקד",
+    "אביגדור ליברמן",
+    "משרד הביטחון",
+    "כנסת ישראל",
+    "קרדן נדל״ן",
+    "ישראל"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 17,
+    "c": 50,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-828d-d3e4-adb3-f7cdebd00000/65/31/c0d5f6644e75ad3e96ace3993465/459829-2.jpg?precrop=2400,1395,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-828d-d3e4-adb3-f7cdebd00000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "ליברמן ימנה את איילת שקד למנכ\"לית משרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-828d-d3e4-adb3-f7cdebd00000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-17T05:51:08+00:00",
+      "angle": "הכתבה מתמקדת בהיבט ההיסטורי של המינוי ובתפקידה הקודם של שקד כשרה.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "איילת שקד תהיה האישה הראשונה שתכהן כמנכ\"לית משרד הביטחון, זו הח\"כית לשעבר שתמונה לסגנית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WWUNNMU4wbFdwUFZZTlRHbW4zNTVuYWFNOTJuU1k5ZWpqSmVhSGR2OUdueFRIQ0ZGZ29raDVmWFNBNkdpS1R4dHQyMmVMRDgwd3RBSmRfT1hVMllPQk51Z0xoUWJZOC14akhV?oc=5",
+      "author": "",
+      "published": "2026-12-17T05:59:00+00:00",
+      "angle": "הכתבה מתארת את המינוי כחלק מהמהלך של ליברמן לבחור את האדם המתאים ביותר לתפקיד.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "\"האדם הראוי\": ליברמן מינה את איילת שקד למנכ\"לית משרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lLVd1UlNnM1l1TDJzbVZqVTItSkxtX2s0cTdPR3N5V2JVdmZJMnVRNUM4YWZRYnZCUnNtSDhOaUN5Umo0QmtNbDBPcnhiMFYweXRKbUlKaGdrUlg2bDU1R3U3TlBvbG1HOGR4dGxIRFA?oc=5",
+      "author": "",
+      "published": "2026-12-17T05:53:05+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "המינוי המפתיע של ליברמן: איילת שקד תתמנה למנכ\"לית משרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/ayelet-shaked-defense-ministry-director",
+      "author": "i24NEWS",
+      "published": "2026-12-17T05:52:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מפתיע: ליברמן ממנה את איילת שקד למנכ\"לית משרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zMTY1NF8tYy1KR1BsZFQ5UWl2cHJ1M3MzeXBGS3VRVEhfZXFTQTZIZ1ZRaG02Skh4NldtUkJIWmlIaHFTUDNfU0hRaw?oc=5",
+      "author": "",
+      "published": "2026-12-17T06:01:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "שר הביטחון ליברמן הודיע: איילת שקד תמונה למנכ\"לית משרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95SHR5OXoxOXItYjJKU0dleU1XQUdSel93bnI5TTNZbkZ0TXFpOGg5SGhENi1Cdlpqd00taWI2Wm9ialBuVWxmM1FJclNVZTM1NHdCVXoydHo5RWdsTHNtR1FBV05wdUJq?oc=5",
+      "author": "",
+      "published": "2026-12-17T04:01:30+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T20:12",
+  "auto": true
+}

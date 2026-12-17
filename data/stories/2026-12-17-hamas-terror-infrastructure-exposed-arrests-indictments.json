@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-17-hamas-terror-infrastructure-exposed-arrests-indictments",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-17",
+  "created": "2026-12-17T20:03",
+  "title": "חשיפת תשתית טרור של חמאס: 25 עצורים ו-20 כתבי אישום הוגשו",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "תשתית טרור של חמאס תכננה פיגועים ביהודה ושומרון, תוך שימוש באדם מתוך הכלא לניהול הפעילות. 25 חשודים נעצרו והוגשו נגדם 20 כתבי אישום, ונתפסו כלי נשק ואמצעי לחימה.",
+  "summary_left": "",
+  "summary_right": "התשתית ניסתה להדליק את יהודה ושומרון ולפתוח חזית נוספת מול ישראל. התכנון כלל פיגוע רחב היקף במספר מוקדים, תוך יצירת תיאום בין החוליות.",
+  "summary_center_frame": "התשתית פעלה במשך חמש שנים ותכננה פיגועים בתיאום עם בכירי חמאס כמו יחיא סינוואר וצלאח אל־ערורי, תוך ניצול אדם כלוא לניהול הפעילות.",
+  "common": "כל המקורות מדווחים על חשיפת תשתית טרור של חמאס ביהודה ושומרון, 25 מעצרים ו-20 כתבי אישום שהוגשו.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "סלאמה קיטאוי",
+    "צאלח אל-ערורי",
+    "יחיא סינוואר",
+    "חמאס",
+    "יהודה ושומרון",
+    "שב\"כ"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/17/c5ca25a0-fa16-11f1-9c69-855230299571__h1080_w1920.png",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/hamas-terror-infrastructure-foiled-west-bank"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "ישראל סיכלה תשתית טרור של חמאס שנוהלה מתוך הכלא - וחיכתה ל\"יום פקודה\" ביו\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/hamas-terror-infrastructure-foiled-west-bank",
+      "author": "i24NEWS",
+      "published": "2026-12-17T15:58:51+00:00",
+      "angle": "i24NEWS מדווח על מעצר החולייה וקשר שלהם לבכירי חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "תשתית ענק של חמאס נחשפה: האישום נגד המחבל הבכיר - וההכנות ל\"יום פקודה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hj011md11bxg",
+      "author": "",
+      "published": "2026-12-17T15:58:00+00:00",
+      "angle": "ynet מתמקד בהכנות ל'יום פקודה' ובכתב האישום שהוגש נגד המחבל הבכיר.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "נחשפה תשתית טרור של חמאס שתכננה מתקפה בנוסח 7.10 ביו\"ש והוכוונה מהכלא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22090533",
+      "author": "יותם דשא",
+      "published": "2026-12-17T16:03:07+00:00",
+      "angle": "ישראל היום מדגישה את המטרה של חמאס לפתוח חזית נוספת ביהודה ושומרון ואת תיאום הפעילות בין החוליות.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "שב\"כ חשף: ניהל את חמאס ביו\"ש מתוך הכלא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019219-שבכ-חשף-ניהל-את-חמאס-ביוש-מתוך-הכלא",
+      "author": "סרוגים",
+      "published": "2026-12-17T16:02:25+00:00",
+      "angle": "הסרוגים מדגיש את העובדה שאדם בכלא ניהל את הפעילות.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מתוך הכלא: נחשפה תשתית הטרור של חמאס ביהודה ושומרון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146380",
+      "author": "",
+      "published": "2026-12-17T16:00:00+00:00",
+      "angle": "ערוץ 7 מתמקד בפעילות תשתית הטרור שנערכה ל'יום הפקודה'.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-17T20:12",
+  "auto": true
+}

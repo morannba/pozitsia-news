@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 17,
-    "c": 50,
-    "r": 33,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -103,10 +103,21 @@
       "published": "2026-12-16T13:11:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kolyehudi",
+      "title": "רוחות אוסלו: אייזנקוט מינה ליועצו המדיני מומחה לנסיגות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOY29EZkhyUnQ0Qkh3UlFjcGduMUM2NzFRUWR2M2V1Y0k5VVRzeFVkZGgyM2I4ajhwUEx5RmZzSXIwZ294b3FEdnl4a3JFN1BnV3dJdG9QMnpKTWF0UlRmaXI3N1pDb21oSWpYSERQTmtEQUo1ZXJPWURyY3FLTFVIUnNCVVVDMTNOdjFXS1ltV2gwZUpSZ29DNW1xWHBscEFhbXctOW5tcmRyc1lCc1NpN2NQZVRJRC1KSGp0S18tcE5JWnpGUnlPWWZ6dXFHS1pJdHh5dXdBbUFHSnhWa1VSYWNGalFnbXgyWGNHcGw4dDdVLTdMRUpGUldMZHphLU1wdXloTkpjZTItRDFDSHQ5eUw4SVhmNkcxRUh2elVxeGlDSkZhaVFCdm1lenVuNW5qbjRra1pfZUo1NEpWYVVzaGNzYUtlV3lEOTVPLVVEdzhVT3BFZjZ4TUdUS2NOOGp6NW5YNi1hRXR3czZCT25ueTNiWFJDZEdsUnVkMHc3X3BvOW5WZU1MRkpXVlczM29sclVWbHZDY0p2NHNLMHNyS3lhaExicHlXWEJTOWFud2Z0OHdPc3V0WmhyUGJBWEZNWjJTQzNOS0Y4VWk0c2FCWjJHbGQ",
+      "author": "",
+      "published": "2026-12-16T15:57:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T01:40",
   "auto": true,
-  "updated_at": "2026-12-17T10:26",
-  "backfilled_at": "2026-12-17T10:26"
+  "updated_at": "2026-12-17T19:55",
+  "backfilled_at": "2026-12-17T19:55"
 }

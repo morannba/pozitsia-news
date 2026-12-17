@@ -23,12 +23,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 3
+      "center": 2,
+      "right": 4
     }
   },
   "image": {
@@ -80,8 +80,32 @@
       "published": "2026-12-16T16:37:17+00:00",
       "angle": "הסרוגים מתאר את האירוע כדריסה שבה צעיר נפצע קשה והנהג הפלסטיני עזב את הזירה.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "לוחם צה\"ל נפגע מדריסה בצומת יצהר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146194",
+      "author": "",
+      "published": "2026-12-16T16:37:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "הדריסה ליד יצהר: חשד שנהג פלסטיני חשש שיותקף, האיץ – ופצע ישראלי בינוני-קשה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/criminal/yitzhar-ramming-stone-throwing-palestinian-cars",
+      "author": "",
+      "published": "2026-12-16T21:10:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-17T19:55",
+  "backfilled_at": "2026-12-17T19:55"
 }

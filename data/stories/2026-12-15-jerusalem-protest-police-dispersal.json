@@ -22,12 +22,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 15,
-    "c": 31,
-    "r": 54,
+    "l": 14,
+    "c": 36,
+    "r": 50,
     "count": {
       "left": 2,
-      "center": 4,
+      "center": 5,
       "right": 7
     }
   },
@@ -179,10 +179,21 @@
       "published": "2026-12-14T07:21:49+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "לא רק בדק בית: מעטפת מקצועית מלאה לרוכשי דירות חדשות, משלב הבדיקה ועד הכניסה לבית המוכן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GR19NYnlZM1h5dU1XMUZFY0tnRHdtNzZCWGR5SnFUY1I5Tjcya3RXQXFtVHFxRExnbFE0OUpmdFFlSmROak5wc01SLVAzaURsOHMzYUx6ZVFkV2JITklFemxnVGVhaWtyTTg1UEduTERrOVE",
+      "author": "",
+      "published": "2026-12-14T12:28:13+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-15T22:49",
   "auto": true,
-  "updated_at": "2026-12-17T10:27",
-  "backfilled_at": "2026-12-17T10:27"
+  "updated_at": "2026-12-17T19:56",
+  "backfilled_at": "2026-12-17T19:56"
 }
