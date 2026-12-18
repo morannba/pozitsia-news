@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-18-egypt-to-train-gaza-police-force",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-18",
+  "created": "2026-12-18T06:49",
+  "title": "מצרים תכשיר כוח משטרה פלסטיני חדש בעזה בהסכם עם מועצת השלום",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "הוחתם הסכם בין מצרים, 'מועצת השלום' ו-'ועדה לניהול עזה' (NCAG) להכשרת כוח משטרתי פלסטיני חדש בעזה. ההסכם כולל הכשרה של כ-400 פלסטינים במצרים למשך 10 שבועות, מתוך יעד של כ-4,000 שוטרים בסך הכל. השמות אושררו על ידי שב\"כ.",
+  "summary_left": "הכתבות מציינות כי הכוח החדש נועד לסייע בהקמת הסדרים ביטחוניים שמטרתם להחליף את שלטון החמאס בעזה, וכי קודם לכן חמאס דרשה לשמור על עובדי ציבור ממונה ממנו בהסכם.",
+  "summary_right": "ישראל היום מדגישה כי ההקמה מתבצעת בזמן שהחמאס עדיין לא התפרק מנשקו. בכיר חמאס באסם נעים טען כי הארגון מוכן למסור את השליטה בעזה לידי הוועדה הטכנוקרטית ולהתפרק מנשקו, בתנאי שיגמרו התקיפות והחיסולים.",
+  "summary_center_frame": "ה-BBC מציין שהכוח החדש יסייע בשלטון עזה כחלק מתוכנית להחלפת שלטון החמאס. הכתבה מדגישה כי הכוח יהיה מקצועי, נבדק וחסר פניות.",
+  "common": "כל המקורות מדווחים על חתימת ההסכם בין מצרים, 'מועצת השלום' וה-'NCAG', ומציינים שהכוונה היא להכשיר כוח משטרתי חדש בעזה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "עזה",
+    "מצרים",
+    "מועצת השלום",
+    "NCAG (National Committee for the Administration of Gaza)",
+    "חמאס",
+    "שב\"כ"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 38,
+    "c": 24,
+    "r": 38,
+    "count": {
+      "left": 3,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/201c8da3f7a8f8c23c8643b952a134efead41671/222_0_3999_3198/master/3999.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=295cafdf6b6aa7bbcd1dfeac84a9070f",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+  },
+  "sources": [
+    {
+      "source": "aljazeera",
+      "title": "מצרים חותמת על הסכם עם 'מועצת השלום' מגבעת עזא להכשרת שוטרים",
+      "title_orig": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXM2TTBobFJyQ0wxSlBOTXQtdTZLc1J4cnJjNmZ0MC1EY0luODBObDItR3paZTktR2c4YV9fRUFPMUxFdzl2Qm9VVFFUWDFETEZKOGEyeENFRHBtOTZIZTR0ZkJQeHhGaFpoN0lja2RQUU0wbU50VzRqTzhvU3NMd2dLbHM1RUFidTNETjFoSjFpWXp0T1JEVFdyUVY3eGhIZWwwY0JuMUlieWVnYkdvWE5aa9IBuAFBVV95cUxPeGF6SVR4dTVjZ1cwd3NVVXJoaXVRLVk0QjgxYkZkMy1ET3FaMUFNRGlOcW05UWtWU092MTBLaDc0UlZPQ3h5V19ubGN4SnAtQzVIQWpLT2lCbFJudWtCNXpyZFk1b3I4STJpZE1xR25LcVFZQzZFcEtNeFpXbkFZbTlUb3lCdkJlWFFLal9WQzlDc0lfeXMwWmFrRFlFZG1ueXljckVPOWNWN3lqZmw4dlBKcG55N3ZM?oc=5",
+      "author": "",
+      "published": "2026-12-18T00:10:39+00:00",
+      "angle": "Al Jazeera מתמקדת בהיערכות הביטחון הפנימי ברצועת עזה.",
+      "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "מצרים תכשיר כוח משטרה חדש בעזה במסגרת הסכם עם 'מועצת השלום' של טראמפ",
+      "title_orig": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "author": "Reuters",
+      "published": "2026-12-17T21:58:47+00:00",
+      "angle": "The Guardian מדגיש את האפשרות להחלפת שלטון החמאס בעזה ואת השאלות המעוררות תוכנית זו.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "מצרים חותמת על הסכם לאימון כוח משטרת רצועת עזה",
+      "title_orig": "Egypt signs deal to train Gaza police force",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-signs-deal-train-gaza-police-force",
+      "author": "Bilge Kotan",
+      "published": "2026-12-17T21:08:48+00:00",
+      "angle": "Middle East Eye מתייחס לניקולאי מלאדנוב ואומר כי הוא הדגיש את הצורך בפירוז צבאי.",
+      "kind": "live"
+    },
+    {
+      "source": "bbc",
+      "title": "מועצת שלום וקהיר חותמות על הסכם לאימון כוח משטרת חדש ברצועת עזה במצרים",
+      "title_orig": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-18T02:02:10+00:00",
+      "angle": "BBC מציג את ההסכם כחלק מתוכנית להחלפת שלטון החמאס ומדגיש את המקצועיות והניטרליות של הכוח החדש.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מועצת השלום ומצרים חתמו על ההסכם להכשרת משטרה פלסטינית חדשה בעזה, המשתתפים עברו בדיקות שב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/board-of-peace-egypt-gaza-police-training",
+      "author": "i24NEWS",
+      "published": "2026-12-17T13:01:27+00:00",
+      "angle": "i24NEWS מציין כי השמות אושרו על ידי שב\"כ ומתמקד בפרטים הלוגיסטיים של ההכשרה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מאות פלסטינים יוכשרו במצרים: כך תיראה המשטרה החדשה בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22091630",
+      "author": "שחר קליימן",
+      "published": "2026-12-17T18:39:35+00:00",
+      "angle": "ישראל היום מדגיש את העובדה שההקמה מתבצעת בזמן שהחמאס עדיין מחזיק בנשקו.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "מועצת השלום: חתמנו עם מצרים על הכשרת הכוח החדש לעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2789298/",
+      "author": "יענקי כהן",
+      "published": "2026-12-17T18:14:02+00:00",
+      "angle": "JDN מתאר את ההסכם כחלק מתוכנית השלום של טראמפ ומדגיש את התמקדות הכוח בשיטור קהילתי.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "נחתם ההסכם: מצרים תכשיר כוח משטרה פלסטיני חדש לעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zU0JTdzFhc2hVbmpjbVB4YWlmYTFzRFBsTm0yenMtQnM4WkU0XzBRNkhNRl95WXFaVUYxd1p6XzI5NDJoWjdybU1Ubw?oc=5",
+      "author": "",
+      "published": "2026-12-17T15:14:00+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-18T06:55",
+  "auto": true
+}

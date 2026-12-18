@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-18-zelensky-invites-eizenkot-ukraine-first-call",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-18",
+  "created": "2026-12-18T06:52",
+  "title": "זלנסקי הזמין את אייזנקוט לביקור באוקראינה בעקבות שיחה ראשונה",
+  "tag": "ישראל · אוקראינה · ביטחון",
+  "arena": "רוסיה ואוקראינה",
+  "summary_center": "נשיא אוקראינה ולדימיר זלנסקי שוחח עם ראש הממשלה גדי איזנקוט והזמין אותו לביקור באוקראינה. זלנסקי הדגיש את החשיבות של שיתוף פעולה בין מדינות חזקות בתחום הביטחוני.",
+  "summary_left": "",
+  "summary_right": "ערוץ 7 והסרוגים הדגישו את ניסיונו הצבאי של ראש הממשלה גדי אייזנקוט, וציינו כי זלנסקי שיבח אותו על הבנתו את מצבה הביטחוני של אוקראינה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על שיחתם הראשונה של נשיא אוקראינה וראש ממשלת ישראל, כמו גם על הזמנתו של אייזנקוט לביקור באוקראינה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ולדימיר זלנסקי",
+    "גדי אייזנקוט",
+    "אוקראינה",
+    "ישראל"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 25,
+    "c": 0,
+    "r": 75,
+    "count": {
+      "left": 1,
+      "center": 0,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://2.a7.org/files/pictures/000/1034351.jpg",
+    "credit": "ערוץ 7",
+    "credit_link": "https://www.inn.co.il/flashes/1146466"
+  },
+  "sources": [
+    {
+      "source": "haaretz_en",
+      "title": "זלנסקי הזמין את אייזנקוט לאוקראינה לאחר שיחה 'טובה'",
+      "title_orig": "Zelenskyy Invites Eisenkot to Ukraine After 'Good First Conversation'",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxON2FvcmcwTklTZ1RKOWN0QV9CWFRpb1d1LTl3RW1rbVhEVk1jWWFtMy1UNkRuc2xuT3JZZ2NUUE0yM0drRHAzNW8zSHBia1Bad3BqSGdOQkpHckZ1dDYwR2FuUGdEOVBET0tnSzVuLW02eUV3LUxpWVp2bUxJYlBlem1waFpObUF1RXVSV2lybl92aU55UTJDM0ZiZmZUUUVFTEFrVEVOMXowS08xY3JpR3d5aWxZeFNQSWVKX0JQeHRYb2pHcVFXWUdyWlVmTjdJOTlrdzdnN0ZvR0IwVlJOQzlPajNVUkF2LS1pVXFMWTRtMzk1bzhIaG9yWE9fNGRBWGZLajBHMFdlT1pDNGFNandSS3BkUQ?oc=5",
+      "author": "",
+      "published": "2026-12-17T22:22:00+00:00",
+      "angle": "Haaretz English מתמקדת בחשיבות שיתוף הפעולה בין מדינות חזקות.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "זלנסקי לאחר השיחה עם איזנקוט: מדינות חזקות צריכות לשתף פעולה בתחום הביטחוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146466",
+      "author": "",
+      "published": "2026-12-18T04:01:07+00:00",
+      "angle": "ערוץ 7 מדגיש את הניסיון הצבאי של אייזנקוט ואת הערכת זלנסקי.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "זלנסקי ושאר אייזנקוט ערכו שיחה ראשונה; הדגישו שיתוף פעולה ביטחוני",
+      "title_orig": "Zelensky holds first call with Eisenkot, says strong countries should cooperate on security",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918609",
+      "author": "",
+      "published": "2026-12-17T22:01:02+00:00",
+      "angle": "Jerusalem Post מדווחת על השיחה באופן עובדתי.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "לראשונה: איזנקוט שוחח עם זלנסקי והוזמן לביקור באוקראינה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019231-לראשונה-איזנקוט-שוחח-עם-זלנסקי-והוזמן",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-17T18:09:00+00:00",
+      "angle": "הסרוגים מדגישים את הניסיון הצבאי של אייזנקוט ואת הערכת זלנסקי.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-18T06:55",
+  "auto": true
+}

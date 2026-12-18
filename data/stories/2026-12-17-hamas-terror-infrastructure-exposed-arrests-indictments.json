@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 38,
-    "r": 62,
+    "c": 45,
+    "r": 55,
     "count": {
       "left": 0,
-      "center": 3,
-      "right": 5
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -125,10 +125,43 @@
       "published": "2026-12-17T16:16:22+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ניהל רשת טרור מתוך בית הכלא: בכיר חמאס נעצר אחרי ששוחרר בעסקת החטופים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43UEtoY3o0X1VSRHZBRVRpTktZNTFqSkdtN0VhTEhTWWg2MjlnckU0cEo2LXNwRUkxRzc4SGRNNFhYZGR1MFc1eC1RR0Z1c09Yb195UkdCUzZJWmtNbHdKRFJ6V3JTblBxSU1wMGpza015a3JNbmc",
+      "author": "",
+      "published": "2026-12-17T18:27:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ראש מערך חמאס בגדה המערבית הועמד לדין בהפעלת רשת טרור מהכלא וביצירת קשר עם סינואר",
+      "title_orig": "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-918617",
+      "author": "",
+      "published": "2026-12-18T01:50:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "חיכו לפקודות מסינוואר: חוליית הטרור שפעלה בתוך הכלא הישראלי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aaFcwNlpSbDgwUmNldUEzRTRTS2lHVTZYWnJTRFoxMkkzazMzcFpBazYtNTBuMWY4RXNJRnAzR2RrSVBkQzlLNVVLcW9uaEhBdC1hM1dJLVVmbm4yNkZrNE44cW96dW95SERzUmVDN3M",
+      "author": "",
+      "published": "2026-12-17T16:02:50+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-17T22:49",
-  "backfilled_at": "2026-12-17T22:49"
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 42,
-    "c": 8,
-    "r": 50,
+    "l": 29,
+    "c": 30,
+    "r": 41,
     "count": {
       "left": 5,
-      "center": 1,
-      "right": 6
+      "center": 5,
+      "right": 7
     }
   },
   "image": {
@@ -169,10 +169,65 @@
       "published": "2026-12-17T17:35:15+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "מה מלמדת פרשת זיני על מנגנון מינוי שומרי הסף בישראל?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbDV1blNoMnB0NFlKZzNtSmVvbEJJNjZPb1AxYk1Jb2dMRnJxTXBMbUJfTzFCcEY1TnNRRXBDd0NVVUdYQk5UUTNSdTM5TFE1VVpZaXZiNzk1S1NjQ241aFdRTFpyUmFy",
+      "author": "",
+      "published": "2026-12-16T13:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "סוריה מגנה את הפגיעה במוצב האו\"ם: \"הסלמה ישראלית מתמשכת\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Xa0ZUTUJ6RFVGT09XRUV5NlZKT2xmYm5MbFhEMVZZQjBYbVkyYm1oQWxObkVOSFhwbkVHM0hCRU03eVZYSUZrMXVHUjExYmF6dFl2T0haWEo2dWlvd1ZWS1pKdU5KSkRnOUR0WEVtMHBYRDJJY2c",
+      "author": "",
+      "published": "2026-12-16T15:52:53+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "אחרי התקרית שבה נהרגו חיילים בסוריה: יאיר לפיד שוחח עם שר החוץ של נפאל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399408",
+      "author": "",
+      "published": "2026-12-16T15:29:36+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "בשל הפגיעה במוצב האו\"ם: בצה\"ל הורו לעצור ירי ארטילרי בצפון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-17",
+      "author": "",
+      "published": "2026-12-17T15:41:57+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "srugim",
+      "title": "תקרית בינלאומית: ישראל מתנצלת על הפגיעה בכוחות האו\"ם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019084-תקרית-בינלאומית-ישראל-מתנצלת-על-הפגיעה",
+      "author": "",
+      "published": "2026-12-16T15:16:55+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
-  "updated_at": "2026-12-17T22:48",
+  "updated_at": "2026-12-18T06:45",
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "backfilled_at": "2026-12-17T22:48"
+  "backfilled_at": "2026-12-18T06:45"
 }

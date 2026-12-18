@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 27,
-    "c": 46,
-    "r": 27,
+    "l": 25,
+    "c": 42,
+    "r": 33,
     "count": {
       "left": 3,
       "center": 5,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -158,10 +158,21 @@
       "published": "2026-12-17T11:28:25+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kolyehudi",
+      "title": "ביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wY2dIM005TTlmbnR1TWJQaGg5TUZscXdYd05hTTlRZWpaOUljTUhJdzBpSmxCX05ZWmlVREtyUkRQRnBSWnd6QV90blpldHdYcDVHV2d2YjFpTWRZeWF3",
+      "author": "",
+      "published": "2026-12-17T16:11:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-17T22:48",
-  "backfilled_at": "2026-12-17T22:48"
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }

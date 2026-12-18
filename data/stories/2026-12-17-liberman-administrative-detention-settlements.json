@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 11,
-    "c": 33,
-    "r": 56,
+    "l": 9,
+    "c": 36,
+    "r": 55,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 5
+      "center": 4,
+      "right": 6
     }
   },
   "image": {
@@ -136,10 +136,32 @@
       "published": "2026-12-17T16:50:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "שר הביטחון מורה לפנות מאחזים בשטחי A ו־B ונערך למעצרים מינהליים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UNzRwS1BRRUZBeXRUNFZaZGhOdlF1OEMxVWFZOHJ0NXpNd2JNdko1MHg0TWZPNkVKLUhfZWEwNERvMFBkTTR0RDI0bV9wd2dzRGRFRWF5SjZTS1czeENjckRRaUE0ZlJRTGRfVg?oc=5",
+      "author": "",
+      "published": "2026-12-17T14:32:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "ד\"ר אבנר ברנע: מעצרים מנהליים אינם הפתרון לטרור היהודי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/750364/",
+      "author": "",
+      "published": "2026-12-17T05:00:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-17T22:48",
-  "backfilled_at": "2026-12-17T22:48"
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 38,
+    "l": 10,
+    "c": 40,
     "r": 50,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 4
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -125,8 +125,32 @@
       "published": "2026-12-17T16:51:05+00:00",
       "angle": "מתאר את הפגישה כאורחת של שר החוץ האמירתי ודיונים על יחסים דו-צדדיים.",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "לפיד ביקר באיחוד האמירויות ונפגש עם מקבילו: \"דנו בהעמקת ההסכמים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWZ1hTMG5rb05PcHZoOVFvb3lPejM5LW1ONElaZzVVa3NTWFBwSDRTcG1tZFJKQldPTVNrMEV0SS1mcGE0ZTlrbUEyYzZYaFMteDgzanBiTzJUZlNrbFcxNUVOSjU1cmc",
+      "author": "",
+      "published": "2026-12-17T16:53:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "שגריר איחוד האמירויות נפגש עם פקידים ישראלים כדי לדון בהרחבת שיתוף הפעולה",
+      "title_orig": "UAE ambassador meets Israeli officials to discuss expanding bilateral ties",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/uae-ambassador-meets-israeli-officials-to-discuss-expanding-bilateral-ties",
+      "author": "",
+      "published": "2026-12-16T08:00:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T22:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }

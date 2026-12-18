@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 15,
-    "c": 31,
-    "r": 54,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -180,10 +180,21 @@
       "published": "2026-12-16T15:28:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "ממשלת אייזנקוט מתכנסת לקראת דרישות טראמפ בנוגע לעזה וסוריה",
+      "title_orig": "Eisenkot's new cabinet meets as Trump prepares demands on Gaza and Syria",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/16/eisenkot-cabinet-first-meeting-trump-demands-gaza-syria/",
+      "author": "",
+      "published": "2026-12-16T07:00:09+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-16T06:46",
   "auto": true,
-  "updated_at": "2026-12-17T22:49",
-  "backfilled_at": "2026-12-17T22:49"
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }

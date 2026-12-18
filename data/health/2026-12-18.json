@@ -1,0 +1,284 @@
+[
+  {
+    "time": "2026-12-18T06:30",
+    "sources": {
+      "ynet": {
+        "total": 30,
+        "fresh": 30,
+        "errors": 0
+      },
+      "n12": {
+        "total": 20,
+        "fresh": 0,
+        "errors": 0
+      },
+      "walla": {
+        "total": 30,
+        "fresh": 30,
+        "errors": 0
+      },
+      "maariv": {
+        "total": 20,
+        "fresh": 20,
+        "errors": 0
+      },
+      "haaretz": {
+        "total": 100,
+        "fresh": 100,
+        "errors": 0
+      },
+      "davar": {
+        "total": 15,
+        "fresh": 15,
+        "errors": 0
+      },
+      "mekomit": {
+        "total": 14,
+        "fresh": 3,
+        "errors": 0
+      },
+      "israelhayom": {
+        "total": 100,
+        "fresh": 100,
+        "errors": 0
+      },
+      "makor": {
+        "total": 100,
+        "fresh": 60,
+        "errors": 0
+      },
+      "c14": {
+        "total": 40,
+        "fresh": 2,
+        "errors": 0
+      },
+      "inn": {
+        "total": 10,
+        "fresh": 10,
+        "errors": 0
+      },
+      "srugim": {
+        "total": 100,
+        "fresh": 100,
+        "errors": 0
+      },
+      "jdn": {
+        "total": 16,
+        "fresh": 16,
+        "errors": 0
+      },
+      "kolyehudi": {
+        "total": 38,
+        "fresh": 25,
+        "errors": 1,
+        "error": "https://www.hakolhayehudi.co.il/feed/: HTTPError: HTTP Error 404: Not Found"
+      },
+      "bbc": {
+        "total": 57,
+        "fresh": 29,
+        "errors": 0
+      },
+      "toi": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.timesofisrael.com/feed/: HTTPError: HTTP Error 403: Forbidden"
+      },
+      "dw": {
+        "total": 11,
+        "fresh": 7,
+        "errors": 0
+      },
+      "sky": {
+        "total": 10,
+        "fresh": 6,
+        "errors": 0
+      },
+      "guardian": {
+        "total": 65,
+        "fresh": 37,
+        "errors": 0
+      },
+      "nyt": {
+        "total": 85,
+        "fresh": 40,
+        "errors": 0
+      },
+      "jpost": {
+        "total": 26,
+        "fresh": 20,
+        "errors": 0
+      },
+      "fox": {
+        "total": 25,
+        "fresh": 12,
+        "errors": 0
+      },
+      "nypost": {
+        "total": 20,
+        "fresh": 13,
+        "errors": 0
+      },
+      "jns": {
+        "total": 30,
+        "fresh": 30,
+        "errors": 0
+      },
+      "ih_en": {
+        "total": 10,
+        "fresh": 10,
+        "errors": 0
+      },
+      "inn_en": {
+        "total": 10,
+        "fresh": 10,
+        "errors": 0
+      },
+      "kan": {
+        "total": 100,
+        "fresh": 49,
+        "errors": 1,
+        "error": "https://www.kan.org.il/lobby/news/: discovery HTTPError: HTTP Error 403: Forbidden"
+      },
+      "n13": {
+        "total": 100,
+        "fresh": 44,
+        "errors": 1,
+        "error": "https://13tv.co.il/: discovery HTTPError: HTTP Error 403: Forbidden"
+      },
+      "zman": {
+        "total": 10,
+        "fresh": 10,
+        "errors": 0
+      },
+      "calcalist": {
+        "total": 100,
+        "fresh": 74,
+        "errors": 2,
+        "error": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml: HTTPError: HTTP Error 403: Forbidden; https://www.calcalist.co.il/: discovery HTTPError: HTTP Error 403: Forbidden"
+      },
+      "globes": {
+        "total": 15,
+        "fresh": 15,
+        "errors": 0
+      },
+      "hamakom": {
+        "total": 10,
+        "fresh": 0,
+        "errors": 0
+      },
+      "mida": {
+        "total": 100,
+        "fresh": 2,
+        "errors": 0
+      },
+      "kikar": {
+        "total": 48,
+        "fresh": 48,
+        "errors": 0
+      },
+      "bhol": {
+        "total": 100,
+        "fresh": 65,
+        "errors": 1,
+        "error": "https://www.bhol.co.il/: discovery HTTPError: HTTP Error 403: Forbidden"
+      },
+      "mag972": {
+        "total": 10,
+        "fresh": 0,
+        "errors": 0
+      },
+      "themarker": {
+        "total": 100,
+        "fresh": 57,
+        "errors": 0
+      },
+      "i24he": {
+        "total": 50,
+        "fresh": 50,
+        "errors": 0
+      },
+      "news1": {
+        "total": 100,
+        "fresh": 87,
+        "errors": 0
+      },
+      "aljazeera": {
+        "total": 100,
+        "fresh": 68,
+        "errors": 2,
+        "error": "https://www.aljazeera.com/xml/rss/all.xml: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certi; https://www.aljazeera.com/: discovery URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificat"
+      },
+      "mee": {
+        "total": 20,
+        "fresh": 20,
+        "errors": 0
+      },
+      "haaretz_en": {
+        "total": 100,
+        "fresh": 56,
+        "errors": 0
+      },
+      "cnn": {
+        "total": 30,
+        "fresh": 29,
+        "errors": 0
+      },
+      "wapo": {
+        "total": 17,
+        "fresh": 9,
+        "errors": 0
+      },
+      "npr": {
+        "total": 10,
+        "fresh": 6,
+        "errors": 0
+      },
+      "france24": {
+        "total": 30,
+        "fresh": 1,
+        "errors": 0
+      },
+      "almonitor": {
+        "total": 20,
+        "fresh": 20,
+        "errors": 0
+      },
+      "thenational": {
+        "total": 100,
+        "fresh": 66,
+        "errors": 0
+      },
+      "ynetnews": {
+        "total": 4,
+        "fresh": 0,
+        "errors": 0
+      },
+      "i24en": {
+        "total": 39,
+        "fresh": 20,
+        "errors": 0
+      },
+      "wsj": {
+        "total": 72,
+        "fresh": 22,
+        "errors": 0
+      },
+      "natreview": {
+        "total": 20,
+        "fresh": 8,
+        "errors": 0
+      },
+      "wexaminer": {
+        "total": 84,
+        "fresh": 40,
+        "errors": 0
+      },
+      "freebeacon": {
+        "total": 20,
+        "fresh": 3,
+        "errors": 0
+      }
+    }
+  }
+]

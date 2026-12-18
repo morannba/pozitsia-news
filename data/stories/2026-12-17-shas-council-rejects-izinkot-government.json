@@ -23,11 +23,11 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 7,
-    "c": 29,
-    "r": 64,
+    "l": 13,
+    "c": 27,
+    "r": 60,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 4,
       "right": 9
     }
@@ -191,10 +191,21 @@
       "published": "2026-12-15T21:27:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "שבוע ראשון לממשלת איזנקוט: איך צריך להתייחס לקלקולים? - פודקאסטים - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSGNxcG1JeHdUMjZYRTItRm1BcFNXUTYtN0hyTlYtd04tc1N1TzU1aUF2NEpqXzRlN0p0SkU0a3hGZ1EwaExYV0ZvbXFaU0NfcjZUQUZCUDV4TEZBM2pNTElyVGc2OTVBemFBZFdOMlFfRDFBUmF5c19XU2l6c2kzdk00TFBnN20zaDJfVjlpczRZNzhsX05xZ0JTZXNpanNrRnVJ",
+      "author": "",
+      "published": "2026-12-16T13:40:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-17T22:48",
-  "backfilled_at": "2026-12-17T22:48"
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }

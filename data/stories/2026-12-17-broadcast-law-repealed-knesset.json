@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 22,
+    "c": 56,
+    "r": 22,
     "count": {
       "left": 2,
-      "center": 4,
+      "center": 5,
       "right": 2
     }
   },
@@ -125,10 +125,21 @@
       "published": "2026-12-16T18:56:40+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "מחכים יותר משנה לטיפול: הרפורמה שמדאיגה את קלינאי התקשורת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966400",
+      "author": "",
+      "published": "2026-12-16T19:38:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-17T22:49",
-  "backfilled_at": "2026-12-17T22:49"
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }

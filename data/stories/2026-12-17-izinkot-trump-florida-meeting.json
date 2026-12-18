@@ -23,11 +23,11 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 22,
-    "c": 56,
-    "r": 22,
+    "l": 30,
+    "c": 50,
+    "r": 20,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 5,
       "right": 2
     }
@@ -136,10 +136,21 @@
       "published": "2026-12-17T16:23:42+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "nyt",
+      "title": "ראש הממשלה הישראלי צפוי לפגוש את טראמפ במאר-א-לאגו",
+      "title_orig": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+      "author": "",
+      "published": "2026-12-17T22:05:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-17T22:48",
-  "backfilled_at": "2026-12-17T22:48"
+  "updated_at": "2026-12-18T06:45",
+  "backfilled_at": "2026-12-18T06:45"
 }
