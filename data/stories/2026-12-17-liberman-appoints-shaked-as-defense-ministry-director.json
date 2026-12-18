@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 42,
-    "r": 33,
+    "l": 23,
+    "c": 46,
+    "r": 31,
     "count": {
       "left": 3,
-      "center": 5,
+      "center": 6,
       "right": 4
     }
   },
@@ -169,10 +169,21 @@
       "published": "2026-12-17T16:11:45+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "ליברמן ושקד כובשים את משרד הביטחון בדרך לכיבוש הליכוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/751149/",
+      "author": "",
+      "published": "2026-12-18T06:30:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T06:45",
-  "backfilled_at": "2026-12-18T06:45"
+  "updated_at": "2026-12-18T13:24",
+  "backfilled_at": "2026-12-18T13:24"
 }

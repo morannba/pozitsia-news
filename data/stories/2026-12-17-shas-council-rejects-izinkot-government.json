@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 13,
-    "c": 27,
-    "r": 60,
+    "l": 12,
+    "c": 32,
+    "r": 56,
     "count": {
       "left": 2,
-      "center": 4,
+      "center": 5,
       "right": 9
     }
   },
@@ -202,10 +202,21 @@
       "published": "2026-12-16T13:40:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "ממשלת איזנקוט: כך נראה השבוע הראשון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDellHR1VpMEM1THpsR1FMczV5VzFzU1cxZWc0ZEV6VngyaVprRFJsOWJXc0tzajFjTmgya0hkSXNQcVM3N2xBakJRbEs1aER4cnJRb0U4ZnFkbmw3OEQyS2xLVGVUb1JmMHRn",
+      "author": "",
+      "published": "2026-12-17T08:30:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-18T06:45",
-  "backfilled_at": "2026-12-18T06:45"
+  "updated_at": "2026-12-18T13:07",
+  "backfilled_at": "2026-12-18T13:07"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 38,
-    "c": 24,
-    "r": 38,
+    "l": 30,
+    "c": 40,
+    "r": 30,
     "count": {
       "left": 3,
-      "center": 2,
+      "center": 4,
       "right": 3
     }
   },
@@ -125,8 +125,32 @@
       "published": "2026-12-17T15:14:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הסכם \"משטרת עזה\", באישור ישראל: מאות פלסטינים יישלחו לאימונים במצרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bj1p5ubbxg",
+      "author": "",
+      "published": "2026-12-17T13:25:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "מצרים תאמן את 400 המתגייסים הראשונים לכוח משטרתי חדש ברצועת עזה",
+      "title_orig": "Egypt To Train First 400 Recruits For Gaza’s New Police Force, Source Tells I24NEWS",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdjMxVEdXRWVtY3BxNjRfdFVpbkROZmZVamdDTHZEQ1FzOVcyczZmTEZFTHBMb0xNSW9LNThBN3M1NnFQbzZfY1dsVnRhZnhobmFfcU9uTVU4aWxhX1NnUG0ydmlUQnltY2tmYVd6N3ZrZVQydTZ2ZDlvRnVILXU2SUF3RDBzLWNxYW5aVklzZzE1QnN2MU56aWxCS21PYjJ1QmFuTlRSSklNQk1BMDBDTGVOV2tudndTdVJCNGRvN2Y2aWRndUxKREl3MnY1SEx4ZDRLYURoSFF3S0VZLW5faUs5clI0RDdKSXc",
+      "author": "",
+      "published": "2026-12-17T18:56:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-18T13:07",
+  "backfilled_at": "2026-12-18T13:07"
 }

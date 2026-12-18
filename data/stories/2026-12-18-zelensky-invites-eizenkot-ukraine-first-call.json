@@ -21,11 +21,11 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 25,
+    "l": 40,
     "c": 0,
-    "r": 75,
+    "r": 60,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 0,
       "right": 3
     }
@@ -79,8 +79,21 @@
       "published": "2026-12-17T18:09:00+00:00",
       "angle": "הסרוגים מדגישים את הניסיון הצבאי של אייזנקוט ואת הערכת זלנסקי.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט שוחח עם זלנסקי; נשיא אוקראינה: \"הוא מבין היטב מה מתרחש אצלנו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-8573-d04e-adbf-c57ba6cd0000",
+      "author": "",
+      "published": "2026-12-17T19:57:46+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-18T12:40",
+  "backfilled_at": "2026-12-18T12:40"
 }

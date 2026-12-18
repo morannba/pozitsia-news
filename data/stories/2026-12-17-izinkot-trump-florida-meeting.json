@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 30,
-    "c": 50,
-    "r": 20,
+    "l": 27,
+    "c": 46,
+    "r": 27,
     "count": {
       "left": 3,
       "center": 5,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -147,10 +147,21 @@
       "published": "2026-12-17T22:05:02+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "לקראת הפגישה: אלו הדרישות של איזנקוט לטראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101018987-לקראת-הפגישה-אלו-הדרישות-של-איזנקוט",
+      "author": "",
+      "published": "2026-12-15T16:02:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T06:45",
-  "backfilled_at": "2026-12-18T06:45"
+  "updated_at": "2026-12-18T13:24",
+  "backfilled_at": "2026-12-18T13:24"
 }

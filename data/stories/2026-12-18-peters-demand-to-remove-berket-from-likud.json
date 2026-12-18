@@ -29,7 +29,7 @@
     "count": {
       "left": 0,
       "center": 0,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -81,8 +81,21 @@
       "published": "2026-12-17T19:56:45+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "ניר ברקת תוקף את דוד פטר: \"מי שלח אותך?\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146429",
+      "author": "",
+      "published": "2026-12-17T19:53:41+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-18T13:07",
+  "backfilled_at": "2026-12-18T13:07"
 }

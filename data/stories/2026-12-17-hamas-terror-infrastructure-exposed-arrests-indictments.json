@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 45,
-    "r": 55,
+    "c": 42,
+    "r": 58,
     "count": {
       "left": 0,
       "center": 5,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -158,10 +158,21 @@
       "published": "2026-12-17T16:02:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "\"דבר גדול עומד להתרחש\": כך תכנן בכיר חמאס מתקפה ביו\"ש מתוך הכלא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/hamas-west-bank-attack-plan-prison-qatawi",
+      "author": "",
+      "published": "2026-12-18T06:39:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T06:45",
-  "backfilled_at": "2026-12-18T06:45"
+  "updated_at": "2026-12-18T12:40",
+  "backfilled_at": "2026-12-18T13:24"
 }

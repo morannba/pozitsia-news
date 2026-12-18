@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 9,
-    "c": 36,
-    "r": 55,
+    "l": 8,
+    "c": 42,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 4,
+      "center": 5,
       "right": 6
     }
   },
@@ -158,10 +158,21 @@
       "published": "2026-12-17T05:00:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שר הביטחון ליברמן החליט למנות את איילת שקד למנכ\"לית משרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aWkZCcXpmQXNwOFRyWHhlbWlnQ0lrSXFxNnVXRnc0cTBTZXVtaXhIemZHZlNsUnNXVk5neUhfMVZFbml6MEhIclZfOUt1ampUakRONE51b29ON3RfZHQ0Y1BIQXBWdTQ",
+      "author": "",
+      "published": "2026-12-17T06:00:39+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T06:45",
-  "backfilled_at": "2026-12-18T06:45"
+  "updated_at": "2026-12-18T13:24",
+  "backfilled_at": "2026-12-18T13:24"
 }
