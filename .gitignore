@@ -6,3 +6,4 @@ data/drafts/
 data/rejected/
 *.tmp
 .DS_Store
+reports/*-draft.*

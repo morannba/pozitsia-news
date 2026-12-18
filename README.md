@@ -24,6 +24,7 @@ python3 -m pozitsia.daily           # run the morning job now
 python3 -m pozitsia.analysis        # weekly analysis draft
 python3 -m pozitsia.review          # approval screen on localhost:8765
 python3 -m pozitsia.build           # rebuild docs/ from data/
+python3 -m pozitsia.report 2026-12  # monthly "who covered what" report -> reports/2026-12.html
 bash scripts/setup_mac.sh           # one-time: schedule 06:30 + keep approval screen running
 ```
 Standard-library Python only (3.9+). Settings: `config/settings.json`.
