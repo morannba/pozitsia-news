@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 30,
-    "c": 40,
-    "r": 30,
+    "l": 36,
+    "c": 37,
+    "r": 27,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 4,
       "right": 3
     }
@@ -147,10 +147,21 @@
       "published": "2026-12-17T18:56:11+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "מצרים תכשיר אלפי שוטרים פלסטינים לעזה, טרם נקבע מתי יוצבו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713490/",
+      "author": "",
+      "published": "2026-12-18T11:52:23+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-18T13:07",
-  "backfilled_at": "2026-12-18T13:07"
+  "updated_at": "2026-12-18T19:53",
+  "backfilled_at": "2026-12-18T19:53"
 }

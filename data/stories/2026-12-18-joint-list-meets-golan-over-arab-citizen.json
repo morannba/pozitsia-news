@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-18-joint-list-meets-golan-over-arab-citizen",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-18",
+  "created": "2026-12-18T19:56",
+  "title": "הרשימה המשותפת נפגשה עם השר גולן לדיון על ביטחון האזרחים הערבים",
+  "tag": "פוליטי · חברה",
+  "arena": "ישראל",
+  "summary_center": "יושב הראש של הרשימה המשותפת, יוסף ג'בארין, האשים את ראש הממשלה לשעבר בנימין נתניהו בהסתה. הרשימה המשותפת נפגשה עם השר לביטחון פנים יאיר גולן לדיון דחוף בנושא הביטחון האישי של האזרחים הערבים. הפגישה כללה דיון בסוגיות כמו גזענות, אלימות מתנחלים ותקציבי רשויות מקומיות.",
+  "summary_left": "",
+  "summary_right": "",
+  "summary_center_frame": "מקורות המרכז מדווחים על הפגישה בין הרשימה המשותפת לשר גולן, תוך ציטוט האשמות של יוסף ג'בארין כלפי נתניהו.",
+  "common": "כל המקורות מדווחים על פגישה דחופה בין הנהגת הרשימה המשותפת לבין השר יאיר גולן, ועל האשמות של יו״ר הרשימה המשותפת כנגד בנימין נתניהו.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יוסף ג'בארין",
+    "בנימין נתניהו",
+    "יאיר גולן",
+    "הרשימה המשותפת",
+    "ישראל",
+    "הכנסת"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 80,
+    "r": 20,
+    "count": {
+      "left": 0,
+      "center": 4,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://image-resizer-walla.walla.cloud/image/2026/12/1/images/1796235940427_walla-media-picture_2918x1945.webp?crop_w=1&crop_y=0.029254&crop_x=0&aspectRatio=16%3A9&width=1200&quality=75",
+    "credit": "וואלה",
+    "credit_link": "https://www.walla.co.il/news/israel/383966662"
+  },
+  "sources": [
+    {
+      "source": "walla",
+      "title": "יו\"ר הרשימה המשותפת תוקף את נתניהו: \"איים להבעיר את המדינה והוא גם מקיים בשטח\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966662",
+      "author": "",
+      "published": "2026-12-18T16:02:07+00:00",
+      "angle": "מדווח על האשמות של יו״ר הרשימה המשותפת כלפי נתניהו ועל הפגישה עם השר גולן.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "יו\"ר הרשימה המשותפת ג'בארין: \"נתניהו מכשיר את הקרקע לשפיכות דמים, אני חושש ממלחמת אזרחים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ25qYUhaS2poNW5Ba29kX2JVYkRVVDJDUElXUEdTVy1ycXBVUXVBNVlLaEYzcUJwcy1Zbi1GWndFQnpVZ05naTFycjFRMEEzTW9pSHpadG9WOWhuanA5RHI3UG05dURDdDZGZUJYQjJ2VkhneW1tTXA3ZlRFcl83Sm5R?oc=5",
+      "author": "",
+      "published": "2026-12-18T15:43:39+00:00",
+      "angle": "מציג את דברי ג'בארין על הסתה וחשש ממלחמת אזרחים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "הרשימה המשותפת נפגשה באופן דחוף עם שר הפנים גולן: \"לדיון דחוף על הביטחון האישי של האזרחים הערבים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400076",
+      "author": "",
+      "published": "2026-12-18T14:23:14+00:00",
+      "angle": "מדווח על הפגישה בין הרשימה המשותפת לשר גולן.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "הדרישה של הרשימה המשותפת מאיזנקוט - בתמורה לרשת ביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/joint-list-demands-from-eisenkot-safety-net",
+      "author": "i24NEWS",
+      "published": "2026-12-17T18:49:33+00:00",
+      "angle": "מציג את הדרישה של הרשימה המשותפת מאיזנקוט בתמורה לרשת ביטחון.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "התמורה לרשת הביטחון: הדרישה החדשה של הרשימה המשותפת מאיזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwT0ZVRVpNaG5EOW80VVJTdE0zcEFybzVfUHM4Q1NFdFlmRVNrbTFkR3JuTktEem1aRVdwVEJ2ZzhvOHNjMW1vWnFBSQ?oc=5",
+      "author": "",
+      "published": "2026-12-17T19:28:00+00:00",
+      "angle": "לא זמין.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-18T20:00",
+  "auto": true
+}

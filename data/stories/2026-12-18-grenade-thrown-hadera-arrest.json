@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-18-grenade-thrown-hadera-arrest",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-18",
+  "created": "2026-12-18T19:55",
+  "title": "השלכת מטען סמוך לבית ולמסגד בחדרה: קטין נעצר",
+  "tag": "ביטחון · חדרה",
+  "arena": "ישראל",
+  "summary_center": "מטען חבלה הועבר סמוך לבית מגורים ומסגד בשכונת קלרין בחדרה. לא היו נפגעים, ונעצר קטין בחשד להשלכת המטען. הרקע הפלילי.",
+  "summary_left": "הארץ מציינת כי הבניין שבו מתגוררים הערבים מאוכלס על ידי אזרחים חלקם מעורבים בפעילות עבריינית, וכי בתחילה נבדק החשד לרקע לאומני.",
+  "summary_right": "ישראל היום מציין שהבית שייך למשפחה ערבית ותיקה המתגוררת בעיר משנות ה-50. כיכר השבת מדווחת על טענה של בני המשפחה לפיה המעשה בוצע על רקע גזעני.",
+  "summary_center_frame": "i24NEWS מציין שב”כ היה מעורב בחקירה. ynet מביא ציטוט של עלי שומלי שאמר כי המשפחה מקיימת יחסים טובים עם שכניה, ו-ynet מציין שהרקע הפלילי מסתמן. וואלה מדגיש שהמשטרה חוקרת את כל כיווני החקירה.",
+  "common": "כל המקורות מדווחים על השלכת מטען, היעדר נפגעים, מעצרו של קטין והרקע הפלילי לחקירה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חדרה",
+    "שב\"כ",
+    "המשטרה",
+    "קלרין",
+    "מסגד",
+    "משפחת שומלי"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 12,
+    "c": 63,
+    "r": 25,
+    "count": {
+      "left": 1,
+      "center": 5,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-8865-deb3-adbe-cce5d58c0000/14/6c/d5eb21b2479cb28de7fac7c73ae9/625034-5.jpg?precrop=2400,1395,x0,y102&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/000001a2-8865-deb3-adbe-cce5d58c0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "מטען הושלך ליד בית שבו מתגוררים ערבים בחדרה, שב\"כ מעורב בחקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/000001a2-8865-deb3-adbe-cce5d58c0000",
+      "author": "עדי חשמונאי",
+      "published": "2026-12-18T09:21:51+00:00",
+      "angle": "מציינת את מעורבותם של ערבים בפעילות עבריינית בבניין.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מטען הושלך לעבר בית של משפחה ערבית בחדרה, קטין נעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/shin-bet-probes-explosive-thrown-arab-family",
+      "author": "i24NEWS",
+      "published": "2026-12-18T13:26:28+00:00",
+      "angle": "מתמקדת בחקירה ובמעצר הקטין תוך ציון היעדר נפגעים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "נעצר חשוד בהשלכת המטען בחדרה, המשטרה: הרקע - סכסוך פלילי שקדם לאירוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ryiagkzwmg",
+      "author": "",
+      "published": "2026-12-18T13:24:47+00:00",
+      "angle": "מדגישה את הרקע הפלילי ומביאה דברי תושב המקום על יחסיו הטובים עם השכנים.",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "מטען הושלך לעבר בית מגורים ומסגד בחדרה: קטין נעצר - הרקע פלילי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966633",
+      "author": "",
+      "published": "2026-12-18T10:35:04+00:00",
+      "angle": "מתמקדת בחשד לרקע לאומני ומביאה את דברי בן המשפחה על היחסים הטובים עם השכנים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "מטען חבלה הושלך סמוך לבית בחדרה, המשטרה ושב\"כ חוקרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400010",
+      "author": "",
+      "published": "2026-12-18T09:54:25+00:00",
+      "angle": "מתארת את האירוע כחלק משרשרת אירועים קודמים בעיר.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "מטען חבלה הושלך הלילה לבית משפחה ערבית בחדרה, ללא נפגעים; שב\"כ חוקר חשד למניע לאומני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Pd0NZeEtCU2ZJQVo0ZWRQdFpTeUg5cWFwUmMtY0xQVkRQN1B3UWpXMGxMM2pYU0Y4WFBFWDNEM2tiZnlJdk9heldvUDRscUVkWmVCdVltVFRkSlZZbXgwcTJVbUI?oc=5",
+      "author": "",
+      "published": "2026-12-18T08:39:10+00:00",
+      "angle": "מדגישה את החשד למניע לאומני בחקירה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "תיעוד: מטען הושלך לעבר בית מגורים של משפחה ערבית בחדרה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22093571",
+      "author": "אבי כהן",
+      "published": "2026-12-18T09:16:49+00:00",
+      "angle": "מתארת את האירוע ומציינת כי המשפחה מתגוררת בעיר כבר עשרות שנים.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מטען הושלך סמוך לבתי משפחה ערבית בחדרה; המשטרה ושב״כ פתחו בחקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/hadera-explosive-device-arab-family-home",
+      "author": "כיכר השבת",
+      "published": "2026-12-18T08:40:01+00:00",
+      "angle": "מציגה את טענת בני המשפחה לפיה המטען הועלה על ידי שלושה צעירים יהודים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-18T20:00",
+  "auto": true
+}

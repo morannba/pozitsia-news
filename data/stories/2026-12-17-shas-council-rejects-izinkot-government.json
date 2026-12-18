@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 12,
-    "c": 32,
-    "r": 56,
+    "l": 15,
+    "c": 40,
+    "r": 45,
     "count": {
-      "left": 2,
-      "center": 5,
+      "left": 3,
+      "center": 8,
       "right": 9
     }
   },
@@ -213,10 +213,54 @@
       "published": "2026-12-17T08:30:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "פחות משבוע לממשלת איזנקוט: קודמה בניית יותר מאלף דירות בבנימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966351",
+      "author": "",
+      "published": "2026-12-16T14:55:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "יו\"ר עוצמה יהודית איתמר בן גביר בהפגנה בבאר שבע: \"נעשה לממשלת איזנקוט קפלן על סטרואידים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399874",
+      "author": "",
+      "published": "2026-12-17T18:23:54+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "החבירה לממשלת איזנקוט עשויה לסמן את קץ ההגמוניה הליטאית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-18/ty-article/.premium/000001a2-8595-d04e-adbf-c59f18270000",
+      "author": "",
+      "published": "2026-12-18T04:00:14+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "ממשלת איזנקוט מאמצת את גרירת הרגליים של קודמתה מול בג\"ץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/751156/",
+      "author": "",
+      "published": "2026-12-18T10:00:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-18T13:07",
-  "backfilled_at": "2026-12-18T13:07"
+  "updated_at": "2026-12-18T19:53",
+  "backfilled_at": "2026-12-18T19:53"
 }

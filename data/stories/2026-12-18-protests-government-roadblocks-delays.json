@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 11,
+    "c": 45,
+    "r": 44,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 3
+      "center": 4,
+      "right": 4
     }
   },
   "image": {
@@ -103,10 +103,43 @@
       "published": "2026-12-17T18:25:12+00:00",
       "angle": "הכתבה מדגישה את המחאה נגד הממשלה הנשענת על מפלגות ערביות ודיווחת על שימוש במכת\"זית.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "כל הכבישים שנחסמו במהלך הפגנות הימין נפתחו מחדש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146431",
+      "author": "",
+      "published": "2026-12-17T20:11:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "מחאות הימין ברחבי ישראל: אלו הכבישים החסומים לתנועה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399876",
+      "author": "",
+      "published": "2026-12-17T18:26:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "חודשו הפגנות הימין ברחבי הארץ: חשוד בתקיפת נהג נעצר בירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVlpMaS1hWUlacmJIalE2OGhTdTl3QllMblBQd2VmbGo3M29QYnBZRU1SaHhubl85VUk4UXZvRWo1ZE9qQ1M0SFJRY3lOd1R0YnFrdFZmSkhZVE0wMFhuUmowb09FYWhIb3lRdDZaRlZRWlE",
+      "author": "",
+      "published": "2026-12-17T18:15:39+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-18T13:07",
-  "backfilled_at": "2026-12-18T13:07"
+  "updated_at": "2026-12-18T19:52",
+  "backfilled_at": "2026-12-18T19:52"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 23,
-    "c": 46,
-    "r": 31,
+    "l": 21,
+    "c": 43,
+    "r": 36,
     "count": {
       "left": 3,
       "center": 6,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -180,10 +180,21 @@
       "published": "2026-12-18T06:30:02+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "שר הביטחון ליברמן נפגש עם מפקד סנטקום בראד קופר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2789279/",
+      "author": "",
+      "published": "2026-12-17T17:46:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T13:24",
-  "backfilled_at": "2026-12-18T13:24"
+  "updated_at": "2026-12-18T19:53",
+  "backfilled_at": "2026-12-18T19:53"
 }

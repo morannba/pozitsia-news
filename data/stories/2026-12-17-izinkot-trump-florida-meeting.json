@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 27,
-    "c": 46,
-    "r": 27,
+    "l": 25,
+    "c": 42,
+    "r": 33,
     "count": {
       "left": 3,
       "center": 5,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -158,10 +158,21 @@
       "published": "2026-12-15T16:02:21+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "טראמפ לקראת הפגישה עם איזנקוט: ייתכן שנכריע על המשך המלחמה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uQ2RCamRNVGFrUFd3MWFwT0hwSlFWb2YwT1FzbUtFTXdEZ2VfWWc3VTNheWJCOVUxRFpxMlgtZG5ZVklBMEpDN0pnSnRkOWkwMjZSdXgzbV8zQVZ1Nm5hTV83ekpVdUM1YnFEMw",
+      "author": "",
+      "published": "2026-12-15T16:36:40+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T13:24",
-  "backfilled_at": "2026-12-18T13:24"
+  "updated_at": "2026-12-18T19:53",
+  "backfilled_at": "2026-12-18T19:53"
 }

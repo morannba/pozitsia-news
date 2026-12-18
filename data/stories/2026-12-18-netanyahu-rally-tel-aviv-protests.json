@@ -24,12 +24,12 @@
   "disagreement": 5,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 3
+      "center": 2,
+      "right": 4
     }
   },
   "image": {
@@ -81,8 +81,32 @@
       "published": "2026-12-18T07:38:26+00:00",
       "angle": "מתאר את ההשתתפות של נתניהו כאירוע מאובטח.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "עם אבטחה מוגברת בשל נאום נתניהו: הרחובות שייחסמו בהפגנת הימין מחר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22093779",
+      "author": "",
+      "published": "2026-12-18T10:18:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "לאחר \"סידורי אבטחה מחמירים\": נתניהו יגיע להפגנת הימין במוצ\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WalJjZjVvaWsycnhpMDk5RWFmeU5MVHQ5MG81NnJaWVRTUTZiNXdQYWxGZzE0a2VZSzdQa0g0MXAyQXFtSVBJNDJlX1B6MV9KWkRXVUVrM2hkU3JOeURKTkIzMDNBTXFmY1YxUnhJa3Q",
+      "author": "",
+      "published": "2026-12-18T07:13:59+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T14:58",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-18T19:53",
+  "backfilled_at": "2026-12-18T19:53"
 }

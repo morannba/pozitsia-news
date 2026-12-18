@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-18-izencot-pledges-no-retreat-gaza",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-18",
+  "created": "2026-12-18T19:59",
+  "title": "איזנקוט לתושבי עוטף: לא ניסוג מהקו הצהוב, מחויבים לפירוק חמאס",
+  "tag": "פוליטיקה · ביטחון",
+  "arena": "עזה",
+  "summary_center": "ראש הממשלה גדי איזנקוט הבהיר לראשי הרשויות בעוטף עזה כי ישראל לא תיסוג מהקו הצהוב, התחייב לפירוק חמאס והדגיש מחויבות לתוכנית 20 הנקודות של נשיא ארה\"ב דונלד טראמפ. הפגישה תוכננה לשדרות אך הועברה לשער הנגב בעקבות ביקורת ברשת.",
+  "summary_left": "",
+  "summary_right": "האירוע לווה בהפגנת מחאה מחוץ למקום, כאשר מפגינים טענו כי הממשלה שקר ומרמה. יוני ממו, ראש מועצת שדות הנגב, הביע דאגה מהפרסומים על הקלות בתנאי כליאת המחבלים.",
+  "summary_center_frame": "הכתבות מתמקדות בהצהרותיו של איזנקוט לגבי המשך מדיניות הממשלה בעזה ובהתחייבות לתוכנית טראמפ, תוך ציון שינוי מיקום הפגישה עקב מחאה.",
+  "common": "כל המקורות מדווחים על ההצהרה של איזנקוט לפיה ישראל לא תיסוג מהקו הצהוב ועל מחויבותו לפירוק חמאס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "דונלד טראמפ",
+    "חמאס",
+    "עזה",
+    "שדרות",
+    "שער הנגב"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://image-resizer-walla.walla.cloud/image/2026/12/2/images/1796945156154_walla-media-picture_2048x1366.webp?crop_w=1&crop_y=0&crop_x=0&aspectRatio=16%3A9&width=1200&quality=75",
+    "credit": "וואלה",
+    "credit_link": "https://www.walla.co.il/news/israel/383966640"
+  },
+  "sources": [
+    {
+      "source": "walla",
+      "title": "לקראת הפגישה עם טראמפ: רה\"מ איזנקוט מבהיר - לא ניסוג מהקו הצהוב בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966640",
+      "author": "",
+      "published": "2026-12-18T11:48:26+00:00",
+      "angle": "הכתבה מציגה את ההצהרות של איזנקוט כחלק מהמשכיות מדיניות הממשלה בעזה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "רה\"מ איזנקוט נפגש עם ראשי המועצות בעוטף: \"לא ניסוג מהקו הצהוב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NS1FqeHF0RElENTIxc3doZGw5LURwbWxadi1UR2M5dEV5bjhuNFFwT1NqdDBURGpIbHdqY1Y1NU9tbUsxY2YxQnB1RDE3a0Nuc1lWRmw2SG1TdGM1al9BYlA2anhjV1k?oc=5",
+      "author": "",
+      "published": "2026-12-18T11:30:36+00:00",
+      "angle": "הכתבה מתמקדת בהצהרותיו של איזנקוט ושינוי מיקום הפגישה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט לראשי רשויות בעוטף: \"מחויב לפירוז הרצועה, לא ניסוג מהקו הצהוב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22093913",
+      "author": "הודיה בושרי",
+      "published": "2026-12-18T10:33:59+00:00",
+      "angle": "הכתבה מדגישה את המחאה נגד הממשלה ואת הדאגה של ראש מועצת שדות הנגב בנוגע לתנאי כליאת המחבלים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-18T20:00",
+  "auto": true
+}

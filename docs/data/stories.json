@@ -1,5 +1,243 @@
 [
  {
+  "id": "2026-12-18-izencot-pledges-no-retreat-gaza",
+  "date": "2026-12-18",
+  "url": "https://pozitsia.co.il/story/2026-12-18-izencot-pledges-no-retreat-gaza.html",
+  "title": "איזנקוט לתושבי עוטף: לא ניסוג מהקו הצהוב, מחויבים לפירוק חמאס",
+  "tag": "פוליטיקה · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "דונלד טראמפ",
+   "חמאס",
+   "עזה",
+   "שדרות",
+   "שער הנגב"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "ראש הממשלה גדי איזנקוט הבהיר לראשי הרשויות בעוטף עזה כי ישראל לא תיסוג מהקו הצהוב, התחייב לפירוק חמאס והדגיש מחויבות לתוכנית 20 הנקודות של נשיא ארה\"ב דונלד טראמפ. הפגישה תוכננה לשדרות אך הועברה לשער הנגב בעקבות ביקורת ברשת.",
+  "frames": {
+   "left": "",
+   "right": "האירוע לווה בהפגנת מחאה מחוץ למקום, כאשר מפגינים טענו כי הממשלה שקר ומרמה. יוני ממו, ראש מועצת שדות הנגב, הביע דאגה מהפרסומים על הקלות בתנאי כליאת המחבלים."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966640",
+    "published": "2026-12-18T11:48:26+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NS1FqeHF0RElENTIxc3doZGw5LURwbWxadi1UR2M5dEV5bjhuNFFwT1NqdDBURGpIbHdqY1Y1NU9tbUsxY2YxQnB1RDE3a0Nuc1lWRmw2SG1TdGM1al9BYlA2anhjV1k?oc=5",
+    "published": "2026-12-18T11:30:36+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22093913",
+    "published": "2026-12-18T10:33:59+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-18-izinkot-condemns-protests-announces-hamas-dismantling-plan",
+  "date": "2026-12-18",
+  "url": "https://pozitsia.co.il/story/2026-12-18-izinkot-condemns-protests-announces-hamas-dismantling-plan.html",
+  "title": "איזנקוט גינה אלימות בהפגנות והודיע על תוכנית לפירוק חמאס",
+  "tag": "פוליטיקה · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "לימור סון הר-מלך",
+   "חמאס",
+   "ישראל",
+   "רצועת עזה",
+   "מח"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "ראש הממשלה גדי איזנקוט גינה אלימות בהפגנות והודיע על תוכנית להשלמת פירוק חמאס. הוא התייחס לפגיעה בחברת הכנסת לימור סון הר-מלך, שנדחפה בידי שוטר במחאה בירושלים וסובלת משבר ביד.",
+  "frames": {
+   "left": "הכתבות מציינות כי איזנקוט קרא להרגעת הרוחות והודיע על מחויבותו לשמירה על זכות ההפגנה, תוך גינוי 'מסע ציד אלים נגד אזרחי ישראל הערבים'.",
+   "right": "הכתבה בישראל היום מתמקדת בהודעה של איזנקוט לפיה הממשלה תגבש תוכנית להשלמת פירוק חמאס, למרות מחויבות להסכמים קודמים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713552/",
+    "published": "2026-12-18T15:07:23+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-87d9-de99-a1bb-87f9fbea0000",
+    "published": "2026-12-18T06:32:19+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1400064",
+    "published": "2026-12-18T13:36:49+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81UHp3VGViSnFCRlZ5UXI1VlpwT21jaF9wQnVOS2V5YUdFU1NlRGNocEp4VmRacUpMN2xjY2VNc1UxeWh0Z253b3drcjM4UlNRV2Z6VXlpZWhDeDlVc1plYkxGNWM4eDk2YlREcHpn?oc=5",
+    "published": "2026-12-18T06:18:55+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22094618",
+    "published": "2026-12-18T13:42:18+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-18-joint-list-meets-golan-over-arab-citizen",
+  "date": "2026-12-18",
+  "url": "https://pozitsia.co.il/story/2026-12-18-joint-list-meets-golan-over-arab-citizen.html",
+  "title": "הרשימה המשותפת נפגשה עם השר גולן לדיון על ביטחון האזרחים הערבים",
+  "tag": "פוליטי · חברה",
+  "entities": [
+   "יוסף ג'בארין",
+   "בנימין נתניהו",
+   "יאיר גולן",
+   "הרשימה המשותפת",
+   "ישראל",
+   "הכנסת"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 4,
+   "right": 1
+  },
+  "summary": "יושב הראש של הרשימה המשותפת, יוסף ג'בארין, האשים את ראש הממשלה לשעבר בנימין נתניהו בהסתה. הרשימה המשותפת נפגשה עם השר לביטחון פנים יאיר גולן לדיון דחוף בנושא הביטחון האישי של האזרחים הערבים. הפגישה כללה דיון בסוגיות כמו גזענות, אלימות מתנחלים ותקציבי רשויות מקומיות.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966662",
+    "published": "2026-12-18T16:02:07+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ25qYUhaS2poNW5Ba29kX2JVYkRVVDJDUElXUEdTVy1ycXBVUXVBNVlLaEYzcUJwcy1Zbi1GWndFQnpVZ05naTFycjFRMEEzTW9pSHpadG9WOWhuanA5RHI3UG05dURDdDZGZUJYQjJ2VkhneW1tTXA3ZlRFcl83Sm5R?oc=5",
+    "published": "2026-12-18T15:43:39+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1400076",
+    "published": "2026-12-18T14:23:14+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/joint-list-demands-from-eisenkot-safety-net",
+    "published": "2026-12-17T18:49:33+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwT0ZVRVpNaG5EOW80VVJTdE0zcEFybzVfUHM4Q1NFdFlmRVNrbTFkR3JuTktEem1aRVdwVEJ2ZzhvOHNjMW1vWnFBSQ?oc=5",
+    "published": "2026-12-17T19:28:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-18-grenade-thrown-hadera-arrest",
+  "date": "2026-12-18",
+  "url": "https://pozitsia.co.il/story/2026-12-18-grenade-thrown-hadera-arrest.html",
+  "title": "השלכת מטען סמוך לבית ולמסגד בחדרה: קטין נעצר",
+  "tag": "ביטחון · חדרה",
+  "entities": [
+   "חדרה",
+   "שב\"כ",
+   "המשטרה",
+   "קלרין",
+   "מסגד",
+   "משפחת שומלי"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 5,
+   "right": 2
+  },
+  "summary": "מטען חבלה הועבר סמוך לבית מגורים ומסגד בשכונת קלרין בחדרה. לא היו נפגעים, ונעצר קטין בחשד להשלכת המטען. הרקע הפלילי.",
+  "frames": {
+   "left": "הארץ מציינת כי הבניין שבו מתגוררים הערבים מאוכלס על ידי אזרחים חלקם מעורבים בפעילות עבריינית, וכי בתחילה נבדק החשד לרקע לאומני.",
+   "right": "ישראל היום מציין שהבית שייך למשפחה ערבית ותיקה המתגוררת בעיר משנות ה-50. כיכר השבת מדווחת על טענה של בני המשפחה לפיה המעשה בוצע על רקע גזעני."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/000001a2-8865-deb3-adbe-cce5d58c0000",
+    "published": "2026-12-18T09:21:51+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/shin-bet-probes-explosive-thrown-arab-family",
+    "published": "2026-12-18T13:26:28+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ryiagkzwmg",
+    "published": "2026-12-18T13:24:47+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966633",
+    "published": "2026-12-18T10:35:04+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1400010",
+    "published": "2026-12-18T09:54:25+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Pd0NZeEtCU2ZJQVo0ZWRQdFpTeUg5cWFwUmMtY0xQVkRQN1B3UWpXMGxMM2pYU0Y4WFBFWDNEM2tiZnlJdk9heldvUDRscUVkWmVCdVltVFRkSlZZbXgwcTJVbUI?oc=5",
+    "published": "2026-12-18T08:39:10+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22093571",
+    "published": "2026-12-18T09:16:49+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/hadera-explosive-device-arab-family-home",
+    "published": "2026-12-18T08:40:01+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-18-gaza-militia-chief-calls-for-exclusion-of",
   "date": "2026-12-18",
   "url": "https://pozitsia.co.il/story/2026-12-18-gaza-militia-chief-calls-for-exclusion-of.html",
@@ -62,8 +300,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 3
+   "center": 2,
+   "right": 4
   },
   "summary": "יו\"ר האופוזיציה בנימין נתניהו צפוי לנאום בהפגנת ימין שתתקיים במוצאי שבת בתל אביב, סמוך לצומת בגין. ההפגנה מגיעה לאחר שבוע של מחאות ברחבי הארץ ועל רקע תקיפות של מפגינים ועיתונאים.",
   "frames": {
@@ -94,6 +332,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700808",
     "published": "2026-12-18T07:38:26+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22093779",
+    "published": "2026-12-18T10:18:40+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WalJjZjVvaWsycnhpMDk5RWFmeU5MVHQ5MG81NnJaWVRTUTZiNXdQYWxGZzE0a2VZSzdQa0g0MXAyQXFtSVBJNDJlX1B6MV9KWkRXVUVrM2hkU3JOeURKTkIzMDNBTXFmY1YxUnhJa3Q",
+    "published": "2026-12-18T07:13:59+00:00"
    }
   ]
  },
@@ -157,7 +407,7 @@
   "coverage": {
    "left": 2,
    "center": 0,
-   "right": 3
+   "right": 4
   },
   "summary": "נשיא אוקראינה ולדימיר זלנסקי שוחח עם ראש הממשלה גדי איזנקוט והזמין אותו לביקור באוקראינה. זלנסקי הדגיש את החשיבות של שיתוף פעולה בין מדינות חזקות בתחום הביטחוני.",
   "frames": {
@@ -194,6 +444,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-8573-d04e-adbf-c57ba6cd0000",
     "published": "2026-12-17T19:57:46+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JaUZPVTA3ZHJpYzJ4MFJaQWNEOVBMMmt0VU1tX1hpc25kZFdIZkRtd0xIVXA0NndmNDFXS09za21JZmZjVDlRY1E5dw",
+    "published": "2026-12-16T11:21:00+00:00"
    }
   ]
  },
@@ -201,7 +457,7 @@
   "id": "2026-12-18-peters-demand-to-remove-berket-from-likud",
   "date": "2026-12-18",
   "url": "https://pozitsia.co.il/story/2026-12-18-peters-demand-to-remove-berket-from-likud.html",
-  "title": "פטר דורש להדיח את ברקת מהליכוד, ברקת הגיב בחריפות",
+  "title": "דרישה להדיח את ניר ברקת מהליכוד עוררה סערה",
   "tag": "פוליטי · ליכוד",
   "entities": [
    "דוד פטר",
@@ -209,20 +465,32 @@
    "בנימין נתניהו",
    "ליכוד",
    "גדי איזנקוט",
-   "כנסת ישראל"
+   "ישראל ביתנו"
   ],
-  "disagreement": 4,
+  "disagreement": 5,
   "coverage": {
    "left": 0,
-   "center": 0,
+   "center": 2,
    "right": 5
   },
-  "summary": "ח”כ דוד פטר פנה לבית הדין של הליכוד בדרישה להדיח את ח”כ ניר ברקת משורות המפלגה, בעקבות ביקורת שהשמיע נגד בנימין נתניהו והיעדרו מהצבעה על השבעת ממשלת איזנקוט. ברקת השיב לפטר בחריפות באמצעות חשבון ה-X שלו.",
+  "summary": "חברי הכנסת שלמה קרעי, אלמוג כהן ודוד פטר דורשים לבטל את חברותו של ניר ברקת בליכוד בעקבות ביקורתו על יו\"ר הליכוד בנימין נתניהו והיעדרותו מהצבעה על הקמת ממשלת איזנקוט. ברקת השיב לפטר וטען \"מי שלח אותך?\", תוך תקיפת מדיניות ההנהגה.",
   "frames": {
    "left": "",
-   "right": "מקורות ימין מתמקדים בעימות הפנימי בליכוד, ומציגים את הדרישה להדיח את ברקת כביטוי למאבק בין גורמים שונים במפלגה. הם מדגישים את התגובה החריפה של ברקת לפטר."
+   "right": "מקורות ימין מתמקדים בעימות בין דוד פטר לניר ברקת, ומציגים את הדרישה להדיח את ברקת כתוצאה מבקרה על נתניהו. חלק מהמקורות מציינים כי חברי הכנסת מישראל ביתנו מקדמים הצעת חוק שתאפשר להתפצל מסיעה."
   },
   "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966638",
+    "published": "2026-12-18T11:17:01+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjy1h8fwxg",
+    "published": "2026-12-18T07:33:53+00:00"
+   },
    {
     "outlet": "israelhayom",
     "lean": "right",
@@ -272,8 +540,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 3
+   "center": 4,
+   "right": 4
   },
   "summary": "התקיימו הלילה הפגנות נגד הממשלה ברחבי הארץ, במהלכן חסמו מפגינים כבישים. נעצרו מספר מפגינים.",
   "frames": {
@@ -316,6 +584,24 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/israel-news/right-wing-protests-across-israel-jerusalem-driver",
     "published": "2026-12-17T18:25:12+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146431",
+    "published": "2026-12-17T20:11:45+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399876",
+    "published": "2026-12-17T18:26:07+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVlpMaS1hWUlacmJIalE2OGhTdTl3QllMblBQd2VmbGo3M29QYnBZRU1SaHhubl85VUk4UXZvRWo1ZE9qQ1M0SFJRY3lOd1R0YnFrdFZmSkhZVE0wMFhuUmowb09FYWhIb3lRdDZaRlZRWlE",
+    "published": "2026-12-17T18:15:39+00:00"
    }
   ]
  },
@@ -335,7 +621,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 4,
    "right": 3
   },
@@ -404,6 +690,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdjMxVEdXRWVtY3BxNjRfdFVpbkROZmZVamdDTHZEQ1FzOVcyczZmTEZFTHBMb0xNSW9LNThBN3M1NnFQbzZfY1dsVnRhZnhobmFfcU9uTVU4aWxhX1NnUG0ydmlUQnltY2tmYVd6N3ZrZVQydTZ2ZDlvRnVILXU2SUF3RDBzLWNxYW5aVklzZzE1QnN2MU56aWxCS21PYjJ1QmFuTlRSSklNQk1BMDBDTGVOV2tudndTdVJCNGRvN2Y2aWRndUxKREl3MnY1SEx4ZDRLYURoSFF3S0VZLW5faUs5clI0RDdKSXc",
     "published": "2026-12-17T18:56:11+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713490/",
+    "published": "2026-12-18T11:52:23+00:00"
    }
   ]
  },
@@ -425,7 +717,7 @@
   "coverage": {
    "left": 1,
    "center": 5,
-   "right": 5
+   "right": 6
   },
   "summary": "שר החוץ יאיר לפיד ביקר באיחוד האמירויות ונועד עם שר החוץ עבדאללה בן זאיד. השניים סיכמו לפעול לחידוש פורום הנגב, הפורום הכלכלי-אסטרטגי I2U2 ולקידום הסכמים בין המדינות. הביקור התקיים לאחר הזמנתו של בן זאיד.",
   "frames": {
@@ -498,6 +790,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aTHRhSWQ5anZDZjVzbEFJUlJvR1BCX0NQX25KNTZGQ0pWTVdTRW1CSXV3T2hOcl9adzVQNHBNcm1UV2I1dUhISHROSlVQaVJjQ0s2Vk10eENCckZyWTAwRzc5eWxSclF5cm51cFhWVFpxNFdQOGc",
     "published": "2026-12-17T16:54:11+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700608",
+    "published": "2026-12-16T12:20:27+00:00"
    }
   ]
  },
@@ -519,7 +817,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 4
+   "right": 5
   },
   "summary": "השרה לשעבר איילת שקד תמונה למנכ״לית משרד הביטחון על ידי השר אביגדור ליברמן. שקד תהיה האישה הראשונה שתחזיק בתפקיד.",
   "frames": {
@@ -604,6 +902,12 @@
     "lean": "center",
     "link": "https://www.zman.co.il/751149/",
     "published": "2026-12-18T06:30:02+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2789279/",
+    "published": "2026-12-17T17:46:18+00:00"
    }
   ]
  },
@@ -625,7 +929,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 3
+   "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט צפוי להיפגש עם נשיא ארה\"ב דונלד טראמפ ביום שלישי הקרוב בפלורידה, במאר א-לאגו. הפגישה תתקיים לצורך היכרות ועבודה, ואיזנקוט יחזור לישראל מיד בתום הפגישה. ראש הממשלה צפוי לטוס לארה\"ב בכנף ציון.",
   "frames": {
@@ -698,6 +1002,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101018987-לקראת-הפגישה-אלו-הדרישות-של-איזנקוט",
     "published": "2026-12-15T16:02:21+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uQ2RCamRNVGFrUFd3MWFwT0hwSlFWb2YwT1FzbUtFTXdEZ2VfWWc3VTNheWJCOVUxRFpxMlgtZG5ZVklBMEpDN0pnSnRkOWkwMjZSdXgzbV8zQVZ1Nm5hTV83ekpVdUM1YnFEMw",
+    "published": "2026-12-15T16:36:40+00:00"
    }
   ]
  },
@@ -818,7 +1128,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 5,
+   "center": 6,
    "right": 6
   },
   "summary": "שר הביטחון, אביגדור ליברמן, הנחה לפנות מאחזים בלתי חוקיים בשטחי A ו-B ביהודה ושומרון ולהציג רשימה של 'מחוללי פשיעה לאומנית' להוצאת צווי מעצר מנהליים. הוא קיים דיון בנושא, בהשתתפות גורמי ביטחון שונים.",
@@ -898,6 +1208,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aWkZCcXpmQXNwOFRyWHhlbWlnQ0lrSXFxNnVXRnc0cTBTZXVtaXhIemZHZlNsUnNXVk5neUhfMVZFbml6MEhIclZfOUt1ampUakRONE51b29ON3RfZHQ0Y1BIQXBWdTQ",
     "published": "2026-12-17T06:00:39+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399291",
+    "published": "2026-12-16T10:35:50+00:00"
    }
   ]
  },
@@ -1062,8 +1378,8 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 2,
-   "center": 5,
+   "left": 3,
+   "center": 8,
    "right": 9
   },
   "summary": "מועצת חכמי התורה של ש״ס הודיעה כי המפלגה לא תצטרף לממשלתו של גדי איזנקוט. ההחלטה הושפעה מדאגות בנוגע לצעדים והצהרות של שרי ממשלה חדשה, כולל פרצות חילולי שבת והכרה ברפורמים.",
@@ -1167,6 +1483,30 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDellHR1VpMEM1THpsR1FMczV5VzFzU1cxZWc0ZEV6VngyaVprRFJsOWJXc0tzajFjTmgya0hkSXNQcVM3N2xBakJRbEs1aER4cnJRb0U4ZnFkbmw3OEQyS2xLVGVUb1JmMHRn",
     "published": "2026-12-17T08:30:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966351",
+    "published": "2026-12-16T14:55:07+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399874",
+    "published": "2026-12-17T18:23:54+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-18/ty-article/.premium/000001a2-8595-d04e-adbf-c59f18270000",
+    "published": "2026-12-18T04:00:14+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/751156/",
+    "published": "2026-12-18T10:00:03+00:00"
    }
   ]
  },
@@ -1382,7 +1722,7 @@
   "coverage": {
    "left": 5,
    "center": 5,
-   "right": 8
+   "right": 9
   },
   "summary": "צה\"ל פגע במתקן של האו\"ם בדרום סוריה, כתוצאה מהפגיעה נהרגו ארבעה שומרי שלום מנפאלי. צבא ההגנה לישראל טען כי הפגיעה הייתה \"בטעות\". ראש הממשלה לשעבר ושר החוץ היוצא גדי איזנקוט הביע את צערו.",
   "frames": {
@@ -1497,6 +1837,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/international/article-918627",
     "published": "2026-12-18T06:32:04+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ob2psYnNqQmo5RVZKbVNaSURCOER5VXp5S2lqWExlQWZ3NGp3X0pCOVNDR01QU3JrWmJhN3lyVGpXOWhJaFJSeWp1NA",
+    "published": "2026-12-17T18:16:00+00:00"
    }
   ]
  },

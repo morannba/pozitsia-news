@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 9,
-    "c": 46,
-    "r": 45,
+    "l": 8,
+    "c": 42,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 5,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -158,10 +158,21 @@
       "published": "2026-12-17T16:54:11+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "ליברמן נפגש עם שגריר איחוד האמירויות ||",
+      "title_orig": "Lapid meets with UAE Ambassador",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700608",
+      "author": "",
+      "published": "2026-12-16T12:20:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T22:55",
   "auto": true,
-  "updated_at": "2026-12-18T13:24",
-  "backfilled_at": "2026-12-18T13:24"
+  "updated_at": "2026-12-18T19:53",
+  "backfilled_at": "2026-12-18T19:53"
 }

@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-18-izinkot-condemns-protests-announces-hamas-dismantling-plan",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-18",
+  "created": "2026-12-18T19:58",
+  "title": "איזנקוט גינה אלימות בהפגנות והודיע על תוכנית לפירוק חמאס",
+  "tag": "פוליטיקה · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "ראש הממשלה גדי איזנקוט גינה אלימות בהפגנות והודיע על תוכנית להשלמת פירוק חמאס. הוא התייחס לפגיעה בחברת הכנסת לימור סון הר-מלך, שנדחפה בידי שוטר במחאה בירושלים וסובלת משבר ביד.",
+  "summary_left": "הכתבות מציינות כי איזנקוט קרא להרגעת הרוחות והודיע על מחויבותו לשמירה על זכות ההפגנה, תוך גינוי 'מסע ציד אלים נגד אזרחי ישראל הערבים'.",
+  "summary_right": "הכתבה בישראל היום מתמקדת בהודעה של איזנקוט לפיה הממשלה תגבש תוכנית להשלמת פירוק חמאס, למרות מחויבות להסכמים קודמים.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על הצהרות ראש הממשלה גדי איזנקוט בנוגע לאלימות בהפגנות ולתוכנית לפירוק חמאס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "לימור סון הר-מלך",
+    "חמאס",
+    "ישראל",
+    "רצועת עזה",
+    "מח"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 40,
+    "c": 40,
+    "r": 20,
+    "count": {
+      "left": 2,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/F261214YS207-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/713552/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "איזנקוט על האלימות במחאות: \"ממשלת ישראל לא תעמוד חסרת מעשה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713552/",
+      "author": "",
+      "published": "2026-12-18T15:07:23+00:00",
+      "angle": "הכתבה מתמקדת בגינוי האלימות וקריאה להרגעת הרוחות.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט: הממשלה לא תעמוד חסרת מעשה מול מסע ציד נגד אזרחי ישראל הערבים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-87d9-de99-a1bb-87f9fbea0000",
+      "author": "בר פלג",
+      "published": "2026-12-18T06:32:19+00:00",
+      "angle": "הכתבה מדגישה את הצעדים שננקטים בעקבות התקרית עם סון הר-מלך ואת החקירה של מח",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "ראש הממשלה איזנקוט: \"הניסיונות להבעיר את רחובות ישראל מסוכנים, ועלולים לגבות מחיר דמים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400064",
+      "author": "",
+      "published": "2026-12-18T13:36:49+00:00",
+      "angle": "הכתבה מתמקדת בהצהרות איזנקוט על פירוק חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "איזנקוט על האלימות בהפגנות: \"הממשלה לא תעמוד חסרת מעשה לנוכח מסע ציד אלים נגד ערבים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81UHp3VGViSnFCRlZ5UXI1VlpwT21jaF9wQnVOS2V5YUdFU1NlRGNocEp4VmRacUpMN2xjY2VNc1UxeWh0Z253b3drcjM4UlNRV2Z6VXlpZWhDeDlVc1plYkxGNWM4eDk2YlREcHpn?oc=5",
+      "author": "",
+      "published": "2026-12-18T06:18:55+00:00",
+      "angle": "הכתבה מציגה את ההצהרות של איזנקוט על רקע הפגנות הימין.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט: \"הניסיונות להבעיר את הרחובות עלולים לגבות מחיר דמים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22094618",
+      "author": "מערכת היום",
+      "published": "2026-12-18T13:42:18+00:00",
+      "angle": "הכתבה מתמקדת בתוכנית לפירוק חמאס ובביטול קיצוץ בתקציבי השיקום.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-18T20:00",
+  "auto": true
+}

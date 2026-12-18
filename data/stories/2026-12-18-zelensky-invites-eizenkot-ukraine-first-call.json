@@ -21,13 +21,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 40,
+    "l": 33,
     "c": 0,
-    "r": 60,
+    "r": 67,
     "count": {
       "left": 2,
       "center": 0,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -90,10 +90,21 @@
       "published": "2026-12-17T19:57:46+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ההיסטוריה בדרך? סעודיה עשויה להזמין את איזנקוט לביקור פומבי בריאד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JaUZPVTA3ZHJpYzJ4MFJaQWNEOVBMMmt0VU1tX1hpc25kZFdIZkRtd0xIVXA0NndmNDFXS09za21JZmZjVDlRY1E5dw",
+      "author": "",
+      "published": "2026-12-16T11:21:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-18T12:40",
-  "backfilled_at": "2026-12-18T12:40"
+  "updated_at": "2026-12-18T19:52",
+  "backfilled_at": "2026-12-18T19:52"
 }
