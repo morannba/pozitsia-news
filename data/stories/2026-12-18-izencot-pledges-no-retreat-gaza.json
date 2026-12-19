@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 12,
-    "c": 63,
-    "r": 25,
+    "l": 11,
+    "c": 56,
+    "r": 33,
     "count": {
       "left": 1,
       "center": 5,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -125,10 +125,21 @@
       "published": "2026-12-18T11:47:27+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "אחרי אזהרת ראשי הרשויות: בוטל הקיצוץ בכספי שיקום עוטף עזה והצפון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45U3ZQQmFOb2dMejNCUElXZFlZMkkyZl9IN2pOWmRVeVA5WkxJMXRsSkh6Vl9UZG5MOEF0ODRhNnQ2NXd4RHlqS0g1X0dkQXNnTnVVcUhsWFp0WU04UU12Uk1QRU5vQQ",
+      "author": "",
+      "published": "2026-12-16T15:04:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
   "auto": true,
-  "updated_at": "2026-12-19T14:38",
-  "backfilled_at": "2026-12-19T14:38"
+  "updated_at": "2026-12-19T20:33",
+  "backfilled_at": "2026-12-19T20:33"
 }

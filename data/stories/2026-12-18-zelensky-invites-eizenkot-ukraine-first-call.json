@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 2,
-      "center": 3,
+      "center": 4,
       "right": 4
     }
   },
@@ -136,10 +136,21 @@
       "published": "2026-12-19T04:33:52+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מרקיזנו יוחלף לפני הביקור - ויישאר בארץ: החלטת איזנקוט לקראת הנסיעה לטראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/skynle7117x",
+      "author": "",
+      "published": "2026-12-18T17:55:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-19T14:38",
-  "backfilled_at": "2026-12-19T14:38"
+  "updated_at": "2026-12-19T20:18",
+  "backfilled_at": "2026-12-19T20:18"
 }

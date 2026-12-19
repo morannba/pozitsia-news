@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-19-idf-shin-bet-arrest-suspects-west-bank",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T21:34",
+  "title": "צה\"ל ושב\"כ עצרו מעל 230 חשודים ביהודה ושומרון בשבוע האחרון",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "צה\"ל ושב\"כ עצרו יותר מ-230 חשודים ביהודה ושומרון בשבוע האחרון. כאלף חשודים נוספים תוחקרו.",
+  "summary_left": "",
+  "summary_right": "הפעילות מתוארת כמערכה נרחבת לסיכול טרור נגד ארגוני חמאס והג'יהאד האסלאמי, הכוללת פעילויות התקפיות.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על מעצר של למעלה מ-230 חשודים ועל תחקור של יותר מאלף חשודים בשבוע האחרון ביהודה ושומרון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "שב\"כ",
+    "מג\"ב איו\"ש",
+    "חמאס",
+    "הג'יהאד האסלאמי",
+    "יהודה ושומרון"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1176740",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1400275"
+  },
+  "sources": [
+    {
+      "source": "kan",
+      "title": "צה\"ל ושב\"כ: בשבוע האחרון נעצרו ביהודה ושומרון 230 מחבלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUTRGbDI2ZFhjdXRfVERibUthczF0dDdBVkdRcl9yUkxTRHdUZU9fUC0tLTljbjdjQzRXdFEtbDdCaV9lVkM0NlZ3U1psNmY5ZFFJS2NYVFg3MWszQkZxSFoybHcteUF0elJIZExEZDRxRUw3OFM1aXFfdFJpTnFJU0JR?oc=5",
+      "author": "",
+      "published": "2026-12-19T16:01:38+00:00",
+      "angle": "דיווח עובדתי על מספר העצורים והחשודים המותחקרים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "בהמשך לאירוע ביו\"ש - צה\"ל ושב\"כ מעדכנים: במהלך השבוע יותר מ-230 נעצרו, כ-1,000 חשודים תוחקרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400275",
+      "author": "",
+      "published": "2026-12-19T15:58:52+00:00",
+      "angle": "דיווח עובדתי על מספר העצורים והחשודים המותחקרים.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "מערכה נגד הטרור ביו\"ש: למעלה מ-1,000 חשודים תוחקרו, יותר מ-230 מחבלים נעצרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2789707/",
+      "author": "מערכת JDN",
+      "published": "2026-12-19T16:17:03+00:00",
+      "angle": "הצגת הפעילות כ'מערכה נרחבת לסיכול טרור'.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "יותר מ-230 מחבלים נעצרו בתוך שבוע ביהודה ושומרון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146578",
+      "author": "",
+      "published": "2026-12-19T15:52:15+00:00",
+      "angle": "הדגשת היקף הפעילות והמשך המאמץ לסיכול טרור.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T21:53",
+  "auto": true
+}

@@ -1,5 +1,100 @@
 [
  {
+  "id": "2026-12-19-idf-shin-bet-arrest-suspects-west-bank",
+  "date": "2026-12-19",
+  "url": "https://pozitsia.co.il/story/2026-12-19-idf-shin-bet-arrest-suspects-west-bank.html",
+  "title": "צה\"ל ושב\"כ עצרו מעל 230 חשודים ביהודה ושומרון בשבוע האחרון",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "צה\"ל",
+   "שב\"כ",
+   "מג\"ב איו\"ש",
+   "חמאס",
+   "הג'יהאד האסלאמי",
+   "יהודה ושומרון"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "צה\"ל ושב\"כ עצרו יותר מ-230 חשודים ביהודה ושומרון בשבוע האחרון. כאלף חשודים נוספים תוחקרו.",
+  "frames": {
+   "left": "",
+   "right": "הפעילות מתוארת כמערכה נרחבת לסיכול טרור נגד ארגוני חמאס והג'יהאד האסלאמי, הכוללת פעילויות התקפיות."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUTRGbDI2ZFhjdXRfVERibUthczF0dDdBVkdRcl9yUkxTRHdUZU9fUC0tLTljbjdjQzRXdFEtbDdCaV9lVkM0NlZ3U1psNmY5ZFFJS2NYVFg3MWszQkZxSFoybHcteUF0elJIZExEZDRxRUw3OFM1aXFfdFJpTnFJU0JR?oc=5",
+    "published": "2026-12-19T16:01:38+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1400275",
+    "published": "2026-12-19T15:58:52+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2789707/",
+    "published": "2026-12-19T16:17:03+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146578",
+    "published": "2026-12-19T15:52:15+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-19-idf-eliminates-hezbollah-operatives-in-southern-lebanon",
+  "date": "2026-12-19",
+  "url": "https://pozitsia.co.il/story/2026-12-19-idf-eliminates-hezbollah-operatives-in-southern-lebanon.html",
+  "title": "צה\"ל חיסל שני מחבלי חיזבאללה בדרום לבנון",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "צה\"ל",
+   "חיזבאללה",
+   "דרום לבנון"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "צבא ההגנה לישראל (צה\"ל) חיסל שני מחבלי ארגון הטרור חיזבאללה שנסעו על אופנוע סמוך למרחב ביטחוני בדרום לבנון. האירוע התרחש אתמול.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713656/",
+    "published": "2026-12-19T12:54:18+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3JHQy15dTZsX2g1cnlQN0tjMS1LaDZaMTV6MGt4dVVPRklfYkt5X3JfbG43cUtmY3lxelU0R2tZdkg1S3pYU0JQRDhOOTltUE5vOHgxRWlHQ1hLZVVKdnJ3amJ1M09VZEtkb1dLeE5PSDhycGdfZzFBYmpuUEpqWENn?oc=5",
+    "published": "2026-12-19T12:55:47+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1400226",
+    "published": "2026-12-19T12:49:18+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-19-izencot-condemns-attack-on-son-har-mahlak",
   "date": "2026-12-19",
   "url": "https://pozitsia.co.il/story/2026-12-19-izencot-condemns-attack-on-son-har-mahlak.html",
@@ -15,9 +110,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 3
+   "left": 1,
+   "center": 6,
+   "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט גינה את תקיפתה של חברת הכנסת לימור סון הר מלך במהלך מחאה בירושלים. איזנקוט הדגיש את החשיבות של שמירה על זכות ההפגנה והמחאה, תוך התנגדות לאירועים חריגים כמו דחיפה של חברת כנסת.",
   "frames": {
@@ -48,6 +143,60 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2789462/",
     "published": "2026-12-18T10:32:56+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713487/",
+    "published": "2026-12-18T08:15:30+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966618",
+    "published": "2026-12-18T08:18:38+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15QWJPcEFKSTZoUVB1d2o4MGtXclU1ZnpRNVZJMGlfYm55bkNzU2JLOUQ0YS1wdlY3Z2poSFBQODBHcFZiRmlQN1hPNA",
+    "published": "2026-12-18T09:48:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22092048",
+    "published": "2026-12-17T20:05:44+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KWDVKM3d1cjVJZjctSXRLcmVJeWNQeGJBZjZybHlJNl9yOFpmVUxhdWxFSl9yV2t0bnZ0ZTRxN0N2bHo5QVBUWG9VdVd0cjJLYUFQTkdJUlJ6RW5YR0pNWmViTnE1OHZwOTBPUVFjbUw",
+    "published": "2026-12-18T05:58:49+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OZDNGTUJJMm9HdFdrSlZ2MDl5RkRmdmYzN0ljOXZaVDN6Tm1ZeW50bXU2TjdxSDY5TEt0SkZBMk5iUEdmOExBN1VmOWlRVV95YVlzQUVoZWk3dE9idFNQS0ZsM282eFVfeXc",
+    "published": "2026-12-18T07:28:42+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sj179lz117g",
+    "published": "2026-12-18T07:36:45+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00SExRRWJGTF9CdlBveWdWcEdDOVhYZzlYbDRqXzRnVmpCbi15VHJWUTYtdUFOa25WTDdqMGxLWm5QV0JZUlcwdTRFY2w2eUlXZm9MZF9xZ0txOG8td2dTdEFR",
+    "published": "2026-12-18T20:30:14+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399926",
+    "published": "2026-12-17T21:43:15+00:00"
    }
   ]
  },
@@ -113,9 +262,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 5,
-   "right": 1
+   "right": 4
   },
   "summary": "צה\"ל הגביר את הכוננות ביהודה ושומרון בעקבות התרעה על כוונה לביצוע פיגוע. שר הביטחון, אביגדור ליברמן, קיים הערכת מצב עם גורמי ביטחון ובה הוחלט למקד את ההתרעה לאזור ממוקד ולצמצם את אזור ההתרעה.",
   "frames": {
@@ -164,6 +313,30 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22095755",
     "published": "2026-12-19T08:46:18+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019268-בעקבות-התרעה-משמעותית-כוננות-מוגברת",
+    "published": "2026-12-19T15:27:06+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146576",
+    "published": "2026-12-19T15:46:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2789700/",
+    "published": "2026-12-19T15:58:31+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8cac-deb3-adbe-cced14ed0000",
+    "published": "2026-12-19T05:11:18+00:00"
    }
   ]
  },
@@ -231,7 +404,7 @@
   "coverage": {
    "left": 5,
    "center": 6,
-   "right": 3
+   "right": 6
   },
   "summary": "הממשל האמריקני הודיע לקונגרס על עסקאות למכירת נשק לישראל בשווי של כ־7 מיליארד דולר, כולל 6 מיליארד דולר בנשק התקפי ומיליארד דולר במערכות יירוט. המהלך נעשה ימים ספורים לפני היציאה לפגרת החגים של הקונגרס ובניסיון לעקוף התנגדות מצד הדמוקרטים. הפגישה בין נשיא ארה\"ב, דונלד טראמפ, לראש הממשלה הישראלי, גדי איזנקוט, מתוכננת להתקיים בעוד ארבעה ימים.",
   "frames": {
@@ -322,6 +495,24 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1400177",
     "published": "2026-12-19T08:11:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/washington-pushes-forward-7-billion-arms-sales-to-israel-before-eisenkot-visit",
+    "published": "2026-12-19T15:22:36+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel/",
+    "published": "2026-12-19T15:09:53+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/trump-pushes-40000-bombs-to-israel",
+    "published": "2026-12-19T16:07:33+00:00"
    }
   ]
  },
@@ -445,8 +636,8 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 3,
+   "left": 3,
+   "center": 4,
    "right": 2
   },
   "summary": "ראש הממשלה גדי איזנקוט ביקר באוגדת עזה, שם התחייב לפירוק חמאס. הוא ציין כי כוחות ה-IDF יישארו בעזה לזמן ממושך וייתכן שיהיה צורך בכוח כדי לבצע את הפירוק. דיון הביטחון כלל בכירי מערכת הביטחון ומפקדי חטיבות הפועלות בגזרת רצועת עזה.",
@@ -496,6 +687,18 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/713555/",
     "published": "2026-12-18T15:28:26+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart",
+    "published": "2026-12-19T12:46:35+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlBvb2tFekhGWTBSZ1JMMUlpVzhkU2V2alRRMzd4c1hzaVlhbGhQa1V5eEl5MF81bVdsdmZBZ2RoUkg2Z1VDaHBUY1h1YXFQdjlydmoyRC0wclYzU2tTZHFYY1FQaThUV3d5aXBSZWxwME5iLWJpUFI0dTVSQUtuOWNEdk5YMXJvWVVpU0dqeV94U3FPYkRxV01taFRJVmNwNlowWUo5QVd0enRLQXc1Q2dTa0I2VVA3bkljSDluZzdvN1drOFhtWGJvbXFlUG8",
+    "published": "2026-12-19T12:21:28+00:00"
    }
   ]
  },
@@ -517,7 +720,7 @@
   "coverage": {
    "left": 1,
    "center": 5,
-   "right": 2
+   "right": 3
   },
   "summary": "ראש הממשלה גדי איזנקוט הבהיר לראשי הרשויות בעוטף עזה כי ישראל לא תיסוג מהקו הצהוב, התחייב לפירוק חמאס והדגיש מחויבות לתוכנית 20 הנקודות של נשיא ארה\"ב דונלד טראמפ. הפגישה תוכננה לשדרות אך הועברה לשער הנגב בעקבות ביקורת ברשת.",
   "frames": {
@@ -572,6 +775,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44c3VqS3VGLXlDUURsTGw1M3p6Njd0aElGT3lrd2xmVzZJQzNfTGt3ZkkzZ19tQUo1R3NDMVVlMXdRVVVZUDJVcVZYd2hwTmFDcG93cjhyZGtod1ZrUWJudFBUc3RwQkhZV1UxSjVxck0wb191MnF1cQ",
     "published": "2026-12-18T11:47:27+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45U3ZQQmFOb2dMejNCUElXZFlZMkkyZl9IN2pOWmRVeVA5WkxJMXRsSkh6Vl9UZG5MOEF0ODRhNnQ2NXd4RHlqS0g1X0dkQXNnTnVVcUhsWFp0WU04UU12Uk1QRU5vQQ",
+    "published": "2026-12-16T15:04:33+00:00"
    }
   ]
  },
@@ -593,7 +802,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 1
+   "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט גינה אלימות בהפגנות והודיע על תוכנית להשלמת פירוק חמאס. הוא התייחס לפגיעה בחברת הכנסת לימור סון הר-מלך, שנדחפה בידי שוטר במחאה בירושלים וסובלת משבר ביד.",
   "frames": {
@@ -654,6 +863,24 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByb3hQcUZHdUpLck96cVdDeV9Da015Q2RZX2xOMXhHRk9iWHU0SUdFbzJpaXVwQ1hnS25zSWQ4VkRsN1RCR3NfcS1mSm8tNG5VSkVwWnExTWhKSzhNZzlkaV9B",
     "published": "2026-12-18T10:02:56+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lb2cwQnpjMjlXY2llNFJmR2FHb0U3dmFmcFRYVjdNZE03Uk5McWx0VVd2VXNZSUUxOHpZb0NhbUNSUG1pLTliNlVxUQ",
+    "published": "2026-12-17T09:42:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42bkd4VmI1WlFsNk5RMVlkeHlTWTdtcGtRdTRraTV5U3NlXzJSclZKV3RCSEdPQTAzc0tIWXhxMXJGb2JlNHYwemJLaXlyS0MxLXdHZWhic0lWTEdjd3hsd3lYeVJ5dw",
+    "published": "2026-12-17T09:30:08+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700776",
+    "published": "2026-12-17T19:50:17+00:00"
    }
   ]
  },
@@ -877,7 +1104,7 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 5,
    "right": 7
   },
@@ -970,6 +1197,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1399879",
     "published": "2026-12-17T18:43:23+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713661/",
+    "published": "2026-12-19T14:42:41+00:00"
    }
   ]
  },
@@ -1052,7 +1285,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 3,
+   "center": 4,
    "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט שוחח עם נשיא אוקראינה וולודימיר זלנסקי, והשניים סיכמו להיפגש בקרוב. זלנסקי שיבח את ראש הממשלה על הבנתו את האתגרים הביטחוניים של אוקראינה והזמינו לבקר בארץ.",
@@ -1114,6 +1347,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1400144",
     "published": "2026-12-19T04:33:52+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skynle7117x",
+    "published": "2026-12-18T17:55:33+00:00"
    }
   ]
  },
@@ -1211,7 +1450,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 7
+   "right": 8
   },
   "summary": "התקיימו הלילה הפגנות נגד הממשלה ברחבי הארץ, במהלכן חסמו מפגינים כבישים. נעצרו מספר מפגינים.",
   "frames": {
@@ -1308,6 +1547,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/article-918628",
     "published": "2026-12-18T06:50:01+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2789717/",
+    "published": "2026-12-19T16:27:53+00:00"
    }
   ]
  },
@@ -1433,7 +1678,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 6,
    "right": 7
   },
@@ -1532,6 +1777,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BVHlrenNpVlM5SUJBWHdFTGU1SW40MzFWYTRnc011dURzTEZqaThmVTN1alpORHB6dWgxaFdSRFRqSDRPWXdDNG9Sbw",
     "published": "2026-12-16T08:17:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713518/",
+    "published": "2026-12-18T12:10:08+00:00"
    }
   ]
  },

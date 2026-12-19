@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 56,
-    "r": 11,
+    "l": 25,
+    "c": 42,
+    "r": 33,
     "count": {
       "left": 3,
       "center": 5,
-      "right": 1
+      "right": 4
     }
   },
   "image": {
@@ -136,10 +136,43 @@
       "published": "2026-12-18T10:02:56+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בימין מתנערים מהאלימות בהפגנות: ״זו לא דרכנו״",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lb2cwQnpjMjlXY2llNFJmR2FHb0U3dmFmcFRYVjdNZE03Uk5McWx0VVd2VXNZSUUxOHpZb0NhbUNSUG1pLTliNlVxUQ",
+      "author": "",
+      "published": "2026-12-17T09:42:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"פוגע במאבק להפלת הממשלה\": נתניהו ובכירים בימין מגנים את מעשי האלימות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42bkd4VmI1WlFsNk5RMVlkeHlTWTdtcGtRdTRraTV5U3NlXzJSclZKV3RCSEdPQTAzc0tIWXhxMXJGb2JlNHYwemJLaXlyS0MxLXdHZWhic0lWTEdjd3hsd3lYeVJ5dw",
+      "author": "",
+      "published": "2026-12-17T09:30:08+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "ראש הממשלה אייזנקוט נפגש עם מפקד CENTCOM",
+      "title_orig": "PM Eisenkot meets with CENTCOM commander",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700776",
+      "author": "",
+      "published": "2026-12-17T19:50:17+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
   "auto": true,
-  "updated_at": "2026-12-19T14:38",
-  "backfilled_at": "2026-12-19T14:38"
+  "updated_at": "2026-12-19T20:33",
+  "backfilled_at": "2026-12-19T20:33"
 }

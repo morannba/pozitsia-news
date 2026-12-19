@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 0,
-    "c": 25,
-    "r": 75,
+    "l": 8,
+    "c": 46,
+    "r": 46,
     "count": {
-      "left": 0,
-      "center": 1,
-      "right": 3
+      "left": 1,
+      "center": 6,
+      "right": 6
     }
   },
   "image": {
@@ -81,8 +81,109 @@
       "published": "2026-12-18T10:32:56+00:00",
       "angle": "JDN מתמקד בתגובות הפוליטיות השונות בעקבות האירוע ומאשים את יאיר גולן.",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "ח\"כ סון הר מלך: נפצעתי מאלימות שוטרים בהפגנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713487/",
+      "author": "",
+      "published": "2026-12-18T08:15:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "ידה של ח\"כ סון הר מלך נשברה בהפגנה: בן גביר זעם, גולן גיבה את השוטרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966618",
+      "author": "",
+      "published": "2026-12-18T08:18:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ידה של סון הר מלך נשברה בהפגנה - אותה יד שבה נפצעה בפיגוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15QWJPcEFKSTZoUVB1d2o4MGtXclU1ZnpRNVZJMGlfYm55bkNzU2JLOUQ0YS1wdlY3Z2poSFBQODBHcFZiRmlQN1hPNA",
+      "author": "",
+      "published": "2026-12-18T09:48:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "ח\"כ סון הר מלך הופלה לכביש על ידי שוטר בהפגנה בירושלים | התיעודים מההפגנות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22092048",
+      "author": "",
+      "published": "2026-12-17T20:05:44+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "ח\"כ סון הר-מלך נדחפה ע\"י שוטר בהפגנה, מח\"ש תפתח בבדיקה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KWDVKM3d1cjVJZjctSXRLcmVJeWNQeGJBZjZybHlJNl9yOFpmVUxhdWxFSl9yV2t0bnZ0ZTRxN0N2bHo5QVBUWG9VdVd0cjJLYUFQTkdJUlJ6RW5YR0pNWmViTnE1OHZwOTBPUVFjbUw",
+      "author": "",
+      "published": "2026-12-18T05:58:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"המשטרה איבדה כל רסן\": התיעודים הקשים, והשבר בידה של ח\"כ סון הר מלך",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OZDNGTUJJMm9HdFdrSlZ2MDl5RkRmdmYzN0ljOXZaVDN6Tm1ZeW50bXU2TjdxSDY5TEt0SkZBMk5iUEdmOExBN1VmOWlRVV95YVlzQUVoZWk3dE9idFNQS0ZsM282eFVfeXc",
+      "author": "",
+      "published": "2026-12-18T07:28:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "סון הר-מלך הוטחה בהפגנה לקרקע ושברה את ידה: \"השוטר דחף אותי באלימות בוטה\" | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sj179lz117g",
+      "author": "",
+      "published": "2026-12-18T07:36:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "בעקבות פציעת סון הר-מלך: בן-גביר מזהיר שוטרים, גולן מאשים את נתניהו בהסתה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00SExRRWJGTF9CdlBveWdWcEdDOVhYZzlYbDRqXzRnVmpCbi15VHJWUTYtdUFOa25WTDdqMGxLWm5QV0JZUlcwdTRFY2w2eUlXZm9MZF9xZ0txOG8td2dTdEFR",
+      "author": "",
+      "published": "2026-12-18T20:30:14+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "לימור סון הר מלך נהדפה לרצפה על ידי שוטר, הח\"כ בתגובה: \"המפגינים סופגים הערב מכות רצח משוטרי מג\"ב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399926",
+      "author": "",
+      "published": "2026-12-17T21:43:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T14:48",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-19T20:18",
+  "backfilled_at": "2026-12-19T20:18"
 }

@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-19-idf-eliminates-hezbollah-operatives-in-southern-lebanon",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T21:01",
+  "title": "צה\"ל חיסל שני מחבלי חיזבאללה בדרום לבנון",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "צבא ההגנה לישראל (צה\"ל) חיסל שני מחבלי ארגון הטרור חיזבאללה שנסעו על אופנוע סמוך למרחב ביטחוני בדרום לבנון. האירוע התרחש אתמול.",
+  "summary_left": "",
+  "summary_right": "",
+  "summary_center_frame": "הדיווחים מציינים כי צה\"ל חיסל שני מחבלים מארגון חיזבאללה שנסעו על אופנוע סמוך למרחב ביטחוני בדרום לבנון.",
+  "common": "כל המקורות מדווחים על חיסול של שני מחבלי חיזבאללה על ידי צה\"ל בדרום לבנון, תוך ציון השימוש באופנוע וקרבתם למרחב ביטחוני.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "חיזבאללה",
+    "דרום לבנון"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 33,
+    "c": 67,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1116818",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1400226"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "צה\"ל: שני מחבלי חיזבאללה חוסלו בדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713656/",
+      "author": "",
+      "published": "2026-12-19T12:54:18+00:00",
+      "angle": "הדיווח מתמקד בפירוט העובדות: צה\"ל חיסל שני מחבלים מארגון הטרור חיזבאללה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "תיעוד: צה\"ל חיסל אתמול מהאוויר שני מחבלי חיזבאללה שנסעו על אופנוע סמוך למרחב הביטחוני בדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3JHQy15dTZsX2g1cnlQN0tjMS1LaDZaMTV6MGt4dVVPRklfYkt5X3JfbG43cUtmY3lxelU0R2tZdkg1S3pYU0JQRDhOOTltUE5vOHgxRWlHQ1hLZVVKdnJ3amJ1M09VZEtkb1dLeE5PSDhycGdfZzFBYmpuUEpqWENn?oc=5",
+      "author": "",
+      "published": "2026-12-19T12:55:47+00:00",
+      "angle": "הדיווח כולל תיעוד וידאו של החיסול ומתאר את האירוע כחיסול מהאוויר.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "צה\"ל חיסל שני מחבלי חיזבאללה שנעו על אופנוע סמוך למרחב הביטחוני בדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400226",
+      "author": "",
+      "published": "2026-12-19T12:49:18+00:00",
+      "angle": "הדיווח מציג את האירוע כחיסול של שני מחבלים מארגון הטרור חיזבאללה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T21:53",
+  "auto": true
+}

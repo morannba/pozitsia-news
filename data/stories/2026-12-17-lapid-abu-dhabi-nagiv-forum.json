@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 13,
-    "c": 40,
-    "r": 47,
+    "l": 19,
+    "c": 37,
+    "r": 44,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 6,
       "right": 7
     }
@@ -202,10 +202,21 @@
       "published": "2026-12-16T08:17:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "לפיד נפגש עם מייסד הארגון ש-7 מעובדיו נהרגו בעזה: \"דנו בשיתוף פעולה הומניטרי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713518/",
+      "author": "",
+      "published": "2026-12-18T12:10:08+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T22:55",
   "auto": true,
-  "updated_at": "2026-12-19T14:38",
-  "backfilled_at": "2026-12-19T14:38"
+  "updated_at": "2026-12-19T20:34",
+  "backfilled_at": "2026-12-19T20:34"
 }

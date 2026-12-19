@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 14,
-    "c": 72,
-    "r": 14,
+    "l": 18,
+    "c": 46,
+    "r": 36,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 5,
-      "right": 1
+      "right": 4
     }
   },
   "image": {
@@ -114,8 +114,54 @@
       "published": "2026-12-19T08:46:18+00:00",
       "angle": "דיווח על מעצרים רבים ופעילות צבאית נרחבת.",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "בעקבות התרעה על מתקפה: כוננות מוגברת ביהודה ושומרון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019268-בעקבות-התרעה-משמעותית-כוננות-מוגברת",
+      "author": "",
+      "published": "2026-12-19T15:27:06+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "ההתרעה החריגה ביו\"ש: בצה\"ל מעריכים כי הפיגוע שובש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146576",
+      "author": "",
+      "published": "2026-12-19T15:46:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "חדשות השבת: התרעה חריגה ביו\"ש, עסקת ענק עם ארה\"ב ונסיגת יוניפי\"ל מלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2789700/",
+      "author": "",
+      "published": "2026-12-19T15:58:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "צה\"ל העלה את רמת הכוננות בגדה עקב התרעות על כוונה לפיגוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8cac-deb3-adbe-cced14ed0000",
+      "author": "",
+      "published": "2026-12-19T05:11:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T14:48",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-19T20:18",
+  "backfilled_at": "2026-12-19T20:18"
 }

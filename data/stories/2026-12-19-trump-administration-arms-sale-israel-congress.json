@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 36,
-    "c": 43,
-    "r": 21,
+    "l": 29,
+    "c": 36,
+    "r": 35,
     "count": {
       "left": 5,
       "center": 6,
-      "right": 3
+      "right": 6
     }
   },
   "image": {
@@ -191,10 +191,43 @@
       "published": "2026-12-19T08:11:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "וושינגטון מקדמת מכירת נשק בשווי 7 מיליארד דולר לישראל לפני ביקורו של אייזנקוט",
+      "title_orig": "Washington pushes forward $7 billion arms sales to Israel before Eisenkot visit",
+      "lang": "en",
+      "link": "https://www.jns.org/news/u-s-news/washington-pushes-forward-7-billion-arms-sales-to-israel-before-eisenkot-visit",
+      "author": "",
+      "published": "2026-12-19T15:22:36+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "חבילת הנשק של טראמפ לישראל מעוררת 'זעם' בקרב הדמוקרטים",
+      "title_orig": "Trump’s $7B arms package for Israel sparks Democrats’ ‘outrage’ over holiday maneuver",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel/",
+      "author": "",
+      "published": "2026-12-19T15:09:53+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "חודרי בונקרים וחימושי ענק: טראמפ דוחף 40 אלף פצצות לישראל לפני שהקונגרס מתחלף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/trump-pushes-40000-bombs-to-israel",
+      "author": "",
+      "published": "2026-12-19T16:07:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T10:45",
   "auto": true,
-  "updated_at": "2026-12-19T14:38",
-  "backfilled_at": "2026-12-19T14:38"
+  "updated_at": "2026-12-19T20:18",
+  "backfilled_at": "2026-12-19T20:18"
 }

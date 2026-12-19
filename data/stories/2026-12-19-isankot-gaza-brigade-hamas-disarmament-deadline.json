@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 29,
-    "c": 42,
-    "r": 29,
+    "l": 33,
+    "c": 45,
+    "r": 22,
     "count": {
-      "left": 2,
-      "center": 3,
+      "left": 3,
+      "center": 4,
       "right": 2
     }
   },
@@ -114,10 +114,32 @@
       "published": "2026-12-18T15:28:26+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "אייזנקוט מזהיר מפני תקיפה רחבת היקף בעזה אלא אם חמאס יתפרק תוך ארבעה חודשים",
+      "title_orig": "Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart",
+      "author": "",
+      "published": "2026-12-19T12:46:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "תקשורת ישראלית: פלסטינים בעזה עלולים לעמוד בפני מתקפה חדשה אם חמאס לא יתפרק תוך ארבעה חודשים",
+      "title_orig": "Gaza faces new assault if Hamas does not disarm in four months, say Israeli media",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlBvb2tFekhGWTBSZ1JMMUlpVzhkU2V2alRRMzd4c1hzaVlhbGhQa1V5eEl5MF81bVdsdmZBZ2RoUkg2Z1VDaHBUY1h1YXFQdjlydmoyRC0wclYzU2tTZHFYY1FQaThUV3d5aXBSZWxwME5iLWJpUFI0dTVSQUtuOWNEdk5YMXJvWVVpU0dqeV94U3FPYkRxV01taFRJVmNwNlowWUo5QVd0enRLQXc1Q2dTa0I2VVA3bkljSDluZzdvN1drOFhtWGJvbXFlUG8",
+      "author": "",
+      "published": "2026-12-19T12:21:28+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T06:10",
   "auto": true,
-  "updated_at": "2026-12-19T14:38",
-  "backfilled_at": "2026-12-19T14:38"
+  "updated_at": "2026-12-19T20:18",
+  "backfilled_at": "2026-12-19T20:18"
 }
