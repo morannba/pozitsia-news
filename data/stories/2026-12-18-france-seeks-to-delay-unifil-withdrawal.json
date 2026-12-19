@@ -21,13 +21,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
+    "l": 17,
     "c": 33,
-    "r": 67,
+    "r": 50,
     "count": {
-      "left": 0,
-      "center": 1,
-      "right": 2
+      "left": 1,
+      "center": 2,
+      "right": 3
     }
   },
   "image": {
@@ -68,9 +68,43 @@
       "published": "2026-12-18T03:09:20+00:00",
       "angle": "Israel National News מדווח על הגשת טיוטת החלטה למועצת הביטחון.",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "מועצת הביטחון של האו\"ם מאשרת תפקיד מוגבל למשימת שמירת השלום בלבנון במהלך הנסיגה",
+      "title_orig": "UN Security Council approves limited role for Lebanon peacekeeping mission during withdrawal",
+      "lang": "en",
+      "link": "https://www.jns.org/news/world/un-security-council-to-vote-on-limited-role-for-lebanon-peacekeeping-mission-during-withdrawal",
+      "author": "",
+      "published": "2026-12-18T17:18:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "מועצת הביטחון של האו\"ם מאשרת החלטה על נסיגה הדרגתית של כוח שמירת השלום מלבנון",
+      "title_orig": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers",
+      "author": "",
+      "published": "2026-12-18T17:32:56+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "i24he",
+      "title": "מועצת הביטחון אישרה: כוח יוניפי\"ל בדרום לבנון יחל לסגת מהאזור בסוף השנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/unifil-mandate-end-lebanon",
+      "author": "",
+      "published": "2026-12-18T17:43:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "backfilled_at": "2026-12-18T19:53"
+  "backfilled_at": "2026-12-19T03:35",
+  "updated_at": "2026-12-19T03:35"
 }

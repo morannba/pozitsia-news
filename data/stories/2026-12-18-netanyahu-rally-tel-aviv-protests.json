@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 0,
-    "c": 33,
-    "r": 67,
+    "l": 10,
+    "c": 30,
+    "r": 60,
     "count": {
-      "left": 0,
-      "center": 2,
-      "right": 4
+      "left": 1,
+      "center": 3,
+      "right": 6
     }
   },
   "image": {
@@ -103,10 +103,54 @@
       "published": "2026-12-18T07:13:59+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "לראשונה מאז חילופי השלטון: נתניהו יגיע להפגנת הימין בתל אביב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qN2h4TlpvbEZza2N1aW1qVTB2MlFDbWtDVzR2Q2dzWVhDaWlRWTh0Y1RtTnR3LUNNNzhycEd4b1hkNVhEV25YcEd3Yw?oc=5",
+      "author": "",
+      "published": "2026-12-18T07:21:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אלימות נגד אזרחים ערבים בהפגנת הימין בצפון: נתניהו גינה באיחור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRZU5TZFV4ekgzbUFKZWZPNzBWbXBkajNJdm4wVjlEalpmamtSSFBLakwyV3JNdXNiZzJLN0dTNzNQYWQtcHFYdjBvU0k1RkNkUTZzU1J5TFdsNUNKN05qV0NkRjNhQUxrR2g1T1NOOWRlLWlzT1E",
+      "author": "",
+      "published": "2026-12-17T18:02:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "נתניהו התחייב להשתתף בהפגנת ימין לאחר סדרת מחאות אלימות",
+      "title_orig": "Netanyahu vows to attend right-wing rally after string of violent protests",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPd1Zscmc2OWFnOGJ5cmpVeWNaMlJQbkRLaG9NSk0zWmJyM05FZ0FMUDZ6a0NMY3N1NVdyZjdQdHVHakZyWlZ0bkpPOU5XY1NmSnNqVDVDOXZvWjFrYTZuMlFwZ3lQcE5zSjV3Wnk2d2ZsTXhTTzduQ1RnbFVGUG12QmZCS2VuYmZDVklhTFJPSE5DbnlQOG1CVW9MMS1IblRvYUdOWHlpTXp5WUN1dUJHQWZILUlubkhURzlVVGE3VTJjYlprV2dSR1pXczlkeno1SHFxem95Unl4VjQxUGVmbkllRXZ6YVJuOUFiOERiTFFtc0t3OF8tOVlwUjd0YWRGRk9wX0FsUGdPWko5YmhORW1SLTJTQU1OZGJyQg",
+      "author": "",
+      "published": "2026-12-18T07:08:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "נתניהו ינאם בהפגנה המונית נגד ממשלת אייזנקוט בתל אביב בלילה שישי",
+      "title_orig": "Netanyahu to address mass right-wing anti-Eisenkot gov't protest in Tel Aviv on Saturday",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
+      "author": "",
+      "published": "2026-12-18T07:25:29+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T14:58",
   "auto": true,
-  "updated_at": "2026-12-18T19:53",
-  "backfilled_at": "2026-12-18T19:53"
+  "updated_at": "2026-12-19T03:35",
+  "backfilled_at": "2026-12-19T03:35"
 }

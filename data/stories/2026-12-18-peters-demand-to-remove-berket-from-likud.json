@@ -24,11 +24,11 @@
   "disagreement": 5,
   "bias": {
     "l": 0,
-    "c": 29,
-    "r": 71,
+    "c": 38,
+    "r": 62,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 5
     }
   },
@@ -114,10 +114,21 @@
       "published": "2026-12-17T19:53:41+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "שרשרת הטעויות של ניר ברקת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/750444/",
+      "author": "",
+      "published": "2026-12-16T06:30:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-18T19:52",
-  "backfilled_at": "2026-12-18T19:52"
+  "updated_at": "2026-12-19T03:35",
+  "backfilled_at": "2026-12-19T03:35"
 }

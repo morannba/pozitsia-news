@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 36,
-    "c": 37,
-    "r": 27,
+    "l": 33,
+    "c": 42,
+    "r": 25,
     "count": {
       "left": 4,
-      "center": 4,
+      "center": 5,
       "right": 3
     }
   },
@@ -158,10 +158,21 @@
       "published": "2026-12-18T11:52:23+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "\"סומך רק על צה\"ל\": איזנקוט מטיל ספק בהצלחת השוטרים הפלסטינים שיוכשרו במצרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966647",
+      "author": "",
+      "published": "2026-12-18T13:17:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-18T19:53",
-  "backfilled_at": "2026-12-18T19:53"
+  "updated_at": "2026-12-19T03:36",
+  "backfilled_at": "2026-12-19T03:36"
 }

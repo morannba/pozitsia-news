@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 0,
-    "c": 67,
+    "l": 17,
+    "c": 50,
     "r": 33,
     "count": {
-      "left": 0,
-      "center": 2,
-      "right": 1
+      "left": 1,
+      "center": 3,
+      "right": 2
     }
   },
   "image": {
@@ -70,8 +70,43 @@
       "published": "2026-12-18T10:33:59+00:00",
       "angle": "הכתבה מדגישה את המחאה נגד הממשלה ואת הדאגה של ראש מועצת שדות הנגב בנוגע לתנאי כליאת המחבלים.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט לראשי רשויות בעוטף: לא נקבל שום תוצאה למעט פירוק חמאס מנשקו, זה ייקח זמן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-88f5-deb3-adbe-ccf505830000",
+      "author": "",
+      "published": "2026-12-18T11:52:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט לראשי הרשויות בעוטף: \"לא רואה את היערכות צה\"ל בעזה מסתיימת בטווח הנראה לעין\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyuli9fbxg",
+      "author": "",
+      "published": "2026-12-18T12:07:41+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איזנקוט בעוטף עזה: \"התחייבתי לפרק את חמאס תוך 18 חודשים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JWTlKLWVsSUJVTjNYMmtOc0Z4bGNNdFlJN1RKa2F6Qk92Wlo3RDg3b1l3b0MxZXJpUlR4d2RQelI5bmVtMVVMeXl4Yw",
+      "author": "",
+      "published": "2026-12-18T13:08:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-19T03:35",
+  "backfilled_at": "2026-12-19T03:35"
 }

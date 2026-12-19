@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 21,
-    "c": 43,
-    "r": 36,
+    "l": 22,
+    "c": 45,
+    "r": 33,
     "count": {
-      "left": 3,
-      "center": 6,
-      "right": 5
+      "left": 4,
+      "center": 8,
+      "right": 6
     }
   },
   "image": {
@@ -191,10 +191,54 @@
       "published": "2026-12-17T17:46:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "משרד הביטחון: ניסוי שיגור בוצע ממרכז הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713476/",
+      "author": "",
+      "published": "2026-12-18T04:55:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "שובל עשן במרכז הארץ: משרד הביטחון מאשר - בוצע ניסוי טילים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1399958",
+      "author": "",
+      "published": "2026-12-18T05:05:41+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "תיעוד: תושבים במרכז זיהו שובל שיגור בשמיים - במשרד הביטחון הסבירו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22092852",
+      "author": "",
+      "published": "2026-12-18T05:33:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "\"מה זה שם בשמיים?\": הניסוי החריג של משרד הביטחון שעורר שאלות | תיעודים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966605",
+      "author": "",
+      "published": "2026-12-18T06:15:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T19:53",
-  "backfilled_at": "2026-12-18T19:53"
+  "updated_at": "2026-12-19T03:36",
+  "backfilled_at": "2026-12-19T03:36"
 }

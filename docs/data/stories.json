@@ -1,5 +1,147 @@
 [
  {
+  "id": "2026-12-19-unifil-lebanon-mandate-extension-phased-withdrawal",
+  "date": "2026-12-19",
+  "url": "https://pozitsia.co.il/story/2026-12-19-unifil-lebanon-mandate-extension-phased-withdrawal.html",
+  "title": "מועצת הביטחון אישרה המשך משימת שמירת השלום בלבנון וסיום הדרגתי",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "מועצת הביטחון",
+   "Unifil",
+   "לבנון",
+   "ישראל",
+   "חיזבאללה",
+   "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "מועצת הביטחון של האו”ם הצביעה על החלטה המאפשרת למשימת שמירת השלום Unifil להמשיך ולבצע חלק מפעולותיה לאחר סיום תפקידה. ההחלטה קובעת פרישה מדורגת שתסתיים עד 31 בדצמבר 2027, וכוללת פעילויות כמו הסרת מטוענים. המשימה פרוסה בלבנון מאז 1978.",
+  "frames": {
+   "left": "חיזבאללה כינה את ההחלטה 'נקודת מפנה מסוכנת' בגישה הבינלאומית לישראל, וטען שהיא מתעלמת מהכיבוש הישראלי של שטחים בדרום לבנון. חיזבאללה הדגיש שכל כוח זר בדרום לבנון חייב להיות בעל מנדט של האו”ם.",
+   "right": "הכתבה ב'ג’רוסולם פוסט' מתמקדת באישור המועצה לסיום המשימה, ומתארת את הפרישה כ'מדורגת'."
+  },
+  "sources": [
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon",
+    "published": "2026-12-18T18:59:31+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNS2FodUFiUUxXc09xeXpEUndTXzhCeEFNLVRfUjFVdWhKNENUYldmUm9pTUJwTEs5cDJNLXM0MHJSeC1lWWpiTWd5QW03UmxHTUd1ZDlseWlzWTMzMmF4WVpyOV9YQ2dJY1F2R2VSX3EzZ1B1SHk4M2UxYkRyR0hCNE4xa3haUDFoSC1PQkh6MXgzalZNX0VraVk1N2tFUlNyS3pPdUk0Zm9qNk9KU0t0VE9hZGNrM19VdXNrWWl6OEc2anJaRF9CSzJFMVdSVlhKUU9uVFpnRExSaFAwbFNaRFhFYU50V2FSbnNDb2pHZUZyMUhsQk1YMU91M0xKMHhmTmhXdVlLVndyN0R5ZXF1LWM1SFkxT1lCaDRXSUlJanVWWE5zS0Nv?oc=5",
+    "published": "2026-12-18T18:01:00+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-18T19:57:35+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-918665",
+    "published": "2026-12-18T17:54:50+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-19-eisenbergot-trump-meeting-gaza-iran",
+  "date": "2026-12-19",
+  "url": "https://pozitsia.co.il/story/2026-12-19-eisenbergot-trump-meeting-gaza-iran.html",
+  "title": "אייזנקוט צפוי לפגישה עם טראמפ: דיווח על הסתכלות מעורבת",
+  "tag": "פוליטיקה · יחסים בינלאומיים",
+  "entities": [
+   "גדי אייזנקוט",
+   "דונלד טראמפ",
+   "רצועת עזה",
+   "איראן",
+   "סעודיה",
+   "ישראל"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "ראש הממשלה גדי אייזנקוט צפוי להיפגש עם נשיא ארצות הברית דונלד טראמפ בשבוע הבא. ראש הממשלה הנחה על המשך בניית אלפי יחידות דיור בהתנחלויות ביהודה ושומרון. האירוע מגיע לאחר שבועיים מאז כניסתו של אייזנקוט לתפקיד, ועל רקע דיווחים על 37 פלסטינים שנהרגו ברצועת עזה.",
+  "frames": {
+   "left": "Middle East Eye מצטטים מומחים שאומרים שהפגישה היא חלק מקמפיין יחסי ציבור ישראלי שמטרתו 'לנגב את כל רגשות הטינה' עם ממשלת נתניהו. הם טוענים כי המהלכים של אייזנקוט, כמו אישור בניית התנחלויות והרג פלסטינים, סותרים את ההצגה שלו כמי שמביא 'איפוס' ביחסים עם ארה\"ב.",
+   "right": "Israel National News מדווח על שיחה בין אייזנקוט לראש הממשלה ההודי נרנדרה מודי שבה דנו בנושא איראן ובשיתוף פעולה אסטרטגי. Israel Hayom English מציינת שהפגישה עם טראמפ חשובה מאוד לאור הסוגיה האיראנית והסיכוי להסכמי שלום עם סעודיה."
+  },
+  "sources": [
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand",
+    "published": "2026-12-18T19:07:31+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700839",
+    "published": "2026-12-18T20:01:23+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/18/trumps-iran-endgame-could-unlock-saudi-normalization-with-israel/",
+    "published": "2026-12-18T19:55:50+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-19-isankot-gaza-brigade-hamas-disarmament-deadline",
+  "date": "2026-12-19",
+  "url": "https://pozitsia.co.il/story/2026-12-19-isankot-gaza-brigade-hamas-disarmament-deadline.html",
+  "title": "איזנקוט ביקר אוגדת עזה והציב יעד לפירוק חמאס",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "גדי איזנקוט",
+   "אוגדת עזה",
+   "חמאס",
+   "הרמטכ"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "ראש הממשלה גדי איזנקוט קיים דיון ביטחוני באוגדת עזה, במהלכו קיבל סקירה על ההתפתחויות הביטחוניות בגזרה ושמע עדכונים ממפקדים. איזנקוט הבטיח לראשי הרשויות שלא ייסוג מהקו הצהוב והציב יעד לפירוק חמאס תוך 18 חודשים.",
+  "frames": {
+   "left": "",
+   "right": "כיכר השבת ו'בחדרי חרדים' דיווחו כי איזנקוט קיים דיון ביטחוני באוגדת עזה, במהלכו הבטיח לראשי הרשויות שלא ייסוג מהקו הצהוב והציב יעד לפירוק חמאס תוך 18 חודשים."
+  },
+  "sources": [
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LTmdRN3dveXBjemtmUTZ3WWlYWHZJRDM5dDJLSlNna29memJhTDBBQV85cmVuR3VVTUZNak40cjZGTXhKQkFrOW1QN2lwclVVb0ZmT242eUF3MFNFeFo4SEFqZ0MySDNjQW15T2hac2g?oc=5",
+    "published": "2026-12-18T19:10:54+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JWTlKLWVsSUJVTjNYMmtOc0Z4bGNNdFlJN1RKa2F6Qk92Wlo3RDg3b1l3b0MxZXJpUlR4d2RQelI5bmVtMVVMeXl4Yw?oc=5",
+    "published": "2026-12-18T13:08:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/eisenkot-gaza-division-security-review",
+    "published": "2026-12-18T11:46:57+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-18-izencot-pledges-no-retreat-gaza",
   "date": "2026-12-18",
   "url": "https://pozitsia.co.il/story/2026-12-18-izencot-pledges-no-retreat-gaza.html",
@@ -15,9 +157,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 1
+   "left": 1,
+   "center": 3,
+   "right": 2
   },
   "summary": "ראש הממשלה גדי איזנקוט הבהיר לראשי הרשויות בעוטף עזה כי ישראל לא תיסוג מהקו הצהוב, התחייב לפירוק חמאס והדגיש מחויבות לתוכנית 20 הנקודות של נשיא ארה\"ב דונלד טראמפ. הפגישה תוכננה לשדרות אך הועברה לשער הנגב בעקבות ביקורת ברשת.",
   "frames": {
@@ -42,6 +184,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22093913",
     "published": "2026-12-18T10:33:59+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-88f5-deb3-adbe-ccf505830000",
+    "published": "2026-12-18T11:52:07+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyuli9fbxg",
+    "published": "2026-12-18T12:07:41+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JWTlKLWVsSUJVTjNYMmtOc0Z4bGNNdFlJN1RKa2F6Qk92Wlo3RDg3b1l3b0MxZXJpUlR4d2RQelI5bmVtMVVMeXl4Yw",
+    "published": "2026-12-18T13:08:00+00:00"
    }
   ]
  },
@@ -62,7 +222,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 2,
+   "center": 3,
    "right": 1
   },
   "summary": "ראש הממשלה גדי איזנקוט גינה אלימות בהפגנות והודיע על תוכנית להשלמת פירוק חמאס. הוא התייחס לפגיעה בחברת הכנסת לימור סון הר-מלך, שנדחפה בידי שוטר במחאה בירושלים וסובלת משבר ביד.",
@@ -100,6 +260,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22094618",
     "published": "2026-12-18T13:42:18+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyicwhgbxg",
+    "published": "2026-12-18T13:49:23+00:00"
    }
   ]
  },
@@ -178,8 +344,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 1,
-   "center": 5,
-   "right": 2
+   "center": 6,
+   "right": 3
   },
   "summary": "מטען חבלה הועבר סמוך לבית מגורים ומסגד בשכונת קלרין בחדרה. לא היו נפגעים, ונעצר קטין בחשד להשלכת המטען. הרקע הפלילי.",
   "frames": {
@@ -234,6 +400,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/israel-news/hadera-explosive-device-arab-family-home",
     "published": "2026-12-18T08:40:01+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146494",
+    "published": "2026-12-18T07:45:17+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9acVVMR0RhSW80N2owTmw0OG1vNHAwd1JHcWl6OVYwRXc4UzZJTXliWElOYlBWOVVrRE1oLUdlWFdabFQyZEc2UjVKMHd2dWp6c3pWRlN3eUlQd3VXdG85Tkw4Rk1pbkNsb0NqMV9SWm1KaDU4N0d4U2o0enI",
+    "published": "2026-12-18T10:56:52+00:00"
    }
   ]
  },
@@ -299,9 +477,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 4
+   "left": 1,
+   "center": 3,
+   "right": 6
   },
   "summary": "יו\"ר האופוזיציה בנימין נתניהו צפוי לנאום בהפגנת ימין שתתקיים במוצאי שבת בתל אביב, סמוך לצומת בגין. ההפגנה מגיעה לאחר שבוע של מחאות ברחבי הארץ ועל רקע תקיפות של מפגינים ועיתונאים.",
   "frames": {
@@ -344,6 +522,30 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WalJjZjVvaWsycnhpMDk5RWFmeU5MVHQ5MG81NnJaWVRTUTZiNXdQYWxGZzE0a2VZSzdQa0g0MXAyQXFtSVBJNDJlX1B6MV9KWkRXVUVrM2hkU3JOeURKTkIzMDNBTXFmY1YxUnhJa3Q",
     "published": "2026-12-18T07:13:59+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qN2h4TlpvbEZza2N1aW1qVTB2MlFDbWtDVzR2Q2dzWVhDaWlRWTh0Y1RtTnR3LUNNNzhycEd4b1hkNVhEV25YcEd3Yw?oc=5",
+    "published": "2026-12-18T07:21:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRZU5TZFV4ekgzbUFKZWZPNzBWbXBkajNJdm4wVjlEalpmamtSSFBLakwyV3JNdXNiZzJLN0dTNzNQYWQtcHFYdjBvU0k1RkNkUTZzU1J5TFdsNUNKN05qV0NkRjNhQUxrR2g1T1NOOWRlLWlzT1E",
+    "published": "2026-12-17T18:02:30+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPd1Zscmc2OWFnOGJ5cmpVeWNaMlJQbkRLaG9NSk0zWmJyM05FZ0FMUDZ6a0NMY3N1NVdyZjdQdHVHakZyWlZ0bkpPOU5XY1NmSnNqVDVDOXZvWjFrYTZuMlFwZ3lQcE5zSjV3Wnk2d2ZsTXhTTzduQ1RnbFVGUG12QmZCS2VuYmZDVklhTFJPSE5DbnlQOG1CVW9MMS1IblRvYUdOWHlpTXp5WUN1dUJHQWZILUlubkhURzlVVGE3VTJjYlprV2dSR1pXczlkeno1SHFxem95Unl4VjQxUGVmbkllRXZ6YVJuOUFiOERiTFFtc0t3OF8tOVlwUjd0YWRGRk9wX0FsUGdPWko5YmhORW1SLTJTQU1OZGJyQg",
+    "published": "2026-12-18T07:08:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
+    "published": "2026-12-18T07:25:29+00:00"
    }
   ]
  },
@@ -361,9 +563,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 2
+   "left": 1,
+   "center": 2,
+   "right": 3
   },
   "summary": "צרפת פועלת לעיכוב הנסיגה של כוחות שמירת השלום האו״ם יוניפי״ל מדרום לבנון. היא הגישה למועצת הביטחון טיוטת החלטה לדחיית הנסיגה בארבעה חודשים, עד דצמבר 2027.",
   "frames": {
@@ -388,6 +590,24 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700796",
     "published": "2026-12-18T03:09:20+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/world/un-security-council-to-vote-on-limited-role-for-lebanon-peacekeeping-mission-during-withdrawal",
+    "published": "2026-12-18T17:18:13+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers",
+    "published": "2026-12-18T17:32:56+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/unifil-mandate-end-lebanon",
+    "published": "2026-12-18T17:43:00+00:00"
    }
   ]
  },
@@ -395,24 +615,26 @@
   "id": "2026-12-18-zelensky-invites-eizenkot-ukraine-first-call",
   "date": "2026-12-18",
   "url": "https://pozitsia.co.il/story/2026-12-18-zelensky-invites-eizenkot-ukraine-first-call.html",
-  "title": "זלנסקי הזמין את אייזנקוט לביקור באוקראינה בעקבות שיחה ראשונה",
-  "tag": "ישראל · אוקראינה · ביטחון",
+  "title": "איזנקוט שוחח עם זלנסקי והוזמן לביקור באוקראינה",
+  "tag": "פוליטי · ביטחון",
   "entities": [
-   "ולדימיר זלנסקי",
-   "גדי אייזנקוט",
+   "גדי איזנקוט",
+   "וולודימיר זלנסקי",
+   "ישראל",
    "אוקראינה",
-   "ישראל"
+   "סעודיה",
+   "איטליה"
   ],
-  "disagreement": 0,
+  "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 0,
+   "center": 1,
    "right": 4
   },
-  "summary": "נשיא אוקראינה ולדימיר זלנסקי שוחח עם ראש הממשלה גדי איזנקוט והזמין אותו לביקור באוקראינה. זלנסקי הדגיש את החשיבות של שיתוף פעולה בין מדינות חזקות בתחום הביטחוני.",
+  "summary": "ראש הממשלה גדי איזנקוט שוחח עם נשיא אוקראינה וולודימיר זלנסקי, והשניים סיכמו להיפגש בקרוב. זלנסקי שיבח את ראש הממשלה על הבנתו את האתגרים הביטחוניים של אוקראינה והזמינו לבקר בארץ.",
   "frames": {
-   "left": "",
-   "right": "ערוץ 7 והסרוגים הדגישו את ניסיונו הצבאי של ראש הממשלה גדי אייזנקוט, וציינו כי זלנסקי שיבח אותו על הבנתו את מצבה הביטחוני של אוקראינה."
+   "left": "Haaretz English הדגישה את חשיבות שיתוף הפעולה בין מדינות חזקות, במיוחד בתחום הביטחון. הארץ ציינה כי זלנסקי הודה לאיזנקוט על הכרתו באומץ העם האוקראיני.",
+   "right": "ערוץ 7 וסרוגים הדגישו את הערכת זלנסקי לניסיון הצבאי של איזנקוט ואת ההזמנה שלו לבקר באוקראינה. i24NEWS ציין כי מסר שמפרסם אתר חדשות סעודי מבהיר שחילופי השלטון בישראל לא יביאו לריכוך התנאים לנורמליזציה."
   },
   "sources": [
    {
@@ -420,6 +642,18 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxON2FvcmcwTklTZ1RKOWN0QV9CWFRpb1d1LTl3RW1rbVhEVk1jWWFtMy1UNkRuc2xuT3JZZ2NUUE0yM0drRHAzNW8zSHBia1Bad3BqSGdOQkpHckZ1dDYwR2FuUGdEOVBET0tnSzVuLW02eUV3LUxpWVp2bUxJYlBlem1waFpObUF1RXVSV2lybl92aU55UTJDM0ZiZmZUUUVFTEFrVEVOMXowS08xY3JpR3d5aWxZeFNQSWVKX0JQeHRYb2pHcVFXWUdyWlVmTjdJOTlrdzdnN0ZvR0IwVlJOQzlPajNVUkF2LS1pVXFMWTRtMzk1bzhIaG9yWE9fNGRBWGZLajBHMFdlT1pDNGFNandSS3BkUQ?oc=5",
     "published": "2026-12-17T22:22:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-8573-d04e-adbf-c57ba6cd0000",
+    "published": "2026-12-17T19:57:46+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-public-visit-riyadh-saudi-condition",
+    "published": "2026-12-16T12:28:10+00:00"
    },
    {
     "outlet": "inn",
@@ -438,12 +672,6 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019231-לראשונה-איזנקוט-שוחח-עם-זלנסקי-והוזמן",
     "published": "2026-12-17T18:09:00+00:00"
-   },
-   {
-    "outlet": "haaretz",
-    "lean": "left",
-    "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-8573-d04e-adbf-c57ba6cd0000",
-    "published": "2026-12-17T19:57:46+00:00"
    },
    {
     "outlet": "bhol",
@@ -470,7 +698,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 5
   },
   "summary": "חברי הכנסת שלמה קרעי, אלמוג כהן ודוד פטר דורשים לבטל את חברותו של ניר ברקת בליכוד בעקבות ביקורתו על יו\"ר הליכוד בנימין נתניהו והיעדרותו מהצבעה על הקמת ממשלת איזנקוט. ברקת השיב לפטר וטען \"מי שלח אותך?\", תוך תקיפת מדיניות ההנהגה.",
@@ -520,6 +748,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1146429",
     "published": "2026-12-17T19:53:41+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/750444/",
+    "published": "2026-12-16T06:30:02+00:00"
    }
   ]
  },
@@ -539,9 +773,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
-   "center": 4,
-   "right": 4
+   "left": 2,
+   "center": 5,
+   "right": 5
   },
   "summary": "התקיימו הלילה הפגנות נגד הממשלה ברחבי הארץ, במהלכן חסמו מפגינים כבישים. נעצרו מספר מפגינים.",
   "frames": {
@@ -602,6 +836,24 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVlpMaS1hWUlacmJIalE2OGhTdTl3QllMblBQd2VmbGo3M29QYnBZRU1SaHhubl85VUk4UXZvRWo1ZE9qQ1M0SFJRY3lOd1R0YnFrdFZmSkhZVE0wMFhuUmowb09FYWhIb3lRdDZaRlZRWlE",
     "published": "2026-12-17T18:15:39+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/18-arrested-at-protests-in-northern-israel",
+    "published": "2026-12-17T14:12:32+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966517",
+    "published": "2026-12-17T12:50:06+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-8416-d2a0-a7f3-9fb6ec920000",
+    "published": "2026-12-17T15:23:11+00:00"
    }
   ]
  },
@@ -622,7 +874,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 4,
-   "center": 4,
+   "center": 5,
    "right": 3
   },
   "summary": "הוחתם הסכם בין מצרים, 'מועצת השלום' ו-'ועדה לניהול עזה' (NCAG) להכשרת כוח משטרתי פלסטיני חדש בעזה. ההסכם כולל הכשרה של כ-400 פלסטינים במצרים למשך 10 שבועות, מתוך יעד של כ-4,000 שוטרים בסך הכל. השמות אושררו על ידי שב\"כ.",
@@ -696,6 +948,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/713490/",
     "published": "2026-12-18T11:52:23+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966647",
+    "published": "2026-12-18T13:17:42+00:00"
    }
   ]
  },
@@ -715,7 +973,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 5,
    "right": 6
   },
@@ -796,6 +1054,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700608",
     "published": "2026-12-16T12:20:27+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/uae-welcomes-israel-new-foreign-minister-palestinian-baby-freezes-death-gaza",
+    "published": "2026-12-18T12:44:49+00:00"
    }
   ]
  },
@@ -815,9 +1079,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
-   "center": 6,
-   "right": 5
+   "left": 4,
+   "center": 8,
+   "right": 6
   },
   "summary": "השרה לשעבר איילת שקד תמונה למנכ״לית משרד הביטחון על ידי השר אביגדור ליברמן. שקד תהיה האישה הראשונה שתחזיק בתפקיד.",
   "frames": {
@@ -908,6 +1172,30 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2789279/",
     "published": "2026-12-17T17:46:18+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713476/",
+    "published": "2026-12-18T04:55:16+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1399958",
+    "published": "2026-12-18T05:05:41+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22092852",
+    "published": "2026-12-18T05:33:15+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966605",
+    "published": "2026-12-18T06:15:22+00:00"
    }
   ]
  },
@@ -1380,7 +1668,7 @@
   "coverage": {
    "left": 3,
    "center": 8,
-   "right": 9
+   "right": 10
   },
   "summary": "מועצת חכמי התורה של ש״ס הודיעה כי המפלגה לא תצטרף לממשלתו של גדי איזנקוט. ההחלטה הושפעה מדאגות בנוגע לצעדים והצהרות של שרי ממשלה חדשה, כולל פרצות חילולי שבת והכרה ברפורמים.",
   "frames": {
@@ -1507,6 +1795,12 @@
     "lean": "center",
     "link": "https://www.zman.co.il/751156/",
     "published": "2026-12-18T10:00:03+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918371",
+    "published": "2026-12-16T08:01:14+00:00"
    }
   ]
  },

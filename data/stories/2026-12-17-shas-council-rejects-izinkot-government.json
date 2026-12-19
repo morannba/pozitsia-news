@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 15,
-    "c": 40,
-    "r": 45,
+    "l": 14,
+    "c": 38,
+    "r": 48,
     "count": {
       "left": 3,
       "center": 8,
-      "right": 9
+      "right": 10
     }
   },
   "image": {
@@ -257,10 +257,21 @@
       "published": "2026-12-18T10:00:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "מי יושב בממשלת הביטחון של אייזנקוט? והאם היא תוכל להכניס את ישראל למלחמה?",
+      "title_orig": "Who sits in Eisenkot’s security cabinet, and can it take Israel to war? - explainer",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918371",
+      "author": "",
+      "published": "2026-12-16T08:01:14+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-18T19:53",
-  "backfilled_at": "2026-12-18T19:53"
+  "updated_at": "2026-12-19T03:36",
+  "backfilled_at": "2026-12-19T03:36"
 }

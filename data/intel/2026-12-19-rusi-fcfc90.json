@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-19-rusi-fcfc90",
+  "type": "intel",
+  "date": "2026-12-19",
+  "created": "2026-12-19T06:10",
+  "institute": "rusi",
+  "institute_name": "RUSI",
+  "institute_full": "Royal United Services Institute",
+  "title_orig": "The Utility of a Cyber Force",
+  "link": "https://www.rusi.org/explore-our-research/publications/commentary/utility-cyber-force",
+  "published": "2026-12-17T00:00:00+00:00",
+  "image": {
+    "url": "https://ik.imagekit.io/po8th4g4eqj/production/Caracas-Blackout-SignpostImage-1080x720px.jpg?VersionId=4YRJNJrbkIgY4wIu0s12_B1wGkCVWu06",
+    "credit": "RUSI",
+    "credit_link": "https://www.rusi.org/explore-our-research/publications/commentary/utility-cyber-force"
+  },
+  "headline": "הכוח הלאומי לסייבר הבריטי: פעולה דרך הסייבר ולא בו",
+  "region": "גלובלי",
+  "bluf": "לפי RUSI, הכוח הלאומי לסייבר של בריטניה (NCF) צריך לפעול דרך הסייבר ככלי מדיניות חוץ, ולא להילחם בפרוצים.",
+  "points": [
+    "הפעילות ההתקפית בסייבר צריכה 'לברוח' מהסייבר כדי להיות יעילה יותר.",
+    "ישנה נטייה לבלבל בין הגנת הסייבר לפעולה התקפית בסייבר, למרות שמדובר בפעולות שונות.",
+    "הציבור מנסה להסיק מסקנות על פעילות ה-NCF בהתבסס על מידע חלקי ומוגבל הזמין.",
+    "ה-NCF טוען שהוא פועל הן בסייבר והן דרך הסייבר, אך לפי RUSI יש הבחנה מהותית בין שני סוגי הפעולה."
+  ],
+  "watch": ""
+}

@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-19-eisenbergot-trump-meeting-gaza-iran",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T05:02",
+  "title": "אייזנקוט צפוי לפגישה עם טראמפ: דיווח על הסתכלות מעורבת",
+  "tag": "פוליטיקה · יחסים בינלאומיים",
+  "arena": "ארה\"ב",
+  "summary_center": "ראש הממשלה גדי אייזנקוט צפוי להיפגש עם נשיא ארצות הברית דונלד טראמפ בשבוע הבא. ראש הממשלה הנחה על המשך בניית אלפי יחידות דיור בהתנחלויות ביהודה ושומרון. האירוע מגיע לאחר שבועיים מאז כניסתו של אייזנקוט לתפקיד, ועל רקע דיווחים על 37 פלסטינים שנהרגו ברצועת עזה.",
+  "summary_left": "Middle East Eye מצטטים מומחים שאומרים שהפגישה היא חלק מקמפיין יחסי ציבור ישראלי שמטרתו 'לנגב את כל רגשות הטינה' עם ממשלת נתניהו. הם טוענים כי המהלכים של אייזנקוט, כמו אישור בניית התנחלויות והרג פלסטינים, סותרים את ההצגה שלו כמי שמביא 'איפוס' ביחסים עם ארה\"ב.",
+  "summary_right": "Israel National News מדווח על שיחה בין אייזנקוט לראש הממשלה ההודי נרנדרה מודי שבה דנו בנושא איראן ובשיתוף פעולה אסטרטגי. Israel Hayom English מציינת שהפגישה עם טראמפ חשובה מאוד לאור הסוגיה האיראנית והסיכוי להסכמי שלום עם סעודיה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על הפגישה הקרובה בין אייזנקוט לטראמפ, ועל הסוגיות שצפויות לעלות בה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי אייזנקוט",
+    "דונלד טראמפ",
+    "רצועת עזה",
+    "איראן",
+    "סעודיה",
+    "ישראל"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 33,
+    "c": 0,
+    "r": 67,
+    "count": {
+      "left": 1,
+      "center": 0,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand",
+      "author": "Ayse Betul Aytekin",
+      "published": "2026-12-18T19:07:31+00:00",
+      "angle": "Middle East Eye מתייחסים לפגישה כאל מהלך יחסי ציבור שמטרתו להסתיר מדיניות המשך התפשטות ישראלית.",
+      "kind": "live"
+    },
+    {
+      "source": "inn_en",
+      "title": "Eisenkot outlines his priorities in talks with Modi",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelnationalnews.com/flashes/700839",
+      "author": "",
+      "published": "2026-12-18T20:01:23+00:00",
+      "angle": "Israel National News מתמקדים בשיתוף הפעולה האסטרטגי של ישראל עם מדינות אחרות.",
+      "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "Trump's Iran endgame could unlock Saudi normalization with Israel",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.com/2026/12/18/trumps-iran-endgame-could-unlock-saudi-normalization-with-israel/",
+      "author": "Omri Frydman",
+      "published": "2026-12-18T19:55:50+00:00",
+      "angle": "Israel Hayom English מדגישים את ההשלכות הגיאופוליטיות של המפגש על היחסים בין ישראל לסעודיה והסוגיה האיראנית.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T06:10",
+  "auto": true
+}

@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 12,
-    "c": 63,
-    "r": 25,
+    "l": 10,
+    "c": 60,
+    "r": 30,
     "count": {
       "left": 1,
-      "center": 5,
-      "right": 2
+      "center": 6,
+      "right": 3
     }
   },
   "image": {
@@ -125,8 +125,32 @@
       "published": "2026-12-18T08:40:01+00:00",
       "angle": "מציגה את טענת בני המשפחה לפיה המטען הועלה על ידי שלושה צעירים יהודים.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מטען הושלך לעבר בית מגורים בחדרה, אין נפגעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146494",
+      "author": "",
+      "published": "2026-12-18T07:45:17+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "נער נעצר בחשד להשלכת מטען לעבר בית בחדרה: \"הרקע פלילי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9acVVMR0RhSW80N2owTmw0OG1vNHAwd1JHcWl6OVYwRXc4UzZJTXliWElOYlBWOVVrRE1oLUdlWFdabFQyZEc2UjVKMHd2dWp6c3pWRlN3eUlQd3VXdG85Tkw4Rk1pbkNsb0NqMV9SWm1KaDU4N0d4U2o0enI",
+      "author": "",
+      "published": "2026-12-18T10:56:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-19T03:35",
+  "backfilled_at": "2026-12-19T03:35"
 }

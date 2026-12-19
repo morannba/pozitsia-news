@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-19-unifil-lebanon-mandate-extension-phased-withdrawal",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T05:20",
+  "title": "מועצת הביטחון אישרה המשך משימת שמירת השלום בלבנון וסיום הדרגתי",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "מועצת הביטחון של האו”ם הצביעה על החלטה המאפשרת למשימת שמירת השלום Unifil להמשיך ולבצע חלק מפעולותיה לאחר סיום תפקידה. ההחלטה קובעת פרישה מדורגת שתסתיים עד 31 בדצמבר 2027, וכוללת פעילויות כמו הסרת מטוענים. המשימה פרוסה בלבנון מאז 1978.",
+  "summary_left": "חיזבאללה כינה את ההחלטה 'נקודת מפנה מסוכנת' בגישה הבינלאומית לישראל, וטען שהיא מתעלמת מהכיבוש הישראלי של שטחים בדרום לבנון. חיזבאללה הדגיש שכל כוח זר בדרום לבנון חייב להיות בעל מנדט של האו”ם.",
+  "summary_right": "הכתבה ב'ג’רוסולם פוסט' מתמקדת באישור המועצה לסיום המשימה, ומתארת את הפרישה כ'מדורגת'.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות.",
+  "common": "כל המקורות מדווחים על החלטת מועצת הביטחון לאשר המשך פעילות משימת שמירת השלום Unifil בלבנון באופן מדורג עד סוף 2027.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מועצת הביטחון",
+    "Unifil",
+    "לבנון",
+    "ישראל",
+    "חיזבאללה",
+    "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 50,
+    "c": 25,
+    "r": 25,
+    "count": {
+      "left": 2,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "Hezbollah says UN resolution ignores Israeli occupation of south Lebanon",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon",
+      "author": "Ayse Betul Aytekin",
+      "published": "2026-12-18T18:59:31+00:00",
+      "angle": "מקור שמאל (Middle East Eye) מתמקד בהתנגדות של חיזבאללה להחלטה וטוען שהיא מצדיקה פעולות ישראליות.",
+      "kind": "live"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "UN Security Council backs plan to delay withdrawal of peacekeepers from Lebanon",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNS2FodUFiUUxXc09xeXpEUndTXzhCeEFNLVRfUjFVdWhKNENUYldmUm9pTUJwTEs5cDJNLXM0MHJSeC1lWWpiTWd5QW03UmxHTUd1ZDlseWlzWTMzMmF4WVpyOV9YQ2dJY1F2R2VSX3EzZ1B1SHk4M2UxYkRyR0hCNE4xa3haUDFoSC1PQkh6MXgzalZNX0VraVk1N2tFUlNyS3pPdUk0Zm9qNk9KU0t0VE9hZGNrM19VdXNrWWl6OEc2anJaRF9CSzJFMVdSVlhKUU9uVFpnRExSaFAwbFNaRFhFYU50V2FSbnNDb2pHZUZyMUhsQk1YMU91M0xKMHhmTmhXdVlLVndyN0R5ZXF1LWM1SFkxT1lCaDRXSUlJanVWWE5zS0Nv?oc=5",
+      "author": "",
+      "published": "2026-12-18T18:01:00+00:00",
+      "angle": "מקור שמאל (Haaretz English) מדווח על ההחלטה כעובדה פשוטה מבחינה פרוצדורלית.",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-18T19:57:35+00:00",
+      "angle": "מקור מרכז (BBC) מתאר את ההחלטה כשינוי בתוכנית המקורית לסיום פעילות Unifil.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "UN Security Council approves expiration of UNIFIL mandate in Lebanon at end of month",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jpost.com/middle-east/article-918665",
+      "author": "",
+      "published": "2026-12-18T17:54:50+00:00",
+      "angle": "מקור ימין (Jerusalem Post) מתמקד בסיום הדרגתי של פעילות השליחים כחלק מההחלטה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T06:10",
+  "auto": true
+}

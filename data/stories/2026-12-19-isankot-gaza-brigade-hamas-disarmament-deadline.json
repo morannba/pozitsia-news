@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-19-isankot-gaza-brigade-hamas-disarmament-deadline",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T04:26",
+  "title": "איזנקוט ביקר אוגדת עזה והציב יעד לפירוק חמאס",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "ראש הממשלה גדי איזנקוט קיים דיון ביטחוני באוגדת עזה, במהלכו קיבל סקירה על ההתפתחויות הביטחוניות בגזרה ושמע עדכונים ממפקדים. איזנקוט הבטיח לראשי הרשויות שלא ייסוג מהקו הצהוב והציב יעד לפירוק חמאס תוך 18 חודשים.",
+  "summary_left": "",
+  "summary_right": "כיכר השבת ו'בחדרי חרדים' דיווחו כי איזנקוט קיים דיון ביטחוני באוגדת עזה, במהלכו הבטיח לראשי הרשויות שלא ייסוג מהקו הצהוב והציב יעד לפירוק חמאס תוך 18 חודשים.",
+  "summary_center_frame": "חדשות 13 דיווחו על ביקור איזנקוט באוגדת עזה, במהלכו הוא הצהיר 'התחייבתי לפירוק חמאס - וכך נעשה'.",
+  "common": "כל המקורות מדווחים על ביקורו של ראש הממשלה איזנקוט באוגדת עזה ועל התייחסותו לפירוק חמאס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "אוגדת עזה",
+    "חמאס",
+    "הרמטכ"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://i.kikar.co.il/2026/12/18/6fca60d0-fad8-11f1-baa5-9b45f55f1fa6__h1200_w1600.jpeg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+    "credit": "כיכר השבת",
+    "credit_link": "https://www.kikar.co.il/news/eisenkot-gaza-division-security-review"
+  },
+  "sources": [
+    {
+      "source": "n13",
+      "title": "איזנקוט באוגדת עזה: \"התחייבתי לפירוק חמאס - וכך נעשה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LTmdRN3dveXBjemtmUTZ3WWlYWHZJRDM5dDJLSlNna29memJhTDBBQV85cmVuR3VVTUZNak40cjZGTXhKQkFrOW1QN2lwclVVb0ZmT242eUF3MFNFeFo4SEFqZ0MySDNjQW15T2hac2g?oc=5",
+      "author": "",
+      "published": "2026-12-18T19:10:54+00:00",
+      "angle": "דיווח על ביקורו של ראש הממשלה ועל הצגת יעד לפירוק חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איזנקוט בעוטף עזה: \"התחייבתי לפרק את חמאס תוך 18 חודשים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JWTlKLWVsSUJVTjNYMmtOc0Z4bGNNdFlJN1RKa2F6Qk92Wlo3RDg3b1l3b0MxZXJpUlR4d2RQelI5bmVtMVVMeXl4Yw?oc=5",
+      "author": "",
+      "published": "2026-12-18T13:08:00+00:00",
+      "angle": "דיווח על ביקורו של ראש הממשלה ועל הצגת יעד לפירוק חמאס תוך 18 חודשים והזכרת הסכם טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "18 חודשים: איזנקוט מציב באוגדת עזה את היעד שלו מול חמאס - \"וכך נעשה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/eisenkot-gaza-division-security-review",
+      "author": "כיכר השבת",
+      "published": "2026-12-18T11:46:57+00:00",
+      "angle": "דיווח על ביקורו של ראש הממשלה ועל הצגת יעד לפירוק חמאס תוך 18 חודשים והזכרת הסכם טראמפ.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T06:10",
+  "auto": true
+}
