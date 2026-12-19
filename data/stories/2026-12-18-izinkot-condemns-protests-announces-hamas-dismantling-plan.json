@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 50,
-    "r": 17,
+    "l": 43,
+    "c": 43,
+    "r": 14,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 3,
       "right": 1
     }
@@ -103,10 +103,21 @@
       "published": "2026-12-18T13:49:23+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "אייזנקוט: הממשלה לא תעמוד מנגד בזמן שאזרחים ערבים סובלים מרדיפות אלימות",
+      "title_orig": "Eisenkot: Government won't stand idly by as Arabs face violent persecution",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQVm42ZlJLaTNPMGtBdUR3UGViQVRMNDVvYVJxR1JIbWRJQmhvLWFkRTUtN3d3MW1XaUIxY3l6TWFza1l5TGdFRjVweFc5LUU2NVdOUmdWSXZsbUczcDlfQTM2d3ZncTkycWFpeC1IZ3o0OVVXa01hbENTbWJ2U1hsdHF6aERSdnY1b18wWXBaRG1kSUU3ZTBxbmJrUFMxU1BqTHZDZE92cUxvb2xLcUtkZmI0N2owXzNKNkY0akgtZWt2TEhEQzVMUnhqVXplbjl0bTFRRlFsSkJBbnNYamJkenphM2JDRHpKbTd2dy1zVlpzc204M2FROFdhUzRyN0xTT0Y0TTRPZXdYOVpqTk4wZXNiUmowR1hYeXlzaQ",
+      "author": "",
+      "published": "2026-12-18T15:43:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
   "auto": true,
-  "updated_at": "2026-12-19T03:35",
-  "backfilled_at": "2026-12-19T03:35"
+  "updated_at": "2026-12-19T10:41",
+  "backfilled_at": "2026-12-19T10:41"
 }

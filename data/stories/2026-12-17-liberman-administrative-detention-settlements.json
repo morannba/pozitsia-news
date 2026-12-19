@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 8,
-    "c": 46,
-    "r": 46,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 6,
       "right": 6
     }
@@ -180,10 +180,21 @@
       "published": "2026-12-16T10:35:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "ברקע הלחץ הגרמני בעסקת צים: ליברמן מציב שניים מאנשיו בראש משרד הביטחון - כלכלת ביטחון - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekJJZk1nWHZCUGVYTHJRMkRWRlV5WmotQjZDczZoNHlwV0xINXJSb2ZVRV9relBmbGlvekZpTmptLTZKT1NJSnRyNlhNX1dnZDJlX1FMWnFmQXQzTGw5NkEtVENobENfLXRFZXhrLWlRRDNJWjFGZm0yS1FkclR2T2JLNzJWcWZCS3hEWW1IUnFTTExaa2lTQjRqeW5idG9kenVjT0NlVXVDLWs",
+      "author": "",
+      "published": "2026-12-16T08:35:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T20:12",
   "auto": true,
-  "updated_at": "2026-12-18T19:53",
-  "backfilled_at": "2026-12-19T03:36"
+  "updated_at": "2026-12-19T10:41",
+  "backfilled_at": "2026-12-19T10:41"
 }

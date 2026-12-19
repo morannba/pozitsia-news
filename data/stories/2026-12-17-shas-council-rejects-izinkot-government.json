@@ -24,11 +24,11 @@
   "disagreement": 2,
   "bias": {
     "l": 14,
-    "c": 38,
-    "r": 48,
+    "c": 41,
+    "r": 45,
     "count": {
       "left": 3,
-      "center": 8,
+      "center": 9,
       "right": 10
     }
   },
@@ -268,10 +268,21 @@
       "published": "2026-12-16T08:01:14+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "ממשלת ישראל סופגת ביקורת על תוכניות להרחיב את ההתיישבות",
+      "title_orig": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
+      "author": "",
+      "published": "2026-12-17T15:55:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T14:30",
   "auto": true,
-  "updated_at": "2026-12-19T03:36",
-  "backfilled_at": "2026-12-19T03:36"
+  "updated_at": "2026-12-19T10:41",
+  "backfilled_at": "2026-12-19T10:41"
 }

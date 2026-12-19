@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 42,
-    "r": 25,
+    "l": 31,
+    "c": 46,
+    "r": 23,
     "count": {
       "left": 4,
-      "center": 5,
+      "center": 6,
       "right": 3
     }
   },
@@ -169,10 +169,21 @@
       "published": "2026-12-18T13:17:42+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "מועצת השלום ומצרים חתמו על הסכם להקמת משטרה אזרחית בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sUElTbGFyYXR5dTF4SHREUzRnV3pXVURvVGtUejRRS0YxM2s1cXhIV2I4b0FhOEc2aG12S3c5X3dwUl9LYW9xR3h3cTlhOEdlcE9ETGdXQV9rM0VJUERLM3lB",
+      "author": "",
+      "published": "2026-12-19T04:29:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-19T03:36",
-  "backfilled_at": "2026-12-19T03:36"
+  "updated_at": "2026-12-19T10:41",
+  "backfilled_at": "2026-12-19T10:41"
 }

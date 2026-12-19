@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-19-trump-administration-arms-sale-israel-congress",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T10:43",
+  "title": "ממשל טראמפ מקדם מכירת נשק לישראל בשווי מיליארדי דולרים תוך עקיפת הקונגרס",
+  "tag": "ביטחון · ארצות הברית · ישראל",
+  "arena": "ארה",
+  "summary_center": "הממשל האמריקני הודיע לקונגרס על עסקאות למכירת נשק לישראל בשווי של כ־7 מיליארד דולר, כולל 6 מיליארד דולר בנשק התקפי ומיליארד דולר במערכות יירוט. המהלך נעשה ימים ספורים לפני היציאה לפגרת החגים של הקונגרס ובניסיון לעקוף התנגדות מצד הדמוקרטים. הפגישה בין נשיא ארה\"ב, דונלד טראמפ, לראש הממשלה הישראלי, גדי איזנקוט, מתוכננת להתקיים בעוד ארבעה ימים.",
+  "summary_left": "המקורות השמאליים מדגישים את העקיפה של הקונגרס ואת ההתנגדות הדמוקרטית למכירת הנשק. הסנטורית ג'אן שנאהן הביעה דאגה מהעברת נשק התקפי לישראל, וציינה כי יש לפעול להפסקת אלימות המתנחלים ביהודה ושומרון ולקידום פתרון שתי המדינות.",
+  "summary_right": "המקורות הימניים מדווחים על המהלך כעל המשך של מדיניות תמיכה בישראל, תוך התמקדות בהודעה לקונגרס ובניגוד להתנגדות הדמוקרטים.",
+  "summary_center_frame": "מקורות המרכז מדווחים על העברת הנשק כעובדה שנויה במחלוקת, תוך ציון התאריך הקרוב לפגישה בין טראמפ לאיזנקוט וההערכות כי הדבר יסייע להבטיח את המשך הסיוע הצבאי לישראל.",
+  "common": "כל המקורות מדווחים על הודעת ממשל טראמפ לקונגרס בנוגע למכירת נשק בשווי מיליארדי דולרים לישראל, ועל העובדה שהמהלך נעשה לפני פגישתם של טראמפ ואייזנקוט.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "גדי איזנקוט",
+    "הקונגרס האמריקני",
+    "ישראל",
+    "ארצות הברית",
+    "ג'אן שנאהן"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 38,
+    "c": 37,
+    "r": 25,
+    "count": {
+      "left": 3,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-8c90-dbce-a3e2-fffc996e0000/03/cd/3485b6c14c8ca3b6917d6ec6af19/512218.jpg?precrop=2400,1396,x0,y140&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "ממשל טראמפ עוקף את הקונגרס ומקדם מכירת נשק לישראל בשווי של כ־7 מיליארד דולר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8c90-dbce-a3e2-fffc996e0000",
+      "author": "ניו יורק טיימס",
+      "published": "2026-12-19T06:15:30+00:00",
+      "angle": "הדיווח מתמקד בניסיון לעקוף את הקונגרס ובביקורת מצד דמוקרטים.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "סנאטור אמריקני מגנה על משרד החינוך על 'זלזול' בחששות בנוגע למכירת נשק לישראל",
+      "title_orig": "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senator-condemns-state-departments-disregard-israel-arms-sale",
+      "author": "Hilal Saki",
+      "published": "2026-12-19T04:04:13+00:00",
+      "angle": "הדיווח מתייחס לדאגה מהעברת נשק התקפי וקורא לפעולה בנושאים נוספים.",
+      "kind": "live"
+    },
+    {
+      "source": "nyt",
+      "title": "ממשל טראמפ עוקף את הקונגרס כדי לאשר מכירת נשק לישראל בהיקף של כ-7 מיליארד דולר",
+      "title_orig": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+      "author": "Robert Jimison and Edward Wong",
+      "published": "2026-12-19T00:58:50+00:00",
+      "angle": "הדיווח מתמקד בעקיפת הקונגרס והתנגדות הדמוקרטים.",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "ממשל טראמפ הודיע על מכירת נשק בסך למעלה מ-6 מיליארד דולר לישראל",
+      "title_orig": "Trump administration notifies Congress of more than $6 billion in arms sales to Israel",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPREVIM3E5QVotakgxSWlmakpXMWw5cnBqUXpMUGl2QlVtbDZHOGdEazdaeTZNY1VCM1NhTFUxTFRmNjgxNFpIQkxNOXpKbnpULUVlcW1OWDY0U241ckZGM3l6V3hBZE9mbUFJTlp2LTFhNTU3OXFkTm5DVzBtRWsxdlYwaVNjTFdkY0RPRi0yVHJqOGJDc2IxRTRKb3JZSXpraGtDbVB2RXNRckhUZzFJMFFkMGNGM0Z6OWMzRVFtUGhiNDk1VEhLZ0Iwbkk2NEgxajE0?oc=5",
+      "author": "",
+      "published": "2026-12-19T08:23:28+00:00",
+      "angle": "הדיווח מציג את העסקה כעובדה שצריכה להיות מאושרת.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | דיווח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "author": "",
+      "published": "2026-12-19T05:25:21+00:00",
+      "angle": "הדיווח מתמקד בעקיפת הקונגרס והביקורת הדמוקרטית.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווח: ממשל טראמפ פועל לעקוף את התנגדות הקונגרס ולאשר מכירת נשק לישראל בכ-7 מיליארד דולר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OYXdQQTJiWVdyM3pZRkZUTkY0X2FqeF9IcDBFX3pEdlZETjNWT2JlLThzbU50ZHA5UlVmdG9SNHQtQWpYY2JtS0ZlZ1BfaS1aVWtMTDUybGFfRmJ4Y2JmVC1FaFM4ZEk?oc=5",
+      "author": "",
+      "published": "2026-12-19T02:49:12+00:00",
+      "angle": "הדיווח מתמקד בעקיפה של התנגדות הקונגרס.",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "משרד החינוך עוקף אישור קונגרסיאלי במכירת נשק בשווי 7 מיליארד דולר לישראל - דיווח",
+      "title_orig": "State Department sidesteps congressional approval with $7 billion weapons sale to Israel: Report",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMlR1NmdVN1ZqU1d4Wnl4R2xuanJZUHhIeGhrLWNhdjAzZEs3RFAxeUVwU3puZTdQeTZaNW1UWG1mcV9OcXhLbmZ1SWYtMjNKZWVpS0x1U0d1ZmJVQXJ5NzZiYnpqeFVMY0duenVDazNMTF8yWWxlMXQ5ZzdoYjRnd1lUUFQ5dVBDc1JTbXdGamZYZ0xkRlhMYldkeXVQQVNmbEpzd0owakNMdVNiSFR6RGVpRk5SSkJ4b2R5MGRTSm9oRHpQbkZPelhR?oc=5",
+      "author": "",
+      "published": "2026-12-19T04:21:08+00:00",
+      "angle": "הדיווח מתמקד בעקיפת הצורך באישור הקונגרס.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ממשל טראמפ מתכנן לשלוח נשק בשווי 7 מיליארד דולר לישראל למרות התנגדות הקונגרס - דיווח",
+      "title_orig": "Trump admin. moves to send Israel $7 billion in arms despite congressional pushback - report",
+      "lang": "en",
+      "link": "https://www.jpost.com/international/article-918679",
+      "author": "",
+      "published": "2026-12-19T03:01:01+00:00",
+      "angle": "הדיווח מתמקד בהודעה לקונגרס ובניגוד להתנגדות הדמוקרטים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T10:45",
+  "auto": true
+}

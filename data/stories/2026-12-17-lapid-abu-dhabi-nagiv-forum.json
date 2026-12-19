@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 15,
-    "c": 39,
-    "r": 46,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 2,
-      "center": 5,
+      "center": 6,
       "right": 6
     }
   },
@@ -180,10 +180,21 @@
       "published": "2026-12-18T12:44:49+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "שר החוץ יאיר לפיד נפגש הבוקר עם מייסד ארגון \"המטבח העולמי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400045",
+      "author": "",
+      "published": "2026-12-18T11:51:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-17T22:55",
   "auto": true,
-  "updated_at": "2026-12-19T03:36",
-  "backfilled_at": "2026-12-19T03:36"
+  "updated_at": "2026-12-19T10:41",
+  "backfilled_at": "2026-12-19T10:41"
 }

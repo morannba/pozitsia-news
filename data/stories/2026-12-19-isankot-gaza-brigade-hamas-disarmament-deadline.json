@@ -4,29 +4,31 @@
   "status": "published",
   "date": "2026-12-19",
   "created": "2026-12-19T04:26",
-  "title": "איזנקוט ביקר אוגדת עזה והציב יעד לפירוק חמאס",
+  "title": "איזנקוט התחייב לפירוק חמאס: צפוי ייעוד ארוך טווח של כוחות IDF בעזה",
   "tag": "ביטחון · עזה",
-  "arena": "עזה",
-  "summary_center": "ראש הממשלה גדי איזנקוט קיים דיון ביטחוני באוגדת עזה, במהלכו קיבל סקירה על ההתפתחויות הביטחוניות בגזרה ושמע עדכונים ממפקדים. איזנקוט הבטיח לראשי הרשויות שלא ייסוג מהקו הצהוב והציב יעד לפירוק חמאס תוך 18 חודשים.",
-  "summary_left": "",
-  "summary_right": "כיכר השבת ו'בחדרי חרדים' דיווחו כי איזנקוט קיים דיון ביטחוני באוגדת עזה, במהלכו הבטיח לראשי הרשויות שלא ייסוג מהקו הצהוב והציב יעד לפירוק חמאס תוך 18 חודשים.",
-  "summary_center_frame": "חדשות 13 דיווחו על ביקור איזנקוט באוגדת עזה, במהלכו הוא הצהיר 'התחייבתי לפירוק חמאס - וכך נעשה'.",
-  "common": "כל המקורות מדווחים על ביקורו של ראש הממשלה איזנקוט באוגדת עזה ועל התייחסותו לפירוק חמאס.",
+  "arena": "",
+  "summary_center": "ראש הממשלה גדי איזנקוט ביקר באוגדת עזה, שם התחייב לפירוק חמאס. הוא ציין כי כוחות ה-IDF יישארו בעזה לזמן ממושך וייתכן שיהיה צורך בכוח כדי לבצע את הפירוק. דיון הביטחון כלל בכירי מערכת הביטחון ומפקדי חטיבות הפועלות בגזרת רצועת עזה.",
+  "summary_left": "Al Jazeera מדווח כי איזנקוט התחייב לפירוק חמאס וצפוי ייעוד ארוך טווח של כוחות IDF בעזה. i24NEWS English דווח גם הוא על הצהרה זו, תוך ציון האפשרות שיהיה צורך בכוח כדי לבצע את הפירוק.",
+  "summary_right": "בחדרי חרדים וכיכר השבת מדווחים כי איזנקוט התחייב לפרק את חמאס והזכירו הסכם טראמפ. כיכר השבת דיווחה גם על הבטחה של ראש הממשלה שלא ייסוג מהקו הצהוב.",
+  "summary_center_frame": "חדשות 13 מדווחת על ביקורו של איזנקוט באוגדת עזה והצגת יעד לפירוק חמאס, תוך התמקדות בהצהרותיו. הדיווח מתמקד בעובדות ובפרטים הנוגעים לביקור.",
+  "common": "כל המקורות מדווחים על ביקורו של ראש הממשלה איזנקוט באוגדת עזה והתחייבות לפירוק חמאס.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "גדי איזנקוט",
     "אוגדת עזה",
     "חמאס",
-    "הרמטכ"
+    "IDF",
+    "רצועת עזה",
+    "יורם כהן"
   ],
-  "disagreement": 3,
+  "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 33,
-    "r": 67,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
-      "left": 0,
-      "center": 1,
+      "left": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -37,6 +39,17 @@
   },
   "sources": [
     {
+      "source": "aljazeera",
+      "title": "אייזנקוט: חיילים ישארו בעזה ומתחייב ל'פירוק חמאס'",
+      "title_orig": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdG1wb3g5NDVjYi1JNW1IREdUSFhial9FNEY0dkhZbFJvOEVHenpCQmpway1pQlVHa3dQcUNRNlpFQk1sTUtfaUdWcmVZakRMUHh5aEp5LVNDaVdXY1JTYk16c0w5ZktRYVRPSjNQRG91SVctYjlsOFBnMUlvVTZFeENQM1pZaGtyR09EdEpLOHZ2bTcyOS1jdzJPSHd3dGRHaC1zVlVmQUxnQmdBcGQ2Nm5fcmF1Z9IBuwFBVV95cUxOR3V1OERRTm5YcUpMNHM4S3ZuRkVsOVZoOHVzb01YbE1GZGZBQnRhbjA0ZGJNdUZBaTBvT2lORDVNYmNzay1IZnBZLVRZS3JWcXBGa0thaENDXzNFUVJId3pCYnh6OGpoWmdYOXUwcGduRmFnc0RYdHpQYVUyaC1mLWk0aVV4d1hYM29RNnI1aTVWV21xU1Bnd002V200cU44NXMzVGNyUGphVGVpRnd6RXFiZm1IcndaRWxj",
+      "author": "",
+      "published": "2026-12-18T20:29:05+00:00",
+      "angle": "Al Jazeera מתמקד בהצהרותיו של איזנקוט לגבי המשך נוכחות צבאית בעזה.",
+      "kind": "news"
+    },
+    {
       "source": "n13",
       "title": "איזנקוט באוגדת עזה: \"התחייבתי לפירוק חמאס - וכך נעשה\"",
       "title_orig": "",
@@ -44,7 +57,18 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LTmdRN3dveXBjemtmUTZ3WWlYWHZJRDM5dDJLSlNna29memJhTDBBQV85cmVuR3VVTUZNak40cjZGTXhKQkFrOW1QN2lwclVVb0ZmT242eUF3MFNFeFo4SEFqZ0MySDNjQW15T2hac2g?oc=5",
       "author": "",
       "published": "2026-12-18T19:10:54+00:00",
-      "angle": "דיווח על ביקורו של ראש הממשלה ועל הצגת יעד לפירוק חמאס.",
+      "angle": "חדשות 13 מדווח על ביקורו של איזנקוט תוך התמקדות בהצהרותיו.",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "אייזנקוט: צה\"ל יישאר ברצועת עזה 'לזמן רב', מזהיר כי ייתכן שיהיה צורך בכוח כדי לפרק את חמאס",
+      "title_orig": "Eisenkot says IDF will remain in Gaza for ‘a very long time,’ warns force may be needed to disarm Hamas",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVVNU1FwTWs3UE9sYnItQlE0a3p0d3BwWEt1MXNDSmtIVE51dTZudTktNDNZVW5POGwwTVI2ZnJOOUgwX0xteC1yX3N1T2ZDc0NRMk1wcFQza0lDWVM4RnJJSG5rZXhTSlg0LVktZEtJNmxkV0sxVFRYbVBZWl9hTlFDc0pkT3lRN2xESENua281WGtUZUk3TjEzaklRaXFHWlNVR095R1VaY0hjRzFlUkExdmJKRnpWWkpWLWxBR3FLU3Y0QlFYekFZTW9wTVVXSGwxR3hvWUliS2RrSEw0TnhXRU8",
+      "author": "",
+      "published": "2026-12-18T14:46:17+00:00",
+      "angle": "i24NEWS English מדגיש את האפשרות שיהיה צורך בכוח כדי לבצע את הפירוק.",
       "kind": "news"
     },
     {
@@ -55,7 +79,7 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JWTlKLWVsSUJVTjNYMmtOc0Z4bGNNdFlJN1RKa2F6Qk92Wlo3RDg3b1l3b0MxZXJpUlR4d2RQelI5bmVtMVVMeXl4Yw?oc=5",
       "author": "",
       "published": "2026-12-18T13:08:00+00:00",
-      "angle": "דיווח על ביקורו של ראש הממשלה ועל הצגת יעד לפירוק חמאס תוך 18 חודשים והזכרת הסכם טראמפ.",
+      "angle": "בחדרי חרדים מציין לוחות זמנים ספציפיים לפירוק חמאס ומתייחס להסכם טראמפ.",
       "kind": "news"
     },
     {
@@ -66,10 +90,12 @@
       "link": "https://www.kikar.co.il/news/eisenkot-gaza-division-security-review",
       "author": "כיכר השבת",
       "published": "2026-12-18T11:46:57+00:00",
-      "angle": "דיווח על ביקורו של ראש הממשלה ועל הצגת יעד לפירוק חמאס תוך 18 חודשים והזכרת הסכם טראמפ.",
+      "angle": "כיכר השבת מתאר את האירוע תוך התמקדות בהצהרות ראש הממשלה ובהבטחותיו.",
       "kind": "news"
     }
   ],
   "published_at": "2026-12-19T06:10",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-19T10:41",
+  "backfilled_at": "2026-12-19T10:41"
 }

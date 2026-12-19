@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 17,
-    "c": 41,
-    "r": 42,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 2,
-      "center": 5,
-      "right": 5
+      "center": 6,
+      "right": 6
     }
   },
   "image": {
@@ -169,10 +169,32 @@
       "published": "2026-12-17T15:23:11+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בכל רחבי הארץ: אלו הכבישים שצפויים להיחסם בשל הפגנות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22082050",
+      "author": "",
+      "published": "2026-12-16T16:23:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "אחרי הפרעות: היערכות שיא להפגנות וחסימות מהערב | כל המוקדים והאתגר של המשטרה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1io1ibzxe",
+      "author": "",
+      "published": "2026-12-17T12:23:09+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T06:55",
   "auto": true,
-  "updated_at": "2026-12-19T03:19",
-  "backfilled_at": "2026-12-19T03:19"
+  "updated_at": "2026-12-19T10:41",
+  "backfilled_at": "2026-12-19T10:41"
 }
