@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-19-idf-increases-alert-in-west-bank-after",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T14:43",
+  "title": "צה\"ל הגביר כוננות ביהודה ושומרון בעקבות התרעה על פיגוע",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "צה\"ל הגביר את הכוננות ביהודה ושומרון בעקבות התרעה על כוונה לביצוע פיגוע. שר הביטחון, אביגדור ליברמן, קיים הערכת מצב עם גורמי ביטחון ובה הוחלט למקד את ההתרעה לאזור ממוקד ולצמצם את אזור ההתרעה.",
+  "summary_left": "הדיווחים הפלסטיניים מצביעים על סגר בשכם, בג'נין ובקלקיליה.",
+  "summary_right": "התרעה בשב\"כ הצביעה על אפשרות לפיגוע מורכב, דבר שהוביל להעלאת הכוננות. אין הנחיות מיוחדות לעורף.",
+  "summary_center_frame": "הכוננות הוגברה תחילה באופן נרחב, אך בהמשך צומצמה לאזור ממוקד כתוצאה מהערכת מצב. הפעולות ההתקפיות של הצבא נמשכות.",
+  "common": "כל המקורות מדווחים על העלאת הכוננות ביהודה ושומרון בעקבות התרעה, קיום הערכת מצב בהשתתפות שר הביטחון וצמצום אזור ההתרעה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אביגדור ליברמן",
+    "הרמטכ\"ל",
+    "ראש שב\"כ",
+    "צה\"ל",
+    "יהודה ושומרון",
+    "שכם"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 14,
+    "c": 72,
+    "r": 14,
+    "count": {
+      "left": 1,
+      "center": 5,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/10/photo_2026-10-24_21-53-29-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/713606/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "התרעת הפיגוע ביו\"ש: בתום הערכת מצב, צה\"ל החזיר את רוב היישובים לשגרה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713606/",
+      "author": "",
+      "published": "2026-12-19T05:16:27+00:00",
+      "angle": "הדגשה על הצורך בהערכת מצב מעמיקה וצמצום אזור ההתרעה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שר הביטחון ליברמן בתום הערכת מצב: הוחלט על מיקוד ההתרעה ביו\"ש, פעולות סיכול הטרור יימשכו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRjRtX3MxNUdwMWlnb2tMOVZWU3d4UmFGa2Ffb3BIeW15WVhxanZnNWFnaTUtU2FSZ2JfNTVyQlI0MjBFWjBMdlhqZVE5aEozRThFMkpVWnFRdENRa3lJTGJ4am93eXExaUlPSUtlN3NLN05iYi1ZM2MxbTlVV3I5R3RB?oc=5",
+      "author": "",
+      "published": "2026-12-19T11:41:31+00:00",
+      "angle": "דיווח על המשך פעילות הסיכול והקפדה על מיקוד ההתרעה.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "בתום הערכת מצב צומצם אזור ההתרעה ביו\"ש - הפעולות ההתקפיות נמשכות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400214",
+      "author": "",
+      "published": "2026-12-19T11:35:53+00:00",
+      "angle": "הצגת האירוע כפעולה ממוקדת של צמצום אזור התרעה, תוך המשך פעילות מבצעית.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "בעקבות התרעה על פיגוע: פעילות נרחבת של צה\"ל ביו\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jcS0tUzl1RHJFSF9qVzZOTHY4WkRzWTFmNjlOM3hNSEd0VkVaX19HcEo2ZmI1VkJJdkdKZDZpb1FfN3VFaU5BcHZWTGtJY1RJWWJlZ1lXRXBvaGF2YU5YWk42M0ZjSWVuSGVNcEo5WWY?oc=5",
+      "author": "",
+      "published": "2026-12-19T05:23:59+00:00",
+      "angle": "דיווח על תגובה נרחבת של הצבא בעקבות האיום הפיגועי",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "בתום הערכת מצב: צומצמה ההתרעה למרחב מתוחם ביו\"ש, פעילות הכוחות נמשכת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/unusual-alert-west-bank-residents-told-stay-home",
+      "author": "i24NEWS",
+      "published": "2026-12-19T05:13:38+00:00",
+      "angle": "דיווח על מיקוד ההתרעה ופריסת הכוחות תוך המשך פעולות סיכול.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הכוננות הגבוהה ביו\"ש - בעקבות התרעה על פיגוע באזור. אין הנחיות לעורף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rj6i6kq11me",
+      "author": "",
+      "published": "2026-12-19T04:57:49+00:00",
+      "angle": "דיווח על העלאת כוננות ומתן הנחיות לתושבים תוך הדגשת המשך פעילות שגרתית.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "הכוננות ביו\"ש הועלתה: דיווחים על עשרות מעצרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22095755",
+      "author": "שחר קליימן",
+      "published": "2026-12-19T08:46:18+00:00",
+      "angle": "דיווח על מעצרים רבים ופעילות צבאית נרחבת.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T14:48",
+  "auto": true
+}

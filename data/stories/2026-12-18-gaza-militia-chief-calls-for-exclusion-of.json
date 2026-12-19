@@ -23,11 +23,11 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 0,
-    "c": 33,
-    "r": 67,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 1,
       "right": 2
     }
@@ -70,9 +70,21 @@
       "published": "2026-12-18T08:03:56+00:00",
       "angle": "סיקר את הדברים באופן עובדתי.",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "חמאס מאשים ראש הממשלה אייזנקוט בהתעלמות מההפסקת אש בעזה",
+      "title_orig": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-prime-minister-eisenkot-disregard-gaza",
+      "author": "",
+      "published": "2026-12-19T11:11:43+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-18T14:58",
   "auto": true,
-  "backfilled_at": "2026-12-19T10:41"
+  "backfilled_at": "2026-12-19T14:38",
+  "updated_at": "2026-12-19T14:38"
 }

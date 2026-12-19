@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-19-treasury-funds-compensation-fund",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-19",
+  "created": "2026-12-19T14:44",
+  "title": "שר האוצר מקדמת העברת כספים לקרן הפיצויים בהיקף של מיליארדי שקלים",
+  "tag": "כלכלה · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "שר האוצר, לירן אבישר בן חורין, מקדמת העברת כספים נוספים לקרן הפיצויים. הכוונה היא להעביר 10 מיליארד שקל לקרן, כך שהיתרה שלה תגדל ל-15 מיליארד שקל. ההחלטה התקבלה על רקע בדיקה שהראתה כי קיימות תביעות לפיצויים בהיקף של 10 מיליארד שקל בגין נזקי המלחמה.",
+  "summary_left": "TheMarker מדווחת כי שרת האוצר מציעה להגדיל את ההפרשה לקרן הפיצויים.",
+  "summary_right": "ישראל היום מתארת את המהלך כחלק מהיערכות למצב ביטחוני מוגבר. על פי הדיווח, החקיקה תאפשר העברת מלוא תקבולי מס הרכוש לקרן.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מציינים כי שרת האוצר מקדמת העברת כספים נוספים לקרן הפיצויים, וכי ההחלטה קשורה להתמודדות עם נזקי מלחמה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "לירן אבישר בן חורין",
+    "קרן הפיצויים",
+    "משרד האוצר",
+    "איראן",
+    "ועדת הכספים",
+    "ישראל היום"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://www.israelhayom.co.il/wp-content/uploads/2026/11/16/WhatsApp_Image_2026-11-16_at_103258-1280x853.jpeg",
+    "credit": "ישראל היום",
+    "credit_link": "https://www.israelhayom.co.il/business/article/22094743"
+  },
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "עדיין אין חזרה לשגרה: שרת האוצר מציעה להגדיל את ההפרשה לקרן הפיצויים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYldaUDZHdzdCSXJtaGdQWFVpeWhnZWhIT2JBVmlhb0FxNTVyZ1Bwbk1GUUxhMmxOcFRBVEQ0WFY0c0trVUlOU0J1RUc4TldLMmF2UzY1WnRFTTZSSWo3RXplOWhjcUdHTldwM19JYWd2Qjl1Rzl0UG5aYjNLX2ZFM0w0aGRQbWp4bHJaanF0YWVGWUZZS05ENU9BT3lWclAxdUg1dmpkNGVLbG5hb3lBYmlHbw?oc=5",
+      "author": "",
+      "published": "2026-12-18T16:55:00+00:00",
+      "angle": "TheMarker מתמקדת בהגדלת ההפרשה לקרן הפיצויים.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "נערכים למלחמה? האוצר מעביר כ-8 מיליארד שקל מעודפי הגבייה לקרן הפיצויים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxZlhHVjhzdXd4VllfV0ZRaWJROEw3RXA4a0MzbHlNUEpqczV2UEx3bU0zZUY3Z1VLSUlMaXUzZHNDMVlqOVF0bml3dC1EMThOS0RGSjBvTWZIRG9VdlhWM0M5WnVsR2V1?oc=5",
+      "author": "",
+      "published": "2026-12-18T14:08:00+00:00",
+      "angle": "כלכליסט מתמקד בהעברת הכספים כחלק מהיערכות אפשרית למלחמה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "היערכות להסלמה במצב הביטחוני - 10 מיליארד שקל יועברו לקרן הפיצויים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/business/article/22094743",
+      "author": "ניצן כהן",
+      "published": "2026-12-18T14:12:18+00:00",
+      "angle": "ישראל היום מדגישה את ההיערכות הביטחונית ואת גובה תביעות הפיצויים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-19T14:48",
+  "auto": true
+}

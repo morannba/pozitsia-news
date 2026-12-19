@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 43,
-    "c": 43,
-    "r": 14,
+    "l": 33,
+    "c": 56,
+    "r": 11,
     "count": {
       "left": 3,
-      "center": 3,
+      "center": 5,
       "right": 1
     }
   },
@@ -114,10 +114,32 @@
       "published": "2026-12-18T15:43:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "נתניהו גינה את האלימות בהפגנות: \"פוגע במאבק להפלת הממשלה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yYk4tV3c0R2NySmJ5c2RDQXlyLXN3VUI5dmhOUTBUbE5VUklGdWhVVTFkNzJsLXdia05Rd2hReU1Nb0N1cGw5aWlEaDdzSEhYUkthVFRPUlpkaFZLNEtTZXY1ZUhydVp2RFZHTHYxbUk",
+      "author": "",
+      "published": "2026-12-17T09:24:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "נתניהו מגנה את האלימות בהפגנות: \"לא ננרמל אלימות כמו בשמאל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByb3hQcUZHdUpLck96cVdDeV9Da015Q2RZX2xOMXhHRk9iWHU0SUdFbzJpaXVwQ1hnS25zSWQ4VkRsN1RCR3NfcS1mSm8tNG5VSkVwWnExTWhKSzhNZzlkaV9B",
+      "author": "",
+      "published": "2026-12-18T10:02:56+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
   "auto": true,
-  "updated_at": "2026-12-19T10:41",
-  "backfilled_at": "2026-12-19T10:41"
+  "updated_at": "2026-12-19T14:38",
+  "backfilled_at": "2026-12-19T14:38"
 }

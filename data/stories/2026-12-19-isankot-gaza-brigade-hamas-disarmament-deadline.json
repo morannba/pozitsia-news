@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
-      "left": 1,
-      "center": 2,
+      "left": 2,
+      "center": 3,
       "right": 2
     }
   },
@@ -92,10 +92,32 @@
       "published": "2026-12-18T11:46:57+00:00",
       "angle": "כיכר השבת מתאר את האירוע תוך התמקדות בהצהרות ראש הממשלה ובהבטחותיו.",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "איזנקוט: חמאס לא יישאר ריבון בעזה - נבלום את האלימות נגד אזרחים ערבים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hS1pPYUhEVXVCQWVnT0JtSGF2LWRpcFhEVGY3VUt1MXZ0TjVFVjVIVnU5WDZDQ25vVTZzRHdnbFY2cVZNNEhiUHhpN3k1VTd1bGZvQVFnWlN6QmJ4aTNzRzln",
+      "author": "",
+      "published": "2026-12-18T20:15:19+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "רה\"מ ייפגש עם נשיא ארה\"ב בשבוע הבא: \"חמאס לא יכול להמשיך להיות הריבון ברצועת עזה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713555/",
+      "author": "",
+      "published": "2026-12-18T15:28:26+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T06:10",
   "auto": true,
-  "updated_at": "2026-12-19T10:41",
-  "backfilled_at": "2026-12-19T10:41"
+  "updated_at": "2026-12-19T14:38",
+  "backfilled_at": "2026-12-19T14:38"
 }

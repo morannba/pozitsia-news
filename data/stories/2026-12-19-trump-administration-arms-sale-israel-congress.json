@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 38,
-    "c": 37,
-    "r": 25,
+    "l": 36,
+    "c": 43,
+    "r": 21,
     "count": {
-      "left": 3,
-      "center": 3,
-      "right": 2
+      "left": 5,
+      "center": 6,
+      "right": 3
     }
   },
   "image": {
@@ -125,8 +125,76 @@
       "published": "2026-12-19T03:01:01+00:00",
       "angle": "הדיווח מתמקד בהודעה לקונגרס ובניגוד להתנגדות הדמוקרטים.",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "הסכם נשק אמריקני חדש לישראל: כל הפרטים",
+      "title_orig": "Proposed $7bn US weapons deal for Israel: What we know",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWmphUTdUOVF2bDV0ZmlSeGVWU0hvWXRtcUF3aGQxSThwaHdvcXpWSWJNR0xjWmVfSW9SYnYySDJhZ0h3eHZVeTJLU21yZEhWUTd0MGl1Tm5mN2RIWnlxdHhzSmg2MEd3eFg4aVd1Tk1sRWFUM3ByV1ZDdGJ1WGl3LXlxUUc3QjFxRzRDR0x4eWVKMVVfdU1yM1BmTGpDMU94UEZDYTFacE5LOEIzd1MxRE5R0gG3AUFVX3lxTE1QSDgxZy0ydUZDaDZIM01rc0dRWjRpOERjYzdTLUgxQ0dVb21RTDg1WGVUY3RFTTFFaDJ4T2R2NjJOQzRIZzRrMGwtT1ZYak5kb2QzQzhoSWVSdFlTM0p0cHJHdlA5OU1tZ003S29yRUg1SEl4R2ZYbFhrWnQxclFpTGh0ZEs4MWgxclY1TVhNd2xlSW83ajBiQnE3RTlwWlVVRDdlVDhSbDFEejlaN0ZoS3g4czVnbw?oc=5",
+      "author": "",
+      "published": "2026-12-19T11:07:39+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דיווח: טראמפ עוקף את הקונגרס - ומקדם מכירת ענק של נשק לישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNZ2pKbXVQdVljY3ZLRXFkeTJmeTBsQjJqOTl6TUs5Q0IyaFN2WmljZWtCanY0V2VMeGZmRTF0b1htMUI4MExvSTgxRzVxOHZOMWtqSDBLR3huc0xHd09SSU9BZXFEMnVnc0xldFZobGJ0QXhIWUE?oc=5",
+      "author": "",
+      "published": "2026-12-19T10:14:51+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "דיווח: ימים לפני פגרת הקונגרס, טראמפ מקדם עסקת נשק לישראל ב-7 מיליארד דולר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713637/",
+      "author": "",
+      "published": "2026-12-19T08:58:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "ממשל טראמפ מקדם מכירת כלי נשק לישראל בהיקף של כ-7 מיליארד דולר בניגוד להתנגדות הדמוקרטים – דיווח",
+      "title_orig": "Trump administration advances nearly $7 billion in arms sales to Israel over Democratic objections – report",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUFVvWjdRZmlEQ0FIT2NUSXRQeFFyYTRjMjg2MkdWZTFia2R2UGFyMWpXTlRhZHdrMGtzWGxxV1RCckNrcHgweC01MnIzQjFPV1BteVlGSHBOd2lndVZacEFnWjJIRlU3YXZnVjZ5WTM1NWxoY1E2LUtUbDRSbXRQYW5lUk5ua2JBWUlQZ1dnME9Lcnk0dVJpRTlqQ2ROU3JHeTV4X0F4X2ppR0FqYXpST2RHUm44M2pEWEYwNWVqTUVtQXVuTi1RekM0WVZpcUo4dVdsQmZSdzhpYUVXV0JyUmlEWWJodC1kUW1VNkd3N0VOanhkNmc?oc=5",
+      "author": "",
+      "published": "2026-12-19T08:33:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "למרות התנגדות הדמוקרטים: טראמפ מקדם עסקת נשק לישראל ב-7 מיליארד דולר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22095392",
+      "author": "מערכת היום",
+      "published": "2026-12-19T02:53:10+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "המתנה של טראמפ לאיזנקוט לפני הפגישה: \"כ-7 מיליארד דולר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400177",
+      "author": "",
+      "published": "2026-12-19T08:11:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T10:45",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-19T14:38",
+  "backfilled_at": "2026-12-19T14:38"
 }

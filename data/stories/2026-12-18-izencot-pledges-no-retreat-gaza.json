@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 14,
-    "c": 57,
-    "r": 29,
+    "l": 12,
+    "c": 63,
+    "r": 25,
     "count": {
       "left": 1,
-      "center": 4,
+      "center": 5,
       "right": 2
     }
   },
@@ -114,10 +114,21 @@
       "published": "2026-12-18T21:13:04+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "רה\"מ איזנקוט באוגדת עזה: \"התחייבתי לפירוק חמאס – וכך נעשה\" | חדשות 13",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44c3VqS3VGLXlDUURsTGw1M3p6Njd0aElGT3lrd2xmVzZJQzNfTGt3ZkkzZ19tQUo1R3NDMVVlMXdRVVVZUDJVcVZYd2hwTmFDcG93cjhyZGtod1ZrUWJudFBUc3RwQkhZV1UxSjVxck0wb191MnF1cQ",
+      "author": "",
+      "published": "2026-12-18T11:47:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
   "auto": true,
-  "updated_at": "2026-12-19T10:41",
-  "backfilled_at": "2026-12-19T10:41"
+  "updated_at": "2026-12-19T14:38",
+  "backfilled_at": "2026-12-19T14:38"
 }
