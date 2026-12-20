@@ -23,11 +23,11 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 67,
-    "c": 33,
+    "l": 75,
+    "c": 25,
     "r": 0,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 1,
       "right": 0
     }
@@ -70,8 +70,21 @@
       "published": "2026-12-19T15:17:47+00:00",
       "angle": "הכתבה מדווחת על הדרישה הסורית-נפאלית לחקירה עצמאית.",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "נפאל וסוריה דורשות 'חשבון ברור' בעקבות תקיפה ישראלית שבה נהרגו כוחות שמירת שלום",
+      "title_orig": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR",
+      "author": "",
+      "published": "2026-12-19T12:50:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-20T10:57",
+  "backfilled_at": "2026-12-20T10:57"
 }

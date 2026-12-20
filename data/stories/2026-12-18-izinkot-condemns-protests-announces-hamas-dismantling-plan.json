@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 23,
-    "c": 39,
-    "r": 38,
+    "l": 21,
+    "c": 43,
+    "r": 36,
     "count": {
       "left": 3,
-      "center": 5,
+      "center": 6,
       "right": 5
     }
   },
@@ -180,10 +180,21 @@
       "published": "2026-12-18T07:49:21+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "נתניהו מגנה את האלימות נגד האזרחים הערבים - ושולח מסר לתומכים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966471",
+      "author": "",
+      "published": "2026-12-17T09:22:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
   "auto": true,
-  "updated_at": "2026-12-20T02:01",
-  "backfilled_at": "2026-12-20T02:01"
+  "updated_at": "2026-12-20T10:58",
+  "backfilled_at": "2026-12-20T10:58"
 }

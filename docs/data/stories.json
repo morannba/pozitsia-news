@@ -1,5 +1,133 @@
 [
  {
+  "id": "2026-12-20-jordan-executes-nine-church-attackers",
+  "date": "2026-12-20",
+  "url": "https://pozitsia.co.il/story/2026-12-20-jordan-executes-nine-church-attackers.html",
+  "title": "ירדן הוציאה להורג תשעה אנשים, ביניהם מבצעי פיגוע בכנסייה",
+  "tag": "חדשות · משפט פלילי",
+  "entities": [
+   "ירדן",
+   "כנסייה",
+   "מוחמד אל-ממאני",
+   "Sawaqa prison",
+   "Al Jazeera",
+   "Middle East Eye"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "ירדן הוציאה להורג תשעה אנשים. דובר ממשלת ירדן מסר כי ההוצאות להורג בוצעו ב-20 בדצמבר 2026, והן הגדולות ביותר בעשור האחרון, מאז מרץ 2017. הדובר ציין שהוצגו בפני הנדונים ראיות הקשורות לפעולות טרור.",
+  "frames": {
+   "left": "Al Jazeera ו-Middle East Eye דיווחו על ההוצאות להורג ללא פרטים נוספים לגבי הנסיבות או זהות הגברים שהועמדו לדין. Middle East Eye ציין כי מדובר בהוצאה להורג גדולה ביותר בעשור האחרון.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5",
+    "published": "2026-12-20T07:18:45+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017",
+    "published": "2026-12-20T03:39:35+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Oc24wS2s5dDU4bWxBU2dMbTF0RGVfYTZ2VzBtOUVDLTliSEswWUo5aXVDYnhWMDNPdHJkRDBuQk51Q0ZsZ05xR2JMdzN6SjBIYzVOSXNNTGM1RWpza3J3S19sQkotQQ?oc=5",
+    "published": "2026-12-20T06:21:31+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2NPV3Nfc0toNzRxTXBFSGFEYUhYWm83YUd2QXNfbF94TnJ4aTdSbWw0UVE2SE8yMWdQN1BEMUt6V0RnRTRhSmZKOE04NmNHTU1sLUFpWFIyWW0wZkZIX2JjRE13b0JkNkdwbmdFMXZjeDhxVG9USEhYWDVRMXdxNWcwcGZjN2dnbEo5a3I0NUJMLVpQd3U3RmcxbHVldktKMVlrem9yUVdrTDJXSC1oZXU1dU0?oc=5",
+    "published": "2026-12-20T06:05:34+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-protesters-block-speaker-kohanah-settlement",
+  "date": "2026-12-20",
+  "url": "https://pozitsia.co.il/story/2026-12-20-protesters-block-speaker-kohanah-settlement.html",
+  "title": "מפגינים חסמו את יו״ר הכנסת כהנא בבני דקלים, וחילצו אותו בסיוע משטרה",
+  "tag": "פוליטי · מחאה",
+  "entities": [
+   "מתן כהנא",
+   "בני דקלים",
+   "ראש הממשלה גדי איזנקוט",
+   "מזכירות היישוב בני דקלים",
+   "הרשימה המשותפת",
+   "בית הכנסת ביישוב בני דקלים"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "מפגינים חסמו את רכבו של יו״ר הכנסת מתן כהנא ביישוב בני דקלים במשך שעתיים, ולאחר מכן כיתרו בית בו שהה. שוטרים חילצו אותו בסיוע משטרה לאחר יותר משלוש שעות. חלק מהמתפללים עזבו את בית הכנסת המקומי כאשר הגיע להתפלל.",
+  "frames": {
+   "left": "מפגינים טוענים כי הם מממשים זכות מחאה לגיטימית ואזרחית, תוך התייחסות למקבילות בעבר שבהן מפגינים חסמו אישי ציבור. המפגינים מחו כנגד הקמת ממשלת מיעוט.",
+   "right": "המפגינים יצאו במחאה נגד ישיבת יו״ר הכנסת בממשלה הנוכחית. התקרית תוארה כאירוע סוער שכלל חסימת רכב ועיזוב בית כנסת."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9040-d92c-a9e3-dac346770000",
+    "published": "2026-12-19T22:39:27+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713693/",
+    "published": "2026-12-19T18:05:24+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/protesters-gather-outside-kahana-home",
+    "published": "2026-12-19T19:45:28+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGd2l1WmJjVDVia01GeXFMM3VFc3M0SDVpNDQwbnFMUlVZcWppU1JuTU5nODdCcEhiWHd1ajU3S0VSc1NyTmczbzV5WDdxOGFrX1lrR25IdnA4MEVHeXE5SFQwY2tTM0lJ?oc=5",
+    "published": "2026-12-19T19:38:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMVZUblBGalJaaTgwWnd1UW13aEcyaFVVak5YUklMOXVhMzc5ekI3SC1ib1djaGp5UzBYYjlZUU9nRVVydGNmSkp2TkQ1d2hxbUZWLVJNVm8wNEVxcm1zdEtsWFRnblBMNkVmVVFJRXYxa2l4eDg1TVZETW5jLWxpNDh3?oc=5",
+    "published": "2026-12-19T19:25:07+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/matan-kahana-synagogue-shabbat-walkout",
+    "published": "2026-12-19T17:29:43+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019281-עשרות-מפגינים-בבני-דקלים-שם-התארח-מתן",
+    "published": "2026-12-19T17:28:09+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nT2dTNll6U3UxbTk5LV9hQlotVC1OUFZXYUw0d2R4LURqT3E0d3c0TDd0Z2JjaXFVYld4Q001ZjZ3YkFaN3U3M0ExUQ?oc=5",
+    "published": "2026-12-19T17:20:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-20-serbia-factory-explosion-russia-blame",
   "date": "2026-12-20",
   "url": "https://pozitsia.co.il/story/2026-12-20-serbia-factory-explosion-russia-blame.html",
@@ -15,8 +143,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
-   "center": 4,
+   "left": 3,
+   "center": 5,
    "right": 2
   },
   "summary": "פיצוץ במפעל TNT גדול בסרביה גבה את חייהם של לפחות 16 בני אדם ופצע יותר מ-1,700. גורמים בארה\"ב מעריכים כי שירות הביון הצבאי הרוסי (GRU) אחראי לפיצוץ.",
@@ -72,6 +200,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22098187",
     "published": "2026-12-19T17:56:02+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGd1JlYm9zXzFNSjcxd0FJc1pSY3pVWnZiTWxIWGJLS3RBYWFQNGZrMTVMcWhnblVvVEs2by1sdGJVUGgzd2Q4U2JDRV9fZVZ4Y3JpUG4yQVR5anNtR3RJNUY1X1pwQQ",
+    "published": "2026-12-19T18:28:50+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713705/",
+    "published": "2026-12-19T18:57:36+00:00"
    }
   ]
  },
@@ -91,9 +231,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 1
+   "left": 2,
+   "center": 4,
+   "right": 3
   },
   "summary": "מפגינים חסמו את נתיבי איילון, הפסיקו את פעילות הרכבת בתל אביב וחסמו את הכניסה לירושלים. יו״ר הכנסת כהנא חולץ ממצור בבני דקלים.",
   "frames": {
@@ -118,6 +258,42 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019288-כאוס-בתל-אביב-תנועת-הרכבת-נעצרה-איילון",
     "published": "2026-12-19T19:51:27+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MdFc1ZHFlcHFlSmtobF9telh4cWZ4UXBBd1pNZzV5SGctT3QzZDFCbmJtSnBoQ2dnenk4TjN5MmNpUFQtXy1XRkpSenZzLVRMc1pzcDk4anUzemI1OERfd2ZUd2VGNm5sZXBCdU9tUjM",
+    "published": "2026-12-19T20:10:37+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146628",
+    "published": "2026-12-19T20:00:56+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2789859/",
+    "published": "2026-12-19T20:35:24+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNS1hJTUxmY2tHMFZDOVVMMGRwcDJvZjJZWGV5Rk5jZEczVExiV1NyUXh6TDVFVUdDMC01NmFHbEhfeGVGSXlNOHdtUmhOeWVFX1hIUjNZLXNtaC00MENDWGdGRWpONmpf",
+    "published": "2026-12-20T07:34:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1400342",
+    "published": "2026-12-19T19:49:34+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm8yWkVOd2RUcFNyOV9OSGpUN2hNMjNwUzJCYXEzUzF2WGk3ZUpxYlZqbU5aV2tpWGVuZS1WMldyT1l6RVNKVDBEb1RXZ3NuTnBXTUg2d25TVEFNS3JaWXcxMVkzb1lXYUVrNDhwTmJMUjdwQXFta2NJZHN4dzRzM2ZXUzBQY2swRDZzcU5obi1McHRhYTNFal9CXy1qVFdYYjgxZmM1U0RlYTTSAbABQVVfeXFMT1AzMFNuVUpuVVE5aU1lX3NubndwN1NlZE1oc3paUTJIOTE3cU80bXloU1ZOUjgxbmVQeVY3MHVPYXE2enVqMjJpbndoYlVfa1Q2dFJrcTVfUDNmQUY5a0dLQ3oyaEEtSExwemhGYXZ4QmZ4RXV2WHJUdzJkZWtyU013UHlCUjVpOVJnWC1MY1Z6enJXMjFWOHJPRVpKODUxd0hwTWVmWHA3SW1JQmJPRks",
+    "published": "2026-12-20T02:20:17+00:00"
    }
   ]
  },
@@ -137,7 +313,7 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
    "right": 0
   },
@@ -164,6 +340,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ISVhqMmdjaTVYa2w2ZzlkV2R2QXBpVm40WmZqQUg1d25ZX2RQdU1mMnNZT2FWbG1IVjNNNFpzM0czZ3ZfYjRHQTVnRVRVcHJYWFpFbjN0cXlSd3dXd21TSUpRN28tQkJZbXNsT3NhYVdIc254?oc=5",
     "published": "2026-12-19T15:17:47+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR",
+    "published": "2026-12-19T12:50:16+00:00"
    }
   ]
  },
@@ -184,8 +366,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 2
+   "center": 2,
+   "right": 5
   },
   "summary": "ראש הממשלה לשעבר בנימין נתניהו נאם הערב (מוצאי שבת) בהפגנה בצומת בגין-קפלן בתל אביב. הוא תקף את הממשלה ואת השר לביטחון פנים יאיר גולן, וטען כי יש להפיל אותה.",
   "frames": {
@@ -210,6 +392,30 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2789850/",
     "published": "2026-12-19T19:45:09+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9reUg0V0E5Z3EwekNpX1Z4bVRyRS1rckVIMjlCQVJKMjRpOVZwWGJ3aEltUkRHaC1rY1ZFMEFudjUzazhZUDEtb1ZLTENqLVZSSmVFQ25rNGFvbzBGVG5pYkg1d1J5QQ",
+    "published": "2026-12-19T19:48:12+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700877",
+    "published": "2026-12-19T19:45:29+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vTVlySlJRcHhjN3AtSXh5SjFWWHVHRmFOaWU1eEN1SWtYSnFEQ0FPdTk3TDl3c2RSMHNwYTdVVGl5dnNRMlc4ZF9JM1RGa2NjcEg2aE1EYVFzMHNUWkNaWEhSeTJXNktE",
+    "published": "2026-12-19T19:54:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918694",
+    "published": "2026-12-19T15:53:49+00:00"
    }
   ]
  },
@@ -230,8 +436,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 3
+   "center": 5,
+   "right": 4
   },
   "summary": "הממשלה אמורה לדון היום במתווה לפטור מגיוס, אך לא ברור אם הוא יעלה להצבעה. אגף התקציבים מתנגד למתווה וטוען כי הוא יפגע בכלכלה ובביטחון ויעלה מיליארדים. לפי טיוטת ההחלטה, יתאפשר לכל משתמט ועריק להצהיר מדוע לא התגייס.",
   "frames": {
@@ -286,6 +492,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oSEpnTzRVajlqY3p2cVF6Y1R2cEZtT3NlWUtXQ0stM2lVM3NSdXd1dlRZeEFGZWZ2R3J2M3EwWHZhRWxEam9DMHJkSVFYM1NJRkh4RlVuc19kZF9aYnVUdnNoLUdBaWVh?oc=5",
     "published": "2026-12-19T17:28:50+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcFNFUFQ4V2J6eHVoa3VrZmZENk8xNndZUmNSOWphdjFRZ0lfQkluanZGNXdwQWItYW9rT3ZxaEd0ZXc5UXFxcHdiZDZab0RtUGVfVkdmbm9VeXNubmJyZTA3ZUlRSmYz",
+    "published": "2026-12-19T18:52:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/economic/budget-division-opposes-draft-outline-reservist",
+    "published": "2026-12-19T18:30:38+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019286-אגף-התקציבים-נגד-איזנקוט-יעלה-למשק",
+    "published": "2026-12-19T19:24:20+00:00"
    }
   ]
  },
@@ -307,7 +531,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "צה\"ל ושב\"כ עצרו יותר מ-230 חשודים ביהודה ושומרון בשבוע האחרון. כאלף חשודים נוספים תוחקרו.",
   "frames": {
@@ -368,6 +592,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383966622",
     "published": "2026-12-18T09:31:34+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israeli-forces-apprehend-230-palestinian-terrorists-in-judea-and-samaria",
+    "published": "2026-12-18T13:31:50+00:00"
    }
   ]
  },
@@ -386,7 +616,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 1
+   "right": 2
   },
   "summary": "צבא ההגנה לישראל (צה\"ל) חיסל שני מחבלי ארגון הטרור חיזבאללה בדרום לבנון. המחבלים נעים על אופנוע סמוך למרחב ביטחוני.",
   "frames": {
@@ -435,6 +665,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3lXdElHSGVDbzEzZzBNVGlObTFxMmwzZkpjR2ctTm1QbzFVVHZJNTV4V3pRRzF1REJaSzgyTGZMT2V2X3BjdXdDVkpXMWNRVzBNX2lpVDlzTWxySlkzN05DSmIybFRDdlZxcjlhR2ZqTFdla3hfSWY3SjhLS01pY0RWWWxnZFZ1MlNfZTJkRF9jcDhVaklvcDEtM1l0QTBXejJWQzZNd2t1MXhRQVMxVmV1cFVGNGVr0gG-AUFVX3lxTFAzcy1teGZ1ZXJUQlJKMy1FRzF4eWt0ZjdINGJDS25rU0RkSG51bDZRdzgtQlkwa1h6dnF6cUwyOWNULXJIRzBjNmhNSG54SC1JRi1LUHpHeHNISm43UFdlMGVJa2VlVUdtVWpWV3NLN08tNkx2dzZ3bzdpcXpjWXVNSXhGLWtWbjI0YmtRclZZVzYyR2EzeGZmSHJrWVJDYm9RcHQtQ21Ba2JjYTNFdm9mcmhNNWV3OXVHajRaTlE",
     "published": "2026-12-19T16:12:53+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094570",
+    "published": "2026-12-18T13:42:17+00:00"
    }
   ]
  },
@@ -456,7 +692,7 @@
   "coverage": {
    "left": 1,
    "center": 6,
-   "right": 6
+   "right": 7
   },
   "summary": "ראש הממשלה גדי איזנקוט גינה את תקיפתה של חברת הכנסת לימור סון הר מלך במהלך מחאה בירושלים. איזנקוט הדגיש את החשיבות של שמירה על זכות ההפגנה והמחאה, תוך התנגדות לאירועים חריגים כמו דחיפה של חברת כנסת.",
   "frames": {
@@ -541,6 +777,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1399926",
     "published": "2026-12-17T21:43:15+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/ben-gvir-thrown-child-shoved-protest",
+    "published": "2026-12-19T21:23:02+00:00"
    }
   ]
  },
@@ -608,7 +850,7 @@
   "coverage": {
    "left": 2,
    "center": 5,
-   "right": 5
+   "right": 9
   },
   "summary": "צה\"ל הגביר את הכוננות ביהודה ושומרון בעקבות התרעה על כוונה לביצוע פיגוע. שר הביטחון, אביגדור ליברמן, קיים הערכת מצב עם גורמי ביטחון ובה הוחלט למקד את ההתרעה לאזור ממוקד ולצמצם את אזור ההתרעה.",
   "frames": {
@@ -687,6 +929,30 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-raises-alert-level-boosts-deployment-in-judea-and-samaria",
     "published": "2026-12-19T19:17:24+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/west-bank-alert-forces-deployed-curfew",
+    "published": "2026-12-19T15:37:21+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KcWYwaGVjdkxLX3dHZDl6Q0c3bjdIcFQyeVlDZ2FWZnBhZjdfSGY3UjVqOThxTHdNVXcxZ1E1MXVBTXBPN2R6YXljTQ",
+    "published": "2026-12-19T15:53:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XMko2N3JfMEM0dHZ4aHROdjdYejVZeXdWWjMwOTBpY3RYWnVHaWpvaTBXMThvM2pydHRNWjczNVlBZHVTQWx4NzZlOHFNZjZDcGwzU2JOajhkNlVEcUZwUG1fd0ZXaElv",
+    "published": "2026-12-19T15:04:52+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918710",
+    "published": "2026-12-20T03:57:16+00:00"
    }
   ]
  },
@@ -706,8 +972,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
-   "center": 0,
+   "left": 2,
+   "center": 4,
    "right": 3
   },
   "summary": "ראשי הרשויות ביהודה ושומרון הודיעו על השבתת הפעילות ברשויות ועל קיום הפגנת חירום בירושלים ביום ראשון, בעקבות אי העברת תקציבי הביטחון. ההחלטה התקבלה לאחר שהמגעים עם הממשלה לא הניבו פתרון, והרשויות מזהירות כי עיכוב בתקציבים עלול לפגוע במערכות הביטחון.",
@@ -733,6 +999,42 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1146549",
     "published": "2026-12-18T13:17:27+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/sheva/israel/383966483",
+    "published": "2026-12-17T10:17:48+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNck5sSEpHZUZNSW9nbG1JckUyVnpVUXItYllkQmtZOFhlUVR1ZmNKN2dYc1djeU1NVE9vYUtsMTllRnVSYThuYzY4VUFvTGRxQmhfSzUway1vNVRRck9vQWd6RVBoTXlDMFp2dEZxUkNqSFRaWkFpU0lSSEN2bWhVNXZLNE1VTkJSVzJZRlQwR3BWYkF1b2dYQVBsNHJiNVVreWtXZm5EX3ptLTJqdWkyTXN1M0ZmRElNaXVqNjdwVDQ2RUhFV3RzR0xSV1RfZ2hIQmhVVThvYVdfejFKVVUtTlNwTW1FQy1PMDVGeEcwT1FjeTkw",
+    "published": "2026-12-19T06:21:00+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-tightens-military-measures-across-occupied-west-bank-report-says",
+    "published": "2026-12-19T06:55:43+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZF9KelN2UGppd2hxY0Fzejl4UnNsUVZWUlRXREJLUUJtZWFUdjJmaGtTWHNMS0dCWFU4X25ZZHlMSWVVY01ONC1WZDVvTUk2TU84RHJiYU5sa3NzTEJjdUF3djZoZHlrMFdrOFdwUGN6OVhGSFZ3bG1TZTdBU2M3d3ZETEVrUERKeTNwQ3pCMmpJcUhmSmpCdVlzZi12Nnp5X2RTcEJzTWVkdjRzdnhsWEdMZ1dGdkg4V2htMVVOR2tLLW5nLUJGUC1XZFBvekgxVEE",
+    "published": "2026-12-19T20:33:10+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3h6Y2FPckZwQTRfd1psRC1sV0xSSnp3c0x4MzhBSG14VTM3MXg0QjdxMWhDR0RhZXJTTjN5by1RSXBHYUdvYlg0WklGbE5xaktDZGhZSzl1R2I2RDgyV0huSXA5VHYxUU9LUWVta1BpVU9EY1A4OXhWQWFrbXBMQVJR",
+    "published": "2026-12-19T07:09:18+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/special-forces-deployed-west-bank-unusual-alert",
+    "published": "2026-12-19T18:19:37+00:00"
    }
   ]
  },
@@ -752,8 +1054,8 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 6,
-   "center": 7,
+   "left": 7,
+   "center": 8,
    "right": 8
   },
   "summary": "הממשל האמריקני הודיע לקונגרס על עסקאות למכירת נשק לישראל בשווי של כ־7 מיליארד דולר, כולל 6 מיליארד דולר בנשק התקפי ומיליארד דולר במערכות יירוט. המהלך נעשה ימים ספורים לפני היציאה לפגרת החגים של הקונגרס ובניסיון לעקוף התנגדות מצד הדמוקרטים. הפגישה בין נשיא ארה\"ב, דונלד טראמפ, לראש הממשלה הישראלי, גדי איזנקוט, מתוכננת להתקיים בעוד ארבעה ימים.",
@@ -887,6 +1189,18 @@
     "lean": "left",
     "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
     "published": "2026-12-19T15:55:16+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXJMN3FuRzAzSFhnbTctXzBySk4zQWJqcEFvVHlvU2h4NW1mU2hKSk94azJtQ0twNUdpN1h6RWYycmFEa25fZ3dQWG92cFFuaWljMEdVR0FrN1h3WWRNMVdscW5mejhnb3pPX09leTltQXhVLUtXUWRxMUlkd3BUelUwZ29YZU9RT1RKRmRoZ2dETFVjUWkzelBFU3RpNHE2ZjJR",
+    "published": "2026-12-17T09:17:00+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UMHBqd1ZRRnhhbUFnbHVpWlhzUVMyb2ZTM3NVdl9haFJoZlExdGRZcXYyOTU1RDhDbDJ4QTk5UlZsamZEMERnaGswd1Bsb0VVZ21OUkpHNTJWNjVtZTNIQXNVbkttYk5CLWc",
+    "published": "2026-12-17T13:53:00+00:00"
    }
   ]
  },
@@ -1012,7 +1326,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 5
+   "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט ביקר באוגדת עזה, שם התחייב לפירוק חמאס. הוא ציין כי כוחות ה-IDF יישארו בעזה לזמן ממושך וייתכן שיהיה צורך בכוח כדי לבצע את הפירוק. דיון הביטחון כלל בכירי מערכת הביטחון ומפקדי חטיבות הפועלות בגזרת רצועת עזה.",
   "frames": {
@@ -1097,6 +1411,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918662",
     "published": "2026-12-18T16:00:45+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22096809",
+    "published": "2026-12-19T14:33:15+00:00"
    }
   ]
  },
@@ -1199,7 +1519,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 3,
-   "center": 5,
+   "center": 6,
    "right": 5
   },
   "summary": "ראש הממשלה גדי איזנקוט גינה אלימות בהפגנות והודיע על תוכנית להשלמת פירוק חמאס. הוא התייחס לפגיעה בחברת הכנסת לימור סון הר-מלך, שנדחפה בידי שוטר במחאה בירושלים וסובלת משבר ביד.",
@@ -1285,6 +1605,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019245-יאיר-גולן-גינה-את-האלימות-אך-שכח-דבר-אחד",
     "published": "2026-12-18T07:49:21+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383966471",
+    "published": "2026-12-17T09:22:10+00:00"
    }
   ]
  },
@@ -1508,8 +1834,8 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 3,
-   "center": 5,
+   "left": 4,
+   "center": 6,
    "right": 8
   },
   "summary": "יו\"ר האופוזיציה בנימין נתניהו צפוי לנאום בהפגנת ימין שתתקיים במוצאי שבת בתל אביב, סמוך לצומת בגין. ההפגנה מגיעה לאחר שבוע של מחאות ברחבי הארץ ועל רקע תקיפות של מפגינים ועיתונאים.",
@@ -1613,6 +1939,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1146433",
     "published": "2026-12-17T20:18:33+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUWtvOU9kamJFWTE1dlVTWkdJRzhXWUdRMVMwYUh0Tk11bENheGtPYmswWGtSemk2WU55bWJBTFU0MUZsWUwwTUIwQkF0MHdXQmNaTEZIVXhucGtmM1FHcW9YNHJNbWVCeHNTZm9ndVNtMllLZDFBQ3JTMWk4U0k5NEx2OTY2emRObU9TRE8wTkVEXzExbzVzSXM0UHNRX09QSkc2U2dCcllVWmFlRVVYb3piM3ptYUVZbHBzMGdMaXVJY01jY0hIaVlHM1hQNzFKRGtwMXIzUU5Ebm4tWTg0ZlpiZktwUFFnQU9Vc2JHMDA?oc=5",
+    "published": "2026-12-20T04:28:00+00:00"
+   },
+   {
+    "outlet": "mekomit",
+    "lean": "left",
+    "link": "https://www.mekomit.co.il/%d7%90%d7%99%d7%9f-%d7%97%d7%a4%d7%99%d7%9d-%d7%9e%d7%a4%d7%a9%d7%a2-%d7%91%d7%99%d7%9f-%d7%94%d7%92%d7%a0%d7%95%d7%a1%d7%99%d7%99%d7%93-%d7%91%d7%a2%d7%96%d7%94-%d7%9c%d7%90%d7%9c%d7%99%d7%9e/",
+    "published": "2026-12-17T13:21:21+00:00"
    }
   ]
  },

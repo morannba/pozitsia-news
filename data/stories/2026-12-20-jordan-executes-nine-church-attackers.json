@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-20-jordan-executes-nine-church-attackers",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T11:01",
+  "title": "ירדן הוציאה להורג תשעה אנשים, ביניהם מבצעי פיגוע בכנסייה",
+  "tag": "חדשות · משפט פלילי",
+  "arena": "מצרים וירדן",
+  "summary_center": "ירדן הוציאה להורג תשעה אנשים. דובר ממשלת ירדן מסר כי ההוצאות להורג בוצעו ב-20 בדצמבר 2026, והן הגדולות ביותר בעשור האחרון, מאז מרץ 2017. הדובר ציין שהוצגו בפני הנדונים ראיות הקשורות לפעולות טרור.",
+  "summary_left": "Al Jazeera ו-Middle East Eye דיווחו על ההוצאות להורג ללא פרטים נוספים לגבי הנסיבות או זהות הגברים שהועמדו לדין. Middle East Eye ציין כי מדובר בהוצאה להורג גדולה ביותר בעשור האחרון.",
+  "summary_right": "",
+  "summary_center_frame": "כאן חדשות ו-The National (UAE) דיווחו על האירוע כפי שהוכרז עליו רשמית, תוך ציון מספר הקורבנות בפיגוע הכנסייה. The National ציין כי ההוצאות להורג מעלות שאלות בנוגע לזכויות אדם.",
+  "common": "כל המקורות מדווחים על הוצאה להורג של תשעה אנשים, ביניהם שלושה שהורשעו במעורבות בהתקפה על כנסייה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ירדן",
+    "כנסייה",
+    "מוחמד אל-ממאני",
+    "Sawaqa prison",
+    "Al Jazeera",
+    "Middle East Eye"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 50,
+    "c": 50,
+    "r": 0,
+    "count": {
+      "left": 2,
+      "center": 2,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017"
+  },
+  "sources": [
+    {
+      "source": "aljazeera",
+      "title": "ירדן הוציאה להורג שלושה גברים בהקשר לתקיפה על כנסייה",
+      "title_orig": "Jordan executes three men for deadly church attack",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVW9LX0EyTVhOVV9GcHF3azNFS1JkcXFkaGdmZ0ZYNnIwNUVjYkhDMWVYMWVqanB3OHptOE1YaHpkS3B2S3FDeEx0bzFpcVV1VWtnQ3RMeF9oZ0RUaTRkQVN2cWF2ZWRLYjJEWG1KaENVamJjWjlhVHBzdUxqb2tJMTdwVHRRbXpfUlJnZmdFSWlkTE5uRHIwUVlabHJHUnFnUW1ZUnBfR1ptT3JfU3Mw0gG0AUFVX3lxTE4yNzJFSTNOdWpNNUVpOGpSb0tEUE5WZkZBMG5IRWFPcTBLTVNpWEFWTS01THBFbzdUYm50ZGU3dzdSNWxjQjJjQnRpVmpfSlpndThQVDRPQkhmRjFudDQwWUE3R2N1dVBoald0X2pjdkRxVEdRM0ZXNUhVcGc5Z24ydk9kMExlM0xQZXdzTjJoVy1SSFE5Nk15MEZBZ095bzdQbFdjRHB3Q09IYXRvNVNVRXJOdQ?oc=5",
+      "author": "",
+      "published": "2026-12-20T07:18:45+00:00",
+      "angle": "דיווח על ההוצאות להורג ללא פרטים נוספים.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "ירדן הוציאה להורג תשעה מורשעי טרור בהוצאה לפועל המונית הגדולה ביותר מאז 2017",
+      "title_orig": "Jordan hangs nine terror convicts in largest mass execution since 2017",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017",
+      "author": "Hilal Saki",
+      "published": "2026-12-20T03:39:35+00:00",
+      "angle": "הדגשת גודל ההוצאה להורג והתייחסות להצהרת דובר הממשלה.",
+      "kind": "live"
+    },
+    {
+      "source": "kan",
+      "title": "ירדן: הוצאו להורג שלושת המחבלים שביצעו את הפיגוע בכנסייה - בו נרצחו תשעה אנשים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Oc24wS2s5dDU4bWxBU2dMbTF0RGVfYTZ2VzBtOUVDLTliSEswWUo5aXVDYnhWMDNPdHJkRDBuQk51Q0ZsZ05xR2JMdzN6SjBIYzVOSXNNTGM1RWpza3J3S19sQkotQQ?oc=5",
+      "author": "",
+      "published": "2026-12-20T06:21:31+00:00",
+      "angle": "דיווח עובדתי על ההוצאה להורג תוך ציון מספר הקורבנות בפיגוע הכנסייה.",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "ירדן הוצאה להורג של תשעה חשודים, כולל שלושה שהורשעו בהתקפה על כנסייה",
+      "title_orig": "Jordan hangs nine including three convicted of church attack",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2NPV3Nfc0toNzRxTXBFSGFEYUhYWm83YUd2QXNfbF94TnJ4aTdSbWw0UVE2SE8yMWdQN1BEMUt6V0RnRTRhSmZKOE04NmNHTU1sLUFpWFIyWW0wZkZIX2JjRE13b0JkNkdwbmdFMXZjeDhxVG9USEhYWDVRMXdxNWcwcGZjN2dnbEo5a3I0NUJMLVpQd3U3RmcxbHVldktKMVlrem9yUVdrTDJXSC1oZXU1dU0?oc=5",
+      "author": "",
+      "published": "2026-12-20T06:05:34+00:00",
+      "angle": "דיווח על ההוצאה להורג תוך ציון מעורבות בהתקפה על כנסייה והעלאת שאלות בנוגע לזכויות אדם.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T11:02",
+  "auto": true
+}

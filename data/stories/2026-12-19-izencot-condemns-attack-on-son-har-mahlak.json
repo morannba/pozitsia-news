@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 8,
-    "c": 46,
-    "r": 46,
+    "l": 7,
+    "c": 43,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 6,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -180,10 +180,21 @@
       "published": "2026-12-17T21:43:15+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "בן גביר הוטח לקרקע; שוטר דחף ילד בן שמונה לרצפה: האירועים החריגים בהפגנה הערב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/ben-gvir-thrown-child-shoved-protest",
+      "author": "",
+      "published": "2026-12-19T21:23:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T14:48",
   "auto": true,
-  "updated_at": "2026-12-19T20:18",
-  "backfilled_at": "2026-12-20T02:00"
+  "updated_at": "2026-12-20T10:58",
+  "backfilled_at": "2026-12-20T10:58"
 }

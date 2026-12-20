@@ -20,13 +20,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 29,
-    "c": 57,
-    "r": 14,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -111,10 +111,21 @@
       "published": "2026-12-19T16:12:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בנו של נסראללה: \"נשיא לבנון משרת את ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094570",
+      "author": "",
+      "published": "2026-12-18T13:42:17+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T21:53",
   "auto": true,
-  "updated_at": "2026-12-20T02:01",
-  "backfilled_at": "2026-12-20T02:01"
+  "updated_at": "2026-12-20T10:58",
+  "backfilled_at": "2026-12-20T10:58"
 }

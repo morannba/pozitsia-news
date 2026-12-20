@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 0,
-    "r": 100,
+    "l": 22,
+    "c": 45,
+    "r": 33,
     "count": {
-      "left": 0,
-      "center": 0,
+      "left": 2,
+      "center": 4,
       "right": 3
     }
   },
@@ -70,9 +70,76 @@
       "published": "2026-12-18T13:17:27+00:00",
       "angle": "הכתבה מציגה את ההחלטה כצעד נואש בעקבות התעלמות מצד הממשלה.",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "״הימנעו מנסיעות מיותרות״: אזהרת ראשי הרשויות הערביות בדרום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/sheva/israel/383966483",
+      "author": "",
+      "published": "2026-12-17T10:17:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "צה\"ל מגביר פריסה ביהודה ושומרון בעקבות התראות ביטחוניות חריגות",
+      "title_orig": "IDF Raises West Bank Deployment After Unusual Security Alerts",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNck5sSEpHZUZNSW9nbG1JckUyVnpVUXItYllkQmtZOFhlUVR1ZmNKN2dYc1djeU1NVE9vYUtsMTllRnVSYThuYzY4VUFvTGRxQmhfSzUway1vNVRRck9vQWd6RVBoTXlDMFp2dEZxUkNqSFRaWkFpU0lSSEN2bWhVNXZLNE1VTkJSVzJZRlQwR3BWYkF1b2dYQVBsNHJiNVVreWtXZm5EX3ptLTJqdWkyTXN1M0ZmRElNaXVqNjdwVDQ2RUhFV3RzR0xSV1RfZ2hIQmhVVThvYVdfejFKVVUtTlNwTW1FQy1PMDVGeEcwT1FjeTkw",
+      "author": "",
+      "published": "2026-12-19T06:21:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "ישראל מחמירה צעדי ביטחון ביהודה ושומרון הכבושה, כך מדווח",
+      "title_orig": "Israel tightens military measures across occupied West Bank, report says",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-tightens-military-measures-across-occupied-west-bank-report-says",
+      "author": "",
+      "published": "2026-12-19T06:55:43+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "i24en",
+      "title": "צה\"ל מגביר כוחות ביהודה ושומרון על רקע אזהרה מפיגוע רחב היקף | בלוג חי",
+      "title_orig": "IDF Bolsters Forces Across West Bank Amid Warning Of Large-scale Terror Attack | LIVE BLOG",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZF9KelN2UGppd2hxY0Fzejl4UnNsUVZWUlRXREJLUUJtZWFUdjJmaGtTWHNMS0dCWFU4X25ZZHlMSWVVY01ONC1WZDVvTUk2TU84RHJiYU5sa3NzTEJjdUF3djZoZHlrMFdrOFdwUGN6OVhGSFZ3bG1TZTdBU2M3d3ZETEVrUERKeTNwQ3pCMmpJcUhmSmpCdVlzZi12Nnp5X2RTcEJzTWVkdjRzdnhsWEdMZ1dGdkg4V2htMVVOR2tLLW5nLUJGUC1XZFBvekgxVEE",
+      "author": "",
+      "published": "2026-12-19T20:33:10+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווחים פלסטינים על פעילות כלי רכב משוריינים ומסוקי קרב ביהודה ושומרון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM3h6Y2FPckZwQTRfd1psRC1sV0xSSnp3c0x4MzhBSG14VTM3MXg0QjdxMWhDR0RhZXJTTjN5by1RSXBHYUdvYlg0WklGbE5xaktDZGhZSzl1R2I2RDgyV0huSXA5VHYxUU9LUWVta1BpVU9EY1A4OXhWQWFrbXBMQVJR",
+      "author": "",
+      "published": "2026-12-19T07:09:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "כוחות מיוחדים ממרבית היחידות הוקפצו למקום: פרטים חדשים על ההתרעה החריגה ביהודה ושומרון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/special-forces-deployed-west-bank-unusual-alert",
+      "author": "",
+      "published": "2026-12-19T18:19:37+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T10:45",
   "auto": true,
-  "backfilled_at": "2026-12-20T02:00"
+  "backfilled_at": "2026-12-20T10:58",
+  "updated_at": "2026-12-20T10:58"
 }

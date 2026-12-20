@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
+    "l": 30,
     "c": 50,
-    "r": 25,
+    "r": 20,
     "count": {
-      "left": 2,
-      "center": 4,
+      "left": 3,
+      "center": 5,
       "right": 2
     }
   },
@@ -125,8 +125,32 @@
       "published": "2026-12-19T17:56:02+00:00",
       "angle": "דיווח על הערכה של הפנטגון לפיה שירות המודיעין הרוסי עומד מאחורי הפיצוץ.",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווח: המודיעין האמריקני מייחס לרוסיה את הפיצוצים במפעל חומרי הנפץ בסרביה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGd1JlYm9zXzFNSjcxd0FJc1pSY3pVWnZiTWxIWGJLS3RBYWFQNGZrMTVMcWhnblVvVEs2by1sdGJVUGgzd2Q4U2JDRV9fZVZ4Y3JpUG4yQVR5anNtR3RJNUY1X1pwQQ",
+      "author": "",
+      "published": "2026-12-19T18:28:50+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "חשד שהרוסים אחראים לפיצוץ הענק בסרביה; רומניה: \"הם תקפו אוניות בים השחור\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713705/",
+      "author": "",
+      "published": "2026-12-19T18:57:36+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-20T10:57",
+  "backfilled_at": "2026-12-20T10:57"
 }

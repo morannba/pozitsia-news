@@ -23,12 +23,12 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 19,
-    "c": 31,
-    "r": 50,
+    "l": 22,
+    "c": 34,
+    "r": 44,
     "count": {
-      "left": 3,
-      "center": 5,
+      "left": 4,
+      "center": 6,
       "right": 8
     }
   },
@@ -213,10 +213,32 @@
       "published": "2026-12-17T20:18:33+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "למעלה מ-45 עצורים ועשרות שוטרים נפצעו בהפגנות ימין בתל אביב | בלוג חי",
+      "title_orig": "At least 45 arrested and dozens of police officers injured during right-wing protests in Tel Aviv | LIVE BLOG",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUWtvOU9kamJFWTE1dlVTWkdJRzhXWUdRMVMwYUh0Tk11bENheGtPYmswWGtSemk2WU55bWJBTFU0MUZsWUwwTUIwQkF0MHdXQmNaTEZIVXhucGtmM1FHcW9YNHJNbWVCeHNTZm9ndVNtMllLZDFBQ3JTMWk4U0k5NEx2OTY2emRObU9TRE8wTkVEXzExbzVzSXM0UHNRX09QSkc2U2dCcllVWmFlRVVYb3piM3ptYUVZbHBzMGdMaXVJY01jY0hIaVlHM1hQNzFKRGtwMXIzUU5Ebm4tWTg0ZlpiZktwUFFnQU9Vc2JHMDA?oc=5",
+      "author": "",
+      "published": "2026-12-20T04:28:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mekomit",
+      "title": "\"אין חפים מפשע\". בין הג'נוסייד בעזה לאלימות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mekomit.co.il/%d7%90%d7%99%d7%9f-%d7%97%d7%a4%d7%99%d7%9d-%d7%9e%d7%a4%d7%a9%d7%a2-%d7%91%d7%99%d7%9f-%d7%94%d7%92%d7%a0%d7%95%d7%a1%d7%99%d7%99%d7%93-%d7%91%d7%a2%d7%96%d7%94-%d7%9c%d7%90%d7%9c%d7%99%d7%9e/",
+      "author": "",
+      "published": "2026-12-17T13:21:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T14:58",
   "auto": true,
-  "updated_at": "2026-12-20T02:01",
-  "backfilled_at": "2026-12-20T02:01"
+  "updated_at": "2026-12-20T10:58",
+  "backfilled_at": "2026-12-20T10:58"
 }

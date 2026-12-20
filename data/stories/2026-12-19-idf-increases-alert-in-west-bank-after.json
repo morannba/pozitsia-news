@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 17,
-    "c": 41,
-    "r": 42,
+    "l": 12,
+    "c": 32,
+    "r": 56,
     "count": {
       "left": 2,
       "center": 5,
-      "right": 5
+      "right": 9
     }
   },
   "image": {
@@ -169,10 +169,54 @@
       "published": "2026-12-19T19:17:24+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "התרעה חריגה מאוד ביו\"ש במהלך השבת - כוחות גדולים הוקפצו ותושבים הוטלו בעוצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/west-bank-alert-forces-deployed-curfew",
+      "author": "",
+      "published": "2026-12-19T15:37:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "כוננות חריגה ביו\"ש; איזנקוט יציב אולטימטום לחמאס: 4 חודשים להתפרקות מנשק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KcWYwaGVjdkxLX3dHZDl6Q0c3bjdIcFQyeVlDZ2FWZnBhZjdfSGY3UjVqOThxTHdNVXcxZ1E1MXVBTXBPN2R6YXljTQ",
+      "author": "",
+      "published": "2026-12-19T15:53:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "בתום שעות מתוחות ביו\"ש, בצה\"ל סבורים: הפיגוע המורכב שתוכנן - סוכל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XMko2N3JfMEM0dHZ4aHROdjdYejVZeXdWWjMwOTBpY3RYWnVHaWpvaTBXMThvM2pydHRNWjczNVlBZHVTQWx4NzZlOHFNZjZDcGwzU2JOajhkNlVEcUZwUG1fd0ZXaElv",
+      "author": "",
+      "published": "2026-12-19T15:04:52+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ניסיון הפיגוע ביהודה ושומרון מדגיש את הצורך בפעולה חופשית של ישראל בעזה - מערכת",
+      "title_orig": "Foiled West Bank threat shows why Israel must keep its freedom of action in Gaza - editorial",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918710",
+      "author": "",
+      "published": "2026-12-20T03:57:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T14:48",
   "auto": true,
-  "updated_at": "2026-12-20T02:01",
-  "backfilled_at": "2026-12-20T02:01"
+  "updated_at": "2026-12-20T10:58",
+  "backfilled_at": "2026-12-20T10:58"
 }

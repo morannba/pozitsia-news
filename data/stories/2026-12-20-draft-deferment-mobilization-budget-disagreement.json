@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 18,
+    "c": 46,
+    "r": 36,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 5,
+      "right": 4
     }
   },
   "image": {
@@ -125,8 +125,43 @@
       "published": "2026-12-19T17:28:50+00:00",
       "angle": "מקור ראשון מתמקד בהשלכות על נטל המילואים.",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "אגף התקציבים בחוות דעת חריפה נגד מתווה הפטור מגיוס: יעלה למשק עשרות מיליארדי שקלים בשנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcFNFUFQ4V2J6eHVoa3VrZmZENk8xNndZUmNSOWphdjFRZ0lfQkluanZGNXdwQWItYW9rT3ZxaEd0ZXc5UXFxcHdiZDZab0RtUGVfVkdmbm9VeXNubmJyZTA3ZUlRSmYz",
+      "author": "",
+      "published": "2026-12-19T18:52:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "אגף התקציבים נגד מתווה הגיוס: יגרום לפגיעה בתוצר לנפש השווה למחיקת חצי מענף ההייטק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/economic/budget-division-opposes-draft-outline-reservist",
+      "author": "",
+      "published": "2026-12-19T18:30:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אגף התקציבים נגד איזנקוט: יעלה למשק מיליארדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019286-אגף-התקציבים-נגד-איזנקוט-יעלה-למשק",
+      "author": "",
+      "published": "2026-12-19T19:24:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-20T10:58",
+  "backfilled_at": "2026-12-20T10:58"
 }

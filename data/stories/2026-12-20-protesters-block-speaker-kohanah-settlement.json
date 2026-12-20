@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-20-protesters-block-speaker-kohanah-settlement",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T11:00",
+  "title": "מפגינים חסמו את יו״ר הכנסת כהנא בבני דקלים, וחילצו אותו בסיוע משטרה",
+  "tag": "פוליטי · מחאה",
+  "arena": "ישראל",
+  "summary_center": "מפגינים חסמו את רכבו של יו״ר הכנסת מתן כהנא ביישוב בני דקלים במשך שעתיים, ולאחר מכן כיתרו בית בו שהה. שוטרים חילצו אותו בסיוע משטרה לאחר יותר משלוש שעות. חלק מהמתפללים עזבו את בית הכנסת המקומי כאשר הגיע להתפלל.",
+  "summary_left": "מפגינים טוענים כי הם מממשים זכות מחאה לגיטימית ואזרחית, תוך התייחסות למקבילות בעבר שבהן מפגינים חסמו אישי ציבור. המפגינים מחו כנגד הקמת ממשלת מיעוט.",
+  "summary_right": "המפגינים יצאו במחאה נגד ישיבת יו״ר הכנסת בממשלה הנוכחית. התקרית תוארה כאירוע סוער שכלל חסימת רכב ועיזוב בית כנסת.",
+  "summary_center_frame": "הדיווחים מתמקדים בעובדות האירוע: החסימה, החילוץ והמחאה. ראש הממשלה איזנקוט כינה את האירוע 'חמור' וקרא לא להשלים עם אלימות כלפיו וכלפי משפחתו.",
+  "common": "כל המקורות מדווחים על חסימת רכבו של יו״ר הכנסת מתן כהנא ביישוב בני דקלים, צורך בחילוץ בסיוע משטרה והמחאה נגד ישיבתו בממשלה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מתן כהנא",
+    "בני דקלים",
+    "ראש הממשלה גדי איזנקוט",
+    "מזכירות היישוב בני דקלים",
+    "הרשימה המשותפת",
+    "בית הכנסת ביישוב בני דקלים"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-9040-d92c-a9e3-dac346770000/21/4b/1099172c41fa815ae93a9dffef06/494052.jpg?precrop=2400,1395,x0,y101&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9040-d92c-a9e3-dac346770000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "עשרות צרו על יו\"ר הכנסת כהנא, שוטרים חילצו אותו לאחר יותר משלוש שעות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9040-d92c-a9e3-dac346770000",
+      "author": "עדן סולומון",
+      "published": "2026-12-19T22:39:27+00:00",
+      "angle": "הארץ מתמקד בזכות המחאה לגיטימית ובחילוץ בסיוע שוטרים.",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "שוטרי יס\"מ חילצו את יו\"ר הכנסת כהנא ממפגינים; מתפללים יצאו כשנכנס לבית כנסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713693/",
+      "author": "",
+      "published": "2026-12-19T18:05:24+00:00",
+      "angle": "דבר מדגיש את האירוע החמור ואת העזיבה של המתפללים מבית הכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "אחרי שעות: יו\"ר הכנסת מתן כהנא חולץ מהבית בו שהה בבני דקלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/protesters-gather-outside-kahana-home",
+      "author": "i24NEWS",
+      "published": "2026-12-19T19:45:28+00:00",
+      "angle": "i24NEWS מתמקד בעובדות האירוע ובחילוץ יו״ר הכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "המון הקיף את רכבו של יו\"ר הכנסת במשך שעתיים; כשנכנס לבית כנסת - המתפללים עזבו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGd2l1WmJjVDVia01GeXFMM3VFc3M0SDVpNDQwbnFMUlVZcWppU1JuTU5nODdCcEhiWHd1ajU3S0VSc1NyTmczbzV5WDdxOGFrX1lrR25IdnA4MEVHeXE5SFQwY2tTM0lJ?oc=5",
+      "author": "",
+      "published": "2026-12-19T19:38:00+00:00",
+      "angle": "כלכליסט מתאר את חסימת הרכב ואת עזיבת המתפללים מבית הכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "לאחר כ-4 שעות שהיה נצור: יו\"ר הכנסת מתן כהנא חולץ מבית קרובי משפחתו בבני דקלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMVZUblBGalJaaTgwWnd1UW13aEcyaFVVak5YUklMOXVhMzc5ekI3SC1ib1djaGp5UzBYYjlZUU9nRVVydGNmSkp2TkQ1d2hxbUZWLVJNVm8wNEVxcm1zdEtsWFRnblBMNkVmVVFJRXYxa2l4eDg1TVZETW5jLWxpNDh3?oc=5",
+      "author": "",
+      "published": "2026-12-19T19:25:07+00:00",
+      "angle": "כאן חדשות מציין את משך הזמן של החסימה והחילוץ.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מתן כהנא הגיע לשחרית של שבת - הציבור יצא | מאות חסמו את יציאתו מהבית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/matan-kahana-synagogue-shabbat-walkout",
+      "author": "כיכר השבת",
+      "published": "2026-12-19T17:29:43+00:00",
+      "angle": "כיכר השבת מתאר את האירוע כ'סוער', תוך התמקדות במחאה נגד ישיבתו בממשלה ובחסימת הרכב.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "עשרות מפגינים חוסמים את מתן כהנא בבני דקלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019281-עשרות-מפגינים-בבני-דקלים-שם-התארח-מתן",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-19T17:28:09+00:00",
+      "angle": "הסרוגים מדגיש את המחאה נגד הממשלה ואת עזיבת המתפללים מבית הכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "שבת סוערת בבני דקלים: התושבים הפגינו נגד יו\"ר הכנסת מתן כהנא",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nT2dTNll6U3UxbTk5LV9hQlotVC1OUFZXYUw0d2R4LURqT3E0d3c0TDd0Z2JjaXFVYld4Q001ZjZ3YkFaN3U3M0ExUQ?oc=5",
+      "author": "",
+      "published": "2026-12-19T17:20:00+00:00",
+      "angle": "בחדרי חרדים מתאר את האירוע כ'שבת סוערת', תוך התמקדות במחאה של תושבי היישוב נגד יו״ר הכנסת.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T11:02",
+  "auto": true
+}
