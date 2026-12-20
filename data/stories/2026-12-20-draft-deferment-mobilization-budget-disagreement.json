@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 18,
-    "c": 46,
-    "r": 36,
+    "l": 31,
+    "c": 38,
+    "r": 31,
     "count": {
-      "left": 2,
-      "center": 5,
-      "right": 4
+      "left": 5,
+      "center": 6,
+      "right": 5
     }
   },
   "image": {
@@ -158,10 +158,65 @@
       "published": "2026-12-19T19:24:20+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "ליברמן בירך, בנט תקף: \"השתמטות תמורת שלטון: התגובות לאישור מתווה הפטור מגיוס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966833",
+      "author": "",
+      "published": "2026-12-20T10:20:46+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מתווה הפטור מגיוס: נחשפו חברי ועדת שקדי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146784",
+      "author": "",
+      "published": "2026-12-20T11:51:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "האוצר מתנגד לחוק הפטור מגיוס: יפגע בגיוס החרדים ובהשתלבותם בשוק העבודה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713825/",
+      "author": "",
+      "published": "2026-12-20T09:57:27+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "ממשלת ישראל אישרה מסגרת להענקת פטור מגיוס לחיילים חרדים",
+      "title_orig": "Israeli government approves framework for establishing ultra-Orthodox army exemption",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army",
+      "author": "",
+      "published": "2026-12-20T10:37:37+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "ממשלת אייזנקוט מקדמת הסדר פטור מגיוס חרדים בזמן מחלוקות משפטיות ופוליטיות",
+      "title_orig": "Eisenkot Government Advances Haredi Draft Exemption Deal Amid Legal, Political Disputes",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaDRXcDdYekcyUFhCckFISDJoOU9yRC01Mzg4cE00UEl2RU5pVVl3TFc1VWNESmdJajNuMVAzTEVsVm14TG5VTHQxOWFFWkd2ZXdyYVZwMXktQkRHc1VYS2xVdUNHNHZnSTd4dnJMZkxHSnU4aGJTSjNZNzVBRW41RUdnQTB5eVhqdWpqdW0wZWNIZmNZRlgyWUswNkRDb0xJRkF4UkJKV19qdXdVanNUdlMwaDhiQVFna3lvajVUV0wySEI4YnVXa1c4UVRkU0dIQzhORmlWY0NWXzBqaUhILW83SUp6X0RaR1laelRiR1M0RjNpYWM5eU5KS3ZYbDd3Q09lV3p1NVBQUjBJbm93",
+      "author": "",
+      "published": "2026-12-20T09:02:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-20T10:58",
-  "backfilled_at": "2026-12-20T10:58"
+  "updated_at": "2026-12-20T17:13",
+  "backfilled_at": "2026-12-20T17:13"
 }

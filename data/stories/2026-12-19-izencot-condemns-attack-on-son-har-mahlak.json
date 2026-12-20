@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 7,
-    "c": 43,
-    "r": 50,
+    "l": 12,
+    "c": 35,
+    "r": 53,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 6,
-      "right": 7
+      "right": 9
     }
   },
   "image": {
@@ -191,10 +191,43 @@
       "published": "2026-12-19T21:23:02+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "43 שוטרים נפצעו ועשרות עצורים בהפגנה בתל אביב",
+      "title_orig": "43 police officers hurt, dozens arrested at Tel Aviv protest",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/43-police-officers-hurt-dozens-arrested-at-tel-aviv-protest",
+      "author": "",
+      "published": "2026-12-20T08:58:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "הארכת מעצרו של חשוד בתקיפת עיתונאי בהפגנה ימנית",
+      "title_orig": "Detention of suspect in assault on journalist at right-wing protest extended",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700832",
+      "author": "",
+      "published": "2026-12-18T13:14:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "משטרה מנסה להאריך מעצר של נער בן 16 שהשתתף בהפגנה נגד אייזנקוט",
+      "title_orig": "Police Seek to Keep 16-Year-Old Arrested at Anti-Eisenkot Rally in Custody",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOS0hiNmd4ZV9HREV4V2haTW5yVUpXNXlKNGRLUU83WnhTVzd5eTd0dkFxeGlxbU5tMVRZeXlpV01aQWZXanpFeG5zclVoM21wZWM3RE81TEdVOWR1VXB4bUp3dGlzZDJlN180TTM1NzkyNW4xWW5qbVkwMzlfZHZLTjhWSkd3SjJfbkhOMHJPMms0WWRJX0JZdnd0dGxRU1JRTVBjNDlDNnk2TjhhdFg2dk1UbWFWd2xNd014X0FsQVE5SVB1bm1adV9PclN5bzJCdmpoTUFUdzBvMFF2UF8wd3V4Y253bVVkSERKSFd4RkcySER5ZWRQSVNqdWRFSTFwbTNIQnRHQllJRml2Z2JNMHFXVm5ob0xWSlNN",
+      "author": "",
+      "published": "2026-12-19T17:24:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T14:48",
   "auto": true,
-  "updated_at": "2026-12-20T10:58",
-  "backfilled_at": "2026-12-20T10:58"
+  "updated_at": "2026-12-20T17:30",
+  "backfilled_at": "2026-12-20T17:30"
 }

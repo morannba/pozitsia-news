@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-20-hezbollah-beirut-protest-casualties",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T20:18",
+  "title": "הפגנת ענק לחיזבאללה בביירות: דיווח על הרוגים ופצועים",
+  "tag": "לבנון · חיזבאללה",
+  "arena": "לבנון",
+  "summary_center": "התקיימה הפגנה ענקית בביירות בה השתתפו תומכי חיזבאללה, כחלק ממחאה נגד ממשלת לבנון. במהלך ההפגנה נהרגו שני בני אדם וכמה נפצעו מירי סמוך לשכונה סונית. הארגון מוחל על מאמצי הממשלה לפרקו מנשקו.",
+  "summary_left": "הארץ מציין כי ההפגנה התקיימה במחלוקת מחריפה בין חיזבאללה לממשלה בנוגע לפירוק הנשק.",
+  "summary_right": "ישראל היום מתאר את ההפגנה כניסיון של חיזבאללה 'להציל את תדמיתו' לאחר הפסדים פוליטיים, ומדווח כי בנו של חסן נסראללה תקף את ראש הממשלה והנשיא וכינה אותם 'זרועות של ישראל'. בחדרי חרדים מתמקד בהפגנת הכוח של חיזבאללה.",
+  "summary_center_frame": "ynet מדווח כי תומכי חיזבאללה דרכו על דגל ישראל במהלך ההפגנה וקראו 'רה\"מ ציוני!'. i24NEWS מציין שההפגנה התרחשה על רקע המאבק בין הארגון לנשיא עאון, ונשמעו קריאות 'ציוני' נגד ראש הממשלה.",
+  "common": "כל המקורות מדווחים על הפגנת ענק של תומכי חיזבאללה בלביירות ועל דיווחים על הרוגים ופצועים מירי במהלך ההפגנה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חיזבאללה",
+    "נוואף סלאם",
+    "ג'וזף עאון",
+    "חסן נסראללה",
+    "ביירות",
+    "לבנון"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 17,
+    "c": 33,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-931f-deb3-adbe-d7dfd91b0000/eb/2d/889eef444ae4b06742b6b3f16e4b/548079.jpg?precrop=2200,1279,x0,y92&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-931f-deb3-adbe-d7dfd91b0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "אלפי תומכי חיזבאללה מפגינים בביירות במפגן כוח נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-931f-deb3-adbe-d7dfd91b0000",
+      "author": "ד־פ־א",
+      "published": "2026-12-20T11:13:41+00:00",
+      "angle": "הארץ מתמקד במחלוקת הפוליטית בין חיזבאללה לממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "חיזבאללה במפגן כוח ענקי בלב ביירות, תומכיו דרכו על דגל ישראל: \"רה\"מ ציוני!\" | ישיר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1c7fbr11xe",
+      "author": "",
+      "published": "2026-12-20T11:43:09+00:00",
+      "angle": "ynet מתמקד בהיבטים הויזואליים והסמליים של ההפגנה.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מפגן הכוח של חיזבאללה: אלפים מפגינים במרכז ביירות נגד ממשלת לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-supporters-protest-beirut-government",
+      "author": "i24NEWS",
+      "published": "2026-12-20T10:47:30+00:00",
+      "angle": "i24NEWS מתאר את ההפגנה כביטוי למאבק בין חיזבאללה לנשיא לבנון.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מפגן כוח בביירות: חיזבאללה הוציא המונים לרחובות נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wRk02dkhWMkhmM0JCS3V4YW11X25YSUI4eFlzTVk5UWZLVTVEaU9jUUJpSXp5RzdKMzFRR1FZNWt1TkVXUUZxSm1hcw?oc=5",
+      "author": "",
+      "published": "2026-12-20T10:14:00+00:00",
+      "angle": "בחדרי חרדים מתמקד בהפגנת כוח.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מאות יצאו לרחובות ביירות: ההפגנה הגדולה ביותר של חיזבאללה נגד ממשלת לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22101917",
+      "author": "שחר קליימן",
+      "published": "2026-12-20T09:54:51+00:00",
+      "angle": "ישראל היום מדגיש את ההיבטים הפוליטיים והביטחוניים של האירוע.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "מבחן כוח לחיזבאללה: הפגנת ענק מול ממשלת לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuMm5tQXVPaktGWG8wYXM1R1A2VklaLVl0bGVYSGZTMGtMU0NLeHNwNEdrX1NIZ2pDcVFWZzhSMElhWmxNQkJ5VzJybU1uRkZ4UTQzaG9IN3BsOUpTQ2lDVk5jRnVELXJlNnNnMg?oc=5",
+      "author": "",
+      "published": "2026-12-20T07:06:03+00:00",
+      "angle": "מקור ראשון מתאר את האירוע כ'מבחן כוח' לחיזבאללה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T21:01",
+  "auto": true
+}

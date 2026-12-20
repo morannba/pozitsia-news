@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 21,
-    "c": 36,
-    "r": 43,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 3,
-      "center": 5,
+      "center": 6,
       "right": 6
     }
   },
@@ -191,10 +191,21 @@
       "published": "2026-12-19T14:33:15+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "אייזנקוט: ישראל לא תעזוב את עזה בעתיד הנראה לעין",
+      "title_orig": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "lang": "en",
+      "link": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+      "author": "",
+      "published": "2026-12-19T14:15:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T06:10",
   "auto": true,
-  "updated_at": "2026-12-20T10:58",
-  "backfilled_at": "2026-12-20T10:58"
+  "updated_at": "2026-12-20T17:30",
+  "backfilled_at": "2026-12-20T17:30"
 }

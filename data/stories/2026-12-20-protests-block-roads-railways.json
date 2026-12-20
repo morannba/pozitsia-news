@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 22,
-    "c": 45,
-    "r": 33,
+    "l": 14,
+    "c": 50,
+    "r": 36,
     "count": {
       "left": 2,
-      "center": 4,
-      "right": 3
+      "center": 7,
+      "right": 5
     }
   },
   "image": {
@@ -136,10 +136,65 @@
       "published": "2026-12-20T02:20:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אלפים מפגינים בקפלן נגד הממשלה: המשטרה חסמה את איילון דרום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kcG1sNFZyYjlvLWQtYVFfTTJpWmk4UmJmbzNocVNxZkpnVDVQcXY2QXNVckZFVDRtVjVaSHdhcHZQOEdheU9DakRsM0thbEJ1MVNYZXRPaDNfRk9TSGhndVdnU0Q",
+      "author": "",
+      "published": "2026-12-19T18:57:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "במחאות קפלן תוגברו הרכבות, אמש נותרו המפגינים תקועים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLN2UxYXNxOGtUZEVRbEpYeWd5ekMtRTctOTA0UUtKajZUNENvWDJUS3lFX1h3UUNCa19idnpNblJ0OXNvVExCMkMzQ2JWZFpFNzBVMzZPT3dmVTBMM1BHM0FCaEpsSW1tZ0E",
+      "author": "",
+      "published": "2026-12-20T05:03:08+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "נתיבי איילון נחסמו לתנועה - המשטרה הפעילה מכת\"זית לפיזור המפגינים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22097670",
+      "author": "",
+      "published": "2026-12-19T16:54:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "npr",
+      "title": "אלפי מפגינים ברחובות ישראל בהפגנה הגדולה ביותר מאז כניסתו של אייזנקוט לתפקיד",
+      "title_orig": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "author": "",
+      "published": "2026-12-20T06:27:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "מחאת הימין: אלפים פרצו את המחסומים באיילון, שישה שוטרים נפצעו | שידור חי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966719",
+      "author": "",
+      "published": "2026-12-19T14:55:32+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-20T10:57",
-  "backfilled_at": "2026-12-20T10:57"
+  "updated_at": "2026-12-20T17:12",
+  "backfilled_at": "2026-12-20T17:12"
 }

@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-20-knesset-committee-allocation-opposition-gains-power",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T19:00",
+  "title": "חלוקת ועדות הכנסת ה-26: האופוזיציה תקבל לפחות חמש ועדות",
+  "tag": "פוליטיקה · כנסת",
+  "arena": "ישראל",
+  "summary_center": "יו״ר הוועדה המסדרת רועי פולקמן העביר הצעתו לחלוקת ועדות הכנסת ה-26. האופוזיציה תקבל לפחות חמש ועדות, כולל אחת עם סמכות רגולטורית. יהדות התורה תקבל את הוועדה המרכזית לכספים והפנים.",
+  "summary_left": "",
+  "summary_right": "החלוקה מעוררת זעם בליכוד. יו״ר הקואליציה רועי פולקמן אמר שההצעה מבקשת 'להחזיר את כנסת ישראל למצב בו גם לאופוזיציה יש חלק פעיל בעיצוב המדיניות'.",
+  "summary_center_frame": "i24NEWS ו-ynet מדווחים על חלוקה דומה, תוך ציון קבלת ראשות ועדה רגולטורית ע״י האופוזיציה.",
+  "common": "כל המקורות מדווחים כי יו״ר הוועדה המסדרת רועי פולקמן הציע חלוקה שבה האופוזיציה תקבל לפחות חמש ועדות בכנסת.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "רועי פולקמן",
+    "יהודית התורה",
+    "הליכוד",
+    "רע\"מ",
+    "המשותפת",
+    "כנסת ישראל"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/09/9cfe52b0-f3b1-11f1-b994-1bd37b98c6e2__h4000_w6000.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/knesset-committees-split-united-torah-judaism"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "הכספים ליהדות התורה, חוקה לדמוקרטים: זו חלוקת ועדות הכנסת המסתמנת - ומה תקבל האופוזיציה?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/knesset-committees-split-united-torah-judaism",
+      "author": "i24NEWS",
+      "published": "2026-12-20T10:05:55+00:00",
+      "angle": "i24NEWS מתאר את החלוקה ככזו המאפשרת לאופוזיציה לקבל ועדה רגולטורית לראשונה מאז הכנסת ה-20.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "האופוזיציה קיבלה 5 ועדות בכנסת; החלוקה המלאה וטענות הליכוד: \"רומסים אותנו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1jzz7s11ql",
+      "author": "",
+      "published": "2026-12-20T09:47:20+00:00",
+      "angle": "ynet מציין כי האופוזיציה תקבל מספר גבוה יותר של ועדות בהשוואה לשנת 2022 ומתייחס לזעם בליכוד.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "חמש ועדות לאופוזיציה, הכלכלה לרע\"מ: כך יחולקו ועדות הכנסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22101165",
+      "author": "אילי זילברברג",
+      "published": "2026-12-20T08:50:17+00:00",
+      "angle": "ישראל היום מציג את החלוקה ככזו שנותנת תפקידים מרכזיים לרע\"מ והמשותפת.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "נחשפה חלוקת הוועדות בכנסת: אלו התפקידים שתקבל האופוזיציה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019326-נחשפה-חלוקת-הוועדות-בכנסת-אלו-התפקידים",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-20T08:39:32+00:00",
+      "angle": "סרוגים מתמקד במרכיב של חלוקת הוועדות בין יהודית התורה לאופוזיציה",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "האופוזיציה תקבל את ראשותן של חמש ועדות לפחות בכנסת ה-26",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wY3NDT3NwTFNQMktYc3ZuSnBJbU5reDktSkNKSzBuMHBQbVpBaF9vYXdaRncyQ2J0WjBUZVBNR2w4Q2oyYmxoTTQyVQ?oc=5",
+      "author": "",
+      "published": "2026-12-20T08:39:00+00:00",
+      "angle": "בחדרי חרדים מציג את האירוע בצורה תמציתית וללא מסגור.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "שלוש ועדות למפלגות הערביות: חלוקת הכוח בכנסת מתגבשת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNbUlkZ2E3TmFOMW5SYVR1Ym1VWUtia3B3dndaQzVrZ0JvZEhWWUFqb09QLTRkc3VGelFvZks0R053ZnJrTGhkVWRiRzF6ZXFUZkN5SVZOaktwSjB5VTl2RTQxdUFXX09temc?oc=5",
+      "author": "",
+      "published": "2026-12-20T07:32:19+00:00",
+      "angle": "מקור ראשון מדגיש את העובדה שמפלגות הערביות יקבלו שלוש ועדות.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T21:01",
+  "auto": true
+}

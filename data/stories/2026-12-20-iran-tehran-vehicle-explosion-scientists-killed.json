@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-20-iran-tehran-vehicle-explosion-scientists-killed",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T19:42",
+  "title": "פיצוץ רכב ליד טהרן: שני מדענים נהרגו",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "שני מדענים נהרגו בפיצוץ רכב שהתרחש בפרברי טהרן, איראן. הדיווחים הראשוניים סותרים: חלק מהמקורות מציינים כי המדובר ב'חיסול ממוקד', בעוד שאחרים מייחסים את האירוע לתקלה בגז.",
+  "summary_left": "",
+  "summary_right": "כלי תקשורת איראניים, המזוהים עם משמרות המהפכה, מגדירים את האירוע כ'חיסול על רקע ביטחוני'.",
+  "summary_center_frame": "מקורות מרכזיים מדווחים על שני הרוגים בפיצוץ רכב, כאשר זהויות הנפגעים זוהו כמדענים. צה\"ל הכחישו מעורבות באירוע.",
+  "common": "כל המקורות מדווחים על פיצוץ רכב שהביא למותם של שני אנשים בפרברי טהרן, כאשר לפחות חלק מהנפגעים הם מדענים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "טהרן",
+    "משמרות המהפכה",
+    "צה\"ל",
+    "אל-ערבייה",
+    "ירושלים",
+    "אמיראבאד"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/rkoScVSZmg/rkoScVSZmg_0_22_720_406_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/s10f5vr11ql"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "הרוגים בפיצוץ 2 כלי רכב ליד טהרן. דיווח לא-מאומת: \"אלו מדענים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s10f5vr11ql",
+      "author": "",
+      "published": "2026-12-20T11:33:40+00:00",
+      "angle": "ynet מדווח על דיווח לא מאומת לפיו ההרוגים הם מדענים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "איראן: שני מדענים נהרגו בפיצוץ רכב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400562",
+      "author": "",
+      "published": "2026-12-20T11:28:16+00:00",
+      "angle": "מעריב מתמקד בעובדה שמדובר בשני מדענים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "דיווח באיראן: שני מדענים נהרגו בפיצוץ כלי רכב בטהרן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/live-news-20-12-2026",
+      "author": "i24NEWS",
+      "published": "2026-12-20T10:31:01+00:00",
+      "angle": "i24NEWS מציין דיווחים על תקיפות אוויריות באזור לבנון.",
+      "kind": "live"
+    },
+    {
+      "source": "jdn",
+      "title": "דרמה בלב טהראן: דיווח על חיסול שני מדענים בפיצוץ שני רכבים באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2790156/",
+      "author": "מערכת JDN",
+      "published": "2026-12-20T12:04:39+00:00",
+      "angle": "JDN מדגיש את הקשר של המקורות האיראניים למשמרות המהפכה ומציין חשד לישראל.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "איראן: שני הרוגים בפיצוץ רכב באזור טהראן",
+      "title_orig": "Iran: Two killed in vehicle explosion in Tehran area",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/700939",
+      "author": "",
+      "published": "2026-12-20T11:34:58+00:00",
+      "angle": "Israel National News מתמקד בעובדה שמדובר במדעיים בחברה טכנולוגית.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "שני מדענים חוסלו במכונית תופת ליד טהרן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019351-שני-מדענים-חוסלו-במכונית-תופת-ליד-טהרן",
+      "author": "סרוגים",
+      "published": "2026-12-20T11:26:08+00:00",
+      "angle": "הסרוגים מציינים שהקורבנות הם מדעני גרעין ומזכירים את חיסול פחריזאדה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T21:01",
+  "auto": true
+}

@@ -23,11 +23,11 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 50,
-    "c": 50,
+    "l": 60,
+    "c": 40,
     "r": 0,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 2,
       "right": 0
     }
@@ -81,8 +81,21 @@
       "published": "2026-12-20T06:05:34+00:00",
       "angle": "דיווח על ההוצאה להורג תוך ציון מעורבות בהתקפה על כנסייה והעלאת שאלות בנוגע לזכויות אדם.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "ירדן הוציאה להורג שלושה גברים שהורשעו במתקפה על כנסייה שבה נהרגו תשעה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9298-d329-a1a6-bb9afe090000",
+      "author": "",
+      "published": "2026-12-20T08:59:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T11:02",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-20T17:12",
+  "backfilled_at": "2026-12-20T17:12"
 }

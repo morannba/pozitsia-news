@@ -20,13 +20,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -122,10 +122,32 @@
       "published": "2026-12-18T13:42:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "מבחן כוח לחיזבאללה: הפגנת ענק מול ממשלת לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuMm5tQXVPaktGWG8wYXM1R1A2VklaLVl0bGVYSGZTMGtMU0NLeHNwNEdrX1NIZ2pDcVFWZzhSMElhWmxNQkJ5VzJybU1uRkZ4UTQzaG9IN3BsOUpTQ2lDVk5jRnVELXJlNnNnMg",
+      "author": "",
+      "published": "2026-12-20T07:06:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "שני מחבלים חמושים חוסלו בדרום רצועת עזה לאחר שהתקרבו לכוחות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2790179/",
+      "author": "",
+      "published": "2026-12-20T12:26:34+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T21:53",
   "auto": true,
-  "updated_at": "2026-12-20T10:58",
-  "backfilled_at": "2026-12-20T10:58"
+  "updated_at": "2026-12-20T17:30",
+  "backfilled_at": "2026-12-20T17:30"
 }

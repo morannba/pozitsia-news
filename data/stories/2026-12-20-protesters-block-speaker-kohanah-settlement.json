@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 15,
+    "c": 39,
+    "r": 46,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -125,8 +125,65 @@
       "published": "2026-12-19T17:20:00+00:00",
       "angle": "בחדרי חרדים מתאר את האירוע כ'שבת סוערת', תוך התמקדות במחאה של תושבי היישוב נגד יו״ר הכנסת.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "אחרי 3 שעות של מצור: יו\"ר הכנסת מתן כהנא חולץ מבני דקלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22097653",
+      "author": "",
+      "published": "2026-12-19T16:37:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "אנשי ימין מפגינים נגד מתן כהנא בבני דקלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146584",
+      "author": "",
+      "published": "2026-12-19T16:27:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "אחרי כ-4 שעות: יו\"ר הכנסת חולץ מהבית ומרכבו בבני דקלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIT0szeDZ1NVhJOGRpTzI0c1U4MW04SDdHWFJYR3V3dWRRNDlLVGUzNVl1Tm9BcUd4WjdyWnFPV0J5cEFxZnpfNkxDMTk3U3FDWXdHYXdiazFVb1pHT1BUU1R4NVRjLTJBSVhyWXFoaTk",
+      "author": "",
+      "published": "2026-12-19T18:01:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "המון הקיף את רכבו של יו\"ר הכנסת במשך שעתיים; כשנכנס לבית כנסת - המתפללים עזבו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ryzvdhvewmx",
+      "author": "",
+      "published": "2026-12-19T18:49:59+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "נשאר לבד: מתן כהנא נכנס להתפלל בבית הכנסת בבני דקלים – וכולם יצאו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2789732/",
+      "author": "",
+      "published": "2026-12-19T17:24:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T11:02",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-20T17:12",
+  "backfilled_at": "2026-12-20T17:12"
 }
