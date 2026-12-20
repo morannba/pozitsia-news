@@ -6,27 +6,27 @@
   "created": "2026-12-19T21:01",
   "title": "צה\"ל חיסל שני מחבלי חיזבאללה בדרום לבנון",
   "tag": "ביטחון · לבנון",
-  "arena": "לבנון",
-  "summary_center": "צבא ההגנה לישראל (צה\"ל) חיסל שני מחבלי ארגון הטרור חיזבאללה שנסעו על אופנוע סמוך למרחב ביטחוני בדרום לבנון. האירוע התרחש אתמול.",
+  "arena": "",
+  "summary_center": "צבא ההגנה לישראל (צה\"ל) חיסל שני מחבלי ארגון הטרור חיזבאללה בדרום לבנון. המחבלים נעים על אופנוע סמוך למרחב ביטחוני.",
   "summary_left": "",
   "summary_right": "",
-  "summary_center_frame": "הדיווחים מציינים כי צה\"ל חיסל שני מחבלים מארגון חיזבאללה שנסעו על אופנוע סמוך למרחב ביטחוני בדרום לבנון.",
-  "common": "כל המקורות מדווחים על חיסול של שני מחבלי חיזבאללה על ידי צה\"ל בדרום לבנון, תוך ציון השימוש באופנוע וקרבתם למרחב ביטחוני.",
+  "summary_center_frame": "מקורות המרכז מדווחים על האירוע כחיסול מהאוויר, ומפרטים תיעוד וידאו של החיסול.",
+  "common": "כל המקורות מדווחים על חיסול שני מחבלי חיזבאללה בדרום לבנון.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "צה\"ל",
     "חיזבאללה",
     "דרום לבנון"
   ],
-  "disagreement": 0,
+  "disagreement": 2,
   "bias": {
-    "l": 33,
-    "c": 67,
-    "r": 0,
+    "l": 29,
+    "c": 57,
+    "r": 14,
     "count": {
-      "left": 1,
-      "center": 2,
-      "right": 0
+      "left": 2,
+      "center": 4,
+      "right": 1
     }
   },
   "image": {
@@ -54,7 +54,7 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3JHQy15dTZsX2g1cnlQN0tjMS1LaDZaMTV6MGt4dVVPRklfYkt5X3JfbG43cUtmY3lxelU0R2tZdkg1S3pYU0JQRDhOOTltUE5vOHgxRWlHQ1hLZVVKdnJ3amJ1M09VZEtkb1dLeE5PSDhycGdfZzFBYmpuUEpqWENn?oc=5",
       "author": "",
       "published": "2026-12-19T12:55:47+00:00",
-      "angle": "הדיווח כולל תיעוד וידאו של החיסול ומתאר את האירוע כחיסול מהאוויר.",
+      "angle": "מדווח על האירוע כחיסול מהאוויר ומפרט תיעוד וידאו של החיסול.",
       "kind": "news"
     },
     {
@@ -65,10 +65,56 @@
       "link": "https://www.maariv.co.il/breaking-news/article-1400226",
       "author": "",
       "published": "2026-12-19T12:49:18+00:00",
-      "angle": "הדיווח מציג את האירוע כחיסול של שני מחבלים מארגון הטרור חיזבאללה.",
+      "angle": "דיווח עובדתי המפרט את הנסיעה של המחבלים על אופנוע.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "צה\"ל חיסל שני מחבלי חיזבאללה שנעו על אופנוע בדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xWldROWxZOFJIbE5sZEthcTdaV0pBM0hnVGtaeFBleUFLNDdvRHczRUZGanEwRzkyamtXMnZzRnItT2cxcW90aWM5OA?oc=5",
+      "author": "",
+      "published": "2026-12-19T16:15:00+00:00",
+      "angle": "דיווח עובדתי המפרט את הנסיעה של המחבלים על אופנוע.",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "איך לבנון תנהל את העימות מול חיזבאללה?",
+      "title_orig": "How will Lebanon manage its stand-off with Hezbollah?",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObl85YXRCSlowYXNkWlYtalhLVUxlY3FzN1hteW1JZWd2SW5YYi1YTVdGSXNoQjhjZy0xeHR6MDgwNHZubHN3Zk43WlNjNGlCSFc2azNYZVE1MGVNcXBKcXFuaHFiT0V2NDE4dDA5UTEzakhYSHE1V3FCTGVpOWNVOGY4YzRZRUFFQmw3cGlQZmtpenNNZlhLZVhqYjJ2M3NKZXEzQk5nQy1wblBVdGM3UFYtRG5uM3N1clRPR25EaXZBY3ln",
+      "author": "",
+      "published": "2026-12-18T03:22:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דיווחים בלבנון: חיל האוויר תקף בדרום המדינה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83ZmpVT3l3MDVZZEpReS04Z1pDVVpCcGJoU0JSSzlzMDZKc1psOERlVG1kaDRDN1hZVnVnOFVEcWZRbS1RU19qOVVQbndmR0FiWnJpSHVTdGNvbEU3Tjh4NWdNNzU4c3dEYlhiQU4tUE9FeXF4",
+      "author": "",
+      "published": "2026-12-18T05:14:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "שני הרוגים בתקיפה ישראלית בדרום לבנון בעוד כוחות שמירת השלום של האו\"ם עוזבים",
+      "title_orig": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3lXdElHSGVDbzEzZzBNVGlObTFxMmwzZkpjR2ctTm1QbzFVVHZJNTV4V3pRRzF1REJaSzgyTGZMT2V2X3BjdXdDVkpXMWNRVzBNX2lpVDlzTWxySlkzN05DSmIybFRDdlZxcjlhR2ZqTFdla3hfSWY3SjhLS01pY0RWWWxnZFZ1MlNfZTJkRF9jcDhVaklvcDEtM1l0QTBXejJWQzZNd2t1MXhRQVMxVmV1cFVGNGVr0gG-AUFVX3lxTFAzcy1teGZ1ZXJUQlJKMy1FRzF4eWt0ZjdINGJDS25rU0RkSG51bDZRdzgtQlkwa1h6dnF6cUwyOWNULXJIRzBjNmhNSG54SC1JRi1LUHpHeHNISm43UFdlMGVJa2VlVUdtVWpWV3NLN08tNkx2dzZ3bzdpcXpjWXVNSXhGLWtWbjI0YmtRclZZVzYyR2EzeGZmSHJrWVJDYm9RcHQtQ21Ba2JjYTNFdm9mcmhNNWV3OXVHajRaTlE",
+      "author": "",
+      "published": "2026-12-19T16:12:53+00:00",
+      "angle": "",
       "kind": "news"
     }
   ],
   "published_at": "2026-12-19T21:53",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-20T02:01",
+  "backfilled_at": "2026-12-20T02:01"
 }

@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-20-draft-deferment-mobilization-budget-disagreement",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T03:06",
+  "title": "מתווה הפטור מגיוס מעורר מחלוקת: אגף התקציבים מתנגד",
+  "tag": "ביטחון · גיוס חובה",
+  "arena": "ישראל",
+  "summary_center": "הממשלה אמורה לדון היום במתווה לפטור מגיוס, אך לא ברור אם הוא יעלה להצבעה. אגף התקציבים מתנגד למתווה וטוען כי הוא יפגע בכלכלה ובביטחון ויעלה מיליארדים. לפי טיוטת ההחלטה, יתאפשר לכל משתמט ועריק להצהיר מדוע לא התגייס.",
+  "summary_left": "המקורות מציינים כי המחלוקת בנוגע למתווה היא הן פוליטית והן משפטית. ההסכם הקואליציוני עם יהדות התורה קובע סד זמנים של שבועיים מיום כינון הממשלה כדי להתניע את המהלך.",
+  "summary_right": "המתווה יצור תמריץ הפוך ויפגע בגיוס החרדים, ועלול להחזיר הטבות בסכום של כ-36 אלף שקלים בשנה למשק בית. האגף דורש להמשיך בשלילת ההטבות גם בתקופת הביניים.",
+  "summary_center_frame": "הדיווחים מציינים כי הממשלה אמורה לדון בקידום מנגנון לסיוע לתלמידי ישיבות שהוכרזו עריקים, ושר הביטחון יידרש לדווח לראש הממשלה על היישום.",
+  "common": "כל המקורות מציינים את התנגדות אגף התקציבים למתווה הפטור מגיוס ואת הטענה כי הוא יפגע בכלכלה ובביטחון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ראש הממשלה",
+    "גדי איזנקוט",
+    "יהדות התורה",
+    "אגף התקציבים",
+    "משרד האוצר",
+    "יעקב אשר"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-8f5e-d92c-a9e3-dfdfc35d0000/51/be/c3d5a70d4482a3e2f9be87c7f6f3/269081.jpg?precrop=2400,1395,x0,y103&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article/.premium/000001a2-8f5e-d92c-a9e3-dfdfc35d0000"
+  },
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "אגף התקציבים יוצא נגד מתווה הפטור מגיוס: \"הפסד כפול\" - מדיניות כלכלית - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXVrUG0yNjA0UmVwVy10SEc4TlNVNDE1QjE1UGF1X21SNC1qYVMzdGpicFNCRFVQU0Z1d0ZNV0lUdWhRbjBmMExmenBCdXVGQlBtdExqbWxlUGVBcTFwYzJNTXg3N1llS0tjTDNCNmRKTzF4S3pjTGw5dVZTWTVRVUpYV1pycFNIeC1HclE2Z3dTbElBWTlLRDZyWGM4YTkwUm14djdtZmRYUEZzOGpQLW1vNA?oc=5",
+      "author": "",
+      "published": "2026-12-19T19:03:00+00:00",
+      "angle": "TheMarker מתמקד בהפסדים הכלכליים הצפויים כתוצאה מהמתווה.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "בשל מחלוקות על הנוסח, עדיין לא ידוע אם מתווה הפטור מגיוס יעלה מחר להצבעה בממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article/.premium/000001a2-8f5e-d92c-a9e3-dfdfc35d0000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-19T18:56:22+00:00",
+      "angle": "הארץ מתמקד במחלוקת סביב הנוסח ובסיכוי שהמתווה יעלה להצבעה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "האוצר נגד מתווה הפטור מגיוס: \"לא יגדיל את מספר המשרתים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41YjRhQ3lBVkdGUUpVT2NJdTZqVW44a1h3ZHRERU9LZTFER0w5d2xhNlZSR1BlTVdieGdNT0paS2xzc2hKSTl4Q0htb1VMUEV5XzdINHBLdWN2XzAtak1TYm1SYjZBQQ?oc=5",
+      "author": "",
+      "published": "2026-12-19T18:46:47+00:00",
+      "angle": "חדשות 13 מציין שהמתווה לא יגדיל את מספר המשרתים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "נוסח הפטור מגיוס שיעלה להצבעה - וחוות הדעת החריפה של האוצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rj1tasvbqe",
+      "author": "",
+      "published": "2026-12-19T18:40:22+00:00",
+      "angle": "ynet מתמקד בחוות הדעת החריפה של האוצר ובפרטים על הטיוטה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אגף התקציבים באוצר נגד מתווה הפטור מגיוס: \"יפגע בצורכי הביטחון ובכלכלה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tYU50aHN1bHJzQWJONHljTUxyMURaZ2VxUzVSRUdUN0t0UXVOYi1CcFFVYjVrSTZrYlJjVFpKR0Q5ZUJ5YURXakNXdzNPcVIzWEIwanJ0ZW9uMDFkTDBvSTRKZVpQRzdE?oc=5",
+      "author": "",
+      "published": "2026-12-19T18:31:36+00:00",
+      "angle": "כאן חדשות מדגיש את ההשלכות על צורכי הביטחון והכלכלה.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "משרד האוצר מזהיר: מתווה איזנקוט יגרום להפסד כפול",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mdVFabGJEd3dIUUV6aU83eFJRaGJja1hMT0hzZ09sWHNtdjhMcjFBOE9FdFNEVlYxWFF4WFJfQ2hnXzk2RF81SUx3dw?oc=5",
+      "author": "",
+      "published": "2026-12-19T18:50:00+00:00",
+      "angle": "בחדרי חרדים מתמקד בהפסד הכלכלי הצפוי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "משרד האוצר נגד חוק הפטור מגיוס: יחזיר הטבות של כ-36 אלף שקל בשנה ויפגע בגיוס החרדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22097893",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-19T18:40:17+00:00",
+      "angle": "ישראל היום מדגיש את ההשלכות על גיוס החרדים והטבות הכספיות.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "האוצר נגד מתווה הגיוס: לא יפחית את נטל המילואים - ויעלה מאות מיליארדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oSEpnTzRVajlqY3p2cVF6Y1R2cEZtT3NlWUtXQ0stM2lVM3NSdXd1dlRZeEFGZWZ2R3J2M3EwWHZhRWxEam9DMHJkSVFYM1NJRkh4RlVuc19kZF9aYnVUdnNoLUdBaWVh?oc=5",
+      "author": "",
+      "published": "2026-12-19T17:28:50+00:00",
+      "angle": "מקור ראשון מתמקד בהשלכות על נטל המילואים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T05:46",
+  "auto": true
+}

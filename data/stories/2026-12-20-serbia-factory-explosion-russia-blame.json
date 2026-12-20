@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-20-serbia-factory-explosion-russia-blame",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T05:12",
+  "title": "פיצוץ במפעל בסרביה: גורמים אמריקאים מייחסים זאת לרוסיה",
+  "tag": "חדשות בינלאומיות · סרביה",
+  "arena": "רוסיה ואוקראינה",
+  "summary_center": "פיצוץ במפעל TNT גדול בסרביה גבה את חייהם של לפחות 16 בני אדם ופצע יותר מ-1,700. גורמים בארה\"ב מעריכים כי שירות הביון הצבאי הרוסי (GRU) אחראי לפיצוץ.",
+  "summary_left": "הכתבות מציינות את האפשרות שמדובר במעשה חבלה וכי רוסיה עומדת מאחורי הפיצוץ, דבר שיחשב למתקפה חסרת תקדים בשנים האחרונות על מדינה אירופית שאינה אוקראינה.",
+  "summary_right": "הכתבות מציינות כי המודיעין האמריקני העריך שהפיצוצים הם תגובה לפעילות סרבית, אשר סיפקה אמצעי לחימה לאוקראינה דרך מתווכים אירופאים.",
+  "summary_center_frame": "הכתבות מתמקדות בהערכה של גורמי מודיעין בארה\"ב המייחסת את הפיצוץ לשירות הביון הרוסי, תוך ציטוט מקורות אמריקאיים וגורמים ממדינה בעלת ברית.",
+  "common": "כל המקורות מדווחים על הערכה של גורמי מודיעין בארה\"ב לפיה רוסיה עומדת מאחורי הפיצוץ במפעל בסרביה, ומציינים את מספר ההרוגים והפצועים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "סרביה",
+    "רוסיה",
+    "ארצות הברית",
+    "GRU (שירות המודיעין הצבאי של רוסיה)",
+    "אוקראינה",
+    "מפעל TNT בסרביה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 25,
+    "c": 50,
+    "r": 25,
+    "count": {
+      "left": 2,
+      "center": 4,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "ארה\"ב מאשימה מרגלי רוסיה בפיצוצים קטלניים במפעל סרבי",
+      "title_orig": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous",
+      "published": "2026-12-19T20:04:12+00:00",
+      "angle": "דיווח על הערכה אמריקנית לפיה שירות המודיעין הרוסי אחראי לפיצוץ.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "הערכת גורמי מודיעין בארה\"ב: רוסיה אחראית לפיצוץ במפעל הביטחוני בסרביה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/europe/2026-12-19/ty-article/.premium/000001a2-8f8b-d92c-a9e3-df8b6cd40000",
+      "author": "ניו יורק טיימס",
+      "published": "2026-12-19T18:30:46+00:00",
+      "angle": "הדגשת האפשרות שמדובר במעשה חבלה רוסית ומתקפה חסרת תקדים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "הפיצוץ במפעל הסרבי: בארה\"ב הגיעו למסקנה - רוסיה אחראית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400316",
+      "author": "",
+      "published": "2026-12-19T18:31:25+00:00",
+      "angle": "דיווח על הערכה אמריקנית לפיה שירות המודיעין הרוסי עומד מאחורי הפיצוצים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "גורמים בארה\"ב מעריכים: רוסיה עומדת מאחורי הפיצוצים במפעל חומרי הנפץ בסרביה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/europe/russia-blamed-serbia-explosives-factory-blasts",
+      "author": "i24NEWS",
+      "published": "2026-12-19T17:57:52+00:00",
+      "angle": "דיווח על הערכה אמריקנית לפיה שירות הביון הצבאי הרוסי עמד מאחורי הפיצוצים.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "הערכה בארה\"ב: רוסיה עומדת מאחורי הפיצוץ הקטלני בסרביה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hS3hOZkdxaC1CdFgwZEx2U29VSTJXQ01scXJlOVRSSG55cGUtUWRScFNKZUl4WkN6NXFxeHowQ1pjYVdxaFpteXRPVmFIM3FqYno3X1k1WXB6YXJ1SmtxNjdR?oc=5",
+      "author": "",
+      "published": "2026-12-19T18:28:55+00:00",
+      "angle": "דיווח על הערכה אמריקנית לפיה שירות המודיעין הרוסי אחראי לפיצוץ.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "בארה\"ב מעריכים: רוסיה עומדת מאחורי הפיצוץ הקטלני בבירת סרביה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sj11hyh4117g",
+      "author": "",
+      "published": "2026-12-19T18:20:52+00:00",
+      "angle": "דיווח על הערכה אמריקנית לפיה שירות המודיעין של צבא רוסיה אחראי לפיצוץ.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הערכה אמריקנית: רוסיה אחראית לפיצוצים הקטלניים בסרביה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YbmM0QVZ5VHdCZnpfRGpaay1xUDRVWm9xYWhGalMzZk8zX1cwNE5tNUNhMW5fUVctNzNVR0tFTVBZN3k2OGZ4T2ZWMA?oc=5",
+      "author": "",
+      "published": "2026-12-19T19:33:00+00:00",
+      "angle": "דיווח על הערכה אמריקנית לפיה שירות המודיעין הרוסי אחראי לפיצוצים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "המודיעין האמריקני: רוסיה עומדת מאחורי הפיצוץ הקטלני בסרביה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22098187",
+      "author": "נטע בר",
+      "published": "2026-12-19T17:56:02+00:00",
+      "angle": "דיווח על הערכה של הפנטגון לפיה שירות המודיעין הרוסי עומד מאחורי הפיצוץ.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T05:46",
+  "auto": true
+}

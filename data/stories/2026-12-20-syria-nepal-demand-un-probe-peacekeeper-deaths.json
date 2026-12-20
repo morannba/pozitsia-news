@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-20-syria-nepal-demand-un-probe-peacekeeper-deaths",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-20",
+  "created": "2026-12-20T03:56",
+  "title": "סוריה ונפאל דורשות חקירה עצמאית בנוגע להרג חיילי או״ם מירי ארטילרי",
+  "tag": "ביטחון · סוריה",
+  "arena": "סוריה",
+  "summary_center": "ארבעה אנשי כוח שמירת שלום מנפאל נהרגו מירי ארטילרי באזור החיץ שבין סוריה לרמת הגולן. סוריה ונפאל קראו לערוך חקירה עצמאית מטעם האו״ם בנוגע להרגם, בעוד ישראל לא התייחסה לדרישה באופן ישיר.",
+  "summary_left": "שר החוץ של נפאל פגש את עמיתו הסורי בדמשק וציין כי 'אנו מעריכים את מחויבות ממשלת ישראל אך מבקשים חקירה שתתנהל באו״ם'.",
+  "summary_right": "",
+  "summary_center_frame": "חדשות 13 מדווחות על הדרישה הסורית-נפאלית לחקירה עצמאית.",
+  "common": "כל המקורות מדווחים על דרישת סוריה ונפאל לחקירת האו״ם בנוגע להרג חיילי שמירת שלום.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "סוריה",
+    "נפאל",
+    "ישראל",
+    "צה\"ל",
+    "האו״ם",
+    "רמת הגולן"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 67,
+    "c": 33,
+    "r": 0,
+    "count": {
+      "left": 2,
+      "center": 1,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-8e69-d329-a1a6-bfebda890000/6c/d7/38f615364595b1a5b84ae01d3a81/539542.jpg?precrop=2200,1280,x0,y114&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e69-d329-a1a6-bfebda890000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "סוריה ונפאל דורשות חקירה עצמאית להרג ארבעת חיילי האו\"ם מירי צה\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e69-d329-a1a6-bfebda890000",
+      "author": "רויטרס",
+      "published": "2026-12-19T14:39:51+00:00",
+      "angle": "הכתבה מתמקדת בדרישה הסורית-נפאלית לחקירה עצמאית.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "סוריה ונפאל דורשות חקירת האו",
+      "title_orig": "Syria and Nepal Urge UN-Led Probe Into IDF Killing of Peacekeepers",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZ3c0V1NSNzlqYlFMVnZDQU40N054T0xET3lKaTdQUUVPTXNUZ1pPTjVSM1RFY1JNajBSM2lLUkVreVRzUEVRTWFYVVRKU2l1Q2lVdXgzaG1lblpLREJFX2s5ajJEQXRaY3ZkV2FtaThsd2Z3U3JQeVMyay1kZ1NfRFdseE9BaWM2bVVxRjdyaEZsSDU0RzdJb1I4TjZVcm9uUHJYdlUweEoxdWlvMnNMMFQzUndNYnRfSEpKWnJhbVR5NUtrYTFoUVNYdmpiN01IdjExa1VFdHVJZ2MzdGFhX25jR1lhX01STC1waHRIOGtuN3BnVXRqQVFReDMya0lSSlE?oc=5",
+      "author": "",
+      "published": "2026-12-19T14:22:00+00:00",
+      "angle": "הכתבה מדווחת על הדרישה הסורית-נפאלית לחקירה עצמאית.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "סוריה ונפאל דורשות חקירה עצמאית על הרג 4 חיילי האו\"ם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ISVhqMmdjaTVYa2w2ZzlkV2R2QXBpVm40WmZqQUg1d25ZX2RQdU1mMnNZT2FWbG1IVjNNNFpzM0czZ3ZfYjRHQTVnRVRVcHJYWFpFbjN0cXlSd3dXd21TSUpRN28tQkJZbXNsT3NhYVdIc254?oc=5",
+      "author": "",
+      "published": "2026-12-19T15:17:47+00:00",
+      "angle": "הכתבה מדווחת על הדרישה הסורית-נפאלית לחקירה עצמאית.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-20T05:46",
+  "auto": true
+}

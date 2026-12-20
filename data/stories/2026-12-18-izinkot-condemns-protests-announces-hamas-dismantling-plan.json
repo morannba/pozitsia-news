@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 42,
-    "r": 33,
+    "l": 23,
+    "c": 39,
+    "r": 38,
     "count": {
       "left": 3,
       "center": 5,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -169,10 +169,21 @@
       "published": "2026-12-17T19:50:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "יאיר גולן גינה את האלימות, אך שכח דבר אחד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019245-יאיר-גולן-גינה-את-האלימות-אך-שכח-דבר-אחד",
+      "author": "",
+      "published": "2026-12-18T07:49:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-18T20:00",
   "auto": true,
-  "updated_at": "2026-12-19T20:33",
-  "backfilled_at": "2026-12-19T20:33"
+  "updated_at": "2026-12-20T02:01",
+  "backfilled_at": "2026-12-20T02:01"
 }
