@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 60,
-    "c": 20,
-    "r": 20,
+    "l": 38,
+    "c": 37,
+    "r": 25,
     "count": {
       "left": 3,
-      "center": 1,
-      "right": 1
+      "center": 3,
+      "right": 2
     }
   },
   "image": {
@@ -92,10 +92,43 @@
       "published": "2026-12-19T15:30:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "הרצוג בפגישה עם שר החוץ של נפאל: \"ישראל לוקחת אחריות על התקרית בסוריה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2791035/",
+      "author": "",
+      "published": "2026-12-21T15:20:39+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "שר החוץ הנפאלי שישיר חנאל קרא בסוריה ל\"חקירה עצמאית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400254",
+      "author": "",
+      "published": "2026-12-19T14:37:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "סוריה מציעה לסייע לנפאל לדרוש צדק על מות שומרי השלום בגולן",
+      "title_orig": "Syria offers to help Nepal seek justice for peacekeepers killed in Golan Heights",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lTXBPUFl0WGZtS3A0RjUwQ2VfbjZoNDBWTVZPNzQwUTB2RTJ0WHJPelA1b1RjclVmRW5DcHROR19DaHJJR0xNZW1tQWtKamFGNm9aOVlNUEQ0SEhhNV9PM2hrcEVqT2pfSGd0aFJ1SVM5LWV6cE00cmpaTQ",
+      "author": "",
+      "published": "2026-12-19T14:24:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-21T14:36",
-  "backfilled_at": "2026-12-21T14:36"
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }

@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-21-izinkot-assisi-hamas-disarmament",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T18:43",
+  "title": "איזנקוט שוחח עם נשיא מצרים א-סיסי על פירוק יכולות חמאס",
+  "tag": "פוליטי · יחסים בינלאומיים",
+  "arena": "עזה",
+  "summary_center": "ראש הממשלה גדי איזנקוט שוחח עם נשיא מצרים עבד אל-פתאח א-סיסי. השניים דנו בהעמקת היחסים בין מדינותיהם, בפירוק יכולות חמאס ונטרול השפעת גורמים קיצוניים באזור.",
+  "summary_left": "הארץ הדגישה כי א־סיסי הזהיר מפני הסלמה צבאית בגדה המערבית וציין את חשיבות יישומה של תוכנית טראמפ לעזה, תוך אספקת סיוע הומניטרי.",
+  "summary_right": "",
+  "summary_center_frame": "ynet ו-i24NEWS סיפקו דיווח עובדתי על השיחה, תוך הדגשת הנושאים שעלו בה.",
+  "common": "כל המקורות מדווחים כי ראש הממשלה איזנקוט ונשיא מצרים א-סיסי שוחחו והביעו את רצונם להעמיק את היחסים בין מדינותיהם ולדון בפירוק יכולות חמאס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "עבד אל-פתאח א-סיסי",
+    "מצרים",
+    "ישראל",
+    "חמאס",
+    "הגדה המערבית"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 20,
+    "c": 80,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-9805-d9ee-afe3-9845c4040000/bf/13/b55274c04edea1d92e5c1ce0df76/547732.jpg?precrop=2400,1395,x0,y98&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9805-d9ee-afe3-9845c4040000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איזנקוט דן עם נשיא מצרים א־סיסי על פירוז הרצועה ופירוק חמאס מנשקו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9805-d9ee-afe3-9845c4040000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-21T09:55:14+00:00",
+      "angle": "הארץ התמקדו בהזהרה של א-סיסי מפני הסלמה בגדה והדגישו את נושא יישום תוכנית טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט שוחח עם א-סיסי: \"אינטרס משותף בפירוק יכולות חמאס\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rkdwfoiz7e",
+      "author": "",
+      "published": "2026-12-21T10:03:04+00:00",
+      "angle": "ynet סיקר את השיחה באופן עובדתי תוך ציון הנושאים העיקריים שעלו בה.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "רה\"מ איזנקוט שוחח עם נשיא מצרים א-סיסי: \"הדגישו את הצורך להדק את שיתוף הפעולה בין המדינות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-speaks-with-sisi-on-cooperation",
+      "author": "i24NEWS",
+      "published": "2026-12-21T10:00:53+00:00",
+      "angle": "i24NEWS הדגיש את הערכתו של איזנקוט למאמצי הנשיא המצרי.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ראש הממשלה איזנקוט שוחח עם נשיא מצרים א-סיסי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNDcyX2Y0Vm9tdjNNc1RzVmppMzhBNDZSYVpIam1Yc3c2MzNERGlMSnk4OExiSHdJU2RtUWNBVk1ldGM0SWFvWElTOUcydVZFSlM3cUtpU2hPZlpkajVYb1pHaTU5WXNtbnpmbGJfcy0wOGxLUkEzWkd5RFRib3huMzJn?oc=5",
+      "author": "",
+      "published": "2026-12-21T09:59:43+00:00",
+      "angle": "כאן חדשות סיפקו דיווח עובדתי על השיחה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "איזנקוט שוחח עם נשיא מצרים: \"דנו באינטרס המשותף בפירוז עזה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6N2lycklGMXlkNEJXRVBQNHdTejJqckxjU3lyNFZLMVFUdEViRGh3YUhlY29XOWV6ZXZwRVBOX3ZqUmQ1SU9jaVhZUElKdVczNU1NSHpjM3NWdldmQjlVVUplQWRtU2xmeGYzMXIxN2VoT3JQd0E?oc=5",
+      "author": "",
+      "published": "2026-12-21T09:56:25+00:00",
+      "angle": "חדשות 13 סיקרו את האירוע באופן עובדתי תוך התמקדות בנושא הפירוז.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T18:49",
+  "auto": true
+}

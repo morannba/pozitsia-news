@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 31,
-    "c": 44,
-    "r": 25,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
       "left": 5,
       "center": 7,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -213,10 +213,21 @@
       "published": "2026-12-20T23:32:48+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "ירי קטלני התרחש לאחר שראש חיזבאללה דרש גירוש שליח אמריקאי: 'נגע בלבנון'",
+      "title_orig": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
+      "author": "",
+      "published": "2026-12-21T03:08:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
   "auto": true,
-  "updated_at": "2026-12-21T14:36",
-  "backfilled_at": "2026-12-21T14:36"
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }

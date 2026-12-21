@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-21-court-complex-for-october-7-attackers",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T18:44",
+  "title": "החלה הקמת מתחם מיוחד להעמדת מחבלי 7 באוקטובר לדין",
+  "tag": "משפט · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "משרד הביטחון וצה\"ל החלו בעבודות להקמת מתחם בתי משפט מיוחד בעטרות שבירושלים, שישמש להעמדתם לדין של מחבלי 7 באוקטובר. המתחם יכלול אזור לנפגעי העבירה.",
+  "summary_left": "",
+  "summary_right": "משרד הביטחון וצה\"ל החלו בעבודות להקמת המתחם, בהתאם להחלטת הממשלה ולחקיקה שאושרה בכנסת.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על תחילת העבודות להקמת מתחם בתי המשפט בעטרות, שמיועד להעמדת מחבלי 7 באוקטובר לדין.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "משרד הביטחון",
+    "צה\"ל",
+    "עטרות",
+    "בארי",
+    "ניר עוז",
+    "הנובה"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/HkWyR28ZXx/HkWyR28ZXx_0_0_850_479_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/s1zje38wqg"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "יותר מ-3 שנים אחרי הטבח: החלה הקמת ביהמ\"ש המיוחד, להעמדתם לדין של מחבלי 7/10",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1zje38wqg",
+      "author": "",
+      "published": "2026-12-21T14:44:49+00:00",
+      "angle": "ynet מתמקד במספר המחבלים הצפויים לעמוד לדין וחלוקת המשפטים לפי זירות הטבח.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "משרד הביטחון החל בהקמת מתחם בתי המשפט שישמש להעמדתם לדין של מחבלי 7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Sc21sS0o5Yld5OE9JRjdHaWpWT0l4eWFZU21DdG8zenhpZlptR3YzelVISkprX1o3V3dxa0l6dHg3LU9aeWtHNjd1N1JyYjBNeE8yOEdWa25MdTcxYm9kNEJiRWdqVDRWZ2VGSDZR?oc=5",
+      "author": "",
+      "published": "2026-12-21T07:54:51+00:00",
+      "angle": "כאן חדשות מתאר את תחילת העבודות להקמת המתחם באופן עובדתי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "יותר משלוש שנים אחרי הטבח: החלה הקמת בית הדין המיוחד למחבלי הנוחבה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22112412",
+      "author": "לילך שובל",
+      "published": "2026-12-21T14:36:55+00:00",
+      "angle": "ישראל היום מדגישה את ההיערכות הלוגיסטית והארגונית הנלווית להקמת המתחם.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "החלו עבודות להקמת בית משפט להעמדת פושעי 7 באוקטובר לדין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2791010/",
+      "author": "מערכת JDN",
+      "published": "2026-12-21T14:23:10+00:00",
+      "angle": "JDN מתאר את תחילת העבודות באופן עובדתי.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T18:49",
+  "auto": true
+}

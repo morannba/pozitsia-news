@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 30,
-    "c": 50,
-    "r": 20,
+    "l": 36,
+    "c": 46,
+    "r": 18,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 5,
       "right": 2
     }
@@ -147,10 +147,21 @@
       "published": "2026-12-19T18:57:36+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "רוסיה דוחה קשרים לפיצוץ בסרביה בעוד חוקרים אירופיים פותחים בחקירה",
+      "title_orig": "Russia rejects links to Serbia blast as EU investigators launch probe",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUmgtQmVGUG1wQS1rTjFUVDQxRU15c2w0Tjh5Wm1XaDZDYWVDVkpsV21mVXNZbmZZRE1DR0tXX2xSS0R5VzVjM3ROQnRTZkYtb1dsWHVSWXoweUNTNjRmb3c4R3VvQ2Q5Wm96eEtUV1ZsTFZfTUx1bDNXNE4zbDFIU1ZLT2hMcE9ZTkpXblU5cTdXdEtsNFR5WGg3RXdKVGEweDNoRlRBNGtNbVJDU3VUetIBtgFBVV95cUxNMF9SYmp5ZERvVGlTSk45eEtFckMzU0FOdGpWcmxDaFVva3NRNVlzcnpqbU5JTkpyMDZ3RXpsMUxUcW5UYW84bEt2bTNGQVlLbjN6aXFDQzdKTVZmaVZZTFZsRVpPNmRqSDdLT2g5OTFXdnB0MG5ZSDIyLUdORHVmaFQxM0FMa2ZMaFByQkQwTWlYSGx5ZHdWR2haRGhWZktjaEJ5aHVCTUR1TjVTcVJTMmh2UEpuZw",
+      "author": "",
+      "published": "2026-12-21T14:37:51+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-20T10:57",
-  "backfilled_at": "2026-12-21T14:36"
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }

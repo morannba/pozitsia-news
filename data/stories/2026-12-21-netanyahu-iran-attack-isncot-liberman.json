@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-21-netanyahu-iran-attack-isncot-liberman",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T18:41",
+  "title": "נתניהו: הורה על תקיפה באיראן, איזנקוט וליברמן ביטלו",
+  "tag": "פוליטי · ביטחון",
+  "arena": "איראן",
+  "summary_center": "ראש האופוזיציה בנימין נתניהו טוען כי הורה יחד עם ישראל כץ להיערך לתקיפה באיראן, אך גדי איזנקוט ואביגדור ליברמן ביטלו את ההיערכות. איזנקוט דחה את הטענה וכינה אותה שקרים וכזבים.",
+  "summary_left": "מקורות השמאל מדווחים על טענת נתניהו, אך מדגישים את הכחשת הטענה מצד גדי איזנקוט. הכתבות מתמקדות בהאשמות הדדיות בין הצדדים.",
+  "summary_right": "מקורות הימין מציגים את הטענות של נתניהו כגילוי חשוב, תוך שימת דגש על כך שההיערכות לתקיפה בוטלה לאחר החלפת הממשלה. הכתבות מדגישות את ההאשמות כלפי איזנקוט וליברמן.",
+  "summary_center_frame": "מקורות המרכז מדווחים על הטענות של נתניהו, תוך ציטוט תגובתו הנחרצת של איזנקוט. הכתבות מתמקדות בהאשמות הדדיות ובפרטים לגבי התקופה שבה אמורה הייתה להתבצע התקיפה.",
+  "common": "כל המקורות מדווחים על הטענה של נתניהו לפיה הורה על היערכות לתקיפה באיראן, ועל הכחשת הטענה מצד איזנקוט.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בנימין נתניהו",
+    "גדי איזנקוט",
+    "אביגדור ליברמן",
+    "ישראל כץ",
+    "ממשלת ישראל",
+    "איראן"
+  ],
+  "disagreement": 8,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/5858595748826517683-1-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/714109/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "נתניהו: \"איזנקוט וליברמן ביטלו תקיפה באיראן שעליה הוריתי\"; מפלגת ישר: \"שקרים וכזבים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/714109/",
+      "author": "",
+      "published": "2026-12-21T13:36:15+00:00",
+      "angle": "הכתבה מתמקדת בהצהרות של נתניהו ובתגובתו של איזנקוט.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "נתניהו טען כי יום לפני השבעת הממשלה הורה להיערך לתקוף באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-98ad-d8db-a7f3-99ed610e0000",
+      "author": "נעה שפיגל",
+      "published": "2026-12-21T13:09:18+00:00",
+      "angle": "הכתבה מציגה את הטענה כחלק מהמאבק הפוליטי בין נתניהו לבין הממשלה הנוכחית.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "נתניהו: איזנקוט וליברמן ביטלו תקיפה באיראן. רה\"מ: \"הוא משקר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83eWsxUXE5eThYUzdLY3Q2Y3BaNnhpamt6b1EzWTdrS2t5RHJwRlhYMUFhUGp1bDlwQVVSMUFiVFdZODlDUXBlMm45eld2WF9NaE10dXpPSElScmIyWm5tWDYyQjdoWlF2RGxHQ2N0ekQ?oc=5",
+      "author": "",
+      "published": "2026-12-21T13:17:48+00:00",
+      "angle": "הכתבה מדווחת על הטענות בצורה עובדתית, תוך ציטוט של הצדדים.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "נתניהו: נערכנו לתקיפה באיראן, אך איזנקוט וליברמן ביטלו אותה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sR0s4bEFRQm9henlMQm9oOThEbEgtN0ZJRzNuZEl5T1VRU2RTVm9UcGtPdE9FVndKaW8tZWNTUldpVTVMRWlBRGNrTTdwUWFzcnQxVUhJSXdZQV9uU3RHcDZlRGp5OW8?oc=5",
+      "author": "",
+      "published": "2026-12-21T13:12:03+00:00",
+      "angle": "הכתבה מציגה את הטענה כחלק מהמאבק הפוליטי בין נתניהו לבין הממשלה הנוכחית.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "נתניהו טען שרה\"מ ביטל תקיפה באיראן. איזנקוט: \"הוא משקר כמו שהוא נושם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bkj01olbxx",
+      "author": "",
+      "published": "2026-12-21T13:10:34+00:00",
+      "angle": "הכתבה מציגה את הטענה כחלק מהמאבק הפוליטי בין נתניהו לבין הממשלה הנוכחית.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נתניהו חושף: \"לפני 12 יום הוריתי לתקוף באיראן – והם ביטלו בחופזה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/general/netanyahu-iran-strike-eisenkot-liberman",
+      "author": "כיכר השבת",
+      "published": "2026-12-21T13:22:09+00:00",
+      "angle": "הכתבה מדגישה את ההאשמות של נתניהו כלפי איזנקוט וליברמן ומציגה אותן כביטול חפוז.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "נתניהו חושף: \"הוריתי להיערך לתקיפה מיידית באיראן - איזנקוט וליברמן ביטלו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zdUVtTnBtU0tKZWtFTk1McF9nOHVreWJvU2VnQlg1SEk4MGV1Qko1SnpoYkN5eFd1YkdiUk1nbDdzUG5VSi1fNWpWbw?oc=5",
+      "author": "",
+      "published": "2026-12-21T13:20:00+00:00",
+      "angle": "הכתבה מדגישה את ההאשמות של נתניהו כלפי איזנקוט וליברמן ומציגה אותן כביטול חפוז.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "נתניהו חושף: \"היינו צריכים להיות אחרי תקיפה עצימה באיראן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019477-נתניהו-היינו-צריכים-להיות-אחרי-תקיפה",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-21T13:15:08+00:00",
+      "angle": "הכתבה מציגה את הטענה כחלק מהמאבק הפוליטי בין נתניהו לבין הממשלה הנוכחית.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T18:49",
+  "auto": true
+}

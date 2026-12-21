@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-21-eisenkot-hamas-disarmament-peace-council",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T18:47",
+  "title": "איזנקוט התחייב לפירוק חמאס בחודשים הקרובים בפגישה עם מועצת השלום",
+  "tag": "פוליטיקה · ביטחון",
+  "arena": "עזה",
+  "summary_center": "ראש הממשלה גדי איזנקוט אמר לבכירי מועצת השלום כי הממשלה מחויבת לפירוק חמאס בחודשים הקרובים. הוא הדגיש את הצורך בקבלת החלטות בנושא כבר בחודשים הקרובים, וציין שהדבר מקביל להתחייבויות של ממשלות קודמות במסגרת תוכנית 20 הנקודות של טראמפ ושארם א־שייח'. בפגישה השתתפו ניקולאי מלדנוב וטוני בלייר.",
+  "summary_left": "הארץ מדווח כי איזנקוט חזר בו מהערכה קודמת שאמר, לפיה יפרק את הארגון מנשקו בתוך 18 חודשים. Haaretz English מציין שהצהרה זו התלוותה לכוונות 'לנטרל' את החמאס.",
+  "summary_right": "ישראל היום הדגישה כי איזנקוט הבהיר שמדובר במשימה דחופה, שתדרוש יוזמה וקבלת החלטות כבר בחודשים הקרובים, בעקבות אירועי 7 באוקטובר. הוא גם ציין את הצורך לכבד התחייבויות קודמות של הממשלה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על הפגישה בין איזנקוט לבכירי מועצת השלום ועל מחויבותו לפירוק חמאס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "מועצת השלום",
+    "חמאס",
+    "ניקולאי מלדנוב",
+    "טוני בלייר",
+    "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 67,
+    "c": 0,
+    "r": 33,
+    "count": {
+      "left": 2,
+      "center": 0,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-9858-d738-adb7-fe7aed800000/ec/9f/85df074942d7a0d03989da27f4d2/01cf814c-44ff-4e32-af07-cedb4bbb82ce.jfif?precrop=5120,2977,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9858-d738-adb7-fe7aed800000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איזנקוט לבכירי מועצת השלום: מחויבים לפירוק חמאס כבר בחודשים הקרובים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9858-d738-adb7-fe7aed800000",
+      "author": "ליזה רוזובסקי",
+      "published": "2026-12-21T11:37:37+00:00",
+      "angle": "הכתבה מתמקדת בסתירה לכאורה בין הצהרתו הנוכחית של איזנקוט להבטחות קודמות.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "אייזנקוט אמר לוועדת השלום: מטרתו לנטרל את החמאס בחודשים הקרובים",
+      "title_orig": "Eisenkot Tells Board of Peace He Aims to Disarm Hamas in Coming Months",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWVA3cndPNFJYVHJTOWRSbU9CZ2dHTTFDTEJGUk5zTGNvUWNEQXlkdjlPY3VhWTdoQWJxSlppMlBCNmIxRmxsbFdFSUd4ZU0tTTZkVjR6eFBlUkEwMXhlVVFhdDhldnVKeWxyZkFlLVYwNEIyNzlrbjNfVjBXN1E4SFA2YWVGQ0R5VEdkdzdXb2VVYUNnUzMzakMxUEkyTDcxRUIyMVgtdWNQalN3SzVXejRSb0MyeTAxVU81a2ZOUkwta092T2pRY0lUVDkyTUpZSlhtYTRXaEY4TjdCN1ZpR2Exd3Y2NUVkRDY2LWYwSHIycUFWcldCd2Ryem5UdFAwQXJ4a2tpRWp3UFlvZWQxV0ZrUmVqM2RZaHc?oc=5",
+      "author": "",
+      "published": "2026-12-21T14:21:00+00:00",
+      "angle": "הכתבה מתמקדת בהצהרה של איזנקוט על כוונה לנטרל את החמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט לבכירי מועצת השלום: נכבד את התחייבויות הממשלה הקודמת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/21391172",
+      "author": "שירית אביטן כהן",
+      "published": "2026-12-21T11:28:27+00:00",
+      "angle": "הכתבה מדגישה את ההתחייבות לכבד התחייבויות קודמות של הממשלה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T18:49",
+  "auto": true
+}

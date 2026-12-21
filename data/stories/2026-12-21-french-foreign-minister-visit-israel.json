@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
+    "l": 8,
     "c": 50,
-    "r": 38,
+    "r": 42,
     "count": {
       "left": 1,
-      "center": 4,
-      "right": 3
+      "center": 6,
+      "right": 5
     }
   },
   "image": {
@@ -125,10 +125,54 @@
       "published": "2026-12-20T15:06:27+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "שר החוץ הצרפתי התעמת עם פ officialsישראלים סביב כניסתו לעזה",
+      "title_orig": "'I'm not getting out of the car': French FM clashes with Israeli officials over entry to Gaza",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
+      "author": "",
+      "published": "2026-12-21T14:17:33+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "שר החוץ הצרפתי נכנס לעזה: 'הסגר של תקופת נתניהו בוטל'",
+      "title_orig": "French FM briefly enters Gaza, says Netanyahu-era ‘blockade’ lifted",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/french-fm-briefly-enters-gaza-says-netanyahu-era-blockade-lifted",
+      "author": "JNS Staff",
+      "published": "2026-12-21T14:01:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "שר החוץ הצרפתי נכנס לזמן קצר לעזה",
+      "title_orig": "French foreign minister Barrot briefly enters Gaza",
+      "lang": "en",
+      "link": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
+      "author": "FRANCE24",
+      "published": "2026-12-21T13:29:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "שר החוץ הצרפתי טוען שההסגר הישראלי על עזה 'בוטל'",
+      "title_orig": "French FM enters Gaza and claims Netanyahu’s blockade 'has been lifted'",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0RaR3JDRE5SZHFVM0F1aXZDQ0U1bUVjRTlpUmxlOU4zeVljMGd4ZHhkcnVieDRyck9DN010bk4tZ1FaMDQ2b1c5Q3g3SFlMb2hpRlpKcUY2dmRLU09wRDJNemJFX2ZWY3lGWC1wMlR1UU9EWVB5Y1FsYUI2RDhnY3hqTHpVeGRQSGZMYzlmNmZoN3N2Wms4SlpXdnJjOVVuTGxnc0pYSE1FS0NBRVV1dA?oc=5",
+      "author": "",
+      "published": "2026-12-21T13:17:40+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T06:02",
   "auto": true,
-  "updated_at": "2026-12-21T14:36",
-  "backfilled_at": "2026-12-21T14:36"
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }

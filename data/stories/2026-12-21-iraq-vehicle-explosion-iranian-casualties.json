@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-21-iraq-vehicle-explosion-iranian-casualties",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T18:45",
+  "title": "פיצוץ רכב בעיראק: ארבעה הרוגים, בהם אזרחים ואנשי מיליציות איראניים",
+  "tag": "ביטחון · עיראק · איראן",
+  "arena": "המפרץ",
+  "summary_center": "פיצוץ רכב שאירע בעיראק, באזור הכביש המחבר בין בגדאד לבסרה, גבה מספר הרוגים. לפי דיווחים, בין ההרוגים שני אזרחים איראנים ומפקד במיליציות פרו-איראניות עיראקיות. נבדקת האפשרות שהרכב הותקף מהאוויר.",
+  "summary_left": "מקורות שמאל מציינים כי בכיר איראני איים בתגובה באמצעות טילים, ולא רק נגד ישראל, בעקבות מותו של מומחה בחברת טכנולוגיה בפיצוץ רכב ליד טהראן.",
+  "summary_right": "מקורות ימין מציינים כי ערוצים המזוהים עם מיליציות פרו-איראניות טוענים שהתקיפה בוצעה באמצעות כטב\"ם אמריקני.",
+  "summary_center_frame": "מקורות המרכז מדווחים על שני הרוגים בלבד, בניגוד למקורות אחרים",
+  "common": "כל המקורות מסכימים כי האירוע הוא פיצוץ רכב בעיראק שגרם למספר הרוגים.",
+  "dispute": "ישנה מחלוקת לגבי מספר ההרוגים: חלק מהמקורות מדווחים על ארבעה הרוגים, ואחרים רק שני הרוגים. בנוסף, קיימת מחלוקת סביב זהות הגורם לפיצוץ.",
+  "entities": [
+    "בגדאד",
+    "בצרה",
+    "טהראן",
+    "אל-חשד א-שעבי",
+    "סקיי ניוז בערבית",
+    "אל ערביה"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 17,
+    "c": 16,
+    "r": 67,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-9963-d4c9-a3ef-9d73a4a60000/9c/0c/ec9c9a4745dcba2282ac9141493a/whatsapp-image-2026-12-21-at-18-19-42.jpeg?precrop=604,351,x0,y35&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "דיווחים: ארבעה נהרגו בפיצוץ רכב בעיראק, בהם איראנים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000",
+      "author": "הארץ",
+      "published": "2026-12-21T16:16:14+00:00",
+      "angle": "מציג את האירוע כחלק מרצף אירועים הכולל חיסול של מומחה טכנולוגיה באיראן ואיום מצד בכיר איראני.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "חיסול מסתורי נוסף: דיווח סעודי - 2 איראנים נהרגו בתקיפת רכב בעיראק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401086",
+      "author": "",
+      "published": "2026-12-21T16:15:16+00:00",
+      "angle": "מתמקד באופי המסתורי של האירוע ובחיסולים קודמים.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "דיווח: ארבעה הרוגים בתקיפת רכב בדרום עיראק – בהם שני אזרחים איראנים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/arab-news/iraq-vehicle-strike-four-killed-iranians",
+      "author": "כיכר השבת",
+      "published": "2026-12-21T16:21:21+00:00",
+      "angle": "מציין טענות לפיהן התקיפה בוצעה באמצעות כטב\"ם אמריקני ומדגיש פער בין הנתונים הרשמיים לדיווחים.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "דיווחים: שני איראנים נהרגו בפיצוץ רכב בעיראק",
+      "title_orig": "Reports: Two Iranians killed in vehicle explosion in Iraq",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701074",
+      "author": "",
+      "published": "2026-12-21T16:11:41+00:00",
+      "angle": "מציג את האירוע כתוצאה אפשרית של תקיפה אמריקנית.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "דיווח בעיראק: שני איראנים נהרגו בפיצוץ רכב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147054",
+      "author": "",
+      "published": "2026-12-21T16:10:07+00:00",
+      "angle": "מתמקד בגרסת המיליציות הפרו-איראניות לפיה התקיפה בוצעה באמצעות כטב\"ם אמריקני.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "דיווח: שני איראנים חוסלו בתקיפה אמריקנית בעיראק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113325",
+      "author": "נטע בר",
+      "published": "2026-12-21T16:07:27+00:00",
+      "angle": "מציג את האירוע כתוצאה של תקיפה אמריקנית ומתייחס למתיחות בין הממשלה העיראקית למיליציה 'גדודי חיזבאללה'.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T18:49",
+  "auto": true
+}

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
+    "l": 18,
     "c": 37,
-    "r": 38,
+    "r": 45,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -125,8 +125,43 @@
       "published": "2026-12-21T07:32:10+00:00",
       "angle": "דיווח על רמת האיום הגבוהה ביותר ועל מעטפת ההגנה סביב השר.",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "\"איומים ממשיים ברצח\": רמת האבטחה על השר יאיר גולן תוגברה משמעותית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/criminal/yair-golan-threat-level-highest-security-increased",
+      "author": "",
+      "published": "2026-12-21T07:27:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איומי רצח, \"פולסא דנורא\" והצתה מול הבית: האבטחה על יאיר גולן הועלתה לרמה הגבוהה ביותר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xZlZ1ZENHUllGTWtkSlc1di14RHFNWnFMbDZuVjVha1FXUVh0SFJZa1VsVHJ0Zm1meExWVVdjNWVjN2JjaDNwTW4yTQ",
+      "author": "",
+      "published": "2026-12-21T07:31:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "בצל האיומים: תגבור משמעותי לאבטחה של יאיר גולן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019429-בצל-האיומים-תגבור-משמעותי-לאבטחה-של-יאיר",
+      "author": "",
+      "published": "2026-12-21T07:30:13+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T14:41",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }

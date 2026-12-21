@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 14,
-    "c": 57,
-    "r": 29,
+    "l": 20,
+    "c": 50,
+    "r": 30,
     "count": {
-      "left": 1,
-      "center": 4,
-      "right": 2
+      "left": 2,
+      "center": 5,
+      "right": 3
     }
   },
   "image": {
@@ -114,8 +114,43 @@
       "published": "2026-12-20T15:02:42+00:00",
       "angle": "מקור ראשון מתאר את המינויים כ'הכוורת של איזנקוט'.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "רונן מנליס ימונה לראש הסגל של איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxN2ltSWR1SkZaSW9ObmNQNHNCTVZqSU1Rd0xyV1VJQWxZNU5oVkdPbFpueFJkcDFsZXBnSDBMblNUd3lyQ3NKb1N0QQ",
+      "author": "",
+      "published": "2026-12-20T16:32:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "איזנקוט הודיע על שורת מינויים בלשכתו: רונן מנליס ימונה לראש הסגל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713924/",
+      "author": "",
+      "published": "2026-12-20T16:36:46+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "לשכת רה\"מ הכריזה על שורת מינויים: רונן מנליס יהיה ראש הסגל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rkf6mybw7e",
+      "author": "",
+      "published": "2026-12-20T16:31:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T14:41",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }

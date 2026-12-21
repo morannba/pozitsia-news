@@ -23,12 +23,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 13,
-    "c": 47,
-    "r": 40,
+    "l": 12,
+    "c": 50,
+    "r": 38,
     "count": {
       "left": 2,
-      "center": 7,
+      "center": 8,
       "right": 6
     }
   },
@@ -202,10 +202,21 @@
       "published": "2026-12-19T19:05:06+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "אושר סופית: הכנסת ביטלה את חוק התקשורת ברוב של 58 מול 42",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SMmppb2paTGItblFQLXJRMWJ1ZWpfY3BpaGs4YXlpUEloamI1UDJGSFZscWl1Z1ZZcTBnV25fdkd5Y05hWUxPZHZKQzFZdVIzS294U0hjdUItdVYwdW5GeGtn",
+      "author": "",
+      "published": "2026-12-17T23:31:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T11:02",
   "auto": true,
-  "updated_at": "2026-12-21T14:36",
-  "backfilled_at": "2026-12-21T14:36"
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }

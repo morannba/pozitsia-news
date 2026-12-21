@@ -1,5 +1,301 @@
 [
  {
+  "id": "2026-12-21-eisenkot-hamas-disarmament-peace-council",
+  "date": "2026-12-21",
+  "url": "https://pozitsia.co.il/story/2026-12-21-eisenkot-hamas-disarmament-peace-council.html",
+  "title": "איזנקוט התחייב לפירוק חמאס בחודשים הקרובים בפגישה עם מועצת השלום",
+  "tag": "פוליטיקה · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "מועצת השלום",
+   "חמאס",
+   "ניקולאי מלדנוב",
+   "טוני בלייר",
+   "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 1
+  },
+  "summary": "ראש הממשלה גדי איזנקוט אמר לבכירי מועצת השלום כי הממשלה מחויבת לפירוק חמאס בחודשים הקרובים. הוא הדגיש את הצורך בקבלת החלטות בנושא כבר בחודשים הקרובים, וציין שהדבר מקביל להתחייבויות של ממשלות קודמות במסגרת תוכנית 20 הנקודות של טראמפ ושארם א־שייח'. בפגישה השתתפו ניקולאי מלדנוב וטוני בלייר.",
+  "frames": {
+   "left": "הארץ מדווח כי איזנקוט חזר בו מהערכה קודמת שאמר, לפיה יפרק את הארגון מנשקו בתוך 18 חודשים. Haaretz English מציין שהצהרה זו התלוותה לכוונות 'לנטרל' את החמאס.",
+   "right": "ישראל היום הדגישה כי איזנקוט הבהיר שמדובר במשימה דחופה, שתדרוש יוזמה וקבלת החלטות כבר בחודשים הקרובים, בעקבות אירועי 7 באוקטובר. הוא גם ציין את הצורך לכבד התחייבויות קודמות של הממשלה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9858-d738-adb7-fe7aed800000",
+    "published": "2026-12-21T11:37:37+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWVA3cndPNFJYVHJTOWRSbU9CZ2dHTTFDTEJGUk5zTGNvUWNEQXlkdjlPY3VhWTdoQWJxSlppMlBCNmIxRmxsbFdFSUd4ZU0tTTZkVjR6eFBlUkEwMXhlVVFhdDhldnVKeWxyZkFlLVYwNEIyNzlrbjNfVjBXN1E4SFA2YWVGQ0R5VEdkdzdXb2VVYUNnUzMzakMxUEkyTDcxRUIyMVgtdWNQalN3SzVXejRSb0MyeTAxVU81a2ZOUkwta092T2pRY0lUVDkyTUpZSlhtYTRXaEY4TjdCN1ZpR2Exd3Y2NUVkRDY2LWYwSHIycUFWcldCd2Ryem5UdFAwQXJ4a2tpRWp3UFlvZWQxV0ZrUmVqM2RZaHc?oc=5",
+    "published": "2026-12-21T14:21:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/21391172",
+    "published": "2026-12-21T11:28:27+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-iraq-vehicle-explosion-iranian-casualties",
+  "date": "2026-12-21",
+  "url": "https://pozitsia.co.il/story/2026-12-21-iraq-vehicle-explosion-iranian-casualties.html",
+  "title": "פיצוץ רכב בעיראק: ארבעה הרוגים, בהם אזרחים ואנשי מיליציות איראניים",
+  "tag": "ביטחון · עיראק · איראן",
+  "entities": [
+   "בגדאד",
+   "בצרה",
+   "טהראן",
+   "אל-חשד א-שעבי",
+   "סקיי ניוז בערבית",
+   "אל ערביה"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "פיצוץ רכב שאירע בעיראק, באזור הכביש המחבר בין בגדאד לבסרה, גבה מספר הרוגים. לפי דיווחים, בין ההרוגים שני אזרחים איראנים ומפקד במיליציות פרו-איראניות עיראקיות. נבדקת האפשרות שהרכב הותקף מהאוויר.",
+  "frames": {
+   "left": "מקורות שמאל מציינים כי בכיר איראני איים בתגובה באמצעות טילים, ולא רק נגד ישראל, בעקבות מותו של מומחה בחברת טכנולוגיה בפיצוץ רכב ליד טהראן.",
+   "right": "מקורות ימין מציינים כי ערוצים המזוהים עם מיליציות פרו-איראניות טוענים שהתקיפה בוצעה באמצעות כטב\"ם אמריקני."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000",
+    "published": "2026-12-21T16:16:14+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401086",
+    "published": "2026-12-21T16:15:16+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/arab-news/iraq-vehicle-strike-four-killed-iranians",
+    "published": "2026-12-21T16:21:21+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701074",
+    "published": "2026-12-21T16:11:41+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147054",
+    "published": "2026-12-21T16:10:07+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113325",
+    "published": "2026-12-21T16:07:27+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-court-complex-for-october-7-attackers",
+  "date": "2026-12-21",
+  "url": "https://pozitsia.co.il/story/2026-12-21-court-complex-for-october-7-attackers.html",
+  "title": "החלה הקמת מתחם מיוחד להעמדת מחבלי 7 באוקטובר לדין",
+  "tag": "משפט · ביטחון",
+  "entities": [
+   "משרד הביטחון",
+   "צה\"ל",
+   "עטרות",
+   "בארי",
+   "ניר עוז",
+   "הנובה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "משרד הביטחון וצה\"ל החלו בעבודות להקמת מתחם בתי משפט מיוחד בעטרות שבירושלים, שישמש להעמדתם לדין של מחבלי 7 באוקטובר. המתחם יכלול אזור לנפגעי העבירה.",
+  "frames": {
+   "left": "",
+   "right": "משרד הביטחון וצה\"ל החלו בעבודות להקמת המתחם, בהתאם להחלטת הממשלה ולחקיקה שאושרה בכנסת."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1zje38wqg",
+    "published": "2026-12-21T14:44:49+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Sc21sS0o5Yld5OE9JRjdHaWpWT0l4eWFZU21DdG8zenhpZlptR3YzelVISkprX1o3V3dxa0l6dHg3LU9aeWtHNjd1N1JyYjBNeE8yOEdWa25MdTcxYm9kNEJiRWdqVDRWZ2VGSDZR?oc=5",
+    "published": "2026-12-21T07:54:51+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22112412",
+    "published": "2026-12-21T14:36:55+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2791010/",
+    "published": "2026-12-21T14:23:10+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-izinkot-assisi-hamas-disarmament",
+  "date": "2026-12-21",
+  "url": "https://pozitsia.co.il/story/2026-12-21-izinkot-assisi-hamas-disarmament.html",
+  "title": "איזנקוט שוחח עם נשיא מצרים א-סיסי על פירוק יכולות חמאס",
+  "tag": "פוליטי · יחסים בינלאומיים",
+  "entities": [
+   "גדי איזנקוט",
+   "עבד אל-פתאח א-סיסי",
+   "מצרים",
+   "ישראל",
+   "חמאס",
+   "הגדה המערבית"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 0
+  },
+  "summary": "ראש הממשלה גדי איזנקוט שוחח עם נשיא מצרים עבד אל-פתאח א-סיסי. השניים דנו בהעמקת היחסים בין מדינותיהם, בפירוק יכולות חמאס ונטרול השפעת גורמים קיצוניים באזור.",
+  "frames": {
+   "left": "הארץ הדגישה כי א־סיסי הזהיר מפני הסלמה צבאית בגדה המערבית וציין את חשיבות יישומה של תוכנית טראמפ לעזה, תוך אספקת סיוע הומניטרי.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9805-d9ee-afe3-9845c4040000",
+    "published": "2026-12-21T09:55:14+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkdwfoiz7e",
+    "published": "2026-12-21T10:03:04+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-speaks-with-sisi-on-cooperation",
+    "published": "2026-12-21T10:00:53+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNDcyX2Y0Vm9tdjNNc1RzVmppMzhBNDZSYVpIam1Yc3c2MzNERGlMSnk4OExiSHdJU2RtUWNBVk1ldGM0SWFvWElTOUcydVZFSlM3cUtpU2hPZlpkajVYb1pHaTU5WXNtbnpmbGJfcy0wOGxLUkEzWkd5RFRib3huMzJn?oc=5",
+    "published": "2026-12-21T09:59:43+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6N2lycklGMXlkNEJXRVBQNHdTejJqckxjU3lyNFZLMVFUdEViRGh3YUhlY29XOWV6ZXZwRVBOX3ZqUmQ1SU9jaVhZUElKdVczNU1NSHpjM3NWdldmQjlVVUplQWRtU2xmeGYzMXIxN2VoT3JQd0E?oc=5",
+    "published": "2026-12-21T09:56:25+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-netanyahu-iran-attack-isncot-liberman",
+  "date": "2026-12-21",
+  "url": "https://pozitsia.co.il/story/2026-12-21-netanyahu-iran-attack-isncot-liberman.html",
+  "title": "נתניהו: הורה על תקיפה באיראן, איזנקוט וליברמן ביטלו",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "אביגדור ליברמן",
+   "ישראל כץ",
+   "ממשלת ישראל",
+   "איראן"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "ראש האופוזיציה בנימין נתניהו טוען כי הורה יחד עם ישראל כץ להיערך לתקיפה באיראן, אך גדי איזנקוט ואביגדור ליברמן ביטלו את ההיערכות. איזנקוט דחה את הטענה וכינה אותה שקרים וכזבים.",
+  "frames": {
+   "left": "מקורות השמאל מדווחים על טענת נתניהו, אך מדגישים את הכחשת הטענה מצד גדי איזנקוט. הכתבות מתמקדות בהאשמות הדדיות בין הצדדים.",
+   "right": "מקורות הימין מציגים את הטענות של נתניהו כגילוי חשוב, תוך שימת דגש על כך שההיערכות לתקיפה בוטלה לאחר החלפת הממשלה. הכתבות מדגישות את ההאשמות כלפי איזנקוט וליברמן."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/714109/",
+    "published": "2026-12-21T13:36:15+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-98ad-d8db-a7f3-99ed610e0000",
+    "published": "2026-12-21T13:09:18+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83eWsxUXE5eThYUzdLY3Q2Y3BaNnhpamt6b1EzWTdrS2t5RHJwRlhYMUFhUGp1bDlwQVVSMUFiVFdZODlDUXBlMm45eld2WF9NaE10dXpPSElScmIyWm5tWDYyQjdoWlF2RGxHQ2N0ekQ?oc=5",
+    "published": "2026-12-21T13:17:48+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sR0s4bEFRQm9henlMQm9oOThEbEgtN0ZJRzNuZEl5T1VRU2RTVm9UcGtPdE9FVndKaW8tZWNTUldpVTVMRWlBRGNrTTdwUWFzcnQxVUhJSXdZQV9uU3RHcDZlRGp5OW8?oc=5",
+    "published": "2026-12-21T13:12:03+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkj01olbxx",
+    "published": "2026-12-21T13:10:34+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/general/netanyahu-iran-strike-eisenkot-liberman",
+    "published": "2026-12-21T13:22:09+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zdUVtTnBtU0tKZWtFTk1McF9nOHVreWJvU2VnQlg1SEk4MGV1Qko1SnpoYkN5eFd1YkdiUk1nbDdzUG5VSi1fNWpWbw?oc=5",
+    "published": "2026-12-21T13:20:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019477-נתניהו-היינו-צריכים-להיות-אחרי-תקיפה",
+    "published": "2026-12-21T13:15:08+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-21-ronnen-menelis-appointed-as-pm-s-chief",
   "date": "2026-12-21",
   "url": "https://pozitsia.co.il/story/2026-12-21-ronnen-menelis-appointed-as-pm-s-chief.html",
@@ -15,9 +311,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 1,
-   "center": 4,
-   "right": 2
+   "left": 2,
+   "center": 5,
+   "right": 3
   },
   "summary": "ראש הממשלה גדי איזנקוט הודיע על מינוי רונן מנליס לראש הסגל בלשכתו. בנוסף, נעם בר-לב תכהן כיועצת בכירה וראש מערך התקשורת, וגל גולן תמונה לראש תחום מדיניות בלשכת ראש הממשלה.",
   "frames": {
@@ -66,6 +362,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44YzJHeFgwdWY2UWdDR2JnTVB3Q2pMVjBucE1HeFZvUV9IZjZ2NEJ6YVpXMHkyUURoeUNrNTQ2Yy1QV3pfNmdDLU5IcUJsTlNYR0htUFhvR191Y1lLelkyZ21kWkJwODZSdGc?oc=5",
     "published": "2026-12-20T15:02:42+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxN2ltSWR1SkZaSW9ObmNQNHNCTVZqSU1Rd0xyV1VJQWxZNU5oVkdPbFpueFJkcDFsZXBnSDBMblNUd3lyQ3NKb1N0QQ",
+    "published": "2026-12-20T16:32:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/713924/",
+    "published": "2026-12-20T16:36:46+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkf6mybw7e",
+    "published": "2026-12-20T16:31:53+00:00"
    }
   ]
  },
@@ -86,8 +400,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 5
   },
   "summary": "לאחר שורה של איומים, האבטחה סביב השר לביטחון הפנים יאיר גולן תוגברה לרמה הגבוהה ביותר. בין האירועים שהובילו להחלטה: הצתת עץ מחוץ לבית השר, ניסיונות מפגינים לעקוף שוטרים ולהגיע אליו, וקריאות לאלימות ברשתות החברתיות.",
   "frames": {
@@ -142,6 +456,24 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/news/yair-golan-security-threat-upgrade",
     "published": "2026-12-21T07:32:10+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/yair-golan-threat-level-highest-security-increased",
+    "published": "2026-12-21T07:27:35+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xZlZ1ZENHUllGTWtkSlc1di14RHFNWnFMbDZuVjVha1FXUVh0SFJZa1VsVHJ0Zm1meExWVVdjNWVjN2JjaDNwTW4yTQ",
+    "published": "2026-12-21T07:31:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019429-בצל-האיומים-תגבור-משמעותי-לאבטחה-של-יאיר",
+    "published": "2026-12-21T07:30:13+00:00"
    }
   ]
  },
@@ -161,9 +493,9 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 5,
-   "right": 5
+   "right": 7
   },
   "summary": "שר הביטחון אביגדור ליברמן הצהיר כי שיקום רצועת עזה כפוף לפירוקו והכנתו של חמאס. הוא קבע אולטימטום של שלושה חודשים למועצת השלום להשלמת הפירוק, ואמר שאם המאמצים ייכשלו ישראל תפעל בכל האמצעים העומדים לרשותה. הפגישה התקיימה בנוכחות הנציב העליון של מועצת השלום לעזה וטוני בלייר.",
   "frames": {
@@ -242,6 +574,24 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/israeli-defense-minister-discusses-gaza-demilitarization-with-mladenov-blair",
     "published": "2026-12-21T06:17:40+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9805-d9ee-afe3-9845c4040000",
+    "published": "2026-12-21T09:55:14+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22112650",
+    "published": "2026-12-21T15:07:25+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918819",
+    "published": "2026-12-20T19:58:09+00:00"
    }
   ]
  },
@@ -262,8 +612,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 4,
-   "right": 3
+   "center": 6,
+   "right": 5
   },
   "summary": "שר החוץ הצרפתי ז'אן-נואל בארו ביקר בישראל ובגדה המערבית, במהלכו נפגש עם שר החוץ יאיר לפיד. במהלך הפגישה העלו השניים נושאים שונים.",
   "frames": {
@@ -318,6 +668,30 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1400657",
     "published": "2026-12-20T15:06:27+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
+    "published": "2026-12-21T14:17:33+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/french-fm-briefly-enters-gaza-says-netanyahu-era-blockade-lifted",
+    "published": "2026-12-21T14:01:57+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
+    "published": "2026-12-21T13:29:45+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0RaR3JDRE5SZHFVM0F1aXZDQ0U1bUVjRTlpUmxlOU4zeVljMGd4ZHhkcnVieDRyck9DN010bk4tZ1FaMDQ2b1c5Q3g3SFlMb2hpRlpKcUY2dmRLU09wRDJNemJFX2ZWY3lGWC1wMlR1UU9EWVB5Y1FsYUI2RDhnY3hqTHpVeGRQSGZMYzlmNmZoN3N2Wms4SlpXdnJjOVVuTGxnc0pYSE1FS0NBRVV1dA?oc=5",
+    "published": "2026-12-21T13:17:40+00:00"
    }
   ]
  },
@@ -407,7 +781,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 3,
    "right": 5
   },
@@ -464,6 +838,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/700995",
     "published": "2026-12-20T20:28:20+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza",
+    "published": "2026-12-21T16:27:24+00:00"
    }
   ]
  },
@@ -485,7 +865,7 @@
   "coverage": {
    "left": 5,
    "center": 7,
-   "right": 4
+   "right": 5
   },
   "summary": "התקיימה הפגנה ענקית בביירות בה השתתפו תומכי חיזבאללה, כחלק ממחאה נגד ממשלת לבנון. במהלך ההפגנה נהרגו שני בני אדם וכמה נפצעו מירי סמוך לשכונה סונית. הארגון מוחל על מאמצי הממשלה לפרקו מנשקו.",
   "frames": {
@@ -588,6 +968,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXhUR2hyY3hFMEY0MlJJS3NTUkxoSEF5RFZQQTgxNEduT3BneWZNZHRxaHdEYy16RWdEckZWWHRRbDlvY3JtX18wa19SSmF4R3JyN3BpRTNvY3pfa3NuZG9zenVzX3A1RW9LSEFNOUVRR0duQkh1V0JxaU5qb3NnMmFzMWpFTXBfOGpKX0E1d2sySk5ncGFOVkZQSllSLS1rajMzQllFREhpNHFmZEFocUpn0gG3AUFVX3lxTE1UeGpaMWpQQUpOcnItdzAzamNfZEFydTJMa1lPVjZDQ2ZMMXlpSF9ua1ItY0xBYUVia3A5OEk4dzZZMkVNSmpsdnBmUG03elhReWJVNlFrVDdGVS1va0FDZEtNZmgwT2pDWVFtU3Aya2tjWExWaDdfUFF6X3AxQy1tSW85X2VOSU5kNTJUdWc3NWJMdThCUzI5ZEpVV2FSQ2tIbWVfaWRnZ2FBSDFNOGdhRDJubndBMA",
     "published": "2026-12-20T23:32:48+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
+    "published": "2026-12-21T03:08:48+00:00"
    }
   ]
  },
@@ -609,7 +995,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 9
+   "right": 10
   },
   "summary": "פיצוץ רכב שאירע בעיר ספאדשת, פרבר של טהראן, גבה שני הרוגים. אחד ההרוגים הוא מומחה בחברת טכנולוגיה גרעינית, והשני נהגו. הרשויות האיראניות חוקרות את האירוע.",
   "frames": {
@@ -700,6 +1086,12 @@
     "lean": "right",
     "link": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
     "published": "2026-12-20T23:02:03+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147054",
+    "published": "2026-12-21T16:10:07+00:00"
    }
   ]
  },
@@ -719,7 +1111,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
    "right": 5
   },
@@ -770,6 +1162,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918811",
     "published": "2026-12-20T18:35:38+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/714141/",
+    "published": "2026-12-21T15:32:39+00:00"
    }
   ]
  },
@@ -996,7 +1394,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 7,
+   "center": 8,
    "right": 6
   },
   "summary": "מפגינים חסמו את רכבו של יו״ר הכנסת מתן כהנא ביישוב בני דקלים במשך שעתיים, ולאחר מכן כיתרו בית בו שהה. שוטרים חילצו אותו בסיוע משטרה לאחר יותר משלוש שעות. חלק מהמתפללים עזבו את בית הכנסת המקומי כאשר הגיע להתפלל.",
@@ -1094,6 +1492,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1400330",
     "published": "2026-12-19T19:05:06+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SMmppb2paTGItblFQLXJRMWJ1ZWpfY3BpaGs4YXlpUEloamI1UDJGSFZscWl1Z1ZZcTBnV25fdkd5Y05hWUxPZHZKQzFZdVIzS294U0hjdUItdVYwdW5GeGtn",
+    "published": "2026-12-17T23:31:03+00:00"
    }
   ]
  },
@@ -1113,7 +1517,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 5,
    "right": 2
   },
@@ -1182,6 +1586,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/713705/",
     "published": "2026-12-19T18:57:36+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUmgtQmVGUG1wQS1rTjFUVDQxRU15c2w0Tjh5Wm1XaDZDYWVDVkpsV21mVXNZbmZZRE1DR0tXX2xSS0R5VzVjM3ROQnRTZkYtb1dsWHVSWXoweUNTNjRmb3c4R3VvQ2Q5Wm96eEtUV1ZsTFZfTUx1bDNXNE4zbDFIU1ZLT2hMcE9ZTkpXblU5cTdXdEtsNFR5WGg3RXdKVGEweDNoRlRBNGtNbVJDU3VUetIBtgFBVV95cUxNMF9SYmp5ZERvVGlTSk45eEtFckMzU0FOdGpWcmxDaFVva3NRNVlzcnpqbU5JTkpyMDZ3RXpsMUxUcW5UYW84bEt2bTNGQVlLbjN6aXFDQzdKTVZmaVZZTFZsRVpPNmRqSDdLT2g5OTFXdnB0MG5ZSDIyLUdORHVmaFQxM0FMa2ZMaFByQkQwTWlYSGx5ZHdWR2haRGhWZktjaEJ5aHVCTUR1TjVTcVJTMmh2UEpuZw",
+    "published": "2026-12-21T14:37:51+00:00"
    }
   ]
  },
@@ -1350,8 +1760,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 3,
-   "center": 1,
-   "right": 1
+   "center": 3,
+   "right": 2
   },
   "summary": "ארבעה אנשי כוח שמירת שלום מנפאל נהרגו מירי ארטילרי באזור החיץ שבין סוריה לרמת הגולן. סוריה ונפאל קראו לערוך חקירה עצמאית מטעם האו״ם בנוגע להרגם, בעוד ישראל לא התייחסה לדרישה באופן ישיר.",
   "frames": {
@@ -1388,6 +1798,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTLVFZaGZ5dWtnaE5mV0ViYTkyekJmNGJ2bnNzalI1eWZ3dkZudy01ZG5hcS1QRm82ZV9QYlo0THUtZFV4WWdtSE5kWQ",
     "published": "2026-12-19T15:30:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2791035/",
+    "published": "2026-12-21T15:20:39+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1400254",
+    "published": "2026-12-19T14:37:28+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lTXBPUFl0WGZtS3A0RjUwQ2VfbjZoNDBWTVZPNzQwUTB2RTJ0WHJPelA1b1RjclVmRW5DcHROR19DaHJJR0xNZW1tQWtKamFGNm9aOVlNUEQ0SEhhNV9PM2hrcEVqT2pfSGd0aFJ1SVM5LWV6cE00cmpaTQ",
+    "published": "2026-12-19T14:24:48+00:00"
    }
   ]
  },
@@ -1408,8 +1836,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 7
+   "center": 3,
+   "right": 8
   },
   "summary": "ראש הממשלה לשעבר בנימין נתניהו נאם הערב (מוצאי שבת) בהפגנה בצומת בגין-קפלן בתל אביב. הוא תקף את הממשלה ואת השר לביטחון פנים יאיר גולן, וטען כי יש להפיל אותה.",
   "frames": {
@@ -1470,6 +1898,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22096315",
     "published": "2026-12-19T12:56:14+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019269-מחאת-הימין-בקפלן-אלו-הכבישים-שייחסמו",
+    "published": "2026-12-19T15:41:01+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMVZNS24wUmQtNXduOUlYYW5LOUJxUVpINWpvZFNKR19JSG1KRHhCdGdqdk1rdmRBTkd1UUxFeDBVeWVRUk9ERHpJVlFNM3AxN2s2UXFjRTQ4bmx1dE5NUG5qYUw3Wk5DdEFFVFliczVZektkR2p1Uw",
+    "published": "2026-12-19T13:14:53+00:00"
    }
   ]
  },

@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 38,
-    "r": 62,
+    "l": 11,
+    "c": 33,
+    "r": 56,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 3,
       "right": 5
     }
@@ -125,10 +125,21 @@
       "published": "2026-12-20T20:28:20+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "שני פלסטינים נהרגו בירי כוחות ישראל ברצועת עזה, בהם ילדה",
+      "title_orig": "Israel kills two, including child, in Gaza",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-including-child-gaza",
+      "author": "",
+      "published": "2026-12-21T16:27:24+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-20T21:01",
   "auto": true,
-  "updated_at": "2026-12-21T14:36",
-  "backfilled_at": "2026-12-21T14:36"
+  "updated_at": "2026-12-21T18:39",
+  "backfilled_at": "2026-12-21T18:39"
 }
