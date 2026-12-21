@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-21-borin-givat-ronen-arson-palestinians-injured",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T04:07",
+  "title": "הצתות הדדיות בגבעת רונן ובבורין: פלסטינים נפצעו",
+  "tag": "ביטחון · שומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "הצתות התרחשו בגבעת רונן ובכפר בורין שבשומרון. פלסטינים הציתו מבנה ריק במאחז גבעת רונן, ועשרות ישראלים הציתו בתים ורכב בכפר בורין. לפחות חמישה פלסטינים נפצעו.",
+  "summary_left": "הדיווחים מצביעים על כך שיהודים התפרעו והציתו בתים בכפר בורין, תוך שהם מפריעים לאיזון הביטחוני באזור. כוחות צה\"ל, מג\"ב ושב\"כ הוזעקו למקום.",
+  "summary_right": "האירוע החל עם הצתה פלסטינית במאחז גבעת רונן, ולאחר מכן התרחש אירוע שבו ישראלים הגיבו והציתו רכוש בכפר בורין. נציג מזכירות היישוב דרש מהפורעים לעזוב את המקום.",
+  "summary_center_frame": "מקורות המרכז מדווחים על הצתה הדדית, כאשר פלסטינים מציתים במאחז ויהודים בתגובה מציתים בכפר. נמסר כי שופל צבאי הושחת.",
+  "common": "כל המקורות מדווחים על הצתות בשני האתרים – גבעת רונן ובורין – ונפגעים פלסטינים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גבעת רונן",
+    "בורין",
+    "שכם",
+    "צה\"ל",
+    "מג\"ב",
+    "שב\"כ"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 20,
+    "c": 40,
+    "r": 40,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/Bk0QOiS117l/Bk0QOiS117l_1_249_591_333_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/ryb0wjbw7l"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "עשרות ישראלים נכנסו לכפר בורין בשומרון, הציתו אש ופצעו פלסטינים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713952/",
+      "author": "",
+      "published": "2026-12-20T20:05:41+00:00",
+      "angle": "הדיווח מתמקד בהצתות שביצעו ישראלים בכפר הפלסטיני.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "פלסטינים הציתו מבנה במאחז בשומרון, יהודים העלו באש מבנים בכפר שלהם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ryb0wjbw7l",
+      "author": "",
+      "published": "2026-12-20T19:56:12+00:00",
+      "angle": "הדיווח מציג את ההצתות כפעולות הדדיות.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "גורמי ביטחון: עשרות פורעים יהודים הציתו בתים ורכב בכפר בורין שבשומרון, כמה פלסטינים נפצעו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDZPT1NVWEMtRGdEVnJaY3hQNVF1eERfdHhxeldoSnNZVkRYcFpWaGtsXzJYRjE5TDJXZWFCa3YtNGc0aGVuN3QzeDlEc3BCN3Rkd2d3SHV6SHJLZUN6cllreVNVYm81bzZIQnZVUEFncldEQnUzRGU3d21iVi1PU19B?oc=5",
+      "author": "",
+      "published": "2026-12-20T18:40:24+00:00",
+      "angle": "הדיווח מתמקד בהצתות שביצעו פורעים יהודים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "עשרות מתפרעים הציתו בתים ורכב פלסטיני בבורין, פלסטינים נפצעו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22107405",
+      "author": "לילך שובל",
+      "published": "2026-12-20T19:38:34+00:00",
+      "angle": "הדיווח מדגיש את ההצתה הפלסטינית הראשונית ואת החשד להצתות פלסטיניות נוספות כתגובה.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "דיווח: עשרות ישראלים נכנסו לכפר בורין והציתו בתים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146856",
+      "author": "",
+      "published": "2026-12-20T19:22:39+00:00",
+      "angle": "הדיווח מתמקד בהצתה הראשונית ובפעולות הצבא והמשטרה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T06:02",
+  "auto": true
+}

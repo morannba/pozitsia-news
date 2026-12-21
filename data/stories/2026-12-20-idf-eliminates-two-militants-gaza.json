@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 3
+      "center": 3,
+      "right": 4
     }
   },
   "image": {
@@ -81,8 +81,43 @@
       "published": "2026-12-20T12:10:24+00:00",
       "angle": "ערוץ 7 מדגיש את הפעולה של צה\"ל להסרת איום ממשי על הכוחות.",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "צה\"ל: חוסלו שני חמושים שהתקרבו לכוחות בדרום רצועת עזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tV3Ria29aYmlxVHhtdWV3VXBsN2ZXall0T1NLQUV6RXVWYUh5ZFg2bFBBNlFCeW5UX3l2UEd0S3JZWkNjMkxhZElhc1Q5MnUyaUtWakRNd0R1eW1uN2ZaVkFkRGZCN2tuNkxNOU1Hd3YxVVlf",
+      "author": "",
+      "published": "2026-12-20T17:25:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל תקף בצפון רצועת עזה חשודים שחצו את הקו הצהוב והיוו איום על הכוחות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYTZKc2o0a3BabnRwSkpEbktUbkM3eTM2Wlh5UDRFQ19qVmpSbE0yOUN3R3ZGZFJpNFl3SUZMZ2Y4bDlCXzN5alBLQnM0M1VoUXlGVmRIUkl1TElBdjlUaHU0R3h3TUlVVWVjcUVVMHJqelFBc09iUi1OY2RiMG9kRU1B",
+      "author": "",
+      "published": "2026-12-18T21:08:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "צבא ההגנה לישראל תוקף חשודים המפרים את קו צהוב ברצועת עזה",
+      "title_orig": "IDF strikes suspects breaching Gaza's Yellow Line ceasefire buffer",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-918674",
+      "author": "",
+      "published": "2026-12-19T01:13:44+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T03:09",
+  "backfilled_at": "2026-12-21T03:09"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
-    "c": 50,
-    "r": 38,
+    "l": 13,
+    "c": 40,
+    "r": 47,
     "count": {
-      "left": 1,
-      "center": 4,
-      "right": 3
+      "left": 2,
+      "center": 6,
+      "right": 7
     }
   },
   "image": {
@@ -125,8 +125,87 @@
       "published": "2026-12-20T11:51:58+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הממשלה אישרה הקמת ועדה להסדרת סוגיית הגיוס; שקדי יעמוד בראשה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTRlg1d2VCeW1OMjVkLXpQb1N5bk1qNERtVUxGbjBqYV8zaGNOcUMzSFNTd0lpR203WUNQRHFFVUI0bW1MYmZoUGdDRQ?oc=5",
+      "author": "",
+      "published": "2026-12-20T11:28:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "הממשלה אישרה את מתווה הפטור מגיוס, תוקם ועדה שתבחן מתן פטורים לתלמידי ישיבות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9230-deb3-adbe-d6f518270000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-20T06:52:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "פה אחד: הממשלה אישרה את קידום מתווה הפטור מגיוס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019333-פה-אחד-הממשלה-אישרה-את-קידום-מתווה-הפטור",
+      "author": "",
+      "published": "2026-12-20T09:42:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הממשלה אישרה את קידום מתווה הפטור מגיוס. ליברמן: נאריך את השירות הסדיר ל-3 שנים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bj5sjerzxx",
+      "author": "",
+      "published": "2026-12-20T09:47:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "בלי יעדי גיוס ובלי מכסות לפטור: הממשלה אישרה את מתווה הגיוס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51WmtfN1JuVVlGMEQ3Yzk5enlFR2dzRi1RcExXMm4xUk9mblZVNXRycVdpTnpiQ3dPMWlCdXNjSkNuaE1XdHlrTExYWDk5bTZ1aU1IMjBqWVlsZzNkdFpUSnVmZVpTR3prWEE",
+      "author": "",
+      "published": "2026-12-20T08:19:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "יו\"ר יהדות התורה חוגג את אישור מתווה הפטור מגיוס: \"עד להשלמת המהלך\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400560",
+      "author": "",
+      "published": "2026-12-20T11:12:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אושר פה אחד: הממשלה יצאה לדרך עם מתווה חוק הגיוס; הלו\"ז הצפוי - ומה יקרה עם העריקים?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim/government-approves-conscription-service",
+      "author": "",
+      "published": "2026-12-20T09:46:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T03:09",
+  "backfilled_at": "2026-12-21T03:09"
 }

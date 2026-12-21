@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 29,
+    "r": 71,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -103,8 +103,21 @@
       "published": "2026-12-20T07:32:19+00:00",
       "angle": "מקור ראשון מדגיש את העובדה שמפלגות הערביות יקבלו שלוש ועדות.",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ממשלת אייזנקוט חילקה ועדות כנסת: למפלגות הערביות מקומות בכירים",
+      "title_orig": "Eisenkot's coalition allocates Knesset committees, gives Arab parties influential chairmanships",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918811",
+      "author": "",
+      "published": "2026-12-20T18:35:38+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T03:09",
+  "backfilled_at": "2026-12-21T03:09"
 }

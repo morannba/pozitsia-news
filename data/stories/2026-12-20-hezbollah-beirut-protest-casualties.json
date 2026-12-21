@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 21,
+    "c": 50,
+    "r": 29,
     "count": {
-      "left": 1,
-      "center": 2,
-      "right": 3
+      "left": 3,
+      "center": 7,
+      "right": 4
     }
   },
   "image": {
@@ -103,8 +103,98 @@
       "published": "2026-12-20T07:06:03+00:00",
       "angle": "מקור ראשון מתאר את האירוע כ'מבחן כוח' לחיזבאללה.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "עימותים בביירות בהפגנת תמיכה בחיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146858",
+      "author": "",
+      "published": "2026-12-20T19:41:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "שני הרוגים בירי על תומכי חיזבאללה בהפגנה המונית בביירות",
+      "title_orig": "Two killed in gunfire on Hezbollah supporters after mass Beirut rally",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHQ3Vmp3Q3ptdXFxbHlHVE5UWFBhZEVnU3o1ZTZWOW01bWExZmtCTEdEa0dQT2ZXQmwtMmQ3TFRtZmhkdG1OcTRadVFfNjQ2MElRUng2d2RxOWRjOGVCMXZ6RFRxSkVpN1JLdHFqcUlBU1BwWmhMZXFHRklxeFE5eGpCVk1BN2NZQzBoQm5SMXlIRFNkNnpkYjhfSU5yVV9iSFhUWjhoR3JNSVVUUmZJV0FGWGRnakJIV2RPbHZlRnFfU1UxUkp6NEFkeU0?oc=5",
+      "author": "",
+      "published": "2026-12-20T19:17:05+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "תומכי חיזבאללה מתכוננים להפגן כוח בהפגנה גדולה בביירות",
+      "title_orig": "Hezbollah supporters set for show of force in major Beirut rally",
+      "lang": "en",
+      "link": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+      "author": "",
+      "published": "2026-12-20T10:35:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nyt",
+      "title": "התפרעות של חיזבאללה חוסמת רחובות בביירות",
+      "title_orig": "Hezbollah Demonstrations Shut Down Beirut Streets",
+      "lang": "en",
+      "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+      "author": "",
+      "published": "2026-12-19T14:20:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "בלב ביירות: המונים משתתפים בהפגנת תמיכה בחיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82UVJqMndueUg0SEE4T3h3TVIxTTh4WExRVFVKcXFheFgzNHdQRENKWHlIZHJuMmhVUHFDZFRodENuZ1J6SnU4YnBmcWVDa05jOUp2dk4yNnVITU1BSEZRZGlSVDdJQQ",
+      "author": "",
+      "published": "2026-12-20T11:52:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "תומכי חיזבאללה הפגינו בביירות; קאסם: \"הנשיא משרת את ישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pUVB0ODNPaUFWcnRDV3B0dTBtc0JPMFh0dDJtdkxKN1R5Qk5uMHZ6TVVqbUpxOVpVSzYwd2dJQmtmc2dpaGh2eXlmb2JteC1iT0lFYUxYNHhMMEpFOG5qcU1SMGlYVkxkYTNzVHRZdXZaeUZ5Nmc",
+      "author": "",
+      "published": "2026-12-20T14:22:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "חיזבאללה מתכנן הפגנת כוח בביירות ושידור טלוויזיוני של נאומו של המנהיג מול מעון ראש הממשלה",
+      "title_orig": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
+      "author": "",
+      "published": "2026-12-20T02:44:53+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "i24en",
+      "title": "לבנון על סף קריסה לאחר ששני תומכי חיזבאללה נרצחו בעקבות הדגמה בבעיר ביירות",
+      "title_orig": "Lebanon On Edge After Two Hezbollah Supporters Shot Dead Following Beirut Demonstration",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclJCb09yVWFCZTZWQnl3SE1OekdpWmU5RHZDTnFGZHNlYnF5bTMzdWdhLUJHQ2thaTAyUTAxYmVRNnlZM3RoUFgzaGNoV2Z0dlRZSUdVOGFUNGFzRmQ2QkdjUmdmQ3QzT3VhMHRUTzRWSDJoWnM3elpJM2lKWnAzWU9qM1pSRGdDUm9xazVmMjBCcFpmbF8xZjRqZmdBU1J0eUh0NGxWVUFERWtPRTNvV1luX29ocjNoZzF1NDY1NElzdlZYRWw3WWNTTTU3d25SMDFpNHMwTXBVQThCeS1RV2k0aw",
+      "author": "",
+      "published": "2026-12-20T17:00:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T03:09",
+  "backfilled_at": "2026-12-21T03:09"
 }

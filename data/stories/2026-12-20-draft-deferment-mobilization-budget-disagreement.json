@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 31,
-    "c": 38,
-    "r": 31,
+    "l": 29,
+    "c": 36,
+    "r": 35,
     "count": {
       "left": 5,
       "center": 6,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -213,10 +213,21 @@
       "published": "2026-12-20T09:02:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מכה לאיזנקוט ויהדות התורה: האוצר מודיע על התנגדות גורפת למתווה הגיוס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim/treasury-warning-haredi-conscription-cost",
+      "author": "",
+      "published": "2026-12-19T20:10:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-20T17:13",
-  "backfilled_at": "2026-12-20T17:13"
+  "updated_at": "2026-12-21T03:09",
+  "backfilled_at": "2026-12-21T03:09"
 }

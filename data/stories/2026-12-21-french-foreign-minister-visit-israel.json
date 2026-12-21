@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-21-french-foreign-minister-visit-israel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T04:56",
+  "title": "שר החוץ הצרפתי ביקר בישראל ושטח עמדות בנושאים מדיניים",
+  "tag": "מדיניות · יחסים בינלאומיים",
+  "arena": "ישראל",
+  "summary_center": "שר החוץ הצרפתי ז'אן-נואל בארו ביקר בישראל ובגדה המערבית, במהלכו נפגש עם שר החוץ יאיר לפיד. במהלך הפגישה העלו השניים נושאים שונים.",
+  "summary_left": "הארץ הדגיש את ההידרדרות ביחסים בין ישראל לצרפת בעבר, כולל דחיקת נציגים צרפתיים ממפקדת התיאום בקריית גת. לפיד הביע הסכמה עם הצורך להבדיל בין חברים לאויבים.",
+  "summary_right": "כיכר השבת ו-ישראל היום הדגישו את המחלוקות בין בארו ללפיד, כולל ביקורת על מדיניות הממשלה הקודמת של בנימין נתניהו. ישראל היום ציטטה את לפיד שאמר כי ההכרה החד צדית במדינה פלסטינית הייתה טעות.",
+  "summary_center_frame": "ynet ו-i24NEWS דיווחו על התחייבות של בארו להגביר את הסיוע ההומניטרי לרצועת עזה, תוך שהוא דורש סיום 'מסע ההשמצות' נגד חיילים ישראליים. כאן חדשות הדגישו ביקורת של בארו על מדיניות הממשלה הקודמת.",
+  "common": "כל המקורות מדווחים על פגישה בין שר החוץ הצרפתי ז'אן-נואל בארו לשר החוץ הישראלי יאיר לפיד.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יאיר לפיד",
+    "ז'אן-נואל בארו",
+    "ישראל",
+    "צרפת",
+    "רצועת עזה",
+    "בנימין נתניהו"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 14,
+    "c": 43,
+    "r": 43,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-8ff0-de99-a1bb-8ff9e6b00000/12/ec/c7be905244dbb72b62a6ab3491f0/549692.jpg?precrop=2400,1396,x0,y50&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.premium/000001a2-8ff0-de99-a1bb-8ff9e6b00000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "שר החוץ של צרפת מבקר בישראל: אם תעמוד בהתחייבויותיה אין סיבה להטיל סנקציות נוספות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.premium/000001a2-8ff0-de99-a1bb-8ff9e6b00000",
+      "author": "ליזה רוזובסקי",
+      "published": "2026-12-20T10:09:58+00:00",
+      "angle": "הארץ מתמקד בהידרדרות היחסים בין ישראל לצרפת בעבר ובצורך בשיפורם.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "שר החוץ הצרפתי מתח ביקורת על ישראל, לפיד: \"הרווחתם את הזכות שנקשיב לכם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/h1erxphbxx",
+      "author": "",
+      "published": "2026-12-20T14:24:49+00:00",
+      "angle": "ynet מתמקד בביקורת שהוטחה על ישראל ובסיוע הומניטרי.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "יאיר לפיד למקבילו הצרפתי: \"טעות מצדכם להכיר באופן חד צדדי במדינה פלסטינית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/lapid-tells-french-counterpart-palestinian-state",
+      "author": "i24NEWS",
+      "published": "2026-12-20T15:20:01+00:00",
+      "angle": "i24NEWS מציג את הפגישה כהזדמנות לשלום.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שר החוץ הצרפתי בארו לצד לפיד: הממשלה הקודמת חתרה תחת ביטחון ישראל; \"בלתי נסבל\" להמשיך להפציץ אזרחים בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTlLVDdkOHg2Q19EZHp6YXZNc3FCX19KZm84UXR6LXNLYW90R2I3WG9wUWQ4OUkwRHNFbElVTlFyeV9mVDZhTDVxM3VCcTdUbHJYYkM1ZGp4a0xBVWRobW9lNzFhR0NVT21XbFV6YlpBUEQzNGdDWTc5bFBmb3BvUjBB?oc=5",
+      "author": "",
+      "published": "2026-12-20T14:30:40+00:00",
+      "angle": "כאן חדשות מדגיש ביקורת על מדיניות הממשלה הקודמת ועל פעולות בצפון.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "שר החוץ הצרפתי הגיע לביקור - לפיד אמר לו בפנים: \"אני לא מסכים איתך\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/french-fm-visits-lapid-disagrees",
+      "author": "כיכר השבת",
+      "published": "2026-12-20T15:40:21+00:00",
+      "angle": "כיכר השבת ו-ישראל היום מתמקדים במחלוקות בין הצדדים ובביקורת על הממשלה הקודמת.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "לפיד לשר הצרפתי: ישראל פועלת להגדלת הסיוע ההומניטרי בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NnB2QWF5LVEydUNqSTFQaVFUNnJaSlFjZV96RmpVdVZjbFNQZHFJUnV4SVk3eFVHa0JNQ2tfdm1vbGdEV1ZObEpqYw?oc=5",
+      "author": "",
+      "published": "2026-12-20T14:12:00+00:00",
+      "angle": "בחדרי חרדים מדווח על הצהרת לפיד בנושא הסיוע ההומניטרי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"את הילדים צריך להציל, את חמאס צריך להשמיד\": לפיד לצד שר החוץ הצרפתי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22104265",
+      "author": "שירית אביטן כהן",
+      "published": "2026-12-20T13:30:07+00:00",
+      "angle": "ישראל היום מתמקד בהכרה במדינה פלסטינית ובביקורת על צרפת.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T06:02",
+  "auto": true
+}

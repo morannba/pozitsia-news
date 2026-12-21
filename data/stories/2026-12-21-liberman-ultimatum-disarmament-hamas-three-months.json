@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-21-liberman-ultimatum-disarmament-hamas-three-months",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T05:45",
+  "title": "ליברמן הציב אולטימטום למועצת השלום לפירוק חמאס תוך שלושה חודשים",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "שר הביטחון אביגדור ליברמן קבע כי יש לפרק את חמאס מנשקו תוך שלושה חודשים. הוא נפגש עם הנציב העליון של מועצת השלום לעזה, ניקולאי מלדנוב, ועם טוני בלייר, במסגרת פגישה שבה הוצגו צעדים ליישום תוכנית 20 הנקודות של דונלד טראמפ. ליברמן הזהיר שאם המאמצים ייכשלו, ישראל תפעל לפירוק חמאס בכל האמצעים העומדים לרשותה.",
+  "summary_left": "",
+  "summary_right": "ערוץ 7 ועוד מדווחים על הפגישה בין ליברמן למלדנוב ובלייר, תוך הדגשת מחויבות ישראל לתוכנית טראמפ והתניית שיקום הרצועה בפירוק חמאס.",
+  "summary_center_frame": "ynet וכאן חדשות מדווחים על האולטימטום של ליברמן, תוך ציון כי הוא הודיע למועצת השלום שאם מאמציה ייכשלו ישראל תפעל לפירוק חמאס בכל האמצעים.",
+  "common": "כל המקורות מדווחים על אולטימטום של ליברמן בדרישה לפירוק חמאס תוך שלושה חודשים, וכי אי הצלחה תביא לפעולה ישראלית.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אביגדור ליברמן",
+    "ניקולאי מלדנוב",
+    "טוני בלייר",
+    "חמאס",
+    "מועצת השלום לעזה",
+    "ישראל"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 0,
+    "c": 60,
+    "r": 40,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/20/05c53220-fcac-11f1-9c69-855230299571__h1526_w2048.jpeg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/diplomacy/liberman-ultimatum-gaza-peace-board-disarm-hamas"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "ליברמן באולטימטום למועצת השלום לעזה: יש לכם 90 יום לפרק את חמאס מנשקו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/liberman-ultimatum-gaza-peace-board-disarm-hamas",
+      "author": "i24NEWS",
+      "published": "2026-12-20T19:30:31+00:00",
+      "angle": "i24NEWS מדווח על הפגישה בין ליברמן לנציב מועצת השלום וחבר המועצה.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "האולטימטום של ליברמן למועצת השלום: יש לכם 3 חודשים לפרק את חמאס מנשק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rksdm9bwql",
+      "author": "",
+      "published": "2026-12-20T18:02:39+00:00",
+      "angle": "ynet מתמקד בהודעה של ליברמן על פעולה ישראלית במקרה של כישלון המועצה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ליברמן: יש לפרק את חמאס מנשקו תוך שלושה חודשים, אם המאמצים ייכשלו ישראל תפעל בכל האמצעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VSzZjTkg0Q1NjNERUX2lkSFhnTnpPa0x5YUNheC1OY0VIQ0htS0R5V1JxRjZwdmRNVmFiUG52dWp2NHBTTUdBWjZRRlNHbzBaOWZFdFduRi0zUXE5S3hfenBTSHlfcU11U2tadmZB?oc=5",
+      "author": "",
+      "published": "2026-12-20T06:42:12+00:00",
+      "angle": "כאן חדשות מציינת את האיום הישראלי לפעולה בכל האמצעים.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ליברמן הציב אולטימטום: פירוק חמאס מנשקו תוך שלושה חודשים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zTHI4X250WlZfdGtVVW5ib2dBNDVTSUxCUmZMd0NJTUZqRUFIOTdrQTJlRXJxTDdPUFNJdUZhb0tBN3RIYkJsODVFTQ?oc=5",
+      "author": "",
+      "published": "2026-12-20T19:50:00+00:00",
+      "angle": "בחדרי חרדים מתייחס לאולטימטום כאל הצבת דדליין.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "ליברמן: יש להשלים את פירוק חמאס מנשקו בתוך שלושה חודשים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146855",
+      "author": "",
+      "published": "2026-12-20T19:20:53+00:00",
+      "angle": "ערוץ 7 מדגיש את מחויבות ישראל לתוכנית טראמפ והתניית שיקום הרצועה בפירוק חמאס.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T06:02",
+  "auto": true
+}

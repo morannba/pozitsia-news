@@ -4,32 +4,32 @@
   "status": "published",
   "date": "2026-12-20",
   "created": "2026-12-20T19:42",
-  "title": "פיצוץ רכב ליד טהרן: שני מדענים נהרגו",
+  "title": "פיצוץ רכב ליד טהראן: שני הרוגים, אחד מהם מומחה בתחום הטכנולוגיה הגרעינית",
   "tag": "ביטחון · איראן",
-  "arena": "איראן",
-  "summary_center": "שני מדענים נהרגו בפיצוץ רכב שהתרחש בפרברי טהרן, איראן. הדיווחים הראשוניים סותרים: חלק מהמקורות מציינים כי המדובר ב'חיסול ממוקד', בעוד שאחרים מייחסים את האירוע לתקלה בגז.",
-  "summary_left": "",
-  "summary_right": "כלי תקשורת איראניים, המזוהים עם משמרות המהפכה, מגדירים את האירוע כ'חיסול על רקע ביטחוני'.",
-  "summary_center_frame": "מקורות מרכזיים מדווחים על שני הרוגים בפיצוץ רכב, כאשר זהויות הנפגעים זוהו כמדענים. צה\"ל הכחישו מעורבות באירוע.",
-  "common": "כל המקורות מדווחים על פיצוץ רכב שהביא למותם של שני אנשים בפרברי טהרן, כאשר לפחות חלק מהנפגעים הם מדענים.",
+  "arena": "",
+  "summary_center": "פיצוץ רכב שאירע בעיר ספאדשת, פרבר של טהראן, גבה שני הרוגים. אחד ההרוגים הוא מומחה בחברת טכנולוגיה גרעינית, והשני נהגו. הרשויות האיראניות חוקרות את האירוע.",
+  "summary_left": "האירוע מתואר כפיצוץ מכונית ליד טהראן, כאשר אחד ההרוגים הוא מומחה בתחום הגרעין, מה שמעלה חשד להתנקשות על רקע תוכנית הגרעין האיראנית.",
+  "summary_right": "האירוע מתואר כ\"חיסול ממוקד\".",
+  "summary_center_frame": "הדיווחים מצביעים על פיצוץ רכב בפרברי טהרן, כאשר אחד ההרוגים הוא מומחה בחברה שמייצרת טכנולוגיה גרעינית. דובר צה\"ל הכחיש מעורבות.",
+  "common": "כל המקורות מדווחים על פיצוץ רכב בפרברי טהרן, שגבה שני הרוגים, כאשר אחד מהם היה מומחה בחברה הקשורה לתחום הטכנולוגיה הגרעינית.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "טהרן",
-    "משמרות המהפכה",
-    "צה\"ל",
+    "ספאדשת",
+    "מחוז טהראן",
     "אל-ערבייה",
-    "ירושלים",
-    "אמיראבאד"
+    "פארשאד לאהותי",
+    "מחמוד פחריזאדה"
   ],
   "disagreement": 7,
   "bias": {
-    "l": 0,
-    "c": 50,
-    "r": 50,
+    "l": 8,
+    "c": 30,
+    "r": 62,
     "count": {
-      "left": 0,
-      "center": 3,
-      "right": 3
+      "left": 1,
+      "center": 4,
+      "right": 8
     }
   },
   "image": {
@@ -39,6 +39,17 @@
   },
   "sources": [
     {
+      "source": "haaretz",
+      "title": "דיווח: מומחה בחברת טכנולוגיה גרעינית נהרג בפיצוץ מכונית ליד טהראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000",
+      "author": "מייסאן מאדי",
+      "published": "2026-12-20T12:56:16+00:00",
+      "angle": "האירוע מוצג כפיצוץ מכונית ליד טהראן שגרם למותו של מומחה בתחום הגרעין.",
+      "kind": "news"
+    },
+    {
       "source": "ynet",
       "title": "הרוגים בפיצוץ 2 כלי רכב ליד טהרן. דיווח לא-מאומת: \"אלו מדענים\"",
       "title_orig": "",
@@ -46,7 +57,7 @@
       "link": "https://www.ynet.co.il/news/article/s10f5vr11ql",
       "author": "",
       "published": "2026-12-20T11:33:40+00:00",
-      "angle": "ynet מדווח על דיווח לא מאומת לפיו ההרוגים הם מדענים.",
+      "angle": "מדובר באירוע ביטחוני חריג עם הרוגים, כאשר ישנם דיווחים סותרים על הסיבה לפיצוץ.",
       "kind": "news"
     },
     {
@@ -57,7 +68,7 @@
       "link": "https://www.maariv.co.il/breaking-news/article-1400562",
       "author": "",
       "published": "2026-12-20T11:28:16+00:00",
-      "angle": "מעריב מתמקד בעובדה שמדובר בשני מדענים.",
+      "angle": "מתואר האירוע כאירוע ביטחוני חריג עם הרוגים, כאשר אחד ההרוגים הוא מדען.",
       "kind": "news"
     },
     {
@@ -68,7 +79,7 @@
       "link": "https://www.i24news.tv/he/news/news/live-news-20-12-2026",
       "author": "i24NEWS",
       "published": "2026-12-20T10:31:01+00:00",
-      "angle": "i24NEWS מציין דיווחים על תקיפות אוויריות באזור לבנון.",
+      "angle": "מתואר האירוע כפיצוץ שבו נהרג מומחה בתחום האווירונאוטיקה והחלל.",
       "kind": "live"
     },
     {
@@ -79,7 +90,7 @@
       "link": "https://www.jdn.co.il/news/2790156/",
       "author": "מערכת JDN",
       "published": "2026-12-20T12:04:39+00:00",
-      "angle": "JDN מדגיש את הקשר של המקורות האיראניים למשמרות המהפכה ומציין חשד לישראל.",
+      "angle": "מתואר האירוע כ\"חיסול על רקע ביטחוני\", עם חשד לישראל.",
       "kind": "news"
     },
     {
@@ -90,7 +101,7 @@
       "link": "https://www.israelnationalnews.com/flashes/700939",
       "author": "",
       "published": "2026-12-20T11:34:58+00:00",
-      "angle": "Israel National News מתמקד בעובדה שמדובר במדעיים בחברה טכנולוגית.",
+      "angle": "דיווח עובדתי על פיצוץ ו-2 הרוגים.",
       "kind": "news"
     },
     {
@@ -101,10 +112,78 @@
       "link": "https://www.srugim.co.il/101019351-שני-מדענים-חוסלו-במכונית-תופת-ליד-טהרן",
       "author": "סרוגים",
       "published": "2026-12-20T11:26:08+00:00",
-      "angle": "הסרוגים מציינים שהקורבנות הם מדעני גרעין ומזכירים את חיסול פחריזאדה.",
+      "angle": "מתואר האירוע כ\"מכונית תופת\", עם אזכור של חיסול פחריזאדה והאשמה ישראלית.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "רכב הניסאן הכחול התפוצץ לפתע: זה מומחה הגרעין שחוסל היום בפיצוץ מסתורי בטהרן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/tehran-nuclear-expert-killed-car-explosion",
+      "author": "כיכר השבת",
+      "published": "2026-12-20T15:18:22+00:00",
+      "angle": "מתואר האירוע כפיצוץ מכונית שבה נהרג מומחה בתחום הגרעין.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "דיווח: פיצוץ מסתורי ליד טהרן - שני מדענים נהרגו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtQXlQcVhxSTQwaXdkLVFaU0taNUNheUhBRlAtdUpvbkIwR0t5cEhJdk95Q3o3dnhYVmJ4Ui1iRkRISGxtTDhqNlk2eFZTankydlZLRnFwa29sYk1SUTZaLUpNSEJxdkJaWlBWOA",
+      "author": "",
+      "published": "2026-12-20T09:44:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "פיצוץ מסתורי מערבית לטהרן: שני מדענים חוסלו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yRHBILUhHczY2QVptdzg5ZG15M2sxcEJDSmJuMkFPSnNlU3oyeG01STRxSDJhUmVkd3Zpazc2ZU8tLUF4bmk3T2V4aw",
+      "author": "",
+      "published": "2026-12-20T11:40:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "מומחה בכיר בחברה שעוסקת בטכנולוגיית גרעין נהרג בפיצוץ רכב ממערב לטהראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XRWpQZ2hiMGpjNFNyNG5SMkcxSVFJb1BsSHN6MFZOcDdlRjQ3T1kxVFZ6NHM2Qm9yTkk3TzBEMjl6TzFwTS1NbHJ1VFBrWXFqWUNFVnhTSVl0YnZHQVFpLWRmZV9udkk",
+      "author": "",
+      "published": "2026-12-20T13:21:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "תקשורת הקשורה ל-IRGC: הפיצוץ שהרג מומחה טכנולוגי איראני ליד טהראן הכיל 'ממד בטחוני'",
+      "title_orig": "IRGC-linked outlet: Blast that killed Iranian tech specialist near Tehran had 'security dimension'",
+      "lang": "en",
+      "link": "https://www.jns.org/news/world/irgc-linked-outlet-blast-that-killed-iranian-tech-specialist-near-tehran-had-security-dimension",
+      "author": "",
+      "published": "2026-12-20T17:16:19+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "גרעין, לוויין או תקשורת אלחוטית: התעלומה סביב הפיצוץ ליד טהרן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22106353",
+      "author": "",
+      "published": "2026-12-20T16:26:24+00:00",
+      "angle": "",
       "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T03:09",
+  "backfilled_at": "2026-12-21T03:09"
 }
