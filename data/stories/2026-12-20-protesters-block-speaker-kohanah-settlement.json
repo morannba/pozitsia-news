@@ -24,11 +24,11 @@
   "disagreement": 7,
   "bias": {
     "l": 12,
-    "c": 50,
-    "r": 38,
+    "c": 53,
+    "r": 35,
     "count": {
       "left": 2,
-      "center": 8,
+      "center": 9,
       "right": 6
     }
   },
@@ -213,10 +213,21 @@
       "published": "2026-12-17T23:31:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "חשיפה: בית הכנסת המפואר בשכונה החילונית בהרצליה יעלה כפול ממה שדווח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/751915/",
+      "author": "",
+      "published": "2026-12-21T10:00:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T11:02",
   "auto": true,
-  "updated_at": "2026-12-21T18:39",
-  "backfilled_at": "2026-12-21T18:39"
+  "updated_at": "2026-12-21T22:39",
+  "backfilled_at": "2026-12-21T22:39"
 }

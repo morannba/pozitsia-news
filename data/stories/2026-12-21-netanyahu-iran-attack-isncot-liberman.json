@@ -23,13 +23,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 12,
+    "c": 32,
+    "r": 56,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 5,
+      "right": 9
     }
   },
   "image": {
@@ -125,8 +125,98 @@
       "published": "2026-12-21T13:15:08+00:00",
       "angle": "הכתבה מציגה את הטענה כחלק מהמאבק הפוליטי בין נתניהו לבין הממשלה הנוכחית.",
       "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "נתניהו מתעקש וטוען: תוכננה תקיפה באיראן – איזנקוט ביטל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2791254/",
+      "author": "יענקי כהן",
+      "published": "2026-12-21T19:33:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "ישהר מכחיש טענה שאייזנקוט ביטל תקיפות באיראן",
+      "title_orig": "Yashar denies claim that Eisenkot called off Iran strikes",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/yashar-denies-claim-that-eisenkot-called-off-iran-strikes",
+      "author": "JNS Staff",
+      "published": "2026-12-21T18:08:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "נתניהו: \"בהחלטתו הראשונה איזנקוט ביטל תקיפה באיראן\"; ישר: \"מפיץ שקרים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22111839",
+      "author": "אילי זילברברג",
+      "published": "2026-12-21T13:48:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "נתניהו טען כי איזנקוט ביטל מבצע באיראן; רה\"מ הגיב: \"שום תקיפה לא בוטלה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/netanyahu-ordered-iran-strike-prep-eisenkot",
+      "author": "",
+      "published": "2026-12-21T13:08:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "נתניהו טוען: הוריתי להיערך לתקיפה עצימה באיראן, אבל איזנקוט ביטל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XZ0l0NF9WN2dELXE3TkxsQlFNaERVQU55dWNtemRjRDVwTWVKcDV2NHhQSlFrV2tjdWVYQ0N0cjg0U1lqMkZSOGdBNGRraEdkcW1QX3VNNzVieU5zTzJrN2swMFh1c3RL?oc=5",
+      "author": "",
+      "published": "2026-12-21T11:32:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "כ\"ץ: איזנקוט סירב לתקיפה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1146863",
+      "author": "",
+      "published": "2026-12-20T20:32:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "נתניהו נגד איזנקוט: היינו צריכים להיות עכשיו אחרי תקיפה עצימה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401027",
+      "author": "",
+      "published": "2026-12-21T13:09:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "נתניהו טוען שאייזנקוט וליברמן ביטלו מתקפה על איראן - מפלגת 'ישר' הכחישה",
+      "title_orig": "Netanyahu claims PM Eisenkot, Liberman called off imminent major strike on Iran",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-918885",
+      "author": "",
+      "published": "2026-12-21T13:19:43+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T18:49",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T22:38",
+  "backfilled_at": "2026-12-21T22:38"
 }

@@ -24,11 +24,11 @@
   "disagreement": 5,
   "bias": {
     "l": 0,
-    "c": 27,
-    "r": 73,
+    "c": 38,
+    "r": 62,
     "count": {
       "left": 0,
-      "center": 3,
+      "center": 5,
       "right": 8
     }
   },
@@ -158,10 +158,32 @@
       "published": "2026-12-19T13:14:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "החשש במשטרה לקראת ההפגנה בקפלן: צעדה לא מתוכננת לתוך העיר שתצא משליטה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1opge4bqe",
+      "author": "",
+      "published": "2026-12-19T12:08:24+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "מקפלן ועד מחלף השלום: היערכות המשטרה למחאת הימין - ולנאום נתניהו | מפת החסימות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966626",
+      "author": "",
+      "published": "2026-12-18T09:52:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-21T18:39",
-  "backfilled_at": "2026-12-21T18:39"
+  "updated_at": "2026-12-21T22:39",
+  "backfilled_at": "2026-12-21T22:39"
 }

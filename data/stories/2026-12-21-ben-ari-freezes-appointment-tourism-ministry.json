@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-21-ben-ari-freezes-appointment-tourism-ministry",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T22:47",
+  "title": "בן ארי הקפיאה מינוי מנהלת יש עתיד למנכ״לית משרד התיירות",
+  "tag": "פוליטי · ממשל",
+  "arena": "ישראל",
+  "summary_center": "שרה התיירות מרב בן ארי הקפיאה את מינויה של נטע אטיאס, מנהלת סיעת יש עתיד, למנכ״לית משרד התיירות. החרם בא בעקבות ביקורת ציבורית על המינוי. שר החוץ יאיר לפיד מינה מספר מקורבים לתפקידי בכירים במשרד החוץ.",
+  "summary_left": "המינויים עוררו ביקורת, ובעיקר המינוי של נטע אטיאס, אשר הוצבה במקום ה-22 ברשימה המאוחדת של יש עתיד וביחד ולא נבחרה לכנסת. בנוסף, הועלתה ביקורת על מינויים קודמים של שר החוץ לפיד לתפקידים דיפלומטיים.",
+  "summary_right": "הממשלה החדשה ממשיכה במסורת המינויים הפוליטיים בעייתיים. בן ארי הקפיאה את המינוי לאחר ביקורת ציבורית, אך מינויים של מקורבים נוספים נותרו על כנם.",
+  "summary_center_frame": "המינוי הוקפא עקב ביקורת ציבורית, ובעקבותיה בן ארי בוחנת מועמדים אחרים לתפקיד. יאיר לפיד מינה גם הוא אנשים מסביבתו לצמרת משרד החוץ.",
+  "common": "כל המקורות מדווחים על הקפאת המינוי של נטע אטיאס בעקבות ביקורת ציבורית, ועל כך ששר החוץ יאיר לפיד מינה מקורבים לתפקידי מפתח במשרד החוץ.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מרב בן ארי",
+    "נטע אטיאס",
+    "יאיר לפיד",
+    "יש עתיד",
+    "משרד התיירות",
+    "משרד החוץ"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 20,
+    "c": 60,
+    "r": 20,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-97a1-d678-aff2-fffdea440000/1c/b6/d3f766aa49958876c667ab5c7c79/451783.jpg?precrop=2200,1279,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-97a1-d678-aff2-fffdea440000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "לאחר הביקורת: בן ארי הקפיאה את מינויה של מנהלת סיעת יש עתיד למנכ\"לית משרד התיירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-97a1-d678-aff2-fffdea440000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-21T08:10:15+00:00",
+      "angle": "הכתבה מתמקדת בביקורת הציבורית שהגיעה בעקבות המינוי ובעובדה שהשרה הקפיאה אותו.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "בעקבות הביקורת: בן ארי מקפיאה את מינוי נטע אטיאס למנכ\"לית משרד התיירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IT0l2bnlzQkRqcUk4cFhxUDloLUd6dTJVckk3M1RwcWNkNEZtaVlwNU9oTHJmRFN3MlphbFVCNTlGNFF2VW9PM0NvOTlfalRmSDZGSW9CRjNpbnFpWTFKeUZVeWhaX0lFb0xn?oc=5",
+      "author": "",
+      "published": "2026-12-21T09:42:00+00:00",
+      "angle": "הכתבה מתארת את האירוע כתוצאה ישירה מהביקורת הציבורית.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "אחרי הביקורת: השרה בן ארי מקפיאה את מינוי מנהלת סיעת יש עתיד למנכ\"לית משרדה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/ben-ari-freezes-tourism-ministry-appointment",
+      "author": "i24NEWS",
+      "published": "2026-12-21T08:58:38+00:00",
+      "angle": "הכתבה מתמקדת בהקפאת המינוי ומתייחסת למינויים נוספים של מקורבים.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "אחרי הביקורת: בן ארי מקפיאה את מינוי מנכ\"לית משרד התיירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pRThMbFp2cXZYdmNtUDdTRnZidW1DTGppVXRmZ0RKNnFzU0gxWUdpMUpPVlRoR3IyZ0diNk5ZaF90Vzk0OXVwLU44X3poT3V5UzlmeWVQTkJkX01yVzFjNVNmMjdzcks2YW5WT1U5bkp6Z0U?oc=5",
+      "author": "",
+      "published": "2026-12-21T07:45:52+00:00",
+      "angle": "הכתבה מתייחסת למינויים כחלק ממגמה רחבה יותר של מינויים פוליטיים בעייתיים.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "המינויים הבעייתים בממשלת איזנקוט: בן ארי מקפיאה מינוי של מנהלת סיעת יש עתיד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jc2pxbnQwSlFta2pvS2xENENlS1BNeGNOM3d0NnlFNE1QYTRvQkEyRTJEWklCWXpoS2g4TWFrazBiVTFWaEFndHc5OGEtVFIxdkd2eXlDLXA3d0tqQWItbW1kRTA0TTI0RUE?oc=5",
+      "author": "",
+      "published": "2026-12-21T07:35:42+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T22:48",
+  "auto": true
+}

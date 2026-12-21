@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 38,
-    "c": 37,
-    "r": 25,
+    "c": 24,
+    "r": 38,
     "count": {
-      "left": 3,
+      "left": 5,
       "center": 3,
-      "right": 2
+      "right": 5
     }
   },
   "image": {
@@ -125,10 +125,65 @@
       "published": "2026-12-19T14:24:48+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הרצוג לשר החוץ הנפאלי: \"ישראל לוקחת אחריות מלאה על מות ארבעת החיילים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/herzog-nepal-foreign-minister-meeting",
+      "author": "",
+      "published": "2026-12-21T15:30:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "הרצוג לשר החוץ של נפאל על החיילים שנהרגו בשוגג מירי צה\"ל: \"ישראל לוקחת אחריות מלאה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/714140/",
+      "author": "",
+      "published": "2026-12-21T15:20:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "הרצוג הביע צער עמוק על מתקנת סוריה בפגישה עם שרת החוץ של נפאל",
+      "title_orig": "Herzog meets with Nepal’s FM, expresses ‘deep regret’ over Syria strike",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/herzog-meets-with-nepals-fm-expresses-deep-regret-over-syria-strike",
+      "author": "",
+      "published": "2026-12-21T18:49:10+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "הרצוג נפגש עם שר החוץ של נפל לאחר טעות צבאית קטלנית בסוריה",
+      "title_orig": "Herzog meets Nepal's Foreign Minister after deadly IDF error in Syria",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701069",
+      "author": "",
+      "published": "2026-12-21T15:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "'חשבון מלא' על הריגת שומרי השלום: שרת החוץ הנפאלי דורש",
+      "title_orig": "Nepal's foreign minister calls for 'full accountability' for peacekeepers' killing",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-calls-full-accountability-peacekeepers-killing",
+      "author": "",
+      "published": "2026-12-19T12:45:06+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-21T18:39",
-  "backfilled_at": "2026-12-21T18:39"
+  "updated_at": "2026-12-21T22:39",
+  "backfilled_at": "2026-12-21T22:39"
 }

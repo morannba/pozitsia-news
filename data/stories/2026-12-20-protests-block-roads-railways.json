@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 45,
-    "r": 35,
+    "l": 19,
+    "c": 43,
+    "r": 38,
     "count": {
       "left": 4,
       "center": 9,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -257,10 +257,21 @@
       "published": "2026-12-19T15:47:16+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "מפגינים נגד השלטון חוסמים את הכניסה לירושלים",
+      "title_orig": "Anti-government protesters block entrance to Jerusalem",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701099",
+      "author": "",
+      "published": "2026-12-21T20:12:44+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-21T14:36",
-  "backfilled_at": "2026-12-21T18:39"
+  "updated_at": "2026-12-21T22:39",
+  "backfilled_at": "2026-12-21T22:39"
 }

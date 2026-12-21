@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-21-finance-minister-reveals-budget-deficit",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T22:43",
+  "title": "שרת האוצר חשפה חריגה תקציבית של מיליארדי שקלים בתקציב הביטחון",
+  "tag": "כלכלה · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "שרה האוצר, לירן אבישר בן חורין, חשפה במליאת הכנסת קיומה של חריגה בתקציב הביטחון. היא הנחתה את מנכ״ל המשרד לתחקר את הפרשה והזהירה מפני פגיעה בכלכלה הישראלית.",
+  "summary_left": "",
+  "summary_right": "ישראל היום מציינת שהשרה לא ציינה סכום הבור התקציבי ולא פירטה אילו סעיפים נפרצו לטענתה. הכתבה מתמקדת בביקורת של השרה על המצב התקציבי.",
+  "summary_center_frame": "מקורות המרכז מדווחים על החריגה התקציבית כעל 'עבירה על חוק התקציב' ומתייחסים להצהרתה של שרת האוצר כאזהרה מפני פגיעה בכלכלה.",
+  "common": "כל המקורות מציינים כי שרת האוצר חשפה חריגה בתקציב הביטחון והנחתה לתחקור את הפרשה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "לירן אבישר בן חורין",
+    "משרד האוצר",
+    "כנסת ישראל",
+    "ישראל",
+    "תקציב הביטחון",
+    "מנכ״ל משרד האוצר"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 75,
+    "r": 25,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/21/895497b0-fd66-11f1-9c69-855230299571__h675_w1200.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/economic/avishar-ben-horin-defense-budget-overrun"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "שרת האוצר חשפה בור תקציבי עצום: \"לא הולכים לסבב של עוד עשור אבוד\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/economic/avishar-ben-horin-defense-budget-overrun",
+      "author": "i24NEWS",
+      "published": "2026-12-21T17:41:07+00:00",
+      "angle": "i24NEWS מתאר את ההצהרה כחלק מדיון במליאת הכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "שרת האוצר חשפה: \"נפער בור תקציבי של מיליארדים בתקציב הביטחון, המשימה הראשונה - לתחקר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjq4mrizxg",
+      "author": "",
+      "published": "2026-12-21T16:37:56+00:00",
+      "angle": "ynet מדגיש את ההשוואה למצב אחרי מלחמת יום הכיפורים ואת החריגה כעבירה על חוק התקציב.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "שרת האוצר: חריגה של מיליארדים בתקציב הביטחון, כמו עולם שלישי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTUhUTGs5cDk5YkVUSl9FbUk3VUo2Qlc1SlNpZjR1TTZHRTZHOER0VTNVVi1iNkVuUUw5UmFlRkgySVJWVWNHQW5JMDVZXzloel93OUlZYzI3b0F2Z0ZGRnR4cVZYeV9ZS19QV2VWZXE?oc=5",
+      "author": "",
+      "published": "2026-12-21T16:32:05+00:00",
+      "angle": "חדשות 13 מתייחס לחריגה כאל מצב הדומה למדינה בעולם שלישי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "שרת האוצר: \"גיליתי חריגה של מיליארדים בתקציב הביטחון\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22113739",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-21T16:43:53+00:00",
+      "angle": "ישראל היום מתמקדת בהיעדר פרטים מהותיים בדברי השרה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T22:48",
+  "auto": true
+}

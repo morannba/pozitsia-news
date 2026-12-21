@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-21-iraq-car-explosion-us-strike",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T22:45",
+  "title": "פיצוץ ברכב בעיראק: לפחות שלושה הרוגים, ארה\"ב טוענת לבצע פעולה צבאית",
+  "tag": "ביטחון · המזרח התיכון",
+  "arena": "המפרץ",
+  "summary_center": "פיצוץ התרחש בעיראק, בפרובינציית דה כאר, וגבה שלושה הרוגים. מקורות אמריקניים טוענים כי בוצעה פעולה צבאית נגד מיליציה פרו-איראנית.",
+  "summary_left": "סגן הקונסול האיראני בבסרה מסר כי שלושה אזרחים איראנים נפגעו. Axios דיווחה שארה\"ב אחראית לפיצוץ, אך מפקדת הפיקוד המרכזי של צבא ארה\"ב סירבה להגיב.",
+  "summary_right": "מקורות עיראקים ו-Al Arabiya דיווחו כי הפעולה האמריקנית כיוונה את אבו סלאח אל-חלפי, דמות בכירה במיליציית כתائب حزبאללה. לפי הדיווחים, הוא חזר מאירואן.",
+  "summary_center_frame": "הכתבות מציינות כי האירוע התרחש על רקע מלחמה לא פתורה בין איראן לבין גורמים אחרים.",
+  "common": "כל המקורות מדווחים על פיצוץ ברכב בעיראק ועל טענה אמריקנית לפיה צבא ארה\"ב אחראי לאירוע.",
+  "dispute": "הדיווחים סותרים בנוגע למספר הקורבנות: Middle East Eye מדווחת על שלושה הרוגים, בעוד ש-Israel Hayom English ו-Washington Post מציינים שני אזרחים איראנים. דיווחים נוספים מזכירים גם מפקד מיליציה ואנשי Quds Force.",
+  "entities": [
+    "דה כאר",
+    "בסרה",
+    "אבו סלאח אל-חלפי",
+    "כתائب حزبאללה",
+    "Quds Force",
+    "מפקדת הפיקוד המרכזי של צבא ארה\"ב"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E2ZD6PL__v2__HighRes__PalestinianIsraelGazaConflict.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "Iranian consul: Three Iranians dead in car explosion in Iraq",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-consul-three-iranians-dead-car-explosion-iraq",
+      "author": "Hossam Desouky",
+      "published": "2026-12-21T19:30:51+00:00",
+      "angle": "דיווח על שלושה הרוגים איראנים וטענה אמריקנית לאחריות.",
+      "kind": "live"
+    },
+    {
+      "source": "wapo",
+      "title": "U.S. forces launch strike in Iraq against Iran-backed militia, official says",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
+      "author": "Dan Lamothe",
+      "published": "2026-12-21T19:09:08+00:00",
+      "angle": "הדגשת פעולה צבאית של ארה\"ב נגד מיליציה פרו-איראנית על רקע מלחמה לא פתורה.",
+      "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "US strike in Iraq kills senior Iranian-backed militia commander, 2 Iranians",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.com/2026/12/21/us-strike-in-iraq-kills-senior-iranian-backed-militia-commander-2-iranians/",
+      "author": "Omri Frydman",
+      "published": "2026-12-21T19:16:10+00:00",
+      "angle": "הצגת הפעולה האמריקנית כמיקוד במפקד מיליציה ויועצים איראנים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T22:48",
+  "auto": true
+}
