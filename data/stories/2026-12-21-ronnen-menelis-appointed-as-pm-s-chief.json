@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-21-ronnen-menelis-appointed-as-pm-s-chief",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-21",
+  "created": "2026-12-21T14:39",
+  "title": "רונן מנליס ימונה לראש הסגל בלשכת ראש הממשלה",
+  "tag": "פוליטי · מינויים",
+  "arena": "ישראל",
+  "summary_center": "ראש הממשלה גדי איזנקוט הודיע על מינוי רונן מנליס לראש הסגל בלשכתו. בנוסף, נעם בר-לב תכהן כיועצת בכירה וראש מערך התקשורת, וגל גולן תמונה לראש תחום מדיניות בלשכת ראש הממשלה.",
+  "summary_left": "הארץ מדווח כי מנליס היה מנהל הקמפיין של 'ישר' וכיהן בעבר כדובר צה\"ל, ונועם בר-לב הייתה ראשת המטה של ישר.",
+  "summary_right": "ישראל היום מציינת כי מאז 2006 לא מונה אדם לתפקיד ראש הסגל מלבד גברים. הכלי מתאר את המינויים כ'הכוורת של איזנקוט'.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על מינויו של רונן מנליס לראש הסגל בלשכת ראש הממשלה, ועל מינויין של נעם בר-לב וגל גולן לתפקידים נוספים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "רונן מנליס",
+    "נעם בר-לב",
+    "גל גולן",
+    "מפלגת ישר",
+    "צה\"ל"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 14,
+    "c": 57,
+    "r": 29,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-944c-d5b3-a5af-955f60580000/ad/53/fc85995e4bb583a5894d6e47e293/098401.jpg?precrop=2200,1279,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-944c-d5b3-a5af-955f60580000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איזנקוט הודיע שרונן מנליס ימונה לראש הסגל בלשכת רה\"מ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-944c-d5b3-a5af-955f60580000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-20T16:32:43+00:00",
+      "angle": "הארץ מתמקד בפרטים על הרקע של מנליס ובר-לב.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "איזנקוט מאייש את לשכתו: דובר צה\"ל לשעבר רונן מנליס ימונה לראש הסגל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40dVN3OU85SUd0bkNrcThzMHdUN2REekl5MjF5ZDVhS3N6Rzk5NW9DMHhNbnZDbjgwakxFSjEyalNJX1lVbTU1eS03eldYYWZwdFlNTEkxaXNzeEJldkZmRW1EZWU3UHNvMUE?oc=5",
+      "author": "",
+      "published": "2026-12-20T16:40:00+00:00",
+      "angle": "כלכליסט מתאר את המינויים כחלק מהאיוש של לשכת ראש הממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "רה\"מ איזנקוט הודיע: זה התפקיד החדש של יועצו רונן מנליס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/eisenkot-announces-manelis-new-role",
+      "author": "i24NEWS",
+      "published": "2026-12-20T16:37:47+00:00",
+      "angle": "i24NEWS מתמקד בהודעה על המינויים.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "איזנקוט הודיע: רונן מנליס ימונה לראש הסגל בלשכת ראש הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50QllFWmRJZXRSYTdWN3JNbm9GODQtWXJDOVNyYVVtQUxDd0tCMFo3RDVaQlFZSEJZMXNNN3l1MzRtTU80djZwVUYtMVJMckt4QWh4N01pcUpmSkpMd0lSNDlmeGhlTWcwQUgwZXpjdmI?oc=5",
+      "author": "",
+      "published": "2026-12-20T16:33:21+00:00",
+      "angle": "חדשות 13 מדווחת באופן עובדתי על המינויים.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ראש הממשלה איזנקוט הודיע על מינויים בלשכתו: רונן מנליס ימונה לראש הסגל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xWWhULU8xSm9aODNQSjVFTUxpOVNmODBROExHTklFUVZGTV9jaHJ3My0yLXc1Q1VXSlVKTHBndlVKSUl2bmc1M3dtZi1KZTM1c3hxaHNMRk9UZnZRbno3bFotbVl6RUdlZlQxXzln?oc=5",
+      "author": "",
+      "published": "2026-12-20T07:33:25+00:00",
+      "angle": "כאן חדשות מדווחת באופן עובדתי על המינויים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט משלים את הכוורת: רונן מנליס ימונה לראש הסגל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22106536",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-20T17:01:19+00:00",
+      "angle": "ישראל היום מדגישה את העובדה שכל ראשי הסגל בעבר היו גברים.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "הכוורת של איזנקוט: רונן מנליס ימונה לראש הסגל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44YzJHeFgwdWY2UWdDR2JnTVB3Q2pMVjBucE1HeFZvUV9IZjZ2NEJ6YVpXMHkyUURoeUNrNTQ2Yy1QV3pfNmdDLU5IcUJsTlNYR0htUFhvR191Y1lLelkyZ21kWkJwODZSdGc?oc=5",
+      "author": "",
+      "published": "2026-12-20T15:02:42+00:00",
+      "angle": "מקור ראשון מתאר את המינויים כ'הכוורת של איזנקוט'.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-21T14:41",
+  "auto": true
+}

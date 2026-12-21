@@ -4,32 +4,32 @@
   "status": "published",
   "date": "2026-12-21",
   "created": "2026-12-21T05:45",
-  "title": "ליברמן הציב אולטימטום למועצת השלום לפירוק חמאס תוך שלושה חודשים",
-  "tag": "ביטחון · עזה",
-  "arena": "עזה",
-  "summary_center": "שר הביטחון אביגדור ליברמן קבע כי יש לפרק את חמאס מנשקו תוך שלושה חודשים. הוא נפגש עם הנציב העליון של מועצת השלום לעזה, ניקולאי מלדנוב, ועם טוני בלייר, במסגרת פגישה שבה הוצגו צעדים ליישום תוכנית 20 הנקודות של דונלד טראמפ. ליברמן הזהיר שאם המאמצים ייכשלו, ישראל תפעל לפירוק חמאס בכל האמצעים העומדים לרשותה.",
+  "title": "ליברמן הציב אולטימטום למועצת השלום לפירוק חמאס מנשקו",
+  "tag": "פוליטי · עזה",
+  "arena": "",
+  "summary_center": "שר הביטחון אביגדור ליברמן הצהיר כי שיקום רצועת עזה כפוף לפירוקו והכנתו של חמאס. הוא קבע אולטימטום של שלושה חודשים למועצת השלום להשלמת הפירוק, ואמר שאם המאמצים ייכשלו ישראל תפעל בכל האמצעים העומדים לרשותה. הפגישה התקיימה בנוכחות הנציב העליון של מועצת השלום לעזה וטוני בלייר.",
   "summary_left": "",
-  "summary_right": "ערוץ 7 ועוד מדווחים על הפגישה בין ליברמן למלדנוב ובלייר, תוך הדגשת מחויבות ישראל לתוכנית טראמפ והתניית שיקום הרצועה בפירוק חמאס.",
-  "summary_center_frame": "ynet וכאן חדשות מדווחים על האולטימטום של ליברמן, תוך ציון כי הוא הודיע למועצת השלום שאם מאמציה ייכשלו ישראל תפעל לפירוק חמאס בכל האמצעים.",
-  "common": "כל המקורות מדווחים על אולטימטום של ליברמן בדרישה לפירוק חמאס תוך שלושה חודשים, וכי אי הצלחה תביא לפעולה ישראלית.",
+  "summary_right": "מקורות ימין מתארים את האולטימטום כהצבת דדליין ברור לפירוק חמאס, תוך הדגשת ההשלכות במקרה של כישלון המועצה.",
+  "summary_center_frame": "רוב המקורות מדווחים על האירוע באופן עובדתי, תוך ציטוט ישיר של דברי ליברמן והתייחסות לתוכנית 20 הנקודות של טראמפ.",
+  "common": "כל המקורות מציינים שהאולטימטום הופנה למועצת השלום, וכי שיקום עזה מותנה בפירוק חמאס.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "אביגדור ליברמן",
-    "ניקולאי מלדנוב",
-    "טוני בלייר",
     "חמאס",
     "מועצת השלום לעזה",
-    "ישראל"
+    "טוני בלייר",
+    "ניקולאי מלדנוב",
+    "רצועת עזה"
   ],
-  "disagreement": 0,
+  "disagreement": 1,
   "bias": {
-    "l": 0,
-    "c": 60,
-    "r": 40,
+    "l": 17,
+    "c": 41,
+    "r": 42,
     "count": {
-      "left": 0,
-      "center": 3,
-      "right": 2
+      "left": 2,
+      "center": 5,
+      "right": 5
     }
   },
   "image": {
@@ -39,6 +39,28 @@
   },
   "sources": [
     {
+      "source": "haaretz_en",
+      "title": "ליברמן: שיקום עזה תלוי בפירוק חמאס",
+      "title_orig": "Lieberman Tells Blair Gaza Rebuilding Hinges on Hamas' Disarmament",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTnQ5N3NpQjhWMjVUbzAxOW9YSklfMnhFbm84Rk83dE1JZzlYcVNpcTZkTVU1bHduaWhlYjRUUDJDSVVFWm4ydE9TMnctejktb01rY25rMFBCamJPaHpuSHpJVjFXWURLX2xZWThyN2h5WlhaTlJTM3pjYWNiZFkwMml3dm1nMzh4M2kzZzV4ZjNSU2l6bGRyVkpWYTIyQjE4SFk5NnFBX09qTnZKR014TTJVdW9CalQwc2ZXZmhHOTd6XzRMbFJGMlcwcktJYzJ5Sl9JdjBMV2VBSUVkWUpzRVllV256M043QmQ5UmxTOTZha2hSWXhBV3ZRanN6RnJUQk9GNUluZnRTUjFrbXBPYnpkOA?oc=5",
+      "author": "",
+      "published": "2026-12-21T08:25:00+00:00",
+      "angle": "Haaretz English מתמקד בדרישת ליברמן לפירוק חמאס כתנאי לשיקום רצועת עזה.",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "ליברמן הציב למועצת השלום אולטימטום של שלושה חודשים לפירוק חמאס מנשקו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/713962/",
+      "author": "",
+      "published": "2026-12-20T21:16:09+00:00",
+      "angle": "דבר מדגיש את מחויבות ישראל ליישום תוכנית טראמפ ואת התנאי של פירוק חמאס.",
+      "kind": "news"
+    },
+    {
       "source": "i24he",
       "title": "ליברמן באולטימטום למועצת השלום לעזה: יש לכם 90 יום לפרק את חמאס מנשקו",
       "title_orig": "",
@@ -46,7 +68,7 @@
       "link": "https://www.i24news.tv/he/news/news/diplomacy/liberman-ultimatum-gaza-peace-board-disarm-hamas",
       "author": "i24NEWS",
       "published": "2026-12-20T19:30:31+00:00",
-      "angle": "i24NEWS מדווח על הפגישה בין ליברמן לנציב מועצת השלום וחבר המועצה.",
+      "angle": "i24NEWS מתאר את האירוע כפגישה בין ליברמן לנציב מועצת השלום ובלייר בנושא תוכנית טראמפ.",
       "kind": "news"
     },
     {
@@ -57,7 +79,7 @@
       "link": "https://www.ynet.co.il/news/article/rksdm9bwql",
       "author": "",
       "published": "2026-12-20T18:02:39+00:00",
-      "angle": "ynet מתמקד בהודעה של ליברמן על פעולה ישראלית במקרה של כישלון המועצה.",
+      "angle": "ynet מתייחס לאיום הישראלי לפעולה לפירוק חמאס בכל האמצעים במקרה של כישלון המועצה.",
       "kind": "news"
     },
     {
@@ -68,7 +90,7 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VSzZjTkg0Q1NjNERUX2lkSFhnTnpPa0x5YUNheC1OY0VIQ0htS0R5V1JxRjZwdmRNVmFiUG52dWp2NHBTTUdBWjZRRlNHbzBaOWZFdFduRi0zUXE5S3hfenBTSHlfcU11U2tadmZB?oc=5",
       "author": "",
       "published": "2026-12-20T06:42:12+00:00",
-      "angle": "כאן חדשות מציינת את האיום הישראלי לפעולה בכל האמצעים.",
+      "angle": "כאן חדשות מדגישה את האיום הישראלי לפעולה בכל האמצעים במקרה של כישלון הפירוק.",
       "kind": "news"
     },
     {
@@ -90,10 +112,67 @@
       "link": "https://www.inn.co.il/flashes/1146855",
       "author": "",
       "published": "2026-12-20T19:20:53+00:00",
-      "angle": "ערוץ 7 מדגיש את מחויבות ישראל לתוכנית טראמפ והתניית שיקום הרצועה בפירוק חמאס.",
+      "angle": "ערוץ 7 מציין את מחויבות ישראל לתוכנית טראמפ ואת התניה של שיקום הרצועה בפירוק חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "האולטימטום של ליברמן: שלושה חודשים לפירוק חמאס מנשקו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhczh1SGU0Mk9uZS1ldzRXZzRxbkI0TVliSWNvZElXOGZiVDlHSTBFRE9oMmtDNTNETzN3b05TZUl4VjZucWlzTldxal91TWVwampxMXdPRUVGLU9CUFc3MHF4eTFzM1hG?oc=5",
+      "author": "",
+      "published": "2026-12-21T04:21:55+00:00",
+      "angle": "מקור ראשון מתאר את האולטימטום כהצבת דדליין לפירוק חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "שר הביטחון ליברמן מציב אולטימטום: פירוק חמאס מנשקו בתוך שלושה חודשים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2790579/",
+      "author": "",
+      "published": "2026-12-21T07:39:24+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "ליברמן הבהיר לטוני בלייר: \"פירוז עזה ופירוק חמאס מנשקו הם תנאי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1400870",
+      "author": "",
+      "published": "2026-12-21T08:06:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "ליברמן לטוני בלייר: לא תהיה שיקום של עזה לפני שחמאס יתפרק",
+      "title_orig": "Liberman Tells Tony Blair: No Gaza Reconstruction Before Hamas Disarms",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0pVLURuTE9ZUVRyZkhOV0E1eWRPb3VhRXBoMnF4UUNtaGQzS3FUTTN1S0Q0QllBZ3h5Ti0tMHljRXJQM2t4dms1SFRqTXU1Y04td3haUDktQjY4WndHUUhRandDd2dxOUprQl81WXk5cEFnQ2pNVWFKUTMzNDlhNDVaX1hNSEZXWFNDQkR2MFVldkRYclBQSDBmcFRDWGxlWVhMT3BFNkVSYXNOTzdKMFJHaFhHdXM4UjEwTGpvbFZoaDdQb24tSF9kUVIyTkNrTzJnMXl1OG8",
+      "author": "",
+      "published": "2026-12-21T08:30:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "ליברמן דן בפירוק הכוח הצבאי בעזה עם מילדנוב ובלאיר",
+      "title_orig": "Israeli defense minister discusses Gaza demilitarization with Mladenov, Blair",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/israeli-defense-minister-discusses-gaza-demilitarization-with-mladenov-blair",
+      "author": "",
+      "published": "2026-12-21T06:17:40+00:00",
+      "angle": "",
       "kind": "news"
     }
   ],
   "published_at": "2026-12-21T06:02",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T14:36",
+  "backfilled_at": "2026-12-21T14:36"
 }

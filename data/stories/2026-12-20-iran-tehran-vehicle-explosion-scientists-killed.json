@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 8,
-    "c": 30,
-    "r": 62,
+    "l": 7,
+    "c": 29,
+    "r": 64,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 8
+      "right": 9
     }
   },
   "image": {
@@ -180,10 +180,21 @@
       "published": "2026-12-20T16:26:24+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "פיצוץ רכב קטלני ליד טהרן מעורר טענות ל'חיסול' – איראן מזהירה בתגובה",
+      "title_orig": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+      "author": "",
+      "published": "2026-12-20T23:02:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
   "auto": true,
-  "updated_at": "2026-12-21T03:09",
-  "backfilled_at": "2026-12-21T03:09"
+  "updated_at": "2026-12-21T14:36",
+  "backfilled_at": "2026-12-21T14:36"
 }

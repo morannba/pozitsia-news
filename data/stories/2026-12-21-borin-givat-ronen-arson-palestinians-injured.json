@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -92,8 +92,32 @@
       "published": "2026-12-20T19:22:39+00:00",
       "angle": "הדיווח מתמקד בהצתה הראשונית ובפעולות הצבא והמשטרה.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "פלסטינים הציתו מבנה יהודי; עשרות יהודים הציתו בתים בבורין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCX1VZM1l2N3E4ZmZSaldWRGp4V1NjRmFVcWdKQThpYXh0ci1XR25QMktIMlg2Y2dBU1dqSkZoOF80MVdUckpiLWgtVQ",
+      "author": "",
+      "published": "2026-12-20T19:34:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "עימותים ביו\"ש: פלסטינים הציתו חלק ממאחז, ישראלים שרפו מבנים פלסטיניים בתגובה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/west-bank-clashes-outpost-torched-arson",
+      "author": "",
+      "published": "2026-12-20T21:13:28+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T06:02",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-21T14:36",
+  "backfilled_at": "2026-12-21T14:36"
 }

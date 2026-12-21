@@ -24,12 +24,12 @@
   "disagreement": 5,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 22,
+    "r": 78,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -125,10 +125,21 @@
       "published": "2026-12-19T19:35:48+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "הפגנת הימין בקפלן: היערכות לעשרות אלפים - אלה הכבישים שייחסמו הערב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22096315",
+      "author": "",
+      "published": "2026-12-19T12:56:14+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-20T17:12",
-  "backfilled_at": "2026-12-21T03:09"
+  "updated_at": "2026-12-21T14:36",
+  "backfilled_at": "2026-12-21T14:36"
 }

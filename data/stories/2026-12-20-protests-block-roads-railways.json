@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 21,
-    "c": 47,
-    "r": 32,
+    "l": 20,
+    "c": 45,
+    "r": 35,
     "count": {
       "left": 4,
       "center": 9,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -246,10 +246,21 @@
       "published": "2026-12-19T20:30:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "קפלן על סף פיצוץ: 1,000 שוטרים, 20 אלף מפגינים צפויים - נתניהו יהיה שם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/kaplan-protest-police-brace-netanyahu-attends",
+      "author": "",
+      "published": "2026-12-19T15:47:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T05:46",
   "auto": true,
-  "updated_at": "2026-12-21T03:09",
-  "backfilled_at": "2026-12-21T03:09"
+  "updated_at": "2026-12-21T14:36",
+  "backfilled_at": "2026-12-21T14:36"
 }

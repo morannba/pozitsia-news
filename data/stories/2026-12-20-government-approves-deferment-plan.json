@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 13,
-    "c": 40,
-    "r": 47,
+    "l": 16,
+    "c": 47,
+    "r": 37,
     "count": {
-      "left": 2,
-      "center": 6,
+      "left": 3,
+      "center": 9,
       "right": 7
     }
   },
@@ -202,10 +202,54 @@
       "published": "2026-12-20T09:46:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "מול נתניהו יצאו לרחובות - ומה מול מתווה הגיוס של איזנקוט?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383966863",
+      "author": "",
+      "published": "2026-12-21T04:06:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "מתווה הגיוס שאושר בממשלה הוא בלוף לאומי שפוגע במשרתים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/751874/",
+      "author": "",
+      "published": "2026-12-21T05:00:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "מתווה הגיוס - הגרוע מכל העולמות: לא יביא חיילים וידחוף צעירים לישיבות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ1c0SnZzbnl2dHhxRFB0TElXSTR1eDdTVDBiSGcwX3dEUjFJeFhPRl9pMnlWRXB1Rnp1QlhyUnpwNUlyM2pKa0xyZ2NwMW5UY1YtZUMzZzlaLUtRZjdleGJGYlBHX2wwZ0xsUTBvVU1YZkY3RmpvNVVKZ3pfOG01eU1vYXFpMEh1clU2UDJBaGVtdDM0SDhPLS1wNE1WX1E1a0ZV",
+      "author": "",
+      "published": "2026-12-20T13:21:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "סטרוק מזהירה: איזנקוט עלול לאשר את מתווה 15 הנקודות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94LVQzTEptaGxpd0loVXA1cENBNzNQLV9Qem45U0c0ZzlDLU5XSzhqOHEteHpfZG16NThlUU9jUHI3Q09OUFZpeU84RU9Uc2dEX1Vvd2ZERFlZSjhTRHR6el9R",
+      "author": "",
+      "published": "2026-12-17T21:28:46+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-20T21:01",
   "auto": true,
-  "updated_at": "2026-12-21T03:09",
-  "backfilled_at": "2026-12-21T03:09"
+  "updated_at": "2026-12-21T14:36",
+  "backfilled_at": "2026-12-21T14:36"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 24,
+    "c": 41,
+    "r": 35,
     "count": {
       "left": 4,
-      "center": 6,
+      "center": 7,
       "right": 6
     }
   },
@@ -213,10 +213,21 @@
       "published": "2026-12-17T11:17:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "ארגוני העוטף דורשים: פירוז מלא לפני שיקום ופריסת כוחות בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/sheva/israel/383966573",
+      "author": "",
+      "published": "2026-12-17T17:39:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-19T06:10",
   "auto": true,
-  "updated_at": "2026-12-21T03:16",
-  "backfilled_at": "2026-12-21T03:16"
+  "updated_at": "2026-12-21T14:36",
+  "backfilled_at": "2026-12-21T14:36"
 }
