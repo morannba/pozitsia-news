@@ -4,31 +4,31 @@
   "status": "published",
   "date": "2026-12-21",
   "created": "2026-12-21T22:43",
-  "title": "שרת האוצר חשפה חריגה תקציבית של מיליארדי שקלים בתקציב הביטחון",
-  "tag": "כלכלה · ביטחון",
-  "arena": "ישראל",
-  "summary_center": "שרה האוצר, לירן אבישר בן חורין, חשפה במליאת הכנסת קיומה של חריגה בתקציב הביטחון. היא הנחתה את מנכ״ל המשרד לתחקר את הפרשה והזהירה מפני פגיעה בכלכלה הישראלית.",
-  "summary_left": "",
-  "summary_right": "ישראל היום מציינת שהשרה לא ציינה סכום הבור התקציבי ולא פירטה אילו סעיפים נפרצו לטענתה. הכתבה מתמקדת בביקורת של השרה על המצב התקציבי.",
-  "summary_center_frame": "מקורות המרכז מדווחים על החריגה התקציבית כעל 'עבירה על חוק התקציב' ומתייחסים להצהרתה של שרת האוצר כאזהרה מפני פגיעה בכלכלה.",
-  "common": "כל המקורות מציינים כי שרת האוצר חשפה חריגה בתקציב הביטחון והנחתה לתחקור את הפרשה.",
+  "title": "שרת האוצר חשפה חריגה תקציבית בתקציב הביטחון",
+  "tag": "פוליטיקה · כלכלה",
+  "arena": "",
+  "summary_center": "לירן אבישר בן חורין, שרת האוצר, חשפה קיומה של חריגה בתקציב הביטחון. היא הנחתה את מנכ״ל המשרד לתחקר את הפרשה והזהירה מפני השלכות כלכליות ארוכות טווח.",
+  "summary_left": "המקורות שמאלה מדגישים כי החריגה מהווה 'עבירה על חוק התקציב' ומשווים את המצב למדינה בעולם שלישי.",
+  "summary_right": "המקורות מימין מציינים כי שרת האוצר לא ציינה בשמם גורמים שאחראים לחריגה ולא פירטה אילו סעיפים נפרצו, ומדגישים את הצורך במניעת 'עשור אבוד' כתוצאה מהתקציב.",
+  "summary_center_frame": "המקורות שבמרכז מדווחים על גודל החריגה התקציבית המשוערך בכ-20 מיליארד שקל.",
+  "common": "כל המקורות מסכימים שהשרה חשפה חריגה בתקציב הביטחון והנחתה לתחקור את הפרשה.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "לירן אבישר בן חורין",
     "משרד האוצר",
+    "משרד הביטחון",
     "כנסת ישראל",
     "ישראל",
-    "תקציב הביטחון",
-    "מנכ״ל משרד האוצר"
+    "עולם שלישי"
   ],
-  "disagreement": 4,
+  "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 75,
-    "r": 25,
+    "l": 14,
+    "c": 72,
+    "r": 14,
     "count": {
-      "left": 0,
-      "center": 3,
+      "left": 1,
+      "center": 5,
       "right": 1
     }
   },
@@ -39,6 +39,17 @@
   },
   "sources": [
     {
+      "source": "themarker",
+      "title": "שרת האוצר: גיליתי בור תקציבי גדול שפרץ בחוסר אחריות את תקציב המדינה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEtybzNPRndleWhoclQtY0ZxcjVvMmZUMzdBMktIM2haVWx6S1pJcE00Zi03eGNvaUpOV1czWmxYaG9fRTFsY0hzNm55WHBkNXlQdHczYnN2LXFpdURPWjI1UlVEb3BYUlpCdldtYUhrLTJ2Y1RVQ1A5ckVtcFAzX2JheGNONDdjUkZ5ZFRockU3bXNjeGdtY21PcEdvRjZHMjAyQU9yYw",
+      "author": "",
+      "published": "2026-12-21T16:37:00+00:00",
+      "angle": "TheMarker מתמקדת בהיבט של הפרה חוקית וביקורת על הטיפול התקציבי.",
+      "kind": "news"
+    },
+    {
       "source": "i24he",
       "title": "שרת האוצר חשפה בור תקציבי עצום: \"לא הולכים לסבב של עוד עשור אבוד\"",
       "title_orig": "",
@@ -46,7 +57,7 @@
       "link": "https://www.i24news.tv/he/news/economic/avishar-ben-horin-defense-budget-overrun",
       "author": "i24NEWS",
       "published": "2026-12-21T17:41:07+00:00",
-      "angle": "i24NEWS מתאר את ההצהרה כחלק מדיון במליאת הכנסת.",
+      "angle": "i24NEWS מדווח באופן עובדתי על החריגה וההנחיה לתחקור.",
       "kind": "news"
     },
     {
@@ -57,7 +68,7 @@
       "link": "https://www.ynet.co.il/news/article/rjq4mrizxg",
       "author": "",
       "published": "2026-12-21T16:37:56+00:00",
-      "angle": "ynet מדגיש את ההשוואה למצב אחרי מלחמת יום הכיפורים ואת החריגה כעבירה על חוק התקציב.",
+      "angle": "ynet מדגיש את גובה הסכום ומקשר אותו להשלכות כלכליות עתידיות.",
       "kind": "news"
     },
     {
@@ -68,7 +79,29 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTUhUTGs5cDk5YkVUSl9FbUk3VUo2Qlc1SlNpZjR1TTZHRTZHOER0VTNVVi1iNkVuUUw5UmFlRkgySVJWVWNHQW5JMDVZXzloel93OUlZYzI3b0F2Z0ZGRnR4cVZYeV9ZS19QV2VWZXE?oc=5",
       "author": "",
       "published": "2026-12-21T16:32:05+00:00",
-      "angle": "חדשות 13 מתייחס לחריגה כאל מצב הדומה למדינה בעולם שלישי.",
+      "angle": "חדשות 13 משווה את המצב למדינה בעולם שלישי ומדגיש את חומרת ההפרה.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "שרת האוצר: \"גיליתי חריגה גדולה בתקציב הביטחון. התנהלות מסוכנת כמו בעולם השלישי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaaTJkNHotbHdOMmdqQ3o5THpMTE5aRnhaa0YzYmJadGVNT21aU1hqNzhfcHRBdDE2Wnd3VmxtQXdnLXJGNUY2Z3NHRGhhSGp4WFRUYllUem5MT2NHSUtra0g2SmEtN0hU",
+      "author": "",
+      "published": "2026-12-21T16:41:00+00:00",
+      "angle": "כלכליסט מתמקדת בהיבט המסוכן של ההתנהלות התקציבית ובהשוואה למדינות העולם השלישי.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שרת האוצר: גיליתי בור תקציבי גדול במשרד הביטחון, התנהלות שמזכירה מדינת עולם שלישי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ieXJZaWNrMzh5MC1LMFdXaDg2NlVZMl9kZXUwVS1LR2xzSlFrQU14RlhNSWhyeUhDSjRpQVZCZXlvR1J5SlJ0SjJ5QnhJci1MUURfbUY2M19WR25PYVY2NmhOa2h1SUU",
+      "author": "",
+      "published": "2026-12-21T17:33:55+00:00",
+      "angle": "כאן חדשות מדווח על החריגה ומציינת את ההתנהלות הבעייתית המזכירה מדינות עולם שלישי.",
       "kind": "news"
     },
     {
@@ -79,10 +112,12 @@
       "link": "https://www.israelhayom.co.il/news/politics/article/22113739",
       "author": "ביני אשכנזי",
       "published": "2026-12-21T16:43:53+00:00",
-      "angle": "ישראל היום מתמקדת בהיעדר פרטים מהותיים בדברי השרה.",
+      "angle": "ישראל היום מצטטת את דבריה של שרת האוצר על 'עבירה על חוק התקציב' ומזהירה מפני השלכות כלכליות.",
       "kind": "news"
     }
   ],
   "published_at": "2026-12-21T22:48",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-22T09:18",
+  "backfilled_at": "2026-12-22T09:18"
 }

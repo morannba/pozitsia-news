@@ -17,7 +17,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 1
+   "right": 3
   },
   "summary": "שרה התיירות מרב בן ארי הקפיאה את מינויה של נטע אטיאס, מנהלת סיעת יש עתיד, למנכ״לית משרד התיירות. החרם בא בעקבות ביקורת ציבורית על המינוי. שר החוץ יאיר לפיד מינה מספר מקורבים לתפקידי בכירים במשרד החוץ.",
   "frames": {
@@ -54,6 +54,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jc2pxbnQwSlFta2pvS2xENENlS1BNeGNOM3d0NnlFNE1QYTRvQkEyRTJEWklCWXpoS2g4TWFrazBiVTFWaEFndHc5OGEtVFIxdkd2eXlDLXA3d0tqQWItbW1kRTA0TTI0RUE?oc=5",
     "published": "2026-12-21T07:35:42+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1146932",
+    "published": "2026-12-21T08:07:05+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019437-ברגע-האחרון-השרה-בממשלת-איזנקוט-חוזרת-בה",
+    "published": "2026-12-21T07:58:53+00:00"
    }
   ]
  },
@@ -75,7 +87,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "במהלך דיון בוועדת החוץ והביטחון בכנסת, חילופי דברים בין יו\"ר הוועדה רם בן ברק לעומר אמסלם, הלום קרב, עוררו סערה. אמסלם הביע את כאבו על חלוקת התפקידים בוועדות הכנסת, ואילו בן ברק השיב לו: \"כואב לך? תיקח אקמול\". בעקבות הדברים, נפתלי בנט תקף את בן ברק.",
   "frames": {
@@ -106,6 +118,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019513-הלום-קרב-כואב-לי-הלב-בן-ברק-תיקח-אקמול",
     "published": "2026-12-21T16:41:33+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22113897",
+    "published": "2026-12-21T17:17:27+00:00"
    }
   ]
  },
@@ -159,28 +177,34 @@
   "id": "2026-12-21-finance-minister-reveals-budget-deficit",
   "date": "2026-12-21",
   "url": "https://pozitsia.co.il/story/2026-12-21-finance-minister-reveals-budget-deficit.html",
-  "title": "שרת האוצר חשפה חריגה תקציבית של מיליארדי שקלים בתקציב הביטחון",
-  "tag": "כלכלה · ביטחון",
+  "title": "שרת האוצר חשפה חריגה תקציבית בתקציב הביטחון",
+  "tag": "פוליטיקה · כלכלה",
   "entities": [
    "לירן אבישר בן חורין",
    "משרד האוצר",
+   "משרד הביטחון",
    "כנסת ישראל",
    "ישראל",
-   "תקציב הביטחון",
-   "מנכ״ל משרד האוצר"
+   "עולם שלישי"
   ],
-  "disagreement": 4,
+  "disagreement": 6,
   "coverage": {
-   "left": 0,
-   "center": 3,
+   "left": 1,
+   "center": 5,
    "right": 1
   },
-  "summary": "שרה האוצר, לירן אבישר בן חורין, חשפה במליאת הכנסת קיומה של חריגה בתקציב הביטחון. היא הנחתה את מנכ״ל המשרד לתחקר את הפרשה והזהירה מפני פגיעה בכלכלה הישראלית.",
+  "summary": "לירן אבישר בן חורין, שרת האוצר, חשפה קיומה של חריגה בתקציב הביטחון. היא הנחתה את מנכ״ל המשרד לתחקר את הפרשה והזהירה מפני השלכות כלכליות ארוכות טווח.",
   "frames": {
-   "left": "",
-   "right": "ישראל היום מציינת שהשרה לא ציינה סכום הבור התקציבי ולא פירטה אילו סעיפים נפרצו לטענתה. הכתבה מתמקדת בביקורת של השרה על המצב התקציבי."
+   "left": "המקורות שמאלה מדגישים כי החריגה מהווה 'עבירה על חוק התקציב' ומשווים את המצב למדינה בעולם שלישי.",
+   "right": "המקורות מימין מציינים כי שרת האוצר לא ציינה בשמם גורמים שאחראים לחריגה ולא פירטה אילו סעיפים נפרצו, ומדגישים את הצורך במניעת 'עשור אבוד' כתוצאה מהתקציב."
   },
   "sources": [
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEtybzNPRndleWhoclQtY0ZxcjVvMmZUMzdBMktIM2haVWx6S1pJcE00Zi03eGNvaUpOV1czWmxYaG9fRTFsY0hzNm55WHBkNXlQdHczYnN2LXFpdURPWjI1UlVEb3BYUlpCdldtYUhrLTJ2Y1RVQ1A5ckVtcFAzX2JheGNONDdjUkZ5ZFRockU3bXNjeGdtY21PcEdvRjZHMjAyQU9yYw",
+    "published": "2026-12-21T16:37:00+00:00"
+   },
    {
     "outlet": "i24he",
     "lean": "center",
@@ -198,6 +222,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VTUhUTGs5cDk5YkVUSl9FbUk3VUo2Qlc1SlNpZjR1TTZHRTZHOER0VTNVVi1iNkVuUUw5UmFlRkgySVJWVWNHQW5JMDVZXzloel93OUlZYzI3b0F2Z0ZGRnR4cVZYeV9ZS19QV2VWZXE?oc=5",
     "published": "2026-12-21T16:32:05+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaaTJkNHotbHdOMmdqQ3o5THpMTE5aRnhaa0YzYmJadGVNT21aU1hqNzhfcHRBdDE2Wnd3VmxtQXdnLXJGNUY2Z3NHRGhhSGp4WFRUYllUem5MT2NHSUtra0g2SmEtN0hU",
+    "published": "2026-12-21T16:41:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ieXJZaWNrMzh5MC1LMFdXaDg2NlVZMl9kZXUwVS1LR2xzSlFrQU14RlhNSWhyeUhDSjRpQVZCZXlvR1J5SlJ0SjJ5QnhJci1MUURfbUY2M19WR25PYVY2NmhOa2h1SUU",
+    "published": "2026-12-21T17:33:55+00:00"
    },
    {
     "outlet": "israelhayom",
@@ -224,7 +260,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 3,
-   "center": 0,
+   "center": 1,
    "right": 1
   },
   "summary": "ראש הממשלה גדי איזנקוט אמר לבכירי מועצת השלום כי הממשלה מחויבת לפירוק חמאס בחודשים הקרובים. הוא הדגיש את הצורך בקבלת החלטות בנושא כבר בחודשים הקרובים, וציין שהדבר מקביל להתחייבויות של ממשלות קודמות במסגרת תוכנית 20 הנקודות של טראמפ ושארם א־שייח'. בפגישה השתתפו ניקולאי מלדנוב וטוני בלייר.",
@@ -256,6 +292,12 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-eisenkot-violating-gaza-board-peace-commitments",
     "published": "2026-12-20T03:56:36+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjt6fti11qg",
+    "published": "2026-12-21T15:58:44+00:00"
    }
   ]
  },
@@ -276,7 +318,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 3,
-   "center": 2,
+   "center": 4,
    "right": 5
   },
   "summary": "פיצוץ רכב שאירע בעיראק, באזור הכביש המחבר בין בגדאד לבסרה, גבה מספר הרוגים. לפי דיווחים, בין ההרוגים שני אזרחים איראנים ומפקד במיליציות פרו-איראניות עיראקיות. נבדקת האפשרות שהרכב הותקף מהאוויר.",
@@ -344,6 +386,18 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports",
     "published": "2026-12-21T17:54:47+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNUpWdzAyOXVHdWgwU1l1ZjdHZVFYb2d4T1RTVGlUY1pVMFM3OE1SSzJacUJSN25aelRsSVF5ZzBWczdHLXJheUVvUjNEQVpfVzVpdDlydUpjbjdpUTJ1Q19OQjlKRXdvTWNMY0NZVXBGaUF5MzVKXzBLY0ZiR0pMazdFYTc2MGNNdjRKTy1wc05jU0dwUy1zcmVkaDVSSDJRakxLM1pZcktSSWVq",
+    "published": "2026-12-21T18:11:15+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/iraq-vehicle-strike-four-killed",
+    "published": "2026-12-21T17:59:52+00:00"
    }
   ]
  },
@@ -365,7 +419,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "משרד הביטחון וצה\"ל החלו בעבודות להקמת מתחם בתי משפט מיוחד בעטרות שבירושלים, שישמש להעמדתם לדין של מחבלי 7 באוקטובר. המתחם יכלול אזור לנפגעי העבירה.",
   "frames": {
@@ -408,6 +462,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/israel-breaks-ground-on-court-complex-for-oct-7-massacre-trials",
     "published": "2026-12-21T18:35:49+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LTjJvbU1BMDc3blVFWm5Cbmh4Z0p4MlZSZF8yd0wyaWMxeGVwRUZpOFI0LTVEZ1UydE5sbFdzemJSemQxWW1yM1Vfd01abWFJU1g3NndEMjFLaXZYSXBOYWxwYw",
+    "published": "2026-12-19T15:16:00+00:00"
    }
   ]
  },
@@ -485,7 +545,7 @@
   ],
   "disagreement": 8,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 5,
    "right": 9
   },
@@ -590,6 +650,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/defense-news/article-918885",
     "published": "2026-12-21T13:19:43+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSDFoSmd0Mm1MVzZ2S0pCMk1rd3g4VHBubTVjdFpNNnFaS1g1Ny1mM0lDc0tybzhfeHdKXzlLc3A0eldoZVRzcTlIRjF1Nlp3ODZIS3VRSTg5NkZsa0ZzVVBXRGhqZS0tZzBwLWxPT2NERzBURFFvZ0NFM3hXOEQxTk05OGVteFBiQnVJcl93bFpfUGVuQzFVbENvSUZieVRRdDRlZGFCUENWR2VoR0pPUmU1eUtmeXZHbnZJNW1vVXRmZ0J5SnkyM1NVWEY",
+    "published": "2026-12-20T06:21:39+00:00"
    }
   ]
  },
@@ -1105,7 +1171,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 6
+   "right": 7
   },
   "summary": "כוחות צה\"ל חיסלו אמש שני מחבלים חמושים ברצועת עזה לאחר שהתקרבו לקו הצהוב והיוו איום על הכוחות. דובר צה\"ל מסר כי הכוחות פרוסים במרחב בהתאם להסכם, וימשיכו לפעול להסרת כל איום.",
   "frames": {
@@ -1172,6 +1238,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-killed-three-terrorists-in-gaza-over-the-weekend",
     "published": "2026-12-21T20:05:37+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-shin-bet-gaza-weekend-strikes-weapons",
+    "published": "2026-12-21T17:51:46+00:00"
    }
   ]
  },
@@ -2106,7 +2178,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 5,
-   "center": 3,
+   "center": 4,
    "right": 5
   },
   "summary": "ארבעה אנשי כוח שמירת שלום מנפאל נהרגו מירי ארטילרי באזור החיץ שבין סוריה לרמת הגולן. סוריה ונפאל קראו לערוך חקירה עצמאית מטעם האו״ם בנוגע להרגם, בעוד ישראל לא התייחסה לדרישה באופן ישיר.",
@@ -2192,6 +2264,12 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-calls-full-accountability-peacekeepers-killing",
     "published": "2026-12-19T12:45:06+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjiha0ubme",
+    "published": "2026-12-21T17:48:47+00:00"
    }
   ]
  },

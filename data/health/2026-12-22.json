@@ -1,0 +1,331 @@
+[
+  {
+    "time": "2026-12-22T09:14",
+    "sources": {
+      "ynet": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.ynet.co.il/Integration/StoryRss2.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "n12": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://rcs.mako.co.il/rss/31750a2610f26110VgnVCM1000005201000aRCRD.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "walla": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://rss.walla.co.il/feed/1: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "maariv": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.maariv.co.il/rss/rssfeedsmivzakichadashot: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "haaretz": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.haaretz.co.il/srv/htz---all-articles: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "davar": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.davar1.co.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "mekomit": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.mekomit.co.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "israelhayom": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.israelhayom.co.il/rss.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "makor": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://news.google.com/rss/search?q=site%3Amakorrishon.co.il%20when%3A2d&hl=he&gl=IL&ceid=IL:he: URLError: <urlopen error [Errno 8] nodename nor servname provi"
+      },
+      "c14": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 4,
+        "error": "https://www.c14.co.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.c14.co.il/feed/?paged=2: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "inn": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.inn.co.il/Rss.aspx: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "srugim": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.srugim.co.il/feed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.srugim.co.il/feed?paged=2: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "jdn": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.jdn.co.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.jdn.co.il/feed/?paged=2: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "kolyehudi": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.hakolhayehudi.co.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Ahakolhayehudi.co.il%20when%3A2d&hl=he&gl=IL&ceid=IL:he: URLError: <urlopen error [Errno 8] nodename nor servname pro"
+      },
+      "bbc": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://feeds.bbci.co.uk/news/world/rss.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "toi": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.timesofisrael.com/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "dw": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://rss.dw.com/rdf/rss-en-world: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "sky": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://feeds.skynews.com/feeds/rss/world.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "guardian": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.theguardian.com/world/middleeast/rss: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.theguardian.com/world/rss: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "nyt": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://rss.nytimes.com/services/xml/rss/nyt/World.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "jpost": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "fox": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://moxie.foxnews.com/google-publisher/world.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "nypost": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://nypost.com/world-news/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "jns": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.jns.org/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "ih_en": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.israelhayom.com/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "inn_en": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 1,
+        "error": "https://www.israelnationalnews.com/Rss.aspx: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "kan": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.kan.org.il/lobby/news/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Akan.org.il%20when%3A2d&hl=he&gl=IL&ceid=IL:he: URLError: <urlopen error [Errno 8] nodename nor servname provided, or"
+      },
+      "n13": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://13tv.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3A13tv.co.il%20when%3A2d&hl=he&gl=IL&ceid=IL:he: URLError: <urlopen error [Errno 8] nodename nor servname provided, or"
+      },
+      "zman": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.zman.co.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.zman.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "calcalist": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.calcalist.co.il/GeneralRSS/0,16335,L-8,00.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.calcalist.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "globes": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.globes.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "hamakom": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.ha-makom.co.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.ha-makom.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "mida": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://mida.org.il/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://mida.org.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "kikar": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.kikar.co.il/feed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.kikar.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "bhol": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.bhol.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Abhol.co.il%20when%3A2d&hl=he&gl=IL&ceid=IL:he: URLError: <urlopen error [Errno 8] nodename nor servname provided, or"
+      },
+      "mag972": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.972mag.com/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.972mag.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "themarker": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.themarker.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Athemarker.com%20when%3A2d&hl=he&gl=IL&ceid=IL:he: URLError: <urlopen error [Errno 8] nodename nor servname provided,"
+      },
+      "i24he": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.i24news.co.il/feed: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.i24news.tv/he: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "news1": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.news1.co.il/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Anews1.co.il%20when%3A2d&hl=he&gl=IL&ceid=IL:he: URLError: <urlopen error [Errno 8] nodename nor servname provided, o"
+      },
+      "aljazeera": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.aljazeera.com/xml/rss/all.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.aljazeera.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "mee": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.middleeasteye.net/rss: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.middleeasteye.net/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "haaretz_en": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.haaretz.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Ahaaretz.com%20%28Israel%20OR%20Israeli%20OR%20Iran%20OR%20Gaza%20OR%20Hamas%20OR%20Hezbollah%20OR%20Lebanon%20OR%20H"
+      },
+      "cnn": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "http://rss.cnn.com/rss/edition_meast.rss: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://edition.cnn.com/world/middle-east: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "wapo": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://feeds.washingtonpost.com/rss/world: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.washingtonpost.com/world/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "npr": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://feeds.npr.org/1004/rss.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.npr.org/sections/world/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "france24": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.france24.com/en/middle-east/rss: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.france24.com/en/middle-east/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "almonitor": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.al-monitor.com/rss: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.al-monitor.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "thenational": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.thenationalnews.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Athenationalnews.com%20%28Israel%20OR%20Israeli%20OR%20Iran%20OR%20Gaza%20OR%20Hamas%20OR%20Hezbollah%20OR%20Lebanon%"
+      },
+      "ynetnews": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.ynetnews.com/Integration/StoryRss3089.xml: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.ynetnews.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "i24en": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.i24news.tv/en: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Ai24news.tv/en%20%28Israel%20OR%20Israeli%20OR%20Iran%20OR%20Gaza%20OR%20Hamas%20OR%20Hezbollah%20OR%20Lebanon%20OR%2"
+      },
+      "wsj": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.wsj.com/world: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "natreview": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://www.nationalreview.com/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://www.nationalreview.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      },
+      "wexaminer": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 2,
+        "error": "https://www.washingtonexaminer.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://news.google.com/rss/search?q=site%3Awashingtonexaminer.com%20%28Israel%20OR%20Israeli%20OR%20Iran%20OR%20Gaza%20OR%20Hamas%20OR%20Hezbollah%20OR%20Leban"
+      },
+      "freebeacon": {
+        "total": 0,
+        "fresh": 0,
+        "errors": 3,
+        "error": "https://freebeacon.com/feed/: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>; https://freebeacon.com/: discovery URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+      }
+    }
+  }
+]
