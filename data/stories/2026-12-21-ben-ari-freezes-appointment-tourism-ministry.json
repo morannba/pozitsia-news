@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -114,10 +114,21 @@
       "published": "2026-12-21T07:58:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הלחץ ברחוב עובד: הקואליציה מקפיאה את צירוף רע”מ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iaS0teENDdGw4d2lLQ05YeVpKRkZkN1dyUjJST3hZWllYSWNEeXAwS3hDQWRidjkwb195bFRZNVZhclJSRW9YOVJrNA",
+      "author": "",
+      "published": "2026-12-19T18:45:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T22:48",
   "auto": true,
-  "updated_at": "2026-12-22T09:19",
-  "backfilled_at": "2026-12-22T09:19"
+  "updated_at": "2026-12-22T10:38",
+  "backfilled_at": "2026-12-22T10:38"
 }

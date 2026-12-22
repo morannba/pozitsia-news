@@ -1,5 +1,203 @@
 [
  {
+  "id": "2026-12-22-samaria-residents-arrested-nationalistic-violence",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-samaria-residents-arrested-nationalistic-violence.html",
+  "title": "נעצרו שלושה תושבי השומרון בחשד לפשיעה לאומנית ופציעת פלסטיני",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "מחוז ש\"י",
+   "שב\"כ",
+   "מג\"ב איו\"ש",
+   "יהודה ושומרון",
+   "השומרון",
+   "פלסטיני"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "שוטרי מחוז ש\"י, שב\"כ ולוחמי מג\"ב עצרו שלושה תושבי השומרון (בני 19 עד 23) בחשד למעורבות באירועי פשיעה לאומנית, כולל שוד ופציעת פלסטיני. החקירה נוהלה על ידי מפלג אלימות קיצונים במחוז ש\"י ובשב\"כ.",
+  "frames": {
+   "left": "",
+   "right": "כיכר השבת מציינת כי העצורים חשודים גם בתקיפת כוחות ביטחון, בנוסף לשוד הרכב והפציעה של הפלסטיני."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967154",
+    "published": "2026-12-22T06:52:35+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/police/three-west-bank-residents-arrested-nationalist",
+    "published": "2026-12-22T05:15:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019554-שלושה-תושבי-השומרון-נעצרו-בחשד-לאלימות",
+    "published": "2026-12-22T05:13:53+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZQkJSNWx5ZXVmY0ZObzE5THFLYmdiZEh3eGVUTVNwbkNmeGpjOWRDbW40cElBUXFDcThCcU5MRFU4MWh3UmNPU2pfaHlRaWZVQ1FxRmNNY0NTR2htZDNMeUprQ2VRQQ?oc=5",
+    "published": "2026-12-22T03:52:31+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-jerusalem-protest-molotov-cocktail-arrests",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-jerusalem-protest-molotov-cocktail-arrests.html",
+  "title": "הפגנה אלימה בכניסה לירושלים: בקבוק תבערה הושלך לעבר שוטרים, מספר חשודים נעצרו",
+  "tag": "פוליטי · ירושלים",
+  "entities": [
+   "יאיר גולן",
+   "מחוז ירושלים",
+   "גשר המיתרים",
+   "הממשלה",
+   "ראש האופוזיציה בנימין נתניהו",
+   "הליכוד"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 4
+  },
+  "summary": "הערב (שני) התקיימה הפגנה בכניסה לירושלים, במהלכה הושלך בקבוק תבערה לעבר שוטרים. עשרות קטינים השתתפו בהפגנה, נחסמו צירי תנועה ונעצרו מספר חשודים. המשטרה פעלה לפיזור המפגינים.",
+  "frames": {
+   "left": "דבר מציין כי עשרות קטינים השתתפו בהפגנה, נחסמו צירי תנועה והושלכו אבנים ובקבוק תבערה לעבר השוטרים. ארבעה חשודים נעצרו.",
+   "right": "סרוגים מציינים כי המשטרה טוענת שהבקבוק שהושלך לא התלקח, וכי מדובר בהפגנת ימין. כיכר השבת מתארת את המחאה כ\"אלימה\", עם מפגינים שריססו מטף כיבוי לעבר השוטרים והציתו דלק על הכביש."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/714165/",
+    "published": "2026-12-21T17:10:25+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401153",
+    "published": "2026-12-21T20:46:26+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967120",
+    "published": "2026-12-21T20:13:52+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019544-המשטרה-בקבוק-תבערה-הושלך-בהפגנה-בירושלים",
+    "published": "2026-12-21T20:43:36+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53WTd4V2lfRENiaERpNlBhMmI5WnhvWXNKT0ViZzJEZlZvcEJVQ0FnakZEcm10NjB1eUpwWG9Edm9PYzZ4bUtPbG1lVQ?oc=5",
+    "published": "2026-12-21T20:29:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/protesters-block-jerusalem-entrance",
+    "published": "2026-12-21T19:07:41+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22114184",
+    "published": "2026-12-21T18:00:51+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-iranian-scientist-killed-tehran",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-iranian-scientist-killed-tehran.html",
+  "title": "מדען איראני בכיר נהרג בפיצוץ סמוך לטהרן",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "רזא שהראבי פרהאני",
+   "טהרן",
+   "איראן",
+   "מזכיר המועצה לביטחון הלאומי של איראן",
+   "גדי איזנקוט",
+   "דונלד טראמפ"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 4
+  },
+  "summary": "המדען רזא שהראבי פרהאני, מנכ\"ל חברה לתעשיות כימיות, נהרג בפיצוץ סמוך לטהרן יחד עם נהגו. הוא עמד בראש פרויקט הנשק הכימי של איראן, כך על פי מספר מקורות. מזכיר המועצה לביטחון לאומי האיראני איים בתגובה.",
+  "frames": {
+   "left": "המקורות מציינים כי רזא שהראבי פרהאני עמד בראש פרויקט הנשק הכימי של איראן, והמועצה לביטחון לאומי האיראנית איימה על אחראים להתנקשות.",
+   "right": "הדיווחים מציינים כי ראש הממשלה איזנקוט ייפגש עם טראמפ בפלורידה לאחר שראש הממשלה לשעבר בנימין נתניהו ניסה לשכנע את הנשיא טראמפ לתקוף מתקנים כימיים באיראן. החברה של פרהאני פרסמה את עצמה כיצרנית חומר כימי בעל שימושים אזרחיים וצבאיים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-22/ty-article/000001a2-9c9f-d8db-a7f3-9dff95fc0000",
+    "published": "2026-12-22T07:21:48+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/iranian-scientist-killed-car-bomb-tehran",
+    "published": "2026-12-22T07:12:47+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1wct5dbqg",
+    "published": "2026-12-22T07:06:10+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV0oyakd0OGJOdjBKbXZmTFFSSnNqYzZmNUFrWkNwV3NHRTktY1c3ckdWNjQyZnRteXFCMUdGUFRSZVdKcWtvQ1NWUTJqcFJPV0tZa092bmhuWmJaeWZMeFh0bS11OWdhR3M5SVRGNG5VcFhVWUtCSzdDeG04U1R4OFJ2LUdYNVBaRmFxdkNOX05CSDZCUHlvOWxUWDU3V09JeTA3eWZLVC01cE1hRjVMbXhFN3BxcjRQZnVyOTFTRzRITEtRVXk0YlV0dTNxenhGdnZwc0QyT1dEczFmSmN2RG9CZDhHNVQ4ZjlzcV90T3B2cjg?oc=5",
+    "published": "2026-12-22T05:45:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22111719",
+    "published": "2026-12-22T07:21:48+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/iran-chemical-weapons-scientist-killed",
+    "published": "2026-12-22T06:15:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019552-דיווח-המדען-האיראני-שחוסל-הוביל-את",
+    "published": "2026-12-22T04:47:07+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EbU9vMG9EUHUtcWN3eTdxMmpjenBiWEc5RTFZdlFpYUg1bDJXT3h5Mmp1R0x3UERoZlNjTzlMVXZZdXZBbjBMTi1BQTRtbmZuUWJwTXROZC1LalRvakhwbTl3SUVwV2VXWHVrQw?oc=5",
+    "published": "2026-12-22T03:37:38+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-21-ben-ari-freezes-appointment-tourism-ministry",
   "date": "2026-12-21",
   "url": "https://pozitsia.co.il/story/2026-12-21-ben-ari-freezes-appointment-tourism-ministry.html",
@@ -17,7 +215,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "שרה התיירות מרב בן ארי הקפיאה את מינויה של נטע אטיאס, מנהלת סיעת יש עתיד, למנכ״לית משרד התיירות. החרם בא בעקבות ביקורת ציבורית על המינוי. שר החוץ יאיר לפיד מינה מספר מקורבים לתפקידי בכירים במשרד החוץ.",
   "frames": {
@@ -66,6 +264,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019437-ברגע-האחרון-השרה-בממשלת-איזנקוט-חוזרת-בה",
     "published": "2026-12-21T07:58:53+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iaS0teENDdGw4d2lLQ05YeVpKRkZkN1dyUjJST3hZWllYSWNEeXAwS3hDQWRidjkwb195bFRZNVZhclJSRW9YOVJrNA",
+    "published": "2026-12-19T18:45:00+00:00"
    }
   ]
  },
@@ -191,7 +395,7 @@
   "coverage": {
    "left": 1,
    "center": 5,
-   "right": 1
+   "right": 3
   },
   "summary": "לירן אבישר בן חורין, שרת האוצר, חשפה קיומה של חריגה בתקציב הביטחון. היא הנחתה את מנכ״ל המשרד לתחקר את הפרשה והזהירה מפני השלכות כלכליות ארוכות טווח.",
   "frames": {
@@ -240,6 +444,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22113739",
     "published": "2026-12-21T16:43:53+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/finance-minister-warns-budget-deficit-defense",
+    "published": "2026-12-21T16:38:06+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019356-חוזר-למשרד-האוצר-אבישר-בן-חורין-במינוי",
+    "published": "2026-12-20T12:26:38+00:00"
    }
   ]
  },
@@ -260,7 +476,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 3,
-   "center": 1,
+   "center": 2,
    "right": 1
   },
   "summary": "ראש הממשלה גדי איזנקוט אמר לבכירי מועצת השלום כי הממשלה מחויבת לפירוק חמאס בחודשים הקרובים. הוא הדגיש את הצורך בקבלת החלטות בנושא כבר בחודשים הקרובים, וציין שהדבר מקביל להתחייבויות של ממשלות קודמות במסגרת תוכנית 20 הנקודות של טראמפ ושארם א־שייח'. בפגישה השתתפו ניקולאי מלדנוב וטוני בלייר.",
@@ -298,6 +514,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/sjt6fti11qg",
     "published": "2026-12-21T15:58:44+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/clinton-trump-peace-board-gaza-plan",
+    "published": "2026-12-18T15:24:47+00:00"
    }
   ]
  },
@@ -317,7 +539,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 4,
    "right": 5
   },
@@ -398,6 +620,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/international/middle-east/iraq-vehicle-strike-four-killed",
     "published": "2026-12-21T17:59:52+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+    "published": "2026-12-22T03:32:58+00:00"
    }
   ]
  },
@@ -547,7 +775,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 9
+   "right": 10
   },
   "summary": "ראש האופוזיציה בנימין נתניהו טוען כי הורה יחד עם ישראל כץ להיערך לתקיפה באיראן, אך גדי איזנקוט ואביגדור ליברמן ביטלו את ההיערכות. איזנקוט דחה את הטענה וכינה אותה שקרים וכזבים.",
   "frames": {
@@ -656,6 +884,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSDFoSmd0Mm1MVzZ2S0pCMk1rd3g4VHBubTVjdFpNNnFaS1g1Ny1mM0lDc0tybzhfeHdKXzlLc3A0eldoZVRzcTlIRjF1Nlp3ODZIS3VRSTg5NkZsa0ZzVVBXRGhqZS0tZzBwLWxPT2NERzBURFFvZ0NFM3hXOEQxTk05OGVteFBiQnVJcl93bFpfUGVuQzFVbENvSUZieVRRdDRlZGFCUENWR2VoR0pPUmU1eUtmeXZHbnZJNW1vVXRmZ0J5SnkyM1NVWEY",
     "published": "2026-12-20T06:21:39+00:00"
+   },
+   {
+    "outlet": "mida",
+    "lean": "right",
+    "link": "https://mida.org.il/2026/12/21/%d7%94%d7%9e%d7%9c%d7%97%d7%9e%d7%94-%d7%a2%d7%9d-%d7%90%d7%99%d7%a8%d7%90%d7%9f-%d7%97%d7%95%d7%96%d7%a8%d7%aa/",
+    "published": "2026-12-21T08:57:13+00:00"
    }
   ]
  },
@@ -871,7 +1105,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 7
+   "right": 8
   },
   "summary": "שר הביטחון אביגדור ליברמן הצהיר כי שיקום רצועת עזה כפוף לפירוקו והכנתו של חמאס. הוא קבע אולטימטום של שלושה חודשים למועצת השלום להשלמת הפירוק, ואמר שאם המאמצים ייכשלו ישראל תפעל בכל האמצעים העומדים לרשותה. הפגישה התקיימה בנוכחות הנציב העליון של מועצת השלום לעזה וטוני בלייר.",
   "frames": {
@@ -974,6 +1208,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IUzhWVzl3dXBkckdQWDNIMFZmazctUzYySVdVaHo0OERHNXFqQi1ZVUMwQmRCXzJpYWZXOWJvQzA3aFFrdzQ4SzdEZXAxX0E4d3hBZ0g1OFhTUWRuOXRR",
     "published": "2026-12-19T16:38:55+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/tibi-eisenkot-government-not-peace",
+    "published": "2026-12-20T10:43:18+00:00"
    }
   ]
  },
@@ -1170,7 +1410,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 3,
+   "center": 4,
    "right": 7
   },
   "summary": "כוחות צה\"ל חיסלו אמש שני מחבלים חמושים ברצועת עזה לאחר שהתקרבו לקו הצהוב והיוו איום על הכוחות. דובר צה\"ל מסר כי הכוחות פרוסים במרחב בהתאם להסכם, וימשיכו לפעול להסרת כל איום.",
@@ -1244,6 +1484,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/security-news/idf-shin-bet-gaza-weekend-strikes-weapons",
     "published": "2026-12-21T17:51:46+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+    "published": "2026-12-21T19:58:49+00:00"
    }
   ]
  },
@@ -1511,9 +1757,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "יו״ר הוועדה המסדרת רועי פולקמן העביר הצעתו לחלוקת ועדות הכנסת ה-26. האופוזיציה תקבל לפחות חמש ועדות, כולל אחת עם סמכות רגולטורית. יהדות התורה תקבל את הוועדה המרכזית לכספים והפנים.",
   "frames": {
@@ -1574,6 +1820,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1401148",
     "published": "2026-12-21T20:25:36+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9c6d-d738-adb7-fe6fa3ea0000",
+    "published": "2026-12-22T08:15:24+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/folkman-unveils-knesset-committee-split",
+    "published": "2026-12-22T07:17:58+00:00"
    }
   ]
  },

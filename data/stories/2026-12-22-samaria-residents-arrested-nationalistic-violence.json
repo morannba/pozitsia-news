@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-22-samaria-residents-arrested-nationalistic-violence",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T10:43",
+  "title": "נעצרו שלושה תושבי השומרון בחשד לפשיעה לאומנית ופציעת פלסטיני",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "שוטרי מחוז ש\"י, שב\"כ ולוחמי מג\"ב עצרו שלושה תושבי השומרון (בני 19 עד 23) בחשד למעורבות באירועי פשיעה לאומנית, כולל שוד ופציעת פלסטיני. החקירה נוהלה על ידי מפלג אלימות קיצונים במחוז ש\"י ובשב\"כ.",
+  "summary_left": "",
+  "summary_right": "כיכר השבת מציינת כי העצורים חשודים גם בתקיפת כוחות ביטחון, בנוסף לשוד הרכב והפציעה של הפלסטיני.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על מעצרם של שלושה תושבי השומרון בחשד למעורבות באירועי פשיעה לאומנית ופציעת פלסטיני, ומציינים את גילאי העצורים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מחוז ש\"י",
+    "שב\"כ",
+    "מג\"ב איו\"ש",
+    "יהודה ושומרון",
+    "השומרון",
+    "פלסטיני"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://image-resizer-walla.walla.cloud/image/2026/12/4/images/1797922190510_walla-media-picture_1600x1068.webp?crop_w=1&crop_y=0&crop_x=0&aspectRatio=16%3A9&width=1200&quality=75",
+    "credit": "וואלה",
+    "credit_link": "https://www.walla.co.il/news/israel/383967154"
+  },
+  "sources": [
+    {
+      "source": "walla",
+      "title": "\"שדדו ופצעו פלסטיני\": שלושה צעירים נעצרו בשל חשד לפשיעה לאומנית ביו\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967154",
+      "author": "",
+      "published": "2026-12-22T06:52:35+00:00",
+      "angle": "וואלה מדווחת על המעצרים כחלק מפעילות משטרתית לטיפול בפשיעה לאומנית.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נעצרו שלושה תושבי השומרון בחשד לפשיעה לאומנית ותקיפת כוחות ביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/police/three-west-bank-residents-arrested-nationalist",
+      "author": "כיכר השבת",
+      "published": "2026-12-22T05:15:00+00:00",
+      "angle": "כיכר השבת מתמקדת בחשדות נוספים כלפי העצורים, כולל תקיפת כוחות ביטחון.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "שלושה תושבי השומרון נעצרו בחשד לאלימות קיצונית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019554-שלושה-תושבי-השומרון-נעצרו-בחשד-לאלימות",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-22T05:13:53+00:00",
+      "angle": "הסרוגים מתארים את המעצרים כתוצאה מחקירה סמויה של ימ\"ר ש\"י והשב\"כ.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "בפעילות משטרה ושב\"כ: שלושה חשודים מהשומרון נעצרו במעורבות באלימות קיצונית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZQkJSNWx5ZXVmY0ZObzE5THFLYmdiZEh3eGVUTVNwbkNmeGpjOWRDbW40cElBUXFDcThCcU5MRFU4MWh3UmNPU2pfaHlRaWZVQ1FxRmNNY0NTR2htZDNMeUprQ2VRQQ?oc=5",
+      "author": "",
+      "published": "2026-12-22T03:52:31+00:00",
+      "angle": "מקור ראשון מתאר את המעצרים כפעולה משותפת של משטרה ושב\"כ.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T10:44",
+  "auto": true
+}

@@ -23,13 +23,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 19,
-    "c": 37,
-    "r": 44,
+    "l": 18,
+    "c": 35,
+    "r": 47,
     "count": {
       "left": 3,
       "center": 6,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -213,10 +213,21 @@
       "published": "2026-12-19T16:38:55+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "טיבי תוקף: \"בגלל ליברמן והחרדים לא תהיה ממשלת שלום\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/tibi-eisenkot-government-not-peace",
+      "author": "",
+      "published": "2026-12-20T10:43:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T06:02",
   "auto": true,
-  "updated_at": "2026-12-21T22:38",
-  "backfilled_at": "2026-12-22T09:15"
+  "updated_at": "2026-12-22T10:37",
+  "backfilled_at": "2026-12-22T10:37"
 }
