@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 8,
-    "c": 42,
-    "r": 50,
+    "l": 15,
+    "c": 39,
+    "r": 46,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 5,
       "right": 6
     }
@@ -169,10 +169,21 @@
       "published": "2026-12-20T19:17:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "הפגנת הימין נגד הממשלה בת\"א: לפחות 53 נעצרו ו־43 שוטרים נפצעו, ניידת הוצתה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-902c-de99-a1bb-96fd80950000",
+      "author": "",
+      "published": "2026-12-20T01:25:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T10:44",
   "auto": true,
-  "updated_at": "2026-12-22T18:40",
-  "backfilled_at": "2026-12-22T18:40"
+  "updated_at": "2026-12-22T22:39",
+  "backfilled_at": "2026-12-22T22:39"
 }

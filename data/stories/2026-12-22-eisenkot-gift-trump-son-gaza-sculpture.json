@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-22-eisenkot-gift-trump-son-gaza-sculpture",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T22:49",
+  "title": "אייזנקוט יעניק פסל לטראמפ לזכר בנו שנפל ברצועת עזה",
+  "tag": "פוליטיקה · ארצות הברית",
+  "arena": "ארה\"ב",
+  "summary_center": "ראש הממשלה גדי איזנקוט יעניק לנשיא טראמפ פסל העשוי מאבן מג'באליה ועץ זית, לזכר בנו של איזנקוט, סמל ראשון גל איזנקוט, אשר נהרג בפעילות צבאית ברצועת עזה. הפסל כולל חלקי רקטות ששיגר חמאס לישראל, ובהקדשה נאמר: \"משימתו של גל הושלמה\".",
+  "summary_left": "",
+  "summary_right": "המתנה מוצגת כהבעת תודה על פועלו של טראמפ ועל המשך חיזוק הברית בין עמינו.",
+  "summary_center_frame": "סיקור עובדתי המתמקד במתנה עצמה ובמשמעותה הסמלית: שילוב של אבן מג'באליה וחלקים מרקטות, המייצגים את הצמיחה מתוך משבר ואת מחויבותו של ראש הממשלה לביטחון ישראל.",
+  "common": "כל המקורות מדווחים על הענקת הפסל לנשיא טראמפ ועל הקשר שלו לפעילות צבאית ברצועת עזה ולזכרו של גל איזנקוט.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "דונלד טראמפ",
+    "גל איזנקוט",
+    "רצועת עזה",
+    "חמאס",
+    "מאר-א-לאגו"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 38,
+    "r": 62,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1178676",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1401473"
+  },
+  "sources": [
+    {
+      "source": "i24en",
+      "title": "אייזנקוט יימסור לטראמפ פסל המצדיע לבנו שנפל בעזה",
+      "title_orig": "Eisenkopt To Give Trump Sculpture Honoring Son Killed In Gaza",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFZqWGlnckVrdEo3MUM2cXJSUF94N2cxQnZkd1NRWmxEamxRU2ZTM09VOFJjQ01wY3lzRGZIajJmRVdTV184dUsyMjBkSnJHMVdXbjRRdm9fTnF2WDVIcFRxN2dseU1zRHh4eDlneTQ4azFCUzVjNEV1UEszLWNVeTBnampBMXY5YzVVT1Y0cXdRS2k4V1hfQWl0eGg2QjBTU29va19nT19oeWJDa2FfVl9EbWE?oc=5",
+      "author": "",
+      "published": "2026-12-22T17:58:30+00:00",
+      "angle": "דיווח על הענקת פסל לטראמפ כאירוע פוליטי.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "\"בני גל ולוחמי צה\"ל יצאו למשימה, אתה השלמת אותה\": המתנה של רה\"מ איזנקוט לטראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401473",
+      "author": "",
+      "published": "2026-12-22T17:33:19+00:00",
+      "angle": "הדגשת המשמעות הסמלית של המתנה וקשריה האישיים של איזנקוט לנפגעים ולמאמצים הצבאיים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "המתנה שאיזנקוט יעניק לטראמפ: \"בני גל ולוחמי צה״ל יצאו למשימה, אתה השלמת אותה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-gift-sculpture",
+      "author": "i24NEWS",
+      "published": "2026-12-22T17:28:56+00:00",
+      "angle": "דיווח על הענקת פסל כחלק מפגישה ראשונה בין טראמפ לאייזנקוט",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "אייזנקוט יגיש לטראמפ מתנה עם אבן משטח בג'דה בו נהרג בנו",
+      "title_orig": "Eisenkot to present Trump with gift including stone from Gaza area where his son was killed",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919046",
+      "author": "",
+      "published": "2026-12-22T18:49:26+00:00",
+      "angle": "הדגשת ההקשר הצבאי והערכיות של המתנה.",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "פסל לזכר בנו שנפל בג'דה יימסר מטעם אייזנקוט לטראמפ",
+      "title_orig": "Eisenkot to give Trump sculpture honoring son slain in Gaza",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/eisenkot-to-give-trump-sculpture-honoring-son-slain-in-gaza",
+      "author": "JNS Staff",
+      "published": "2026-12-22T18:48:33+00:00",
+      "angle": "דיווח על הענקת פסל כסמל להשלמת משימתו של גל איזנקוט",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "\"בני יצא למשימה, אתה השלמת אותה\": המתנה האישית של איזנקוט לטראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2792161/",
+      "author": "מערכת JDN",
+      "published": "2026-12-22T18:03:54+00:00",
+      "angle": "הדגשת האירוע כפגישה ראשונה בין טראמפ לאייזנקוט.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "אבן מג'באליה ורסיסי רקטות: המתנה של איזנקוט לטראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrZkJLTlJpVkRTLVlyOEVHMHBwWnhCT19GNGhrQ1NweGpwSGlRSVQ1dGkzck1iUzZZenhBMC1aUE56V3FXc2JnRFZYaw?oc=5",
+      "author": "",
+      "published": "2026-12-22T17:43:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"משימתו של גל הושלמה\": המתנה האישית שיעניק איזנקוט לטראמפ - לזכר בנו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21295363",
+      "author": "דני זקן",
+      "published": "2026-12-22T17:38:17+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T22:51",
+  "auto": true
+}

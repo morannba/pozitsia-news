@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 33,
-    "c": 17,
-    "r": 50,
+    "l": 43,
+    "c": 14,
+    "r": 43,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 1,
       "right": 3
     }
@@ -103,10 +103,21 @@
       "published": "2026-12-22T14:15:11+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "Iran Says Attack That Killed Iranians in Iraq Will Not Go Unanswered",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV2xFRlhPdkhsSkVQRjBPSE5JUFF3RFRmZ2hkZU5kWkZVb2wySzZUcjhhdUxiMXlTdV8wb1BHdHZEelBJdzZJUk4tZVBWRk4zanpHM29ZREpnM0Y4eElJYkFyNEJkeHFkb1hlOXltMnJNS293T2doR3JSQUNLa0dNbWZraFZEdU5fb0VBWi14bEM4S05GLVJMVVFWNldYOTJ2RVVBUFhRT3lmXzNyX1dPTldTX1p3QnppdEE5MWQ1cGlNLXAwSUx1Z1hhSUJSMGkwOUw1cU1aYUxLSElLLW1BU2l1MVdoelVqVDVBQ3kxSFJDQXVzdFFPbEZ0ZHR5Y3VZU09Z",
+      "author": "",
+      "published": "2026-12-22T18:12:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T22:48",
   "auto": true,
-  "backfilled_at": "2026-12-22T18:41",
-  "updated_at": "2026-12-22T18:41"
+  "backfilled_at": "2026-12-22T22:40",
+  "updated_at": "2026-12-22T22:40"
 }

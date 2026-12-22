@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-22-protest-bridge-police-dispersal",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T22:50",
+  "title": "הפגנה בגשר המיתרים: משטרה פועלת לפיזור מפגינים",
+  "tag": "ביטחון · ירושלים",
+  "arena": "ישראל",
+  "summary_center": "מפגינים חסמו לסירוגין את גשר המיתרים בכניסה לירושלים, ומשטרת ישראל פועלת לפזר אותם. כוחות המשטרה קראו למפגינים לפנות את הכבישים.",
+  "summary_left": "",
+  "summary_right": "כוחות המשטרה פועלים לפיזור מפגינים סמוך לגשר המיתרים בכניסה לירושלים לאחר שאלו לא נענו לקריאות לפנות את הכבישים.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות. הכתבות מתמקדות בהפרת הסדר ובפעילות המשטרה.",
+  "common": "כל המקורות מדווחים על חסימת גשר המיתרים ועל פעולת המשטרה לפיזור המפגינים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גשר המיתרים",
+    "ירושלים",
+    "משטרת ישראל"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1174755",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1401512"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "משטרת ישראל: הפרת סדר בגשר המיתרים בכניסה לירושלים - שנחסמת לסירוגין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401512",
+      "author": "",
+      "published": "2026-12-22T20:02:11+00:00",
+      "angle": "מעריב מדווח על הפרת סדר שהחלה בסמוך לגשר המיתרים.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "מפגינים חוסמים לסירוגין את הכניסה לירושלים, המשטרה במקום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRkE5SDJ1ZVc0VWN5UU95ZmJZY3dYeHdPWl92dkEzeU0yaUdGYklSQ1JMNHBDZEtQcHJMUjVtQ0wzUnkzcU5KeXl1SEJrLW96aEZkU2lpekxLWGQtcnRGX0NmSC1VRVlISnB5ZVFQbkg?oc=5",
+      "author": "",
+      "published": "2026-12-21T18:43:36+00:00",
+      "angle": "חדשות 13 מדווח על מפגינים החוסמים את הכניסה לירושלים.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "הפרות סדר בכניסה לירושלים: המשטרה פועלת לפיזור המפגינים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147306",
+      "author": "",
+      "published": "2026-12-22T19:57:02+00:00",
+      "angle": "ערוץ 7 מדווח על הפרות סדר ועל פעולת המשטרה לפיזור המפגינים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T22:51",
+  "auto": true
+}

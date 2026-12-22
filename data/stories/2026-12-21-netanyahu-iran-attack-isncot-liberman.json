@@ -23,13 +23,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 19,
-    "c": 29,
-    "r": 52,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
       "left": 4,
       "center": 6,
-      "right": 11
+      "right": 12
     }
   },
   "image": {
@@ -268,10 +268,21 @@
       "published": "2026-12-22T14:59:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "נתניהו קורא להגביר את התקיפות באיראן בזמן שאייזנקוט וטראמפ נפגשים",
+      "title_orig": "Netanyahu urges more attacks on Iran as Trump and Eisenkot meet",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMExzT09Id19KTGF4azJhNG9DcGdrdXIzWEd3Rm0yY0h5SEhSVC02RWczRDZtQ041dXZwYW9jZUhIbU43eTl4ZjlZbDlsVVRTZk85T3h2aUFzMTRZOUZ5N3JGQWdjdGJOUTJKNnAyTzhmZS1fd0xpM21Scmp4bDRwMHZMWmdQS3BZYmFtcnNMZEZ5WTBaU0E5OUxOTGdCSWtzZHl1cV9iX2EtSEN1UF80ZVAydnpXRmdP",
+      "author": "",
+      "published": "2026-12-22T17:22:39+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T18:49",
   "auto": true,
-  "updated_at": "2026-12-22T18:41",
-  "backfilled_at": "2026-12-22T18:41"
+  "updated_at": "2026-12-22T22:40",
+  "backfilled_at": "2026-12-22T22:40"
 }

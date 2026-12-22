@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-22-hamas-commander-killed-money-transfers",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T22:47",
+  "title": "חיסול מפקד בחמאס מעורב בהעברת כספים",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "בתקיפה אווירית חוסל מחמד צלאח עלי עאידי, מפקד בזרוע הצבאית של חמאס. לפי הודעת דובר צה\"ל, הוא היה מעורב בהעברת סכומי כסף גדולים/עשרות מיליוני שקלים לארגון.",
+  "summary_left": "דווח על כך שמפקד החמאס המנוח סייע בהעברת עשרות מיליוני שקלים לארגון.",
+  "summary_right": "ה-IDF טוען כי מחמד צלאח עלי עאידי היה מעורב בהעברת כספים גדולים/עשרות מיליוני שקלים.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות",
+  "common": "כל המקורות מדווחים על חיסולו של מחמד צלאח עלי עאידי ועל מעורבותו בהעברת כספים לחמאס.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מחמד צלאח עלי עאידי",
+    "חמאס",
+    "צה\"ל",
+    "הרצועה",
+    "עזה",
+    "זרוע הצבאית של חמאס"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 17,
+    "c": 33,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1178662",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1401461"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "דו\"צ: חוסל מפקד בחמאס שסייע בהעברת עשרות מיליוני שקלים לארגון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/714407/",
+      "author": "",
+      "published": "2026-12-22T17:03:48+00:00",
+      "angle": "מקור שמאל מתאר את האירוע כחיסול מפקד בחמאס שסייע בהעברת כספים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "תקיפה של צה\"ל חיסלה מפקד חמאס שמעורב בהעברת עשרות מיליוני שקלים",
+      "title_orig": "IDF Strike Killed Hamas Commander Involved In Transferring Tens Of Millions Of Shekels",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPb005dDB0SHFfQ2wzOFhBUE1PVFJEOVBtNC1WOU8xclllTGdPZDZqOTc2aXRhanZrWWRmaWtnNUk1ZTcwNWFQckU5cjBVX2lYWXFfTUluc2pDWDZ0dGlRVlYtTzZNVzZIRDRrWkIxdEZnbWREQXNUYUQ2VVBIVXZ0TElrUTRjYWlJWm1McGxUZXA5LXB4bEVZZjd4VjZfZ25jakNEbVhSMHAwdkhzTXF0dVFLaVF6M2tDcDNMSXpOUnZQT2t0X3JlVEdXRjBFdGhHc0tyWDBEYWo5ZE9wY3NxdmRpY3BJWUVKU0UtUFlqVQ?oc=5",
+      "author": "",
+      "published": "2026-12-22T17:29:01+00:00",
+      "angle": "מקור מרכז מתאר את האירוע כחיסול של מפקד חמאס שהיה מעורב בהעברת סכומי כסף גדולים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "צה\"ל: חוסל מחמד צלאח עלי עאידי, מפקד בזרוע הצבאית של חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401461",
+      "author": "",
+      "published": "2026-12-22T17:04:31+00:00",
+      "angle": "מקור מרכז מתאר את האירוע כחיסול של מפקד בזרוע הצבאית של חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "צה\"ל חיסל מפקד חמאס שהיה מעורב בהעברת כספים",
+      "title_orig": "IDF eliminates Hamas commander involved in money transfers",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-eliminates-hamas-commander-involved-in-money-transfers",
+      "author": "JNS Staff",
+      "published": "2026-12-22T17:44:07+00:00",
+      "angle": "מקור ימין מתאר את האירוע כחיסול של מפקד שפעל למימון הזרוע הצבאית ושיקום יכולות הארגון תוך הפרת הפסקת אש.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "מכה למערך הכספים של חמאס: חוסל מפקד שהעביר עשרות מיליונים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2792157/",
+      "author": "מערכת JDN",
+      "published": "2026-12-22T17:41:36+00:00",
+      "angle": "מקור ימין מתאר את האירוע כמכה למערך הכספים של חמאס.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "הלם בעזה: ישראל הנחיתה מכה אנושה על חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019686-הלם-בעזה-ישראל-הנחיתה-מכה-אנושה-על-חמאס",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-22T17:08:22+00:00",
+      "angle": "מקור ימין מתאר את האירוע כמכה אנושה לחמאס.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T22:51",
+  "auto": true
+}

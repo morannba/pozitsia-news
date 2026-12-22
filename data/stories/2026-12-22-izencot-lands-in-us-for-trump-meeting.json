@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 8,
+    "c": 30,
+    "r": 62,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 8
     }
   },
   "image": {
@@ -114,8 +114,76 @@
       "published": "2026-12-22T13:35:47+00:00",
       "angle": "דיווח על הנחיתה וציון מקום הפגישה.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "איזנקוט לקראת הפגישה עם טראמפ: \"איראן בראש סדר היום, לא יהיו פשרות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147056",
+      "author": "",
+      "published": "2026-12-21T16:27:23+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "לקראת הפגישה עם טראמפ: האם איזנקוט ישלול מדינה פלשתינית גם בעתיד?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XM1NFT09WMHdBM2hVXzd0YXJrdENabF9SaVhDLWtCRVFOcWlEX2lVcnRUSVBoMmd2S0JmWjVZQzExaEZ0blpZWEppMGlNNjF1UFQzTjNWenhaSnhSQm51aE1xRWJPckpiRHFtNndR",
+      "author": "",
+      "published": "2026-12-22T06:42:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "איזנקוט לפני הפגישה עם טראמפ: \"לא יהיו פשרות מול איראן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-trump-meeting-iran-nuclear",
+      "author": "",
+      "published": "2026-12-21T16:25:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "לקראת פסגת טראמפ-איזנקוט: אלו הנושאים עליהם ידברו בפגישה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-expected-to-land-in-us-before-trump",
+      "author": "",
+      "published": "2026-12-22T13:27:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "נתניהו מזהיר: 'הזמן אוזל' לפעולה נגד איראן לקראת פגישת אייזנקוט-טראמפ",
+      "title_orig": "Netanyahu warns ‘time is running out’ for Iran strike ahead of Eisenkot-Trump meeting",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/netanyahu-warns-time-is-running-out-for-iran-strike-ahead-of-eisenkot-trump-meeting",
+      "author": "",
+      "published": "2026-12-22T14:08:41+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "אייזנקוט טס לביקור דיפלומטי בארה\"ב: \"נחזק את ביטחון ישראל\"",
+      "title_orig": "Eisenkot departs on diplomatic visit to US, 'We will strengthen Israel's security'",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/22/eisenkot-trump-meeting-iran-us-visit/",
+      "author": "",
+      "published": "2026-12-22T05:00:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T18:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-22T22:39",
+  "backfilled_at": "2026-12-22T22:39"
 }

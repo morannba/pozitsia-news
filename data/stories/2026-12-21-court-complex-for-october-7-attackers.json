@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 11,
+    "c": 33,
+    "r": 56,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -125,10 +125,21 @@
       "published": "2026-12-22T13:15:45+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "הממשלה והצבא מתחילים לבנות קומפלקס משפטי בירושלים לדיון בטרוריסטים של ה-7 באוקטובר",
+      "title_orig": "Gov't, IDF begin building Jerusalem court complex to prosecute October 7 terrorists",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-918898",
+      "author": "",
+      "published": "2026-12-21T15:00:09+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T18:49",
   "auto": true,
-  "updated_at": "2026-12-22T18:41",
-  "backfilled_at": "2026-12-22T18:41"
+  "updated_at": "2026-12-22T22:40",
+  "backfilled_at": "2026-12-22T22:40"
 }

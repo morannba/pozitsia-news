@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-22-police-chief-promises-action-against-attacks",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T22:45",
+  "title": "המפכ\"ל התחייב לפעול נגד תקיפות על אזרחים, עיתונאים ושוטרים",
+  "tag": "משפט · ביטחון פנים",
+  "arena": "ישראל",
+  "summary_center": "המפכ\"ל דני לוי נפגש עם 17 ראשי רשויות ערביות ובכירי משטרה, והתחייב לפעול נגד תוקפים של אזרחים ערבים, עיתונאים ושוטרים. הוא הדגיש כי המשטרה רואה בראשי הרשויות שותפים במאבק באלימות, וציין שבמוצאי השבת נפצעו 45 שוטרים בהפגנות.",
+  "summary_left": "הארץ מדגישה את ההתייחסות של המפכ\"ל לאלימות נגד אזרחים ערבים שהתעוררה במחאות הימין, ואת תפיסת ראשי הרשויות הערביות כשותפים למאבק באלימות זו.",
+  "summary_right": "בחדרי חרדים וסרוגים מתמקדים בהצהרת המפכ\"ל לפיה יפעלו נגד תוקפים, ומציגים זאת כמענה לגל האלימות במחאות הימין. ישראל היום מדגיש את התוכנית להרחבת תחנות משטרה במגזר הערבי.",
+  "summary_center_frame": "וואלה ומעריב ו-ynet מדווחים על הפגישה וההצהרות באופן עובדתי, תוך ציון מספר השוטרים שנפצעו בהפגנה. י넷 מציין כי המפכ\"ל הבטיח להילחם בתוקפים בכל האמצעים העומדים לרשות המשטרה.",
+  "common": "כל המקורות מדווחים על ההתחייבות של המפכ\"ל לפעול נגד תקיפות, ועל הפגישה עם ראשי רשויות ערביות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דני לוי",
+    "מפכ\"ל המשטרה",
+    "ראשי רשויות ערביות",
+    "המשטרה",
+    "אזרחים ערבים",
+    "עיתונאים"
+  ],
+  "disagreement": 1,
+  "bias": {
+    "l": 12,
+    "c": 50,
+    "r": 38,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-9eae-da8c-a9e3-defe78cf0000/ae/c3/5c30185043ffa9ab09f771139ce1/569003.jpg?precrop=2400,1394,x0,y141&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9eae-da8c-a9e3-defe78cf0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "המפכ\"ל: נפעל ביד קשה נגד מי שיעז לתקוף ערבים, עיתונאים או שוטרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9eae-da8c-a9e3-defe78cf0000",
+      "author": "יהושע (ג'וש) בריינר",
+      "published": "2026-12-22T16:56:04+00:00",
+      "angle": "מציג את ההתייחסות לאלימות נגד אזרחים ערבים כנובעת ממחאות הימין.",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "המפכ\"ל: \"נפעל ביד קשה נגד מי שיעז לתקוף ערבים, עיתונאים או שוטרים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967276",
+      "author": "",
+      "published": "2026-12-22T17:05:14+00:00",
+      "angle": "מציג את האירוע כמענה לגל אלימות במחאות הימין.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "המפכ\"ל על ההפגנות נגד הממשלה: \"נפעל ביד קשה נגד מי שיתקוף ערבים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hykl3m00zmx",
+      "author": "",
+      "published": "2026-12-22T17:01:05+00:00",
+      "angle": "מציג את האירוע כהתחייבות לפעול נגד תוקפים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "המפכ\"ל מזהיר: \"מי שיעז לתקוף אזרחים ערבים – נפעל נגדו ביד קשה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401460",
+      "author": "",
+      "published": "2026-12-22T17:00:34+00:00",
+      "angle": "מציג את האירוע כהתחייבות לפעול נגד תוקפים.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "המפכ\"ל: נפעל ביד קשה נגד מי שיתקוף ערבים, עיתונאים ושוטרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KNGdjci1YQjJPbzluSk54dG9xTEh1ejVCUE9qVGE0YVZ3NDJ5VzBjU0ZKRjRIaW1nRFNpRFd4TXF4ZEVfenhkbkxRU0dZMVRvZ093TjRLbW5HbUxlejZqcWFBWDN1azhMUWwwSlVIMHpJbUFTUVpPeTk2M3A?oc=5",
+      "author": "",
+      "published": "2026-12-22T16:55:01+00:00",
+      "angle": "מציג את האירוע כהתחייבות לפעול נגד תוקפים.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "המפכ\"ל מזהיר: \"מי שיעז לתקוף אזרחים ערבים, נפעל נגדו ביד קשה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ScUFqNnFPNExiSnc1S0dTRDRYT2tDT1FIOGZlVkV6WERYcHNVZmJpbU1jZDRMYlpCcFlvTzV4NWJrOVgxX1hJMVRIWQ?oc=5",
+      "author": "",
+      "published": "2026-12-22T18:03:00+00:00",
+      "angle": "מציג את האירוע כהתחייבות לפעול נגד תוקפים.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "מפכ\"ל המשטרה מבהיר: \"מי שיתקוף - נפעל נגדו ביד קשה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019685-מפכל-המשטרה-מבהיר-מי-שיתקוף-נפעל-נגדו",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-22T16:57:23+00:00",
+      "angle": "מציג את האירוע כהתחייבות לפעול נגד תוקפים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "המפכ\"ל לראשי הרשויות הערביות: נפעל נגד תוקפי ערבים, עיתונאים ושוטרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22120363",
+      "author": "אבי כהן",
+      "published": "2026-12-22T16:57:01+00:00",
+      "angle": "מציג את האירוע כהתחייבות לפעול נגד תוקפים.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T22:51",
+  "auto": true
+}

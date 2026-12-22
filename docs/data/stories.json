@@ -1,5 +1,264 @@
 [
  {
+  "id": "2026-12-22-protest-bridge-police-dispersal",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-protest-bridge-police-dispersal.html",
+  "title": "הפגנה בגשר המיתרים: משטרה פועלת לפיזור מפגינים",
+  "tag": "ביטחון · ירושלים",
+  "entities": [
+   "גשר המיתרים",
+   "ירושלים",
+   "משטרת ישראל"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "מפגינים חסמו לסירוגין את גשר המיתרים בכניסה לירושלים, ומשטרת ישראל פועלת לפזר אותם. כוחות המשטרה קראו למפגינים לפנות את הכבישים.",
+  "frames": {
+   "left": "",
+   "right": "כוחות המשטרה פועלים לפיזור מפגינים סמוך לגשר המיתרים בכניסה לירושלים לאחר שאלו לא נענו לקריאות לפנות את הכבישים."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401512",
+    "published": "2026-12-22T20:02:11+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRkE5SDJ1ZVc0VWN5UU95ZmJZY3dYeHdPWl92dkEzeU0yaUdGYklSQ1JMNHBDZEtQcHJMUjVtQ0wzUnkzcU5KeXl1SEJrLW96aEZkU2lpekxLWGQtcnRGX0NmSC1VRVlISnB5ZVFQbkg?oc=5",
+    "published": "2026-12-21T18:43:36+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147306",
+    "published": "2026-12-22T19:57:02+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-eisenkot-gift-trump-son-gaza-sculpture",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-eisenkot-gift-trump-son-gaza-sculpture.html",
+  "title": "אייזנקוט יעניק פסל לטראמפ לזכר בנו שנפל ברצועת עזה",
+  "tag": "פוליטיקה · ארצות הברית",
+  "entities": [
+   "גדי איזנקוט",
+   "דונלד טראמפ",
+   "גל איזנקוט",
+   "רצועת עזה",
+   "חמאס",
+   "מאר-א-לאגו"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 5
+  },
+  "summary": "ראש הממשלה גדי איזנקוט יעניק לנשיא טראמפ פסל העשוי מאבן מג'באליה ועץ זית, לזכר בנו של איזנקוט, סמל ראשון גל איזנקוט, אשר נהרג בפעילות צבאית ברצועת עזה. הפסל כולל חלקי רקטות ששיגר חמאס לישראל, ובהקדשה נאמר: \"משימתו של גל הושלמה\".",
+  "frames": {
+   "left": "",
+   "right": "המתנה מוצגת כהבעת תודה על פועלו של טראמפ ועל המשך חיזוק הברית בין עמינו."
+  },
+  "sources": [
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNFZqWGlnckVrdEo3MUM2cXJSUF94N2cxQnZkd1NRWmxEamxRU2ZTM09VOFJjQ01wY3lzRGZIajJmRVdTV184dUsyMjBkSnJHMVdXbjRRdm9fTnF2WDVIcFRxN2dseU1zRHh4eDlneTQ4azFCUzVjNEV1UEszLWNVeTBnampBMXY5YzVVT1Y0cXdRS2k4V1hfQWl0eGg2QjBTU29va19nT19oeWJDa2FfVl9EbWE?oc=5",
+    "published": "2026-12-22T17:58:30+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401473",
+    "published": "2026-12-22T17:33:19+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-trump-gift-sculpture",
+    "published": "2026-12-22T17:28:56+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919046",
+    "published": "2026-12-22T18:49:26+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/eisenkot-to-give-trump-sculpture-honoring-son-slain-in-gaza",
+    "published": "2026-12-22T18:48:33+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2792161/",
+    "published": "2026-12-22T18:03:54+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrZkJLTlJpVkRTLVlyOEVHMHBwWnhCT19GNGhrQ1NweGpwSGlRSVQ1dGkzck1iUzZZenhBMC1aUE56V3FXc2JnRFZYaw?oc=5",
+    "published": "2026-12-22T17:43:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/21295363",
+    "published": "2026-12-22T17:38:17+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-hamas-commander-killed-money-transfers",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-hamas-commander-killed-money-transfers.html",
+  "title": "חיסול מפקד בחמאס מעורב בהעברת כספים",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "מחמד צלאח עלי עאידי",
+   "חמאס",
+   "צה\"ל",
+   "הרצועה",
+   "עזה",
+   "זרוע הצבאית של חמאס"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "בתקיפה אווירית חוסל מחמד צלאח עלי עאידי, מפקד בזרוע הצבאית של חמאס. לפי הודעת דובר צה\"ל, הוא היה מעורב בהעברת סכומי כסף גדולים/עשרות מיליוני שקלים לארגון.",
+  "frames": {
+   "left": "דווח על כך שמפקד החמאס המנוח סייע בהעברת עשרות מיליוני שקלים לארגון.",
+   "right": "ה-IDF טוען כי מחמד צלאח עלי עאידי היה מעורב בהעברת כספים גדולים/עשרות מיליוני שקלים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/714407/",
+    "published": "2026-12-22T17:03:48+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPb005dDB0SHFfQ2wzOFhBUE1PVFJEOVBtNC1WOU8xclllTGdPZDZqOTc2aXRhanZrWWRmaWtnNUk1ZTcwNWFQckU5cjBVX2lYWXFfTUluc2pDWDZ0dGlRVlYtTzZNVzZIRDRrWkIxdEZnbWREQXNUYUQ2VVBIVXZ0TElrUTRjYWlJWm1McGxUZXA5LXB4bEVZZjd4VjZfZ25jakNEbVhSMHAwdkhzTXF0dVFLaVF6M2tDcDNMSXpOUnZQT2t0X3JlVEdXRjBFdGhHc0tyWDBEYWo5ZE9wY3NxdmRpY3BJWUVKU0UtUFlqVQ?oc=5",
+    "published": "2026-12-22T17:29:01+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401461",
+    "published": "2026-12-22T17:04:31+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-eliminates-hamas-commander-involved-in-money-transfers",
+    "published": "2026-12-22T17:44:07+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2792157/",
+    "published": "2026-12-22T17:41:36+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019686-הלם-בעזה-ישראל-הנחיתה-מכה-אנושה-על-חמאס",
+    "published": "2026-12-22T17:08:22+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-police-chief-promises-action-against-attacks",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-police-chief-promises-action-against-attacks.html",
+  "title": "המפכ\"ל התחייב לפעול נגד תקיפות על אזרחים, עיתונאים ושוטרים",
+  "tag": "משפט · ביטחון פנים",
+  "entities": [
+   "דני לוי",
+   "מפכ\"ל המשטרה",
+   "ראשי רשויות ערביות",
+   "המשטרה",
+   "אזרחים ערבים",
+   "עיתונאים"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 3
+  },
+  "summary": "המפכ\"ל דני לוי נפגש עם 17 ראשי רשויות ערביות ובכירי משטרה, והתחייב לפעול נגד תוקפים של אזרחים ערבים, עיתונאים ושוטרים. הוא הדגיש כי המשטרה רואה בראשי הרשויות שותפים במאבק באלימות, וציין שבמוצאי השבת נפצעו 45 שוטרים בהפגנות.",
+  "frames": {
+   "left": "הארץ מדגישה את ההתייחסות של המפכ\"ל לאלימות נגד אזרחים ערבים שהתעוררה במחאות הימין, ואת תפיסת ראשי הרשויות הערביות כשותפים למאבק באלימות זו.",
+   "right": "בחדרי חרדים וסרוגים מתמקדים בהצהרת המפכ\"ל לפיה יפעלו נגד תוקפים, ומציגים זאת כמענה לגל האלימות במחאות הימין. ישראל היום מדגיש את התוכנית להרחבת תחנות משטרה במגזר הערבי."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9eae-da8c-a9e3-defe78cf0000",
+    "published": "2026-12-22T16:56:04+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967276",
+    "published": "2026-12-22T17:05:14+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hykl3m00zmx",
+    "published": "2026-12-22T17:01:05+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401460",
+    "published": "2026-12-22T17:00:34+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KNGdjci1YQjJPbzluSk54dG9xTEh1ejVCUE9qVGE0YVZ3NDJ5VzBjU0ZKRjRIaW1nRFNpRFd4TXF4ZEVfenhkbkxRU0dZMVRvZ093TjRLbW5HbUxlejZqcWFBWDN1azhMUWwwSlVIMHpJbUFTUVpPeTk2M3A?oc=5",
+    "published": "2026-12-22T16:55:01+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ScUFqNnFPNExiSnc1S0dTRDRYT2tDT1FIOGZlVkV6WERYcHNVZmJpbU1jZDRMYlpCcFlvTzV4NWJrOVgxX1hJMVRIWQ?oc=5",
+    "published": "2026-12-22T18:03:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019685-מפכל-המשטרה-מבהיר-מי-שיתקוף-נפעל-נגדו",
+    "published": "2026-12-22T16:57:23+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22120363",
+    "published": "2026-12-22T16:57:01+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-22-israel-flags-unrwa-jerusalem",
   "date": "2026-12-22",
   "url": "https://pozitsia.co.il/story/2026-12-22-israel-flags-unrwa-jerusalem.html",
@@ -62,8 +321,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 8
   },
   "summary": "ראש הממשלה גדי איזנקוט נחת בארה\"ב לקראת פגישה עם הנשיא דונלד טראמפ באחוזת מאר-א-לאגו. הפגישה צפויה להימשך כשעה וחצי, ותעסוק בנושאים איראן, עזה, סוריה ולבנון והסכמי אברהם.",
   "frames": {
@@ -112,6 +371,42 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019659-לקראת-הפגישה-עם-טראמפ-איזנקוט-נחת-בארהב",
     "published": "2026-12-22T13:35:47+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147056",
+    "published": "2026-12-21T16:27:23+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XM1NFT09WMHdBM2hVXzd0YXJrdENabF9SaVhDLWtCRVFOcWlEX2lVcnRUSVBoMmd2S0JmWjVZQzExaEZ0blpZWEppMGlNNjF1UFQzTjNWenhaSnhSQm51aE1xRWJPckpiRHFtNndR",
+    "published": "2026-12-22T06:42:03+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/eisenkot-trump-meeting-iran-nuclear",
+    "published": "2026-12-21T16:25:55+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/diplomacy/eisenkot-expected-to-land-in-us-before-trump",
+    "published": "2026-12-22T13:27:56+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/netanyahu-warns-time-is-running-out-for-iran-strike-ahead-of-eisenkot-trump-meeting",
+    "published": "2026-12-22T14:08:41+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/22/eisenkot-trump-meeting-iran-us-visit/",
+    "published": "2026-12-22T05:00:21+00:00"
    }
   ]
  },
@@ -241,33 +536,57 @@
   "id": "2026-12-22-liberman-netanyahu-attack-cancellation",
   "date": "2026-12-22",
   "url": "https://pozitsia.co.il/story/2026-12-22-liberman-netanyahu-attack-cancellation.html",
-  "title": "ליברמן ונתניהו מנהלים עימות סביב ביטול תקיפה באיראן",
-  "tag": "פוליטיקה · ביטחון",
+  "title": "ליברמן נתניהו: מחלוקת סביב ביטול תקיפה מתוכננת באיראן",
+  "tag": "פוליטי · ביטחון",
   "entities": [
    "אביגדור ליברמן",
    "בנימין נתניהו",
    "גדי איזנקוט",
-   "לשכת ראש הממשלה",
-   "איזראיל",
-   "איראן"
+   "צה\"ל",
+   "ישראל כץ",
+   "ירושלים"
   ],
-  "disagreement": 7,
+  "disagreement": 8,
   "coverage": {
-   "left": 0,
-   "center": 1,
-   "right": 7
+   "left": 2,
+   "center": 3,
+   "right": 3
   },
-  "summary": "אביגדור ליברמן, שר הביטחון לשעבר וממלא מקום ראש הממשלה, תקף את בנימין נתניהו, ראש האופוזיציה לשעבר, בעקבות פרסומים על ביטול תקיפה מתוכננת באיראן. לדברי ליברמן, מצבו הנפשי של נתניהו כנראה משפיע. לשכת נתניהו הגיבה בטענה כי הוא אישר את התוכנית לתקיפה וכי איזנקוט וליברמן ביטלו אותה.",
+  "summary": "אביגדור ליברמן, שר הביטחון, טען כי בנימין נתניהו, ראש האופוזיציה לשעבר, נתן פקודה בלתי חוקית בעליל. נתניהו טוען שבפגישת החפיפה עם מחליפו הוא עדכן אותו על ההוראה לתקיפה באיראן.",
   "frames": {
-   "left": "",
-   "right": "לשכת נתניהו טוענת שראש הממשלה לשעבר הוציא פקודה כתובה לביצוע תקיפה באיראן, אך איזנקוט וליברמן ביטלו אותה. הם טוענים כי ליברמן עדכן את איזנקוט על ביטול התקיפה."
+   "left": "מקורות ביטחוניים מעוררים דאגה מהטענות הפומביות של נתניהו וישראל כץ על תקיפה באיראן, בצל האפשרות שצה\"ל יידרש לחדש את הלחימה. ליברמן טען כי נתניהו ניסה לעורר כאוס אזרחי.",
+   "right": "נתניהו טוען שליברמן ביטל בכתב הוראה לתקיפה באיראן ודרש את הצגת המסמכים."
   },
   "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9a17-d8db-a7f3-9bf7063a0000",
+    "published": "2026-12-21T19:33:56+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/lieberman-says-ex-pm-wants-civil-war-israel-blood-streets",
+    "published": "2026-12-22T11:16:04+00:00"
+   },
    {
     "outlet": "maariv",
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1401326",
     "published": "2026-12-22T10:47:46+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/netanyahu-liberman-iran-strike-order",
+    "published": "2026-12-21T19:33:01+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1fcfcdzql",
+    "published": "2026-12-22T11:13:24+00:00"
    },
    {
     "outlet": "jdn",
@@ -286,30 +605,6 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/geopolitics/article/22117049",
     "published": "2026-12-22T10:30:26+00:00"
-   },
-   {
-    "outlet": "kikar",
-    "lean": "right",
-    "link": "https://www.kikar.co.il/political-news/israel-katz-eizenkot-iran-strike-dispute",
-    "published": "2026-12-21T18:45:56+00:00"
-   },
-   {
-    "outlet": "jpost",
-    "lean": "right",
-    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919001",
-    "published": "2026-12-22T11:17:32+00:00"
-   },
-   {
-    "outlet": "jns",
-    "lean": "right",
-    "link": "https://www.jns.org/news/israel-news/eisenkot-liberman-canceled-strike-on-iran-netanyahu-charges",
-    "published": "2026-12-21T14:02:51+00:00"
-   },
-   {
-    "outlet": "inn",
-    "lean": "right",
-    "link": "https://www.inn.co.il/flashes/1147096",
-    "published": "2026-12-21T19:29:30+00:00"
    }
   ]
  },
@@ -407,7 +702,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 4
+   "right": 5
   },
   "summary": "בעקבות פרסומים בנוגע להנחיה לתקיפה באיראן, יו״ר ועדת החוץ והביטחון ח״כ רם בן ברק הודיע על קיום דיון בוועדת המשנה לענייני מודיעין לאחר הקמת הוועדה הקבועה. ראש הממשלה בנימין נתניהו טען כי הציג את תוכנית התקיפה באיראן במהלך חפיפתו עם איזנקוט.",
   "frames": {
@@ -474,6 +769,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019536-נתניהו-על-ביטול-התקיפה-באיראן-יש-מסמך",
     "published": "2026-12-21T18:43:26+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/eisenkot-liberman-canceled-strike-on-iran-netanyahu-charges",
+    "published": "2026-12-21T14:02:51+00:00"
    }
   ]
  },
@@ -545,7 +846,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 5,
    "right": 6
   },
@@ -626,6 +927,12 @@
     "lean": "right",
     "link": "https://nypost.com/2026/12/20/world-news/43-police-officers-injured-in-tense-israel-protests-against-new-pm-gadi-eisenkot/",
     "published": "2026-12-20T19:17:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-902c-de99-a1bb-96fd80950000",
+    "published": "2026-12-20T01:25:49+00:00"
    }
   ]
  },
@@ -646,7 +953,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 6,
    "right": 5
   },
   "summary": "המדען רזא שהראבי פרהאני, מנכ\"ל חברה לתעשיות כימיות, נהרג בפיצוץ סמוך לטהרן יחד עם נהגו. הוא עמד בראש פרויקט הנשק הכימי של איראן, כך על פי מספר מקורות. מזכיר המועצה לביטחון לאומי האיראני איים בתגובה.",
@@ -726,6 +1033,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVEwS1lSdWc3Y3lpY2dWVDZOVUt1SVkxS09yS3VLUWo3R2QxRUlpOEQ0aGM3QnBVLXNxNDRnbW1IY0xoTUZKUlYwaGRCUU1RbVE3UnVEWDN3Vm9IWS1hUHprMWhvWlFvOFFINmlwc1NLaHBnNVp5SzhpM3VlVElwd0lvN3RMajBTWDZPajBWeGp6MUFzaV9wdll0R2VBbWpqM3dibnNR0gGrAUFVX3lxTE01V0pnZ3hKQjlMbDNSUkhRTlpCVWJYaG0wWmFCZ2c5TlJKZlVBVGdGR2pTb2lqclRkb2o5MTVwRVJkVDE3cDVuSjRHNDVpY2w1czhYa0xoSEtGMXRnWkQwREZBTkx5cUsyYTkzQ0FYR01PVzBUc3dSbU02MjdRT3FhLTJLMHJqbGtwTGQ1RVZYNXNLWWx1SlJ2S3RhUGRzVGdyUy1YRmRoaFFHcw",
     "published": "2026-12-21T05:04:12+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqUnpDNHU5ZG43VThwQXNzalI2SUMtZFJkc09ZS0xhMzVYZHI1V2l0aUNVN1h2VG1WWHlOSjZBT2pzMzhIV25wNVc3UzFzOS12bW5KRWNBS1A5M0g4b2R6T0RsNC1hd2ZiODBsR3ZmR3BlUQ",
+    "published": "2026-12-22T07:25:07+00:00"
    }
   ]
  },
@@ -879,7 +1192,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 1,
    "right": 3
   },
@@ -924,6 +1237,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/article-919024",
     "published": "2026-12-22T14:15:11+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV2xFRlhPdkhsSkVQRjBPSE5JUFF3RFRmZ2hkZU5kWkZVb2wySzZUcjhhdUxiMXlTdV8wb1BHdHZEelBJdzZJUk4tZVBWRk4zanpHM29ZREpnM0Y4eElJYkFyNEJkeHFkb1hlOXltMnJNS293T2doR3JSQUNLa0dNbWZraFZEdU5fb0VBWi14bEM4S05GLVJMVVFWNldYOTJ2RVVBUFhRT3lmXzNyX1dPTldTX1p3QnppdEE5MWQ1cGlNLXAwSUx1Z1hhSUJSMGkwOUw1cU1aYUxLSElLLW1BU2l1MVdoelVqVDVBQ3kxSFJDQXVzdFFPbEZ0ZHR5Y3VZU09Z",
+    "published": "2026-12-22T18:12:00+00:00"
    }
   ]
  },
@@ -1109,7 +1428,7 @@
   "coverage": {
    "left": 5,
    "center": 4,
-   "right": 6
+   "right": 7
   },
   "summary": "פיצוץ רכב שאירע בעיראק, באזור הכביש המחבר בין בגדאד לבסרה, גבה מספר הרוגים. לפי דיווחים, בין ההרוגים שני אזרחים איראנים ומפקד במיליציות פרו-איראניות עיראקיות. נבדקת האפשרות שהרכב הותקף מהאוויר.",
   "frames": {
@@ -1206,6 +1525,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2791650/",
     "published": "2026-12-22T07:39:48+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44eGMxMkdVOURwR0p4V2NmOGl3RXdqQmNNTjRLVmJMZWRrYTcya3g5TFItOWxyQWN5Tk5wRzljbWQxTGwtWWluamY1OA",
+    "published": "2026-12-21T18:20:00+00:00"
    }
   ]
  },
@@ -1227,7 +1552,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "משרד הביטחון וצה\"ל החלו בעבודות להקמת מתחם בתי משפט מיוחד בעטרות שבירושלים, שישמש להעמדתם לדין של מחבלי 7 באוקטובר. המתחם יכלול אזור לנפגעי העבירה.",
   "frames": {
@@ -1282,6 +1607,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383967231",
     "published": "2026-12-22T13:15:45+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918898",
+    "published": "2026-12-21T15:00:09+00:00"
    }
   ]
  },
@@ -1361,7 +1692,7 @@
   "coverage": {
    "left": 4,
    "center": 6,
-   "right": 11
+   "right": 12
   },
   "summary": "ראש האופוזיציה בנימין נתניהו טוען כי הורה יחד עם ישראל כץ להיערך לתקיפה באיראן, אך גדי איזנקוט ואביגדור ליברמן ביטלו את ההיערכות. איזנקוט דחה את הטענה וכינה אותה שקרים וכזבים.",
   "frames": {
@@ -1494,6 +1825,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmFZeXFXRWNPZEt2bTJwamx1bkdJNlBBdDZZc1VDcDRPOV9UZzdOUC1maU5wU3Jzbml6b2NXcDAtLXVRZ1AxMlVYTWpZNWl3ZDExRXhmV3QxSGxTUjVnOGZxSFhpcjNSVmc1WDZjdWF3OW1RcGFPTDdzTkFtdS02TmhSaEs5TmpTRC12VFFyR3dnQ3NkQkpyOEJ4SG92a252UWlGbjJUUWViSlhlUkpmZVNXMmd1SWZmNl9meWNTMFNDbzVzSjV6ZklB",
     "published": "2026-12-22T14:59:00+00:00"
+   },
+   {
+    "outlet": "wexaminer",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMExzT09Id19KTGF4azJhNG9DcGdrdXIzWEd3Rm0yY0h5SEhSVC02RWczRDZtQ041dXZwYW9jZUhIbU43eTl4ZjlZbDlsVVRTZk85T3h2aUFzMTRZOUZ5N3JGQWdjdGJOUTJKNnAyTzhmZS1fd0xpM21Scmp4bDRwMHZMWmdQS3BZYmFtcnNMZEZ5WTBaU0E5OUxOTGdCSWtzZHl1cV9iX2EtSEN1UF80ZVAydnpXRmdP",
+    "published": "2026-12-22T17:22:39+00:00"
    }
   ]
  },
@@ -1709,7 +2046,7 @@
   "coverage": {
    "left": 4,
    "center": 7,
-   "right": 9
+   "right": 10
   },
   "summary": "שר הביטחון אביגדור ליברמן הצהיר כי שיקום רצועת עזה כפוף לפירוקו והכנתו של חמאס. הוא קבע אולטימטום של שלושה חודשים למועצת השלום להשלמת הפירוק, ואמר שאם המאמצים ייכשלו ישראל תפעל בכל האמצעים העומדים לרשותה. הפגישה התקיימה בנוכחות הנציב העליון של מועצת השלום לעזה וטוני בלייר.",
   "frames": {
@@ -1836,6 +2173,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019440-אחרי-איילת-שקד-המינוי-הבא-של-ליברמן",
     "published": "2026-12-21T08:14:22+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/700937",
+    "published": "2026-12-20T10:54:00+00:00"
    }
   ]
  },
@@ -1857,7 +2200,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 5
+   "right": 6
   },
   "summary": "שר החוץ הצרפתי ז'אן-נואל בארו ביקר בישראל ובגדה המערבית, במהלכו נפגש עם שר החוץ יאיר לפיד. במהלך הפגישה העלו השניים נושאים שונים.",
   "frames": {
@@ -1948,6 +2291,12 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/news/israel-rejects-french-foreign-ministers-account-entering-gaza-blockade-lifted",
     "published": "2026-12-22T11:58:05+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701177",
+    "published": "2026-12-22T11:44:12+00:00"
    }
   ]
  },
@@ -3187,7 +3536,7 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 6,
    "right": 8
   },
@@ -3280,6 +3629,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1400320",
     "published": "2026-12-19T18:35:07+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/digital/daily/2026-12-20/ty-article/.premium/000001a2-9452-d329-a1a6-bfda18530000",
+    "published": "2026-12-20T17:01:46+00:00"
    }
   ]
  },
