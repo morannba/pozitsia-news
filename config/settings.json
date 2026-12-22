@@ -14,5 +14,12 @@
   "max_english_items": 60,
   "auto_publish": true,
   "indexnow_key": "77ebbb2e37d0d02f50471a6bf95f1e63",
-  "backfill_per_run": 15
+  "backfill_per_run": 15,
+  "outlet_pages_indexed": [
+    "c14",
+    "haaretz",
+    "israelhayom",
+    "maariv",
+    "kikar"
+  ]
 }
