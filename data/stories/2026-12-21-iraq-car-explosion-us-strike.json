@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 33,
+    "c": 17,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 1,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -81,10 +81,32 @@
       "published": "2026-12-22T09:31:24+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "US strikes Iranian troops in Iraq in widening shadow campaign, Tehran says",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9vSkJ1T3owQUpRNHZDd2ZHd1VweGZ6VVhoLWxfS2F5N2xTYjhKUF9qWV8tLUFMN0JUaTUtUHlVM1I4aU51WlcxTF9HQzd3N1plakd6a19NN3k5em9kV1BObzNaTm1mTlZZN2tYamF4bnE2OGEwelAyVGhOSlNNYWJOU3FjRU50T0EzTDhXZ2J6ZzZZLUxfTHFVVHQ",
+      "author": "",
+      "published": "2026-12-22T16:05:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "Iraq vows to prevent attacks on neighboring countries after US strike kills IRGC commanders",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jpost.com/middle-east/article-919024",
+      "author": "",
+      "published": "2026-12-22T14:15:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T22:48",
   "auto": true,
-  "backfilled_at": "2026-12-22T14:37",
-  "updated_at": "2026-12-22T14:37"
+  "backfilled_at": "2026-12-22T18:41",
+  "updated_at": "2026-12-22T18:41"
 }

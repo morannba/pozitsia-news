@@ -23,13 +23,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 20,
+    "c": 35,
+    "r": 45,
     "count": {
       "left": 4,
-      "center": 6,
-      "right": 8
+      "center": 7,
+      "right": 9
     }
   },
   "image": {
@@ -235,10 +235,32 @@
       "published": "2026-12-22T11:31:42+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "שר הביטחון בעזה: \"נערכים לאפשרות של כישלון פירוק חמאס\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967229",
+      "author": "",
+      "published": "2026-12-22T13:02:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי איילת שקד: המינוי הבא של ליברמן במשרד הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019440-אחרי-איילת-שקד-המינוי-הבא-של-ליברמן",
+      "author": "",
+      "published": "2026-12-21T08:14:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T06:02",
   "auto": true,
-  "updated_at": "2026-12-22T14:37",
-  "backfilled_at": "2026-12-22T14:37"
+  "updated_at": "2026-12-22T18:41",
+  "backfilled_at": "2026-12-22T18:41"
 }

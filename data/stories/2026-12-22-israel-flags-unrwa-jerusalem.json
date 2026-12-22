@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-22-israel-flags-unrwa-jerusalem",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T18:49",
+  "title": "דגלי ישראל הונפו במתחם אונר\"א לשעבר בירושלים, כחלק מהסכם בין משרד הביטחון לעירייה",
+  "tag": "ביטחון · ירושלים",
+  "arena": "ישראל",
+  "summary_center": "מנכ\"ל משרד הביטחון היוצא, אלוף (בדימוס) אמיר ברעם, הניף יחד עם ראש העיר משה ליאון דגלי ישראל וצה״ל במתחם אונר״א לשעבר בירושלים. המקום מיועד להקמת לשכת גיוס חדשה ומוזיאון צה\"ל, כחלק מהסכם בין משרד הביטחון לעיריית ירושלים.",
+  "summary_left": "",
+  "summary_right": "כיכר השבת, מקור ראשון והסרוגים מתארים את האירוע כבעל משמעות ביטחונית ולאומית עבור ברעם. כיכר השבת מציינת שאביו היה מצנחני חטיבה 55 במלחמת ששת הימים. הסרוגים מדגישים כי המקום שימש בעבר ארגון ישראל רואה בו חלק מהבעיה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על הנפת הדגלים, הקמת לשכת גיוס ומוזיאון צה\"ל במתחם אונר\"א לשעבר בירושלים, כחלק מהסכם בין משרד הביטחון לעיריית ירושלים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אמיר ברעם",
+    "משה ליאון",
+    "משרד הביטחון",
+    "צה\"ל",
+    "עיריית ירושלים",
+    "מתחם אונר\"א"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://i.kikar.co.il/2026/12/22/30802580-fe1c-11f1-828f-7504fbb5e0f0__h900_w1600.jpg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+    "credit": "כיכר השבת",
+    "credit_link": "https://www.kikar.co.il/news/israeli-flag-returns-unrwa-compound"
+  },
+  "sources": [
+    {
+      "source": "kikar",
+      "title": "ביומו האחרון בתפקיד: דגל ישראל חזר להתנופף במתחם אונר\"א | צפו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/israeli-flag-returns-unrwa-compound",
+      "author": "כיכר השבת",
+      "published": "2026-12-22T15:28:15+00:00",
+      "angle": "כיכר השבת מתמקדת בהיבט האישי והלאומי של הטקס עבור מנכ״ל משרד הביטחון היוצא.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "במקום אונר\"א - צה\"ל: דגלי ישראל הונפו במתחם בירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HNm91ZHQ4M2s5dVVJQ3BWcHZFR1dvVTJqMTM3RnRDOWdfZWdyY1lKYUV1bFpYRXByalVrUFZZeWNkZUlHbzBxM25HM21UM0VNdGlwbEE1NVduX3RENVYtTkhCbVQ5UQ?oc=5",
+      "author": "",
+      "published": "2026-12-22T14:04:02+00:00",
+      "angle": "מקור ראשון מתאר את האירוע כהקמת צה״ל במקום ששימש בעבר ארגון אונר",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "במקום טרור: דגלי צה״ל הונפו במתחם אונר״א",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019662-במקום-טרור-דגלי-צהל-הונפו-במתחם-אונרא",
+      "author": "סרוגים",
+      "published": "2026-12-22T13:55:30+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T18:50",
+  "auto": true
+}

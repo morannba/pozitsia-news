@@ -23,12 +23,12 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 20,
-    "c": 25,
-    "r": 55,
+    "l": 19,
+    "c": 29,
+    "r": 52,
     "count": {
       "left": 4,
-      "center": 5,
+      "center": 6,
       "right": 11
     }
   },
@@ -257,10 +257,21 @@
       "published": "2026-12-22T11:17:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "אייזנקוט קורא לישיבת חירום בכנסת בעקבות הטענות של נתניהו על תקיפה באיראן",
+      "title_orig": "Eisenkot Calls Urgent Knesset Meeting Over Netanyahu's Iran Strike Allegations",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmFZeXFXRWNPZEt2bTJwamx1bkdJNlBBdDZZc1VDcDRPOV9UZzdOUC1maU5wU3Jzbml6b2NXcDAtLXVRZ1AxMlVYTWpZNWl3ZDExRXhmV3QxSGxTUjVnOGZxSFhpcjNSVmc1WDZjdWF3OW1RcGFPTDdzTkFtdS02TmhSaEs5TmpTRC12VFFyR3dnQ3NkQkpyOEJ4SG92a252UWlGbjJUUWViSlhlUkpmZVNXMmd1SWZmNl9meWNTMFNDbzVzSjV6ZklB",
+      "author": "",
+      "published": "2026-12-22T14:59:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T18:49",
   "auto": true,
-  "updated_at": "2026-12-22T14:37",
-  "backfilled_at": "2026-12-22T14:37"
+  "updated_at": "2026-12-22T18:41",
+  "backfilled_at": "2026-12-22T18:41"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -114,8 +114,21 @@
       "published": "2026-12-22T06:11:00+00:00",
       "angle": "סיקור עובדתי, דומה לשאר המקורות.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "אני אהרוג אותך\": צעיר בן 20 מאשקלון נעצר בחשד לאיומים כלפי ח\"כ יונתן שלו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147171",
+      "author": "",
+      "published": "2026-12-22T08:03:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T14:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-22T18:41",
+  "backfilled_at": "2026-12-22T18:41"
 }

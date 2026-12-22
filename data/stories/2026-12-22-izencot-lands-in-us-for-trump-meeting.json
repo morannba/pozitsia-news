@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-22-izencot-lands-in-us-for-trump-meeting",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T18:43",
+  "title": "רה\"מ איזנקוט נחת בארה\"ב לפגישה עם טראמפ",
+  "tag": "ביטחון · ארצות הברית",
+  "arena": "ארה\"ב",
+  "summary_center": "ראש הממשלה גדי איזנקוט נחת בארה\"ב לקראת פגישה עם הנשיא דונלד טראמפ באחוזת מאר-א-לאגו. הפגישה צפויה להימשך כשעה וחצי, ותעסוק בנושאים איראן, עזה, סוריה ולבנון והסכמי אברהם.",
+  "summary_left": "דבר מציין כי ראש הממשלה נחת בארה\"ב לקראת הפגישה עם טראמפ.",
+  "summary_right": "בחדרי חרדים וסרוגים מדווחים על הנחיתה בשדה התעופה בפלורידה, בדרכו לפגישה עם טראמפ.",
+  "summary_center_frame": "חדשות 13 ו-ynet מתארים את הפגישה כ'מבחן הראשון' עבור איזנקוט, ומציינים שהיא תתקיים במספר חלקים. כאן חדשות מדווח על הנחיתה.",
+  "common": "כל המקורות מדווחים על נחיית ראש הממשלה גדי איזנקוט בארה\"ב לקראת פגישה עם הנשיא טראמפ.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "דונלד טראמפ",
+    "ארה\"ב",
+    "ישראל",
+    "מאר-א-לאגו",
+    "איראן"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 14,
+    "c": 43,
+    "r": 43,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/Byne8WdbXl/Byne8WdbXl_0_0_1280_721_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/hkxds6d11ml"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "לקראת הפגישה עם טראמפ: ראש הממשלה גדי איזנקוט נחת בארה\"ב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/714373/",
+      "author": "",
+      "published": "2026-12-22T13:34:25+00:00",
+      "angle": "מתמקד בנחיתת ראש הממשלה לקראת הפגישה עם טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "המבחן הראשון החל: איזנקוט נחת בארה\"ב וייפגש עם טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yRVcyZTd4VUZqVHNFS1pPMWxOb21wMnNHaEZhOHVvaVpHSEtwZGRqRjFkSUIzdjRkOE83MG1TcWVfdVpland2STBFdUEtVEpPbFEyZUN0a1l0ODFiUGRsbGpQWkFZNnVOZDFlYXRxSnZQR3p6T0E?oc=5",
+      "author": "",
+      "published": "2026-12-22T13:26:53+00:00",
+      "angle": "מתאר את הפגישה כ'מבחן הראשון' עבור איזנקוט.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "לראשונה כרה\"מ: איזנקוט נחת בארה\"ב לקראת הפגישה עם טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hkxds6d11ml",
+      "author": "",
+      "published": "2026-12-22T13:23:11+00:00",
+      "angle": "מדגיש את הפגישה הראשונה כראש ממשלה ואת סדר היום הצפוי.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "לקראת פגישתו עם טראמפ: רה\"מ איזנקוט נחת בארצות הברית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zYTdyQlRwWDJ4alI3cUpCMTRVaExwYzMzUk42NDAzLVBTemdteW5ITGxGV2xLOU1JeDdfdzJxNURGemZDdzlGTnNGYktVdTBGRzg2WFhSY3Bza1BwbmVQSXRHUU9pYk0?oc=5",
+      "author": "",
+      "published": "2026-12-22T13:22:44+00:00",
+      "angle": "מתאר את הנחיתה לקראת פגישתו של ראש הממשלה עם טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איזנקוט נחת בארה\"ב לקראת פגישתו עם טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZdGpNOXJZRWh6X3BvWTZpMU5USWJBZjFrZlBQRWZSVm44WnRVR0U2VndTSDQ1b2VTemNzSFliVWIwdC14X1hVQ3dubw?oc=5",
+      "author": "",
+      "published": "2026-12-22T14:20:00+00:00",
+      "angle": "דיווח על הנחיתה לקראת הפגישה עם טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "לראשונה כראש ממשלה: אייזנקוט נחת בארה\"ב לקראת הפגישה עם טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2792024/",
+      "author": "מערכת JDN",
+      "published": "2026-12-22T13:58:40+00:00",
+      "angle": "מתאר את הפגישה ככזו שתעסוק בנושא האיראני ובהיערכות אסטרטגית.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "לקראת הפגישה עם טראמפ: איזנקוט נחת בארה\"ב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019659-לקראת-הפגישה-עם-טראמפ-איזנקוט-נחת-בארהב",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-22T13:35:47+00:00",
+      "angle": "דיווח על הנחיתה וציון מקום הפגישה.",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T18:50",
+  "auto": true
+}

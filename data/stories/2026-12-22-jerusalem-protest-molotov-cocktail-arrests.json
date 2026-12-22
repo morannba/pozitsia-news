@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 11,
-    "c": 33,
-    "r": 56,
+    "l": 8,
+    "c": 42,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 5
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -136,10 +136,43 @@
       "published": "2026-12-21T20:05:49+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מכינים בקבוק תבערה - ומשליכים על השוטרים: התיעוד החריג מירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ryqtg0pwql",
+      "author": "",
+      "published": "2026-12-22T10:39:54+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "לילה של כאוס: 45 נעצרו בהפגנות הימין בת\"א, 43 שוטרים נפצעו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIZ1h4R2VPQVJ1RWFyMzJqLThnRzd0TkszY2NaaEhqOTh1V2h3NEVlUVNXUWcwUUMxNks5OC1nSkh2YXMwWVNMMkYyX211SmVFMUgxN25zQTBGZkVFWXA1eG5pTjRTQW5LV3FUSkNGY2E",
+      "author": "",
+      "published": "2026-12-20T05:49:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "43 שוטרים נפצעו ועשרות נעצרו בהפגנות סוערות נגד ראש הממשלה אייזנקוט",
+      "title_orig": "43 police officers injured, dozens arrested during tense Israel protests against new PM Gadi Eisenkot",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/20/world-news/43-police-officers-injured-in-tense-israel-protests-against-new-pm-gadi-eisenkot/",
+      "author": "",
+      "published": "2026-12-20T19:17:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T10:44",
   "auto": true,
-  "updated_at": "2026-12-22T14:37",
-  "backfilled_at": "2026-12-22T14:37"
+  "updated_at": "2026-12-22T18:40",
+  "backfilled_at": "2026-12-22T18:40"
 }
