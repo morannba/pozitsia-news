@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 31,
-    "c": 31,
-    "r": 38,
+    "l": 36,
+    "c": 28,
+    "r": 36,
     "count": {
-      "left": 4,
+      "left": 5,
       "center": 4,
       "right": 5
     }
@@ -180,10 +180,21 @@
       "published": "2026-12-22T03:32:58+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "3 איראנים נפלו קורבן לתקיפה בעיראק - אל-ג'זירה",
+      "title_orig": "3 Iranians killed in Iraq strike - Al Jazeera",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS3pLWFNWQTI5UHpONUxYNWxOYzAxNlRhQTd1eFlSdFgyZHVPcVJmMVRsa0Z4US1WS092M3MwMGtQa1lYTGlZMy1nQVdiZlZncDVfNmk4cTlyQlJYMS1icEtsUGRjOTJiQlFVQk84QnFHSHFRSXRTbTdEbXRmdXRzYU9RakpZckUzSU5XT0dRWHRzR1pEem01S1I4YkFCTE0tVmVzYnJWcUxLaVI0TmNwMU1EejUtN3hSdjhKeWdhaXNhTEFFSEFwQnZnN2lNTWtDcTZhdw",
+      "author": "",
+      "published": "2026-12-22T09:46:26+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T18:49",
   "auto": true,
-  "updated_at": "2026-12-22T10:37",
-  "backfilled_at": "2026-12-22T10:37"
+  "updated_at": "2026-12-22T14:37",
+  "backfilled_at": "2026-12-22T14:37"
 }

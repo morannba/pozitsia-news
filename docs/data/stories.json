@@ -1,5 +1,277 @@
 [
  {
+  "id": "2026-12-22-barkovich-iran-attack-protests",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-barkovich-iran-attack-protests.html",
+  "title": "ברקוביץ' התייחס לטענות סביב תקיפה באיראן ותקף הפגנות ימין",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "אייל ברקוביץ'",
+   "שרה נתניהו",
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "נווה דרומי",
+   "יוסי יהושוע"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "אייל ברקוביץ' התייחס לטענות ראש הממשלה לשעבר בנימין נתניהו ולדברי איזנקוט על תקיפה באיראן, ותקף מפגיני ימין. הוא אמר כי ראש הממשלה לשעבר רצה לפוצץ את האירוע וכי חלק ממפגיני הימין מתנהגים כ\"כת של נתניהו\".",
+  "frames": {
+   "left": "",
+   "right": "סרוגים מציגים את ברקוביץ' כמבקר את ראש הממשלה לשעבר בנימין נתניהו, תוך התמקדות בשאלה מדוע היה דחוף לתקוף באיראן יום לפני הקמת הממשלה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401357",
+    "published": "2026-12-22T12:13:17+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019603-אייל-ברקוביץ-למה-זה-היה-דחוף-לנתניהו-יום",
+    "published": "2026-12-22T09:42:38+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/sport/offside/article/22115689",
+    "published": "2026-12-22T09:39:53+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-ashkelon-resident-arrested-threatening-mk-yaron-shlomo",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-ashkelon-resident-arrested-threatening-mk-yaron-shlomo.html",
+  "title": "תושב אשקלון נעצר בחשד לאיומים על חבר הכנסת יונתן שלו",
+  "tag": "פוליטי · ביטחוני",
+  "entities": [
+   "יונתן שלו",
+   "אשקלון",
+   "טיקטוק",
+   "יאיר לפיד",
+   "מפלגת ישר",
+   "משטרת ישראל"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "תושב אשקלון בן 20 נעצר בחשד ששיגר הודעות מאיימות לחבר הכנסת יונתן שלו ברשת החברתית טיקטוק, כולל האמירה 'אני אהרוג אותך'. הוא שוחרר למעצר בית לאחר שהסנגור טען כי חשבונו נפרץ ונציג המשטרה שלל את הטענה.",
+  "frames": {
+   "left": "",
+   "right": "האירוע מופיע כחלק מרקע של איומים רבים שקיבל חבר הכנסת יונתן שלו, בעקבות מעברו ממפלגת 'ביחד' למפלגת 'ישר'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/714270/",
+    "published": "2026-12-22T08:56:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/ashkelon-man-arrested-threatening-mk-shalu",
+    "published": "2026-12-22T07:47:38+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967163",
+    "published": "2026-12-22T07:29:16+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RQmtXaXpwYmJWSEVtc0hYcXBWWFFPblFWdWwxNC0teGtyZm9MT2tNemdXcnBwUG02d0FpaHY1UXlqaHRxSHdSc21FeWtjMU02STB6czhFc3VuakthZDJiS2ZDUXA?oc=5",
+    "published": "2026-12-22T05:44:10+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/police/ashkelon-man-arrested-threats-mk-yonatan-shlo",
+    "published": "2026-12-22T09:58:34+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22115617",
+    "published": "2026-12-22T07:48:40+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UUUJBZGIzaTQweU9uU2hINVZ3Z3lFcE5zQkpyVS1pbDM4MmNmdGhvdmlFUlZCV3IwMTUtck5BN0hoa2h5Z0RabUFJaw?oc=5",
+    "published": "2026-12-22T06:11:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-liberman-netanyahu-attack-cancellation",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-liberman-netanyahu-attack-cancellation.html",
+  "title": "ליברמן ונתניהו מנהלים עימות סביב ביטול תקיפה באיראן",
+  "tag": "פוליטיקה · ביטחון",
+  "entities": [
+   "אביגדור ליברמן",
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "לשכת ראש הממשלה",
+   "איזראיל",
+   "איראן"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "אביגדור ליברמן, שר הביטחון לשעבר וממלא מקום ראש הממשלה, תקף את בנימין נתניהו, ראש האופוזיציה לשעבר, בעקבות פרסומים על ביטול תקיפה מתוכננת באיראן. לדברי ליברמן, מצבו הנפשי של נתניהו כנראה משפיע. לשכת נתניהו הגיבה בטענה כי הוא אישר את התוכנית לתקיפה וכי איזנקוט וליברמן ביטלו אותה.",
+  "frames": {
+   "left": "",
+   "right": "לשכת נתניהו טוענת שראש הממשלה לשעבר הוציא פקודה כתובה לביצוע תקיפה באיראן, אך איזנקוט וליברמן ביטלו אותה. הם טוענים כי ליברמן עדכן את איזנקוט על ביטול התקיפה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401326",
+    "published": "2026-12-22T10:47:46+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2791848/",
+    "published": "2026-12-22T10:59:09+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019632-ליברמן-במתקפה-אישית-על-נתניהו-מצבו-הנפשי",
+    "published": "2026-12-22T10:46:06+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22117049",
+    "published": "2026-12-22T10:30:26+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-katz-hirsch-meeting-iran-strike-plan-revealed",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-katz-hirsch-meeting-iran-strike-plan-revealed.html",
+  "title": "פגישה בין כ\"ץ לרב הירש: דיווח על תוכנית תקיפה באיראן",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "אביגדור כ\"ץ",
+   "יצחק הירש",
+   "ישכר קנול",
+   "גר\"ד לנדו",
+   "איראן",
+   "ירושלים"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "לפי מספר מקורות, שר הביטחון לשעבר אביגדור כ\"ץ חשף לרב יצחק הירש פרטים על תוכנית תקיפה באיראן. הפגישה התקיימה בביתו של ישכר קנול בירושלים. כ\"ץ מכחיש את הדיווח.",
+  "frames": {
+   "left": "",
+   "right": "כיכר השבת מדווחת כי הפגישה נערכה בניסיון להציג תמונת מצב ביטחונית ולהתריע מפני ממשלה הנשענת על הערבים. הרב הירש העביר את ההכרעה לרה\"י הגר\"ד לנדו שאישר את ההצטרפות."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/katz-told-rabbi-hirsch-iran-strike",
+    "published": "2026-12-22T10:58:23+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclBpTkh1dXZfMloyajlBOHFwSzVpeVhlemxpRm9GX3V4QU94aHc1SWhWZk9EbUF1Y1RCQXpxZnNrTU1DdzE5RXhDWlhxTVdSNEdkd1gwTnVNTVVidHM5RGt6dzg0eExVY1lxQXE3NlJmdUU2M1gxZ3pOOENoVWc2cURTVmF6Mk84a2Y3MHlWaWloTFRVVWdIVlZQZTRsa0owVjhhZTMzQmNXNnFxZml1R1YyVDdNMDd6ekoyVjVsNGdKYU8wTC0wZ3JlbVp2d1ZBZ2hYWnExQzFXY2lQYlJNbUFYSEg?oc=5",
+    "published": "2026-12-22T09:41:17+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/haredim-news/katz-secretly-briefed-hirsh-iran-strike",
+    "published": "2026-12-22T09:01:36+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXNjdjVjF0Z1lVLU1mMjQ5OVR5bHhHeV9oUVp2ZVc1Y040dnN5MUc2aVJHR3E2XzFIVzA5N2hmOElLNXE1QW9zNHBkaw?oc=5",
+    "published": "2026-12-21T18:04:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-22-iran-attack-committee-hearing",
+  "date": "2026-12-22",
+  "url": "https://pozitsia.co.il/story/2026-12-22-iran-attack-committee-hearing.html",
+  "title": "יו״ר ועדת החוץ והביטחון יקיים דיון בעקבות פרסומים על תקיפה באיראן",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "רם בן ברק",
+   "בנימין נתניהו",
+   "איזנקוט",
+   "ועדת החוץ והביטחון",
+   "וועדת המשנה לענייני מודיעין",
+   "איראן"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "בעקבות פרסומים בנוגע להנחיה לתקיפה באיראן, יו״ר ועדת החוץ והביטחון ח״כ רם בן ברק הודיע על קיום דיון בוועדת המשנה לענייני מודיעין לאחר הקמת הוועדה הקבועה. ראש הממשלה בנימין נתניהו טען כי הציג את תוכנית התקיפה באיראן במהלך חפיפתו עם איזנקוט.",
+  "frames": {
+   "left": "",
+   "right": "ח״כ רם בן ברק מתח ביקורת על ההתבטאויות הפומביות בנושא הביטחוני, וטען שהן מסכנות את ביטחון המדינה. הוא קרא ליו״ר האופוזיציה ולכל חברי הכנסת לחדול מאמירות שמסכנות את ביטחון המדינה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401347",
+    "published": "2026-12-22T11:46:31+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/netanyahu-denies-eisenkot-iran-strike-plan",
+    "published": "2026-12-22T11:28:52+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2791965/",
+    "published": "2026-12-22T11:55:23+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147224",
+    "published": "2026-12-22T11:44:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-22-samaria-residents-arrested-nationalistic-violence",
   "date": "2026-12-22",
   "url": "https://pozitsia.co.il/story/2026-12-22-samaria-residents-arrested-nationalistic-violence.html",
@@ -68,8 +340,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 4
+   "center": 3,
+   "right": 5
   },
   "summary": "הערב (שני) התקיימה הפגנה בכניסה לירושלים, במהלכה הושלך בקבוק תבערה לעבר שוטרים. עשרות קטינים השתתפו בהפגנה, נחסמו צירי תנועה ונעצרו מספר חשודים. המשטרה פעלה לפיזור המפגינים.",
   "frames": {
@@ -118,6 +390,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22114184",
     "published": "2026-12-21T18:00:51+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/jerusalem-riot-molotov-suspect-detention",
+    "published": "2026-12-22T10:49:37+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147101",
+    "published": "2026-12-21T20:05:49+00:00"
    }
   ]
  },
@@ -138,8 +422,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 4
+   "center": 5,
+   "right": 5
   },
   "summary": "המדען רזא שהראבי פרהאני, מנכ\"ל חברה לתעשיות כימיות, נהרג בפיצוץ סמוך לטהרן יחד עם נהגו. הוא עמד בראש פרויקט הנשק הכימי של איראן, כך על פי מספר מקורות. מזכיר המועצה לביטחון לאומי האיראני איים בתגובה.",
   "frames": {
@@ -194,6 +478,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EbU9vMG9EUHUtcWN3eTdxMmpjenBiWEc5RTFZdlFpYUg1bDJXT3h5Mmp1R0x3UERoZlNjTzlMVXZZdXZBbjBMTi1BQTRtbmZuUWJwTXROZC1LalRvakhwbTl3SUVwV2VXWHVrQw?oc=5",
     "published": "2026-12-22T03:37:38+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQ1pSb3NwRzRaeWU5SjhDZmJvTFFybklrQk9MUjdmNU5oV045YnNMdnFrSDNWUGV0M3d0RUxVbFdYN2xNdWNPQlVIZ1JUUy1rWXhSVS1QSEdtMEphS0kzMm9sQ3BhQQ?oc=5",
+    "published": "2026-12-22T07:21:56+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeERTZnlrUnJ1eDBBeER0RXp6Y0hHdjJ6VDRUYk1PQm5RS0Z0UkZDYnNxejJyb1ZqQ3gtS1NheGYtZjFxQW9HTmZYQ1dsb0xFa25XRzhiTi1KRmRDMVRZcTdTQUNCNVI4bGd0cEJSNzJMb29zN3k5ZVJTX3BQY3dNWUFtRGFYelhfTDk1UWJEMnFfRDh1YlFxU3JyZFR2WFpEb2gxbHl4azE4R05kWEIwcnNGMF9BZWtqVUtBUEx4amh6UEk",
+    "published": "2026-12-22T09:47:50+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yeWJ5clRxQXdnd3RmZS1ZcnZZbGdXc0tySkJMZDR4RkFYWW5ZNm5WQVdZdWFvMUx1X1lWcHM1SDZfTFhIOGdGNDZ5Zw",
+    "published": "2026-12-20T16:15:00+00:00"
    }
   ]
  },
@@ -347,7 +649,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 1
   },
@@ -374,6 +676,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/21/us-strike-in-iraq-kills-senior-iranian-backed-militia-commander-2-iranians/",
     "published": "2026-12-21T19:16:10+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZkowTHp5QUV2a19NNk80b1dQbDlCLVBWSl9CaFpMcUVrSDZWdG1UYW9OQXpvZzZ6R0JBcllHZGd6ZWFzTUtKNUJVVTFPT3Y3ZkltSVoxc29tc1lYaVpCT2VqcUc0Slo5ZVJ1YkxEZHI5NTgtM1d1b0J5LXQ3cERmeGl3UG0wb19LZnh3akUwR2VvZjlFRW5qdTRiWnRMelFRWFRieVhrWG9MUU15UDBnaVhBd09aT29NV1FXVnBmNUlEMWRpUDVCeFZhZ3VUOGcxUzI4OA",
+    "published": "2026-12-22T09:31:24+00:00"
    }
   ]
  },
@@ -395,7 +703,7 @@
   "coverage": {
    "left": 1,
    "center": 5,
-   "right": 3
+   "right": 4
   },
   "summary": "לירן אבישר בן חורין, שרת האוצר, חשפה קיומה של חריגה בתקציב הביטחון. היא הנחתה את מנכ״ל המשרד לתחקר את הפרשה והזהירה מפני השלכות כלכליות ארוכות טווח.",
   "frames": {
@@ -456,6 +764,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019356-חוזר-למשרד-האוצר-אבישר-בן-חורין-במינוי",
     "published": "2026-12-20T12:26:38+00:00"
+   },
+   {
+    "outlet": "mida",
+    "lean": "right",
+    "link": "https://mida.org.il/2026/12/22/%d7%a2%d7%9d-%d7%aa%d7%a7%d7%a6%d7%99%d7%91-%d7%91%d7%99%d7%98%d7%97%d7%95%d7%9f-%d7%a9%d7%9c-185-%d7%9e%d7%99%d7%9c%d7%99%d7%90%d7%a8%d7%93-%d7%a9%d7%97-%d7%a9%d7%a8%d7%aa-%d7%94%d7%90%d7%95%d7%a6/",
+    "published": "2026-12-22T11:19:06+00:00"
    }
   ]
  },
@@ -539,7 +853,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 4,
+   "left": 5,
    "center": 4,
    "right": 5
   },
@@ -626,6 +940,12 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
     "published": "2026-12-22T03:32:58+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS3pLWFNWQTI5UHpONUxYNWxOYzAxNlRhQTd1eFlSdFgyZHVPcVJmMVRsa0Z4US1WS092M3MwMGtQa1lYTGlZMy1nQVdiZlZncDVfNmk4cTlyQlJYMS1icEtsUGRjOTJiQlFVQk84QnFHSHFRSXRTbTdEbXRmdXRzYU9RakpZckUzSU5XT0dRWHRzR1pEem01S1I4YkFCTE0tVmVzYnJWcUxLaVI0TmNwMU1EejUtN3hSdjhKeWdhaXNhTEFFSEFwQnZnN2lNTWtDcTZhdw",
+    "published": "2026-12-22T09:46:26+00:00"
    }
   ]
  },
@@ -773,9 +1093,9 @@
   ],
   "disagreement": 8,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 5,
-   "right": 10
+   "right": 11
   },
   "summary": "ראש האופוזיציה בנימין נתניהו טוען כי הורה יחד עם ישראל כץ להיערך לתקיפה באיראן, אך גדי איזנקוט ואביגדור ליברמן ביטלו את ההיערכות. איזנקוט דחה את הטענה וכינה אותה שקרים וכזבים.",
   "frames": {
@@ -890,6 +1210,18 @@
     "lean": "right",
     "link": "https://mida.org.il/2026/12/21/%d7%94%d7%9e%d7%9c%d7%97%d7%9e%d7%94-%d7%a2%d7%9d-%d7%90%d7%99%d7%a8%d7%90%d7%9f-%d7%97%d7%95%d7%96%d7%a8%d7%aa/",
     "published": "2026-12-21T08:57:13+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcWk1TnBQWDdFaTNnNm9UY090eGQ4ZjJDMFdhandPNHp5ZFZ4c3ZWY2I1aDVwZzBqUzRHY2ozUDYxNzF0YzdkLU1vNDdUNW5PQ3ZpeHNOdFFWZ1c0a2dqUHdDLTVNS3FRVUJWVjR3TTlUNjZjRS1JNWl4S2t3aUpIOEItd2lNUjdUWl83UTdCQlEwOHVIdjMyZTM4dWZITGV3V3M5M2Z1dkhUMXBoRVloaXB4SU9jckVrbWNfaUk2TlpaNUdyNkxCeFFzeVBnanZGV3BtNk1IbnpVbHhrZU9MNUdyVElIdEdqN1JEM1Y0T0hQaHZaWmNRc0pWRTZ2RXE0bW1hYm5FQkp3c2tHV01tMHBaSko5M0JtZDFjZ2Zn",
+    "published": "2026-12-22T11:55:00+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701174",
+    "published": "2026-12-22T11:17:00+00:00"
    }
   ]
  },
@@ -1103,7 +1435,7 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 6,
    "right": 8
   },
@@ -1214,6 +1546,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/political-news/tibi-eisenkot-government-not-peace",
     "published": "2026-12-20T10:43:18+00:00"
+   },
+   {
+    "outlet": "mekomit",
+    "lean": "left",
+    "link": "https://www.mekomit.co.il/%d7%90%d7%9d-%d7%9e%d7%a4%d7%a8%d7%a7%d7%99%d7%9d-%d7%90%d7%aa-%d7%97%d7%9e%d7%90%d7%a1-%d7%9e%d7%a0%d7%a9%d7%a7%d7%95-%d7%a6%d7%a8%d7%99%d7%9a-%d7%9c%d7%a4%d7%a8%d7%a7-%d7%9e%d7%a0%d7%a9%d7%a7%d7%9d/",
+    "published": "2026-12-22T11:31:42+00:00"
    }
   ]
  },
@@ -1233,7 +1571,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 6,
    "right": 5
   },
@@ -1314,6 +1652,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0RaR3JDRE5SZHFVM0F1aXZDQ0U1bUVjRTlpUmxlOU4zeVljMGd4ZHhkcnVieDRyck9DN010bk4tZ1FaMDQ2b1c5Q3g3SFlMb2hpRlpKcUY2dmRLU09wRDJNemJFX2ZWY3lGWC1wMlR1UU9EWVB5Y1FsYUI2RDhnY3hqTHpVeGRQSGZMYzlmNmZoN3N2Wms4SlpXdnJjOVVuTGxnc0pYSE1FS0NBRVV1dA?oc=5",
     "published": "2026-12-21T13:17:40+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+    "published": "2026-12-21T14:31:15+00:00"
    }
   ]
  },

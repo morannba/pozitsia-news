@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 9,
+    "c": 46,
+    "r": 45,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 4
+      "center": 5,
+      "right": 5
     }
   },
   "image": {
@@ -125,8 +125,43 @@
       "published": "2026-12-22T03:37:38+00:00",
       "angle": "הדיווח מתמקד בתוכנית נשק כימי איראנית ובהשלכות האירוע.",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווח: המדען שחוסל עמד בראש פרויקט הנשק הכימי של איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iQ1pSb3NwRzRaeWU5SjhDZmJvTFFybklrQk9MUjdmNU5oV045YnNMdnFrSDNWUGV0M3d0RUxVbFdYN2xNdWNPQlVIZ1JUUy1rWXhSVS1QSEdtMEphS0kzMm9sQ3BhQQ?oc=5",
+      "author": "",
+      "published": "2026-12-22T07:21:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "מדען איראני 'שקשור לפרויקט נשק כימי' חוסל במארב",
+      "title_orig": "Iran scientist 'linked to chemical weapons project' killed in car bombing",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeERTZnlrUnJ1eDBBeER0RXp6Y0hHdjJ6VDRUYk1PQm5RS0Z0UkZDYnNxejJyb1ZqQ3gtS1NheGYtZjFxQW9HTmZYQ1dsb0xFa25XRzhiTi1KRmRDMVRZcTdTQUNCNVI4bGd0cEJSNzJMb29zN3k5ZVJTX3BQY3dNWUFtRGFYelhfTDk1UWJEMnFfRDh1YlFxU3JyZFR2WFpEb2gxbHl4azE4R05kWEIwcnNGMF9BZWtqVUtBUEx4amh6UEk",
+      "author": "",
+      "published": "2026-12-22T09:47:50+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "פיצוץ הרכב ליד טהרן: דיווחים סותרים על זהות המדען שנהרג",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yeWJ5clRxQXdnd3RmZS1ZcnZZbGdXc0tySkJMZDR4RkFYWW5ZNm5WQVdZdWFvMUx1X1lWcHM1SDZfTFhIOGdGNDZ5Zw",
+      "author": "",
+      "published": "2026-12-20T16:15:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T10:44",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-22T14:37",
+  "backfilled_at": "2026-12-22T14:37"
 }

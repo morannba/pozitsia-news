@@ -339,3 +339,13 @@ footer.site a { color: #777; margin: 0 6px; }
   .nav-links::-webkit-scrollbar { display: none; }
   .nav-link { white-space: nowrap; }
 }
+
+/* data pages: outlets + topic headline section (pages.py) */
+.dp-bar { display: inline-block; width: 100%; min-width: 90px; height: 8px; background: rgba(127,127,127,.18); border-radius: 4px; overflow: hidden; vertical-align: middle; }
+.dp-bar i { display: block; height: 100%; background: var(--brand); border-radius: 4px; }
+.dp-table td:nth-child(2) { width: 45%; }
+.dp-up { color: #b3261e; font-weight: 600; } .dp-down { color: #777; }
+.dp-facts { margin: 12px 0; } .dp-facts th { width: 140px; color: #666; font-weight: 500; }
+.dp-list { padding-inline-start: 18px; margin: 8px 0 12px; } .dp-list li { margin: 6px 0; line-height: 1.5; font-size: 14.5px; }
+.dp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .dp-topic h3 { font-size: 16px; margin: 16px 0 6px; }
+@media (max-width: 720px) { .dp-cols { grid-template-columns: 1fr; } }

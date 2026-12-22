@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-22-katz-hirsch-meeting-iran-strike-plan-revealed",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-22",
+  "created": "2026-12-22T14:40",
+  "title": "פגישה בין כ\"ץ לרב הירש: דיווח על תוכנית תקיפה באיראן",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "לפי מספר מקורות, שר הביטחון לשעבר אביגדור כ\"ץ חשף לרב יצחק הירש פרטים על תוכנית תקיפה באיראן. הפגישה התקיימה בביתו של ישכר קנול בירושלים. כ\"ץ מכחיש את הדיווח.",
+  "summary_left": "",
+  "summary_right": "כיכר השבת מדווחת כי הפגישה נערכה בניסיון להציג תמונת מצב ביטחונית ולהתריע מפני ממשלה הנשענת על הערבים. הרב הירש העביר את ההכרעה לרה\"י הגר\"ד לנדו שאישר את ההצטרפות.",
+  "summary_center_frame": "i24NEWS מדווח כי הפגישה התקיימה בביתו של מקורב לרב הבכיר, וכי החשיפה מעלה שאלות לגבי המידע שהועבר ומועד העברתו. i24NEWS English מציין שהדיווח מעלה שאלות לגבי המידע שהועבר.",
+  "common": "כל המקורות מדווחים על פגישה בין ישראל כ\"ץ לרב יצחק הירש, בה הוצגה תוכנית תקיפה באיראן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אביגדור כ\"ץ",
+    "יצחק הירש",
+    "ישכר קנול",
+    "גר\"ד לנדו",
+    "איראן",
+    "ירושלים"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/04/22/748a5b50-bad9-11f1-815f-8b53a6fa9c9b__h1125_w2000.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/katz-told-rabbi-hirsch-iran-strike"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "שר הביטחון לשעבר כ\"ץ חשף בפני הרב הירש את תוכנית התקיפה באיראן | פרטים חדשים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/katz-told-rabbi-hirsch-iran-strike",
+      "author": "i24NEWS",
+      "published": "2026-12-22T10:58:23+00:00",
+      "angle": "i24NEWS מדווח על הפגישה ועל החשיפה של כ\"ץ לרב הירש.",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "פרטים חדשים: השר לשעבר כץ חשף את תוכנית התקיפה באיראן לרב הירש מיהדות התורה",
+      "title_orig": "New details: Former Defense Minister Katz first revealed the Iran strike plan to UTJ's Rabbi Hirsch",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclBpTkh1dXZfMloyajlBOHFwSzVpeVhlemxpRm9GX3V4QU94aHc1SWhWZk9EbUF1Y1RCQXpxZnNrTU1DdzE5RXhDWlhxTVdSNEdkd1gwTnVNTVVidHM5RGt6dzg0eExVY1lxQXE3NlJmdUU2M1gxZ3pOOENoVWc2cURTVmF6Mk84a2Y3MHlWaWloTFRVVWdIVlZQZTRsa0owVjhhZTMzQmNXNnFxZml1R1YyVDdNMDd6ekoyVjVsNGdKYU8wTC0wZ3JlbVp2d1ZBZ2hYWnExQzFXY2lQYlJNbUFYSEg?oc=5",
+      "author": "",
+      "published": "2026-12-22T09:41:17+00:00",
+      "angle": "i24NEWS English מדווח על הפגישה ועל החשיפה של כ\"ץ לרב הירש.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הפגישה החשאית נחשפת: ישראל כ\"ץ עדכן את הגרמ\"ה הירש על התקיפה המתוכננת באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim-news/katz-secretly-briefed-hirsh-iran-strike",
+      "author": "כיכר השבת",
+      "published": "2026-12-22T09:01:36+00:00",
+      "angle": "כיכר השבת ממסגרת את הפגישה כחלק מניסיון להציג תמונה ביטחונית ולהזהיר מפני ממשלה הנשענת על הערבים.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בפגישה חשאית: שליח נתניהו חשף בפני הגרמ\"ה הירש פרטים מתוכנית התקיפה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXNjdjVjF0Z1lVLU1mMjQ5OVR5bHhHeV9oUVp2ZVc1Y040dnN5MUc2aVJHR3E2XzFIVzA5N2hmOElLNXE1QW9zNHBkaw?oc=5",
+      "author": "",
+      "published": "2026-12-21T18:04:00+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2026-12-22T14:46",
+  "auto": true
+}

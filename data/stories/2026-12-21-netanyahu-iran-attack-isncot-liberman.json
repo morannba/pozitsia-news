@@ -23,13 +23,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 17,
-    "c": 27,
-    "r": 56,
+    "l": 20,
+    "c": 25,
+    "r": 55,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 5,
-      "right": 10
+      "right": 11
     }
   },
   "image": {
@@ -235,10 +235,32 @@
       "published": "2026-12-21T08:57:13+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "אייזנקוט קורא לחקירת הכנסת דחופה בנוגע להוראת נתניהו לתקיפה באיראן",
+      "title_orig": "Eisenkot Calls for Urgent Knesset Probe Into Netanyahu's Iran Strike Order",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcWk1TnBQWDdFaTNnNm9UY090eGQ4ZjJDMFdhandPNHp5ZFZ4c3ZWY2I1aDVwZzBqUzRHY2ozUDYxNzF0YzdkLU1vNDdUNW5PQ3ZpeHNOdFFWZ1c0a2dqUHdDLTVNS3FRVUJWVjR3TTlUNjZjRS1JNWl4S2t3aUpIOEItd2lNUjdUWl83UTdCQlEwOHVIdjMyZTM4dWZITGV3V3M5M2Z1dkhUMXBoRVloaXB4SU9jckVrbWNfaUk2TlpaNUdyNkxCeFFzeVBnanZGV3BtNk1IbnpVbHhrZU9MNUdyVElIdEdqN1JEM1Y0T0hQaHZaWmNRc0pWRTZ2RXE0bW1hYm5FQkp3c2tHV01tMHBaSko5M0JtZDFjZ2Zn",
+      "author": "",
+      "published": "2026-12-22T11:55:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "אייזנקוט דורש דיון דחוף בכנסת בנושא תקיפה מתוכננת באיראן",
+      "title_orig": "Eisenkot calls for urgent Knesset discussion on planned Iran strike",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701174",
+      "author": "",
+      "published": "2026-12-22T11:17:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T18:49",
   "auto": true,
-  "updated_at": "2026-12-22T10:37",
-  "backfilled_at": "2026-12-22T10:37"
+  "updated_at": "2026-12-22T14:37",
+  "backfilled_at": "2026-12-22T14:37"
 }

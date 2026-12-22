@@ -23,11 +23,11 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 18,
-    "c": 35,
-    "r": 47,
+    "l": 22,
+    "c": 34,
+    "r": 44,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 6,
       "right": 8
     }
@@ -224,10 +224,21 @@
       "published": "2026-12-20T10:43:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mekomit",
+      "title": "אם מפרקים את חמאס מנשקו, צריך לפרק מנשקם גם את המתנחלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.mekomit.co.il/%d7%90%d7%9d-%d7%9e%d7%a4%d7%a8%d7%a7%d7%99%d7%9d-%d7%90%d7%aa-%d7%97%d7%9e%d7%90%d7%a1-%d7%9e%d7%a0%d7%a9%d7%a7%d7%95-%d7%a6%d7%a8%d7%99%d7%9a-%d7%9c%d7%a4%d7%a8%d7%a7-%d7%9e%d7%a0%d7%a9%d7%a7%d7%9d/",
+      "author": "",
+      "published": "2026-12-22T11:31:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-21T06:02",
   "auto": true,
-  "updated_at": "2026-12-22T10:37",
-  "backfilled_at": "2026-12-22T10:37"
+  "updated_at": "2026-12-22T14:37",
+  "backfilled_at": "2026-12-22T14:37"
 }
