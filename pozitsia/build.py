@@ -209,7 +209,7 @@ def nav(active=""):
         return f'<a class="nav-link{" on" if active == key else ""}" href="{href}">{text}</a>'
     return (f'<nav class="top" aria-label="ניווט ראשי"><a class="nav-logo" href="/">פוזי<span>ציה</span><sup class="beta">בטא</sup></a>'
             f'<div class="nav-links">{link("/machloket.html", "מחלוקות השבוע", "dis")}'
-            f'{link("/blindspot.html", "נקודות עיוורות", "bs")}{link("/zira/", "זירות", "ar")}{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
+            f'{link("/blindspot.html", "נקודות עיוורות", "bs")}{link("/map/", "מפה", "map")}{link("/zira/", "זירות", "ar")}{link("/intel/", "חדר המצב", "intel")}{link("/analysis/", "תמונת מצב", "an")}{link("/archive.html", "ארכיון", "arc")}'
             f'{link("/data/", "דאטה", "data")}{link("/about.html", "איך זה עובד", "about")}</div></nav>')
 
 
@@ -623,6 +623,124 @@ def render_arena(slug, name, intro, stories, briefs):
 <h2 class="ar-h">כל הסיפורים</h2><section class="tp-sec">{rows}</section></main>""" + footer()
 
 
+# ---------- events map ("situation room" map) ----------
+
+def map_points(stories, days=30):
+    """One entry per story that has a place: where, when, and its coverage numbers."""
+    from zoneinfo import ZoneInfo
+    from .geo import locate
+    tz = ZoneInfo("Asia/Jerusalem")
+    cutoff = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    out, off = [], []
+    for s in stories:
+        if s["date"] < cutoff:
+            continue
+        stamp = (s.get("published_at") or s.get("created") or s["date"] + "T12:00")[:16]
+        try:
+            iso = dt.datetime.fromisoformat(stamp).replace(tzinfo=tz).isoformat()
+        except ValueError:
+            iso = s["date"] + "T12:00:00+02:00"
+        arenas = arenas_of(s)
+        b = s.get("bias") or {"l": 0, "c": 0, "r": 0}
+        item = {"u": url_story(s), "t": s["title"], "g": s.get("tag", ""), "ts": iso,
+                "b": [b.get("l", 0), b.get("c", 0), b.get("r", 0)], "n": len(s.get("sources", [])),
+                "a": [[a, name] for a in arenas for slug, name, _, _ in ARENAS if slug == a][:2]}
+        place = locate(s, arenas)
+        if place:
+            key, label, lat, lon = place
+            item.update({"k": key, "p": label, "y": lat, "x": lon})
+            out.append(item)
+        elif "usa" in arenas:
+            off.append(item)
+    return out, off
+
+
+def render_map(stories):
+    points, off = map_points(stories)
+    data = json.dumps({"p": points, "o": off}, ensure_ascii=False).replace("</", "<\\/")
+    desc = ("מפת האירועים של פוזיציה: כל אירוע ביטחוני ומדיני שנוגע לישראל, על המפה. "
+            "לוחצים על נקודה ורואים איך השמאל, המרכז והימין בתקשורת מסקרים אותו.")
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "מפת האירועים", "inLanguage": "he",
+          "description": desc}
+    extra = ('<link rel="stylesheet" href="/assets/map/leaflet.css">'
+             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+    return head("מפת האירועים: מה קורה בכל זירה, ואיך כל צד מסקר | פוזיציה", desc, "/map/", extra=extra) + nav("map") + f"""
+<main id="main" class="map-page">
+<div class="map-top"><div><h1>🛰 מפת האירועים</h1>
+<p>כל נקודה היא מקום שבו קרה משהו. לוחצים עליה ורואים את הסיפורים משם, ואיך השמאל, המרכז והימין בתקשורת הישראלית מסקרים אותם.</p></div>
+<div class="map-filter" role="group" aria-label="טווח זמן"><button data-d="1">24 שעות</button><button data-d="3">3 ימים</button><button data-d="7" class="on">שבוע</button><button data-d="30">חודש</button></div></div>
+<div class="map-wrap"><div id="map" aria-label="מפת אירועים"></div>
+<aside class="map-side"><div class="map-count" id="map-count"></div><div id="map-list"></div></aside></div>
+<p class="map-legend"><span class="lg hot"></span>ב-24 השעות האחרונות <span class="lg warm"></span>ב-3 הימים האחרונים <span class="lg old"></span>קודם לכן ·
+גודל הנקודה לפי מספר הסיפורים. המיקום נקבע לפי המקום שמוזכר בסיפור, ואם אין כזה, לפי מרכז הזירה. סיפורי פוליטיקה פנימית בלי מקום לא מופיעים במפה.</p>
+</main>
+<script src="/assets/map/leaflet.js"></script>
+<script>
+(function(){{
+var D={data};
+var map=L.map('map',{{zoomControl:true,attributionControl:true,minZoom:3,maxZoom:10,worldCopyJump:false}}).setView([31.5,41],5);
+map.createPane('labels').style.zIndex=350;
+map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+fetch('/assets/map/region.geojson').then(function(r){{return r.json();}}).then(function(g){{
+ L.geoJSON(g,{{interactive:false,style:function(f){{var me=f.properties.n==='Israel';
+  return {{color:me?'#4da3ff':'#2c3b4c',weight:me?1.4:0.8,fillColor:me?'#16283b':'#121922',fillOpacity:1}};}}}}).addTo(map).bringToBack();
+}}).catch(function(){{}});
+map.getContainer().style.background='#070a0e';
+map.attributionControl.addAttribution('גבולות: Natural Earth');
+[['ישראל',31.2,34.95],['סוריה',36,39.6],['ירדן',30.9,36.9],['מצרים',27,30],['ערב הסעודית',24,44.5],
+ ['עיראק',33,43.5],['איראן',33.6,55.4],['תימן',15.9,48.5],['טורקיה',39.2,35],['אוקראינה',48.6,31.5],['רוסיה',53,42],['הים התיכון',34,28],
+ ['המפרץ הפרסי',27.4,51.2],['הים האדום',21.5,38.3]].forEach(function(c){{
+ L.marker([c[1],c[2]],{{pane:'labels',interactive:false,icon:L.divIcon({{className:'map-lbl',html:c[0],iconSize:null}})}}).addTo(map);}});
+var layer=L.layerGroup().addTo(map), days=7, first=true;
+function esc(s){{return String(s).replace(/[&<>"']/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c];}});}}
+function ago(ts){{var h=(Date.now()-new Date(ts))/36e5;if(h<1)return 'לפני פחות משעה';if(h<24)return 'לפני '+Math.round(h)+' שעות';
+ var d=Math.round(h/24);return d===1?'אתמול':'לפני '+d+' ימים';}}
+function heat(ts){{var h=(Date.now()-new Date(ts))/36e5;return h<24?'hot':(h<72?'warm':'old');}}
+var COL={{hot:'#ff4d4d',warm:'#f2b84b',old:'#4da3ff'}};
+function bar(b){{return '<span class="mbar"><i class="bar-l" style="width:'+b[0]+'%"></i><i class="bar-c" style="width:'+b[1]+'%"></i><i class="bar-r" style="width:'+b[2]+'%"></i></span>';}}
+function row(s){{return '<a class="mp-row" href="'+esc(s.u)+'"><span class="mp-when '+heat(s.ts)+'">'+ago(s.ts)+(s.g?' · '+esc(s.g):'')+'</span>'+
+ '<b>'+esc(s.t)+'</b><span class="mp-cov">'+bar(s.b)+'<span>'+s.n+' מקורות · שמאל '+s.b[0]+'% · ימין '+s.b[2]+'%</span></span></a>';}}
+function draw(){{
+ layer.clearLayers();var cut=Date.now()-days*864e5,groups={{}},order=[];
+ D.p.forEach(function(s){{if(new Date(s.ts)<cut)return;var g=groups[s.k];if(!g){{g=groups[s.k]={{k:s.k,p:s.p,y:s.y,x:s.x,items:[]}};order.push(g);}}g.items.push(s);}});
+ order.forEach(function(g){{g.items.sort(function(a,b){{return new Date(b.ts)-new Date(a.ts);}});}});
+ order.sort(function(a,b){{return b.items.length-a.items.length||new Date(b.items[0].ts)-new Date(a.items[0].ts);}});
+ var total=0,list='';
+ order.forEach(function(g){{
+  total+=g.items.length;var h=heat(g.items[0].ts),r=6+Math.min(18,Math.sqrt(g.items.length)*5);
+  var ar=g.items[0].a&&g.items[0].a[0];
+  var html='<div class="mp-pop"><div class="mp-place">'+esc(g.p)+' · '+g.items.length+' סיפורים</div>'+g.items.slice(0,6).map(row).join('')+
+   (g.items.length>6?'<div class="mp-more">ועוד '+(g.items.length-6)+'</div>':'')+(ar?'<a class="mp-arena" href="/zira/'+ar[0]+'.html">לחדר המצב של זירת '+esc(ar[1])+' ←</a>':'')+'</div>';
+  if(h==='hot')L.circleMarker([g.y,g.x],{{radius:r+7,color:COL.hot,weight:1,opacity:.5,fill:false,className:'mp-pulse',interactive:false}}).addTo(layer);
+  L.circleMarker([g.y,g.x],{{radius:r,color:'#0b0f14',weight:1.5,fillColor:COL[h],fillOpacity:.85}})
+   .bindTooltip(esc(g.p)+' · '+g.items.length,{{direction:'top'}}).bindPopup(html,{{maxWidth:340,minWidth:260,maxHeight:330,autoPanPadding:[20,20]}}).addTo(layer);
+  list+='<button class="mp-place-btn" data-k="'+esc(g.k)+'"><span class="lg '+h+'"></span>'+esc(g.p)+'<b>'+g.items.length+'</b></button>';
+ }});
+ var off=D.o.filter(function(s){{return new Date(s.ts)>=cut;}});
+ if(off.length)list+='<div class="mp-off"><div class="mp-place">ארה"ב (מחוץ למפה) · '+off.length+'</div>'+off.slice(0,5).map(row).join('')+'</div>';
+ if(first&&order.length){{first=false;map.fitBounds(order.map(function(g){{return [g.y,g.x];}}),{{padding:[30,30],maxZoom:6}});}}
+ document.getElementById('map-count').textContent=total+' סיפורים ב-'+order.length+' מקומות';
+ document.getElementById('map-list').innerHTML=list||'<p>אין אירועים בטווח הזה.</p>';
+ document.querySelectorAll('.mp-place-btn').forEach(function(b){{b.addEventListener('click',function(){{
+  var g=order.filter(function(x){{return x.k===b.dataset.k;}})[0];map.setView([g.y,g.x],Math.max(map.getZoom(),7),{{animate:false}});
+  layer.eachLayer(function(m){{if(m.getPopup&&m.getPopup()&&m.getLatLng().equals([g.y,g.x]))m.openPopup();}});
+  if(window.gtag)gtag('event','map_place_click',{{place:g.k}});}});}});
+}}
+document.querySelectorAll('.map-filter button').forEach(function(b){{b.addEventListener('click',function(){{
+ document.querySelectorAll('.map-filter button').forEach(function(x){{x.classList.remove('on');}});b.classList.add('on');days=+b.dataset.d;draw();
+ if(window.gtag)gtag('event','map_filter',{{days:days}});}});}});
+map.on('popupopen',function(){{if(window.gtag)gtag('event','map_popup_open');}});
+draw();
+}})();
+</script>""" + footer()
+
+
+def map_side_card():
+    return """<div class="sidebar-block"><a class="side-card map-card" href="/map/"><div class="side-inner"><span class="side-type">🛰 חדש: מפת האירועים</span>
+<div class="side-title">מה קורה עכשיו בכל זירה, על המפה</div><div class="side-summary">איראן, לבנון, עזה, תימן, סוריה ויהודה ושומרון. לוחצים על נקודה ורואים איך כל צד מסקר.</div>
+<span class="side-cta">למפה ←</span></div></a></div>"""
+
+
 def render_arenas_index(groups):
     cards = []
     for slug, name, intro, _ in ARENAS:
@@ -649,7 +767,7 @@ def arenas_sidebar(groups, days=7):
 
 
 def sidebar(stories, analyses):
-    out = []
+    out = [map_side_card()]
     if analyses:
         a = analyses[0]
         tags = "".join(f'<span class="pill">{esc(x["name"])}</span>' for x in {x["name"]: x for x in a["sources"]}.values())
@@ -1073,6 +1191,7 @@ def main():
     (SITE / "assets").mkdir(exist_ok=True)
     shutil.copy(TEMPLATES / "style.css", SITE / "assets" / "style.css")
     shutil.copy(TEMPLATES / "theme-situation.css", SITE / "assets" / "theme-situation.css")
+    shutil.copytree(TEMPLATES / "map", SITE / "assets" / "map", dirs_exist_ok=True)
     for extra in ("og-default.png", "favicon.ico"):
         if (TEMPLATES / extra).exists():
             shutil.copy(TEMPLATES / extra, SITE / ("assets/" + extra if extra.endswith("png") else extra))
@@ -1111,6 +1230,7 @@ def main():
     for slug, name, intro, _ in ARENAS:
         write(url_arena(slug), render_arena(slug, name, intro, ARENA_GROUPS.get(slug, []), brief_groups.get(slug, [])))
     write("/zira/index.html", render_arenas_index(ARENA_GROUPS))
+    write("/map/index.html", render_map(stories))
     for a in analyses:
         write(url_analysis(a), render_analysis(a))
 
@@ -1132,7 +1252,7 @@ def main():
     paths += [(url_story(s), s["date"]) for s in stories] + [(url_analysis(a), a["date"]) for a in analyses]
     paths += [("/intel/", today)] + [(url_intel(b), b["date"]) for b in briefs]
     paths += [("/blindspot.html", today), ("/topics/", today)]
-    paths += [("/zira/", today)] + [(url_arena(slug), today) for slug, _, _, _ in ARENAS]
+    paths += [("/map/", today), ("/zira/", today)] + [(url_arena(slug), today) for slug, _, _, _ in ARENAS]
     paths += [(url_topic(k), max(s["date"] for s in v)) for k, v in TOPIC_GROUPS.items()]
     if legacy.exists():
         paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]
