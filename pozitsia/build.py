@@ -1095,8 +1095,13 @@ def main():
 <meta name="robots" content="noindex"><link rel="canonical" href="{to}">
 <meta http-equiv="refresh" content="0; url={to}"><title>פוזיציה</title></head>
 <body><a href="{to}">לסיפור</a></body></html>''')
+    from . import pages
+    topic_extra = pages.build(globals(), stories, srcs)
     for name, items in TOPIC_GROUPS.items():
-        write(url_topic(name), render_topic(name, items))
+        html = render_topic(name, items)
+        if topic_extra.get(name):
+            html = html.replace('</div>\n<section class="tp-sec">', "</div>\n" + topic_extra[name] + '<section class="tp-sec"><h2>כל הסיפורים</h2>', 1)
+        write(url_topic(name), html)
     write("/topics/index.html", render_topics_index(TOPIC_GROUPS))
     write("/blindspot.html", render_blindspot(stories))
     briefs = load_all(INTEL)
@@ -1134,6 +1139,7 @@ def main():
     paths += [("/blindspot.html", today), ("/topics/", today)]
     paths += [("/zira/", today)] + [(url_arena(slug), today) for slug, _, _, _ in ARENAS]
     paths += [(url_topic(k), max(s["date"] for s in v)) for k, v in TOPIC_GROUPS.items()]
+    paths += [(p, today) for p in globals().get("OUTLET_PATHS", [])]
     if legacy.exists():
         paths += [("/" + p.relative_to(legacy).as_posix(), "2026-07-23") for p in legacy.rglob("*.html") if p.name != "home.html"]
     write("/sitemap.xml", render_sitemap(paths))
