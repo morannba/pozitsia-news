@@ -11,6 +11,7 @@ import re
 from . import build
 from .common import ANALYSES, DRAFTS, STORIES, load_json, log, save_json, settings
 from .review import git_publish
+from .verify import queue
 
 HEB = re.compile(r"[֐-׿]")
 LAT = re.compile(r"[A-Za-z]")
@@ -55,6 +56,7 @@ def main():
         d["published_at"] = dt.datetime.now().isoformat(timespec="minutes")
         d["auto"] = True
         save_json(STORIES / f"{d['id']}.json", d)
+        queue(d)
         p.unlink()
         ok.append(d["id"])
     if ok:

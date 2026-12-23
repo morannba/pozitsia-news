@@ -4,7 +4,7 @@ import html as htmlmod
 import re
 from collections import Counter
 
-from .common import http_get, log, short_hash, slugify_en, sources_by_id, strip_html
+from .common import http_get, log, short_hash, slugify_en, settings, sources_by_id, strip_html
 from .names import drop_unsupported_quotes, fix_story_names
 from .llm import generate_json
 from .method import article_kind
@@ -228,4 +228,6 @@ def make_story(cluster):
         raise RuntimeError("model returned no summary")
     fix_story_names(story)
     drop_unsupported_quotes(story, [v for a in articles for v in a.values() if isinstance(v, str)])
+    from .verify import verify
+    verify(story, articles, use_model=settings().get("verify_model", True))
     return story
