@@ -38,6 +38,12 @@ def problems(d):
         out.append("too few sources")
     if not d.get("common") or not d.get("dispute"):
         out.append("missing common/dispute")
+    # model-free verify failures (place/number/quote not in any source) wait for the daily review;
+    # the local model's own flags are only queued until its false-flag rate is known
+    hard = [f for f in (d.get("verify") or {}).get("flags", [])
+            if not f.get("fixed") and f.get("kind") in ("place", "number", "quote")]
+    if hard:
+        out.append("verify: " + ", ".join(f"{f['kind']} {f['text']}" for f in hard[:3]))
     return out
 
 
