@@ -192,6 +192,9 @@ def head(title, desc, path, image="", kind="website", extra=""):
 <meta property="og:locale" content="he_IL">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="פוזיציה" href="/rss.xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700&family=Heebo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
@@ -812,7 +815,12 @@ def render_home(stories, analyses, srcs):
     if not feed:
         feed = '<p class="note">הסיפורים הראשונים יעלו בקרוב.</p>'
     desc = "חדשות ישראל מכל הצדדים: כל סיפור מסוכם מכמה כלי תקשורת, עם מה שמוסכם, נקודת המחלוקת ואיך השמאל והימין מציגים אותו."
-    return head("פוזיציה | הבינו את החדשות, מכל הצדדים", desc, "/") + nav() + f"""
+    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "פוזיציה", "alternateName": "Pozitsia",
+               "url": settings()["site_url"].rstrip("/") + "/"}
+    org_ld = {"@context": "https://schema.org", "@type": "Organization", "name": "פוזיציה",
+              "url": settings()["site_url"].rstrip("/") + "/", "logo": settings()["site_url"].rstrip("/") + "/icon-512.png"}
+    extra = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (site_ld, org_ld))
+    return head("פוזיציה | הבינו את החדשות, מכל הצדדים", desc, "/", extra=extra) + nav() + f"""
 <div class="date-bar" id="date-bar">{date_bar}</div><script>(function(){{var e=document.getElementById('date-bar');if(!e)return;try{{e.textContent=new Date().toLocaleDateString('he-IL',{{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Jerusalem'}});}}catch(x){{}}}})();</script>
 <div class="hero-message"><h1 class="hero-h1">חדר המצב של ישראל. כל הזירות, כל הצדדים.</h1>
 <p class="hero-sub">ביטחון, מלחמה, מדיניות וקונפליקטים שנוגעים לישראל. כל סיפור נאסף מעשרות כלי תקשורת, עם איך השמאל, המרכז והימין מציגים אותו, וניתוחים של מכוני מחקר מהארץ ומהעולם.</p></div>
@@ -1192,6 +1200,9 @@ def main():
     shutil.copy(TEMPLATES / "style.css", SITE / "assets" / "style.css")
     shutil.copy(TEMPLATES / "theme-situation.css", SITE / "assets" / "theme-situation.css")
     shutil.copytree(TEMPLATES / "map", SITE / "assets" / "map", dirs_exist_ok=True)
+    for extra in ("icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon-48.png"):
+        if (TEMPLATES / extra).exists():
+            shutil.copy(TEMPLATES / extra, SITE / extra)
     for extra in ("og-default.png", "favicon.ico"):
         if (TEMPLATES / extra).exists():
             shutil.copy(TEMPLATES / extra, SITE / ("assets/" + extra if extra.endswith("png") else extra))
