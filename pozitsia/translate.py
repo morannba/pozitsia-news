@@ -1,10 +1,11 @@
 """Translate English feed items to Hebrew with the local model, so they can be
 grouped together with the Hebrew outlets (keeps the original in title_orig)."""
 from .common import log, settings, sources_by_id
+from .names import fix_names
 from .llm import generate_json
 
 PROMPT = """תרגם לעברית עיתונאית טבעית את הכותרות והתקצירים הבאים מאנגלית.
-שמות אנשים ומקומות כתוב באיות המקובל בעיתונות הישראלית (למשל: Netanyahu = נתניהו, Gaza = עזה).
+שמות אנשים ומקומות כתוב באיות המקובל בעיתונות הישראלית (למשל: Netanyahu = נתניהו, Eisenkot = איזנקוט, Gaza = עזה, Jeddah = ג'דה).
 
 {lines}
 
@@ -52,7 +53,9 @@ def translate_items(items, batch=10):
             if not t:
                 continue
             a["title_orig"], a["summary_orig"] = a["title"], a.get("summary", "")
-            a["title"], a["summary"] = t, str(x.get("summary") or "").strip()
+            if re.search(r"\bgaza\b", a["title"], re.I) and "עזה" not in t:
+                t = t.replace("ג'דה", "עזה")  # gemma sometimes turns Gaza into Jeddah
+            a["title"], a["summary"] = fix_names(t), fix_names(str(x.get("summary") or "").strip())
             a["lang"] = "en"
             done += 1
     log(f"translate: {done} translated")

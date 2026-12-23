@@ -116,3 +116,6 @@ footer.site a { color: var(--ink2) !important; }
   #map { height: 62vh; }
   .map-side { max-height: none; }
 }
+/* keep dot + logo + beta on one line (mobile wrapped the dot above the logo) */
+.nav-logo { display: inline-flex; align-items: center; white-space: nowrap; flex-shrink: 0; }
+.nav-logo .beta { align-self: flex-start; margin-top: 2px; }

@@ -7,14 +7,14 @@
   "title": "ראש הממשלה פגש משפחות שכולות, מחאות נגד הממשלה וביקורת על ועדת החקירה",
   "tag": "פוליטיקה · 7 באוקטובר",
   "arena": "ישראל",
-  "summary_center": "ראש הממשלה אייזנקוט פגש משפחות שכולות מהאסון ב-7 באוקטובר והתחייב לנקוט בפעולות כנגד הגורמים שאחריו. מחאות של משפחות שכולות התקיימו מול הממשלה, ומשפחות נוספות הביעו ביקורת על ועדת החקירה.",
-  "summary_left": "Haaretz English מתאר את הפגישה כניסיון להציג שינוי משמעותי מצד אייזנקוט.",
+  "summary_center": "ראש הממשלה איזנקוט פגש משפחות שכולות מהאסון ב-7 באוקטובר והתחייב לנקוט בפעולות כנגד הגורמים שאחריו. מחאות של משפחות שכולות התקיימו מול הממשלה, ומשפחות נוספות הביעו ביקורת על ועדת החקירה.",
+  "summary_left": "Haaretz English מתאר את הפגישה כניסיון להציג שינוי משמעותי מצד איזנקוט.",
   "summary_right": "בחדרי חרדים מדווח על מחאת המשפחות השכולות, תוך ציטוט של אמירת \"הילדים שלנו נרצחו, אתם דורכים על הדם שלהם\". מקור ראשון מציג ביקורת מצד משפחות שכולות כלפי ועדת החקירה, בטענה שהיא חוקרת את עצמה.",
   "summary_center_frame": "",
-  "common": "כל המקורות מתייחסים לפגישה בין ראש הממשלה אייזנקוט למשפחות שכולות ולמחאות המתנגדות לממשלה.",
+  "common": "כל המקורות מתייחסים לפגישה בין ראש הממשלה איזנקוט למשפחות שכולות ולמחאות המתנגדות לממשלה.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
-    "אייזנקוט",
+    "איזנקוט",
     "משפחות שכולות",
     "הממשלה",
     "ועדת החקירה",
@@ -36,7 +36,7 @@
   "sources": [
     {
       "source": "haaretz_en",
-      "title": "אייזנקוט נפגש עם משפחות שכולות מה-7 באוקטובר ומתחייב לפעולה נגד האחראים",
+      "title": "איזנקוט נפגש עם משפחות שכולות מה-7 באוקטובר ומתחייב לפעולה נגד האחראים",
       "title_orig": "'Investigating the truth' • Eisenkot meets October 7 bereaved families, vows action against those liable",
       "lang": "en",
       "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUmhCc3F2bndUZEtLWDVwWm1KTHQ0dnkxTGJORWt3YWtLbEtBbUlIM1ZfZ3ZOdEJxVTMzYW9qRUZUVWludDA4LUhKMUhGQXg3MVZZX09IaWdYQy1PWHlRbFJZdFB2aV94QVZXdHhaQnRnaDNyNzdyancxRWhKT21DUkQzVWlMYWh1WVcxTUYxMVltUUptWjNpZ1BGUUp6RTdGaVV1d2ZDdzJDUnBiLTljbF9HNklhejFVWnlwa28yZUZDd0VCR3R6TklOY2g5SmZDZWNFNjBWUzR4RVVyUnBmOFg4dXdpcnd6V2NqOEJlVUpHUV90eDRfaVMxOXJVZEItWUZPZFdubWhFYjk4azhwam1KbVNSSElYM3ZuRGVYMnk?oc=5",
@@ -80,7 +80,7 @@
     },
     {
       "source": "jpost",
-      "title": "אייזנקוט נפגש עם משפחות הנרצחים ב-7 באוקטובר: 'אין לי שמחה', דרישה להעיד את נתניהו",
+      "title": "איזנקוט נפגש עם משפחות הנרצחים ב-7 באוקטובר: 'אין לי שמחה', דרישה להעיד את נתניהו",
       "title_orig": "Eisenkot meets October 7 victims' families after government approves state commission of inquiry",
       "lang": "en",
       "link": "https://www.jpost.com/israel-news/article-918183",
