@@ -21,12 +21,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 67,
-    "r": 33,
+    "c": 60,
+    "r": 40,
     "count": {
       "left": 0,
-      "center": 2,
-      "right": 1
+      "center": 3,
+      "right": 2
     }
   },
   "image": {
@@ -67,8 +67,32 @@
       "published": "2026-12-22T19:57:02+00:00",
       "angle": "ערוץ 7 מדווח על הפרות סדר ועל פעולת המשטרה לפיזור המפגינים.",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "הפגנה בגשר המיתרים: 2 עצורים; המכת\"זית הופעלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019541-הפגנה-בגשר-המיתרים-2-עצורים-המכתזית",
+      "author": "",
+      "published": "2026-12-21T19:26:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הכניסה לי-ם נחסמה לסירוגין בהפגנה נגד הממשלה: מוחים שפכו דלק על הכביש, והציתו | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sj3vujpbmg",
+      "author": "",
+      "published": "2026-12-21T18:14:34+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T22:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-24T09:37",
+  "backfilled_at": "2026-12-24T09:37"
 }

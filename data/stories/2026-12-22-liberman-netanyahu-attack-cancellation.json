@@ -23,13 +23,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -125,10 +125,32 @@
       "published": "2026-12-22T10:30:26+00:00",
       "angle": "ישראל היום מתאר את העימות בין הצדדים וטוען שליברמן ביטל בכתב את ההוראה לתקיפה.",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נתניהו זעם: \"ליברמן ביטל את התקיפה באיראן\", ליברמן: \"פקודה בלתי חוקית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/israel-katz-eizenkot-iran-strike-dispute",
+      "author": "",
+      "published": "2026-12-21T18:45:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "ליברמן מאשים: נתניהו נתן פקודה בלתי חוקית לתקיפה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147096",
+      "author": "",
+      "published": "2026-12-21T19:29:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T14:46",
   "auto": true,
-  "updated_at": "2026-12-22T22:39",
-  "backfilled_at": "2026-12-22T22:39"
+  "updated_at": "2026-12-24T09:37",
+  "backfilled_at": "2026-12-24T09:37"
 }

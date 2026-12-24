@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 8,
-    "c": 30,
-    "r": 62,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
-      "left": 1,
-      "center": 4,
-      "right": 8
+      "left": 3,
+      "center": 6,
+      "right": 9
     }
   },
   "image": {
@@ -180,10 +180,65 @@
       "published": "2026-12-22T05:00:21+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "יועצו לשעבר של נתניהו: \"ניסה לסנדל את איזנקוט לקראת הפגישה עם טראמפ\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401359",
+      "author": "",
+      "published": "2026-12-22T12:16:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "אייזנקוט נוחת בארה\"ב לפגישה עם טראמפ; נתניהו תוקף את הממשלה ב-Fox News",
+      "title_orig": "Eisenkot lands in U.S. for Trump meeting; Netanyahu slams government on Fox News",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcmRuMnJwUGt3UDFFRVZVVlA5bExpaWFNOWNjbFZsZmFIcnRaNlhrRnFqYk5OM25hdE9GdVdNTFVDc0hrNE90Yktpc0hTN1lUZWdHSlU1dFM0cWoyT3AxOHRYanRKMk8xazgzUjViU3h3bUNyQmlfUFFkZTEwRFpLamV6dFcydXluRHB3ZUlFcTB1NHYzb1lXc3ZUOUtQazVhMk1tM29kUHFIWUVWb19WVFNzaDY0cWtoV05HOE1xUG45VHlkNS04T2FlLW9BT2Y5b2FmdjRDUTNwd1JBclQxRDRmWVJkLTJDUnN0TlBpY016NkU4Sk50SXhVdlM",
+      "author": "",
+      "published": "2026-12-22T14:05:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"בהחלט מנסה לחבל בממשלה החדשה\": טראמפ על נתניהו לפני הפגישה עם איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22121043",
+      "author": "",
+      "published": "2026-12-22T18:36:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "יש סוגיות חשובות על הפרק, אך היעד העיקרי של איזנקוט בפגישה עם טראמפ הוא יצירת אמון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-952d-dec8-afff-9fef6df50000",
+      "author": "",
+      "published": "2026-12-21T04:00:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "ראש הממשלה הישראלי אייזנקוט יפגוש את טראמפ בפעם הראשונה – איראן תהיה במוקד",
+      "title_orig": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+      "author": "",
+      "published": "2026-12-22T12:11:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T18:50",
   "auto": true,
-  "updated_at": "2026-12-22T22:39",
-  "backfilled_at": "2026-12-22T22:39"
+  "updated_at": "2026-12-24T09:37",
+  "backfilled_at": "2026-12-24T09:37"
 }

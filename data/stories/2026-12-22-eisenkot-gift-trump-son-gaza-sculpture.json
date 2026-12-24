@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 38,
-    "r": 62,
+    "c": 27,
+    "r": 73,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 5
+      "right": 8
     }
   },
   "image": {
@@ -125,8 +125,43 @@
       "published": "2026-12-22T17:38:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "עץ זית עשוי משברי רקטות ואבן מג'באליה: המתנה של איזנקוט לטראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GeTlZUDkyV3lTdjZRWFZtaG1IWDVmVTF0Q1Qxdlo4ODl3b0J5eHhLV0ZDQk9pVG52b2E0NGFaN2FrOWVZS1hxZ09ucE5uUWdwRjZFLTQtS29qaW5ORDVVLU9SREJwaUZmUmZ5Mkp3",
+      "author": "",
+      "published": "2026-12-22T16:53:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "לכבוד הפגישה הראשונה: המתנה המיוחדת של איזנקוט לטראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019692-לכבוד-הפגישה-הראשונה-המתנה-המיוחדת-של",
+      "author": "",
+      "published": "2026-12-22T17:35:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "לא יגיע בידיים ריקות: זאת המתנה שיעניק היום איזנקוט לנשיא ארה\"ב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/eisenkot-brings-gift-us-president",
+      "author": "",
+      "published": "2026-12-22T17:36:55+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T22:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-24T09:38",
+  "backfilled_at": "2026-12-24T09:38"
 }
