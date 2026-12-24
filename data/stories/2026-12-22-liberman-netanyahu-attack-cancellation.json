@@ -23,12 +23,12 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 17,
-    "c": 25,
-    "r": 58,
+    "l": 25,
+    "c": 31,
+    "r": 44,
     "count": {
-      "left": 2,
-      "center": 3,
+      "left": 4,
+      "center": 5,
       "right": 7
     }
   },
@@ -169,10 +169,54 @@
       "published": "2026-12-21T11:38:07+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "20.12.2026-קלמן-ליברמן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUC03SjA5RnQ2RlJ1aWVJWUphZTFXaEtHWGlUZV95bVgyZlhzLTF5Wm92bmNvLUNmU1dwSXd3eEc1ZGotd1pIc25qUkpvaEZIdHMyM0ZtUVRjR0hzTXlGRWp5V09Wb2JXcWMyQUVhTEx4cWdx",
+      "author": "",
+      "published": "2026-12-20T09:48:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "ליברמן: נתניהו 'רוצה דם ברחובות', רצח הוא רק שאלה של זמן",
+      "title_orig": "Lieberman: Netanyahu 'Wants Blood in the Streets,' Murder Is Only a Matter of Time",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTRmZXBQTVNVUFFDZ3owTVdNbTJaNU9kMTJHVUFIMEx0eWlSZXpianZxSkR3b1U1djZ1QzBhM3lyZkcwemo1dmR4UWV4SVMwcktiZFNjZkNKY25jWHJWYWxKSlhUVlRFZjVEcFRhekF2NXYza2dvRm1hd2tUWGtrMXFFZllaZkxoSUFvNDJSX19OV1IzVXR4eTJCX2JaaVRVZV9LSjFRRXdTenRvYUxZcFY3S1gyZ2ZYOEsxSm13Z0Z5LW5aQ25UdHJtNzZKdGtEUFg2QUEwY25CaWtZbkhtYU1Fc3BPcWhLRXhHc2h1YkdwZUVEcFhHM00tdlQ2Q0VFdlZrT2hGQ0VaRV9EN0J1MU1LZEMxbUVtUkFkNjNPeW8",
+      "author": "",
+      "published": "2026-12-21T13:56:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "ליברמן: \"זו אינתיפאדת נתניהו. הוא רוצה לראות דם ברחובות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15MkRYd0lhQTlkZGdDZ3hNSl9EQWc3Rl95cVBNbHFlbThzQ2RuLWpnV3lMcU94cmZCanhCV2VrQ0dWQW1hajY2TTRYWDRRYWZNQTMtSXo5dkVvNUcxUzlWZ2hYNnBEZV91SHJpSjBVV1k",
+      "author": "",
+      "published": "2026-12-21T12:19:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "ליברמן קרא לזה אינתיפאדת נתניהו. עכשיו מנהלי ההשקעות שוברים את הראש - שוק ההון - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU13clVRX2RtMUJyTENHZnh6N0pZdGpXZkF0d1cyRGtLSkJPaG5saDZNV1Q2aFhsM3BUczB0aG1WNVNodDBPRjNaQVpma1kyVnNjc3p6dU1kQ1hsVWtidmVuUzZ5RWJBTE9Bc05ZQ05OSEstVXFESDJLeEdDdWIxV2sxNzZLWVhYemp6MFA5bVdBdWdMSXBWNTRVQVlWS1J6WFRF",
+      "author": "",
+      "published": "2026-12-22T06:21:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T14:46",
   "auto": true,
-  "updated_at": "2026-12-24T10:15",
-  "backfilled_at": "2026-12-24T10:15"
+  "updated_at": "2026-12-24T19:05",
+  "backfilled_at": "2026-12-24T19:05"
 }

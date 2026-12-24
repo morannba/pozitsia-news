@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 20,
-    "c": 60,
-    "r": 20,
+    "l": 14,
+    "c": 57,
+    "r": 29,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 1
+      "center": 4,
+      "right": 2
     }
   },
   "image": {
@@ -92,6 +92,28 @@
       "published": "2026-12-23T10:51:26+00:00",
       "angle": "מציינת עובדה נוספת הקשורה לספרד ואירווויזיו.",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "פחות מיממה לאחר ספרד: סלובניה הודיעה שלא תשתתף באירוויזיון 2027",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402037",
+      "author": "",
+      "published": "2026-12-24T10:42:19+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי פרישת ספרד: מדינה נוספת לא תשתתף באירוויזיון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019908-אחרי-פרישת-ספרד-מדינה-נוספת-לא-תשתתף",
+      "author": "",
+      "published": "2026-12-24T11:03:04+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -108,5 +130,7 @@
     "open": 1
   },
   "published_at": "2026-12-24T10:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-24T19:04",
+  "backfilled_at": "2026-12-24T19:04"
 }

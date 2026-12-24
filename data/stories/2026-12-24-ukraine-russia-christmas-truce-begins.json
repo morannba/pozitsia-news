@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-24-ukraine-russia-christmas-truce-begins",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-24",
+  "created": "2026-12-24T23:41",
+  "title": "צדדי הסכסוך הרוסי-אוקראיני החלו הפסקת אש זמנית לכבוד החגים",
+  "tag": "ביטחון · רוסיה, אוקראינה",
+  "arena": "רוסיה ואוקראינה",
+  "summary_center": "רוסיה ואוקראינה החלו הפסקת אש זמנית בת שני ימים לכבוד חג המולד. הצעדים הללו מגיעים לאחר סדרת תקיפות רוסיות קטלניות על ערים אוקראיניות, וכן בעקבות הצעה להארכת ההפסקות הזמניות לתקופה של שבועיים. נשיא אוקראינה ולדימיר זלנסקי ונשיא רוסיה ולדימיר פוטין אמרו שההפסקה לכאורה מחזיקה מעמד, למרות דיווחים על הפרות.",
+  "summary_left": "ולדימיר זלנסקי הציע להאריך את סדרת הפסקות האש הזמניות לתקופה של שבועיים, ואמר כי יהיה 'טוב יותר' אם לא יחזרו למלחמה לאחר ההפסקות. מנהיגי מדינות אירופה תומכים בהארכת ההפסקה.",
+  "summary_right": "",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות. הדיווחים מציינים כי ההפסקה לכאורה מחזיקה מעמד למרות דיווחים על הפרות.",
+  "common": "כל המקורות מדווחים על הפסקת אש זמנית בין רוסיה לאוקראינה, ועל הצעה להארכתה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ולדימיר זלנסקי",
+    "ולדימיר פוטין",
+    "אוקראינה",
+    "רוסיה",
+    "האיחוד האירופי",
+    "בריטניה, צרפת, גרמניה ואיטליה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 25,
+    "c": 75,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=213ed52a2c8f29484c737aafbe6ab181",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "author": "Sam Jones and agencies",
+      "published": "2026-12-24T10:10:38+00:00",
+      "angle": "The Guardian מתמקד בהצעה להארכת הפסקת האש והדגשת הקריאה של זלנסקי לתוחלת מלחמה ארוכה יותר.",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-24T12:14:10+00:00",
+      "angle": "BBC מתארת את ההפסקות כ'נורמליות ברוב הזירות', ומציינת הצהרות של שני הנשיאים על מצב הפסקת האש.",
+      "kind": "news"
+    },
+    {
+      "source": "wsj",
+      "title": "Ukraine, Russia Begin Fragile Christmas Truce",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews",
+      "author": "Matthew Luxmoore",
+      "published": "2026-12-24T11:35:00+00:00",
+      "angle": "Wall Street Journal מציג את ההפסקות כ'שבריריות', ומציין שהן מתרחשות לאחר סדרת תקיפות רוסיות.",
+      "kind": "news"
+    },
+    {
+      "source": "npr",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "author": "Brittney Melton",
+      "published": "2026-12-24T11:30:18+00:00",
+      "angle": "NPR מציינת את ההפסקות כחלק משלוש הפסקות אש זמניות, ומתקשרת אותן גם לאירועים אחרים כמו תנאי מזג האוויר בצפון אמריקה והצהרות של דונלד טראמפ.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T23:41",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-25T00:09",
+  "auto": true
+}

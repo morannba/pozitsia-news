@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 17,
-    "c": 33,
+    "l": 12,
+    "c": 38,
     "r": 50,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 3
+      "center": 3,
+      "right": 4
     }
   },
   "image": {
@@ -103,6 +103,28 @@
       "published": "2026-12-23T12:59:45+00:00",
       "angle": "הכתבה מתמקדת בהתנגדות לקיום הנאוּם תוך ציון העובדה שהמרפסת שימשה את מפגיני קפלן.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מנכ\"ל ראפיד: \"עזריאלי כבר הסכימו בכתב - ופתאום קיבלו רגליים קרות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147638",
+      "author": "",
+      "published": "2026-12-24T12:21:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מנכ\"לית קבוצת עזריאלי מתייחסת לסערת נאום נתניהו: \"חריגה מהשימוש המותר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/dana-azrieli-netanyahu-rapyd-balcony-speech",
+      "author": "",
+      "published": "2026-12-24T11:09:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -111,5 +133,7 @@
     "open": 0
   },
   "published_at": "2026-12-24T10:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-24T19:04",
+  "backfilled_at": "2026-12-24T19:04"
 }

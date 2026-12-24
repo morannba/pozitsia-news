@@ -1,30 +1,331 @@
 [
  {
-  "id": "2026-12-24-trump-russia-ukraine-christmas-ceasefire",
+  "id": "2026-12-24-ukraine-russia-christmas-truce-begins",
   "date": "2026-12-24",
-  "url": "https://pozitsia.co.il/story/2026-12-24-trump-russia-ukraine-christmas-ceasefire.html",
-  "title": "טראמפ הכריז על הפסקת אש בין רוסיה לאוקראינה בחג המולד",
-  "tag": "עולם · רוסיה ואוקראינה",
+  "url": "https://pozitsia.co.il/story/2026-12-24-ukraine-russia-christmas-truce-begins.html",
+  "title": "צדדי הסכסוך הרוסי-אוקראיני החלו הפסקת אש זמנית לכבוד החגים",
+  "tag": "ביטחון · רוסיה, אוקראינה",
   "entities": [
-   "דונלד טראמפ",
-   "רוסיה",
+   "ולדימיר זלנסקי",
+   "ולדימיר פוטין",
    "אוקראינה",
-   "ארצות הברית",
-   "זלנסקי",
-   "פוטין"
+   "רוסיה",
+   "האיחוד האירופי",
+   "בריטניה, צרפת, גרמניה ואיטליה"
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "רוסיה ואוקראינה החלו הפסקת אש זמנית בת שני ימים לכבוד חג המולד. הצעדים הללו מגיעים לאחר סדרת תקיפות רוסיות קטלניות על ערים אוקראיניות, וכן בעקבות הצעה להארכת ההפסקות הזמניות לתקופה של שבועיים. נשיא אוקראינה ולדימיר זלנסקי ונשיא רוסיה ולדימיר פוטין אמרו שההפסקה לכאורה מחזיקה מעמד, למרות דיווחים על הפרות.",
+  "frames": {
+   "left": "ולדימיר זלנסקי הציע להאריך את סדרת הפסקות האש הזמניות לתקופה של שבועיים, ואמר כי יהיה 'טוב יותר' אם לא יחזרו למלחמה לאחר ההפסקות. מנהיגי מדינות אירופה תומכים בהארכת ההפסקה.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+    "published": "2026-12-24T10:10:38+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T12:14:10+00:00"
+   },
+   {
+    "outlet": "wsj",
+    "lean": "center",
+    "link": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews",
+    "published": "2026-12-24T11:35:00+00:00"
+   },
+   {
+    "outlet": "npr",
+    "lean": "center",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "published": "2026-12-24T11:30:18+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-liberman-seizes-digital-wallets-terrorist-funding",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-liberman-seizes-digital-wallets-terrorist-funding.html",
+  "title": "ליברמן הורה על תפיסת ארנקים דיגיטליים בשווי 20 מיליון שקל הקשורים לארגוני טרור",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "אביגדור ליברמן",
+   "משמרות המהפכה באיראן",
+   "חיזבאללה",
+   "חמאס",
+   "רצועת עזה",
+   "מט\"ל"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "שר הביטחון אביגדור ליברמן חתם על צווי תפיסה נגד 53 ארנקים דיגיטליים המקושרים למשמרות המהפכה באיראן, חיזבאללה וארגוני טרור ברצועת עזה. הכספים שימשו לרכישת אמצעי לחימה ולמימון הברחות, והיקף הכספים מוערך בכ-20 מיליון שקל.",
+  "frames": {
+   "left": "הכתבה בדבר מתמקדת ב'לוחמה כלכלית בטרור', ומציינת שהארנקים שימשו לרכישת אמצעי לחימה.",
+   "right": "מקורות ימין מדגישים את המכה למערך המימון האיראני, ומתייחסים לארגוני הטרור כ'שלחות של איראן'. ליברמן אמר כי 'נמשיך לפעול נגד מקורות המימון של איראן ושלוחותיה'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/714767/",
+    "published": "2026-12-24T09:48:38+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mZ0tlaDhVUjQ2NTl2cmotYS1xQS1kQkJmWW11ekpDXzVmNnpjWl80RDc0TXZKZ3ZRcGs2czNrWWkyMkdESW8wSE1FMA?oc=5",
+    "published": "2026-12-24T08:37:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2793036/",
+    "published": "2026-12-24T07:41:12+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-protests-government-israel",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-protests-government-israel.html",
+  "title": "מחאות נגד הממשלה יתקיימו הערב בעשרות מוקדים ברחבי הארץ",
+  "tag": "פוליטיקה · מחאה ציבורית",
+  "entities": [
+   "שב״כ",
+   "הממשלה",
+   "תל אביב",
+   "ירושלים",
+   "איראן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
    "center": 3,
    "right": 1
   },
-  "summary": "נשיא ארה\"ב, דונלד טראמפ, הכריז על הפסקת אש בין רוסיה לאוקראינה שתכנס לתוקף ותימשך עד ה-26 בדצמבר. ההחלטה התקבלה בעקבות בקשתו של טראמפ. שעות לפני כניסת ההפסקת האש לתוקף, נהרגו לפחות 17 בני אדם בתקיפות רוסיות ברחבי אוקראינה.",
+  "summary": "הערב (יום חמישי) יתקיימו הפגנות נגד הממשלה בעשרות מוקדים ברחבי הארץ, ביניהם תל אביב וירושלים. שב\"כ בודק חשד לפעילות איראנית להסתתה לאלימות בהפגנות.",
   "frames": {
-   "left": "",
-   "right": "טראמפ הגדיר את הפסקת האש כצעד משמעותי בדרך לשלום ומתנת חג מולד למיליוני משפחות, והביע תקווה שההסכמות יובילו לסיום המלחמה. הוא התייחס גם לחילופי שבויים נרחבים."
+   "left": "הארץ מציין כי לפי שב\"כ, הפעילות האיראנית כוללת הפצת תכנים מסיתים ברשת ועלולה לכלול פניות ישירות לאזרחים כדי להניע אותם לפעולות אלימות.",
+   "right": "ישראל היום מתאר את ההפגנות כ\"מחאת ימין\", ומציין כי המוחאים מגבשים תוכנית להרחבת הפעילות ברחבי הארץ, כולל מעבר המחאה בקפלן לימי חמישי."
   },
   "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-24/ty-article/.premium/000001a2-a78b-da91-afeb-ef9f05930000",
+    "published": "2026-12-24T11:39:24+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SVmswNlFJdzBZbWdzdGp6aVltZXJHeHRWc0F1MDJsbWFxNkdDT1AtT29MMU96X1hXY3ZFbHh6WldSTDQtT3BMaTM1Z0Z3ZU8yb2txTGoyUFhFZWMzLU9ORGZLd2c?oc=5",
+    "published": "2026-12-24T11:32:23+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/anti-government-protests-israel",
+    "published": "2026-12-24T09:24:08+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967530",
+    "published": "2026-12-24T06:06:26+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22131737",
+    "published": "2026-12-24T08:05:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-commander-ayosh-admits-failure-nationalist-crime",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-commander-ayosh-admits-failure-nationalist-crime.html",
+  "title": "מפקד אוגדת איו״ש הודה בבג״ץ בכישלון בטיפול בפשיעה לאומנית",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "קובי הלר",
+   "יצחק עמית",
+   "בג״ץ",
+   "צה״ל",
+   "מג״ב",
+   "משפחת טובאסי"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 5,
+   "right": 1
+  },
+  "summary": "תאל קובי הלר, מפקד אוגדת איוש, הודה בפני בג״ץ בכישלון הטיפול בפשיעה לאומנית ביהודה ושומרון. הוא הזהיר מפני החרפת האלימות נגד כוחות הביטחון בחודשים הקרובים והביע את התביישותו מהמצב.",
+  "frames": {
+   "left": "הארץ הדגישה כי תת-אלוף קובי הלר חושש שהרחבת האכיפה בגדה תגרור אלימות קשה כלפי כוחות צה״ל, וציין מאבק כוח בין הצבא לפורעים.",
+   "right": "ישראל היום הדגישה את הציטוט של הלר: 'אני מתבייש בזה, בגלל זה הגעתי לכאן', ואת העובדה שנשיא בית המשפט העליון יצחק עמית אמר כי 'בינתיים נראה שהפורעים מנצחים'."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/.premium/000001a2-a736-df37-aff6-bfb64f860000",
+    "published": "2026-12-24T09:03:31+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/kobi-heller-nationalist-crime-high-court",
+    "published": "2026-12-24T09:30:55+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8ycWxpYmJzcnR5SXlBTU82OWVSQWlUcnVPX2VUZVNjbVFUb3FsNWtDSXRXUDI4NW1mU3h4cF8tVTIyVTh4RlE1TXR6Rjc1SkN2WDcwZFFITzVVS2xHMWFVWGZvbzM4QUk3dnZtSDZuMFZRdw?oc=5",
+    "published": "2026-12-24T09:29:26+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r13u3lcwme",
+    "published": "2026-12-24T09:26:50+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967570",
+    "published": "2026-12-24T08:53:52+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FZElkWk5fSWxjNzdlQVpmMXNhODZaODY1djhGc3FrZ0VWOUFPQ1pjWkZtMzUzSnBxNUN2Nm16Q3FVNWcwandsVWptOHFEZnhwcFlaak9BUlZWbVJUejY0U3p5RUdPcHM?oc=5",
+    "published": "2026-12-24T08:28:38+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22132307",
+    "published": "2026-12-24T09:30:46+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-ludd-resident-convicted-of-spying-for-iran",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-ludd-resident-convicted-of-spying-for-iran.html",
+  "title": "תושב לוד הורשע בריגול עבור איראן: הפרקליטות תדרוש עונש מאסר תקדימי",
+  "tag": "ביטחון · ריגול",
+  "entities": [
+   "רפאל גולייב",
+   "ללה גולייב",
+   "בית המשפט המחוזי מרכז",
+   "הפרקליטות",
+   "שב\"כ",
+   "איראן"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "בני הזוג רפאל וללה גולייב מלוד הורשעו בבית המשפט המחוזי מרכז בעבירות נגד ביטחון המדינה. הפרקליטות תדרוש לגזור על רפאל 17 שנות מאסר בפועל, ועל ללה גולייב 23 חודשי מאסר והגירה מישראל.",
+  "frames": {
+   "left": "הכתבות מציינות כי רפאל גולייב הודה בעבירות המיוחסות לו, כולל סיוע לאויב במלחמה ומסירת ידיעה לאויב. ללה גולייב הודתה בעבירה של סיוע למסירת ידיעה לאויב.",
+   "right": "הכתבות מדגישות כי רפאל גולייב הודה והורשע במסגרת הסדר טיעון, וכי הפרקליטות תעתור לגזור עליו את העונש החמור ביותר שנדרש עד כה בתיקי ריגול למען איראן."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-24/ty-article/.premium/000001a2-a795-da91-afeb-ef9ff6d70000",
+    "published": "2026-12-24T11:42:45+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967614",
+    "published": "2026-12-24T11:36:16+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjcjq00qw7x",
+    "published": "2026-12-24T11:27:25+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/iran-spy-sentenced-17-years-partner-deported",
+    "published": "2026-12-24T10:26:06+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22133034",
+    "published": "2026-12-24T10:43:37+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2002924/",
+    "published": "2026-12-24T10:43:06+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019901-בני-זוג-הורשעו-בריגול-עבור-איראן-זה",
+    "published": "2026-12-24T10:39:30+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-trump-russia-ukraine-christmas-ceasefire",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-trump-russia-ukraine-christmas-ceasefire.html",
+  "title": "הפסקת אש בין רוסיה לאוקראינה נכנסה לתוקף, ליומיים",
+  "tag": "ביטחון · אירופה",
+  "entities": [
+   "דונלד טראמפ",
+   "ולדימיר זלנסקי",
+   "רוסיה",
+   "אוקראינה",
+   "ארצות הברית",
+   "i24NEWS"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 3
+  },
+  "summary": "הפסקת אש בין רוסיה לאוקראינה נכנסה לתוקף לרגל חג המולד, ותמשך עד ה-26 בדצמבר. ההפוגה היא חלק משלוש הפסקות אש מתוכננות בנות 48 שעות. לפחות 17 בני אדם נהרגו בתקיפות רוסיות ברחבי אוקראינה שעות לפני כניסת ההפוגה לתוקף.",
+  "frames": {
+   "left": "משרד ההגנה הרוסי מסר תיעד 346 הפרות של הפסקת האש מצד אוקראינה, בין היתר באמצעות תקיפות כטב”מים וירי ארטילרי. נשיא אוקראינה זלנסקי קרא לשלב את שלושת ההפסקות המתוכננות להפוגה אחת רציפה.",
+   "right": "נשיא ארה\"ב טראמפ הכריז שההסכם הוא הפסקת האש הראשונה והארוכה ביותר מאז פרוץ המלחמה, וכי היא תוביל לסיום הלחימה. הוא בירך על חילופי שבויים נרחבים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-24/ty-article/.premium/000001a2-a752-d85a-abab-ffdb73f40000",
+    "published": "2026-12-24T09:40:08+00:00"
+   },
    {
     "outlet": "i24he",
     "lean": "center",
@@ -44,10 +345,28 @@
     "published": "2026-12-24T00:02:03+00:00"
    },
    {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo",
+    "published": "2026-12-24T12:22:55+00:00"
+   },
+   {
     "outlet": "israelhayom",
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/article/22130874",
     "published": "2026-12-24T00:36:14+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qemJLMmNLVFdYNjA1MkNTNzVWZTBBbVF2cGprbkJxT2V6TnVFZmh2NmxlZTg2VTlQd1lhYnZMRDlEVjRJUGgyTThERQ",
+    "published": "2026-12-24T05:46:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2792973/",
+    "published": "2026-12-24T07:26:46+00:00"
    }
   ]
  },
@@ -69,7 +388,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "מצור ימי אמריקני הביא לעצירה כמעט מוחלטת של ייצוא הנפט האיראני, מה שהוביל לצמצום משמעותי בהכנסות המדינה. בטהרן נערכים לגבש תקציב מדינה ללא הכנסות מנפט.",
   "frames": {
@@ -94,6 +413,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/24/us-blockade-slashes-iran-crude-exports/",
     "published": "2026-12-24T04:39:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02MXhtWGJCc3pxdnlIVzhIakhvUU9kZnprbWI2eVlqekpmY2FjMjNlbDBqQnQtQjV6VC1oS295WkFvZjRocjRnNTBiSQ",
+    "published": "2026-12-24T05:39:00+00:00"
    }
   ]
  },
@@ -256,8 +581,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 2
+   "center": 2,
+   "right": 3
   },
   "summary": "בית המשפט העליון קיבל את ערעור הפרקליטות והחמיר את עונשו של אלימלך שטרן משלוש שנים לארבע וחצי שנות מאסר. הוא הורשע במגע עם סוכן חוץ וביצע משימות עבור גורם איראני תמורת מטבעות דיגיטליים.",
   "frames": {
@@ -282,6 +607,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ENUdFN3Q0eTB6a0FUWm9QdF9uNFE0NHZWYzhUQlNtdkE2U1JLNV85ZzdtWThDWEdmRS01Q3g5TE9kWkVwLU5mMVBmSQ?oc=5",
     "published": "2026-12-23T17:08:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019852-סערה-במערכת-המשפט-הוראה-להחמיר-עם-עצורי",
+    "published": "2026-12-24T04:11:22+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjcjq00qw7x",
+    "published": "2026-12-24T11:27:25+00:00"
    }
   ]
  },
@@ -302,8 +639,8 @@
   "disagreement": 0,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 1
+   "center": 4,
+   "right": 2
   },
   "summary": "ספרד לא תיקח חלק באירוויזיון 2027 שיתקיים בבורגס, במאי. זו השנה השנייה ברציפות שהמדינה תחרים את התחרות כמחאה על השתתפות ישראל. הולנד הודיעה באוקטובר כי גם היא תיעדר מהתחרות.",
   "frames": {
@@ -340,6 +677,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FSkFQM1F1VDZCZXlDVEd6Wk5DUFBYSHBIZV9EcEc2OXI0RlFWSHZMcmJFc0FHakZoZDk2MURhYzlMUW04SVNJYU92QWhvNnBENElrd3J5UFk4ME41SGJXRDhQYWpONXk5U3dzalhVMmlUOWxf?oc=5",
     "published": "2026-12-23T10:51:26+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402037",
+    "published": "2026-12-24T10:42:19+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019908-אחרי-פרישת-ספרד-מדינה-נוספת-לא-תשתתף",
+    "published": "2026-12-24T11:03:04+00:00"
    }
   ]
  },
@@ -360,8 +709,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 2
+   "center": 5,
+   "right": 4
   },
   "summary": "תושב קריית אתא, בן 32, נעצר בחודש אוקטובר בעקבות איומים על ראש הממשלה גדי איזנקוט. הוא שוחרר ולאחר מכן נעצר שוב בתחילת החודש לאחר התבטאויות נוספות לפיהן כיוון לרצח איזנקוט. הפרקליטות הגישה הצהרת תובע לקראת הגשת כתב אישום.",
   "frames": {
@@ -404,6 +753,30 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQXZsWXI1clV0TnE2VkxxS2dlTjg4Sk02VWpWV2xVakdocm5wSmd5WndtQVlTUi1YZnN3VUNOV3JwUmlDMV91SDFIQjRoY2I0SHQ4LUxaR243Y1RldFFuekQybGZYZw?oc=5",
     "published": "2026-12-23T09:42:22+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147630",
+    "published": "2026-12-24T11:10:48+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402004",
+    "published": "2026-12-24T09:49:21+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/kiryat-ata-man-indicted-eisenkot-murder-threats",
+    "published": "2026-12-24T09:55:12+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/indictment-kiryat-ata-man-threatened-eisenkot",
+    "published": "2026-12-23T11:13:00+00:00"
    }
   ]
  },
@@ -425,7 +798,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "חבר הכנסת אחמד טיבי מהרשימה המשותפת אושר ליו״ר ועדת הבריאות בכנסת לאחר דיון סוער. במהלך הדיון חברי אופוזיציה תקפו, משפחות שכולות מחו וחברת הכנסת טל אוחנה מישר עזבה את הוועדה.",
   "frames": {
@@ -468,6 +841,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iaV9FY3o0SXQwR015Q1ZwZk1kblpZTWwtVXFDTGN0TjFINTlnRXpyN3BYWEVyTDJsM1VCb2tmUXRyZXY1LVE1b3dlWHdDb0EzeWpfOEZqOVBZVGFxTkhKTFZRdWlOb1VDYXc?oc=5",
     "published": "2026-12-23T16:01:04+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiVkhTdG9iM1dmZjhfZlkzcHBCZTRpcHpKVXJNSEgzaE1tOERoSW9WZDBNcC1rNlFIVkJCSnFTeXVicWRmdEE5UjZkQQ",
+    "published": "2026-12-23T19:50:00+00:00"
    }
   ]
  },
@@ -488,8 +867,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 3
+   "center": 3,
+   "right": 4
   },
   "summary": "קבוצת עזריאלי מתנגדת לקיום נאומו של יור האופוזיציה, בנימין נתניהו, ממרפסת במגדלי עזריאלי במוצאי שבת. אריק שטילמן, מנכל ראפיד ובעליהּ המעשית של החברה, טוען כי קיבל אישור לנאום בעוד שעזריאלי טוענת שלא ניתן היה לאשר שימוש פוליטי במרפסת.",
   "frames": {
@@ -532,6 +911,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4N3NhTnIwZ2RuNDhnUS1JeWUzWm1xU3ltX2sydTNWdWVyX1pxTFAxbW1lcEk2cnd0NDAtVFFNM3F0LXF0bXJvX0h6WUpiWkFUVDZ1cHVlNUFlSlhFSktUNm9KRU1EMnRxOUE?oc=5",
     "published": "2026-12-23T12:59:45+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147638",
+    "published": "2026-12-24T12:21:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/dana-azrieli-netanyahu-rapyd-balcony-speech",
+    "published": "2026-12-24T11:09:15+00:00"
    }
   ]
  },
@@ -551,7 +942,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 3,
+   "center": 5,
    "right": 3
   },
   "summary": "התקיימה הפרת סדר בגשר המיתרים בכניסה לירושלים, במהלכה מפגינים חסמו את הכביש לסירוגין וניסו להצית אש. כוחות משטרה פועלים לפנות את המחאה תוך שימוש באמצעי פיזור הפגנה ועצירת חשודים בהפרת הסדר.",
@@ -607,6 +998,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/news/jerusalem-entrance-riot-minors-firebomb-arrest",
     "published": "2026-12-22T11:03:39+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/right-wing-protests-ashdod-arson-arrests",
+    "published": "2026-12-22T19:47:56+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967206",
+    "published": "2026-12-22T11:10:25+00:00"
    }
   ]
  },
@@ -936,9 +1339,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 4,
-   "center": 6,
-   "right": 10
+   "left": 5,
+   "center": 9,
+   "right": 11
   },
   "summary": "ראש הממשלה גדי איזנקוט נחת בארה\"ב לקראת פגישה עם הנשיא דונלד טראמפ באחוזת מאר-א-לאגו. הפגישה צפויה להימשך כשעה וחצי, ותעסוק בנושאים איראן, עזה, סוריה ולבנון והסכמי אברהם.",
   "frames": {
@@ -1065,6 +1468,36 @@
     "lean": "right",
     "link": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
     "published": "2026-12-22T11:00:22+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-918834",
+    "published": "2026-12-21T06:20:33+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa3ROa3VMVU84andmaW5pTl9lS2VaRElJSjY5c0RGQXdtNy1idFJOSk9BeUktc1J5eFVfRnNXbFNQLWlGVzlEakgzdmRmbWxpT3dFUnU5WWxyWjNHSWsybTdiRVliWXo3TlBJTEI3cGkyc1poWjc1RjZZQTZ5SzQ5bHFZNDQtQ1hwcXNCTlVqU3JsSy1fVXpmT3RucHIxU05NY0J2cDJsUTNZSkctMnRlTzlzeC0xcGp6ZjZqY3cyOUdXSVFhNF8wYU1UbExjTEZFV0p6MWIxSnlNRVByTzRDeHln",
+    "published": "2026-12-21T20:02:44+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT0FYeXRRT2JQU0xrUVhraW5teWFqR3Q4TVc1MzIzYUhhMFNLVy10OEVWU0wzZ3JPanFIVVljQTRCQng2NGJCQmtpVDQxZ2lKaXp6M1hrbS1BeFVUdDVkbWRTMnpEaTAtU19kU1JPUXd5T3lrdnZFeEJsRUdFUWFBVjBhUDVKNGFmUExBU3h4cXhadkVHS1Zac3lQcmJ2NEM4T05hOTVGYnNKblRYME05R2NSdTRIMjdhd2tab3NjMVNTVmoydEFGOHdpaw",
+    "published": "2026-12-21T06:59:59+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+    "published": "2026-12-22T15:59:50+00:00"
+   },
+   {
+    "outlet": "wapo",
+    "lean": "center",
+    "link": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+    "published": "2026-12-22T10:00:00+00:00"
    }
   ]
  },
@@ -1206,8 +1639,8 @@
   ],
   "disagreement": 8,
   "coverage": {
-   "left": 2,
-   "center": 3,
+   "left": 4,
+   "center": 5,
    "right": 7
   },
   "summary": "אביגדור ליברמן, שר הביטחון, טען כי בנימין נתניהו, ראש האופוזיציה לשעבר, נתן פקודה בלתי חוקית בעליל. נתניהו טוען שבפגישת החפיפה עם מחליפו הוא עדכן אותו על ההוראה לתקיפה באיראן.",
@@ -1287,6 +1720,30 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iMVQ4S01tamlsRWRURkRBUFItNWItWVZWcWZtbjZZeXA1TWk3dm1zNkN6SXMwR3hKNnFNWW5xamNNMWd4elFvUU9hbl92ekJVbzlySTJFd3I4R2pZWDJ4bFR0bEZhX2FSckE",
     "published": "2026-12-21T11:38:07+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jUC03SjA5RnQ2RlJ1aWVJWUphZTFXaEtHWGlUZV95bVgyZlhzLTF5Wm92bmNvLUNmU1dwSXd3eEc1ZGotd1pIc25qUkpvaEZIdHMyM0ZtUVRjR0hzTXlGRWp5V09Wb2JXcWMyQUVhTEx4cWdx",
+    "published": "2026-12-20T09:48:07+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZTRmZXBQTVNVUFFDZ3owTVdNbTJaNU9kMTJHVUFIMEx0eWlSZXpianZxSkR3b1U1djZ1QzBhM3lyZkcwemo1dmR4UWV4SVMwcktiZFNjZkNKY25jWHJWYWxKSlhUVlRFZjVEcFRhekF2NXYza2dvRm1hd2tUWGtrMXFFZllaZkxoSUFvNDJSX19OV1IzVXR4eTJCX2JaaVRVZV9LSjFRRXdTenRvYUxZcFY3S1gyZ2ZYOEsxSm13Z0Z5LW5aQ25UdHJtNzZKdGtEUFg2QUEwY25CaWtZbkhtYU1Fc3BPcWhLRXhHc2h1YkdwZUVEcFhHM00tdlQ2Q0VFdlZrT2hGQ0VaRV9EN0J1MU1LZEMxbUVtUkFkNjNPeW8",
+    "published": "2026-12-21T13:56:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15MkRYd0lhQTlkZGdDZ3hNSl9EQWc3Rl95cVBNbHFlbThzQ2RuLWpnV3lMcU94cmZCanhCV2VrQ0dWQW1hajY2TTRYWDRRYWZNQTMtSXo5dkVvNUcxUzlWZ2hYNnBEZV91SHJpSjBVV1k",
+    "published": "2026-12-21T12:19:57+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU13clVRX2RtMUJyTENHZnh6N0pZdGpXZkF0d1cyRGtLSkJPaG5saDZNV1Q2aFhsM3BUczB0aG1WNVNodDBPRjNaQVpma1kyVnNjc3p6dU1kQ1hsVWtidmVuUzZ5RWJBTE9Bc05ZQ05OSEstVXFESDJLeEdDdWIxV2sxNzZLWVhYemp6MFA5bVdBdWdMSXBWNTRVQVlWS1J6WFRF",
+    "published": "2026-12-22T06:21:00+00:00"
    }
   ]
  },

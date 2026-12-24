@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 2
+      "center": 2,
+      "right": 3
     }
   },
   "image": {
@@ -70,6 +70,28 @@
       "published": "2026-12-23T17:08:00+00:00",
       "angle": "בחדרי חרדים מתייחס לנאשם כ'חרדי חסיד ויז’ניץ', ומציין את גילו בעת ביצוע העבירות ואת היותו אב לשניים.",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "סערה במערכת המשפט: \"הוראה להחמיר עם עצורי הימין\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019852-סערה-במערכת-המשפט-הוראה-להחמיר-עם-עצורי",
+      "author": "",
+      "published": "2026-12-24T04:11:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "תושב לוד הורשע בריגול לאיראן: הדרישה לעונש תקדימי - והמהלך לשלילת אזרחותו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bjcjq00qw7x",
+      "author": "",
+      "published": "2026-12-24T11:27:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -86,5 +108,7 @@
     "open": 1
   },
   "published_at": "2026-12-24T10:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-24T19:04",
+  "backfilled_at": "2026-12-24T19:04"
 }

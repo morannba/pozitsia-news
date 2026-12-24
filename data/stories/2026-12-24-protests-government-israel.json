@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-24-protests-government-israel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-24",
+  "created": "2026-12-24T21:57",
+  "title": "מחאות נגד הממשלה יתקיימו הערב בעשרות מוקדים ברחבי הארץ",
+  "tag": "פוליטיקה · מחאה ציבורית",
+  "arena": "ישראל",
+  "summary_center": "הערב (יום חמישי) יתקיימו הפגנות נגד הממשלה בעשרות מוקדים ברחבי הארץ, ביניהם תל אביב וירושלים. שב\"כ בודק חשד לפעילות איראנית להסתתה לאלימות בהפגנות.",
+  "summary_left": "הארץ מציין כי לפי שב\"כ, הפעילות האיראנית כוללת הפצת תכנים מסיתים ברשת ועלולה לכלול פניות ישירות לאזרחים כדי להניע אותם לפעולות אלימות.",
+  "summary_right": "ישראל היום מתאר את ההפגנות כ\"מחאת ימין\", ומציין כי המוחאים מגבשים תוכנית להרחבת הפעילות ברחבי הארץ, כולל מעבר המחאה בקפלן לימי חמישי.",
+  "summary_center_frame": "כאן חדשות ו-i24NEWS מדווחות על ההפגנות בצמתים מרכזיים ובמרכז הערים. וואלה מציינת כי המשטרה נערכת בכוחות מתוגברים לאלימות אפשרית.",
+  "common": "כל המקורות מסכימים שההפגנות יתקיימו ברחבי הארץ ושהמשטרה ערוכה לכך, כאשר חלקם מזכירים את היערכות לשב\"כ ולפעילות איראנית",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים על אותן העובדות.",
+  "entities": [
+    "שב״כ",
+    "הממשלה",
+    "תל אביב",
+    "ירושלים",
+    "איראן"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 20,
+    "c": 60,
+    "r": 20,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-a78b-da91-afeb-ef9f05930000/7a/1a/24523bbe4aa5bef6f3314441fac3/559541.jpg?precrop=2400,1395,x0,y45&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-24/ty-article/.premium/000001a2-a78b-da91-afeb-ef9f05930000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "הפגנות נגד הממשלה יתקיימו הערב בעשרות מוקדים ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-24/ty-article/.premium/000001a2-a78b-da91-afeb-ef9f05930000",
+      "author": "יאיר פולדש",
+      "published": "2026-12-24T11:39:24+00:00",
+      "angle": "הארץ מתמקד בחשד לפעילות איראנית בהסתתה לאלימות.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "בעשרות מוקדים: היערכות להפגנות נגד הממשלה הערב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SVmswNlFJdzBZbWdzdGp6aVltZXJHeHRWc0F1MDJsbWFxNkdDT1AtT29MMU96X1hXY3ZFbHh6WldSTDQtT3BMaTM1Z0Z3ZU8yb2txTGoyUFhFZWMzLU9ORGZLd2c?oc=5",
+      "author": "",
+      "published": "2026-12-24T11:32:23+00:00",
+      "angle": "כאן חדשות מתאר את ההיערכות הכללית להפגנה בצורה עובדתית.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "ההפגנות נגד הממשלה ממשיכות: אלה מוקדי המחאה ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/anti-government-protests-israel",
+      "author": "i24NEWS",
+      "published": "2026-12-24T09:24:08+00:00",
+      "angle": "i24NEWS מציין את מיקומי ההפגנות השונים ברחבי הארץ",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "אלפי שוטרים ועשרות מוקדי מחאה ברחבי הארץ: \"נגיב באפס סובלנות לאלימות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967530",
+      "author": "",
+      "published": "2026-12-24T06:06:26+00:00",
+      "angle": "וואלה מתמקדת בהיערכות משטרתית רבה והאפשרות של עימותים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "עשרות הפגנות יתקיימו הערב ברחבי הארץ: אלו מוקדי העומס הצפויים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22131737",
+      "author": "יותם דשא",
+      "published": "2026-12-24T08:05:56+00:00",
+      "angle": "ישראל היום מדגיש את היותו חלק ממחאת ימין ומציין תוכניות להרחיבה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T22:25",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "הערב (יום חמישי) יתקיימו הפגנות נגד הממשלה בעשרות מוקדים ברחבי הארץ, ביניהם תל אביב וירושלים.",
+        "detail": "הכתבות לא מציינות במפורש שהפגנה תתקיים בתל אביב וירושלים. הן מזכירות מוקדים שונים ברחבי הארץ."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-25T00:09",
+  "auto": true
+}

@@ -24,12 +24,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
       "center": 1,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -70,6 +70,17 @@
       "published": "2026-12-24T04:39:00+00:00",
       "angle": "Israel Hayom English מתאר את המצב כ'מצור אמריקני' שגרם לקריסת ייצוא הנפט ומדגיש דרכים בהן איראן מנסה להתמודד עם המצב.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "המצור הימי חיסל את ייצוא הנפט האיראני, טהרן נאלצת להבריח במשאיות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02MXhtWGJCc3pxdnlIVzhIakhvUU9kZnprbWI2eVlqekpmY2FjMjNlbDBqQnQtQjV6VC1oS295WkFvZjRocjRnNTBiSQ",
+      "author": "",
+      "published": "2026-12-24T05:39:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +89,7 @@
     "open": 0
   },
   "published_at": "2026-12-24T10:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-24T18:55",
+  "backfilled_at": "2026-12-24T18:55"
 }

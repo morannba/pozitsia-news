@@ -22,12 +22,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 20,
+    "c": 50,
+    "r": 30,
     "count": {
       "left": 2,
-      "center": 3,
+      "center": 5,
       "right": 3
     }
   },
@@ -124,6 +124,28 @@
       "published": "2026-12-22T11:03:39+00:00",
       "angle": "מציגה את האירועים כשיא התדרדרות מצב ההיערכות.",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "הפרות הסדר נמשכות: 12 נערים נעצרו בחשד להצתת עסק באשדוד, ניסיונות לחסום את הכניסה לירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/right-wing-protests-ashdod-arson-arrests",
+      "author": "",
+      "published": "2026-12-22T19:47:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "בן 16 משליך בקבוק תבערה לעבר השוטרים בהפגנה בירושלים | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967206",
+      "author": "",
+      "published": "2026-12-22T11:10:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,6 +155,6 @@
   },
   "published_at": "2026-12-22T22:51",
   "auto": true,
-  "updated_at": "2026-12-24T10:15",
-  "backfilled_at": "2026-12-24T10:15"
+  "updated_at": "2026-12-24T19:05",
+  "backfilled_at": "2026-12-24T19:05"
 }

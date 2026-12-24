@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 17,
+    "l": 10,
     "c": 50,
-    "r": 33,
+    "r": 40,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 2
+      "center": 5,
+      "right": 4
     }
   },
   "image": {
@@ -103,6 +103,50 @@
       "published": "2026-12-23T09:42:22+00:00",
       "angle": "מתמקד בעובדה שהחשוד נעצר שוב.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "תושב קריית אתא נאשם שאיים לרצוח את רה\"מ איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147630",
+      "author": "",
+      "published": "2026-12-24T11:10:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "כתב אישום הוגש נגד תושב קריית אתא, בן 32, בגין איומים על ראש הממשלה גדי איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402004",
+      "author": "",
+      "published": "2026-12-24T09:49:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "\"אתה תבוא לבקר אותי בכלא\": הוגש כתב אישום נגד מי שאיים לרצוח את איזנקוט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/kiryat-ata-man-indicted-eisenkot-murder-threats",
+      "author": "",
+      "published": "2026-12-24T09:55:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "כתב אישום נגד חשוד שאיים להתנקש באיזנקוט: \"לא הצלחתי לרצוח אותו - ואנסה שוב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/criminal/indictment-kiryat-ata-man-threatened-eisenkot",
+      "author": "",
+      "published": "2026-12-23T11:13:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -111,5 +155,7 @@
     "open": 0
   },
   "published_at": "2026-12-24T10:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-24T19:04",
+  "backfilled_at": "2026-12-24T19:04"
 }
