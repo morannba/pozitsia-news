@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 17,
-    "c": 33,
+    "l": 20,
+    "c": 30,
     "r": 50,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 6,
-      "right": 9
+      "right": 10
     }
   },
   "image": {
@@ -235,10 +235,32 @@
       "published": "2026-12-22T12:11:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "טראמפ ייפגש עם אייזנקוט בפלורידה: מה מצפה לנו?",
+      "title_orig": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWFRSeWYwTDk0Q0J3aVBna0JMckYzcnZvZXh5aFZFLUp3ckxGbXozRzZ4NDNLYTFjXzA4bUp2dklQb05WNVV6cXNDVWwxSFR0QVBvUFZhNnA5RmlMd2UyYnNrbVVGRFJ6MGFoUjEwOWFINEk0enZkUlU1YVpFczF6elluUzJWZ0NzM3dkWEdHVE56ZFVaQkJPSm0yT0JaQnPSAaQBQVVfeXFMT3dUMFVReHBQaDFIVWlzeGk2VkRHMnB6amEyczFsR0cxZEVDUXNyR1pCWVNBOEtfTDJxbEdKdXFOb05YeWtaU044eGFLU29OZXl2Y215Q1JlWGNMa1VQOENDNXFTZW96U01SMTNBMktrUjE0VkpNSUNaVmFUenpacEo2UHVUX2VBSTlTZ0RqbGZOOW5nT1V4cnVaU2t4cFFXNk0tRGI",
+      "author": "",
+      "published": "2026-12-22T05:04:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "טראמפ יארח את אייזנקוט במר-א-לאגו: דיון באסטרטגיה מול איראן",
+      "title_orig": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+      "author": "",
+      "published": "2026-12-22T11:00:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T18:50",
   "auto": true,
-  "updated_at": "2026-12-24T09:37",
-  "backfilled_at": "2026-12-24T09:37"
+  "updated_at": "2026-12-24T10:15",
+  "backfilled_at": "2026-12-24T10:15"
 }

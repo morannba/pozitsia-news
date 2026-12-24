@@ -24,11 +24,11 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 27,
-    "r": 73,
+    "c": 38,
+    "r": 62,
     "count": {
       "left": 0,
-      "center": 3,
+      "center": 5,
       "right": 8
     }
   },
@@ -158,10 +158,32 @@
       "published": "2026-12-22T17:36:55+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "המתנה של איזנקוט לטראמפ, והשאיפה לבסס כימיה: \"תחילת הדרך המשותפת\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bj4ygxdbqx",
+      "author": "",
+      "published": "2026-12-22T18:06:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "פורום איראן: ההצעה של איזנקוט לטראמפ לדיון אסטרטגי משותף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZc0Y4MW5ZWE4yaXFOdWFxNEN6eXBlUjlGNFlKZXFBMmdiRWhJTmRfOEZndkxKVDVCLVRkMGpCQmdTYm5LUUhsQU9Tcm50Y01pMmNHTnNlVVRCM2F1LVhUbGJDS1hrcE0",
+      "author": "",
+      "published": "2026-12-22T17:56:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T22:51",
   "auto": true,
-  "updated_at": "2026-12-24T09:38",
-  "backfilled_at": "2026-12-24T09:38"
+  "updated_at": "2026-12-24T10:16",
+  "backfilled_at": "2026-12-24T10:16"
 }

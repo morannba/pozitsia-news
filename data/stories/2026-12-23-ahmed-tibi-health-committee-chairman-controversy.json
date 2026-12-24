@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-23-ahmed-tibi-health-committee-chairman-controversy",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-23",
+  "created": "2026-12-24T10:20",
+  "title": "מינוי אחמד טיבי ליו״ר ועדת הבריאות עוררה מחאה סוערה בכנסת",
+  "tag": "פוליטיקה · כנסת",
+  "arena": "ישראל",
+  "summary_center": "חבר הכנסת אחמד טיבי מהרשימה המשותפת אושר ליו״ר ועדת הבריאות בכנסת לאחר דיון סוער. במהלך הדיון חברי אופוזיציה תקפו, משפחות שכולות מחו וחברת הכנסת טל אוחנה מישר עזבה את הוועדה.",
+  "summary_left": "",
+  "summary_right": "המינוי של טיבי ליו״ר ועדת הבריאות סוקר ככזה המלווה בהצבעות דרמטיות, שירת 'התקווה' מצד חברי אופוזיציה והצהרות ביקורתיות.",
+  "summary_center_frame": "רוב הכתבות מתארות את האירוע כסצנה סוערת בוועדה, תוך ציטוט של דברים שנאמרו על ידי חברי הכנסת השונים ומתן תיאור למהלך ההתרחשויות.",
+  "common": "כל המקורות מדווחים כי מינוי אחמד טיבי עבר באישור בכנסת למרות מחאות סוערות מצד האופוזיציה במהלך הדיון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אחמד טיבי",
+    "טל אוחנה מישר",
+    "יונתן בן גביר",
+    "אלמוג כהן",
+    "שגית אפיק",
+    "יצחק קרויזר"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/23/0e0d4150-feed-11f1-9c69-855230299571__h5464_w8192.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/tibi-health-committee-chair-appointment-uproar"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "לאחר דיון סוער: אושר מינוי ח\"כ טיבי ליושב ראש ועדת הבריאות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/tibi-health-committee-chair-appointment-uproar",
+      "author": "i24NEWS",
+      "published": "2026-12-23T19:07:01+00:00",
+      "angle": "i24NEWS מתאר את האירוע כסוער ומתמקד באישור המינוי ובמחאות מחוץ לוועדה.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הח\"כית מישר הוחלפה בהצבעה על מינוי טיבי: הדיון הסוער בוועדה הסתיים בשירת ההמנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1iqftfb7e",
+      "author": "",
+      "published": "2026-12-23T18:12:54+00:00",
+      "angle": "ynet מדגיש את העזיבה של חברת הכנסת טל אוחנה במהלך ההצבעה ואת שירת 'המנון' בסיום הדיון",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "בתום דיון סוער: ח\"כ טיבי מונה ליו\"ר ועדת הבריאות | צפו במהומה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967467",
+      "author": "",
+      "published": "2026-12-23T16:10:54+00:00",
+      "angle": "וואלה מתמקדת בטענות האופוזיציה לפגמים בהצבעה ובהוראת היועצת המשפטית לכנסת לקיים הצבעה חוזרת.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "הח\"כים שרו התקווה; טיבי נבחר ליו\"ר ועדת הבריאות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019832-החכים-שרו-התקווה-טיבי-נבחר-ליור-ועדת",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-23T18:50:50+00:00",
+      "angle": "סרוגים מתאר את האירועים תוך הדגשת שירת 'התקווה' של חברי האופוזיציה והצגת המינוי כמימוש מדיניות ממשלת השינוי.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מהומה בוועדת הבריאות: האופוזיציה שרה התקווה וטיבי נבחר בהצבעה שניה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/tibi-health-committee-vote-redo",
+      "author": "כיכר השבת",
+      "published": "2026-12-23T18:19:41+00:00",
+      "angle": "כיכר השבת מתאר את האירוע דרמטית עם דגש על מחאת האופוזיציה ושירת 'התקווה', וציטוט של ח״כ יונתן בן גביר",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "בצעקות \"בושה\": אחמד טיבי נבחר ליו\"ר ועדת הבריאות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iaV9FY3o0SXQwR015Q1ZwZk1kblpZTWwtVXFDTGN0TjFINTlnRXpyN3BYWEVyTDJsM1VCb2tmUXRyZXY1LVE1b3dlWHdDb0EzeWpfOEZqOVBZVGFxTkhKTFZRdWlOb1VDYXc?oc=5",
+      "author": "",
+      "published": "2026-12-23T16:01:04+00:00",
+      "angle": "מקור ראשון מתאר את האירוע כסוער ומדגיש את מחאת האופוזיציה והביטוי 'בושה', תוך ציטוט של ח״כ אלמוג כהן",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T10:20",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-24T10:40",
+  "auto": true
+}

@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-23-netanyahu-speech-azrieli-controversy",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-23",
+  "created": "2026-12-24T10:18",
+  "title": "עימות סביב אישור נאומו של בנימין נתניהו ממרפסת בעזריאלי",
+  "tag": "חדשות · פוליטיקה",
+  "arena": "ישראל",
+  "summary_center": "קבוצת עזריאלי מתנגדת לקיום נאומו של יור האופוזיציה, בנימין נתניהו, ממרפסת במגדלי עזריאלי במוצאי שבת. אריק שטילמן, מנכל ראפיד ובעליהּ המעשית של החברה, טוען כי קיבל אישור לנאום בעוד שעזריאלי טוענת שלא ניתן היה לאשר שימוש פוליטי במרפסת.",
+  "summary_left": "הכתבות מתמקדות בעימות בין מנכ”ל ראפיד לעזריאלי, ומציגות את שטילמן כמי שמגן על החלטתו לאחר שקיבל אישור לנאום וטענה כי עזריאלי שינתה את דעתה. הכתבות מדגישות תחושת מבוכה אפשרית עבור העסק.",
+  "summary_right": "הדגש הוא בהתנגדות של קבוצת עזריאלי לקיום הנאום הפוליטי, תוך ציון כי המרפסת שימשה בעבר את מפגיני 'קפלן'. הכתבות מציגות טענות הדדיות לגבי מי נתן אישור לשימוש במקום ומה הייתה ההסכמות הראשונית.",
+  "summary_center_frame": "סיקור עובדתי המתמקד בטענות השונות של הצדדים, תוך ציון העובדה שהמרפסת שימשה בעבר את מחאת 'קפלן'. הכתבות מציגות תיאור מדויק של הטענות והתגובות מצדי המאבק.",
+  "common": "כל המקורות מסכימים כי קיימת התנגדות לקיום נאומו של בנימין נתניהו במרפסת בעזריאלי ושיש מחלוקת בין מנכ”ל ראפיד לבין הקבוצה בנוגע לאישור.",
+  "dispute": "העימות המרכזי הוא סביב העובדה מי אישר את הנאום, כאשר שטילמן טוען כי קיבל אישור בעוד שעזריאלי מבהירה שלא ניתן היה לתת אישור לנאום פוליטי.",
+  "entities": [
+    "בנימין נתניהו",
+    "עזריאלי",
+    "ראפיד",
+    "אריק שטילמן",
+    "מפגיעי קפלן",
+    "מוצאי שבת"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 17,
+    "c": 33,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://www.c14.co.il/wp-content/uploads/2023/07/shutterstock_2042819960-scaled.jpg",
+    "credit": "ערוץ 14",
+    "credit_link": "https://www.c14.co.il/article/2002859/"
+  },
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "\"יהיה מביך\": ראפיד מסתכסכת עם עזריאלי אחרי שאישרה לנתניהו לנאום במרפסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmVpWXZNdlk2S3NFQkd0MEFmQmNKYm90YWlDdWdNLUM2MXdNVk94YXBhbEU0UlZLVnBVTXZMU1I2TUwtbFFsMmVza2MxdXo3Y1psQV9HWno2ZTZyYXVoazVDSXEwb1B2ZUVEaTB3cjYtaS1BZXplbEV3YlBXYzhlUUtLbmNEaFdBXzQzaE82VjliM01QYnRScGxvSFBBVTQ?oc=5",
+      "author": "",
+      "published": "2026-12-23T14:07:00+00:00",
+      "angle": "הכתבה מתמקדת בעימות בין מנכ\"ל ראפיד לעזריאלי לאחר שהיא אישרה את הנאום.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "נתניהו ינאם ממרפסת בעזריאלי? עימות סוער בין מנכ\"ל ראפיד לעזריאלי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RMGF4VFIwREZnaE5jZ0xPT1BMeGsxaXBhdUtiT3J5T3FmQ1B1enNYVjJXWW1QZ1lxbE9wSEE5RVczT1F0VlY3Yk41XzdsZTNiSlZzVTNtU3hjbnYxX1gxcENhTDQ?oc=5",
+      "author": "",
+      "published": "2026-12-23T16:51:31+00:00",
+      "angle": "הכתבה מתארת את העימות סביב אישור הנאום תוך הצגת טענות הדדיות.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "\"קוראים לזה דמוקרטיה\": מנכ\"ל ראפיד מגן על החלטתו לאפשר לנתניהו לנאום ממרפסת החברה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nQlB4WDlLNlFxTWJJU2hvTFhEYXQ4a04ySDhiUEdMVzlPWnN1RFRjTnJVWnBaYmlUc2ZXdjJfanAtOTVmQXdaZjBkcjZxZ1BYVERnUWh3MDFRX09YdndaTUF3bHZqRmVpSGhV?oc=5",
+      "author": "",
+      "published": "2026-12-23T14:14:00+00:00",
+      "angle": "הכתבה מתמקדת בהגנה של שטילמן על החלטתו לאפשר את הנאוּם.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "המרפסת ששימשה את מחאת קפלן והסירוב לאפשר את נאום נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2002859/",
+      "author": "ציון בנג'ו",
+      "published": "2026-12-24T07:45:48+00:00",
+      "angle": "הכתבה מדגישה את העובדה שהמרפסת שימשה בעבר מפגני קפלן ומתארת טענות הדדיות בין הצדדים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "הקרב על המרפסת: איש ההייטק הבכיר נגד עזריאלי בעקבות נאום נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22129682",
+      "author": "יותם דשא",
+      "published": "2026-12-23T18:36:28+00:00",
+      "angle": "הכתבה מתארת את המחלוקת כ'קרב על המַרְפֶּסֶת', תוך התמקדות בטענות ההדדיות בין הצדדים.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "עזריאלי מתנגדת לנאום נתניהו ממרפסת ששימשה את מפגיני קפלן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4N3NhTnIwZ2RuNDhnUS1JeWUzWm1xU3ltX2sydTNWdWVyX1pxTFAxbW1lcEk2cnd0NDAtVFFNM3F0LXF0bXJvX0h6WUpiWkFUVDZ1cHVlNUFlSlhFSktUNm9KRU1EMnRxOUE?oc=5",
+      "author": "",
+      "published": "2026-12-23T12:59:45+00:00",
+      "angle": "הכתבה מתמקדת בהתנגדות לקיום הנאוּם תוך ציון העובדה שהמרפסת שימשה את מפגיני קפלן.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T10:18",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-24T10:40",
+  "auto": true
+}

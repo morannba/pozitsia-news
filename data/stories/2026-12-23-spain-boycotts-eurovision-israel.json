@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-23-spain-boycotts-eurovision-israel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-23",
+  "created": "2026-12-24T10:24",
+  "title": "ספרד תחרים את האירוויזיון 2027 במחאה על השתתפות ישראל",
+  "tag": "תרבות · אירופה",
+  "arena": "עולם",
+  "summary_center": "ספרד לא תיקח חלק באירוויזיון 2027 שיתקיים בבורגס, במאי. זו השנה השנייה ברציפות שהמדינה תחרים את התחרות כמחאה על השתתפות ישראל. הולנד הודיעה באוקטובר כי גם היא תיעדר מהתחרות.",
+  "summary_left": "הארץ מציינת שגם בשנה שעברה ספרד לא לקחה חלק בתחרות, יחד עם איסלנד, סלובניה, אירלנד והולנד. יו",
+  "summary_right": "מקור ראשון מציין שספרד לא זכתה באירוויזיון מאז 1969.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים כי ספרד תחרים את האירוויזיון, וכי המחאה היא על השתתפות ישראל בתחרות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ספרד",
+    "ישראל",
+    "אירוויזיון",
+    "בורגס",
+    "הולנד",
+    "RTVE (תאגיד השידור הספרדי)"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 20,
+    "c": 60,
+    "r": 20,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-a288-da8c-a9e3-fafeaa6c0000/c4/90/930597ef4d749176d420e5269372/941465.jpg?precrop=2200,1280,x0,y140&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/gallery/music/eurovision/2026-12-23/ty-article/000001a2-a288-da8c-a9e3-fafeaa6c0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "ספרד הודיעה כי לא תשתתף באירוויזיון 2027",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/gallery/music/eurovision/2026-12-23/ty-article/000001a2-a288-da8c-a9e3-fafeaa6c0000",
+      "author": "הארץ",
+      "published": "2026-12-23T11:07:16+00:00",
+      "angle": "מציגה את ההחלטה כהרחבה של מחאה קודמת וכוללת תיאור נרחב יותר לנסיבות.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "שנה שנייה ברציפות: ספרד תחרים את האירוויזיון בגלל ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnUtMllzZ1lPQU8tZzVGYUlySkJJZ3cwU2hHby1Qb1BNWE82dVBYSXAzOGR1QS1JeUI3OFhZdnhtQnJ5SDJHbmVZZjctdm9MTWI3RmpBZFhjNjFkYVZrRFhVVm1ldUtfQzY0dm9MTmJ6NWFvV3phNEhwSmVhdE0yR0Zn?oc=5",
+      "author": "",
+      "published": "2026-12-23T19:21:04+00:00",
+      "angle": "מציגה את ההחרמה כאירוע חוזר ומתייחסת להולנד כמצטרפת למחאה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "למרות חילופי השלטון: ספרד ממשיכה להחרים את האירוויזיון - בגלל ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqeVpjX3FrRWZieXdyTHRGY1ptRWZlX0JYaUlMME01X1JHV0dMWDMtbEQ1eFlJZ3A3c1IxaGhlTWhCZGZQdGk2YTdhSjNNUWJ6Umk3WnRvY0pBZi1Md1A5alo0NGdwRnk1RW9QclV6bjc1c3IyaHc?oc=5",
+      "author": "",
+      "published": "2026-12-23T19:06:40+00:00",
+      "angle": "מדגישה כי ההחרמה נמשכת גם לאחר חילופי שלטון בספרד.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "ספרד תחרים את אירוויזיון 2027 במחאה על השתתפות ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/culture/spain-boycotts-eurovision-2027-israel-protest",
+      "author": "i24NEWS",
+      "published": "2026-12-23T11:15:59+00:00",
+      "angle": "מציגה עובדתית את ההחלטה כאירוע חדשותי.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "לא זכתה מאז 1969: ספרד תחרים שוב את האירוויזיון בגלל ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FSkFQM1F1VDZCZXlDVEd6Wk5DUFBYSHBIZV9EcEc2OXI0RlFWSHZMcmJFc0FHakZoZDk2MURhYzlMUW04SVNJYU92QWhvNnBENElrd3J5UFk4ME41SGJXRDhQYWpONXk5U3dzalhVMmlUOWxf?oc=5",
+      "author": "",
+      "published": "2026-12-23T10:51:26+00:00",
+      "angle": "מציינת עובדה נוספת הקשורה לספרד ואירווויזיו.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T10:25",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "ספרד לא תיקח חלק באירוויזיון 2027 שיתקיים בבורגס, במאי.",
+        "detail": "ספרד לא תיקח חלק באירוויזיון 2027 שיתקיים בבורגס, במאי. - התאריך והמקום (בורגס) אינם מופיעים בכל הכתבות."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-24T10:40",
+  "auto": true
+}

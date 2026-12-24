@@ -1,0 +1,43 @@
+{
+ "at": "2026-12-24T09:59",
+ "results": [
+  {
+   "case": "bad material",
+   "expect": "wrong/missing",
+   "got": [],
+   "passed": false,
+   "flags": []
+  },
+  {
+   "case": "paraphrase as quote",
+   "expect": "wrong/missing",
+   "got": [
+    "missing"
+   ],
+   "passed": true,
+   "flags": [
+    {
+     "field": "summary_center",
+     "kind": "missing",
+     "fixed": false,
+     "text": "בהקדשה נאמר: \"משימתו של גל הושלמה\".",
+     "detail": "לא מצויין בהקדשה מי השלים את המשימה."
+    }
+   ]
+  },
+  {
+   "case": "ambiguous title",
+   "expect": "ambiguous",
+   "got": [],
+   "passed": false,
+   "flags": []
+  },
+  {
+   "case": "correct control",
+   "expect": "none",
+   "got": [],
+   "passed": true,
+   "flags": []
+  }
+ ]
+}

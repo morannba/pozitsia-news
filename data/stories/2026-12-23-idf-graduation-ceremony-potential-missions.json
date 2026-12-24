@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-23-idf-graduation-ceremony-potential-missions",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-23",
+  "created": "2026-12-24T10:36",
+  "title": "הרמטכ״ל התייחס לאפשרות של משימות מכריעות לבוגרי קורס טיס",
+  "tag": "ביטחון · צבא",
+  "arena": "ישראל",
+  "summary_center": "טקס סיום קורס 193 נערך בחצרים. הרמטכ״ל התייחס לאפשרות שבוגרי הקורס ימצאו את עצמם במשימות מכריעות בעתיד, וציין כי הצבא זקוק לעוד חיילים.",
+  "summary_left": "",
+  "summary_right": "",
+  "summary_center_frame": "הדגש הושם על הצורך של ישראל בצבא חזק ועל האפשרות שבוגרים חדשים יצטרכו להתמודד עם אתגרים ביטחוניים.",
+  "common": "כל המקורות מדווחים כי הרמטכ״ל התייחס לאפשרות שבקרוב בוגרי קורס טיס יידרשו למשימות חשובות, ועל הצורך בצבא חזק יותר.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "הרמטכ״ל",
+    "ליברמן",
+    "צה\"ל",
+    "חצרים"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 0,
+    "c": 100,
+    "r": 0,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/23/b7b460e0-feba-11f1-9c69-855230299571__h3244_w4866.JPG",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/local/air-force-wings-ceremony-2026"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "הרמטכ\"ל במסדר כנפיים: \"ייתכן שבתקופה הקרובה תמצאו את עצמכם במשימות מכריעות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/air-force-wings-ceremony-2026",
+      "author": "i24NEWS",
+      "published": "2026-12-23T13:54:47+00:00",
+      "angle": "i24NEWS מתאר טקס סיום קורס טיס עם דגש על היותו שיא של מספר בוגרים.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "זמיר: צה\"ל צריך עוד חיילים; ייתכנו משימות מכריעות בקרוב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xNkhjc1E1QjNienBoUzlyaWh3a0pPWUdpNHR4M3BaYXpuNHRzekNCRnVTNERHQ3hVWEE4NWVidXhra3VqNmRBcnhXSzdrc2E3aDhZUWgtel9lQWUxRUNMUmV4amxMajZ5S3IwQVNRRUY?oc=5",
+      "author": "",
+      "published": "2026-12-23T12:58:28+00:00",
+      "angle": "חדשות 13 מתייחס להערת הרמטכ\"ל על משימות עתידיות וצורך בצבא גדול יותר.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "הרמטכ\"ל לבוגרי קורס טיס: \"היו דרוכים - ייתכן שבקרוב תמצאו את עצמכם במשימות חשובות ומכריעות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OaEJlOXhFdjlzRGRud3N1aTJiTGU1YkRiQmhQOUFnX2VnbTNBOHhmcGFiaFBkcldjTURYejRab2lXdi1US3pmRXZ6aHRfaFU1TGRBQldOV3RYVUJZSmVHMVdOSE5YWV9yVHppczJB?oc=5",
+      "author": "",
+      "published": "2026-12-23T10:36:22+00:00",
+      "angle": "כאן חדשות מתמקדת בהתייחסותו של הרמטכ\"ל לבוגרי קורס הטיס ולמוכנותם למשימות חשובות.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T10:37",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-24T10:40",
+  "auto": true
+}

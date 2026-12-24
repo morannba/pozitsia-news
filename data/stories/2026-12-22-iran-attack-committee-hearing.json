@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 13,
+    "c": 27,
+    "r": 60,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 8
+      "right": 9
     }
   },
   "image": {
@@ -191,10 +191,21 @@
       "published": "2026-12-22T14:22:15+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "האם תקיפה באיראן בוטלה? התשובה טמונה מאחורי דלתות סגורות",
+      "title_orig": "Was an Iran strike really canceled? The answer lies behind closed doors",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/22/was-an-iran-strike-really-canceled-the-answer-lie-behind-closed-doors/",
+      "author": "",
+      "published": "2026-12-22T11:55:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T14:46",
   "auto": true,
-  "updated_at": "2026-12-24T09:38",
-  "backfilled_at": "2026-12-24T09:38"
+  "updated_at": "2026-12-24T10:16",
+  "backfilled_at": "2026-12-24T10:16"
 }

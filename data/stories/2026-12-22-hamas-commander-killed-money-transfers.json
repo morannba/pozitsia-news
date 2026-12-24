@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -103,9 +103,21 @@
       "published": "2026-12-22T17:08:22+00:00",
       "angle": "מקור ימין מתאר את האירוע כמכה אנושה לחמאס.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "חוסל מפקד בחמאס שהעביר עשרות מיליוני שקלים לארגון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sN3BFdGVSR0NLMVRyc2k4cDl4NERqZ19EQjdZZHpTVlRaRDVRU1ZrajNmZm44VDZqMVBoZzZyaUNvU0FSUTQ3NUdDaw?oc=5",
+      "author": "",
+      "published": "2026-12-22T17:26:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2026-12-22T22:51",
   "auto": true,
-  "backfilled_at": "2026-12-24T09:38"
+  "backfilled_at": "2026-12-24T10:16",
+  "updated_at": "2026-12-24T10:13"
 }

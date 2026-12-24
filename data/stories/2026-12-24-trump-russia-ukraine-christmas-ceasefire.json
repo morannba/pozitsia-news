@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-24-trump-russia-ukraine-christmas-ceasefire",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-24",
+  "created": "2026-12-24T10:34",
+  "title": "טראמפ הכריז על הפסקת אש בין רוסיה לאוקראינה בחג המולד",
+  "tag": "עולם · רוסיה ואוקראינה",
+  "arena": "רוסיה ואוקראינה",
+  "summary_center": "נשיא ארה\"ב, דונלד טראמפ, הכריז על הפסקת אש בין רוסיה לאוקראינה שתכנס לתוקף ותימשך עד ה-26 בדצמבר. ההחלטה התקבלה בעקבות בקשתו של טראמפ. שעות לפני כניסת ההפסקת האש לתוקף, נהרגו לפחות 17 בני אדם בתקיפות רוסיות ברחבי אוקראינה.",
+  "summary_left": "",
+  "summary_right": "טראמפ הגדיר את הפסקת האש כצעד משמעותי בדרך לשלום ומתנת חג מולד למיליוני משפחות, והביע תקווה שההסכמות יובילו לסיום המלחמה. הוא התייחס גם לחילופי שבויים נרחבים.",
+  "summary_center_frame": "מקורות המרכז מדווחים על הכרזת הפסקת האש של טראמפ ועל ההשלכות שלה, תוך ציון תקיפות רוסיות קודמות שהובילו לאבדות בנפש.",
+  "common": "כל המקורות מדווחים כי נשיא ארה\"ב הכריז על הפסקת אש בין רוסיה לאוקראינה שתכנס לתוקף ותימשך עד ה-26 בדצמבר.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "רוסיה",
+    "אוקראינה",
+    "ארצות הברית",
+    "זלנסקי",
+    "פוטין"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 75,
+    "r": 25,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/24/0cbbc860-ff6c-11f1-9c69-855230299571__h682_w1024.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/international/europe/trump-announces-christmas-ceasefire-russia-ukraine"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "טראמפ הכריז על הפסקת אש לחג המולד בין רוסיה לאוקראינה | התקיפה הכואבת שעות לפני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/europe/trump-announces-christmas-ceasefire-russia-ukraine",
+      "author": "i24NEWS",
+      "published": "2026-12-24T07:28:01+00:00",
+      "angle": "i24NEWS מדווח על הכרזת הפסקת האש ועל התקיפות הרוסיות שהתרחשו לפני כניסתה לתוקף.",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "תקיפה רוסית הרגה לפחות 20 אזרחים באוקרינה שעות לפני הפסקת האש בחג המולד",
+      "title_orig": "Russian Barrage Kills At Least 20 Across Ukraine Hours Before Christmas Ceasefire Begins",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbEgtaG84MUY4ek5jSng2S2MxV0ctc0R2VV95Z2NYNWo4VHV3NFhZVUF0WldJWU9kNDFidUxmcFJuNTJSVFRmRjc2SlpwbEM4ZGRZNGc5Wk9LdUZlaFllQURyU3ZDazhkQ1lhUzdMYXlkMzMtQ0VzdkRYZzJFUDY2ekd4azV1cmRza2loQVY2T2pRN0g3LXU0eFc5aGtaM1YwV0tIOWtJaHdRUENpMFZ2eDRrclNVcE1sQjhYLXEzN3IybWVMWUdzRW5ZUzlJZ2VHbnMyS3R2UzQ5eGNGdDJndkJlZF9zcUQ5QVlqZjln?oc=5",
+      "author": "",
+      "published": "2026-12-24T05:13:00+00:00",
+      "angle": "i24NEWS English מדווח על התקיפות הרוסיות ועל הפסקת האש הקרובה.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "טראמפ: הפסקת האש לחג המולד בין רוסיה לאוקראינה נכנסה לתוקף ותימשך עד 26 בדצמבר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401870",
+      "author": "",
+      "published": "2026-12-24T00:02:03+00:00",
+      "angle": "מעריב מדווח על הכרזת הפסקת האש של טראמפ ועל תיאורו את ההסכמה כ\"מתנת חג מולד נפלאה\".",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "טראמפ הכריז: הפסקת אש בין רוסיה לאוקראינה נכנסה לתוקף בחג המולד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/article/22130874",
+      "author": "אור שקד, שליח \"היום\" בארה\"ב",
+      "published": "2026-12-24T00:36:14+00:00",
+      "angle": "ישראל היום מציג את ההכרזה כצעד חיובי בדרך לשלום ומדגיש את חילופי השבויים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T10:35",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-24T10:40",
+  "auto": true
+}

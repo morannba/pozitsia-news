@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-23-court-increases-sentence-iran-espionage",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-23",
+  "created": "2026-12-24T10:27",
+  "title": "בית המשפט העליון החמיר את עונשו של אלימלך שטרן שהורשע בריגול עבור איראן",
+  "tag": "משפט · ביטחון",
+  "arena": "איראן",
+  "summary_center": "בית המשפט העליון קיבל את ערעור הפרקליטות והחמיר את עונשו של אלימלך שטרן משלוש שנים לארבע וחצי שנות מאסר. הוא הורשע במגע עם סוכן חוץ וביצע משימות עבור גורם איראני תמורת מטבעות דיגיטליים.",
+  "summary_left": "",
+  "summary_right": "בית המשפט העליון קיבל היום (רביעי) פה אחד את ערעור המדינה והחמיר את עונשו של אלימלך שטרן, שהורשע במגע עם סוכן חוץ וקשירת קשר לאיומים. הוא עמד בקשר עם גורם המודיעין האיראני באמצעות הטלגרם.",
+  "summary_center_frame": "הכתבות מציגות את האירוע כמשפטי, תוך התמקדות בהחמרת העונש על ידי בית המשפט העליון.",
+  "common": "כל המקורות מדווחים כי בית המשפט העליון החמיר את עונשו של אלימלך שטרן על רקע ההרשעה שלו בריגול עבור איראן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אלימלך שטרן",
+    "בית המשפט העליון",
+    "איראן",
+    "ויז'ניץ",
+    "הפרקליטות",
+    "דוד מינץ"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/09/08/961fec60-d6e7-11f1-addc-7b6204e5dfb0__h533_w799.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/law/elimelech-stern-iran-spy-sentence"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "ביהמ\"ש העליון החמיר את עונשו של אסיר שריגל עבור איראן בזמן המלחמה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/law/elimelech-stern-iran-spy-sentence",
+      "author": "i24NEWS",
+      "published": "2026-12-23T16:20:16+00:00",
+      "angle": "i24NEWS מתמקדת בהחמרת העונש על ידי בית המשפט העליון ובהקשר של המלחמה.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "העליון החמיר את העונש לחסיד ויז’ניץ שהורשע בריגול עבור איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/laws/supreme-court-wiznitz-iran-spy-sentence",
+      "author": "כיכר השבת",
+      "published": "2026-12-23T17:27:41+00:00",
+      "angle": "כיכר השבת מתייחסת לנאשם כ'חסיד ויז’ניץ', ומציינת את העובדה שהוגשו כתבי אישום נגד נאשמים בגין מגע עם סוכן חוץ.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "העליון החמיר את עונשו של אלימלך שטרן שהורשע במגע עם סוכן איראני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ENUdFN3Q0eTB6a0FUWm9QdF9uNFE0NHZWYzhUQlNtdkE2U1JLNV85ZzdtWThDWEdmRS01Q3g5TE9kWkVwLU5mMVBmSQ?oc=5",
+      "author": "",
+      "published": "2026-12-23T17:08:00+00:00",
+      "angle": "בחדרי חרדים מתייחס לנאשם כ'חרדי חסיד ויז’ניץ', ומציין את גילו בעת ביצוע העבירות ואת היותו אב לשניים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-24T10:28",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "הוא הורשע במגע עם סוכן חוץ וביצע משימות עבור גורם איראני תמורת מטבעות דיגיטליים.",
+        "detail": "בכתבות מוזכר שהוא קיבל משימות תמורת מטבעות דיגיטליים, אך לא מצוין שהמשימות בוצעו עבור גורם איראני."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-24T10:40",
+  "auto": true
+}
