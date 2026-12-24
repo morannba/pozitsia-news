@@ -189,6 +189,16 @@ def make_story(cluster):
         if a.get("lang") != "en" and srcs.get(a["source"], {}).get("lang") == "en" and i in titles_he:
             a["title_orig"], a["title"], a["lang"] = a["title"], titles_he[i], "en"
     today = dt.date.today().isoformat()
+    # a story from a run that catches up after downtime keeps the day the event was reported
+    pubs = []
+    for a in articles:
+        try:
+            pubs.append(dt.datetime.fromisoformat(str(a.get("published")).replace("Z", "+00:00")).astimezone())
+        except (TypeError, ValueError):
+            pass
+    if pubs:
+        event_day = sorted(pubs)[len(pubs) // 2].date().isoformat()
+        today = min(today, event_day)
     title = tidy_title(_clean(res.get("title"), 160)) or cluster.get("event", "")
     sid = f"{today}-{slugify_en(res.get('slug_en'), short_hash(title))}"
     image = next((a for a in articles if a.get("image")), None)

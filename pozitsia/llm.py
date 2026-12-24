@@ -40,6 +40,10 @@ def generate_json(prompt, system="", temperature=0.3, retries=3):
                 pass
             last = e
             log(f"llm: attempt {attempt + 1} failed: HTTP {e.code} {detail}")
+            if "repeat limit" in detail:
+                # gemma loops on Hebrew under JSON mode; retry free-form (we still parse the JSON out)
+                body.pop("format", None)
+                body["options"]["repeat_penalty"] = 1.3
         except Exception as e:  # noqa: BLE001
             last = e
             log(f"llm: attempt {attempt + 1} failed: {type(e).__name__}: {e}")

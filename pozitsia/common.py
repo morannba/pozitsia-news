@@ -4,6 +4,7 @@ import gzip
 import hashlib
 import html
 import json
+import os
 import re
 import shutil
 import ssl
@@ -49,7 +50,12 @@ def save_json(path, obj):
 
 
 def settings():
-    return load_json(CONFIG / "settings.json", {})
+    """config/settings.json, with one-off overrides from the POZITSIA_SETTINGS env var (JSON), e.g. a catch-up run."""
+    cfg = load_json(CONFIG / "settings.json", {})
+    extra = os.environ.get("POZITSIA_SETTINGS")
+    if extra:
+        cfg.update(json.loads(extra))
+    return cfg
 
 
 def sources_config():
