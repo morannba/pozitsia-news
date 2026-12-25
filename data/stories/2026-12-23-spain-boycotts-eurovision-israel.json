@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 14,
-    "c": 57,
-    "r": 29,
+    "l": 12,
+    "c": 50,
+    "r": 38,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -114,6 +114,17 @@
       "published": "2026-12-24T11:03:04+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מדינה נוספת פורשת מהאירוויזיון - והפעם לא בגלל ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22133121",
+      "author": "",
+      "published": "2026-12-24T10:49:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -131,6 +142,6 @@
   },
   "published_at": "2026-12-24T10:40",
   "auto": true,
-  "updated_at": "2026-12-24T19:04",
-  "backfilled_at": "2026-12-24T19:04"
+  "updated_at": "2026-12-25T10:03",
+  "backfilled_at": "2026-12-25T10:03"
 }

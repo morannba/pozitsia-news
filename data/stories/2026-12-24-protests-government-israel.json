@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 60,
-    "r": 20,
+    "l": 9,
+    "c": 46,
+    "r": 45,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 1
+      "center": 5,
+      "right": 5
     }
   },
   "image": {
@@ -91,6 +91,72 @@
       "published": "2026-12-24T08:05:56+00:00",
       "angle": "ישראל היום מדגיש את היותו חלק ממחאת ימין ומציין תוכניות להרחיבה.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מחאת הימין מתרחבת: אלפים מפגינים נגד הממשלה בעשרות מוקדים ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrVWxLMXRaamFnQnhoenJjQmlodHA1aFdWM053TFZJVlNUcXFXVkhGOHJIZHRlUWZWMEdYTzBTNU1WV1NYaV9lQmVsYw",
+      "author": "",
+      "published": "2026-12-24T18:03:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"מדינת ישראל בסכנה\": מחאת הימין מתרחבת לעשרות מוקדים ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SaGJYSG9OekM1SlVxUVlmVVY4cnVDdjgwbHo0OGg2R3BPYkhwdlpWU1Y3VWlLZzNoS2FUVDRMUy1zM29oRUVJQVpHT3kzQW14YTBDSFd4UDktTFB0YjJvbGtnX0h0QQ",
+      "author": "",
+      "published": "2026-12-24T15:16:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "חסימות כבישים בעשרות מוקדים: הימין פותח עוד ליל הפגנות סוער",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019963-חסימות-כבישים-בעשרות-מוקדים-הימין-פותח",
+      "author": "",
+      "published": "2026-12-24T17:09:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "עשרות מוקדי מחאה: חסימות בי-ם, אלפים בכניסה לטייבה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBodDFpSUVQbmIzeHE3X29TaEdkWmtjem8yU29sMFlURVdtOG1DVFhOcXQ4NmRHbVB2S29CczNPMm5acW5pWnFURUhsZUxYUzF4Wm1VMnNkbDMyNXFUX0dPSFdEYnpCUnQ4MUp0aEE5R3o",
+      "author": "",
+      "published": "2026-12-24T17:20:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "הפגנות הימין ברחבי ישראל: אלו הכבישים החסומים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402213",
+      "author": "",
+      "published": "2026-12-24T18:07:05+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "השב\"כ מזהיר: איראן מנסה להצית אלימות בהפגנות נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/shin-bet-iran-incitement-protests",
+      "author": "",
+      "published": "2026-12-24T15:01:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -107,5 +173,7 @@
     "open": 1
   },
   "published_at": "2026-12-25T00:09",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-25T10:03",
+  "backfilled_at": "2026-12-25T10:03"
 }

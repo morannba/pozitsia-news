@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 33,
-    "c": 0,
-    "r": 67,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 0,
+      "center": 1,
       "right": 2
     }
   },
@@ -70,6 +70,17 @@
       "published": "2026-12-24T07:41:12+00:00",
       "angle": "הכתבה מתמקדת במכה למערך המימון האיראני.",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "בהיקף של 20 מיליון ש\"ח: שר הביטחון ליברמן אישר צוותי תפיסה לארנקים דיגיטליים שמקושרים לתשתיות טרור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1401922",
+      "author": "",
+      "published": "2026-12-24T07:10:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +89,7 @@
     "open": 0
   },
   "published_at": "2026-12-25T00:09",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-25T10:03",
+  "backfilled_at": "2026-12-25T10:03"
 }

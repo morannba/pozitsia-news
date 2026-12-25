@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-24-iranian-scientist-killed-tehran-nuclear-missiles",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-24",
+  "created": "2026-12-25T12:04",
+  "title": "מדען איראני חוסל ליד טהרן: עבד בפיתוח תוכניות גרעין וטילים",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "מדען איראני נהרג בפיצוץ רכב ליד טהרן. לפי דיווחים, המדען עבד תחת בכיר בארגון לאנרגיה אטומית וסייע בייצור כימיקלים לטילים בליסטיים. התחקיר פורסם על ידי אתר 'איראן אינטרנשיונל'.",
+  "summary_left": "",
+  "summary_right": "המדען חוסל כחלק מפגיעה קשה בתוכנית הגרעין האיראני.",
+  "summary_center_frame": "הדיווחים מצביעים על כך שהמדען היה מעורב בפיתוח תוכניות גרעין וטילים, תוך שהוא עובד בשירות ארגון לאנרגיה אטומית.",
+  "common": "כל המקורות מדווחים על חשיפה של מדען איראני כחלק מעיסוקו בתוכניות גרעין ופיתוח טילים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "טהרן",
+    "ארגון לאנרגיה אטומית",
+    "איראן אינטרנשיונל"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/22/13520400-fdeb-11f1-ad99-b3f49a0be909__h472_w801.PNG",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/international/middle-east/reza-shahrabi-farhani-nuclear-program"
+  },
+  "sources": [
+    {
+      "source": "kan",
+      "title": "פרטים חדשים: המדען שחוסל באיראן - בכיר בתוכנית הנשק הגרעיני והכימי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oZTZGdjFUVUxwZ29lcGlQRFZFRGFiYWN0eGlUQ2JXMFB6dDZPYWpVZldEcG4xTjBRZnJteUYzNUVMVkxmeHZPVml6UVVfZmlmcVAxV0FuX0ZXWHNyQ0pCR3NYSi1oRURzakpHc0RDY3h5MU4tcVE?oc=5",
+      "author": "",
+      "published": "2026-12-24T18:29:07+00:00",
+      "angle": "הדיווח מתמקד בזהות המנוח ובתפקידו בארגון לאנרגיה אטומית.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "דיווח: המדען האיראני שנהרג ליד טהרן עבד בתוכנית הגרעין וסייע בייצור טילים בליסטיים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/reza-shahrabi-farhani-nuclear-program",
+      "author": "i24NEWS",
+      "published": "2026-12-24T09:59:51+00:00",
+      "angle": "הדיווח מתמקד בתפקידו של המנוח בפיתוח טילים בליסטיים.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "פרטים חדשים על המדען שחוסל סמוך לטהרן - פגיעה קשה בגרעין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XeDRSa3UxRFhoRUpHUEJMbGpvWUVEODFLczkyVWp1Mlo0SE1WbUNJZkpuQks3Z0w4TW5TVnIxRG1uZFk1VV8tQ0l6UQ?oc=5",
+      "author": "",
+      "published": "2026-12-24T07:42:00+00:00",
+      "angle": "הדיווח מדגיש את ההשלכות של החיסול על תוכנית הגרעין האיראנית.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "דיווח: המדען האיראני שחוסל עסק בפיתוח תוכניות הגרעין והטילים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BdVpFYnZQV2dPTUdwd1h3NUhsRUNIUWlNNzl3YXJESllXOEhSZWJKR0xWcVNONkx2d0V6aXVqb2VNTk9QeEtfdTlvOC1ucjJCRmlHZkZ5RmdNNDJsZ3VuREQ2dFlNTDBxQ2JLNA?oc=5",
+      "author": "",
+      "published": "2026-12-24T00:05:37+00:00",
+      "angle": "הדיווח מתמקד בפעילותו של המנוח בתחומי הגרעין והטילים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-25T12:22",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "התחקיר פורסם על ידי אתר 'איראן אינטרנשיונל'.",
+        "detail": "התחקיר פורסם על ידי אתר 'איראן אינטרנשיונל': כתבה [2] מציינת שאיראן אינטרנשיונל פרסמו תחקיר בנושא."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-25T12:40",
+  "auto": true
+}

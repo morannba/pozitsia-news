@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -114,6 +114,17 @@
       "published": "2026-12-24T10:39:30+00:00",
       "angle": "הכתבה מתמקדת בעונשים המבוקשים ובעובדה שמדובר בהסדר טיעון.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "תיעד את מטה המוסד: הפרקליטות תדרוש 17 שנות מאסר לנאשם בריגול",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCNHQwY05weTZKMnhUZi1RU0gxdmNFMHlnYmhzdjJuLUhzODYydnRFbExxZUN2dUFZWUR2NUx5STBBZnA2czdKbk5CQQ",
+      "author": "",
+      "published": "2026-12-24T10:50:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -130,5 +141,7 @@
     "open": 1
   },
   "published_at": "2026-12-25T00:09",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-25T10:03",
+  "backfilled_at": "2026-12-25T10:03"
 }

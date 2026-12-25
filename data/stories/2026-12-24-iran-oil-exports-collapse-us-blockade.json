@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 25,
-    "r": 75,
+    "l": 20,
+    "c": 20,
+    "r": 60,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 1,
       "right": 3
     }
@@ -81,6 +81,17 @@
       "published": "2026-12-24T05:39:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "ארה\"ב ריסקה את יצוא הנפט של איראן, אבל לא את תוקפנותה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnFKaGJXRGRkamQxVVFpMG1xd1dhc2xQMWJwdFluMGtMemktY29MNFBkWEZMd0M2RWNBRlAzdE5yM1FPOWhGWTZZSzdKQV81a0g3akE4S3BPYndtYTNyYTNBcEVrQ2ZIM2ZjS2stS0I0VHFJVW94Mk53QVZxMmpsWjFVcTBWOVZzaHFzN0ZneGdWR2hmR3RKVkpWak5QbmVyNi1IMWlJYw",
+      "author": "",
+      "published": "2026-12-24T13:48:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -90,6 +101,6 @@
   },
   "published_at": "2026-12-24T10:40",
   "auto": true,
-  "updated_at": "2026-12-24T18:55",
-  "backfilled_at": "2026-12-24T18:55"
+  "updated_at": "2026-12-25T10:03",
+  "backfilled_at": "2026-12-25T10:03"
 }

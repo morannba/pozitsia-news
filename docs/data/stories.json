@@ -1,5 +1,268 @@
 [
  {
+  "id": "2026-12-24-iranian-scientist-killed-tehran-nuclear-missiles",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-iranian-scientist-killed-tehran-nuclear-missiles.html",
+  "title": "מדען איראני חוסל ליד טהרן: עבד בפיתוח תוכניות גרעין וטילים",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "טהרן",
+   "ארגון לאנרגיה אטומית",
+   "איראן אינטרנשיונל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "מדען איראני נהרג בפיצוץ רכב ליד טהרן. לפי דיווחים, המדען עבד תחת בכיר בארגון לאנרגיה אטומית וסייע בייצור כימיקלים לטילים בליסטיים. התחקיר פורסם על ידי אתר 'איראן אינטרנשיונל'.",
+  "frames": {
+   "left": "",
+   "right": "המדען חוסל כחלק מפגיעה קשה בתוכנית הגרעין האיראני."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oZTZGdjFUVUxwZ29lcGlQRFZFRGFiYWN0eGlUQ2JXMFB6dDZPYWpVZldEcG4xTjBRZnJteUYzNUVMVkxmeHZPVml6UVVfZmlmcVAxV0FuX0ZXWHNyQ0pCR3NYSi1oRURzakpHc0RDY3h5MU4tcVE?oc=5",
+    "published": "2026-12-24T18:29:07+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/reza-shahrabi-farhani-nuclear-program",
+    "published": "2026-12-24T09:59:51+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XeDRSa3UxRFhoRUpHUEJMbGpvWUVEODFLczkyVWp1Mlo0SE1WbUNJZkpuQks3Z0w4TW5TVnIxRG1uZFk1VV8tQ0l6UQ?oc=5",
+    "published": "2026-12-24T07:42:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BdVpFYnZQV2dPTUdwd1h3NUhsRUNIUWlNNzl3YXJESllXOEhSZWJKR0xWcVNONkx2d0V6aXVqb2VNTk9QeEtfdTlvOC1ucjJCRmlHZkZ5RmdNNDJsZ3VuREQ2dFlNTDBxQ2JLNA?oc=5",
+    "published": "2026-12-24T00:05:37+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-netanyahu-condemns-violence-calls-for-rally",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-netanyahu-condemns-violence-calls-for-rally.html",
+  "title": "נתניהו גינה אלימות בהפגנות וקרא לציבור להתכנס לפינת בגין-קפלן",
+  "tag": "פוליטיקה · הפגנות",
+  "entities": [
+   "בנימין נתניהו",
+   "איזנקוט",
+   "פינת בגין-קפלן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "ראש האופוזיציה בנימין נתניהו גינה אלימות בהפגנות וקרא לתומכיו להתכנס במוצאי שבת לפינת בגין-קפלן. הוא הדגיש כי תומכיו לא ירימו יד על אף אחד, יהודי או ערבי.",
+  "frames": {
+   "left": "דבר דיווחה כי נתניהו קרא לתומכיו להתכנס לפינת בגין-קפלן וכינה את אירועי האלימות בהפגנות הימין כ'קריעה של העם', תוך שהוא מטיח ביקורת באיזנקוט.",
+   "right": "סרוגים דיווחו כי נתניהו הבהיר שמי שפועל באלימות אינו חלק מהמחנה שלו, וכי אסור לתקוף אדם בגלל זהותו. הוא גם הדגיש שלא יצעקו 'מוות לערבים'."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/714894/",
+    "published": "2026-12-24T16:25:05+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96STlZcElic0p4NURsYVI2dzY0OWQwVUNabTJaVXhTcmJOeHFkYmpLT29mX29jQUY3YlNWdHR3MDJoc1pzY3Z6ZlJLUnFLdjd4ZmloQnd2UERIR2hPOVdQZXVwdmdaaDhRTFBNMnBCd3c?oc=5",
+    "published": "2026-12-24T16:50:35+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNXVXMWFKUEVOTHg0dWthZjBoRXFNLXotNzVkVkdTZWxBY3B2U25qQWotLUlLYjdpaGlZRGVPQkF4MG56N2kxOG9Md0I2M0hkTEpLT1NWWUVucDQwMzFSRW9oN0FqX2lXUXl5RTJ3?oc=5",
+    "published": "2026-12-24T07:32:57+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019957-נתניהו-מבהיר-מי-שפועל-באלימות-הוא-לא-חלק",
+    "published": "2026-12-24T16:30:59+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-iran-incites-protests-israel",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-iran-incites-protests-israel.html",
+  "title": "שב\"כ: איראן פועלת להסתה ולהגברת הקיטוב סביב המחאות",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "שב\"כ",
+   "איראן",
+   "ישראל"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "שירות הביטחון הכללי (שבשכ) הזהיר כי גורמים איראניים פועלים להסתה ולניצול של אזרחים ישראלים סביב המחאות. השבכ מזהירים מפני תכנים מסיתים המופצים ברשת, וייתכן שהגורמים האיראניים אף ניסו לפנות לאזרחי ישראל באופן אישי.",
+  "frames": {
+   "left": "",
+   "right": "השב\"כ מתייחס למחאות כאל 'מחאת ימין'."
+  },
+  "sources": [
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SS3NuRXZXa2c5Wk9BZzZlTXgwdHJ3VjI0bmNoaW53Z2pOak43azBiV0xhX0dfOWt4anRYN04xNnZmYW9oT3FYaF9JWC1pZ2toMURCSVZFSkZ5YXplMUxVWlJGdnF2V2ZEczRZellKc0Q?oc=5",
+    "published": "2026-12-24T14:57:10+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/shin-bet-iran-covertly-fueling-social-polarization",
+    "published": "2026-12-24T14:54:40+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019947-השבכ-באזהרה-דרמטית-איראן-פועלת-להסתה",
+    "published": "2026-12-24T14:55:55+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22135813",
+    "published": "2026-12-24T14:52:34+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-liberman-netanyahu-iranian-revolutionary-guards",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-liberman-netanyahu-iranian-revolutionary-guards.html",
+  "title": "ליברמן השווה בין נתניהו למשמרות המהפכה האיראניים בעקבות הודעת שב\"כ",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "אביגדור ליברמן",
+   "בנימין נתניהו",
+   "שב\"כ",
+   "משמרות המהפכה האיראניים",
+   "ח״כ אחמד טיבי",
+   "ליכוד"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "השבכ מסר כי גורמים איראניים מנסים לנצל מחאות בישראל. שר הביטחון אביגדור ליברמן השווה בין ראש האופוזיציה בנימין נתניהו למשמרות המהפכה האיראניים בעקבות הודעת שבכ. בליכוד השיבו לליברמן: \"עדיף שישתוק\".",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין טוענים כי בליברמן יש חלק בחגיגות של ח״כ אחמד טיבי בטייבה בעקבות אירועים שכללו רעולי פנים ודגלי פלסטין."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-24",
+    "published": "2026-12-24T19:53:01+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hj8vreozme",
+    "published": "2026-12-24T19:50:47+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402255",
+    "published": "2026-12-24T19:47:46+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22137515",
+    "published": "2026-12-24T20:40:24+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019974-נתניהו-מגיב-להשוואה-של-ליברמן-עדיף",
+    "published": "2026-12-24T20:08:23+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24-protest-against-tibi-iranian-link",
+  "date": "2026-12-24",
+  "url": "https://pozitsia.co.il/story/2026-12-24-protest-against-tibi-iranian-link.html",
+  "title": "הפגנה מתוכננת מול ביתו של טיבי: שב\"כ בודק קשר איראני",
+  "tag": "פוליטי · טייבה",
+  "entities": [
+   "אחמד טיבי",
+   "מרדכי דוד",
+   "לה פמיליה",
+   "שב\"כ",
+   "טייבה",
+   "גדי איזנקוט"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "התקיימה הפגנה מתוכננת מול ביתו של חבר הכנסת אחמד טיבי במחאה על מינויו ליור ועדת הבריאות. שבכ בודק קשר אפשרי להתססה איראנית בקריאות שהופצו ברשתות בנוגע להפגנה.",
+  "frames": {
+   "left": "",
+   "right": "המקורות מציינים כי ערבים בטייבה מתגודדים מול ביתו של ח\"כ טיבי, וכי המשטרה מונעת כניסה לטייבה. כמו כן, מוזכרת התנגדות מימין למינוי טיבי."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1iw00yi11xe",
+    "published": "2026-12-24T19:21:27+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967593",
+    "published": "2026-12-24T10:10:11+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/police-probe-iran-link-tibi-protest-calls",
+    "published": "2026-12-24T18:04:10+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyZ2h6SFFOaUtlaHJLSlNWZFBSb0swN1Y5Nkc0RlhOOUd2bGFRRG40YUlkOUtGQTdvcHZyalNTcDRiVi1Fd1JfTnd4cw?oc=5",
+    "published": "2026-12-24T18:33:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019961-איפה-המשטרה-ערבים-בטייבה-מכינים-מארב",
+    "published": "2026-12-24T16:54:03+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-24-ukraine-russia-christmas-truce-begins",
   "date": "2026-12-24",
   "url": "https://pozitsia.co.il/story/2026-12-24-ukraine-russia-christmas-truce-begins.html",
@@ -68,7 +331,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 0,
+   "center": 1,
    "right": 2
   },
   "summary": "שר הביטחון אביגדור ליברמן חתם על צווי תפיסה נגד 53 ארנקים דיגיטליים המקושרים למשמרות המהפכה באיראן, חיזבאללה וארגוני טרור ברצועת עזה. הכספים שימשו לרכישת אמצעי לחימה ולמימון הברחות, והיקף הכספים מוערך בכ-20 מיליון שקל.",
@@ -94,6 +357,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2793036/",
     "published": "2026-12-24T07:41:12+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1401922",
+    "published": "2026-12-24T07:10:22+00:00"
    }
   ]
  },
@@ -113,8 +382,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 1
+   "center": 5,
+   "right": 5
   },
   "summary": "הערב (יום חמישי) יתקיימו הפגנות נגד הממשלה בעשרות מוקדים ברחבי הארץ, ביניהם תל אביב וירושלים. שב\"כ בודק חשד לפעילות איראנית להסתתה לאלימות בהפגנות.",
   "frames": {
@@ -151,6 +420,42 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22131737",
     "published": "2026-12-24T08:05:56+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrVWxLMXRaamFnQnhoenJjQmlodHA1aFdWM053TFZJVlNUcXFXVkhGOHJIZHRlUWZWMEdYTzBTNU1WV1NYaV9lQmVsYw",
+    "published": "2026-12-24T18:03:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SaGJYSG9OekM1SlVxUVlmVVY4cnVDdjgwbHo0OGg2R3BPYkhwdlpWU1Y3VWlLZzNoS2FUVDRMUy1zM29oRUVJQVpHT3kzQW14YTBDSFd4UDktTFB0YjJvbGtnX0h0QQ",
+    "published": "2026-12-24T15:16:35+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019963-חסימות-כבישים-בעשרות-מוקדים-הימין-פותח",
+    "published": "2026-12-24T17:09:13+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBodDFpSUVQbmIzeHE3X29TaEdkWmtjem8yU29sMFlURVdtOG1DVFhOcXQ4NmRHbVB2S29CczNPMm5acW5pWnFURUhsZUxYUzF4Wm1VMnNkbDMyNXFUX0dPSFdEYnpCUnQ4MUp0aEE5R3o",
+    "published": "2026-12-24T17:20:55+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402213",
+    "published": "2026-12-24T18:07:05+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/shin-bet-iran-incitement-protests",
+    "published": "2026-12-24T15:01:53+00:00"
    }
   ]
  },
@@ -242,7 +547,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "בני הזוג רפאל וללה גולייב מלוד הורשעו בבית המשפט המחוזי מרכז בעבירות נגד ביטחון המדינה. הפרקליטות תדרוש לגזור על רפאל 17 שנות מאסר בפועל, ובת זוגו ללה גולייב צפויה להיות מגורשת מישראל.",
   "frames": {
@@ -291,6 +596,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019901-בני-זוג-הורשעו-בריגול-עבור-איראן-זה",
     "published": "2026-12-24T10:39:30+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCNHQwY05weTZKMnhUZi1RU0gxdmNFMHlnYmhzdjJuLUhzODYydnRFbExxZUN2dUFZWUR2NUx5STBBZnA2czdKbk5CQQ",
+    "published": "2026-12-24T10:50:00+00:00"
    }
   ]
  },
@@ -311,7 +622,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 4,
+   "center": 5,
    "right": 3
   },
   "summary": "הפסקת אש בין רוסיה לאוקראינה נכנסה לתוקף לרגל חג המולד, ותמשך עד ה-26 בדצמבר. ההפוגה היא חלק משלוש הפסקות אש מתוכננות בנות 48 שעות. לפחות 17 בני אדם נהרגו בתקיפות רוסיות ברחבי אוקראינה שעות לפני כניסת ההפוגה לתוקף.",
@@ -367,6 +678,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2792973/",
     "published": "2026-12-24T07:26:46+00:00"
+   },
+   {
+    "outlet": "sky",
+    "lean": "center",
+    "link": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
+    "published": "2026-12-23T22:56:00+00:00"
    }
   ]
  },
@@ -386,7 +703,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 3
   },
@@ -419,6 +736,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02MXhtWGJCc3pxdnlIVzhIakhvUU9kZnprbWI2eVlqekpmY2FjMjNlbDBqQnQtQjV6VC1oS295WkFvZjRocjRnNTBiSQ",
     "published": "2026-12-24T05:39:00+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnFKaGJXRGRkamQxVVFpMG1xd1dhc2xQMWJwdFluMGtMemktY29MNFBkWEZMd0M2RWNBRlAzdE5yM1FPOWhGWTZZSzdKQV81a0g3akE4S3BPYndtYTNyYTNBcEVrQ2ZIM2ZjS2stS0I0VHFJVW94Mk53QVZxMmpsWjFVcTBWOVZzaHFzN0ZneGdWR2hmR3RKVkpWak5QbmVyNi1IMWlJYw",
+    "published": "2026-12-24T13:48:00+00:00"
    }
   ]
  },
@@ -640,7 +963,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 2
+   "right": 3
   },
   "summary": "ספרד לא תיקח חלק באירוויזיון 2027 שיתקיים בבורגס, במאי. זו השנה השנייה ברציפות שהמדינה תחרים את התחרות כמחאה על השתתפות ישראל. הולנד הודיעה באוקטובר כי גם היא תיעדר מהתחרות.",
   "frames": {
@@ -689,6 +1012,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019908-אחרי-פרישת-ספרד-מדינה-נוספת-לא-תשתתף",
     "published": "2026-12-24T11:03:04+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/culture/music/article/22133121",
+    "published": "2026-12-24T10:49:02+00:00"
    }
   ]
  },
@@ -709,7 +1038,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 5,
+   "center": 6,
    "right": 4
   },
   "summary": "תושב קריית אתא, בן 32, נעצר בחודש אוקטובר בעקבות איומים על ראש הממשלה גדי איזנקוט. הוא שוחרר ולאחר מכן נעצר שוב בתחילת החודש לאחר התבטאויות נוספות לפיהן כיוון לרצח איזנקוט. הפרקליטות הגישה הצהרת תובע לקראת הגשת כתב אישום.",
@@ -777,6 +1106,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/criminal/indictment-kiryat-ata-man-threatened-eisenkot",
     "published": "2026-12-23T11:13:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hktzv00qzxx",
+    "published": "2026-12-24T11:13:02+00:00"
    }
   ]
  },
@@ -796,7 +1131,7 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 3,
    "right": 4
   },
@@ -847,6 +1182,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiVkhTdG9iM1dmZjhfZlkzcHBCZTRpcHpKVXJNSEgzaE1tOERoSW9WZDBNcC1rNlFIVkJCSnFTeXVicWRmdEE5UjZkQQ",
     "published": "2026-12-23T19:50:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a212-da91-afeb-ea9f58b80000",
+    "published": "2026-12-23T09:24:13+00:00"
    }
   ]
  },
@@ -868,7 +1209,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 4
+   "right": 7
   },
   "summary": "קבוצת עזריאלי מתנגדת לקיום נאומו של יור האופוזיציה, בנימין נתניהו, ממרפסת במגדלי עזריאלי במוצאי שבת. אריק שטילמן, מנכל ראפיד ובעליהּ המעשית של החברה, טוען כי קיבל אישור לנאום בעוד שעזריאלי טוענת שלא ניתן היה לאשר שימוש פוליטי במרפסת.",
   "frames": {
@@ -923,6 +1264,24 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/local/dana-azrieli-netanyahu-rapyd-balcony-speech",
     "published": "2026-12-24T11:09:15+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HLVJ4YWVOS2NlckVzQWcwdTN6Nnk1UUFselNFRk5DMFV0RndZNGw2eTZHbjVsei1CaVBpVHh3ZGtmampSN1NDeEpoMA?oc=5",
+    "published": "2026-12-24T12:21:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/woman-blocks-netanyahu-balcony-speech-breaks",
+    "published": "2026-12-24T12:02:52+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019913-דנה-עזריאלי-בתגובה-ראשונה-לסערה-סביבה",
+    "published": "2026-12-24T11:26:44+00:00"
    }
   ]
  },

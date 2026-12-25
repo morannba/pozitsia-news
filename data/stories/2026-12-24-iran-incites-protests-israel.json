@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-24-iran-incites-protests-israel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-24",
+  "created": "2026-12-25T11:20",
+  "title": "שב\"כ: איראן פועלת להסתה ולהגברת הקיטוב סביב המחאות",
+  "tag": "פוליטי · ביטחון",
+  "arena": "ישראל",
+  "summary_center": "שירות הביטחון הכללי (שבשכ) הזהיר כי גורמים איראניים פועלים להסתה ולניצול של אזרחים ישראלים סביב המחאות. השבכ מזהירים מפני תכנים מסיתים המופצים ברשת, וייתכן שהגורמים האיראניים אף ניסו לפנות לאזרחי ישראל באופן אישי.",
+  "summary_left": "",
+  "summary_right": "השב\"כ מתייחס למחאות כאל 'מחאת ימין'.",
+  "summary_center_frame": "מקורות המרכז מדווחים על הודעה חריגה של שב”כ. השירות מציין כי זיהוי מאמצים גוברים מצד איראן להסתה ולניצול המחאות.",
+  "common": "כל המקורות מסכימים ששב\"כ מזהיר מפני פעילות איראנית סביב המחאה בישראל, ומזהירים מהפצת תוענים מסיתים ברשת",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "שב\"כ",
+    "איראן",
+    "ישראל"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/21/afb10ae0-fd81-11f1-ad99-b3f49a0be909__h4000_w6000.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/shin-bet-iran-covertly-fueling-social-polarization"
+  },
+  "sources": [
+    {
+      "source": "n13",
+      "title": "שב\"כ: איראן פועלת בחשאי להסתה והגברת הקיטוב סביב המחאות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SS3NuRXZXa2c5Wk9BZzZlTXgwdHJ3VjI0bmNoaW53Z2pOak43azBiV0xhX0dfOWt4anRYN04xNnZmYW9oT3FYaF9JWC1pZ2toMURCSVZFSkZ5YXplMUxVWlJGdnF2V2ZEczRZellKc0Q?oc=5",
+      "author": "",
+      "published": "2026-12-24T14:57:10+00:00",
+      "angle": "חדשות 13 מדווח על כך ש'גורמים אירנים פועלים בחשאי להסתה ולהגברת הקיטוב סביב המחאות'.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "השב\"כ בהודעה חריגה: איראן פועלת בחשאי להגברת הקיטוב החברתי סביב מחאות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/shin-bet-iran-covertly-fueling-social-polarization",
+      "author": "i24NEWS",
+      "published": "2026-12-24T14:54:40+00:00",
+      "angle": "i24NEWS מדווח על כך ש'גורמים איראניים הפעילו לניצול של אזרחים ישראלים'.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "השב\"כ באזהרה דרמטית: \"איראן פועלת להסתה ואלימות סביב המחאות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019947-השבכ-באזהרה-דרמטית-איראן-פועלת-להסתה",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-24T14:55:55+00:00",
+      "angle": "סרוגים מתייחסות למחאה כאל 'מחאת ימין' ומתארת את האזהרה של השבש”ך כאזהרת דרמטית.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "שב\"כ בהודעה חריגה: איראן פעילה בהגברת הקיטוב סביב המחאות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22135813",
+      "author": "לילך שובל",
+      "published": "2026-12-24T14:52:34+00:00",
+      "angle": "ישראל היום מתייחסות למחאה כאל 'מחאת ימין' ומציין כי האזהרה של השבש”ך מגיעה יומיים לפני הפגנת הימין המתוכננת בתל אביב.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-25T11:28",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "שירות הביטחון הכללי (שבשכ) הזהיר כי גורמים איראניים פועלים להסתה ולניצול של אזרחים ישראלים סביב המחאות.",
+        "detail": "המשפט מזכיר 'ניצול של אזרחים ישראלים', דבר שלא מופיע בכל הכתבות."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-25T12:40",
+  "auto": true
+}
