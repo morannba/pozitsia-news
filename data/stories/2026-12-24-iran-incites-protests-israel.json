@@ -21,12 +21,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -78,6 +78,28 @@
       "published": "2026-12-24T14:52:34+00:00",
       "angle": "ישראל היום מתייחסות למחאה כאל 'מחאת ימין' ומציין כי האזהרה של השבש”ך מגיעה יומיים לפני הפגנת הימין המתוכננת בתל אביב.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "שב״כ מזהיר: איראן מנסה לנצל את המחאות בישראל לליבוי אלימות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZWTV5dHkwLVZkekpkd2s2MDVxVnJBVzV0UldMdnZCTGlfbmJsb0E3N0RQUHdpQlJFSHZXYnRZcjBTUWxTQnRxRmxGVQ",
+      "author": "",
+      "published": "2026-12-24T14:57:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "השב\"כ מזהיר: איראן מנסה לגרור מפגינים בישראל למעשי אלימות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOaHh3bVI1YXVVb1RtYzhLLVNWdTVFYWlKRDRPclFJN2IxSG5FUTdDODQ3ZEM5b2t4eWZYRkczY1RCeGduSFByVlBVV3R4eTNZMlVlWDdKTnYzZ3g0dkVZYlY1VGQxQVMyeFE",
+      "author": "",
+      "published": "2026-12-24T13:10:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -94,5 +116,7 @@
     "open": 1
   },
   "published_at": "2026-12-25T12:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-25T19:01",
+  "backfilled_at": "2026-12-25T19:01"
 }

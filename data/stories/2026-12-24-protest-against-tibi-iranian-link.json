@@ -24,12 +24,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 60,
-    "r": 40,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -92,6 +92,28 @@
       "published": "2026-12-24T16:54:03+00:00",
       "angle": "סרוגים מתמקד בהכנות של ערבים בטייבה למארב למפגינים יהודים ומתאר את האירוע כהתנגדות למינוי טיבי.",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "השב\"כ חוקר מעורבות איראנית בשיחות מזויפות לעידוד מחאה מחוץ לביתו של חבר הכנסת טיבי",
+      "title_orig": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-919333",
+      "author": "",
+      "published": "2026-12-24T23:01:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "השין בט חוקרת האם איראן עודדה מחאה מחוץ לביתו של טיבי",
+      "title_orig": "Shin Bet investigates whether Iran promoted protest outside Tibi's home",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701468",
+      "author": "",
+      "published": "2026-12-25T01:16:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -108,5 +130,7 @@
     "open": 1
   },
   "published_at": "2026-12-25T12:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-25T19:00",
+  "backfilled_at": "2026-12-25T19:00"
 }

@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-25-izinkot-netanyahu-security-update-trump",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-25",
+  "created": "2026-12-25T22:07",
+  "title": "איזנקוט ונתניהו נפגשו לפגישת עדכון ביטחוני לאחר פגישה עם טראמפ",
+  "tag": "ביטחון · יחסים בין לאומיים",
+  "arena": "ישראל",
+  "summary_center": "ראש האופוזיציה בנימין נתניהו ושר הביטחון גדי איזנקוט נפגשו היום לפגישת עדכון ביטחוני שנמשכה כשעה וחצי. הפגישה התקיימה לאחר פגישתו של איזנקוט עם הנשיא טראמפ בארצות הברית, והיא נערכה בנוכחות המזכיר הצבאי.",
+  "summary_left": "הפגישה עסקה בעדכון על תוכניות לתקיפה באיראן ובהבהרות לגבי הסיוע הביטחוני האמריקני, לאחר שאיזנקוט הציג בפני טראמפ את עמדתו בנושא.",
+  "summary_right": "השיחה התמקדה בסוגיות ביטחוניות ולא עסקה בנושאים פוליטיים, תוך התייחסות לעתיד הסיוע הביטחוני האמריקני ולחידוש השיחות עם סוריה. טראמפ חזר וטען כי ישראל אינה זקוקה לו עוד.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: הפגישה התמקדה בסוגיות ביטחוניות וכללה דיון בעתיד הסיוע הביטחוני האמריקני והמשך השיחות עם סוריה.",
+  "common": "הפגישה נערכה בנוכחות המזכיר הצבאי, ונמשכה כשעה וחצי.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "בנימין נתניהו",
+    "דונלד טראמפ",
+    "המזכיר הצבאי",
+    "ארה\"ב",
+    "ישראל"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 17,
+    "c": 33,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/10/2410_elections-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/715068/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "לראשונה מאז השבעת הממשלה: איזנקוט ונתניהו נועדו לפגישת עדכון מדיני-ביטחוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715068/",
+      "author": "",
+      "published": "2026-12-25T10:42:43+00:00",
+      "angle": "הכתבה מתמקדת בעובדה שהפגישה התקיימה לאחר עימות פומבי על תוכניות לתקיפה באיראן.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "אחרי הפסגה בארה\"ב: איזנקוט ונתניהו נועדו לפגישת עדכון ביטחוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90bTA4aUpTaEVSY0dvQ2lzXzlUcUNmQ1c4VWlrMVlteHd5Wl9Kb3RBdGJZRWdiN2NyY2VIajhpM2hCUTdKakZKckhvaFVDRzVVa0RIRS1ONUVnVHZoeWFkWEdIQmxaYUpSeUw2dXpWbUE1N0hPaGc?oc=5",
+      "author": "",
+      "published": "2026-12-25T10:25:38+00:00",
+      "angle": "הכתבה מתארת את הפגישה כאירוע שגרתי לאחר פגישה עם טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט ונתניהו נפגשו במשך שעה וחצי בנוכחות המזכיר הצבאי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/syotthowxx",
+      "author": "",
+      "published": "2026-12-25T10:13:16+00:00",
+      "angle": "הכתבה מדגישה את הצורך של איזנקוט לברר עם נתניהו מה סוכם מול הבית הלבן בנושא הסיוע הביטחוני.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "במשך שעה וחצי: איזנקוט ונתניהו נפגשו לעדכון ביטחוני - איראן במוקד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22140341",
+      "author": "אילי זילברברג",
+      "published": "2026-12-25T10:20:11+00:00",
+      "angle": "הכתבה מתמקדת בסוגיות הביטחוניות שעלו בפגישה עם טראמפ, כולל עתיד הסיוע הביטחוני האמריקני וחידוש השיחות עם סוריה.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "בתום שעה וחצי: הסתיימה פגישת העדכון של איזנקוט ונתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003183/",
+      "author": "דסק C14",
+      "published": "2026-12-25T10:01:19+00:00",
+      "angle": "הכתבה מתארת את הפגישה כ'חריגה' ומציינת שהיא עשויה להעיד על חשיבות הנושאים שעמדו על סדר היום.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "לאחר הפגישה עם הנשיא טראמפ: רה\"מ איזנקוט הזמין את ראש האופוזיציה נתניהו לעדכון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45Mm41QjV0d0FvVTk3Sjl5akhsTHN0ckRrYm9CUzJ5UXZNQ3lGaEdnYl81LW5Ka1hmOGJoYUhReEVwQ05SWWlhVnRGcw?oc=5",
+      "author": "",
+      "published": "2026-12-24T15:12:00+00:00",
+      "angle": "הכתבה מתארת את הפגישה כתוצאה מהפגישה עם טראמפ.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-25T22:07",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-25T23:15",
+  "auto": true
+}

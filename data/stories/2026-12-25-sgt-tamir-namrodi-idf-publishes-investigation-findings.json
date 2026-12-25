@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-25-sgt-tamir-namrodi-idf-publishes-investigation-findings",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-25",
+  "created": "2026-12-25T19:59",
+  "title": "סמר תמיר נמרודי: צהל פרסם ממצאי תחקיר בנוגע לתקיפה שבה נפטר",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "תמיר נמרודי, סמל ראשון בדרגת לוחם צהל שנחטף ב-7 באוקטובר מבסיס מתק בעזה, נפטר כתוצאה מתקיפה אווירית של הצבא שהתרחשה בשטח הרצועה בתאריך 9 באוקטובר. ממצאי התחקיר הוצגו למשפחת נמרודי.",
+  "summary_left": "המקורות מציינים כי התקיפה הייתה חלק מגל תקיפות רחבות היקף ברצועת עזה לפני שהיה ביד הצבא מידע על קיומם של חטופים ועל זהויותיהם. הרמטכ\"ל הגדיר את האירוע כ'אירוע קשה וטראגי'.",
+  "summary_right": "המקורות מדגישים כי סמל ראשון תמיר נמרודי היד, נפטר יומיים לאחר שנחטף בחיים לעזה. הרמטכל קבע: “אירוע קשה וטראגי שאירע בימים הראשונים למלחמה”.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות.",
+  "common": "כל המקורות מדווחים על כך שתמיר נמרודי נפטר כתוצאה מתקיפה אווירית של צה\"ל יומיים לאחר שנחטף בעזה. ממצאי התחקיר הוצגו למשפחה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "תמיר נמרודי",
+    "צה\"ל",
+    "הרצועה",
+    "חיל האוויר",
+    "בסיס מת״ק עזה",
+    "אלוף יניב עשור"
+  ],
+  "disagreement": 1,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/BeFunky-collage13459-1-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/715010/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "תחקיר צה\"ל: סמ\"ר תמיר נמרודי נהרג בסבירות גבוהה בתקיפה של חיל האוויר יומיים לאחר חטיפתו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715010/",
+      "author": "",
+      "published": "2026-12-25T07:00:48+00:00",
+      "angle": "דבר מדווח על התקיפה שהתרחשה יומיים לאחר החטיפה ועל כך שבצה\"ל לא היה מידע.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "תחקיר צה\"ל על מות תמיר נמרודי: נהרג כנראה מתקיפה אווירית יומיים אחרי שנחטף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-25/ty-article/.premium/000001a2-abcc-da8c-a9e3-fbfe85810000",
+      "author": "בר פלג",
+      "published": "2026-12-25T06:03:57+00:00",
+      "angle": "'הארץ' מתייחס לאירוע כאל 'טראגי'.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "דובר צה\"ל: סיכום תחקיר נסיבות מותו של סמל-ראשון תמיר נמרודי ז\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402305",
+      "author": "",
+      "published": "2026-12-25T06:11:50+00:00",
+      "angle": "מעריב מספק סיכום של התחקיר.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "נחטף בחיים, ונהרג מתקיפת צה\"ל | הושלם תחקיר מותו של סמ\"ר תמיר נמרודי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sjzxvyi11me",
+      "author": "",
+      "published": "2026-12-25T06:08:16+00:00",
+      "angle": "ynet מדגיש את גילו הצעיר של הנפטר.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "תחקיר צה\"ל קבע: תמיר נמרודי ז\"ל, שנחטף ב-7 באוקטובר, נהרג \"בסבירות גבוהה\" מאש צה\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-finds-hostage-nimrodi-killed-by-idf-fire",
+      "author": "i24NEWS",
+      "published": "2026-12-25T06:06:37+00:00",
+      "angle": "i24NEWS מציין את הסבירות הגבוהה שהתקיפה הייתה מאש צה״לית.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "תחקיר קשה ומטלטל: כך נהרג סמ\"ר תמיר נמרודי בשבי חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019976-תחקיר-קשה-ומטלטל-כך-נהרג-סמר-תמיר-נמרודי",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-25T06:30:01+00:00",
+      "angle": "סרוגים מתארים את האירוע כ'קשה ומטלטל'.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "תחקיר צה\"ל: כך נהרג תמיר נמרודי הי\"ד - יומיים בלבד אחרי שנחטף בחיים לעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/tamir-nimrodi-idf-probe-airstrike",
+      "author": "כיכר השבת",
+      "published": "2026-12-25T06:19:06+00:00",
+      "angle": "כיכר השבת מציין את העובדה שנחטף בחיים.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בסבירות גבוהה: סמ\"ר תמיר נמרודי נהרג מתקיפת צה\"ל בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwWkVwZlpLeXI0cFhDMkh3X2VwMEFEcVNVczRwT0lwNHVsckpZcW5Edy03eS02Y2lEQ1dTSUpCcTJrS3hoTTNZcUVTQQ?oc=5",
+      "author": "",
+      "published": "2026-12-25T06:11:00+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-25T20:12",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-25T23:15",
+  "auto": true
+}

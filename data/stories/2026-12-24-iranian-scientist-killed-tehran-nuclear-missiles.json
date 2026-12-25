@@ -21,12 +21,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 4
     }
   },
   "image": {
@@ -78,6 +78,39 @@
       "published": "2026-12-24T00:05:37+00:00",
       "angle": "הדיווח מתמקד בפעילותו של המנוח בתחומי הגרעין והטילים.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "גרעין, טילים ונשק כימי: פרטים חדשים נחשפו על המדען הבכיר שחוסל באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22133128",
+      "author": "",
+      "published": "2026-12-24T10:53:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "האיש שגרם לישראל לא לישון בלילה: המדען הכימי האיראני שחוסל בגיל 27",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/iranian-scientist-reza-farahani-assassinated",
+      "author": "",
+      "published": "2026-12-24T08:38:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "\"קטע שרשרת ייצור ואספקת חומר רגיש\": פרטים חדשים מחיסול המדען האיראני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyt0q4cb7l",
+      "author": "",
+      "published": "2026-12-24T08:00:08+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -94,5 +127,7 @@
     "open": 1
   },
   "published_at": "2026-12-25T12:40",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-25T19:00",
+  "backfilled_at": "2026-12-25T19:00"
 }

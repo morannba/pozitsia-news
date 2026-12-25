@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-25-teen-attempted-penetrate-ben-gurion",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-25",
+  "created": "2026-12-25T22:42",
+  "title": "נער בן 14 ניסה שוב לפרוץ לשטח האווירי של נתב\"ג",
+  "tag": "ביטחון · נמל התעופה בן גוריון",
+  "arena": "ישראל",
+  "summary_center": "נער כבן 14 ניסה הלילה לפרוץ לשטח האווירי של נתב\"ג, זאת לאחר שבשנה האחרונה כבר עלה למטוס ללא דרכון או כרטיס טיסה. צוותי הביטחון סכלו את הניסיון והעבירו אותו לגורמי הרווחה והמשטרה. האירוע הוא השלישי שבו מעורב הנער.",
+  "summary_left": "",
+  "summary_right": "כיכר השבת מדווחת כי הנער חרדי, ומתייחסת לאירועים קודמים בהם עלה למטוס ללא כרטיס טיסה או דרכון. ישראל היום מציין שהנער רצה לטוס לאביו המתגורר בחו\"ל.",
+  "summary_center_frame": "ynet וכאן חדשות מדווחות באופן עובדתי על הניסיון של הנער לפרוץ לשטח האווירי, תוך התייחסות לאירועים קודמים בהם מעורב. ישראל היום מציין כי אנשי הביטחון מכירים את הנער היטב.",
+  "common": "כל המקורות מדווחים על ניסיון של נער בן 14 לפרוץ לשטח האווירי בנתב\"ג, ועל האירועים הקודמים בהם מעורב.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "נתב\"ג",
+    "אל על",
+    "משטרת ישראל",
+    "רשות שדות התעופה"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/21/SkbxsOirwMg/SkbxsOirwMg_0_57_3000_1689_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/rjfyn2jwxg"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "נער ניסה לפרוץ לשטח האווירי בנתב\"ג; בעבר נתפס על המטוס, רגע לפני המראה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjfyn2jwxg",
+      "author": "",
+      "published": "2026-12-25T09:52:59+00:00",
+      "angle": "ynet מציג את האירוע כחלק ממסגרת של אירועים קודמים בהם מעורב הנער.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שוב: אותו נער ניסה לחדור למרחב האווירי בנתב\"ג ונעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IS01TME4tbUNCYmJBYXlJWEp3aVk5aHVnX3M1aWtwX0hhb3RVTU5hNEI0YUhZWUtWZHBCdVQwNWtVWDJOWXV5VjZaanJaUDRNbFhSWFFGaWdzX29RQW0yTFNMeTI?oc=5",
+      "author": "",
+      "published": "2026-12-25T09:39:58+00:00",
+      "angle": "כאן חדשות מדווחת באופן עובדתי על הניסיון של הנער לפרוץ לשטח האווירי.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נער חרדי בן 14 שוב ניסה לחדור לנתב\"ג - אחרי שכבר עלה בעבר למטוס בלי כרטיס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim-news/haredi-teen-ben-gurion-airport-security-breach",
+      "author": "כיכר השבת",
+      "published": "2026-12-25T10:01:58+00:00",
+      "angle": "כיכר השבת מתייחסת לנער כ'חרדי' ומדגישה את הקשר לאירועים קודמים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "אחרי שהסתנן לטיסת אל על: בן 14 ניסה לפרוץ לשטח האווירי בנתב\"ג",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22140194",
+      "author": "סהר אברהמי",
+      "published": "2026-12-25T09:44:49+00:00",
+      "angle": "ישראל היום מתמקד בכך שאנשי הביטחון מכירים את הנער ומציין שהאירוע קשור לרצונו לראות את אביו.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-25T22:58",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-25T23:15",
+  "auto": true
+}

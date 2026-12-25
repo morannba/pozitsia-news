@@ -1,5 +1,271 @@
 [
  {
+  "id": "2026-12-25-teen-attempted-penetrate-ben-gurion",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-teen-attempted-penetrate-ben-gurion.html",
+  "title": "נער בן 14 ניסה שוב לפרוץ לשטח האווירי של נתב\"ג",
+  "tag": "ביטחון · נמל התעופה בן גוריון",
+  "entities": [
+   "נתב\"ג",
+   "אל על",
+   "משטרת ישראל",
+   "רשות שדות התעופה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "נער כבן 14 ניסה הלילה לפרוץ לשטח האווירי של נתב\"ג, זאת לאחר שבשנה האחרונה כבר עלה למטוס ללא דרכון או כרטיס טיסה. צוותי הביטחון סכלו את הניסיון והעבירו אותו לגורמי הרווחה והמשטרה. האירוע הוא השלישי שבו מעורב הנער.",
+  "frames": {
+   "left": "",
+   "right": "כיכר השבת מדווחת כי הנער חרדי, ומתייחסת לאירועים קודמים בהם עלה למטוס ללא כרטיס טיסה או דרכון. ישראל היום מציין שהנער רצה לטוס לאביו המתגורר בחו\"ל."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjfyn2jwxg",
+    "published": "2026-12-25T09:52:59+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IS01TME4tbUNCYmJBYXlJWEp3aVk5aHVnX3M1aWtwX0hhb3RVTU5hNEI0YUhZWUtWZHBCdVQwNWtVWDJOWXV5VjZaanJaUDRNbFhSWFFGaWdzX29RQW0yTFNMeTI?oc=5",
+    "published": "2026-12-25T09:39:58+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/haredim-news/haredi-teen-ben-gurion-airport-security-breach",
+    "published": "2026-12-25T10:01:58+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/travel/aviation/article/22140194",
+    "published": "2026-12-25T09:44:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-izinkot-netanyahu-security-update-trump",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-izinkot-netanyahu-security-update-trump.html",
+  "title": "איזנקוט ונתניהו נפגשו לפגישת עדכון ביטחוני לאחר פגישה עם טראמפ",
+  "tag": "ביטחון · יחסים בין לאומיים",
+  "entities": [
+   "גדי איזנקוט",
+   "בנימין נתניהו",
+   "דונלד טראמפ",
+   "המזכיר הצבאי",
+   "ארה\"ב",
+   "ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "ראש האופוזיציה בנימין נתניהו ושר הביטחון גדי איזנקוט נפגשו היום לפגישת עדכון ביטחוני שנמשכה כשעה וחצי. הפגישה התקיימה לאחר פגישתו של איזנקוט עם הנשיא טראמפ בארצות הברית, והיא נערכה בנוכחות המזכיר הצבאי.",
+  "frames": {
+   "left": "הפגישה עסקה בעדכון על תוכניות לתקיפה באיראן ובהבהרות לגבי הסיוע הביטחוני האמריקני, לאחר שאיזנקוט הציג בפני טראמפ את עמדתו בנושא.",
+   "right": "השיחה התמקדה בסוגיות ביטחוניות ולא עסקה בנושאים פוליטיים, תוך התייחסות לעתיד הסיוע הביטחוני האמריקני ולחידוש השיחות עם סוריה. טראמפ חזר וטען כי ישראל אינה זקוקה לו עוד."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715068/",
+    "published": "2026-12-25T10:42:43+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90bTA4aUpTaEVSY0dvQ2lzXzlUcUNmQ1c4VWlrMVlteHd5Wl9Kb3RBdGJZRWdiN2NyY2VIajhpM2hCUTdKakZKckhvaFVDRzVVa0RIRS1ONUVnVHZoeWFkWEdIQmxaYUpSeUw2dXpWbUE1N0hPaGc?oc=5",
+    "published": "2026-12-25T10:25:38+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/syotthowxx",
+    "published": "2026-12-25T10:13:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22140341",
+    "published": "2026-12-25T10:20:11+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003183/",
+    "published": "2026-12-25T10:01:19+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45Mm41QjV0d0FvVTk3Sjl5akhsTHN0ckRrYm9CUzJ5UXZNQ3lGaEdnYl81LW5Ka1hmOGJoYUhReEVwQ05SWWlhVnRGcw?oc=5",
+    "published": "2026-12-24T15:12:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-three-hamas-militants-killed-gaza",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-three-hamas-militants-killed-gaza.html",
+  "title": "חיסול שלושה מחבלי חמאס במרכז רצועת עזה",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "צה\"ל",
+   "שב\"כ",
+   "חמאס",
+   "בארי",
+   "נוח'בה",
+   "זיאד עצאם נעים צאלחי"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 3
+  },
+  "summary": "צה\"ל ושבכ חיסלו שלושה מחבלי חמאס במרכז רצועת עזה. בין המחוסלים: ראש חוליה שפשט לקיבוץ בארי ב-7 באוקטובר, וסגן מפקד מחלקת נוח'בה שהשתתף במתקפת 7 באוקטובר. צהל טוען כי השלושה פעלו לשיקום יכולות חמאס ותכננו פיגועים תוך הפרת הסכם הפסקת האש.",
+  "frames": {
+   "left": "דבר מציין בין המחוסלים סגן מפקד מחלקת נוח'בה שהשתתף במתקפת 7 באוקטובר, ומתמקד בטענת צה\"ל לפיה השלושה פעלו לשיקום יכולות חמאס ותכננו פיגועים תוך הפרת הסכם הפסקת האש.",
+   "right": "כיכר השבת מתאר את המחוסלים כ'מחבלי הנוח'בה', ומדגיש כי הם הפרו את הסכם הפסקת האש. ישראל היום מציין במפורש שהמחבלים פשטו על בארי ועל מדינת ישראל ב-7 באוקטובר."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715015/",
+    "published": "2026-12-25T07:54:59+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkilv5sb7x",
+    "published": "2026-12-25T08:01:18+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402316",
+    "published": "2026-12-25T07:06:14+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-25",
+    "published": "2026-12-25T07:04:28+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ta09jTGc1cTJNakJCekhlX1dxWFpITV82NDJYelZFWkt1eGIxZTI0R0xkSmM2Vk5PN055Tzd5MFllLV9vTTNWSHZ5NTlDRFByTnZoMUx6VXowMTNjN2hTRzlNWDF4M3VYWFQtSlZ3?oc=5",
+    "published": "2026-12-24T23:11:46+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-shin-bet-eliminate-hamas-terrorists-gaza",
+    "published": "2026-12-25T07:27:32+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22139202",
+    "published": "2026-12-25T07:19:51+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003169/",
+    "published": "2026-12-25T07:10:55+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-sgt-tamir-namrodi-idf-publishes-investigation-findings",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-sgt-tamir-namrodi-idf-publishes-investigation-findings.html",
+  "title": "סמר תמיר נמרודי: צהל פרסם ממצאי תחקיר בנוגע לתקיפה שבה נפטר",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "תמיר נמרודי",
+   "צה\"ל",
+   "הרצועה",
+   "חיל האוויר",
+   "בסיס מת״ק עזה",
+   "אלוף יניב עשור"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "תמיר נמרודי, סמל ראשון בדרגת לוחם צהל שנחטף ב-7 באוקטובר מבסיס מתק בעזה, נפטר כתוצאה מתקיפה אווירית של הצבא שהתרחשה בשטח הרצועה בתאריך 9 באוקטובר. ממצאי התחקיר הוצגו למשפחת נמרודי.",
+  "frames": {
+   "left": "המקורות מציינים כי התקיפה הייתה חלק מגל תקיפות רחבות היקף ברצועת עזה לפני שהיה ביד הצבא מידע על קיומם של חטופים ועל זהויותיהם. הרמטכ\"ל הגדיר את האירוע כ'אירוע קשה וטראגי'.",
+   "right": "המקורות מדגישים כי סמל ראשון תמיר נמרודי היד, נפטר יומיים לאחר שנחטף בחיים לעזה. הרמטכל קבע: “אירוע קשה וטראגי שאירע בימים הראשונים למלחמה”."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715010/",
+    "published": "2026-12-25T07:00:48+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-25/ty-article/.premium/000001a2-abcc-da8c-a9e3-fbfe85810000",
+    "published": "2026-12-25T06:03:57+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402305",
+    "published": "2026-12-25T06:11:50+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sjzxvyi11me",
+    "published": "2026-12-25T06:08:16+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-probe-finds-hostage-nimrodi-killed-by-idf-fire",
+    "published": "2026-12-25T06:06:37+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019976-תחקיר-קשה-ומטלטל-כך-נהרג-סמר-תמיר-נמרודי",
+    "published": "2026-12-25T06:30:01+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/tamir-nimrodi-idf-probe-airstrike",
+    "published": "2026-12-25T06:19:06+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwWkVwZlpLeXI0cFhDMkh3X2VwMEFEcVNVczRwT0lwNHVsckpZcW5Edy03eS02Y2lEQ1dTSUpCcTJrS3hoTTNZcUVTQQ?oc=5",
+    "published": "2026-12-25T06:11:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-24-iranian-scientist-killed-tehran-nuclear-missiles",
   "date": "2026-12-24",
   "url": "https://pozitsia.co.il/story/2026-12-24-iranian-scientist-killed-tehran-nuclear-missiles.html",
@@ -13,8 +279,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 4
   },
   "summary": "מדען איראני נהרג בפיצוץ רכב ליד טהרן. לפי דיווחים, המדען עבד תחת בכיר בארגון לאנרגיה אטומית וסייע בייצור כימיקלים לטילים בליסטיים. התחקיר פורסם על ידי אתר 'איראן אינטרנשיונל'.",
   "frames": {
@@ -45,6 +311,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BdVpFYnZQV2dPTUdwd1h3NUhsRUNIUWlNNzl3YXJESllXOEhSZWJKR0xWcVNONkx2d0V6aXVqb2VNTk9QeEtfdTlvOC1ucjJCRmlHZkZ5RmdNNDJsZ3VuREQ2dFlNTDBxQ2JLNA?oc=5",
     "published": "2026-12-24T00:05:37+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22133128",
+    "published": "2026-12-24T10:53:58+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/iranian-scientist-reza-farahani-assassinated",
+    "published": "2026-12-24T08:38:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyt0q4cb7l",
+    "published": "2026-12-24T08:00:08+00:00"
    }
   ]
  },
@@ -112,7 +396,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 2
+   "right": 4
   },
   "summary": "שירות הביטחון הכללי (שבשכ) הזהיר כי גורמים איראניים פועלים להסתה ולניצול של אזרחים ישראלים סביב המחאות. השבכ מזהירים מפני תכנים מסיתים המופצים ברשת, וייתכן שהגורמים האיראניים אף ניסו לפנות לאזרחי ישראל באופן אישי.",
   "frames": {
@@ -143,6 +427,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22135813",
     "published": "2026-12-24T14:52:34+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZWTV5dHkwLVZkekpkd2s2MDVxVnJBVzV0UldMdnZCTGlfbmJsb0E3N0RQUHdpQlJFSHZXYnRZcjBTUWxTQnRxRmxGVQ",
+    "published": "2026-12-24T14:57:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOaHh3bVI1YXVVb1RtYzhLLVNWdTVFYWlKRDRPclFJN2IxSG5FUTdDODQ3ZEM5b2t4eWZYRkczY1RCeGduSFByVlBVV3R4eTNZMlVlWDdKTnYzZ3g0dkVZYlY1VGQxQVMyeFE",
+    "published": "2026-12-24T13:10:49+00:00"
    }
   ]
  },
@@ -222,7 +518,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 2
+   "right": 4
   },
   "summary": "התקיימה הפגנה מתוכננת מול ביתו של חבר הכנסת אחמד טיבי במחאה על מינויו ליור ועדת הבריאות. שבכ בודק קשר אפשרי להתססה איראנית בקריאות שהופצו ברשתות בנוגע להפגנה.",
   "frames": {
@@ -259,6 +555,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101019961-איפה-המשטרה-ערבים-בטייבה-מכינים-מארב",
     "published": "2026-12-24T16:54:03+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-919333",
+    "published": "2026-12-24T23:01:37+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701468",
+    "published": "2026-12-25T01:16:20+00:00"
    }
   ]
  },
@@ -332,7 +640,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "שר הביטחון אביגדור ליברמן חתם על צווי תפיסה נגד 53 ארנקים דיגיטליים המקושרים למשמרות המהפכה באיראן, חיזבאללה וארגוני טרור ברצועת עזה. הכספים שימשו לרכישת אמצעי לחימה ולמימון הברחות, והיקף הכספים מוערך בכ-20 מיליון שקל.",
   "frames": {
@@ -363,6 +671,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1401922",
     "published": "2026-12-24T07:10:22+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTkVQcHlmZnBkRU5fZnFEYWxoTjRYX3k5aWd5ODNuWWhvNEMyNmgyTEZLRFJEaXFRRkZDZVI4SFRnLUJsVk5VNmtheGJzNHlFc0dtek43OTNYMjg",
+    "published": "2026-12-25T09:49:45+00:00"
    }
   ]
  },
@@ -476,7 +790,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 5,
+   "center": 6,
    "right": 1
   },
   "summary": "תא\"ל קובי הלר, מפקד אוגדת איו\"ש, הודה בפני בג\"ץ בכישלון הטיפול בפשיעה הלאומנית ביהודה ושומרון. הוא אמר שהוא מתבייש, והזהיר כי צפויים חודשים אלימים עוד יותר.",
@@ -526,6 +840,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22132307",
     "published": "2026-12-24T09:30:46+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/753267/",
+    "published": "2026-12-25T10:00:03+00:00"
    }
   ]
  },
@@ -621,9 +941,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 5,
-   "right": 3
+   "right": 5
   },
   "summary": "הפסקת אש בין רוסיה לאוקראינה נכנסה לתוקף לרגל חג המולד, ותמשך עד ה-26 בדצמבר. ההפוגה היא חלק משלוש הפסקות אש מתוכננות בנות 48 שעות. לפחות 17 בני אדם נהרגו בתקיפות רוסיות ברחבי אוקראינה שעות לפני כניסת ההפוגה לתוקף.",
   "frames": {
@@ -684,6 +1004,24 @@
     "lean": "center",
     "link": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
     "published": "2026-12-23T22:56:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147762",
+    "published": "2026-12-25T01:12:06+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+    "published": "2026-12-25T11:58:39+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919339",
+    "published": "2026-12-25T00:28:39+00:00"
    }
   ]
  },
