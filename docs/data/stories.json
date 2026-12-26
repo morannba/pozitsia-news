@@ -1,5 +1,201 @@
 [
  {
+  "id": "2026-12-26-iran-uranium-russia-claims",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-iran-uranium-russia-claims.html",
+  "title": "רוסיה: לא ידוע היכן האורניום המועשר באיראן בעקבות תקיפות",
+  "tag": "ביטחון · אيران· רוסיה",
+  "entities": [
+   "מיכאל אוליאנוב",
+   "רוסיה",
+   "איראן",
+   "ארצות הברית (ארה\"ב)",
+   "ישראל",
+   "סבא”א"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "\"איש אינו יודע בוודאות היכן האורניום המועשר באיראן\", כך טען שגריר רוסי. ייתכן גם לטהראן אין מידע מלא על מצב החומר הגרעיני לאחר התקיפות, ורק לאחר ערבויות מוושינגטון וירושלים תידון חזרת פקחי סבא\"א.",
+  "frames": {
+   "left": "",
+   "right": "שגריר רוסיה מיכאל אוליאנוב טוען כי התקיפות האמריקניות והישראליות הותירו חלק ניכר מהמתקנים קבורים תחת הריסות, וייתכן שגם לטההרן אין נתונים מלאים. הוא הטיל את האחריות על ארה\"ב וישראל לאובדן השליטה והפיקוח הבינלאומי."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1lzmup11me",
+    "published": "2026-12-26T15:10:08+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794265/",
+    "published": "2026-12-26T17:14:08+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JOTN5a0ZwZEZrOXVfemlzZU9iQzhfLWI3T1lfOHM1X2JPWW5DekRlVXhFRjMzcmQ1bUd3cnFudkcwNjdQUzVPckNabw?oc=5",
+    "published": "2026-12-26T16:46:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-israel-palestinian-clash-gaza-deaths",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-israel-palestinian-clash-gaza-deaths.html",
+  "title": "עימות בין ישראל לפלסטינים: דיווח על הרוגים בעזה",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "עזה",
+   "גדי איזנקוט",
+   "צה\"ל",
+   "Hamas",
+   "Islamic Jihad",
+   "Beit Lahiya"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "התקיימו עימותים בין כוחות ישראליים לפלסטינים ברצועת עזה, בהם נהרגו מספר פלסטינים. על פי דיווחים, לפחות ארבעה פלסטינים נהרגו בירי של צה\"ל ושניים נפצעו. סך הרוגים הפלסטינים בעזה מאז ה-10 בדצמבר עומד על 78.",
+  "frames": {
+   "left": "מקורות שמאל מדווחים כי לפחות עשרה פלסטינים נהרגו בעזה מאז שבת, כאשר שני מהם לא דווחו במקומות אחרים. דיווח זה מצביע על הסלמה של העימות.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-ten-palestinians-gaza-dawn",
+    "published": "2026-12-26T17:29:43+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+    "published": "2026-12-26T18:17:40+00:00"
+   },
+   {
+    "outlet": "npr",
+    "lean": "center",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+    "published": "2026-12-26T17:13:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-idf-kills-hamas-official-gaza",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-idf-kills-hamas-official-gaza.html",
+  "title": "צה\"ל חיסל בכיר בחמאס ברצועת עזה; שבוע של תקיפות אינטנסיביות",
+  "tag": "ביטחון · ישראל–פלסטינים",
+  "entities": [
+   "לוואי אל-עוויווי (אבו באהר)",
+   "חמאס",
+   "רצועת עזה",
+   "צה\"ל",
+   "שב\"כ",
+   "יהודה ושומרון"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "צה\"ל ושב\"כ תקפו בכיר בארגון חמאס ברצועת עזה, כחלק משבוע של תקיפות אינטנסיביות שכללו חיסול כ-30 מחבלים ותקיפה של שלושה מחסני אמצעי לחימה. לפי דיווח פלסטינים היעד הוא לואי אל-עוויווי (אבו באהר) אשר חוסל, ושוחרר במסגרת עסקת שליט.",
+  "frames": {
+   "left": "",
+   "right": "התקיפה היא חלק ממבצע רחב יותר של פיקוד הדרום שמטרתו לבלום ניסיונות של חמאס לשקם את תשתיותיו ולפגוע בהבנות בשטח. הכוחות חיסלו מחובלים רבים, כולל ראש חוליה שביצעה פשיטה ב-7 באוקטובר ופעיל מרכזי במערך הכספים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bk8dod6zqe",
+    "published": "2026-12-26T17:27:09+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794281/",
+    "published": "2026-12-26T18:09:25+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MS3ZiQnpCRVVidTA3ZnltbjFCLWF4cTF6ZnU0YkZSeUhPbGk1SXZrX1BNZkJnR1RIMXdPN21JSllBc3RJRkhlcENmYw?oc=5",
+    "published": "2026-12-26T17:42:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22144487",
+    "published": "2026-12-26T17:26:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-protests-against-government-kaplan-ayalon",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-protests-against-government-kaplan-ayalon.html",
+  "title": "הפגנות נגד הממשלה: עימותים בקפלן, מדורות וזיקוקים באיילון",
+  "tag": "מדיניות · הפגנות",
+  "entities": [
+   "נתניהו",
+   "בן גביר",
+   "סמוטריץ'",
+   "גולן",
+   "צומת קפלן",
+   "איילון"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "הפגנות התקיימו במספר מקומות בישראל, כולל צומת קפלן, כרכור וירושלים. מפגינים הבעירו מדורות ושיגרו זיקוקים באיילון, בעוד המשטרה השתמשה ברימוני הלם לפזור את ההפגנה. מספר מפגינים נעצרו.",
+  "frames": {
+   "left": "הכתבות מציינות כי ראשי מפלגות הימין נתניהו, בן גביר וסמוטריץ' השתתפו בהפגנה בקפלן לצד בני משפחות שכולות. הארץ מדווחת על נאום של נתניהו בו טען המשטרה הפעילה אלימות קיצונית נגד המפגינים.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715169/",
+    "published": "2026-12-26T18:11:07+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article-live/000001a2-b32b-da91-afeb-fbbfbf150000",
+    "published": "2026-12-26T17:54:23+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OVHQySVp5THZPMzVkY3VJQ3c2UmlXbmxleUFUYTBoQ2tyNDdxcklDMkNDcS10YW1qTWR0S1Q0bFdOYW5zZG82Rm5kUDg4a2hxVEdtV1ZXeU9NRXZpN1I5elAtbWc?oc=5",
+    "published": "2026-12-26T19:49:54+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43N0NiWU9kMGJYZDJncGY3YThJSTlTVG9JbnZHRzBrNGl5N2MySF9VYW1ZT2MySHBNS19rSWFIMVZkMHBNcjBmQ3p5cGF1TlpJdVJQaURTbUZJLW5icm1LYUZyYl8zWGxMeTRPZ0NOdjI?oc=5",
+    "published": "2026-12-26T19:43:34+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-26-hezbollah-iraq-us-embassy",
   "date": "2026-12-26",
   "url": "https://pozitsia.co.il/story/2026-12-26-hezbollah-iraq-us-embassy.html",
@@ -13,9 +209,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "\"גדודי חיזבאללה\" בעיראק קראו לתושבים להתרחק משגרירות ארה״ב בבגדד. המיליציה השיעית הנתמכת על ידי איראן, הוסיפה כי הצבא העיראקי עבר לכוננות שיא.",
   "frames": {
@@ -40,6 +236,18 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2794263/",
     "published": "2026-12-26T16:15:53+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzSWp5eTlxalBRVmhOQi13bjQ5RldZQko0RU44R1JGcVg5c0xIUzVaTjRyT0otUTBnLWEtRHExN0lfbFBvRWxmdHVFQQ",
+    "published": "2026-12-26T16:46:00+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUS1jWi1oekFDNGZjRmctMTM2TmlnM1pDYTNIRWVzRXh2d25qcEE4SjNJcDExN1dDdzJMWUtEZHNrNkZ4aWRSY0N2c0Vib0h4aDdPUEh1RUUwc1BOV2JPR1pJX1hIN2p4S2tiX1pIRk56VWdiY19mcmNLLWNTY3pLenJEZ2JuVUdCSi1HTm5GTEVMNThUUmRDWC13VVRjMXB3Y1ZrU1BWb1VlUEpLYjNTa1cxVEhWSGFINjlzUTV5Sm0wbUFWRC1aRUxyNGtvZDVLdm53WDFCVF90NFFCNGhnNnZPWDllZVZ5cnpKVDhncFdwM1JnQ05wallkTlNJUEJncVFGVEJCMA",
+    "published": "2026-12-26T13:26:00+00:00"
    }
   ]
  },
@@ -59,9 +267,9 @@
   ],
   "disagreement": 0,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 1
+   "left": 1,
+   "center": 3,
+   "right": 3
   },
   "summary": "בעקבות פניית השר יאיר גולן, ראש הממשלה גדי איזנקוט יכנס מחר דיון חירום בהובלת המטה לביטחון לאומי (מל״ל) להתמודדות עם הסלמה באירועי אלימות ברחבי הארץ. בדיון ישתתפו השרים לביטחון הפנים, המשפטים והחינוך, נציגים ממערך ההסברה וראשי מערכת הביטחון. גולן הדגיש בפנייתו כי האירועים מהווים איום על ביטחון הפנים.",
   "frames": {
@@ -86,6 +294,30 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/geopolitics/article/22143936",
     "published": "2026-12-26T16:02:35+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147856",
+    "published": "2026-12-25T13:42:08+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9palVmVEh3MVl5NGYxME5ILXFORnEwSTJycDJRc2JDYnhseUhpSmlBcXZEVF93REtHZ2t3cjFGUFZrUnQwdjF6TFJsdFdYdElIYU00anhubUdLN3JDLVdPV1gzbDVrYzdyTVUteTl2WkF6X2dTREE",
+    "published": "2026-12-26T16:22:19+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715126/",
+    "published": "2026-12-25T14:30:02+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80cWZsdWtVbThEdzdpNTlTYkdWTEszS3BwaTV6MlozS3pjZGdYS2xfT2wtZ0VpeUUyZjY2eGpDZkt2U1dQOEpZZnFHdw",
+    "published": "2026-12-26T15:57:00+00:00"
    }
   ]
  },
@@ -106,8 +338,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 1
+   "center": 3,
+   "right": 2
   },
   "summary": "תומכי חיזבאלה חסמו דרכי גישה לנמל התעופה הבינלאומי רפיק אל-חרירי בביירות. הנושא מלווה בחסימות כבישים, הצתה לצמיגים והדלקת זיקוקים לעבר מטה הממשלה. לאחר הפוגה זמנית לרגל חג המולד, המחאה התחדשה.",
   "frames": {
@@ -132,6 +364,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2003206/",
     "published": "2026-12-26T16:09:23+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zV2Y3ejdEd3Q0VFEyb09lSld6aDc2dXM2TXFoUEFBWUc3SHk0LTJ4Qm1iX2NQRUtXdFF2Y2pTYk5Qb2pyWVU3OHZTZw",
+    "published": "2026-12-26T17:17:00+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+    "published": "2026-12-26T19:35:39+00:00"
    }
   ]
  },
@@ -153,7 +397,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 2
+   "right": 3
   },
   "summary": "לקראת הפגנות, נשמעו קריאות לדרוזים להגיע לרחובות. ראש הממשלה גדי איזנקוט טען כי הנושא לא עלה בביקורו בארה\"ב והאשים את מפיצי הקריאות בהפצת שקרים בניסיון ללבות מחאה ציבורית. סגן השר אבו רוקון מסר שהוא שוחח עם איזנקוט אשר אישר שלא התקיים דיון בנושא נסיגה.",
   "frames": {
@@ -178,6 +422,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1147877",
     "published": "2026-12-26T16:05:43+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUlVxcEIyeVg3MVZyRGdfLWgzcTNHQjFSc1ZJOHFEWEJweG1wWXdZdGV3eXZXR1E2ckN2bWU0YjN0SzltUWxRRzNvWQ",
+    "published": "2026-12-26T16:20:00+00:00"
    }
   ]
  },
@@ -198,7 +448,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 4
   },
   "summary": "נמרוד שפר, סגן השר לביטחון פנים, התייחס באירוע 'שבת תרבות משען' לאפשרות של שינוי ברפורמת הנשק של איתמר בן גביר. הוא ציין כי אם יתברר שהיא מסכנת את שלום הציבור, ייערכו מבצעי איסוף נשק, וכי השר לביטחון הפנים יאיר גולן בוחן מחדש מדיניות חלוקת הנשק לאזרחים. שפר הביע דאגה מהקריאות להגיע חמושים להפגנות.",
@@ -236,6 +486,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22143213",
     "published": "2026-12-26T12:59:32+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkxknlaw7g",
+    "published": "2026-12-26T16:33:57+00:00"
    }
   ]
  },
@@ -256,7 +512,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "כוחות צה\"ל חיסלו שני מחבלים שחצו את הקו הצהוב בצפון רצועת עזה. אחד המחוסלים הוא פעיל בג'יהאד האסלאמי.",
@@ -288,6 +544,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGXzZTZWE4Y0ZNOHBUVVZZVTQ5Y0tJU3hoNTE5ZmNoWUlfNGdEaGV3eXZDbmN3bXdYWTJfWndyM0l6dmVPdUxBdnlWbw",
     "published": "2026-12-24T21:33:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWks2d0pMUEg3NURIYmp3eExPOHdQRFRQTTZBbllteEU5eEZEZnpUS2hNbkRJWUNXYVVTSGZDOENxczd4NVJfSFlwbVlLZ2lxQWlfeUNDZVNtOV92QTJqbzNIRE8xNnNmQ1NKci1nWGxlcDE3bHBDQmNQXzlmUVhoY3Zn",
+    "published": "2026-12-26T10:34:57+00:00"
    }
   ]
  },
@@ -403,7 +665,7 @@
   "coverage": {
    "left": 3,
    "center": 3,
-   "right": 2
+   "right": 3
   },
   "summary": "כוחות רוסיים תקפו את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד שנמשכה 48 שעות. ראש עיריית קייב, ויטלי קליצ'קו, דיווח על פגיעה בתשתית שהביאה לניתוקי מים בחלק מהעיר. לפחות אדם אחד נהרג ו-13 אחרים נפצעו.",
   "frames": {
@@ -458,6 +720,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article/.premium/000001a2-b27b-df37-aff6-bbfb32a70000",
     "published": "2026-12-26T13:37:41+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+    "published": "2026-12-26T13:06:43+00:00"
    }
   ]
  },
@@ -478,8 +746,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 2,
-   "right": 3
+   "center": 3,
+   "right": 4
   },
   "summary": "דווח על פגישה בין ג'ארד קושנר, שליחו של טראמפ, וחליל אל-חיה, בכיר חמאס, באיסטנבול. הפגישה נועדה לדון בתוכנית 20 הנקודות של טראמפ ולוח הזמנים למסירת נשק. מועצת השלום הכחישה את הדיווח.",
   "frames": {
@@ -516,6 +784,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2003205/",
     "published": "2026-12-26T16:01:21+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdElwaVRwWVJRb09LX19aS2dsRFpjY1djOU9IRWZZVktqMV9ySWxkYXBzNXhvTjBVM1RxWEJ0X3k0TTlXbFNuZUJLT0o3cFl4aUg4QmJmZFpDWWlCbjdOaXVpRGg0NTdYeWpDNUJtWUtrRHhfblE",
+    "published": "2026-12-26T18:45:06+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ad3JibEVKQkpKclgxOWI2ZUxEaFBScllpNmlpeFZGU0s4RkNZQTJlRUJIbi1IaTRTaWVXSlVaNEZyNUgyS2NZMHhRZw",
+    "published": "2026-12-26T17:07:00+00:00"
    }
   ]
  },
@@ -537,7 +817,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 4
+   "right": 5
   },
   "summary": "מטוסי קרב פיניים יירטו טיל שיוט רוסי בשטח האווירי של המדינה ביום רביעי. נשיא פינלנד, אלכסנדר סטוב, אמר כי אין בסיס להניח שמדובר במעשה מכוון. משרד החוץ הפיני זימן את שגריר רוסיה לשיחה.",
   "frames": {
@@ -604,6 +884,12 @@
     "lean": "left",
     "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
     "published": "2026-12-25T22:54:57+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701528",
+    "published": "2026-12-26T15:56:42+00:00"
    }
   ]
  },
@@ -624,7 +910,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 4,
+   "center": 6,
    "right": 5
   },
   "summary": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת. ההפגנה אושרה בתנאים ובמסגרתה רחוב קפלן ייסגר בחלקו, וייתכן דילול תנועה בנתיבי איילון.",
@@ -692,6 +978,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yejFISHlHM0hISDNqQXFUdWo1dG1nc3U1YWdfVEw3RW55emwzVDljcUVDMHBNQjk5VV94ajNFZ29iSE5OR29ha3VVQkNNbE9ubWVCSF92enBXOUMyNWFfQ3ZOLVQ4dw",
     "published": "2026-12-24T14:10:25+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402647",
+    "published": "2026-12-26T17:59:32+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkeqssibxg",
+    "published": "2026-12-25T08:29:06+00:00"
    }
   ]
  },
@@ -777,7 +1075,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "המפכל דני לוי הנחה את גורמי המקצוע במשטרה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים, בעקבות פנייתה של יור הוועדה לביטחון לאומי מירב כהן. ההנחיה באה בתגובה לאירועי אלימות בהפגנה האחרונה בתל אביב.",
   "frames": {
@@ -838,6 +1136,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/b1fevsabme",
     "published": "2026-12-26T14:11:45+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZZGp1Z0tpcXlxcUJvQkNFSTZZNUtSczJYc3hfa2JqN0dsQURfZmtxanItS21oVEJOdXY4VTNrMVNvZU5jNElLRFhVcw",
+    "published": "2026-12-26T15:55:00+00:00"
    }
   ]
  },
@@ -1009,7 +1313,7 @@
   "coverage": {
    "left": 2,
    "center": 5,
-   "right": 7
+   "right": 8
   },
   "summary": "ראש האופוזיציה בנימין נתניהו ושר הביטחון גדי איזנקוט נפגשו היום לפגישת עדכון ביטחוני שנמשכה כשעה וחצי. הפגישה התקיימה לאחר פגישתו של איזנקוט עם הנשיא טראמפ בארצות הברית, והיא נערכה בנוכחות המזכיר הצבאי.",
   "frames": {
@@ -1100,6 +1404,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/eisenkot-trump-meeting-arab-media",
     "published": "2026-12-23T10:51:21+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353",
+    "published": "2026-12-25T10:31:12+00:00"
    }
   ]
  },
@@ -1120,8 +1430,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 4,
-   "right": 7
+   "center": 5,
+   "right": 9
   },
   "summary": "צה\"ל ושב\"כ חיסלו שלושה מחבלי חמאס במרכז רצועת עזה. בין המחוסלים: ראש חוליה שפשט לקיבוץ בארי ב-7 באוקטובר, וסגן מפקד מחלקת נוח'בה שהשתתף במתקפת 7 באוקטובר. צה\"ל טוען כי השלושה פעלו לשיקום יכולות חמאס ותכננו פיגועים תוך הפרת הסכם הפסקת האש.",
   "frames": {
@@ -1200,6 +1510,24 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/defense-news/article-919373",
     "published": "2026-12-25T19:28:31+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794281/",
+    "published": "2026-12-26T18:09:25+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020007-צהל-ושבכ-הודיעו-על-תקיפה-בעזה-זה-היעד",
+    "published": "2026-12-26T17:45:15+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85eDFBSWdQN3VBNjdaSlMzNk1sS0swSFhTNkw2dXhtUm5VSl9IXzdUNi1OSXliRlJGSUlNbzB1eTFHTVF4RVRtQnhvTU8wMDc0cTJkalZJb19GX19mdTNONmFtZ2xWT3l2WWViWXpldWJxNzJo",
+    "published": "2026-12-24T05:01:36+00:00"
    }
   ]
  },

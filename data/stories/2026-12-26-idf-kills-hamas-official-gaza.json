@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-26-idf-kills-hamas-official-gaza",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-26T22:49",
+  "title": "צה\"ל חיסל בכיר בחמאס ברצועת עזה; שבוע של תקיפות אינטנסיביות",
+  "tag": "ביטחון · ישראל–פלסטינים",
+  "arena": "עזה",
+  "summary_center": "צה\"ל ושב\"כ תקפו בכיר בארגון חמאס ברצועת עזה, כחלק משבוע של תקיפות אינטנסיביות שכללו חיסול כ-30 מחבלים ותקיפה של שלושה מחסני אמצעי לחימה. לפי דיווח פלסטינים היעד הוא לואי אל-עוויווי (אבו באהר) אשר חוסל, ושוחרר במסגרת עסקת שליט.",
+  "summary_left": "",
+  "summary_right": "התקיפה היא חלק ממבצע רחב יותר של פיקוד הדרום שמטרתו לבלום ניסיונות של חמאס לשקם את תשתיותיו ולפגוע בהבנות בשטח. הכוחות חיסלו מחובלים רבים, כולל ראש חוליה שביצעה פשיטה ב-7 באוקטובר ופעיל מרכזי במערך הכספים.",
+  "summary_center_frame": "הדיווחים מציינים כי ייתכן שהיעד היה כטבמ ואדם אחד לפחות נהרג. צהל טרם אישר את זהות היעד או תוצאת התקיפה.",
+  "common": "כל המקורות מדווחים על תקיפת בכיר בחמאס ברצועת עזה, חיסול של כ-30 מחבלים ופגיעה במחסני אמל\"ח במהלך השבוע האחרון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "לוואי אל-עוויווי (אבו באהר)",
+    "חמאס",
+    "רצועת עזה",
+    "צה\"ל",
+    "שב\"כ",
+    "יהודה ושומרון"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/26/SkttXKpZml/SkttXKpZml_0_0_951_536_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/bk8dod6zqe"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "האחראי על הכוונת פיגועים ביו\"ש: \"צה\"ל חיסל בעזה את ראש מטה הגדה בחמאס\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bk8dod6zqe",
+      "author": "",
+      "published": "2026-12-26T17:27:09+00:00",
+      "angle": "דיווח על תקיפה וחיסול, תוך ציון מספר מחבלים שנפגעו.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "צה\"ל תקף את ראש מטה הגדה בחמאס; בשבוע האחרון חוסלו כ-30 מחבלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2794281/",
+      "author": "מערכת JDN",
+      "published": "2026-12-26T18:09:25+00:00",
+      "angle": "דיווח קצר המתמקד בפעילות כוחות הביטחון.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ראש מטה הגדה הותקף בעזה; 30 מחבלים חוסלו השבוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MS3ZiQnpCRVVidTA3ZnltbjFCLWF4cTF6ZnU0YkZSeUhPbGk1SXZrX1BNZkJnR1RIMXdPN21JSllBc3RJRkhlcENmYw?oc=5",
+      "author": "",
+      "published": "2026-12-26T17:42:00+00:00",
+      "angle": "דיווח על התקיפה ועל מספר הרוגים פלסטינים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "צה\"ל תקף בעזה את ראש מטה הגדה של חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22144487",
+      "author": "לילך שובל",
+      "published": "2026-12-26T17:26:20+00:00",
+      "angle": "התייחסות לתקיפות ברצועת עזא ולחיסול בכירים בחמאס",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T22:50",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-26T22:54",
+  "auto": true
+}

@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-26-protests-against-government-kaplan-ayalon",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-26T22:44",
+  "title": "הפגנות נגד הממשלה: עימותים בקפלן, מדורות וזיקוקים באיילון",
+  "tag": "מדיניות · הפגנות",
+  "arena": "ישראל",
+  "summary_center": "הפגנות התקיימו במספר מקומות בישראל, כולל צומת קפלן, כרכור וירושלים. מפגינים הבעירו מדורות ושיגרו זיקוקים באיילון, בעוד המשטרה השתמשה ברימוני הלם לפזור את ההפגנה. מספר מפגינים נעצרו.",
+  "summary_left": "הכתבות מציינות כי ראשי מפלגות הימין נתניהו, בן גביר וסמוטריץ' השתתפו בהפגנה בקפלן לצד בני משפחות שכולות. הארץ מדווחת על נאום של נתניהו בו טען המשטרה הפעילה אלימות קיצונית נגד המפגינים.",
+  "summary_right": "",
+  "summary_center_frame": "הכתבות מתמקדות בתיאור העימותים בין מפגינים למשטרה, כולל השימוש ברימוני הלם ופיזור ההפגנה באיילון. כאן חדשות וחדשות 13 מדווחות על מדורות וזיקוקים.",
+  "common": "כל המקורות מדווחים על הפגנות נגד הממשלה, שימוש ברימוני הלם של המשטרה והצתת מדורות באיילון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "נתניהו",
+    "בן גביר",
+    "סמוטריץ'",
+    "גולן",
+    "צומת קפלן",
+    "איילון"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 50,
+    "c": 50,
+    "r": 0,
+    "count": {
+      "left": 2,
+      "center": 2,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/protest26122026-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/715169/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "הפגנות הימין: אלפי מפגינים ירדו לנתיבי איילון, הבעירו מדורות וירו זיקוקים; נהג ערבי הותקף במודיעין עילית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715169/",
+      "author": "",
+      "published": "2026-12-26T18:11:07+00:00",
+      "angle": "דבר מתמקד בהשתתפותם של ראשי ימין ובני משפחות שכולות בהפגנה.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "מאות מפגינים בנתיבי איילון יורים זיקוקים ומבעירים מדורות, המשטרה משתמשת ברימוני הלם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article-live/000001a2-b32b-da91-afeb-fbbfbf150000",
+      "author": "בר פלג",
+      "published": "2026-12-26T17:54:23+00:00",
+      "angle": "הארץ מתמקדת בטענתו של נתניהו על אלימות משטרתית.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ההפגנה נגד הממשלה בקפלן: מפגינים הבעירו מדורות באיילון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OVHQySVp5THZPMzVkY3VJQ3c2UmlXbmxleUFUYTBoQ2tyNDdxcklDMkNDcS10YW1qTWR0S1Q0bFdOYW5zZG82Rm5kUDg4a2hxVEdtV1ZXeU9NRXZpN1I5elAtbWc?oc=5",
+      "author": "",
+      "published": "2026-12-26T19:49:54+00:00",
+      "angle": "כאן חדשות מדווחת באופן עובדתי על האירועים.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "רבבות בקפלן; מדורות, זיקוקים ורימוני הלם בעימותים באיילון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43N0NiWU9kMGJYZDJncGY3YThJSTlTVG9JbnZHRzBrNGl5N2MySF9VYW1ZT2MySHBNS19rSWFIMVZkMHBNcjBmQ3p5cGF1TlpJdVJQaURTbUZJLW5icm1LYUZyYl8zWGxMeTRPZ0NOdjI?oc=5",
+      "author": "",
+      "published": "2026-12-26T19:43:34+00:00",
+      "angle": "חדשות 13 מתארת את ההפגנות כ'רבבות' ומדגישה עימותים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T22:45",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-26T22:54",
+  "auto": true
+}

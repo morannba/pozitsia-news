@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-26-israel-palestinian-clash-gaza-deaths",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-26T22:51",
+  "title": "עימות בין ישראל לפלסטינים: דיווח על הרוגים בעזה",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "התקיימו עימותים בין כוחות ישראליים לפלסטינים ברצועת עזה, בהם נהרגו מספר פלסטינים. על פי דיווחים, לפחות ארבעה פלסטינים נהרגו בירי של צה\"ל ושניים נפצעו. סך הרוגים הפלסטינים בעזה מאז ה-10 בדצמבר עומד על 78.",
+  "summary_left": "מקורות שמאל מדווחים כי לפחות עשרה פלסטינים נהרגו בעזה מאז שבת, כאשר שני מהם לא דווחו במקומות אחרים. דיווח זה מצביע על הסלמה של העימות.",
+  "summary_right": "",
+  "summary_center_frame": "מקורות המרכז מדווחים על מספר הרוגים פלסטינים ועל תגובת צה\"ל, תוך ציון ש-1,820 פלסטינים נהרגו בעזה מאז הסיום של הפסקת האש באוקטובר 2025.",
+  "common": "כל המקורות מדווחים על הרוגים פלסטיניים כתוצאה מירי או תקיפה ישראלית, ועל תגובת צה\"ל לאירוע.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "עזה",
+    "גדי איזנקוט",
+    "צה\"ל",
+    "Hamas",
+    "Islamic Jihad",
+    "Beit Lahiya"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 33,
+    "c": 67,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-ten-palestinians-gaza-dawn"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "Israeli attacks kill ten Palestinians in Gaza since dawn",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-ten-palestinians-gaza-dawn",
+      "author": "Ayse Betul Aytekin",
+      "published": "2026-12-26T17:29:43+00:00",
+      "angle": "מקור שמאל מתמקד בהסלמה של העימות ובמספר ההרוגים הגבוה.",
+      "kind": "live"
+    },
+    {
+      "source": "france24",
+      "title": "Israeli strikes on Gaza kill at least 11, including child",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "author": "FRANCE 24",
+      "published": "2026-12-26T18:17:40+00:00",
+      "angle": "מקור מרכז מציג את האירוע כחלק מההקשר הרחב יותר של העימות בין ישראל לפלסטינים.",
+      "kind": "news"
+    },
+    {
+      "source": "npr",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "author": "The Associated Press",
+      "published": "2026-12-26T17:13:16+00:00",
+      "angle": "מקור מרכז מציג את תגובת צה\"ל כפעולה הגנתית.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T22:51",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "התקיימו עימותים בין כוחות ישראליים לפלסטינים ברצועת עזה, בהם נהרגו מספר פלסטינים.",
+        "detail": "מספר פלסטינים - הכתבות מציינות מספרים שונים של הרוגים"
+      },
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "סך הרוגים הפלסטינים בעזה מאז ה-10 בדצמבר עומד על 78.",
+        "detail": "סך ההרוגים הפלסטינים בעזה מאז ה-10 בדצמבר - כתבה [2] מציינת סה\"כ של 78 הרוגים. לא מוזכר בכתבות אחרות."
+      }
+    ],
+    "open": 2
+  },
+  "published_at": "2026-12-26T22:54",
+  "auto": true
+}

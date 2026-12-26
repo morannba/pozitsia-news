@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 18,
+    "c": 37,
+    "r": 45,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -147,6 +147,17 @@
       "published": "2026-12-25T22:54:57+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "טיל רוסי מעורר דאגה באירופה: מטוס קרב פיני יצר כנגד טילים של הנחה חשודה ליד מחסן תחמושת",
+      "title_orig": "The Russian missile that has Europe worried",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701528",
+      "author": "",
+      "published": "2026-12-26T15:56:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -156,6 +167,6 @@
   },
   "published_at": "2026-12-26T10:43",
   "auto": true,
-  "updated_at": "2026-12-26T18:40",
-  "backfilled_at": "2026-12-26T18:40"
+  "updated_at": "2026-12-26T22:38",
+  "backfilled_at": "2026-12-26T22:38"
 }

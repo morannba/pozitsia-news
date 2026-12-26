@@ -24,12 +24,12 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 40,
-    "r": 60,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
-      "center": 2,
-      "right": 3
+      "center": 3,
+      "right": 4
     }
   },
   "image": {
@@ -92,6 +92,28 @@
       "published": "2026-12-26T16:01:21+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "\"שקר מוחלט\": מועצת השלום מכחישה שקושנר נפגש עם בכיר חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdElwaVRwWVJRb09LX19aS2dsRFpjY1djOU9IRWZZVktqMV9ySWxkYXBzNXhvTjBVM1RxWEJ0X3k0TTlXbFNuZUJLT0o3cFl4aUg4QmJmZFpDWWlCbjdOaXVpRGg0NTdYeWpDNUJtWUtrRHhfblE",
+      "author": "",
+      "published": "2026-12-26T18:45:06+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "במועצת השלום מכחישים: \"לא התקיימה פגישה בין קושנר לחליל אל-חיה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ad3JibEVKQkpKclgxOWI2ZUxEaFBScllpNmlpeFZGU0s4RkNZQTJlRUJIbi1IaTRTaWVXSlVaNEZyNUgyS2NZMHhRZw",
+      "author": "",
+      "published": "2026-12-26T17:07:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -101,6 +123,6 @@
   },
   "published_at": "2026-12-26T09:31",
   "auto": true,
-  "backfilled_at": "2026-12-26T18:40",
-  "updated_at": "2026-12-26T18:40"
+  "backfilled_at": "2026-12-26T22:38",
+  "updated_at": "2026-12-26T22:38"
 }

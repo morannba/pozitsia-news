@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 10,
-    "c": 40,
-    "r": 50,
+    "l": 8,
+    "c": 50,
+    "r": 42,
     "count": {
       "left": 1,
-      "center": 4,
+      "center": 6,
       "right": 5
     }
   },
@@ -147,6 +147,28 @@
       "published": "2026-12-24T14:10:25+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "ההחלטה התקבלה: המשטרה לא תמנע כניסת מפגינים רעולי פנים להפגנה בקפלן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402647",
+      "author": "",
+      "published": "2026-12-26T17:59:32+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "לקראת מוצ\"ש שלישי ברציפות של הפגנות בקפלן: אלה הכבישים שייחסמו בתל אביב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bkeqssibxg",
+      "author": "",
+      "published": "2026-12-25T08:29:06+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -156,6 +178,6 @@
   },
   "published_at": "2026-12-26T09:31",
   "auto": true,
-  "updated_at": "2026-12-26T18:40",
-  "backfilled_at": "2026-12-26T18:40"
+  "updated_at": "2026-12-26T22:38",
+  "backfilled_at": "2026-12-26T22:38"
 }

@@ -21,13 +21,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 67,
-    "r": 33,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -68,6 +68,28 @@
       "published": "2026-12-26T16:15:53+00:00",
       "angle": "הדיווח מציין התייחסות כלכלית נגד ראש הממשלה.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הסלמה בעיראק: גדודי חיזבאללה קראו לפנוי השגרירות האמריקנית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzSWp5eTlxalBRVmhOQi13bjQ5RldZQko0RU44R1JGcVg5c0xIUzVaTjRyT0otUTBnLWEtRHExN0lfbFBvRWxmdHVFQQ",
+      "author": "",
+      "published": "2026-12-26T16:46:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "מיליציה עיראקית פרו-איראנית מזהירה תושבים מפני התקרבות לשגרירות האמריקנית",
+      "title_orig": "Iran-Backed Iraqi Militia Warns Residents to Move Away From U.S. Embassy",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUS1jWi1oekFDNGZjRmctMTM2TmlnM1pDYTNIRWVzRXh2d25qcEE4SjNJcDExN1dDdzJMWUtEZHNrNkZ4aWRSY0N2c0Vib0h4aDdPUEh1RUUwc1BOV2JPR1pJX1hIN2p4S2tiX1pIRk56VWdiY19mcmNLLWNTY3pLenJEZ2JuVUdCSi1HTm5GTEVMNThUUmRDWC13VVRjMXB3Y1ZrU1BWb1VlUEpLYjNTa1cxVEhWSGFINjlzUTV5Sm0wbUFWRC1aRUxyNGtvZDVLdm53WDFCVF90NFFCNGhnNnZPWDllZVZ5cnpKVDhncFdwM1JnQ05wallkTlNJUEJncVFGVEJCMA",
+      "author": "",
+      "published": "2026-12-26T13:26:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -84,5 +106,7 @@
     "open": 1
   },
   "published_at": "2026-12-26T18:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T22:38",
+  "backfilled_at": "2026-12-26T22:38"
 }

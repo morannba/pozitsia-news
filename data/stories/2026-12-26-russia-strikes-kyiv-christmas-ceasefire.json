@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 38,
-    "c": 37,
-    "r": 25,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 3,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -125,6 +125,17 @@
       "published": "2026-12-26T13:37:41+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "מתקפת טילים בליסטיים קטלנית של רוסיה על אוּקריינה מיד לאחר סיום ההפסקה ברשת",
+      "title_orig": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+      "author": "",
+      "published": "2026-12-26T13:06:43+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -142,6 +153,6 @@
   },
   "published_at": "2026-12-26T10:43",
   "auto": true,
-  "updated_at": "2026-12-26T18:40",
-  "backfilled_at": "2026-12-26T18:40"
+  "updated_at": "2026-12-26T22:38",
+  "backfilled_at": "2026-12-26T22:38"
 }

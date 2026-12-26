@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -81,6 +81,17 @@
       "published": "2026-12-24T21:33:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה״ל: חוסלו שני מחבלים שחצו את הקו הצהוב והתקרבו לעבר הכוחות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWks2d0pMUEg3NURIYmp3eExPOHdQRFRQTTZBbllteEU5eEZEZnpUS2hNbkRJWUNXYVVTSGZDOENxczd4NVJfSFlwbVlLZ2lxQWlfeUNDZVNtOV92QTJqbzNIRE8xNnNmQ1NKci1nWGxlcDE3bHBDQmNQXzlmUVhoY3Zn",
+      "author": "",
+      "published": "2026-12-26T10:34:57+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -90,6 +101,6 @@
   },
   "published_at": "2026-12-26T14:43",
   "auto": true,
-  "updated_at": "2026-12-26T18:40",
-  "backfilled_at": "2026-12-26T18:40"
+  "updated_at": "2026-12-26T22:38",
+  "backfilled_at": "2026-12-26T22:38"
 }
