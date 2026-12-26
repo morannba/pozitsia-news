@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 41,
-    "r": 42,
+    "l": 15,
+    "c": 47,
+    "r": 38,
     "count": {
       "left": 2,
-      "center": 5,
+      "center": 6,
       "right": 5
     }
   },
@@ -169,6 +169,17 @@
       "published": "2026-12-25T00:28:39+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "wsj",
+      "title": "אוקראינים חוגגים חג המולד למרות הפסקת חשמל וטילים",
+      "title_orig": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+      "lang": "en",
+      "link": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+      "author": "",
+      "published": "2026-12-25T12:27:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -178,6 +189,6 @@
   },
   "published_at": "2026-12-24T10:40",
   "auto": true,
-  "updated_at": "2026-12-25T19:00",
-  "backfilled_at": "2026-12-25T19:00"
+  "updated_at": "2026-12-26T09:21",
+  "backfilled_at": "2026-12-26T09:21"
 }

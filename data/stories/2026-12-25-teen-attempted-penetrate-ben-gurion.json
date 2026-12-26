@@ -22,11 +22,11 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 60,
+    "r": 40,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 2
     }
   },
@@ -79,6 +79,17 @@
       "published": "2026-12-25T09:44:49+00:00",
       "angle": "ישראל היום מתמקד בכך שאנשי הביטחון מכירים את הנער ומציין שהאירוע קשור לרצונו לראות את אביו.",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "בפעם הרביעית בשנה האחרונה: נער בן 13 ניסה להסתנן לטיסה בנתב\"ג",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85djVaMTVZNWhYWEtFTFEzV1hRMi1JNHZiY042c180TjRxY1RHZ1QxcHhrN3pXYXZxS1hXMVVSa3lqY3J4c0lsVFJqM3ItMXc3SEdvZzRWZGg0dWxNaUh0SkJ5ZFA5TW9HdGwyVFZWSVY",
+      "author": "",
+      "published": "2026-12-25T21:33:50+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -87,5 +98,7 @@
     "open": 0
   },
   "published_at": "2026-12-25T23:15",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T09:20",
+  "backfilled_at": "2026-12-26T09:20"
 }

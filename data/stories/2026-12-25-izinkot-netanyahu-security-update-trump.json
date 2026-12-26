@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
+    "l": 11,
     "c": 33,
-    "r": 50,
+    "r": 56,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 3
+      "center": 3,
+      "right": 5
     }
   },
   "image": {
@@ -103,6 +103,39 @@
       "published": "2026-12-24T15:12:00+00:00",
       "angle": "הכתבה מתארת את הפגישה כתוצאה מהפגישה עם טראמפ.",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אחרי הפסגה עם טראמפ: איזנקוט ונתניהו נפגשו לעדכון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RMFdoUUVFRXY3WTJxbUdQOUc2Q0I1LVk0NzhoUkY0SkNsbXU4WEx3TTRQdTMyR01SeTJBYl9UWm5ZY2xVbzJsUTBmNnBEa0VRUzVNcGV2UnZpakZnajBHcUhwV2VIOFNyaE10RlhRMlIxc1A5NWc",
+      "author": "",
+      "published": "2026-12-25T18:07:36+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי הפגישה עם טראמפ: איזנקוט הזמין את נתניהו לפגישת עדכון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019953-אחרי-הפגישה-עם-טראמפ-איזנקוט-הזמין-את",
+      "author": "",
+      "published": "2026-12-24T15:18:23+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "לאחר הביקור בארה\"ב: איזנקוט נפגש עם יו\"ר האופוזיציה נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/flashes/2794184/",
+      "author": "",
+      "published": "2026-12-25T10:20:32+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -111,5 +144,7 @@
     "open": 0
   },
   "published_at": "2026-12-25T23:15",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T09:20",
+  "backfilled_at": "2026-12-26T09:20"
 }

@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-26-kushner-hamas-meeting-istanbul-report-denied",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-26T09:29",
+  "title": "דיווח סותר על פגישה בין קושנר לבכיר חמאס באיסטנבול",
+  "tag": "פוליטיקה · ישראל–פלסטינים",
+  "arena": "עזה",
+  "summary_center": "דווח על פגישה בין ג'ארד קושנר, שליחו של טראמפ, וחליל אל-חיה, בכיר חמאס, באיסטנבול. הפגישה נועדה לדון בתוכנית 20 הנקודות של טראמפ ולוח הזמנים למסירת נשק. מועצת השלום הכחישה את הדיווח.",
+  "summary_left": "",
+  "summary_right": "הדיווח מתמקד בדרישת חליל אל-חיה מקושנר להכיר בחמאס כמפלגה פוליטית ולאפשר לארגון להשתתף בבחירות ברשות הפלסטינית, כחלק מיישום תוכניתו של טראמפ לעזה.",
+  "summary_center_frame": "הדיווח מציג את האירוע כטענה שאינה מאומתת, כאשר מועצת השלום מכחישה אותה באופן חד משמעי. הדיווח מציין כי בחמאס ובמועצת השלום הכחישו את הדיווח.",
+  "common": "כל המקורות מתייחסים לדיווח ברשת 'סקיי ניוז' בערבית ולדחייתה על ידי מועצת השלום.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ג'ארד קושנר",
+    "חליל אל-חיה",
+    "מועצת השלום",
+    "חמאס",
+    "איסטנבול",
+    "דונלד טראמפ"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/26/BJ5q6uhZXe/BJ5q6uhZXe_1_142_1024_577_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/s1pu9dhzqe"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "מועצת השלום לעזה: הדיווח על פגישה בין קושנר לבכיר חמאס - \"שקרי לחלוטין\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1pu9dhzqe",
+      "author": "",
+      "published": "2026-12-25T23:52:43+00:00",
+      "angle": "ynet מדווח על הדחייה של הפגישה ומתאר את הדיווח המקורי כ'שקר לחלוטין'.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "מועצת השלום הכחישה דיווח שטען כי ג'ארד קושנר נפגש עם בכיר חמאס ודן במועד למסירת נשקו של ארגון הטרור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNkxBc3ZEU21GLTNDTUhQMVFfaS1ycTJmWHp5WV9yXzJNOEZ5V09URXgzdjZKMUVVdGN4aTNrak13andQdm42a0JzMGRVTHd0R2hlNHZkdDlldExHSGpFaVc2bFFkdDRoWFZoMkRseHdqdXZWSmc4aElLVWhSQjhYUWVn?oc=5",
+      "author": "",
+      "published": "2026-12-25T22:01:07+00:00",
+      "angle": "כאן חדשות מדווחת על הדחייה של הפגישה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "הפגישה החשאית באיסטנבול: אל-חיה דרש מקושנר להכיר בהפיכת חמאס למפלגה פוליטית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22142174",
+      "author": "שחר קליימן",
+      "published": "2026-12-25T19:36:02+00:00",
+      "angle": "ישראל היום מתמקד בדרישות של אל-חיה מקושנר להכרה בחמאס כמפלגה פוליטית.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "פקיד במועצת שלום מכחיש כי קושנר נפגש עם ח'ליל אל-חיה מחמאס באיסטנבול",
+      "title_orig": "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-919379",
+      "author": "",
+      "published": "2026-12-25T21:36:13+00:00",
+      "angle": "The Jerusalem Post מדווח על הדחייה של הפגישה ומתייחס לביקורו של גדי איזנקוט בארה\"ב.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T09:29",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-26T09:31",
+  "auto": true
+}

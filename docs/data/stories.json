@@ -1,5 +1,295 @@
 [
  {
+  "id": "2026-12-26-kushner-hamas-meeting-istanbul-report-denied",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-kushner-hamas-meeting-istanbul-report-denied.html",
+  "title": "דיווח סותר על פגישה בין קושנר לבכיר חמאס באיסטנבול",
+  "tag": "פוליטיקה · ישראל–פלסטינים",
+  "entities": [
+   "ג'ארד קושנר",
+   "חליל אל-חיה",
+   "מועצת השלום",
+   "חמאס",
+   "איסטנבול",
+   "דונלד טראמפ"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "דווח על פגישה בין ג'ארד קושנר, שליחו של טראמפ, וחליל אל-חיה, בכיר חמאס, באיסטנבול. הפגישה נועדה לדון בתוכנית 20 הנקודות של טראמפ ולוח הזמנים למסירת נשק. מועצת השלום הכחישה את הדיווח.",
+  "frames": {
+   "left": "",
+   "right": "הדיווח מתמקד בדרישת חליל אל-חיה מקושנר להכיר בחמאס כמפלגה פוליטית ולאפשר לארגון להשתתף בבחירות ברשות הפלסטינית, כחלק מיישום תוכניתו של טראמפ לעזה."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1pu9dhzqe",
+    "published": "2026-12-25T23:52:43+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNkxBc3ZEU21GLTNDTUhQMVFfaS1ycTJmWHp5WV9yXzJNOEZ5V09URXgzdjZKMUVVdGN4aTNrak13andQdm42a0JzMGRVTHd0R2hlNHZkdDlldExHSGpFaVc2bFFkdDRoWFZoMkRseHdqdXZWSmc4aElLVWhSQjhYUWVn?oc=5",
+    "published": "2026-12-25T22:01:07+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22142174",
+    "published": "2026-12-25T19:36:02+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-919379",
+    "published": "2026-12-25T21:36:13+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-kappal-protest-police-preparations",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-kappal-protest-police-preparations.html",
+  "title": "המשטרה נערכת להפגנה בצומת קפלן במוצאי שבת",
+  "tag": "חדשות · הפגנות",
+  "entities": [
+   "צומת קפלן",
+   "מוצאי שבת",
+   "משטרת ישראל",
+   "נתיבי איילון",
+   "רכבת השלום",
+   "המשטרה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת. ההפגנה אושרה בתנאים ובמסגרתה רחוב קפלן ייסגר בחלקו, וייתכן דילול תנועה בנתיבי איילון.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מדגישות את ההיערכות המשטרתית הנרחבת לקראת ההפגנה, כולל אפשרות לדילול תנועה בנתיבי איילון."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715108/",
+    "published": "2026-12-25T13:45:11+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019985-כבישים-ורחובות-ייחסמו-רכבים-יגררו-המשטרה",
+    "published": "2026-12-25T08:41:38+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22139525",
+    "published": "2026-12-25T08:17:57+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-izencot-protests-update-netanyahu",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-izencot-protests-update-netanyahu.html",
+  "title": "איזנקוט התייחס להפגנות, קרא למנוע אלימות והודיע על חידוש העדכונים לנתניהו",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "בנימין נתניהו",
+   "דונלד טראמפ",
+   "המטה לביטחון לאומי (מל\"ל)",
+   "ישראל",
+   "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "ראש הממשלה גדי איזנקוט התייחס בסיכום שבועי לפגישתו עם נשיא ארהב דונלד טראמפ, למפגש העדכון עם יור האופוזיציה בנימין נתניהו ולהפגנות המתוכננות. איזנקוט קרא למנוע הידרדרות לאלימות ולגזענות והודיע על דיון מיוחד בנושא ההסתה בחברה הישראלית, וכן על חידוש נוהג העדכון הקבוע בין ראש הממשלה ליו\"ר האופוזיציה.",
+  "frames": {
+   "left": "",
+   "right": "איזנקוט קרא למפגינים לממש את זכותם הדמוקרטית תוך שמירה על החוק. הוא הודיע כי בכוונתו להחזיר את נוהג העדכון הקבוע בין ראש הממשלה ליו\"ר האופוזיציה, אך הבהיר כי לא יחשוף את תוכן הפגישה שהתקיימה."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtT1QtbF83eks2QmpjT3NxOFg3OGV6Z0VvZTZzaXlJR2xPeHJ2ckptMVpBVDRPVEZybnlPbUdibFozVlRuVnFfTE45dmQzVkFfQU1ib3NhZUE5OE4wZGszVk9xXzlDMkczbUh6U0ln?oc=5",
+    "published": "2026-12-24T22:46:26+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147857",
+    "published": "2026-12-25T13:47:40+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22141425",
+    "published": "2026-12-25T13:32:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-police-to-crackdown-masked-protesters",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-police-to-crackdown-masked-protesters.html",
+  "title": "המפכל הנחה לקדם אכיפה פלילית נגד רעולי פנים בהתאם להנחיית יור הוועדה לביטחון לאומי",
+  "tag": "פנימי · משפט וסדר ציבורי",
+  "entities": [
+   "דני לוי",
+   "מירב כהן",
+   "המפכ\"ל",
+   "יו״ר הוועדה לביטחון לאומי",
+   "משטרת ישראל",
+   "כנסת ישראל"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 4
+  },
+  "summary": "המפכל דני לוי הנחה את גורמי המקצוע במשטרה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים, בעקבות פנייתה של יור הוועדה לביטחון לאומי מירב כהן. ההנחיה באה בתגובה לאירועי אלימות בהפגנה האחרונה בתל אביב.",
+  "frames": {
+   "left": "הכתבות מציינות כי יו״ר הוועדה לביטחון לאומי מירב כהן ביקשה לפעול נגד מתפרעים רעולי פנים, להטיל קנסות בגין שימוש בחזיזים ולבחון הטלת קנסות על הורים לקטינים המשתתפים באלימות. הוועדה תקיים דיון מיוחד בנושא.",
+   "right": "הכתבות מציינות כי ההנחיה של המפכ\"ל מתרחשת לאחר אירועי אלימות בהפגנת ימין, וכי פעילי ימין מעלים שאלות לגבי השפעת המגבלה הגורפת."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715091/",
+    "published": "2026-12-25T12:40:04+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967753",
+    "published": "2026-12-25T08:50:19+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/police-chief-orders-action-against-masked-rioters",
+    "published": "2026-12-25T08:19:19+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794194/",
+    "published": "2026-12-25T10:50:54+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019988-כבר-ממחר-ההנחייה-הדרמטית-של-המפכל-להפגנת",
+    "published": "2026-12-25T09:30:13+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/police-chief-masked-rioters-protest-enforcement",
+    "published": "2026-12-25T09:01:34+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22139700",
+    "published": "2026-12-25T08:45:22+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-youth-arrested-political-figure-threat",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-youth-arrested-political-figure-threat.html",
+  "title": "צעיר מיהודה ושומרון נעצר בחשד לתכנון לפגיעה באישיות פוליטית בכירה",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "הארץ",
+   "וואלה",
+   "כאן חדשות",
+   "i24NEWS",
+   "ynet",
+   "בחדרי חרדים"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 3
+  },
+  "summary": "השבכ עצרו צעיר כבן 20, תושב מרכז הגדה או יוש, בחשד לתכנון לפגיעה באישיות פוליטית בכירה. החקירה מתנהלת בימ”ר ש”י ובשב”כ, ונאסר על העצור להיפגש עם עורך דין. מעצרו הוארך עד ה-3 בינואר.",
+  "frames": {
+   "left": "הארץ מציינת שהצעיר מוכר למשטרה ולשבכ כפעיל בגדה וכי צו שבכ מונע ממנו להיפגש עם סנגורו מעמותת חוננו.",
+   "right": "בחדרי חרדים, סרוגים וישראל היום מתייחסים למעצר כאל 'צעיר יהודי' או 'תושב יו”ש', ומצטטים את ארגון חוננו המתקפה על מניעת מפגשו עם עורך דין."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/.premium/000001a2-ad3f-df37-aff6-bfbfb79c0000",
+    "published": "2026-12-25T12:56:25+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967780",
+    "published": "2026-12-25T14:13:03+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mU1dIdjhYVDJuZ0FyQVFPR0ZoVzNLSDJhSUZmOUpaUG5FMUpTbUZnTGN2aHlsbEN2VDR3RTQ4SGtpaHBYU3d6TG5najZhcHpKX3A2VkhsdzRxSjZ0QndMZGJPcmlkNmc?oc=5",
+    "published": "2026-12-25T13:24:31+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/man-20-questioned-by-shin-bet-threat-senior",
+    "published": "2026-12-25T13:21:12+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjf8w1211xg",
+    "published": "2026-12-25T12:33:49+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzTVluSWFQWHBsV3hIYkpnM3FDYk5UUmFwUXlMRF96SEZVR0t1d0dVSXJCdUFmT21LelVqVEpjSG00aEd4QTRjOXFIcw?oc=5",
+    "published": "2026-12-25T13:23:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019995-השבכ-עצר-תושב-יוש-בחשד-שתכנן-לפגוע",
+    "published": "2026-12-25T13:08:39+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22141254",
+    "published": "2026-12-25T13:04:26+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-teen-attempted-penetrate-ben-gurion",
   "date": "2026-12-25",
   "url": "https://pozitsia.co.il/story/2026-12-25-teen-attempted-penetrate-ben-gurion.html",
@@ -14,7 +304,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 2
   },
   "summary": "נער כבן 14 ניסה הלילה לפרוץ לשטח האווירי של נתב\"ג, זאת לאחר שבשנה האחרונה כבר עלה למטוס ללא דרכון או כרטיס טיסה. צוותי הביטחון סכלו את הניסיון והעבירו אותו לגורמי הרווחה והמשטרה. האירוע הוא השלישי שבו מעורב הנער.",
@@ -46,6 +336,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/travel/aviation/article/22140194",
     "published": "2026-12-25T09:44:49+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85djVaMTVZNWhYWEtFTFEzV1hRMi1JNHZiY042c180TjRxY1RHZ1QxcHhrN3pXYXZxS1hXMVVSa3lqY3J4c0lsVFJqM3ItMXc3SEdvZzRWZGg0dWxNaUh0SkJ5ZFA5TW9HdGwyVFZWSVY",
+    "published": "2026-12-25T21:33:50+00:00"
    }
   ]
  },
@@ -66,8 +362,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 3
+   "center": 3,
+   "right": 5
   },
   "summary": "ראש האופוזיציה בנימין נתניהו ושר הביטחון גדי איזנקוט נפגשו היום לפגישת עדכון ביטחוני שנמשכה כשעה וחצי. הפגישה התקיימה לאחר פגישתו של איזנקוט עם הנשיא טראמפ בארצות הברית, והיא נערכה בנוכחות המזכיר הצבאי.",
   "frames": {
@@ -110,6 +406,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45Mm41QjV0d0FvVTk3Sjl5akhsTHN0ckRrYm9CUzJ5UXZNQ3lGaEdnYl81LW5Ka1hmOGJoYUhReEVwQ05SWWlhVnRGcw?oc=5",
     "published": "2026-12-24T15:12:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RMFdoUUVFRXY3WTJxbUdQOUc2Q0I1LVk0NzhoUkY0SkNsbXU4WEx3TTRQdTMyR01SeTJBYl9UWm5ZY2xVbzJsUTBmNnBEa0VRUzVNcGV2UnZpakZnajBHcUhwV2VIOFNyaE10RlhRMlIxc1A5NWc",
+    "published": "2026-12-25T18:07:36+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019953-אחרי-הפגישה-עם-טראמפ-איזנקוט-הזמין-את",
+    "published": "2026-12-24T15:18:23+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/flashes/2794184/",
+    "published": "2026-12-25T10:20:32+00:00"
    }
   ]
  },
@@ -131,7 +445,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 3
+   "right": 5
   },
   "summary": "צה\"ל ושב\"כ חיסלו שלושה מחבלי חמאס במרכז רצועת עזה. בין המחוסלים: ראש חוליה שפשט לקיבוץ בארי ב-7 באוקטובר, וסגן מפקד מחלקת נוח'בה שהשתתף במתקפת 7 באוקטובר. צה\"ל טוען כי השלושה פעלו לשיקום יכולות חמאס ותכננו פיגועים תוך הפרת הסכם הפסקת האש.",
   "frames": {
@@ -186,6 +500,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2003169/",
     "published": "2026-12-25T07:10:55+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nOWJ1c0FCMjBJY0R6bEpCRl82bjBqbjNlaTAzWURYSHAwS3ZFc3F5SnNOanRublZmWU8tQjRRSGJkcE1fSlVTQWdiVQ",
+    "published": "2026-12-25T07:24:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/iaf-shin-bet-slay-three-hamas-terrorists-in-central-gaza",
+    "published": "2026-12-25T08:47:07+00:00"
    }
   ]
  },
@@ -206,8 +532,8 @@
   "disagreement": 1,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 4
   },
   "summary": "תמיר נמרודי, סמל ראשון בדרגת לוחם צה\"ל שנחטף ב-7 באוקטובר מבסיס מתק בעזה, נפטר כתוצאה מתקיפה אווירית של הצבא שהתרחשה בשטח הרצועה בתאריך 9 באוקטובר. ממצאי התחקיר הוצגו למשפחת נמרודי.",
   "frames": {
@@ -262,6 +588,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwWkVwZlpLeXI0cFhDMkh3X2VwMEFEcVNVczRwT0lwNHVsckpZcW5Edy03eS02Y2lEQ1dTSUpCcTJrS3hoTTNZcUVTQQ?oc=5",
     "published": "2026-12-25T06:11:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50clBmU0tOQzI1UXQxRGI0LUtOUzEzZXEtbWgwSXIyWEVUN3BaODNkZHcwU1h5X2Z0QWdIUHVoVUZmczFodFZMSURtVk14NXBhWjc0V0RnNlRBVElYQWlyT2dVVkNjWHI2V0Z3M0s3RTY",
+    "published": "2026-12-25T06:06:09+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22138887",
+    "published": "2026-12-25T06:06:10+00:00"
    }
   ]
  },
@@ -640,7 +978,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "שר הביטחון אביגדור ליברמן חתם על צווי תפיסה נגד 53 ארנקים דיגיטליים המקושרים למשמרות המהפכה באיראן, חיזבאללה וארגוני טרור ברצועת עזה. הכספים שימשו לרכישת אמצעי לחימה ולמימון הברחות, והיקף הכספים מוערך בכ-20 מיליון שקל.",
   "frames": {
@@ -677,6 +1015,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNTkVQcHlmZnBkRU5fZnFEYWxoTjRYX3k5aWd5ODNuWWhvNEMyNmgyTEZLRFJEaXFRRkZDZVI4SFRnLUJsVk5VNmtheGJzNHlFc0dtek43OTNYMjg",
     "published": "2026-12-25T09:49:45+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israel-orders-seizure-of-6m-in-terror-linked-digital-wallets",
+    "published": "2026-12-24T07:48:00+00:00"
    }
   ]
  },
@@ -942,7 +1286,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 6,
    "right": 5
   },
   "summary": "הפסקת אש בין רוסיה לאוקראינה נכנסה לתוקף לרגל חג המולד, ותמשך עד ה-26 בדצמבר. ההפוגה היא חלק משלוש הפסקות אש מתוכננות בנות 48 שעות. לפחות 17 בני אדם נהרגו בתקיפות רוסיות ברחבי אוקראינה שעות לפני כניסת ההפוגה לתוקף.",
@@ -1022,6 +1366,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919339",
     "published": "2026-12-25T00:28:39+00:00"
+   },
+   {
+    "outlet": "wsj",
+    "lean": "center",
+    "link": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+    "published": "2026-12-25T12:27:00+00:00"
    }
   ]
  },
@@ -1041,7 +1391,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 3
   },
@@ -1080,6 +1430,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnFKaGJXRGRkamQxVVFpMG1xd1dhc2xQMWJwdFluMGtMemktY29MNFBkWEZMd0M2RWNBRlAzdE5yM1FPOWhGWTZZSzdKQV81a0g3akE4S3BPYndtYTNyYTNBcEVrQ2ZIM2ZjS2stS0I0VHFJVW94Mk53QVZxMmpsWjFVcTBWOVZzaHFzN0ZneGdWR2hmR3RKVkpWak5QbmVyNi1IMWlJYw",
     "published": "2026-12-24T13:48:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-24/ty-article-magazine/.premium/000001a2-a771-da8c-a9e3-ffff38460000",
+    "published": "2026-12-24T12:29:59+00:00"
    }
   ]
  },

@@ -23,13 +23,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 4
     }
   },
   "image": {
@@ -125,6 +125,28 @@
       "published": "2026-12-25T06:11:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "תחקיר מותו של סמ\"ר תמיר נמרודי: \"כנראה נהרג בתקיפה אווירית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50clBmU0tOQzI1UXQxRGI0LUtOUzEzZXEtbWgwSXIyWEVUN3BaODNkZHcwU1h5X2Z0QWdIUHVoVUZmczFodFZMSURtVk14NXBhWjc0V0RnNlRBVElYQWlyT2dVVkNjWHI2V0Z3M0s3RTY",
+      "author": "",
+      "published": "2026-12-25T06:06:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "צה\"ל: תמיר נמרודי ז\"ל נהרג ככל הנראה בתקיפה שלנו, יומיים אחרי שנחטף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22138887",
+      "author": "",
+      "published": "2026-12-25T06:06:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +155,7 @@
     "open": 0
   },
   "published_at": "2026-12-25T23:15",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T09:20",
+  "backfilled_at": "2026-12-26T09:20"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 50,
-    "r": 38,
+    "l": 10,
+    "c": 40,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,28 @@
       "published": "2026-12-25T07:10:55+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "חוסלו מחבלים שפלשו לישראל בשבעה באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nOWJ1c0FCMjBJY0R6bEpCRl82bjBqbjNlaTAzWURYSHAwS3ZFc3F5SnNOanRublZmWU8tQjRRSGJkcE1fSlVTQWdiVQ",
+      "author": "",
+      "published": "2026-12-25T07:24:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "חיל האוויר והשב\"כ חיסלו שלושה מחבלים חמאסי בעזה המרכזית",
+      "title_orig": "IAF, Shin Bet slay three Hamas terrorists in central Gaza",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/iaf-shin-bet-slay-three-hamas-terrorists-in-central-gaza",
+      "author": "",
+      "published": "2026-12-25T08:47:07+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +155,7 @@
     "open": 0
   },
   "published_at": "2026-12-25T23:15",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T09:20",
+  "backfilled_at": "2026-12-26T09:20"
 }

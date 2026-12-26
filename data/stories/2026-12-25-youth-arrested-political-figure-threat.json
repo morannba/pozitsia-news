@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-25-youth-arrested-political-figure-threat",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-25",
+  "created": "2026-12-26T09:23",
+  "title": "צעיר מיהודה ושומרון נעצר בחשד לתכנון לפגיעה באישיות פוליטית בכירה",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "ישראל",
+  "summary_center": "השבכ עצרו צעיר כבן 20, תושב מרכז הגדה או יוש, בחשד לתכנון לפגיעה באישיות פוליטית בכירה. החקירה מתנהלת בימ”ר ש”י ובשב”כ, ונאסר על העצור להיפגש עם עורך דין. מעצרו הוארך עד ה-3 בינואר.",
+  "summary_left": "הארץ מציינת שהצעיר מוכר למשטרה ולשבכ כפעיל בגדה וכי צו שבכ מונע ממנו להיפגש עם סנגורו מעמותת חוננו.",
+  "summary_right": "בחדרי חרדים, סרוגים וישראל היום מתייחסים למעצר כאל 'צעיר יהודי' או 'תושב יו”ש', ומצטטים את ארגון חוננו המתקפה על מניעת מפגשו עם עורך דין.",
+  "summary_center_frame": "וואלה מציין כי המעצר מתרחש ברקע שורה של איומים ואירועים אלימים נגד חברי כנסת, כולל איומים כלפי ראש הממשלה איזנקוט והשר גולן.",
+  "common": "כל המקורות מדווחים על מעצרו של צעיר בחשד לתכנון לפגיעה באישיות פוליטית בכירה ועל צו איסור פרסום שהוטל על פרטי החקירה.",
+  "dispute": "הימין מדגיש את זהותו היהודית/תושב יו”ש של העצור, בעוד השמאל מתייחס אליו כפעיל בגדה. בנוסף, הימין מציג התנגדות למעצר מצד ארגון חוננו.",
+  "entities": [
+    "הארץ",
+    "וואלה",
+    "כאן חדשות",
+    "i24NEWS",
+    "ynet",
+    "בחדרי חרדים"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 12,
+    "c": 50,
+    "r": 38,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-ad3f-df37-aff6-bfbfb79c0000/a6/77/079004244cf68dae5b4f072659f2/346763-jpg-nyez-v6jmm8befdjqa0a-4gd1cobvqd.jpg?precrop=800,465,x0,y69&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/.premium/000001a2-ad3f-df37-aff6-bfbfb79c0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "שב\"כ עצר מתנחל כבן 20 בחשד שתכנן לפגוע באישיות פוליטית בכירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/.premium/000001a2-ad3f-df37-aff6-bfbfb79c0000",
+      "author": "יהושע (ג'וש) בריינר",
+      "published": "2026-12-25T12:56:25+00:00",
+      "angle": "הארץ מתמקדת בהיכרותו של החשוד לשב\"כ ולמשטרה.",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "צעיר בן 20 מאיו\"ש נעצר בחשד לכוונה לפגוע באישיות ציבורית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967780",
+      "author": "",
+      "published": "2026-12-25T14:13:03+00:00",
+      "angle": "וואלה מציג את המעצר בהקשר של שורה ארוכה יותר של איומים נגד נבחרי ציבור.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "גורמי ביטחון: \"צעיר נעצר בחשד שאיים לפגוע באישיות פוליטית בכירה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mU1dIdjhYVDJuZ0FyQVFPR0ZoVzNLSDJhSUZmOUpaUG5FMUpTbUZnTGN2aHlsbEN2VDR3RTQ4SGtpaHBYU3d6TG5najZhcHpKX3A2VkhsdzRxSjZ0QndMZGJPcmlkNmc?oc=5",
+      "author": "",
+      "published": "2026-12-25T13:24:31+00:00",
+      "angle": "כאן חדשות מדווחת על המעצר באופן תמציתי.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "צעיר כבן 20 נחקר בשב\"כ בחשד לעבירה שעניינה \"פגיעה בדמות פוליטית בכירה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/criminal/man-20-questioned-by-shin-bet-threat-senior",
+      "author": "i24NEWS",
+      "published": "2026-12-25T13:21:12+00:00",
+      "angle": "i24NEWS מדגיש את העובדה שנאסר על העצור להיפגש עם עורך דין.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "צו איסור פרסום על מעצר בן 20 בחשד לטרור: \"תכנן להתנקש באישיות פוליטית בכירה מאוד\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjf8w1211xg",
+      "author": "",
+      "published": "2026-12-25T12:33:49+00:00",
+      "angle": "ynet מדגיש את העובדה שמדובר בעבירות טרור.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "השב\"כ עצר צעיר יהודי בחשד לכוונה לפגוע באישיות פוליטית בכירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzTVluSWFQWHBsV3hIYkpnM3FDYk5UUmFwUXlMRF96SEZVR0t1d0dVSXJCdUFmT21LelVqVEpjSG00aEd4QTRjOXFIcw?oc=5",
+      "author": "",
+      "published": "2026-12-25T13:23:00+00:00",
+      "angle": "בחדרי חרדים מתייחס למעצר כאל אירוע הקשור לציבור החרדי.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "השב\"כ עצר תושב יו\"ש בחשד שתכנן לפגוע ב\"אישיות פוליטית בכירה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019995-השבכ-עצר-תושב-יוש-בחשד-שתכנן-לפגוע",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-25T13:08:39+00:00",
+      "angle": "סרוגים מתייחס למעצר כאל אירוע הקשור לתושבי יו”ש.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22141254",
+      "author": "יותם דשא",
+      "published": "2026-12-25T13:04:26+00:00",
+      "angle": "ישראל היום מתמקד בהתנגדות של ארגון חוננו למעצר.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T09:24",
+    "flags": [
+      {
+        "field": "-",
+        "kind": "model",
+        "fixed": false,
+        "text": "model check failed"
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-26T09:31",
+  "auto": true
+}
