@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 9,
-    "c": 36,
-    "r": 55,
+    "l": 8,
+    "c": 34,
+    "r": 58,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -158,6 +158,17 @@
       "published": "2026-12-24T05:24:29+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "צה\"ל ושב\"כ הרסו תשתיות לייצור נשק של חמאס והרגו מחבלים מעוטף עזה",
+      "title_orig": "IDF, Shin Bet destroy Hamas weapon production facilities, kill Oct 7 terrorists in Gaza strikes",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-919373",
+      "author": "",
+      "published": "2026-12-25T19:28:31+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -167,6 +178,6 @@
   },
   "published_at": "2026-12-25T23:15",
   "auto": true,
-  "updated_at": "2026-12-26T10:37",
-  "backfilled_at": "2026-12-26T10:37"
+  "updated_at": "2026-12-26T14:41",
+  "backfilled_at": "2026-12-26T14:41"
 }

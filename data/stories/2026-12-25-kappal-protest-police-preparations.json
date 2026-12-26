@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 3
     }
   },
@@ -103,6 +103,17 @@
       "published": "2026-12-25T18:09:12+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "משטרה מתכוננת לאלימות מחודשת לקראת הפגנה של ימין נגד הממשלה בתל אביב | בלוג חי",
+      "title_orig": "Police brace for renewed violence ahead of right-wing anti-government rally in Tel Aviv | LIVE BLOG",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNWpPdk5aUHJGdDJFaTNkVHJON3hIZ1RqQW5kN0VzdlJHa3pPRWdTVFJuaWtFemRnd1NLemFKQUJnenNpWE1PMmx3MFlSd3g4SGdfQS1ldDBQZjlHVk9BREtZa2VyZFJ6c0FaTk1aWVpPVHk3V1ROR3RjQTNMcDlUcDRlVi02akF2aDRMTEEzQnktUTRkb0xyQnlXenZxUGR0OTZvamg1djlyLVhndzFFX296WnEzQ2g0SVplTjg2NUV4VXRabjBtMVJUb0ROY0RtSGd3b1dXZw",
+      "author": "",
+      "published": "2026-12-26T09:20:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +123,6 @@
   },
   "published_at": "2026-12-26T09:31",
   "auto": true,
-  "updated_at": "2026-12-26T10:37",
-  "backfilled_at": "2026-12-26T10:37"
+  "updated_at": "2026-12-26T14:41",
+  "backfilled_at": "2026-12-26T14:41"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 11,
+    "c": 45,
+    "r": 44,
     "count": {
       "left": 1,
-      "center": 1,
-      "right": 2
+      "center": 4,
+      "right": 4
     }
   },
   "image": {
@@ -81,6 +81,61 @@
       "published": "2026-12-25T12:19:23+00:00",
       "angle": "ישראל היום מציגה את האירוע בהקשר היסטורי וגיאו-פוליטי רחב יותר, כולל התייחסות למלחמות קודמות בין פינלנד לרוסיה.",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "בפעם הראשונה: טיל רוסי חדר למרחב האווירי של פינלנד, גינויים נרחבים באירופה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/europe/russian-missile-enters-finland-airspace",
+      "author": "",
+      "published": "2026-12-25T12:58:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wapo",
+      "title": "פינלנד: טיל רוסי חשוד שנשא חומרי נפץ הופל בשטחנו",
+      "title_orig": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+      "lang": "en",
+      "link": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+      "author": "",
+      "published": "2026-12-26T09:02:06+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "פינלנד מאשימה: מטוס צבאי רוסי פרץ למרחב האווירי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402471",
+      "author": "",
+      "published": "2026-12-25T20:46:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "פינלנד טוענת: \"רוסיה שיגרה לעברנו טיל שיוט ממטוס\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003191/",
+      "author": "",
+      "published": "2026-12-25T12:48:24+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "האיחוד האירופי ו-NATO מגנים על חדירת טיל רוסי לכאורה למרחב האווירי הפיני",
+      "title_orig": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNS1YeWg0NDdGMWhPSFUtUmNTMm9ZMEU3TWVucVJ0LVByMjJKTEVua1NQcDBaVEFhWXlZclRWc0lzUFpmUW9WeDNFTWNESk50Y250TWstZTVEYlJ3R09OaVNfT1FVVEpVMUZtQU82bnNMSHJGN3FYX1FYb1RDRE9ELUtuTjdiQzJxWFptekxBNy12OFg1YWJYYzFzcDZpaURuMG9uYXktR0Zmd0J4Rmo4eWJ5YjVIaFJiUU05bzJ4a00xdTFLbHVXTDhLUk4",
+      "author": "",
+      "published": "2026-12-25T20:42:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +144,7 @@
     "open": 0
   },
   "published_at": "2026-12-26T10:43",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T14:41",
+  "backfilled_at": "2026-12-26T14:41"
 }

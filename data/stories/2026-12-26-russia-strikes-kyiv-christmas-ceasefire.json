@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 33,
+    "c": 50,
+    "r": 17,
     "count": {
       "left": 2,
-      "center": 1,
+      "center": 3,
       "right": 1
     }
   },
@@ -81,6 +81,28 @@
       "published": "2026-12-26T06:07:58+00:00",
       "angle": "Washington Examiner מתאר את האירוע באופן עובדתי בלבד, תוך התמקדות בזמן בין סיום ההפוגה הזמנית לתקיפה.",
       "kind": "news"
+    },
+    {
+      "source": "npr",
+      "title": "רוסיה תקפה את קייב בטילים לאחר סיום ההפוגה לחג",
+      "title_orig": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "author": "",
+      "published": "2026-12-26T09:09:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "רוסיה תקפה את קייב בתום הפסקת האש לחג המולד: הרוג ו-13 פצועים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402540",
+      "author": "",
+      "published": "2026-12-26T09:58:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -97,5 +119,7 @@
     "open": 1
   },
   "published_at": "2026-12-26T10:43",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T14:41",
+  "backfilled_at": "2026-12-26T14:41"
 }

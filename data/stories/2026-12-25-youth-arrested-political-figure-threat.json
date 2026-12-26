@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 11,
-    "c": 45,
-    "r": 44,
+    "l": 10,
+    "c": 50,
+    "r": 40,
     "count": {
       "left": 1,
-      "center": 4,
+      "center": 5,
       "right": 4
     }
   },
@@ -136,6 +136,17 @@
       "published": "2026-12-25T12:26:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "מהתעשייה לממשלה: בכירה ב-ICL תמונה למנכ\"לית משרד המדע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kRGFtSnZRdXZFYUMzbW13WHF5NGJFMjJCS1BGMGNnMVBRSVc5R245X2RUZDk4S0Jma0JTZEpiZi1BQTdmMXhxRHpOTWRnUFpGelRfQWxXQVV2NmxVR1hyMW5zM2VsR0NMaFFv",
+      "author": "",
+      "published": "2026-12-24T09:05:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -152,6 +163,6 @@
   },
   "published_at": "2026-12-26T09:31",
   "auto": true,
-  "updated_at": "2026-12-26T10:37",
-  "backfilled_at": "2026-12-26T10:37"
+  "updated_at": "2026-12-26T14:41",
+  "backfilled_at": "2026-12-26T14:41"
 }
