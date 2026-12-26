@@ -28,8 +28,8 @@
     "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 2
+      "center": 2,
+      "right": 4
     }
   },
   "image": {
@@ -70,6 +70,39 @@
       "published": "2026-12-25T13:32:33+00:00",
       "angle": "הכתבה מתמקדת בהודעות של איזנקוט על פגישתו עם טראמפ, העדכון לנתניהו והדיון בנושא ההסתה.",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "\"אי אפשר לכבות שריפה ביד אחת ולתדלק אותה בשנייה\" - איזנקוט תוקף את האופוזיציה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-incitement-violence-us-visit-summary",
+      "author": "",
+      "published": "2026-12-26T15:27:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הגוף שאיזנקוט מערב במאבק בהסתה: \"ביד אחת לכבות שריפה, ובשנייה לתדלק? לא הולך ביחד\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1kv8x2zxe",
+      "author": "",
+      "published": "2026-12-25T14:05:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "רגע לפני שבת: איזנקוט במסר למפגיני הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019996-רגע-לפני-שבת-איזנקוט-במסר-למפגיני-הימין",
+      "author": "",
+      "published": "2026-12-25T13:35:46+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -79,5 +112,6 @@
   },
   "published_at": "2026-12-26T09:31",
   "auto": true,
-  "backfilled_at": "2026-12-26T14:41"
+  "backfilled_at": "2026-12-26T18:40",
+  "updated_at": "2026-12-26T18:40"
 }

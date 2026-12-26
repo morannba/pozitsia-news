@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -70,6 +70,17 @@
       "published": "2026-12-26T10:36:47+00:00",
       "angle": "מדווח על חיסול שני מחבלים בצפון רצועת עזה לאחר שחצו את הקו הצהוב והתקרבו לכוחות צה\"ל באופן שהיה איום מיידי. אחד המחוסלים הוא פעיל במערך הרקטות של הג'יהאד האסלאמי, ומתאר זאת כחלק משורת פעולות צבאיות.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "\"לא מקימים ממשלה עם מחבלים\": הימין ממשיך להפגין בכל הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGXzZTZWE4Y0ZNOHBUVVZZVTQ5Y0tJU3hoNTE5ZmNoWUlfNGdEaGV3eXZDbmN3bXdYWTJfWndyM0l6dmVPdUxBdnlWbw",
+      "author": "",
+      "published": "2026-12-24T21:33:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +89,7 @@
     "open": 0
   },
   "published_at": "2026-12-26T14:43",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T18:40",
+  "backfilled_at": "2026-12-26T18:40"
 }

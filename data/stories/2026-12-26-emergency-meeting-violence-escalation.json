@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-26-emergency-meeting-violence-escalation",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-26T18:47",
+  "title": "דיון חירום במל״ל בעקבות הסלמת אלימות ברחבי הארץ",
+  "tag": "פוליטי · ביטחוני",
+  "arena": "ישראל",
+  "summary_center": "בעקבות פניית השר יאיר גולן, ראש הממשלה גדי איזנקוט יכנס מחר דיון חירום בהובלת המטה לביטחון לאומי (מל״ל) להתמודדות עם הסלמה באירועי אלימות ברחבי הארץ. בדיון ישתתפו השרים לביטחון הפנים, המשפטים והחינוך, נציגים ממערך ההסברה וראשי מערכת הביטחון. גולן הדגיש בפנייתו כי האירועים מהווים איום על ביטחון הפנים.",
+  "summary_left": "",
+  "summary_right": "ישראל היום מתמקדת בהסתה, גזענות ואלימות כחלק מהאירועים. הכתבה מציינת את דבריו של יאיר גולן לפיהם האירועים מהווים איום על ביטחון הפנים ועל הדמוקרטיה.",
+  "summary_center_frame": "הכתבות מציגות את האירוע כתוצאה ישירה משורת אירועי אלימות, כולל התפרעויות בהפגנות, תקיפת אזרחים ערבים ואיומים על נבחרי ציבור. וואלה מציינת כי הדיון יבחן גיבוש מענה ממשלתי משולב.",
+  "common": "כל המקורות מדווחים על קיום דיון חירום בראשות ראש הממשלה גדי איזנקוט בהובלת המל״ל בעקבות פניית השר יאיר גולן, ומתייחסים לדבריו של גולן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יאיר גולן",
+    "גדי איזנקוט",
+    "המטה לביטחון לאומי (מל״ל)",
+    "מערכת הביטחון",
+    "משטרת ישראל",
+    "דני לוי"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/17/b8f48cc0-f9fe-11f1-bc3c-61d6e342aa04__h900_w1600.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/local/national-security-council-emergency-discussion"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "בעקבות ההסלמה באירועי האלימות: דיון חירום יתקיים במל\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/national-security-council-emergency-discussion",
+      "author": "i24NEWS",
+      "published": "2026-12-26T08:00:38+00:00",
+      "angle": "i24NEWS מדווח על קיום דיון חירום בהובלת המל״ל.",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "בעקבות ההסלמה באלימות: איזנקוט יכנס דיון חירום במל\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967808",
+      "author": "",
+      "published": "2026-12-26T07:36:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "גל האלימות ברחבי הארץ: צמרת הביטחון תכנס דיון חירום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22143936",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-26T16:02:35+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T18:47",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-26T18:50",
+  "auto": true
+}

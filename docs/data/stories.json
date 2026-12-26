@@ -1,5 +1,245 @@
 [
  {
+  "id": "2026-12-26-hezbollah-iraq-us-embassy",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-hezbollah-iraq-us-embassy.html",
+  "title": "חיזבאללה קרא לתושבים בעיראק להתרחק משגרירות ארה״ב",
+  "tag": "צבא וביטחון · עיראק, חיזבאללה",
+  "entities": [
+   "גדודי חיזבאללה",
+   "שגרירות ארצות הברית בבגדד",
+   "איראן",
+   "הצבא העירקי"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "\"גדודי חיזבאללה\" בעיראק קראו לתושבים להתרחק משגרירות ארה״ב בבגדד. המיליציה השיעית הנתמכת על ידי איראן, הוסיפה כי הצבא העיראקי עבר לכוננות שיא.",
+  "frames": {
+   "left": "",
+   "right": "המקור מציין שהמיליציה הפרו-אירנית קראה לפנוי סביבת השגרירות בטווח של 250 מטרים."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSYXJVdV9mZGVTUm83M2tKTTE0XzVSMTd0eG1ob1N6cGVGSFZsUVZhbXJtbHlDRzJzRkZkQy1yVmhuWHQzeW85WFBUNnhwZUJIckxDSFYxbV8zbXlvZFhva1Fkbmd4dFU?oc=5",
+    "published": "2026-12-26T14:46:03+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402573",
+    "published": "2026-12-26T12:30:12+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794263/",
+    "published": "2026-12-26T16:15:53+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-emergency-meeting-violence-escalation",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-emergency-meeting-violence-escalation.html",
+  "title": "דיון חירום במל״ל בעקבות הסלמת אלימות ברחבי הארץ",
+  "tag": "פוליטי · ביטחוני",
+  "entities": [
+   "יאיר גולן",
+   "גדי איזנקוט",
+   "המטה לביטחון לאומי (מל״ל)",
+   "מערכת הביטחון",
+   "משטרת ישראל",
+   "דני לוי"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "בעקבות פניית השר יאיר גולן, ראש הממשלה גדי איזנקוט יכנס מחר דיון חירום בהובלת המטה לביטחון לאומי (מל״ל) להתמודדות עם הסלמה באירועי אלימות ברחבי הארץ. בדיון ישתתפו השרים לביטחון הפנים, המשפטים והחינוך, נציגים ממערך ההסברה וראשי מערכת הביטחון. גולן הדגיש בפנייתו כי האירועים מהווים איום על ביטחון הפנים.",
+  "frames": {
+   "left": "",
+   "right": "ישראל היום מתמקדת בהסתה, גזענות ואלימות כחלק מהאירועים. הכתבה מציינת את דבריו של יאיר גולן לפיהם האירועים מהווים איום על ביטחון הפנים ועל הדמוקרטיה."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/national-security-council-emergency-discussion",
+    "published": "2026-12-26T08:00:38+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967808",
+    "published": "2026-12-26T07:36:58+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22143936",
+    "published": "2026-12-26T16:02:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-lebanon-airport-blockade-protest-hizbollah",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-lebanon-airport-blockade-protest-hizbollah.html",
+  "title": "מחאה סוערת בלבנון: תומכי חיזבאלה חוסמים נמל התעופה",
+  "tag": "לבנון · מחאות",
+  "entities": [
+   "חיזבאלה",
+   "לבנון",
+   "נמל התעופה רפיק אל-חרירי בביירות",
+   "ממשלת לבנון",
+   "ארה״ב",
+   "מידיל איסט איירלינס"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "תומכי חיזבאלה חסמו דרכי גישה לנמל התעופה הבינלאומי רפיק אל-חרירי בביירות. הנושא מלווה בחסימות כבישים, הצתה לצמיגים והדלקת זיקוקים לעבר מטה הממשלה. לאחר הפוגה זמנית לרגל חג המולד, המחאה התחדשה.",
+  "frames": {
+   "left": "",
+   "right": "המפגינים מתכננים להמשיך בחסימת הדרך לנמל התעופה יותר מ-24 שעות. הנוסעים נאלצו לצעוד ברגל עם מזוודותיהם, ונוסעים שנחתו בביירות נאלצו לעשות חלק מהדרך ברגל."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402571",
+    "published": "2026-12-26T12:21:59+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r11u5qawmg",
+    "published": "2026-12-26T12:21:54+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003206/",
+    "published": "2026-12-26T16:09:23+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-druzim-protest-isankot-us-visit",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-druzim-protest-isankot-us-visit.html",
+  "title": "קריאות להפגנה לדרוזים: איזנקוט טוען כי הנושא לא עלה בביקורו בארה\"ב",
+  "tag": "פוליטי · סוריה",
+  "entities": [
+   "גדי איזנקוט",
+   "אבו רוקון",
+   "סוריה",
+   "ארצות הברית",
+   "הליכוד",
+   "עדה דרוזית"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "לקראת הפגנות, נשמעו קריאות לדרוזים להגיע לרחובות. ראש הממשלה גדי איזנקוט טען כי הנושא לא עלה בביקורו בארה\"ב והאשים את מפיצי הקריאות בהפצת שקרים בניסיון ללבות מחאה ציבורית. סגן השר אבו רוקון מסר שהוא שוחח עם איזנקוט אשר אישר שלא התקיים דיון בנושא נסיגה.",
+  "frames": {
+   "left": "",
+   "right": "ראש הממשלה גדי איזנקוט תקף את הקריאות לבני העדה הדרוזית להצטרף לפגנות, וכינה אותן 'עלילת דם'. הוא טען כי הנושא לא עלה בביקורו בארה\"ב והאשים את העומדים מאחורי הקריאות בהפצת שקרים בניסיון ללבות את המחאה הציבורית."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sk5arwaz7e",
+    "published": "2026-12-26T16:09:17+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003208/",
+    "published": "2026-12-26T16:13:15+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147877",
+    "published": "2026-12-26T16:05:43+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-gun-reform-collection-operation",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-gun-reform-collection-operation.html",
+  "title": "סגן השר שפר: ייתכן שמבצעי איסוף נשק יידרשו בעקבות הרפורמה",
+  "tag": "ביטחון · רפורמת נשק",
+  "entities": [
+   "נמרוד שפר",
+   "יאיר גולן",
+   "איתמר בן גביר",
+   "משטרת ישראל",
+   "ירושלים",
+   "i24NEWS"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "נמרוד שפר, סגן השר לביטחון פנים, התייחס באירוע 'שבת תרבות משען' לאפשרות של שינוי ברפורמת הנשק של איתמר בן גביר. הוא ציין כי אם יתברר שהיא מסכנת את שלום הציבור, ייערכו מבצעי איסוף נשק, וכי השר לביטחון הפנים יאיר גולן בוחן מחדש מדיניות חלוקת הנשק לאזרחים. שפר הביע דאגה מהקריאות להגיע חמושים להפגנות.",
+  "frames": {
+   "left": "",
+   "right": "כיכר השבת ו-JDN הדגישו כי השר יאיר גולן בוחן מחדש את חלוקת הנשק לאזרחים ולא שלל מבצעי איסוף. ישראל היום התייחסו לאפשרות שאזרחים יצטרכו להחזיר כלי נשק."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/deputy-minister-gun-reform-public-safety",
+    "published": "2026-12-26T13:48:38+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/sheffer-golan-reconsider-gun-policy",
+    "published": "2026-12-26T16:21:05+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147878",
+    "published": "2026-12-26T16:06:41+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794257/",
+    "published": "2026-12-26T16:02:57+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22143213",
+    "published": "2026-12-26T12:59:32+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-26-idf-kills-two-militants-gaza-border",
   "date": "2026-12-26",
   "url": "https://pozitsia.co.il/story/2026-12-26-idf-kills-two-militants-gaza-border.html",
@@ -17,7 +257,7 @@
   "coverage": {
    "left": 1,
    "center": 1,
-   "right": 1
+   "right": 2
   },
   "summary": "כוחות צה\"ל חיסלו שני מחבלים שחצו את הקו הצהוב בצפון רצועת עזה. אחד המחוסלים הוא פעיל בג'יהאד האסלאמי.",
   "frames": {
@@ -42,6 +282,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22142964",
     "published": "2026-12-26T10:36:47+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGXzZTZWE4Y0ZNOHBUVVZZVTQ5Y0tJU3hoNTE5ZmNoWUlfNGdEaGV3eXZDbmN3bXdYWTJfWndyM0l6dmVPdUxBdnlWbw",
+    "published": "2026-12-24T21:33:00+00:00"
    }
   ]
  },
@@ -62,8 +308,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 4,
-   "right": 2
+   "center": 5,
+   "right": 5
   },
   "summary": "מספר בלונים חצו משטח מצרים לשטח ישראל במהלך הבוקר, בניסיון להבריח מטען לעבר רצועת עזה. כוחות צה\"ל זיהו את הבלונים ונטרלו אותם בשטח נחל עוז.",
   "frames": {
@@ -112,6 +358,30 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/defense-news/article-919394",
     "published": "2026-12-26T09:50:25+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794259/",
+    "published": "2026-12-26T16:10:02+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701527",
+    "published": "2026-12-26T15:46:28+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KQ1g0d0hENnpZUVdlSnFrczVwRVM2SHhSN0MwYjRwZUdtNDl5SHlpT19GZ3FZTlFrU01RcENLei1DX2U1SUZ4QUJUdkNZcG9tSTFtR3kxWFB4dVM5b1pxcXZtc3h6eElqZVdjay1iVmYzRVk?oc=5",
+    "published": "2026-12-26T14:15:35+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-intercepts-balloons-headed-for-gaza-from-egypt",
+    "published": "2026-12-26T15:34:09+00:00"
    }
   ]
  },
@@ -131,9 +401,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "כוחות רוסיים תקפו את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד שנמשכה 48 שעות. ראש עיריית קייב, ויטלי קליצ'קו, דיווח על פגיעה בתשתית שהביאה לניתוקי מים בחלק מהעיר. לפחות אדם אחד נהרג ו-13 אחרים נפצעו.",
   "frames": {
@@ -176,6 +446,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1402540",
     "published": "2026-12-26T09:58:21+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEV0FwSmlRUTZNWmhNbXg3VlVkd3lQUkg0enpoeDdkWDlyclp4LWo1bFJtbTVLbjdvNWFPZUN2R0lRQm9lSzBIbzhGVQ",
+    "published": "2026-12-26T15:51:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article/.premium/000001a2-b27b-df37-aff6-bbfb32a70000",
+    "published": "2026-12-26T13:37:41+00:00"
    }
   ]
  },
@@ -197,7 +479,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "דווח על פגישה בין ג'ארד קושנר, שליחו של טראמפ, וחליל אל-חיה, בכיר חמאס, באיסטנבול. הפגישה נועדה לדון בתוכנית 20 הנקודות של טראמפ ולוח הזמנים למסירת נשק. מועצת השלום הכחישה את הדיווח.",
   "frames": {
@@ -228,6 +510,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/article-919379",
     "published": "2026-12-25T21:36:13+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003205/",
+    "published": "2026-12-26T16:01:21+00:00"
    }
   ]
  },
@@ -247,7 +535,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 4,
    "right": 4
   },
@@ -310,6 +598,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNS1YeWg0NDdGMWhPSFUtUmNTMm9ZMEU3TWVucVJ0LVByMjJKTEVua1NQcDBaVEFhWXlZclRWc0lzUFpmUW9WeDNFTWNESk50Y250TWstZTVEYlJ3R09OaVNfT1FVVEpVMUZtQU82bnNMSHJGN3FYX1FYb1RDRE9ELUtuTjdiQzJxWFptekxBNy12OFg1YWJYYzFzcDZpaURuMG9uYXktR0Zmd0J4Rmo4eWJ5YjVIaFJiUU05bzJ4a00xdTFLbHVXTDhLUk4",
     "published": "2026-12-25T20:42:52+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+    "published": "2026-12-25T22:54:57+00:00"
    }
   ]
  },
@@ -330,8 +624,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 5
   },
   "summary": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת. ההפגנה אושרה בתנאים ובמסגרתה רחוב קפלן ייסגר בחלקו, וייתכן דילול תנועה בנתיבי איילון.",
   "frames": {
@@ -380,6 +674,24 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNWpPdk5aUHJGdDJFaTNkVHJON3hIZ1RqQW5kN0VzdlJHa3pPRWdTVFJuaWtFemRnd1NLemFKQUJnenNpWE1PMmx3MFlSd3g4SGdfQS1ldDBQZjlHVk9BREtZa2VyZFJ6c0FaTk1aWVpPVHk3V1ROR3RjQTNMcDlUcDRlVi02akF2aDRMTEEzQnktUTRkb0xyQnlXenZxUGR0OTZvamg1djlyLVhndzFFX296WnEzQ2g0SVplTjg2NUV4VXRabjBtMVJUb0ROY0RtSGd3b1dXZw",
     "published": "2026-12-26T09:20:20+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967829",
+    "published": "2026-12-26T13:53:46+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701525",
+    "published": "2026-12-26T15:42:15+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yejFISHlHM0hISDNqQXFUdWo1dG1nc3U1YWdfVEw3RW55emwzVDljcUVDMHBNQjk5VV94ajNFZ29iSE5OR29ha3VVQkNNbE9ubWVCSF92enBXOUMyNWFfQ3ZOLVQ4dw",
+    "published": "2026-12-24T14:10:25+00:00"
    }
   ]
  },
@@ -400,8 +712,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 2
+   "center": 2,
+   "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט התייחס בסיכום שבועי לפגישתו עם נשיא ארהב דונלד טראמפ, למפגש העדכון עם יור האופוזיציה בנימין נתניהו ולהפגנות המתוכננות. איזנקוט קרא למנוע הידרדרות לאלימות ולגזענות והודיע על דיון מיוחד בנושא ההסתה בחברה הישראלית, וכן על חידוש נוהג העדכון הקבוע בין ראש הממשלה ליו\"ר האופוזיציה.",
   "frames": {
@@ -426,6 +738,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22141425",
     "published": "2026-12-25T13:32:33+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/eisenkot-incitement-violence-us-visit-summary",
+    "published": "2026-12-26T15:27:20+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1kv8x2zxe",
+    "published": "2026-12-25T14:05:48+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101019996-רגע-לפני-שבת-איזנקוט-במסר-למפגיני-הימין",
+    "published": "2026-12-25T13:35:46+00:00"
    }
   ]
  },
@@ -446,7 +776,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 5
   },
   "summary": "המפכל דני לוי הנחה את גורמי המקצוע במשטרה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים, בעקבות פנייתה של יור הוועדה לביטחון לאומי מירב כהן. ההנחיה באה בתגובה לאירועי אלימות בהפגנה האחרונה בתל אביב.",
@@ -502,6 +832,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2003185/",
     "published": "2026-12-25T11:11:30+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1fevsabme",
+    "published": "2026-12-26T14:11:45+00:00"
    }
   ]
  },
@@ -672,7 +1008,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 4,
+   "center": 5,
    "right": 7
   },
   "summary": "ראש האופוזיציה בנימין נתניהו ושר הביטחון גדי איזנקוט נפגשו היום לפגישת עדכון ביטחוני שנמשכה כשעה וחצי. הפגישה התקיימה לאחר פגישתו של איזנקוט עם הנשיא טראמפ בארצות הברית, והיא נערכה בנוכחות המזכיר הצבאי.",
@@ -758,6 +1094,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/eisenkot-briefs-netanyahu-following-trump-meeting",
     "published": "2026-12-25T11:38:18+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/eisenkot-trump-meeting-arab-media",
+    "published": "2026-12-23T10:51:21+00:00"
    }
   ]
  },

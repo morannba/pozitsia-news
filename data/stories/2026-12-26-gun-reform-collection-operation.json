@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-26-gun-reform-collection-operation",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-26T18:42",
+  "title": "סגן השר שפר: ייתכן שמבצעי איסוף נשק יידרשו בעקבות הרפורמה",
+  "tag": "ביטחון · רפורמת נשק",
+  "arena": "ישראל",
+  "summary_center": "נמרוד שפר, סגן השר לביטחון פנים, התייחס באירוע 'שבת תרבות משען' לאפשרות של שינוי ברפורמת הנשק של איתמר בן גביר. הוא ציין כי אם יתברר שהיא מסכנת את שלום הציבור, ייערכו מבצעי איסוף נשק, וכי השר לביטחון הפנים יאיר גולן בוחן מחדש מדיניות חלוקת הנשק לאזרחים. שפר הביע דאגה מהקריאות להגיע חמושים להפגנות.",
+  "summary_left": "",
+  "summary_right": "כיכר השבת ו-JDN הדגישו כי השר יאיר גולן בוחן מחדש את חלוקת הנשק לאזרחים ולא שלל מבצעי איסוף. ישראל היום התייחסו לאפשרות שאזרחים יצטרכו להחזיר כלי נשק.",
+  "summary_center_frame": "i24NEWS סיקרו את הדברים באופן עובדתי, תוך ציטוט ישיר של דברי שפר. ערוץ 7 דיווח על כך בצורה דומה.",
+  "common": "כל המקורות מדווחים כי סגן השר נמרוד שפר התייחס לאפשרות של מבצעי איסוף נשק בעקבות בחינה מחודשת של הרפורמה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "נמרוד שפר",
+    "יאיר גולן",
+    "איתמר בן גביר",
+    "משטרת ישראל",
+    "ירושלים",
+    "i24NEWS"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 20,
+    "r": 80,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/26/16ca3260-012e-11f2-ad99-b3f49a0be909__h3268_w4902.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/local/deputy-minister-gun-reform-public-safety"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "סגן השר לביטחון פנים: \"אם נגיע למסקנה שרפורמת הנשק מסכנת את הציבור נעשה מבצעי איסוף\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/deputy-minister-gun-reform-public-safety",
+      "author": "i24NEWS",
+      "published": "2026-12-26T13:48:38+00:00",
+      "angle": "דיווח עובדתי על הצהרות סגן השר בנוגע לרפורמת הנשק.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "שפר מזהיר: \"חולקו נשקים ללא הבחנה - נבצע איסוף\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/sheffer-golan-reconsider-gun-policy",
+      "author": "כיכר השבת",
+      "published": "2026-12-26T16:21:05+00:00",
+      "angle": "הדגשת ביקורת על רפורמת הנשק הקודמת והצגת הממשלה החדשה כמי שמבטלת אותה.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "סגן השר שפר: ייתכן שנצא למבצעי איסוף נשק מאזרחים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147878",
+      "author": "",
+      "published": "2026-12-26T16:06:41+00:00",
+      "angle": "דיווח עובדתי על הצהרות סגן השר בנוגע לרפורמת הנשק.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "במשרד לביטחון פנים שוקלים: איסוף הנשק שחילק בן גביר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2794257/",
+      "author": "מערכת JDN",
+      "published": "2026-12-26T16:02:57+00:00",
+      "angle": "דיווח עובדתי על הצהרות סגן השר בנוגע לרפורמת הנשק.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "רפורמת הנשק של בן גביר על הכוונת: סגנו של גולן שוקל \"מבצעי איסוף\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22143213",
+      "author": "אבי כהן",
+      "published": "2026-12-26T12:59:32+00:00",
+      "angle": "דיווח עובדתי על הצהרות סגן השר בנוגע לרפורמת הנשק והתייחסות לקריאות להפגנות חמושות.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T18:42",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-26T18:50",
+  "auto": true
+}

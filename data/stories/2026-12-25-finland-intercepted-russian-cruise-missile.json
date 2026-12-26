@@ -23,11 +23,11 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 11,
-    "c": 45,
-    "r": 44,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 4,
       "right": 4
     }
@@ -136,6 +136,17 @@
       "published": "2026-12-25T20:42:52+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "נאטו תחדד את ההגנה בעקבות טיל רוסי שנורה מעל פינלנד",
+      "title_orig": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "author": "",
+      "published": "2026-12-25T22:54:57+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +156,6 @@
   },
   "published_at": "2026-12-26T10:43",
   "auto": true,
-  "updated_at": "2026-12-26T14:41",
-  "backfilled_at": "2026-12-26T14:41"
+  "updated_at": "2026-12-26T18:40",
+  "backfilled_at": "2026-12-26T18:40"
 }

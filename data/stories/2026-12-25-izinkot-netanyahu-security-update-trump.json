@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 15,
-    "c": 31,
-    "r": 54,
+    "l": 14,
+    "c": 36,
+    "r": 50,
     "count": {
       "left": 2,
-      "center": 4,
+      "center": 5,
       "right": 7
     }
   },
@@ -180,6 +180,17 @@
       "published": "2026-12-25T11:38:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "השוואות לנתניהו והסוגיה הסורית: סיקור פגישת טראמפ-איזנקוט בעולם הערבי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/eisenkot-trump-meeting-arab-media",
+      "author": "",
+      "published": "2026-12-23T10:51:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -189,6 +200,6 @@
   },
   "published_at": "2026-12-25T23:15",
   "auto": true,
-  "updated_at": "2026-12-26T14:41",
-  "backfilled_at": "2026-12-26T14:41"
+  "updated_at": "2026-12-26T18:40",
+  "backfilled_at": "2026-12-26T18:40"
 }

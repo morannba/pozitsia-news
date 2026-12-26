@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 10,
+    "c": 40,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -114,6 +114,39 @@
       "published": "2026-12-26T09:20:20+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "ההפגנה הערב בקפלן: שיבושי תנועה בתל אביב; המשטרה תתגבר כוחות | מפת החסימות המלאה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967829",
+      "author": "",
+      "published": "2026-12-26T13:53:46+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "משטרה מתכוננת למצעד קפלן עם אלפי שוטרים וחוקרי משטרת סמויים",
+      "title_orig": "Police prepare for Kaplan protest with 2,000 officers and 300 undercover detectives",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701525",
+      "author": "",
+      "published": "2026-12-26T15:42:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "משרד התחבורה נערך מחדש: מדריך ההגעה להפגנה בקפלן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yejFISHlHM0hISDNqQXFUdWo1dG1nc3U1YWdfVEw3RW55emwzVDljcUVDMHBNQjk5VV94ajNFZ29iSE5OR29ha3VVQkNNbE9ubWVCSF92enBXOUMyNWFfQ3ZOLVQ4dw",
+      "author": "",
+      "published": "2026-12-24T14:10:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -123,6 +156,6 @@
   },
   "published_at": "2026-12-26T09:31",
   "auto": true,
-  "updated_at": "2026-12-26T14:41",
-  "backfilled_at": "2026-12-26T14:41"
+  "updated_at": "2026-12-26T18:40",
+  "backfilled_at": "2026-12-26T18:40"
 }
