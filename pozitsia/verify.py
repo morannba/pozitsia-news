@@ -14,6 +14,7 @@ from .llm import generate_json
 from .names import unsupported_quotes
 
 QUEUE = ROOT / "data" / "review_queue.json"
+DONE = ROOT / "data" / "review_done.json"  # ids the daily review already handled (written only by the review)
 HEB_WORD = re.compile(r"[\u05D0-\u05EA][\u05D0-\u05EA'\"״׳-]{3,}")
 NUM = re.compile(r"\d[\d,.]*")
 CHECK_FIELDS = ("title", "summary_center", "common")
@@ -147,7 +148,14 @@ def queue(story):
         q = json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else []
     except ValueError:
         q = []
-    q = [x for x in q if x.get("id") != story["id"]]
+    try:
+        done = set(json.loads(DONE.read_text(encoding="utf-8"))) if DONE.exists() else set()
+    except ValueError:
+        done = set()
+    q = [x for x in q if x.get("id") != story["id"] and x.get("id") not in done]
+    if story["id"] in done:
+        QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return
     q.append({"id": story["id"], "title": story.get("title", ""), "at": v.get("at"),
               "flags": [f for f in v.get("flags", []) if not f["fixed"]]})
     QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

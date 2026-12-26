@@ -29,6 +29,18 @@ def _pairs():
     return pairs
 
 
+# abbreviations the model writes without gershayim ("שבכ" for שב"כ); prefixes ה/ו/ב/ל/מ/ש/כ allowed
+ABBR = {"שבכ": 'שב"כ', "שבשכ": 'שב"כ', "יור": 'יו"ר', "בגץ": 'בג"ץ', "צהל": 'צה"ל', "רהמ": 'רה"מ',
+        "חכ": 'ח"כ', "איוש": 'איו"ש', "תאל": 'תא"ל', "אלוף-משנה": "אלוף משנה", "רמטכל": 'רמטכ"ל',
+        "שבס": 'ש"ס', "ארהב": 'ארה"ב', "בגצ": 'בג"ץ', "יועמש": 'יועמ"ש', "יועמשית": 'יועמ"שית'}
+_ABBR_RE = re.compile(r"(?<![\u05D0-\u05EA\"״'])([הובלמשכ]{0,2})(" + "|".join(sorted(map(re.escape, ABBR), key=len, reverse=True))
+                      + r")(?![\u05D0-\u05EA\"״'])")
+
+
+def fix_abbr(s):
+    return _ABBR_RE.sub(lambda m: m.group(1) + ABBR[m.group(2)], s) if s else s
+
+
 def fix_names(s):
     if not s:
         return s
@@ -41,7 +53,7 @@ def fix_story_names(story):
     """In place: generated fields, translated source titles and entities."""
     for k in TEXT_KEYS:
         if isinstance(story.get(k), str):
-            story[k] = fix_names(story[k])
+            story[k] = fix_abbr(fix_names(story[k]))
     story["entities"] = [fix_names(e) for e in story.get("entities") or []]
     for s in story.get("sources") or []:
         if s.get("lang") == "en":
