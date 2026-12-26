@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 11,
+    "l": 17,
     "c": 33,
-    "r": 56,
+    "r": 50,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 5
+      "left": 2,
+      "center": 4,
+      "right": 6
     }
   },
   "image": {
@@ -136,6 +136,39 @@
       "published": "2026-12-25T10:20:32+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "הסתיימה פגישת העדכון בין ראש הממשלה גדי איזנקוט ובין יו\"ר האופוזיציה בנימין נתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402362",
+      "author": "",
+      "published": "2026-12-25T09:56:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "איזנקוט יחדש תדריכים לראש האופוזיציה נתניהו",
+      "title_orig": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOW5LMHgzZGkxWHpxd0J4RFRWNHZhTWk5Ui1sVFRaMlNZcFdLRlQzWnZzUTVjNlRUUnk1c3JPUlRvNXR0VFFZVWhkOXoyU21MWkRsNlJtazQ3dmxDa1hja0J0M04xTE1DcmQwZkVoY0puS1N0dTlfVFRJQTRnUzFtQWxSci1tSGJ2eW1lckRjQzJYZkViNDFWSGljZDJZczhRYkROQnNPVDlzZ3Ywa1HSAbMBQVVfeXFMTVRCeERROFJMcWl0dU5wZVAtSlNxbW90MHd3WjMwWGFVa1U3YW5wcTR6V0JGMjZXWXdzTHl0cGNRMmxjcC1xR2VRNnRDQW40T3N4cGJlZVZZSnBzR1hGNEpLYnFIV0tmZXgwalY1QUFjV0ZVZWdCNnlfSEdnODNrc1ZwWm1qbGJfWEgzUzlGbGphNm1LVmRIZnJ1Rl9wYU53RTBLdGNYRWRIS0lWV2FqZFcyU00",
+      "author": "",
+      "published": "2026-12-26T05:02:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי השיחה עם טראמפ: איזנקוט הזמין את נתניהו ל״פגישת עדכון״",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/eisenkot-invites-netanyahu-update-meeting",
+      "author": "",
+      "published": "2026-12-24T15:14:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +178,6 @@
   },
   "published_at": "2026-12-25T23:15",
   "auto": true,
-  "updated_at": "2026-12-26T09:20",
-  "backfilled_at": "2026-12-26T09:20"
+  "updated_at": "2026-12-26T10:37",
+  "backfilled_at": "2026-12-26T10:37"
 }

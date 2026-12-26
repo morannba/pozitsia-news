@@ -22,12 +22,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 60,
-    "r": 40,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -90,6 +90,17 @@
       "published": "2026-12-25T21:33:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "שוב זה קורה: נער חרדי ניסה להתגנב למטוס - ונתפס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IWWlJREVoMmc2bHhrREtFS0RFLVhyZTY3bXVfZFFPbWdYRjE4LVB0M2ZEUlgxeWJUMUlfMGJQcDFDNFNnSFNCZmhhOA",
+      "author": "",
+      "published": "2026-12-25T09:53:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -99,6 +110,6 @@
   },
   "published_at": "2026-12-25T23:15",
   "auto": true,
-  "updated_at": "2026-12-26T09:20",
-  "backfilled_at": "2026-12-26T09:20"
+  "updated_at": "2026-12-26T10:37",
+  "backfilled_at": "2026-12-26T10:37"
 }

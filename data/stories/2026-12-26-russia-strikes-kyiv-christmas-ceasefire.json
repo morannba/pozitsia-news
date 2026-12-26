@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-26-russia-strikes-kyiv-christmas-ceasefire",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-26T10:39",
+  "title": "רוסיה תקפה את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד",
+  "tag": "ביטחון · רוסיה ואוקראינה",
+  "arena": "רוסיה ואוקראינה",
+  "summary_center": "כוחות רוסיים תקפו את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד שנמשכה 48 שעות. ראש עיריית קייב, ויטלי קליצ'קו, דיווח על פגיעה בתשתית שהביאה לניתוקי מים בחלק מהעיר. לפחות אדם אחד נהרג ו-13 אחרים נפצעו.",
+  "summary_left": "The Guardian מציינים כי התקיפה התרחשה מיד לאחר סיום הפסקת האש, תוך שהם מציינים כי מוסקבה לא הסכימה להאריך אותה. New York Times מזכירים כי הפסקת האש הראשונית הושגה במסגרת משא ומתן בתקופת ממשל טראמפ.",
+  "summary_right": "Washington Examiner מתאר את התקיפה ככזו שהתרחשה זמן קצר לאחר סיום ההפוגה הזמנית לכבוד חג המולד, תוך שימוש בתיאור עובדתי של האירוע.",
+  "summary_center_frame": "BBC מדווחת על כך שאדם אחד נהרג ו-13 אחרים נפצעו בתקיפה שפגעה במבנה מגורים ובמוסד חינוכי, וכן על ניתוקי המים שהושפעו מהפגיעה בתשתית. קליצ'קו ציין כי התושבים בצפון מזרח הנהר דנייפר נפגעו.",
+  "common": "כל המקורות מסכימים שתקיפה רוסית אירעה בקייב זמן קצר לאחר סיום הפסקת האש לחג המולד, וגרמה לפגיעות בבתים ובמוסדות ולניתוק מים בחלק מהעיר.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "קייב",
+    "רוסיה",
+    "אוקראינה",
+    "ויטלי קליצ'קו",
+    "דנייפר",
+    "מוסקבה"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 50,
+    "c": 25,
+    "r": 25,
+    "count": {
+      "left": 2,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cf5160645b8cb1761a00d07fbc5f0902",
+    "credit": "The Guardian",
+    "credit_link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+  },
+  "sources": [
+    {
+      "source": "guardian",
+      "title": "תקיפות רקטות פגעו בקייב זמן קצר לאחר תום ההפוגה לחג",
+      "title_orig": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "author": "Guardian staff and agencies",
+      "published": "2026-12-26T05:10:34+00:00",
+      "angle": "The Guardian מתמקד בסירוב מוסקבה להאריך את הפסקת האש והזמן המיידי של התקיפה לאחר סיומה.",
+      "kind": "news"
+    },
+    {
+      "source": "nyt",
+      "title": "רוסיה תוקפת את קייב זמן קצר לאחר סיום ההפוגה",
+      "title_orig": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "author": "Lars Dolder",
+      "published": "2026-12-26T02:52:16+00:00",
+      "angle": "New York Times מדגיש את ההקשר הפוליטי של הפסקת האש הראשונית שהושגה בתקופת ממשל טראמפ.",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "תקיפות רוסיות הותירו חלק גדול מקייב ללא מים לאחר סיום ההפוגה לחג המולד",
+      "title_orig": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2026-12-26T07:32:20+00:00",
+      "angle": "BBC מציג את האירוע ככזה שגרם לפגיעה בנפש ולניתוקי מים נרחבים בעיר.",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "רוסיה תוקפת את קייב זמן קצר לאחר סיום ההפוגה הזמנית לכבוד חג המולד",
+      "title_orig": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVNqOHNHeDdENmhKU0hKSHlxdFREcmhBeDdOYkttcXpNeDhJbTUyd1F1LUZaSkdub3dSRE55aktLRGNTM2NjZFUtMXJPYmxTZUg5WWZhLWU4X240TVlWSE85a2JDQ0pRczdUdi1fSDB2VEFHWEJkbTBnQ3RIUk1iTGtXaXBlZENzdGQ5RkxkX09ISG1oRnRrMUNhNktDZUxhUFROaTFjdXR2NzQzUllWTjFlUWQ1ZGU5cVRn?oc=5",
+      "author": "",
+      "published": "2026-12-26T06:07:58+00:00",
+      "angle": "Washington Examiner מתאר את האירוע באופן עובדתי בלבד, תוך התמקדות בזמן בין סיום ההפוגה הזמנית לתקיפה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-26T10:39",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "wrong",
+        "fixed": false,
+        "text": "כוחות רוסיים תקפו את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד שנמשכה 48 שעות.",
+        "detail": "כוחות רוסיים תקפו את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד שנמשכה 48 שעות. - הכתבות מציינות הפוגה של 48 שעות בכתבה [1], אך לא כתובה כאן."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-26T10:43",
+  "auto": true
+}

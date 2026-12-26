@@ -1,5 +1,109 @@
 [
  {
+  "id": "2026-12-26-smuggling-balloons-egypt-gaza",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-smuggling-balloons-egypt-gaza.html",
+  "title": "בלוני הברחה ממצרים נטרלו על ידי כוחות הביטחון, ניסיון להבריח לעזה",
+  "tag": "ביטחון · גבולות",
+  "entities": [
+   "נחל עוז",
+   "רצועת עזה",
+   "מועצת השלום לעזה",
+   "ג'ארד קושנר",
+   "חליל אל חיה",
+   "אורי אפשטיין"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "כוחות הביטחון נטרלו בלונים שחדרו משטח מצרים לשטח ישראל, בניסיון הברחה לרצועת עזה. האירוע התרחש בגזרת נחל עוז.",
+  "frames": {
+   "left": "",
+   "right": "ראש מועצת שער הנגב קרא לגורמי הביטחון לבדיקה יסודית של האירוע ולבירור כיצד הבלונים הגיעו למרחב נחל עוז."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/byuqlxtb7e",
+    "published": "2026-12-26T08:16:19+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402521",
+    "published": "2026-12-26T07:58:18+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-02",
+    "published": "2026-12-26T07:44:29+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22142659",
+    "published": "2026-12-26T08:13:05+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-russia-strikes-kyiv-christmas-ceasefire",
+  "date": "2026-12-26",
+  "url": "https://pozitsia.co.il/story/2026-12-26-russia-strikes-kyiv-christmas-ceasefire.html",
+  "title": "רוסיה תקפה את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד",
+  "tag": "ביטחון · רוסיה ואוקראינה",
+  "entities": [
+   "קייב",
+   "רוסיה",
+   "אוקראינה",
+   "ויטלי קליצ'קו",
+   "דנייפר",
+   "מוסקבה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "כוחות רוסיים תקפו את קייב זמן קצר לאחר סיום הפסקת אש לחג המולד שנמשכה 48 שעות. ראש עיריית קייב, ויטלי קליצ'קו, דיווח על פגיעה בתשתית שהביאה לניתוקי מים בחלק מהעיר. לפחות אדם אחד נהרג ו-13 אחרים נפצעו.",
+  "frames": {
+   "left": "The Guardian מציינים כי התקיפה התרחשה מיד לאחר סיום הפסקת האש, תוך שהם מציינים כי מוסקבה לא הסכימה להאריך אותה. New York Times מזכירים כי הפסקת האש הראשונית הושגה במסגרת משא ומתן בתקופת ממשל טראמפ.",
+   "right": "Washington Examiner מתאר את התקיפה ככזו שהתרחשה זמן קצר לאחר סיום ההפוגה הזמנית לכבוד חג המולד, תוך שימוש בתיאור עובדתי של האירוע."
+  },
+  "sources": [
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+    "published": "2026-12-26T05:10:34+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "published": "2026-12-26T02:52:16+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T07:32:20+00:00"
+   },
+   {
+    "outlet": "wexaminer",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbVNqOHNHeDdENmhKU0hKSHlxdFREcmhBeDdOYkttcXpNeDhJbTUyd1F1LUZaSkdub3dSRE55aktLRGNTM2NjZFUtMXJPYmxTZUg5WWZhLWU4X240TVlWSE85a2JDQ0pRczdUdi1fSDB2VEFHWEJkbTBnQ3RIUk1iTGtXaXBlZENzdGQ5RkxkX09ISG1oRnRrMUNhNktDZUxhUFROaTFjdXR2NzQzUllWTjFlUWQ1ZGU5cVRn?oc=5",
+    "published": "2026-12-26T06:07:58+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-26-kushner-hamas-meeting-istanbul-report-denied",
   "date": "2026-12-26",
   "url": "https://pozitsia.co.il/story/2026-12-26-kushner-hamas-meeting-istanbul-report-denied.html",
@@ -52,6 +156,58 @@
   ]
  },
  {
+  "id": "2026-12-25-finland-intercepted-russian-cruise-missile",
+  "date": "2026-12-25",
+  "url": "https://pozitsia.co.il/story/2026-12-25-finland-intercepted-russian-cruise-missile.html",
+  "title": "פינלנד יירטה טיל שיוט רוסי בשטח האווירי שלה",
+  "tag": "ביטחון · אירופה",
+  "entities": [
+   "אלכסנדר סטוב",
+   "פטרי אורפו",
+   "שגריר רוסיה",
+   "פינלנד",
+   "רוסיה",
+   "אוקראינה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "מטוסי קרב פיניים יירטו טיל שיוט רוסי בשטח האווירי של המדינה ביום רביעי. נשיא פינלנד, אלכסנדר סטוב, אמר כי אין בסיס להניח שמדובר במעשה מכוון. משרד החוץ הפיני זימן את שגריר רוסיה לשיחה.",
+  "frames": {
+   "left": "הארץ מציין כי ראש ממשלת פינלנד, פטרי אורפו, אמר שהתוקפנות הרוסית מובילה למצבים מסוכנים. הכתבה מדגישה את הקשר בין האירוע לפסקת האש באוקראינה.",
+   "right": "ערוץ 7 וישראל היום מתמקדים בכך שמדובר ככל הנראה בטיל שיוט רוסי, וכי זו הפעם הראשונה מאז מלחמת העולם השנייה שהמדינה פותחת באש על מטרה עוינת בשטחה. ישראל היום מציינת כי הטיל היה קרוב למחסן חומרי נפץ."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/europe/2026-12-25/ty-article/.premium/000001a2-acd3-dcd0-adbf-bcd77ae70000",
+    "published": "2026-12-25T10:51:10+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjcq8jnwmx",
+    "published": "2026-12-25T14:57:04+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147851",
+    "published": "2026-12-25T12:27:44+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22140907",
+    "published": "2026-12-25T12:19:23+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-kappal-protest-police-preparations",
   "date": "2026-12-25",
   "url": "https://pozitsia.co.il/story/2026-12-25-kappal-protest-police-preparations.html",
@@ -68,8 +224,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 0,
-   "right": 2
+   "center": 2,
+   "right": 3
   },
   "summary": "המשטרה נערכת בכוחות מתוגברים להפגנה שתתקיים בצומת קפלן במוצאי שבת. ההפגנה אושרה בתנאים ובמסגרתה רחוב קפלן ייסגר בחלקו, וייתכן דילול תנועה בנתיבי איילון.",
   "frames": {
@@ -94,6 +250,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22139525",
     "published": "2026-12-25T08:17:57+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/police-tighten-security-ahead-of-saturdays-tel-aviv-protest",
+    "published": "2026-12-25T12:15:49+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xMzUxTEN6NXZVTkpGUFlINENrSmI4bmJvdVpZdzRKY05yUEJTSFhYbUVQYkxraU52bkNjb2hlTnVWekg5NVp4dWZVVk1OZzhQbzhzX3JGcGlva2ROdGc5NEc5OXU",
+    "published": "2026-12-23T17:52:08+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/police-prepare-for-protests-masked-enforcement",
+    "published": "2026-12-25T18:09:12+00:00"
    }
   ]
  },
@@ -161,7 +335,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "המפכל דני לוי הנחה את גורמי המקצוע במשטרה לקדם אכיפה פלילית נגד מתפרעים רעולי פנים, בעקבות פנייתה של יור הוועדה לביטחון לאומי מירב כהן. ההנחיה באה בתגובה לאירועי אלימות בהפגנה האחרונה בתל אביב.",
   "frames": {
@@ -210,6 +384,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22139700",
     "published": "2026-12-25T08:45:22+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003185/",
+    "published": "2026-12-25T11:11:30+00:00"
    }
   ]
  },
@@ -231,7 +411,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 3
+   "right": 4
   },
   "summary": "השבכ עצרו צעיר כבן 20, תושב מרכז הגדה או יוש, בחשד לתכנון לפגיעה באישיות פוליטית בכירה. החקירה מתנהלת בימ”ר ש”י ובשב”כ, ונאסר על העצור להיפגש עם עורך דין. מעצרו הוארך עד ה-3 בינואר.",
   "frames": {
@@ -286,6 +466,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22141254",
     "published": "2026-12-25T13:04:26+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1147850",
+    "published": "2026-12-25T12:26:50+00:00"
    }
   ]
  },
@@ -305,7 +491,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 2
+   "right": 3
   },
   "summary": "נער כבן 14 ניסה הלילה לפרוץ לשטח האווירי של נתב\"ג, זאת לאחר שבשנה האחרונה כבר עלה למטוס ללא דרכון או כרטיס טיסה. צוותי הביטחון סכלו את הניסיון והעבירו אותו לגורמי הרווחה והמשטרה. האירוע הוא השלישי שבו מעורב הנער.",
   "frames": {
@@ -342,6 +528,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85djVaMTVZNWhYWEtFTFEzV1hRMi1JNHZiY042c180TjRxY1RHZ1QxcHhrN3pXYXZxS1hXMVVSa3lqY3J4c0lsVFJqM3ItMXc3SEdvZzRWZGg0dWxNaUh0SkJ5ZFA5TW9HdGwyVFZWSVY",
     "published": "2026-12-25T21:33:50+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IWWlJREVoMmc2bHhrREtFS0RFLVhyZTY3bXVfZFFPbWdYRjE4LVB0M2ZEUlgxeWJUMUlfMGJQcDFDNFNnSFNCZmhhOA",
+    "published": "2026-12-25T09:53:00+00:00"
    }
   ]
  },
@@ -361,9 +553,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 5
+   "left": 2,
+   "center": 4,
+   "right": 6
   },
   "summary": "ראש האופוזיציה בנימין נתניהו ושר הביטחון גדי איזנקוט נפגשו היום לפגישת עדכון ביטחוני שנמשכה כשעה וחצי. הפגישה התקיימה לאחר פגישתו של איזנקוט עם הנשיא טראמפ בארצות הברית, והיא נערכה בנוכחות המזכיר הצבאי.",
   "frames": {
@@ -424,6 +616,24 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/flashes/2794184/",
     "published": "2026-12-25T10:20:32+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402362",
+    "published": "2026-12-25T09:56:25+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOW5LMHgzZGkxWHpxd0J4RFRWNHZhTWk5Ui1sVFRaMlNZcFdLRlQzWnZzUTVjNlRUUnk1c3JPUlRvNXR0VFFZVWhkOXoyU21MWkRsNlJtazQ3dmxDa1hja0J0M04xTE1DcmQwZkVoY0puS1N0dTlfVFRJQTRnUzFtQWxSci1tSGJ2eW1lckRjQzJYZkViNDFWSGljZDJZczhRYkROQnNPVDlzZ3Ywa1HSAbMBQVVfeXFMTVRCeERROFJMcWl0dU5wZVAtSlNxbW90MHd3WjMwWGFVa1U3YW5wcTR6V0JGMjZXWXdzTHl0cGNRMmxjcC1xR2VRNnRDQW40T3N4cGJlZVZZSnBzR1hGNEpLYnFIV0tmZXgwalY1QUFjV0ZVZWdCNnlfSEdnODNrc1ZwWm1qbGJfWEgzUzlGbGphNm1LVmRIZnJ1Rl9wYU53RTBLdGNYRWRIS0lWV2FqZFcyU00",
+    "published": "2026-12-26T05:02:42+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/eisenkot-invites-netanyahu-update-meeting",
+    "published": "2026-12-24T15:14:12+00:00"
    }
   ]
  },
@@ -445,7 +655,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 5
+   "right": 6
   },
   "summary": "צה\"ל ושב\"כ חיסלו שלושה מחבלי חמאס במרכז רצועת עזה. בין המחוסלים: ראש חוליה שפשט לקיבוץ בארי ב-7 באוקטובר, וסגן מפקד מחלקת נוח'בה שהשתתף במתקפת 7 באוקטובר. צה\"ל טוען כי השלושה פעלו לשיקום יכולות חמאס ותכננו פיגועים תוך הפרת הסכם הפסקת האש.",
   "frames": {
@@ -512,6 +722,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/iaf-shin-bet-slay-three-hamas-terrorists-in-central-gaza",
     "published": "2026-12-25T08:47:07+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBodTlKWXBwbE1rbVZiOU9MUEpOeWxyUC1PYmNiTlU5dWVfaUVWX0dTcGhqWHc3NF9CclZGanFna2RCdEtKTl81QnhyUjVfcGNZUnE5Y2dsaThCWkRNZjJ0SnpFSXZ2emhf",
+    "published": "2026-12-24T05:24:29+00:00"
    }
   ]
  },
@@ -533,7 +749,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 4
+   "right": 5
   },
   "summary": "תמיר נמרודי, סמל ראשון בדרגת לוחם צה\"ל שנחטף ב-7 באוקטובר מבסיס מתק בעזה, נפטר כתוצאה מתקיפה אווירית של הצבא שהתרחשה בשטח הרצועה בתאריך 9 באוקטובר. ממצאי התחקיר הוצגו למשפחת נמרודי.",
   "frames": {
@@ -600,6 +816,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22138887",
     "published": "2026-12-25T06:06:10+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003166/",
+    "published": "2026-12-25T06:09:11+00:00"
    }
   ]
  },

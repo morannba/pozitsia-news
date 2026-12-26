@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 0,
-    "r": 67,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 0,
-      "right": 2
+      "center": 2,
+      "right": 3
     }
   },
   "image": {
@@ -70,6 +70,39 @@
       "published": "2026-12-25T08:17:57+00:00",
       "angle": "מדווח על ההיערכות המשטרתית ומציין את התפרעויות האלימות שהיו בהפגנות קודמות.",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "משטרה מגבירה אמצעי בטיחות לקראת ההפגנה בתל אביב בשבת",
+      "title_orig": "Police tighten security ahead of Saturday’s Tel Aviv protest",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/police-tighten-security-ahead-of-saturdays-tel-aviv-protest",
+      "author": "",
+      "published": "2026-12-25T12:15:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "2,000 שוטרים, סמויים ומפקד המחוז: המשטרה תכפיל את הכוחות בהפגנה במוצ\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xMzUxTEN6NXZVTkpGUFlINENrSmI4bmJvdVpZdzRKY05yUEJTSFhYbUVQYkxraU52bkNjb2hlTnVWekg5NVp4dWZVVk1OZzhQbzhzX3JGcGlva2ROdGc5NEc5OXU",
+      "author": "",
+      "published": "2026-12-23T17:52:08+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "הכפלת כוחות ואכיפה נגד רעולי פנים: היערכות שיא במשטרה לקראת ההפגנות מחר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/police-prepare-for-protests-masked-enforcement",
+      "author": "",
+      "published": "2026-12-25T18:09:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-26T09:31",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T10:37",
+  "backfilled_at": "2026-12-26T10:37"
 }

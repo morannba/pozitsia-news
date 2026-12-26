@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -114,6 +114,17 @@
       "published": "2026-12-25T08:45:22+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "בן גביר דורש מהמפכ\"ל: עצור את רעולי הפנים מהמהומות מטייבה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003185/",
+      "author": "",
+      "published": "2026-12-25T11:11:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -122,5 +133,7 @@
     "open": 0
   },
   "published_at": "2026-12-26T09:31",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T10:37",
+  "backfilled_at": "2026-12-26T10:37"
 }

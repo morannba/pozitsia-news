@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 12,
-    "c": 50,
-    "r": 38,
+    "l": 11,
+    "c": 45,
+    "r": 44,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -125,6 +125,17 @@
       "published": "2026-12-25T13:04:26+00:00",
       "angle": "ישראל היום מתמקד בהתנגדות של ארגון חוננו למעצר.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "צעיר נעצר בחשד לפגיעה בנבחר ציבור; נאסר עליו לפגוש עורך דין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147850",
+      "author": "",
+      "published": "2026-12-25T12:26:50+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -140,5 +151,7 @@
     "open": 1
   },
   "published_at": "2026-12-26T09:31",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-26T10:37",
+  "backfilled_at": "2026-12-26T10:37"
 }
