@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-27-teenager-defense-plant-foreign-agent",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-27T14:50",
+  "title": "קטין מואשם במגע עם סוכן זר במהלך עבודתו במפעל ביטחוני",
+  "tag": "ביטחון · פלילים",
+  "arena": "איראן",
+  "summary_center": "קטין בן 17 מאזור המרכז מואשם במגע עם סוכן זר במהלך תקופת 'שאגת הארי', בעודו עובד במפעל ביטחוני ונחשף למידע סודי. הפרקליטות ביקשה את מעצרו עד תום ההליכים, והוגש כתב אישום בבית המשפט המחוזי לנוער בלוד.",
+  "summary_left": "",
+  "summary_right": "הנער קיבל 244 דולר במטבעות וירטואליים תמורת צילומים.",
+  "summary_center_frame": "הדיווח מתמקד בהגשת כתב האישום ובפרטים העובדתיים של המקרה, תוך ציון בקשת הפרקליטות למעצר הנאשם עד תום ההליכים. הכתבות מציינות את עבודתו במפעל הביטחוני ואת החשיפה למידע סודי.",
+  "common": "כל המקורות מדווחים על הגשת כתב אישום נגד קטין בן 17, על עבודתו במפעל ביטחוני ועל בקשת הפרקליטות למעצרו עד תום ההליכים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בית המשפט המחוזי לנוער בלוד",
+    "מפעל ביטחוני",
+    "הפרקליטות",
+    "טלגרם",
+    "איראן",
+    "שאגת הארי"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 43,
+    "r": 57,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/04/06/SJ5Zxt2W2/SJ5Zxt2W2_0_99_1000_563_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/h1lccprz7g"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "בזמן שעבד במפעל ביטחוני: בן 17 מואשם במגע עם סוכן חוץ במהלך המלחמה עם איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/h1lccprz7g",
+      "author": "",
+      "published": "2026-12-27T10:50:03+00:00",
+      "angle": "ynet מדווח על כתב האישום ועל בקשת הפרקליטות למעצר הנער.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "כתב אישום נגד בן 17 שעבד במפעל ביטחוני וביצע פעולות עבור גורם זר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402867",
+      "author": "",
+      "published": "2026-12-27T10:38:37+00:00",
+      "angle": "מעריב מדווח על כתב האישום ומתמקד בפרטים העובדתיים של התיק.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "עבד במפעל ביטחוני והיה חשוף למידע סודי: קטין מהמרכז ריגל עבור איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/minor-indicted-spying-for-iran",
+      "author": "i24NEWS",
+      "published": "2026-12-27T10:37:04+00:00",
+      "angle": "i24NEWS מדווח על כתב האישום ומציין את התשלום שקיבל הנער.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נער בן 17 עמד בקשר עם סוכן זר בטלגרם: כתב אישום חמור הוגש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/teen-indicted-foreign-agent-contact-lod",
+      "author": "כיכר השבת",
+      "published": "2026-12-27T11:39:49+00:00",
+      "angle": "כיכר השבת מדגיש את העובדה שהנער הוכשר להימנע ממגע עם גורמים זרים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "תמורת 244 דולר: בן 17 שעבד במפעל ביטחוני נאשם במגע עם סוכן זר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22149204",
+      "author": "אבי כהן",
+      "published": "2026-12-27T10:50:58+00:00",
+      "angle": "ישראל היום מדווח על כתב האישום ומתמקד בתשלום שקיבל הנער.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "שוב זה קורה: קטין בן 17 שעבד במפעל ביטחוני מואשם בריגול",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MYjhKT3dfaV9mZWFFb1JoaE9KNVRtV0NZNDVzdkhjbUNJTThzTmczeHFraEZZYUoyQ2NCYkFmMWxsM3ktZEUtX3FLRQ?oc=5",
+      "author": "",
+      "published": "2026-12-27T10:44:00+00:00",
+      "angle": "בחדרי חרדים מדווח על כתב האישום ומציג את המקרה כאירוע שחוזר על עצמו.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "עובד מפעל ביטחוני בן 17 נאמר עליו שהוא ריגל – כתב תמונות לסוכן זר",
+      "title_orig": "17-year-old defense plant worker charged with espionage",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701618",
+      "author": "",
+      "published": "2026-12-27T11:21:23+00:00",
+      "angle": "Israel National News מתמקד בגישה של הנער למידע מסווג ובקשת הפרקליטות למעצרו.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-27T14:50",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "wrong",
+        "fixed": false,
+        "text": "קטין בן 17 מאזור המרכז מואשם במגע עם סוכן זר במהלך תקופת 'שאגת הארי', בעודו עובד במפעל ביטחוני ונחשף למידע סודי.",
+        "detail": "התקופה 'שאגת הארי' אינה מוזכרת בכל הכתבות, רק באחת מהן."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-27T21:54",
+  "auto": true
+}

@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 16,
-    "c": 31,
-    "r": 53,
+    "l": 14,
+    "c": 34,
+    "r": 52,
     "count": {
       "left": 3,
-      "center": 6,
-      "right": 10
+      "center": 7,
+      "right": 11
     }
   },
   "image": {
@@ -246,6 +246,28 @@
       "published": "2026-12-27T07:00:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "ישראל כיוונה למפקד המטה הראשי של חיזבאללה, בילאל אבו עיסא",
+      "title_orig": "Israel Targets Hezbollah Chief Of Staff Bilal Abu Issa, Official Says Likely Hit",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSDBOUVhOZUhGY2d1akJMZHktSlRwMWYwVXVHUzctZ05WanVHMEtzdnRoYTQzbU1EUXlXQVJqNnZoNkhjWUVsa1BZWFVzWWw5ZzBPUnltVC01dV9aaUtJWFIyYXU0N0dsWWhhNEYyc0l4cE15WWhWVlhxQTBHTTI2WjhPOVhCa1JqbEVfQVV1VjZuNGZxWmdnTGMtd0ZjOHJ0MW1mdlFGQzRna3hETXQ0WVdGSVFGeDBPU2cxQjM1c2pYOE9WNlE",
+      "author": "",
+      "published": "2026-12-26T20:11:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "חיזבאללה אישרו: ראש המטה שלהם חוסל בהתקפת צה\"ל",
+      "title_orig": "Hezbollah confirms its chief of staff was eliminated in IDF strike",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701587",
+      "author": "",
+      "published": "2026-12-27T04:21:38+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -255,6 +277,6 @@
   },
   "published_at": "2026-12-27T06:54",
   "auto": true,
-  "updated_at": "2026-12-27T10:40",
-  "backfilled_at": "2026-12-27T10:40"
+  "updated_at": "2026-12-27T14:41",
+  "backfilled_at": "2026-12-27T14:41"
 }

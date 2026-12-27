@@ -21,12 +21,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 30,
-    "c": 20,
-    "r": 50,
+    "l": 25,
+    "c": 33,
+    "r": 42,
     "count": {
       "left": 3,
-      "center": 2,
+      "center": 4,
       "right": 5
     }
   },
@@ -145,6 +145,28 @@
       "published": "2026-12-27T05:35:33+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "קטאע הלבנון מזהירה מפני תקיפת השגרירות האמריקנית בבגדד – בעקבות מעצורי מפקדים",
+      "title_orig": "Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbmw1U29FNnFPN181a1U4em1JYzcxZVIyLWdONnkzVTQwUXVyUEtYNjNlOUZxeEZQaVBESVZoXzJ3eFQ2WDZmUVpNZVhIaWFLVGN2MGtxNHBKc3F6NXZqY2FhMUctanFxQ01WQUt1X3dlZUU5VlRpR3Q2VW8zQXRldkxkaGJ3ZVhLRkV4aEdqaDlJX3FLcWFaOTRVUWlwWTVTX2hHaFI4UUdGamt3X2s2UmZtN2VKN3ZYWllad1AwSWkzX2s2R1FKdkF0ZU95dDB5SF9JRkVUbkwtTlJHalowZA",
+      "author": "",
+      "published": "2026-12-26T13:18:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "לאחר החיסולים: המליציה האיראנית מאיימת על שגרירות ארה\"ב וראש ממשלת עיראק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/kataib-hezbollah-threatens-baghdad-embassy",
+      "author": "",
+      "published": "2026-12-26T14:42:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -162,6 +184,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-27T10:39",
-  "backfilled_at": "2026-12-27T10:39"
+  "updated_at": "2026-12-27T14:41",
+  "backfilled_at": "2026-12-27T14:41"
 }

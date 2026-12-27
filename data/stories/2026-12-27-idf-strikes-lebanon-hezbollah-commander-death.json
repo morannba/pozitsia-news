@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-27-idf-strikes-lebanon-hezbollah-commander-death",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-27T21:51",
+  "title": "IDF Strikes in Lebanon Following Death of Hezbollah Commander",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "הצבא הישראלי תקף בלבנון לאחר מות ראש המטה הצבאי של חיזבאללה, בילאל אבו עיסא. חיזבאללה אישר את מותו וכינה את ההתקפה 'מתועבת'.",
+  "summary_left": "הדיווחים מצביעים על כך שהמטרה הייתה ראש המטה הצבאי של חיזבאללה, בילאל אבו עיסא.",
+  "summary_right": "הצבא הישראלי פעל נגד מטרות בלבנון לאחר שחיסל את ראש המטה הצבאי של חיזבאללה. ראש הממשלה גדי איזנקוט ושר הביטחון אביגדור ליברמן שיבחו את פעולות צה\"ל והשב\"כ.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות.",
+  "common": "כל המקורות מדווחים על תקיפה ישראלית בלבנון בעקבות אישור חיזבאללה למותו של בילאל אבו עיסא.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בילאל אבו עיסא",
+    "חיזבאללה",
+    "צה\"ל (IDF)",
+    "לבנון",
+    "גדי איזנקוט",
+    "חמאס"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://s.france24.com/media/display/732be554-01d7-11f2-bf28-b345180e84f4/w:1024/p:16x9/EN-20261227-100150-100308-CS.jpg",
+    "credit": "France 24",
+    "credit_link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike"
+  },
+  "sources": [
+    {
+      "source": "haaretz_en",
+      "title": "Report: IDF strikes deep in Lebanon day after targeting Hezbollah military chief",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEhTbktzT1F6cGR4Ulp1Vko5dGttUkhEZmdudTJjdEh3NEZRbzlPTk5ZbVBsTmdsTHBTR2syM1JXTVNEeVBtQ2xBdDI2YXNQMWxHb19vVGxvekRaUGd0LWJnN2l3MjNiRU5CNEl6dTE1VVVFQTRGQ1lPN05tZFlaclJsRlJzNWFRSVlwbURNMHJudXJjOUZZQVlHVmltTlpJX01iV0dFSk9FdDFYZlFrZVJzeEh2bG10OWNCNUlGX09NOHZiaERmRlhHRVduX25uVmZQVEVhaEpWZkNIUHZPSnJGTEpWYnhHZG9lVngzUll3a1NJazFhbER4bDZlbExyTlY5VHo0WlpRcFJEX0pGUWZvN040eFhZb3MyX1hjOVR4TzA?oc=5",
+      "author": "",
+      "published": "2026-12-27T09:47:00+00:00",
+      "angle": "Haaretz English מתמקד במטרה הצבאית של חיזבאללה.",
+      "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+      "author": "FRANCE24",
+      "published": "2026-12-27T09:31:58+00:00",
+      "angle": "France 24 מדווח על האירוע באופן ניטרלי תוך ציון תגובת חיזבאללה.",
+      "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "IDF strikes Hezbollah targets in Lebanon, Eisenkot vows to 'continue thwarting threats'",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.com/2026/12/27/idf-strikes-hezbollah-targets-in-lebanon-eisenkot-vows-to-continue-thwarting-threats/",
+      "author": "Omri Frydman",
+      "published": "2026-12-27T09:34:46+00:00",
+      "angle": "Israel Hayom English מדגיש את הפעולה הנחושה של ישראל נגד איומים ומתייחס לחיסול נוסף.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-27T21:51",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "חיזבאללה אישר את מותו וכינה את ההתקפה 'מתועבת'.",
+        "detail": "'Treacherous Israeli attack' - הציטוט הזה לא מופיע ישירות בכתבות. חיזבאללה כינה את ההתקפה ככזו."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-27T21:54",
+  "auto": true
+}

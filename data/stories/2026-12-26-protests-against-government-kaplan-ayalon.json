@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 18,
-    "c": 37,
-    "r": 45,
+    "l": 20,
+    "c": 33,
+    "r": 47,
     "count": {
-      "left": 2,
-      "center": 4,
-      "right": 5
+      "left": 3,
+      "center": 5,
+      "right": 7
     }
   },
   "image": {
@@ -158,6 +158,50 @@
       "published": "2026-12-27T02:04:51+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "במשטרה טענו שמפגינים דקרו סוס באיילון – וחזרו בהם | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003284/",
+      "author": "",
+      "published": "2026-12-26T23:08:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "לאחר כשבע שעות: נתיבי איילון נפתחו לתנועה, כ-100 נעצרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147967",
+      "author": "",
+      "published": "2026-12-27T01:59:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "מפגינים פרו-נתניהו התעמתו עם משטרה ישראלית והציתו אש.",
+      "title_orig": "Pro-Netanyahu protesters clash with Israeli police, set fire",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/pro-netanyahu-protesters-clash-israeli-police-set-fire",
+      "author": "",
+      "published": "2026-12-26T23:18:05+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "wapo",
+      "title": "אלפי מפגינים נענו לקריאתו של נתניהו למחות נגד הממשלה החדשה בישראל",
+      "title_orig": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+      "lang": "en",
+      "link": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
+      "author": "",
+      "published": "2026-12-26T22:39:44+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -167,6 +211,6 @@
   },
   "published_at": "2026-12-26T22:54",
   "auto": true,
-  "updated_at": "2026-12-27T10:39",
-  "backfilled_at": "2026-12-27T10:39"
+  "updated_at": "2026-12-27T14:41",
+  "backfilled_at": "2026-12-27T14:41"
 }

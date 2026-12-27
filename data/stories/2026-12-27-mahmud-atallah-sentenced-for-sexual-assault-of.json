@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-27-mahmud-atallah-sentenced-for-sexual-assault-of",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-27T14:43",
+  "title": "מחמוד עטאללה: גזר דין של 8 שנות מאסר נוספות על מעשים מגונים בסוהרות",
+  "tag": "משפט · ביטחון פנים",
+  "arena": "ישראל",
+  "summary_center": "בית המשפט המחוזי גזר היום (ראשון) על האסיר הביטחוני מחמוד עטאללה 8 שנות מאסר נוספות, בנוסף לעונש מאסר העולם שהוא כבר מרצה. הוא הורשע בביצוע מעשים מגונים בחמש סוהרות בשירות חובה בכלא גלבוע וחויב לשלם להן פיצויים בסכום כולל של 198 אלף שקל.",
+  "summary_left": "",
+  "summary_right": "כל המקורות מדווחים כי האסיר ניצל את מעמדו כדובר אגף ואת קשריו עם גורמי הפיקוד בבית הסוהר כדי לבצע את המעשים המגונים.",
+  "summary_center_frame": "הכתבות מתמקדות בעבירות שבוצעו ובגזר הדין שהוטל על הנאשם, תוך ציון העובדה שהוא כבר מרצה מאסר עולם.",
+  "common": "כל המקורות מדווחים על גזר דין של 8 שנות מאסר נוספות למחמוד עטאללה בגין מעשים מגונים בסוהרות, ועל חיובו בתשלום פיצויים לנפגעות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מחמוד עטאללה",
+    "כלא גלבוע",
+    "בית המשפט המחוזי בנוף הגליל-נצרת",
+    "ירושלים",
+    "הסוהרות"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/27/H111tha00Rb7l/H111tha00Rb7l_176_132_2499_1407_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/s111nj7c11mx"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "העונש שנגזר על המחבל מפרשת הסרסור בסוהרות - שכבר מרצה מאסר עולם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s111nj7c11mx",
+      "author": "",
+      "published": "2026-12-27T12:07:48+00:00",
+      "angle": "ynet מתמקד בגזר הדין ובתשלום הפיצויים לנפגעות.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "8 שנות מאסר לאסיר הביטחוני שפגע מינית בחמש סוהרות בשירות חובה בכלא גלבוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/law/mahmoud-atallah-gilboa-prison-sentence",
+      "author": "i24NEWS",
+      "published": "2026-12-27T12:04:16+00:00",
+      "angle": "i24NEWS מדווח על גזר הדין כחלק מסקירת חדשות בזמן אמת.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "עוד 8 שנות מאסר נגזרו על המחבל מפרשת הסרסור בסוהרות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oYUJxeW8tQ2Z1a19HbW1zeVExd2NKZkNJcG1XcFg5LVB6a0ZoYWc5Y0VKQ05EaVJoLU96ak1EbTNmY3N6YTVKRnVJMmdfd2dWbnFwSHJqMUJ1UkthQW4tZnFYTWlMazNlZ2RDOGc2WFRyOGwyZmU3RXI5eEI?oc=5",
+      "author": "",
+      "published": "2026-12-27T12:03:51+00:00",
+      "angle": "חדשות 13 מתמקד בגזר הדין ובמעורבותו של הנאשם בפרשה.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "פרשת הסרסור בסוהרות: זה העונש שנגזר על המחבל עטאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020083-פרשת-הסרסור-בסוהרות-זה-העונש-שנגזר-על",
+      "author": "חני אדרי",
+      "published": "2026-12-27T12:06:47+00:00",
+      "angle": "סרוגים מדגיש את העובדה שהנאשם ניצל מעמדו כדי לבצע את המעשים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "פרשת הסוהרות בכלא גלבוע: שמונה שנות מאסר למחבל עטאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/law/article/22150225",
+      "author": "אלינור שירקני-קופמן",
+      "published": "2026-12-27T12:05:59+00:00",
+      "angle": "ישראל היום מתאר את האירוע כפרשת הסוהרות בכלא גלבוע ומתייחס לניצול מעמדו של הנאשם.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "8 שנות מאסר למחבל מפרשת הסרסור בסוהרות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148060",
+      "author": "",
+      "published": "2026-12-27T12:00:54+00:00",
+      "angle": "ערוץ 7 מציג את גזר הדין כהמשך לפרשת הסרסור בסוהרות ומדגיש את העבירות שבוצעו.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-27T14:43",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-27T21:54",
+  "auto": true
+}

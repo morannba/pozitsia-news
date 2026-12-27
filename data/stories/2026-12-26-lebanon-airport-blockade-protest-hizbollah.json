@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 9,
-    "c": 55,
-    "r": 36,
+    "l": 12,
+    "c": 44,
+    "r": 44,
     "count": {
-      "left": 1,
-      "center": 6,
-      "right": 4
+      "left": 2,
+      "center": 7,
+      "right": 7
     }
   },
   "image": {
@@ -158,6 +158,61 @@
       "published": "2026-12-26T18:02:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל תקף את רמטכ\"ל חיזבאללה דרומית לביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNmVZWmxBek4zYW55R0FvUXpVZi1oU2czTXBGUlVOODI1cVZFNmY1V3VRVFFha0VMZ0MzZERxUUE1aThMTV9PMVJXWTZudnNKZkxERlN2eVRLZHFWeVhLTDVBNS1VbDFGNS12TnljQTVIZy00b01OSnVTaGpVOUl2VDdR",
+      "author": "",
+      "published": "2026-12-26T20:54:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "בישראל מאשרים: רמטכ\"ל חיזבאללה היה יעד התקיפה ליד ביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147924",
+      "author": "",
+      "published": "2026-12-26T19:58:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "ישראל טוענת שמטרה את ראש זרוע צבאית של חיזבאללה בדרום ביירות.",
+      "title_orig": "Israel says it targeted Hezbollah chief of staff in strike south of Beirut",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-it-targeted-hezbollah-chief-staff-strike-south-beirut",
+      "author": "",
+      "published": "2026-12-26T23:31:44+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "srugim",
+      "title": "חיזבאללה מודה: הרמטכ\"ל מוחמד עלי שרף חוסל מדרום לביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020028-חיזבאללה-מודה-הרמטכל-מוחמד-עלי-שרף-חוסל",
+      "author": "",
+      "published": "2026-12-27T04:32:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "בעקבות חיסול אבו עיסא: חיזבאללה משעה את המחאה בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2794702/",
+      "author": "",
+      "published": "2026-12-27T09:48:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -167,6 +222,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-27T10:39",
-  "backfilled_at": "2026-12-27T10:39"
+  "updated_at": "2026-12-27T14:41",
+  "backfilled_at": "2026-12-27T14:41"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 27,
+    "c": 28,
+    "r": 45,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 3,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2026-12-26T19:03:59+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "דיווח: טורקיה הבריחה את מנהיג חמאס למתקן מאובטח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCTDhsUl9MMDZ2U2FndFRnTHZPTTh5djh6b195eDlhRkxieXJ3QTg4RUhaLTAwcXRHa2RvZy0yWFl5cVdPbjVsTTVWVQ",
+      "author": "",
+      "published": "2026-12-27T05:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "בטורקיה מקשיחים שמירה על מנהיג חמאס מחשש שיחוסל בידי ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/turkey-tightens-security-hamas-leader",
+      "author": "",
+      "published": "2026-12-27T05:06:36+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "דיווח: טורקיה מעבירה מנהיג חמאס למקום בטוח מחששות לחיסול",
+      "title_orig": "Turkey Reportedly Moves Hamas Leader to Secure Site Over Assassination Fears",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQRVl6cHFVenlOYWEwTFUzRXZPaDYxNGpFWTMzVzFvUkZsOXVFeUJlVldIdGo3LU5sbFRPcWcyRFp2ZjFrLUkxdHRreHFiSHBLcTZJRzRTMWF3aVhPc2NDd01xME1GTWRvNjhRbHlONTBYenJ3bjNMRDdXYmhVLTZCcjNWN1lab0lNUkF1YmRiX2xnMnF5U2lNd0dJeEI2SWt3Zi1uUy1lVU5lTEtUNGxjQWdFOEtuYjZiQkotTG5QdkZEbHJfdlAydVRRV2ttbUJMVnRjRFdPSHBpNkd0UzlHMHd1UEtCcDVZaWM5VnAtMXBfcUM3bXNLODVDT1VYZVVrN1FJWlhNTQ",
+      "author": "",
+      "published": "2026-12-27T10:06:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -142,6 +175,6 @@
   },
   "published_at": "2026-12-27T06:54",
   "auto": true,
-  "updated_at": "2026-12-27T10:39",
-  "backfilled_at": "2026-12-27T10:39"
+  "updated_at": "2026-12-27T14:41",
+  "backfilled_at": "2026-12-27T14:41"
 }

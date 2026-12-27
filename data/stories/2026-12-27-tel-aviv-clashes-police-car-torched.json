@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -81,6 +81,28 @@
       "published": "2026-12-27T04:43:56+00:00",
       "angle": "כיכר השבת מדגישים את השימוש באמצעים לפיזור הפגנות ואת הצטרפותם של אלפי תושבי העדה הדרוזית.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "תיעוד: ניידת מג\"ב לאחר שהוצתה על ידי מתפרעים בתל אביב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147965",
+      "author": "",
+      "published": "2026-12-27T01:04:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "ליל המהומות בתל אביב: כ-100 עצורים, 123 נפגעים וניידת שנשרפה כליל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22146327",
+      "author": "",
+      "published": "2026-12-27T04:49:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-27T10:44",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-27T14:41",
+  "backfilled_at": "2026-12-27T14:41"
 }

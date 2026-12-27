@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 9,
-    "c": 27,
-    "r": 64,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 7
+      "left": 2,
+      "center": 4,
+      "right": 8
     }
   },
   "image": {
@@ -158,6 +158,39 @@
       "published": "2026-12-27T04:39:16+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "דובר צה\"ל: דיווח על קולות ירי סמוך למוצב בדרום סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003280/",
+      "author": "",
+      "published": "2026-12-26T22:43:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "דיווח על שמיעת ירי בסמוך למוצב צה\"ל בדרום סוריה - הפרטים בבדיקה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402721",
+      "author": "",
+      "published": "2026-12-26T22:41:51+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "ישראל פרסמה סרטון של תקיפה קטלנית בדרום סוריה",
+      "title_orig": "Israel releases footage of deadly airstrike in southern Syria",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29jWkU2eUxod3h3Q3p3dThLTXpvbExJVEZMaXpJZ3ZPdlZpU1A5UVdmekRURmRlcUFZR1drMjg0RlA4bGc2eHVMLU1hd2UxS2FGZTBDT041WmJIYU1uZTB3TFVXTUY4NEJTNWEwRWh3UUpKWFV3UjdONm5MMHI0TU5jOXF6Z1d1R3pXeVRPLTdCMGhsSGZGM1V1djg2VEdVbTNNallCM0MtQVVmT3JXRDhEZ9IBuAFBVV95cUxOY2EyQ0pIOWxadGJjdll3RkctbGVqMlJrVTVGdXF0cVF6Q215OWloTjRIRE1XaGY2XzdYT1dxdEsxdnZFQ0tZSTFiUkZ6akJUeDIwazhVZm55Ti04Z3VxV25BRkF6OENYTmY2bzRYZWpRSWVmeEhCR1I0QWxNdVJZMnVtQTl3N09UQWl0d0JBcXFvSjVFbFVVNlZzNjlGbHlLS2lXR0RpNW02N090eGQyeHpDcnFnUV9J",
+      "author": "",
+      "published": "2026-12-27T04:11:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -167,6 +200,6 @@
   },
   "published_at": "2026-12-27T06:54",
   "auto": true,
-  "updated_at": "2026-12-27T10:39",
-  "backfilled_at": "2026-12-27T10:39"
+  "updated_at": "2026-12-27T14:41",
+  "backfilled_at": "2026-12-27T14:41"
 }

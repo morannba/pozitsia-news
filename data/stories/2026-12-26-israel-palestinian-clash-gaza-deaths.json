@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 60,
-    "c": 40,
+    "l": 50,
+    "c": 50,
     "r": 0,
     "count": {
       "left": 3,
-      "center": 2,
+      "center": 3,
       "right": 0
     }
   },
@@ -92,6 +92,17 @@
       "published": "2026-12-26T13:19:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווחים בעזה: שני הרוגים בצפון הרצועה בעקבות ירי ארטילרי של צה״ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY05salk3ZlpCTXNmcnNmdDlEYmJLQ2pRckhWVXV6bHV2SEgzRWVIMVBUSlJZclNZMy05UXk0SlpwYmdvd19jOU1UV2I0c2x1RXBRMnlPOTlPS0ZIcTBWbzNnSzd3VVl5NTBqZU4yNHZITzEtWHNMSUZmSEpuLXJmSVVn",
+      "author": "",
+      "published": "2026-12-26T08:50:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -116,6 +127,6 @@
   },
   "published_at": "2026-12-26T22:54",
   "auto": true,
-  "backfilled_at": "2026-12-27T10:39",
-  "updated_at": "2026-12-27T10:39"
+  "backfilled_at": "2026-12-27T14:41",
+  "updated_at": "2026-12-27T14:41"
 }
