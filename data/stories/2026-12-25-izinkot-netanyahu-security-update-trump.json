@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 19,
-    "c": 31,
-    "r": 50,
+    "l": 24,
+    "c": 29,
+    "r": 47,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 5,
       "right": 8
     }
@@ -213,6 +213,17 @@
       "published": "2026-12-24T17:19:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט נפגש עם טראמפ, אבל באולפני החדשות התקשו לשחרר מנתניהו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000",
+      "author": "",
+      "published": "2026-12-23T09:48:36+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -222,6 +233,6 @@
   },
   "published_at": "2026-12-25T23:15",
   "auto": true,
-  "updated_at": "2026-12-27T06:44",
-  "backfilled_at": "2026-12-27T06:44"
+  "updated_at": "2026-12-27T10:40",
+  "backfilled_at": "2026-12-27T10:40"
 }

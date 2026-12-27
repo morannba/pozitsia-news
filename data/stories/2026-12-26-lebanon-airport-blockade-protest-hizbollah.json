@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 0,
-    "c": 71,
-    "r": 29,
+    "l": 9,
+    "c": 55,
+    "r": 36,
     "count": {
-      "left": 0,
-      "center": 5,
-      "right": 2
+      "left": 1,
+      "center": 6,
+      "right": 4
     }
   },
   "image": {
@@ -114,6 +114,50 @@
       "published": "2026-12-26T22:33:47+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "נמל ביירות ישהה טיסות עקב מחאת חיזבאללה ארוכת טווח",
+      "title_orig": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFJuN05tc2hZeldHU09SVEc2Ylc1RGJZSlViN2pYUnBrR09wZjVkWmJfU0E0RWpiYW0wN3ZmbEVRU1BRMjMtLXpwMWE1ekJmeGNCTEx3MzlxcUJnbEZmQzhZRDVxOUk4TzRjUmJYVXFPc084eng5UlNSTWZUQmpHRUdFb25oeGVCaEZnWXVCS3NxNEdCbEhCZDFiMU1OaEZTOTVjeGV4WGVZZU53THpZRS0zU07SAboBQVVfeXFMT0NDcExWOUFEQzJmUkRDN0VZS25oaWp0TE93dmIzd3BWc2ZFN1NoSXFITk94SVRxZDdXUTZQRkhqQ0VXTjJQQmZIMXVBMEhCRlpFcHpoSzJEeGJnMGRJSW1EV3YzQTBCTFBFWWQ5cl9TMHpPWnZzcGtNLVV3Vzg1UWs1dWtMclhYa3NjT0xVSUJiSGkwcENiQ2FMSk9rYTYtMnJMcUpuWjBmWnd1ODI1MzBYOHRFQ2JXb2F3",
+      "author": "",
+      "published": "2026-12-27T01:57:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "חיסול רמטכ\"ל חזבאללה והמחאות בביירות מקרבים את לבנון לנקודת רתיחה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/753601/",
+      "author": "",
+      "published": "2026-12-27T06:30:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "צבא ישראל תקף את רמטכ\"ל חיזבללה בדרום ביירות",
+      "title_orig": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+      "author": "",
+      "published": "2026-12-27T02:42:33+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "צה\"ל תקף סמוך לביירות, ומעריך: רמטכ\"ל חיזבאללה חוסל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZRFNWX2E5NmJ2cF92T3VnQ3pNUUF1S1g4aER2QWNyUUQyVGk1eUtqTUx6aDlwR0lva2xzSERYamRSUXIzSVlPSkNGejRPaVZncW5tVGEzeHVyT2RJbWpQM3JB",
+      "author": "",
+      "published": "2026-12-26T18:02:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -123,6 +167,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-27T06:43",
-  "backfilled_at": "2026-12-27T06:43"
+  "updated_at": "2026-12-27T10:39",
+  "backfilled_at": "2026-12-27T10:39"
 }

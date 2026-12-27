@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 33,
-    "c": 17,
-    "r": 50,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
       "left": 2,
-      "center": 1,
+      "center": 3,
       "right": 3
     }
   },
@@ -103,6 +103,28 @@
       "published": "2026-12-26T20:23:45+00:00",
       "angle": "ישראל היום מדגישה את המעורבות של מוסד וההיסטוריה של חיסולים בחו\"ל",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "טורקיה העבירה את ראש חמאס למתקן מבוצר מחשש להתנקשות ישראלית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/turkey-hamas-chief-assassination-fear",
+      "author": "",
+      "published": "2026-12-27T08:10:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "טורקיה הציבה את ראש חמאס בהגנה בעקבות חששות מרצח ישראלי – כך טוען פלסטיני",
+      "title_orig": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
+      "author": "",
+      "published": "2026-12-26T19:03:59+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -119,5 +141,7 @@
     "open": 1
   },
   "published_at": "2026-12-27T06:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-27T10:39",
+  "backfilled_at": "2026-12-27T10:39"
 }

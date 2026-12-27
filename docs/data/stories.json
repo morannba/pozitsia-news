@@ -1,5 +1,115 @@
 [
  {
+  "id": "2026-12-27-tel-aviv-clashes-police-car-torched",
+  "date": "2026-12-27",
+  "url": "https://pozitsia.co.il/story/2026-12-27-tel-aviv-clashes-police-car-torched.html",
+  "title": "עימותים בתל אביב: ניידת מג\"ב הוצתה, עשרות נפצעו וכמאה נעצרו",
+  "tag": "ביטחון · תל אביב",
+  "entities": [
+   "תל אביב",
+   "יגאל אלון",
+   "מג\"ב",
+   "איילון",
+   "איזנקוט",
+   "משטרת ישראל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "עימותים התרחשו בתל אביב לאחר הפגנה, במהלכם הוצתה ניידת מג\"ב ברחוב יגאל אלון. עשרות נפצעו וכמאה מפגינים נעצרו.",
+  "frames": {
+   "left": "",
+   "right": "האירועים התרחשו לאחר הפגנת ימין, במהלכה מפגינים ירדו לאיילון והציתו ניידת משטרה שנשרפה כליל. המשטרה השתמשה ברימוני הלם ומכת\"זיות."
+  },
+  "sources": [
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZSm1raGJITTg2WjUxR2ZYblpUMHVMaTRXYzJFQ3VtZVdIYnBGR212OHNLUFFWMEVLaks5Ymt0Qkl4Rklfa0t1cG1MSVUtSUdIeHpnb3JZY2tOZHNKTXNfNXF4R0R4anhzZHFqQmNUdTg?oc=5",
+    "published": "2026-12-27T06:25:05+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/border-police-vehicle-torched-tel-aviv",
+    "published": "2026-12-27T01:35:58+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sdVBBNU4tc2VfekN4WGVIX1Y5cUVuNDNhSVZnUHRVaDN5NS13NHVJTmJjY2FTdWhwQ1E3SWI2RjVHMWkxM2dSSnBKVQ?oc=5",
+    "published": "2026-12-27T05:22:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/police/police-car-torched-dozens-hurt-right-wing-protest",
+    "published": "2026-12-27T04:43:56+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-idf-evacuation-nabi-sheet-lebanon",
+  "date": "2026-12-27",
+  "url": "https://pozitsia.co.il/story/2026-12-27-idf-evacuation-nabi-sheet-lebanon.html",
+  "title": "צה\"ל הודיע על פינוי תושבי נבי שית בלבנון לקראת פעולה צבאית",
+  "tag": "צבא · לבנון",
+  "entities": [
+   "צה\"ל",
+   "לבנון",
+   "נבי שית",
+   "חיזבאללה",
+   "רמטכ״ל חיזבאללה בלאל אבו עיסא",
+   "דוברת צה”ל סא”ל אלה ואויה"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "דוברת צה\"ל בערבית פרסמה הודעת פינוי לתושבי הכפר נבי שית בלבנון, וקראה להם לפנות מבנים מסומנים ולהתרחק 300 מטרים. ההודעה הגיעה על רקע פעילות חיזבאללה והתייחסה לצורך תקיפת תשתיות צבאיות של הארגון.",
+  "frames": {
+   "left": "",
+   "right": "כיכר השבת הדגישה כי ההודעה מגיעה על רקע חיסול רמטכ\"ל חיזבאללה אמש, וציינה את שמו בלאל אבו עיסא."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402770",
+    "published": "2026-12-27T06:49:35+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVUp5bWVZeEhTQXg5dm5paWFTdjc5T2IteHdLbl9DMXkzOEdWTlBVU1o5ZFRIWmo2X3JzcU9uM2JkWk95X2FORTI1ZXRjS0ZOQUxaNDVJNUljY0JnWGloc051eE1uSUU2b2MyTUxfbi14T29nSlFpM0ROdjZvaWlCaHBR?oc=5",
+    "published": "2026-12-27T06:42:50+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZQVRucjc2ZjlhUnAwSnphMDdrWU53aHFIVTdsWkhpdXVpUHM1QmhEN093MkdKRTJQSTZqV1hMek9xXzJaUjdUM3pMcw?oc=5",
+    "published": "2026-12-27T07:12:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-warns-lebanon-nabi-sheet-evacuate",
+    "published": "2026-12-27T07:03:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794630/",
+    "published": "2026-12-27T06:56:23+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-27-idf-eliminates-militant-southern-syria",
   "date": "2026-12-27",
   "url": "https://pozitsia.co.il/story/2026-12-27-idf-eliminates-militant-southern-syria.html",
@@ -16,8 +126,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 7
   },
   "summary": "בעקבות ירי לעבר מוצב צה\"ל באזור תל כודנא, חיל האוויר חיסל את המחבל. הכוננות הועלתה ביישובים בגולן, וצבא ההגנה לישראל סורק את השטח לשלילת איומים נוספים. אין שינוי בהנחיות פיקוד העורף.",
   "frames": {
@@ -54,6 +164,42 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1147966",
     "published": "2026-12-27T01:36:14+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16QW14bENtTFlQOFAxZzNyRkRZRV9hRjdDalhyWWtmWi1EN1d4cFI5MU1EdVNMVXR1Um5jR0lyNkhQYXFTblJoczE2QmxON0RNREtrRmlFQ1FqdVl3ZU5ibG1pUm9nNUQ5NXZ3cE56Vl8?oc=5",
+    "published": "2026-12-27T07:22:43+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794595/",
+    "published": "2026-12-27T06:16:29+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EOFpjaXpEUDRDc2VHUEljYlpISXhXRUZid0ZuTktwT1hxQzNJOEoxajdaX0RVSUFQcVlEYzBHSTlTa1FmUUpBNzItUQ?oc=5",
+    "published": "2026-12-27T05:36:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020027-פתח-באש-לעבר-מוצב-צהל-בדרום-סוריה-וחוסל",
+    "published": "2026-12-27T04:22:04+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RYWx5andfdWNvUjlOeDdKUGNtbDh6Zkl1VXBNSW1fZElTdkRjaEF1UWtreC1BUmZzNW51YTdxYUVBX2x6RzRfNmRnMExoVDl4OEYwLUFmUGhpMWJvS3hZZEpLRFdtdzNY?oc=5",
+    "published": "2026-12-27T03:19:25+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-eliminates-gunman-southern-syria-outpost",
+    "published": "2026-12-27T04:39:16+00:00"
    }
   ]
  },
@@ -74,7 +220,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 3,
    "right": 3
   },
   "summary": "לפי דיווח ב-BBC, המבוסס על גורם פלסטיני, טורקיה העבירה את מנהיג חמאס חליל אל-חיה למתקן מבוצר באיסטנבול מחשש שישראל תתנקש בו. לפי הגורם, הרשויות בטורקיה אמרו לאל-חיה שקיבלו מסרים על כוונה ישראלית לחסל את מנהיגי חמאס במדינה.",
@@ -118,6 +264,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22145532",
     "published": "2026-12-26T20:23:45+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/turkey-hamas-chief-assassination-fear",
+    "published": "2026-12-27T08:10:38+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
+    "published": "2026-12-26T19:03:59+00:00"
    }
   ]
  },
@@ -137,9 +295,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 2,
-   "center": 3,
-   "right": 3
+   "left": 3,
+   "center": 6,
+   "right": 10
   },
   "summary": "צהל ביצע תקיפה בלבנון בה נהרג רמטכל חיזבאללה, בילאל אבו עיסא. חיזבאללה אישר את מותו בתקיפה ישראלית.",
   "frames": {
@@ -194,6 +352,72 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22144375",
     "published": "2026-12-26T20:52:18+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/27/world-news/idf-confirms-killing-of-hezbollah-military-chief-bilal-abu-issa/",
+    "published": "2026-12-27T08:13:07+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zbkxJTmthcnhMQ1Q3VlVhSGtJOU9waEJEQVV2Y3gyT1hJSTNMVXkxWVppMGJGRTR0b2QyUURKaGVGS1ZZRWxBbGNkT1lnSll4V1J3eUFzU1lWMXY1enpNX04yTDhXQVU1YjlVZTM4Qy0?oc=5",
+    "published": "2026-12-27T04:56:31+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike",
+    "published": "2026-12-27T04:31:53+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/by1v6o611qg",
+    "published": "2026-12-27T04:13:57+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020011-תקיפה-חריגה-בלבנון-צהל-תקף-בכיר",
+    "published": "2026-12-26T19:30:01+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794647/",
+    "published": "2026-12-27T07:15:13+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/hezbollah-confirms-slaying-of-its-chief-of-staff-bilal-abu-issa",
+    "published": "2026-12-27T06:49:50+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402782",
+    "published": "2026-12-27T07:18:50+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003290/",
+    "published": "2026-12-27T04:21:16+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/hezbollah-chief-of-staff-killed-lebanon",
+    "published": "2026-12-27T04:37:53+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/27/hezbollah-chief-of-staff-abu-issa-killed-idf-strike-beirut/",
+    "published": "2026-12-27T07:00:43+00:00"
    }
   ]
  },
@@ -259,7 +483,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
+   "left": 3,
    "center": 2,
    "right": 0
   },
@@ -286,6 +510,18 @@
     "lean": "center",
     "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
     "published": "2026-12-26T17:13:16+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/000001a2-a809-dba8-a5f6-addbc0870000",
+    "published": "2026-12-24T15:19:26+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE",
+    "published": "2026-12-26T13:19:18+00:00"
    }
   ]
  },
@@ -305,9 +541,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "צה\"ל ושב\"כ תקפו בכיר בארגון חמאס ברצועת עזה, כחלק משבוע של תקיפות אינטנסיביות שכללו חיסול כ-30 מחבלים ותקיפה של שלושה מחסני אמצעי לחימה. לפי דיווח פלסטינים היעד הוא לואי אל-עוויווי (אבו באהר) אשר חוסל, ושוחרר במסגרת עסקת שליט.",
   "frames": {
@@ -368,6 +604,18 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-shin-bet-targets-senior-hamas-terrorist-in-gaza",
     "published": "2026-12-26T19:04:33+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNamM2ejlFeXE4aEJMR1ZlaUNYSVE0UWQtMFF0bmQyVkkxajlGTlZKREUySklfYlpEZmt4YmFGcEJJVEFPVUlIYmZqSlNjZkFTcEFLNksxaFFkYTlKMXRfVkxHSlMwbUpCOUxyNU9OSENPT3NPUnlEbllXRWowWmtBTEp3eUlrQUU5ZkFvZVE5cVVzNXJhOVYwbTNSQUhNeHAzLWlvRkdvYmROLUs3WTdVUVJYLU5rb2tVUWdvalZ3b25LdmU3UDYxbWViaVUtVlpyZ2o4dUp6UTJqS092cUR0eURyNUNmbGNtVmlKZGpCOFplMTNPcUhNcEp2Mnh0WTJJYVlnckx3VDRMYnFIdVpOUmlTS1ZPSEhQeS1id0FR",
+    "published": "2026-12-26T22:01:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-919418",
+    "published": "2026-12-26T18:57:34+00:00"
    }
   ]
  },
@@ -388,8 +636,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 2,
-   "right": 4
+   "center": 4,
+   "right": 5
   },
   "summary": "התקיימה הפגנה בקפלן תל אביב, במהלכה ירדו מפגינים לנתיבי איילון והבעירו מדורות. במהלך ההפגנה התעצמו העימותים עם המשטרה, נעצרו כמאה מפגינים ו-31 שוטרים נפצעו.",
   "frames": {
@@ -444,6 +692,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/local/article/22144653",
     "published": "2026-12-26T18:05:12+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/kaplan-protest-netanyahu-video-speech",
+    "published": "2026-12-26T19:29:13+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402704",
+    "published": "2026-12-26T20:41:58+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/right-wing-protest-resumes-tel-aviv-tonight",
+    "published": "2026-12-27T02:04:51+00:00"
    }
   ]
  },
@@ -463,7 +729,7 @@
   "coverage": {
    "left": 3,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "המיליציה השיעית \"גדודי חיזבאללה\" בעיראק, הנתמכת על ידי איראן, קראה לתושבים להתרחק משגרירות ארה\"ב בבגדד. בעקבות האיום, עיראק העלתה את כוחות הביטחון שלה לכוננות הגבוהה ביותר.",
   "frames": {
@@ -524,6 +790,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/article-919397",
     "published": "2026-12-26T12:06:09+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/",
+    "published": "2026-12-27T05:35:33+00:00"
    }
   ]
  },
@@ -613,9 +885,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 0,
-   "center": 5,
-   "right": 2
+   "left": 1,
+   "center": 6,
+   "right": 4
   },
   "summary": "תומכי חיזבאלה חסמו דרכי גישה לנמל התעופה הבינלאומי רפיק אל-חרירי בביירות. הנושא מלווה בחסימות כבישים, הצתה לצמיגים והדלקת זיקוקים לעבר מטה הממשלה. לאחר הפוגה זמנית לרגל חג המולד, המחאה התחדשה.",
   "frames": {
@@ -664,6 +936,30 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1hWbFNpODVkMWFOXzZ2WnltYzh0dzdTREZvckJFR1ZDVWdld1F2Wnltenc2bEhjdUZyUXdmekdYVXZhQ3BZY0ZrQzRQMm03czBuVEZMYnlHS1VDeUJHSWVXSEN6MUd2LXNHWFBJaXFxRFg2WGdYR2xZUUF3WjNmTnoxTzlQbXJFYUQ0WF9lWVZCMnBpNjFnSXltRUpsYnV2SXk2aXFlRm53YVAwX05NZzlNaU0wMWVwWHhfTXltSndpS3JZVFowVGRpWQ",
     "published": "2026-12-26T22:33:47+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFJuN05tc2hZeldHU09SVEc2Ylc1RGJZSlViN2pYUnBrR09wZjVkWmJfU0E0RWpiYW0wN3ZmbEVRU1BRMjMtLXpwMWE1ekJmeGNCTEx3MzlxcUJnbEZmQzhZRDVxOUk4TzRjUmJYVXFPc084eng5UlNSTWZUQmpHRUdFb25oeGVCaEZnWXVCS3NxNEdCbEhCZDFiMU1OaEZTOTVjeGV4WGVZZU53THpZRS0zU07SAboBQVVfeXFMT0NDcExWOUFEQzJmUkRDN0VZS25oaWp0TE93dmIzd3BWc2ZFN1NoSXFITk94SVRxZDdXUTZQRkhqQ0VXTjJQQmZIMXVBMEhCRlpFcHpoSzJEeGJnMGRJSW1EV3YzQTBCTFBFWWQ5cl9TMHpPWnZzcGtNLVV3Vzg1UWs1dWtMclhYa3NjT0xVSUJiSGkwcENiQ2FMSk9rYTYtMnJMcUpuWjBmWnd1ODI1MzBYOHRFQ2JXb2F3",
+    "published": "2026-12-27T01:57:26+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/753601/",
+    "published": "2026-12-27T06:30:03+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+    "published": "2026-12-27T02:42:33+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZRFNWX2E5NmJ2cF92T3VnQ3pNUUF1S1g4aER2QWNyUUQyVGk1eUtqTUx6aDlwR0lva2xzSERYamRSUXIzSVlPSkNGejRPaVZncW5tVGEzeHVyT2RJbWpQM3JB",
+    "published": "2026-12-26T18:02:53+00:00"
    }
   ]
  },
@@ -1474,8 +1770,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 5,
-   "right": 4
+   "center": 4,
+   "right": 5
   },
   "summary": "השב\"כ עצר צעיר כבן 20 מיהודה ושומרון בחשד שתכנן לפגוע באישיות פוליטית בכירה. על הפרשה הוטל צו איסור פרסום, ונאסר על העצור להיפגש עם עורך דין.",
   "frames": {
@@ -1536,6 +1832,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1147850",
     "published": "2026-12-25T12:26:50+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003201/",
+    "published": "2026-12-26T15:38:00+00:00"
    }
   ]
  },
@@ -1617,7 +1919,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 5,
    "right": 8
   },
@@ -1722,6 +2024,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2pFenVVQ2FBQlFXcVZ3Q2Exdm5kcm1pUEJyQ25ucEt5ajFFQnJiRkdkVkhJY1lETlJWTGpJSGdRQnZDb2QtNncxS1M5UG9oMGdubTFvR1plM3hzWThITFkwR2Frd1FmRG9PMFktX05DWXlGU2xpOTJWdWtmUUdJUVc4cUQ1Q3FSMm9meDRQN052N1B1Z05LMHF5UENzR1FId3lYVDl3",
     "published": "2026-12-24T17:19:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000",
+    "published": "2026-12-23T09:48:36+00:00"
    }
   ]
  },

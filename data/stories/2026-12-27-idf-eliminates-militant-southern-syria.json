@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 9,
+    "c": 27,
+    "r": 64,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 7
     }
   },
   "image": {
@@ -92,6 +92,72 @@
       "published": "2026-12-27T01:36:14+00:00",
       "angle": "דיווח עובדתי על תקיפה וסריקות של כוחות צה\"ל.",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "צה\"ל: חוסל מחבל שירה לעבר מוצב בדרום סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16QW14bENtTFlQOFAxZzNyRkRZRV9hRjdDalhyWWtmWi1EN1d4cFI5MU1EdVNMVXR1Um5jR0lyNkhQYXFTblJoczE2QmxON0RNREtrRmlFQ1FqdVl3ZU5ibG1pUm9nNUQ5NXZ3cE56Vl8?oc=5",
+      "author": "",
+      "published": "2026-12-27T07:22:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "ירי לעבר מוצב צה\"ל בדרום סוריה: המחבל חוסל מהאוויר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2794595/",
+      "author": "מערכת JDN",
+      "published": "2026-12-27T06:16:29+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בדרום סוריה: צה\"ל חיסל מהאוויר מחבל שירה לעבר מוצב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EOFpjaXpEUDRDc2VHUEljYlpISXhXRUZid0ZuTktwT1hxQzNJOEoxajdaX0RVSUFQcVlEYzBHSTlTa1FmUUpBNzItUQ?oc=5",
+      "author": "",
+      "published": "2026-12-27T05:36:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "פתח באש לעבר מוצב צה\"ל בדרום סוריה - וחוסל מהאוויר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020027-פתח-באש-לעבר-מוצב-צהל-בדרום-סוריה-וחוסל",
+      "author": "",
+      "published": "2026-12-27T04:22:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "תיעוד: צה\"ל חיסל מחבל שירה לעבר מוצב צה\"ל בדרום סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RYWx5andfdWNvUjlOeDdKUGNtbDh6Zkl1VXBNSW1fZElTdkRjaEF1UWtreC1BUmZzNW51YTdxYUVBX2x6RzRfNmRnMExoVDl4OEYwLUFmUGhpMWJvS3hZZEpLRFdtdzNY?oc=5",
+      "author": "",
+      "published": "2026-12-27T03:19:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "תיעוד: צה\"ל חיסל מחבל שירה לעבר מוצב בדרום סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-eliminates-gunman-southern-syria-outpost",
+      "author": "",
+      "published": "2026-12-27T04:39:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -100,5 +166,7 @@
     "open": 0
   },
   "published_at": "2026-12-27T06:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-27T10:39",
+  "backfilled_at": "2026-12-27T10:39"
 }

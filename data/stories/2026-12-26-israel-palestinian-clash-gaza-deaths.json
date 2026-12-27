@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 33,
-    "c": 67,
+    "l": 60,
+    "c": 40,
     "r": 0,
     "count": {
-      "left": 1,
+      "left": 3,
       "center": 2,
       "right": 0
     }
@@ -70,6 +70,28 @@
       "published": "2026-12-26T17:13:16+00:00",
       "angle": "מקור מרכז מציג את תגובת צה\"ל כפעולה הגנתית.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "דיווחים פלסטיניים: שלושה בני אדם נהרגו בתקיפות צה\"ל ברצועה מהבוקר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/000001a2-a809-dba8-a5f6-addbc0870000",
+      "author": "",
+      "published": "2026-12-24T15:19:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "תקיפות ישראליות ברצועת עזה גבו לפחות ארבעה הרוגים פלסטינים ופצעו ילדה",
+      "title_orig": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE",
+      "author": "",
+      "published": "2026-12-26T13:19:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -94,5 +116,6 @@
   },
   "published_at": "2026-12-26T22:54",
   "auto": true,
-  "backfilled_at": "2026-12-27T06:43"
+  "backfilled_at": "2026-12-27T10:39",
+  "updated_at": "2026-12-27T10:39"
 }
