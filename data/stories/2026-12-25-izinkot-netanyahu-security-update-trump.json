@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 13,
-    "c": 34,
-    "r": 53,
+    "l": 19,
+    "c": 31,
+    "r": 50,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 5,
       "right": 8
     }
@@ -202,6 +202,17 @@
       "published": "2026-12-25T10:31:12+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "אף אחד לא נאם שם מעולם: איך נולד הפייק על מרפסת ראפיד ונתניהו?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2pFenVVQ2FBQlFXcVZ3Q2Exdm5kcm1pUEJyQ25ucEt5ajFFQnJiRkdkVkhJY1lETlJWTGpJSGdRQnZDb2QtNncxS1M5UG9oMGdubTFvR1plM3hzWThITFkwR2Frd1FmRG9PMFktX05DWXlGU2xpOTJWdWtmUUdJUVc4cUQ1Q3FSMm9meDRQN052N1B1Z05LMHF5UENzR1FId3lYVDl3",
+      "author": "",
+      "published": "2026-12-24T17:19:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -211,6 +222,6 @@
   },
   "published_at": "2026-12-25T23:15",
   "auto": true,
-  "updated_at": "2026-12-26T22:38",
-  "backfilled_at": "2026-12-26T22:38"
+  "updated_at": "2026-12-27T06:44",
+  "backfilled_at": "2026-12-27T06:44"
 }

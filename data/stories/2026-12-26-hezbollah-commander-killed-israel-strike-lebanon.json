@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-26-hezbollah-commander-killed-israel-strike-lebanon",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-26",
+  "created": "2026-12-27T06:45",
+  "title": "חיזבאללה מאשר: רמטכ״ל הארגון, בילאל אבו עיסא, חוסל בתקיפה ישראלית",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "צהל ביצע תקיפה בלבנון בה נהרג רמטכל חיזבאללה, בילאל אבו עיסא. חיזבאללה אישר את מותו בתקיפה ישראלית.",
+  "summary_left": "התקיפה בוצעה בעומק לבנון ומוגדרת כ'ניסיון התנקשות'. בילאל אבו עיסא היה אחראי על הלחימה מול ישראל במהלך מבצע 'שאגת הארי' והוביל את שיקום יכולות חיזבאללה.",
+  "summary_right": "התקיפה הסירה איום מיידי, ומיקדה את ראש יחידת העילית של חיזבאללה, כוח רדואן. אבו עיסא התקדם בשרשרת הפיקוד בעקבות חיסול קודמיו והוביל את שיקום היכולות הצבאיות של הארגון.",
+  "summary_center_frame": "התקיפה בוצעה בשל הזדמנות מבצעית, וצה״ל נערכים לתגובה אפשרית מחיזבאללה או איראן. אין שינוי בהנחיות פיקוד העורף.",
+  "common": "כל המקורות מדווחים על תקיפה ישראלית בלבנון בה נהרג רמטכ״ל חיזבאללה, בילאל אבו עיסא, ועל אישור הארגון את האירוע.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה״ל",
+    "חיזבאללה",
+    "בילאל אבו עיסא",
+    "לבנון",
+    "ארה\"ב",
+    "כוח רדואן"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/AP26360761348189-3-2-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/715191/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "חיזבאללה מאשר: רמטכ\"ל הארגון אבו עיסא נהרג בתקיפת צה\"ל בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715191/",
+      "author": "",
+      "published": "2026-12-26T20:02:52+00:00",
+      "angle": "הכתבה מתמקדת בניסיון ההתנקשות ובתגובה האפשרית של חיזבאללה או איראן.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "צה\"ל התנקש ברמטכ\"ל חיזבאללה בעומק לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b370-dcd0-adbf-bf756f600000",
+      "author": "יניב קובוביץ",
+      "published": "2026-12-26T17:40:19+00:00",
+      "angle": "הכתבה מתארת את התקיפה כ'ניסיון התנקשות', ומציינת את אחריות חיזבאללה בלחימה מול ישראל.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "צה\"ל ניסה לחסל את רמטכ\"ל חיזבאללה בתקיפה חריגה בעומק לבנון; אין שינוי בהנחיות פיקוד העורף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-targets-hezbollah-chief-of-staff-lebanon",
+      "author": "i24NEWS",
+      "published": "2026-12-26T20:51:01+00:00",
+      "angle": "הכתבה מתארת את התקיפה כחריגה ומציינת עדכון מראש לארה\"ב.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל מאשר: רמטכ\"ל חיזבאללה, בלאל אבו עיסא, היה יעד התקיפה בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oSTM1Q2lrYk9uMW1vSkI3WVRhYlc5UmpMUEFBU0lyRk9MZGpQZGNMcWNXeWI0cndlcVJtMnhTVDg1UGI3MGFOMG16QkhPTm4wY2VfMEM5V1JuU2IyVk9HbFN6RDc2UFk?oc=5",
+      "author": "",
+      "published": "2026-12-27T01:10:01+00:00",
+      "angle": "הכתבה מציינת כי אבו עיסא היה יעד התקיפה.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "צה\"ל תקף בלבנון את רמטכ\"ל חיזבאללה, ההערכה - הוא חוסל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BX2pEWVY5WW9WQVdydWFlV2VTeldNM3RrbVJYN0UzX0FGbWY4bUpFNVl1cjhQdWdUNEhSM2tsVnIxRkhxWnBqNkxDZ1VuNXFiOGw3Y2szc1VrVUY2enhDNXU0SUs5YXNs?oc=5",
+      "author": "",
+      "published": "2026-12-26T20:16:00+00:00",
+      "angle": "הכתבה מתארת את האירוע כ'חיסול' של רמטכ״ל חיזבאללה.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "חיזבאללה מאשר: רמטכ\"ל הארגון בילאל אבו עיסא חוסל בתקיפת צה\"ל בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147973",
+      "author": "",
+      "published": "2026-12-27T04:17:44+00:00",
+      "angle": "הכתבה מתמקדת בהשלכות של החיסול על לבנון.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בצה\"ל מאשרים: הותקף רמטכ\"ל חיזבאללה, בלאל אבו עיסא, בהר הלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02Uk5UUWo4SXV0TlNvaFJwdnMwN2VDM2gwbVhlcmtDNlZmbDVZWXRaRGM4WFFDZ0tuNXVwZG9KaXJSMHdDMWVjRVdsVQ?oc=5",
+      "author": "",
+      "published": "2026-12-26T20:56:00+00:00",
+      "angle": "הכתבה מתמקדת במקום בו התרחשה התקיפה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "המחבל מכוח רדואן שהגיע לצמרת חיזבאללה: זהו יעד התקיפה בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22144375",
+      "author": "שחר קליימן",
+      "published": "2026-12-26T20:52:18+00:00",
+      "angle": "הכתבה מתארת את עלייתו של אבו-עיסא בסולם הדרגות ומציינת את תפקידו בשיקום יכולות חיזבאללה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-27T06:46",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-27T06:54",
+  "auto": true
+}

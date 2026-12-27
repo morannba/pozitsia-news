@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 8,
-    "c": 50,
-    "r": 42,
+    "c": 46,
+    "r": 46,
     "count": {
       "left": 1,
       "center": 6,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -169,6 +169,17 @@
       "published": "2026-12-25T08:29:06+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "בצל המתיחות עם המשטרה: המחנה הלאומי חוזר הערב לקפלן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003200/",
+      "author": "",
+      "published": "2026-12-26T15:37:51+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -178,6 +189,6 @@
   },
   "published_at": "2026-12-26T09:31",
   "auto": true,
-  "updated_at": "2026-12-26T22:38",
-  "backfilled_at": "2026-12-26T22:38"
+  "updated_at": "2026-12-27T06:44",
+  "backfilled_at": "2026-12-27T06:44"
 }

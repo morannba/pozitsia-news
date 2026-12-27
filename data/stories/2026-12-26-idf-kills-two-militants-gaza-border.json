@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -92,6 +92,17 @@
       "published": "2026-12-26T10:34:57+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "השבת בעזה: חוסלו מחבלים שהשתתפו בטבח וסוכל ניסיון הברחה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rRHljanpnZnV5djZUQy1GTm9OUzN6Yi1uMWk4TmR0S2pBNXM2cmlfa1gtREdSYlRFWjZhY3JoYUNvSWlQdW5haW1KOXBRUS1maEgwS2NCckl5anpPT2JHampSeE1zY1RC",
+      "author": "",
+      "published": "2026-12-26T14:25:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -101,6 +112,6 @@
   },
   "published_at": "2026-12-26T14:43",
   "auto": true,
-  "updated_at": "2026-12-26T22:38",
-  "backfilled_at": "2026-12-26T22:38"
+  "updated_at": "2026-12-27T06:43",
+  "backfilled_at": "2026-12-27T06:43"
 }

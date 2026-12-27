@@ -21,13 +21,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 33,
+    "c": 23,
+    "r": 44,
     "count": {
-      "left": 1,
+      "left": 3,
       "center": 2,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -90,6 +90,50 @@
       "published": "2026-12-26T13:26:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "עיראק מתקינה כוחות; חיזבאללה מזהירה מפני התרעה על השגרירות האמריקנית.",
+      "title_orig": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWtxdXhNSFYzTE1LMm9mQVVDZENEb2JOVXJsZWw5STQ3aGx2S2J5RDE0V0p3TnBnZGk3a2ZJNDdxYUhqbjRPZHdaSmpoZFBybGlRbUJ5UEFCalhSRUJiSXFBT05nVkprYnF5aHVCckM5aUVoN0pSNXVtRmJVZmZpTXNpcFNraWdMUDRVaUpLVVJLbTJaeWN0SWRVOVdEbS1RMm1lRnlnOEpaUE91YjQxcmV3X1ktUdIBuwFBVV95cUxOaXlXQ3RqRC1FS1FldGhpT21BQzhHM0hzOGV0dV9lWlVxUGpQd25BR3NqdWR1NzBaSTAwdnpwNFQ4YWxXS0RqcG5iWVNTNHZGVGs3VUd3VU1HN0FWd0hPTFFJZXR2azFMR1ZxNy1LZ1ZNY2cxQ1RwajFvOEFzdDIyRnRxSFhsc1NaanZ3NFktLWdLRHZYd09TSGFGa1FmXzVheU01ZnAxd3RQVzJPYTRpanl3NEdURmhuMkM0",
+      "author": "",
+      "published": "2026-12-26T23:54:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "עירק בהכונתיות גבוהה: קתאב حزبאללה מזהיר מפני התקרבות לשגרירות ארה\"ב",
+      "title_orig": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy",
+      "author": "",
+      "published": "2026-12-26T16:39:59+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "wexaminer",
+      "title": "עיראק פרוסה כוחות ביטחון ברמת הכוננות הגבוהה ביותר בעקבות איום של מיליציה על השגרירות האמריקנית",
+      "title_orig": "Iraq deploys security forces on highest alert after militia threatens US Embassy",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTZVcTJxWEpCLWxKOFBRckFXSTVDVFVFT2VaTFdWeUM4NFc1d2RDdE5GSTVwaDFpeE14SWRGUWV3V0tmNWlmNlFBenBvbS1vZjRiRjkwVXpSbFJmMklaR0hweEJUd1FYMlQxTFE4Q0M3WjhsWkltUjBrYXh2SFJXRms4SG92TGV1blUyRU9aOWpvc2J4dEtCOE1JUEtjUEhsYnlEVVFsS1NvUmFoR0l5aUFnZFYzaGR2Q0pSWmJzT3l3YjA",
+      "author": "",
+      "published": "2026-12-26T17:40:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "עיראק מצווה כוחות להעלות את המוכנות הקרבית לרמה הגבוהה ביותר בעוד מיליציה מאיימת על השגרירות האמריקנית",
+      "title_orig": "Iraq orders forces to raise combat readiness to highest level as militia threatens US embassy",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-919397",
+      "author": "",
+      "published": "2026-12-26T12:06:09+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -107,6 +151,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-26T22:38",
-  "backfilled_at": "2026-12-26T22:38"
+  "updated_at": "2026-12-27T06:43",
+  "backfilled_at": "2026-12-27T06:43"
 }

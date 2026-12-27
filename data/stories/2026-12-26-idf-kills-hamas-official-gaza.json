@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 0,
-    "c": 25,
-    "r": 75,
+    "l": 11,
+    "c": 33,
+    "r": 56,
     "count": {
-      "left": 0,
-      "center": 1,
-      "right": 3
+      "left": 1,
+      "center": 3,
+      "right": 5
     }
   },
   "image": {
@@ -81,6 +81,61 @@
       "published": "2026-12-26T17:26:20+00:00",
       "angle": "התייחסות לתקיפות ברצועת עזא ולחיסול בכירים בחמאס",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "צה\"ל תקף בעזה וחיסל את שכיב עויוי, ראש מטה הגדה המערבית של חמאס",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715237/",
+      "author": "",
+      "published": "2026-12-26T21:50:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "צה\"ל ושב\"כ חיסלו את שכיב עויוי, ראש מטה הגדה של ארגון הטרור חמאס | צפו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1402715",
+      "author": "",
+      "published": "2026-12-26T21:47:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל ושב\"כ מאשרים: חוסל בעזה האחראי בחמאס על הכוונת פיגועים ביו\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOC1vZUt4TWNXVmpuNE1yamhTNW1Ib3B6UXBtX0VfN01vYVoyQ1lZS2ZBNkVFalJydkQ2YVFoLUxkbHV6TXNka0R4UmcyTE0zMXh3Q0xVMTJsVmZHQzNLcWNUaHl6dlRxcTZROVkxUUEwLW5ZWlk3YTRSVV8zLXVTTzBR",
+      "author": "",
+      "published": "2026-12-26T23:05:53+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "דרמה מבצעית: צה\"ל תקף בכיר חמאס שעמד בראש הטרור ביו\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-strikes-hamas-west-bank-chief-gaza",
+      "author": "",
+      "published": "2026-12-26T17:49:18+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "צה\"ל ושבאכ' כיוונו לטרוריסט בכיר של חמאס ברצועת עזה",
+      "title_orig": "IDF, Shin Bet targets senior Hamas terrorist in Gaza",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-shin-bet-targets-senior-hamas-terrorist-in-gaza",
+      "author": "",
+      "published": "2026-12-26T19:04:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +144,7 @@
     "open": 0
   },
   "published_at": "2026-12-26T22:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-27T06:43",
+  "backfilled_at": "2026-12-27T06:43"
 }

@@ -24,11 +24,11 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 60,
-    "r": 40,
+    "c": 71,
+    "r": 29,
     "count": {
       "left": 0,
-      "center": 3,
+      "center": 5,
       "right": 2
     }
   },
@@ -92,6 +92,28 @@
       "published": "2026-12-26T19:35:39+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "נמל ביירות משעה טיסות בעקבות חסימת כבישים בהפגנות חוזרות",
+      "title_orig": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+      "author": "",
+      "published": "2026-12-26T23:03:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "נמל ביירות משעה זמנית טיסות לאחר שחיזבאללה חוסם כבישים",
+      "title_orig": "Beirut airport temporarily suspends flights after Hezbollah protesters block roads",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1hWbFNpODVkMWFOXzZ2WnltYzh0dzdTREZvckJFR1ZDVWdld1F2Wnltenc2bEhjdUZyUXdmekdYVXZhQ3BZY0ZrQzRQMm03czBuVEZMYnlHS1VDeUJHSWVXSEN6MUd2LXNHWFBJaXFxRFg2WGdYR2xZUUF3WjNmTnoxTzlQbXJFYUQ0WF9lWVZCMnBpNjFnSXltRUpsYnV2SXk2aXFlRm53YVAwX05NZzlNaU0wMWVwWHhfTXltSndpS3JZVFowVGRpWQ",
+      "author": "",
+      "published": "2026-12-26T22:33:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -101,6 +123,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-26T22:38",
-  "backfilled_at": "2026-12-26T22:38"
+  "updated_at": "2026-12-27T06:43",
+  "backfilled_at": "2026-12-27T06:43"
 }

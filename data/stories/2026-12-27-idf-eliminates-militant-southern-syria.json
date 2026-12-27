@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-27-idf-eliminates-militant-southern-syria",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-27T06:50",
+  "title": "צה\"ל חיסל מחבל שירה לעבר מוצב בדרום סוריה",
+  "tag": "ביטחון · סוריה",
+  "arena": "סוריה",
+  "summary_center": "בעקבות ירי לעבר מוצב צה\"ל באזור תל כודנא, חיל האוויר חיסל את המחבל. הכוננות הועלתה ביישובים בגולן, וצבא ההגנה לישראל סורק את השטח לשלילת איומים נוספים. אין שינוי בהנחיות פיקוד העורף.",
+  "summary_left": "Middle East Eye מדווח כי ישראל שלחה כוחות צבאיים לאזור תל כודנא בעבר, לאחר ההשתלטות על סוריה וההתמוטטות של משטר אסד. הדיווח מציין כי ישראל שינתה את כללי הכניסה שלה לסוריה בעקבות תקרית שבה נהרגו ארבעה חיילים ניפאלים בשירות האו\"ם.",
+  "summary_right": "ישראל היום ו-ערוץ 7 מתארים את האירוע כפעולה של צה\"ל להסרת איום, תוך הדגשת פעילות הכוחות בסריקות לשלילת איומים נוספים בגזרה. הדיווח מציין כי כוחות אוגדה 210 בקשר שוטף עם היישובים באזור.",
+  "summary_center_frame": "כאן חדשות ו-ynet מדווחים על האירוע באופן עובדתי, תוך ציון ירי ארטילרי מצד צהל ותקיפה אווירית לחיסול המחבל. שני המקורות מציינים העלאת הכוננות ביישובים בגולן וסריקות של כוחות צהל.",
+  "common": "כל המקורות מדווחים על תקיפה של חיל האוויר שבה חוסל מחבל, סריקות של כוחות צה\"ל באזור, והעלאת הכוננות ביישובים בגולן ללא שינוי בהנחיות פיקוד העורף.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "סוריה",
+    "תל כודנא",
+    "גולן",
+    "פיקוד העורף",
+    "חיל האוויר"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 20,
+    "c": 40,
+    "r": 40,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261226__E3FH764__v1__MidRes__LebanonIsraelConflictHezbollah.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "צבא ישראלי: 'מחבל' חוסל בתקיפה בדרום סוריה",
+      "title_orig": "Israeli military claims 'militant' killed in strike in southern Syria",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-claims-militant-killed-strike-southern-syria",
+      "author": "Hilal Saki",
+      "published": "2026-12-27T03:00:19+00:00",
+      "angle": "מציג את האירוע במסגרת פעילות צבאית ישראלית מתמשכת בסוריה.",
+      "kind": "live"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל: חוסל מהאוויר מחבל שירה לעבר מוצב בדרום סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWR4M202bm1JbERaUDlteWZGWk9veVNvR1JHeC1ZQy1MRmhDd001OENRWGdGX0otdkJoalZhVk5MX0JVcUhURVYwYXd0Z0FoeWFsbFQxSHRkYmNkYnItWDEyWkJOSm5mbk9haXRYR1NFWkd0Rlp5OUpINDdlZGt1bHFn?oc=5",
+      "author": "",
+      "published": "2026-12-27T01:42:05+00:00",
+      "angle": "דיווח עובדתי על תקיפה וסריקות של כוחות צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מחבל ירה לעבר מוצב צה\"ל בדרום סוריה - וחוסל מהאוויר | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjqqdp611qg",
+      "author": "",
+      "published": "2026-12-26T23:14:02+00:00",
+      "angle": "דיווח עובדתי על תקיפה וסריקות של כוחות צה\"ל עם תיעוד.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "חוסל מחבל לאחר שירה לעבר מוצב צה\"ל בדרום סוריה | צפו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22146165",
+      "author": "מערכת היום",
+      "published": "2026-12-27T02:10:49+00:00",
+      "angle": "מציג את האירוע כפעולה להסרת איום ודגש על פעילות הכוחות בשטח.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "צה\"ל חיסל מחבל שירה לעבר מוצב צה\"ל בדרום סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1147966",
+      "author": "",
+      "published": "2026-12-27T01:36:14+00:00",
+      "angle": "דיווח עובדתי על תקיפה וסריקות של כוחות צה\"ל.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-27T06:50",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-27T06:54",
+  "auto": true
+}
