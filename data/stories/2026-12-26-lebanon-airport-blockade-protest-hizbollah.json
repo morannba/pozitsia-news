@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 11,
-    "c": 45,
-    "r": 44,
+    "c": 42,
+    "r": 47,
     "count": {
       "left": 2,
       "center": 8,
-      "right": 8
+      "right": 9
     }
   },
   "image": {
@@ -235,6 +235,17 @@
       "published": "2026-12-25T09:54:02+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "חיזבאללה אישר: רמטכ\"ל הארגון אבו עיסא חוסל בתקיפת צה\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22146286",
+      "author": "",
+      "published": "2026-12-27T04:30:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -244,6 +255,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-28T06:10",
-  "backfilled_at": "2026-12-28T06:10"
+  "updated_at": "2026-12-28T06:39",
+  "backfilled_at": "2026-12-28T06:39"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 18,
+    "l": 19,
     "c": 37,
-    "r": 45,
+    "r": 44,
     "count": {
-      "left": 2,
-      "center": 4,
-      "right": 5
+      "left": 3,
+      "center": 6,
+      "right": 7
     }
   },
   "image": {
@@ -158,6 +158,61 @@
       "published": "2026-12-26T19:28:40+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "צה\"ל מאשר: רמטכ\"ל חיזבאללה חוסל בתקיפת צה\"ל בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vV0syU0dDVTVaVEVzWDlJbHBSNjBlRDdZeGx2Z2pKUVlwdUdGVXUyMmtlVGctdUw1SE5iNUlDSmRteVQ5WGM4Q3JzQ3E",
+      "author": "",
+      "published": "2026-12-27T07:22:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "אחרי חיסול רמטכ\"ל חיזבאללה: צה\"ל ממשיך לתקוף בלבנון ללא הפסקה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22148040",
+      "author": "",
+      "published": "2026-12-27T09:17:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "ישראל מדרדרת את הפעילות הצבאית בלבנון: תקיפות אוויר כוונו לעבר חיזבאללה",
+      "title_orig": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "author": "",
+      "published": "2026-12-27T18:18:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "תקיפת צה\"ל כיוונה למפקד המטה של חיזבאללה",
+      "title_orig": "IDF strike targeted Hezbollah Chief of Staff",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701562",
+      "author": "",
+      "published": "2026-12-26T19:54:05+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "dw",
+      "title": "תקיפה ישראלית בבקעת הלבנון בעקבות חיסול מפקד בכיר בהג'באח",
+      "title_orig": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "lang": "en",
+      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+      "author": "",
+      "published": "2026-12-27T10:53:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -167,6 +222,6 @@
   },
   "published_at": "2026-12-27T10:44",
   "auto": true,
-  "updated_at": "2026-12-27T14:41",
-  "backfilled_at": "2026-12-28T06:10"
+  "updated_at": "2026-12-28T06:39",
+  "backfilled_at": "2026-12-28T06:39"
 }

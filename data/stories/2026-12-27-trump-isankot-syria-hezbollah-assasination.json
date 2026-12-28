@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-27-trump-isankot-syria-hezbollah-assasination",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-28T06:43",
+  "title": "טראמפ: ביקשתי מאיזנקוט לנרמל יחסים עם סוריה ועדכן על חיסול רמטכ\"ל חיזבאללה",
+  "tag": "ביטחון · ישראל·איראן·לבנון",
+  "arena": "סוריה",
+  "summary_center": "נשיא ארצות הברית דונלד טראמפ אמר בריאיון לפוקס ניוז כי ביקש מראש הממשלה גדי איזנקוט לנרמל את היחסים בין ישראל לסוריה, וכי עודכן על ההתנקשות ברמטכ\"ל חיזבאללה בילאל אבו־עיסא.",
+  "summary_left": "הארץ מציינת כי איזנקוט הכחיש שהוסכם על מתווה לדיאלוג עם סוריה בעקבות הפגישה, בניגוד לדברי טראמפ. הכתבה מתמקדת בבקשת הנורמליזציה ובדיווחים על עדכון ישראל את ארה\"ב לגבי ההתנקשות.",
+  "summary_right": "ישראל היום וסרוגים מדגישים כי טראמפ השווה בין איזנקוט לראש הממשלה בנימין נתניהו בכל הנוגע לאיראן. הכיכר החרדית הדגישה את אישור החיסול של רמטכ\"ל חיזבאללה.",
+  "summary_center_frame": "ynet וכיאן חדשות מציגים דיווח עובדתי על דברי טראמפ, תוך התמקדות בבקשת הנורמליזציה ובדיווחים לגבי ההתנקשות.",
+  "common": "כל המקורות מדווחים על הצהרתו של טראמפ לפיו ביקש מיזנקוט לנרמל את היחסים עם סוריה ועל כך שקיבל עדכון לגבי חיסול רמטכ\"ל חיזבאללה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "גדי איזנקוט",
+    "בנימין נתניהו",
+    "חיזבאלה",
+    "סוריה",
+    "ישראל"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 14,
+    "c": 29,
+    "r": 57,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-b940-df37-aff6-bbf2cd600000/ea/64/274a26d94613b3bf6e5ca03032f1/306450.jpg?precrop=2200,1279,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/.premium/000001a2-b940-df37-aff6-bbf2cd600000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "טראמפ לפוקס ניוז: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/.premium/000001a2-b940-df37-aff6-bbf2cd600000",
+      "author": "הארץ",
+      "published": "2026-12-27T20:46:01+00:00",
+      "angle": "הארץ מתמקדת בהכחשת המתווה מצד גורם ישראלי.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "טראמפ ל\"פוקס ניוז\": ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sksm9x1mxl",
+      "author": "",
+      "published": "2026-12-27T22:42:35+00:00",
+      "angle": "ynet מתארת בקיצור דברי טראמפ ואור ירוק לחיסול.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "טראמפ: ביקשתי מאיזנקוט לנרמל יחסים עם סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kVnRoamQzTFZBbGw0dGxJMlF0bGJ3YVdwVjF1WlkxX3ZIRDBzNEhQeUtSaE51SkRLOVhlUUtld0xaYjJGWThURU9McWdwdlJzcGxzM3lUUTl2R1hMdkxVdDFlbF9qRkU?oc=5",
+      "author": "",
+      "published": "2026-12-27T20:44:26+00:00",
+      "angle": "כאן חדשות מספקת דיווח עובדתי על התבטאויות הנשיא.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "טראמפ קרא לאיזנקוט לנרמל את היחסים עם סוריה - וטען: \"כמו תאום של נתניהו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22154461",
+      "author": "אור שקד, שליח \"היום\" בארה\"ב",
+      "published": "2026-12-27T22:58:33+00:00",
+      "angle": "ישראל היום מתמקדת בדמיון בין איזנכוט לנתניהו ומתן אור אדום.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "טראמפ בריאיון נרחב: ביקשתי מאיזנקוט לנרמל יחסים עם סוריה, ומזהיר את איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/flashes/2795457/",
+      "author": "מערכת JDN",
+      "published": "2026-12-27T21:15:17+00:00",
+      "angle": "JDN שמה דגש על ההשוואה בין השניים וההזהרה מפני איראן.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "טראמפ: \"ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020148-טראמפ-ביקשתי-מאיזנקוט-לנרמל-את-היחסים-עם",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-27T20:52:40+00:00",
+      "angle": "סרוגים מתמקדים בבקשה לשיפור היחסים ובחיסול הרמטכ\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "טראמפ חושף: \"ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/trump-asked-eisenkot-normalize-syria-ties",
+      "author": "כיכר השבת",
+      "published": "2026-12-27T20:52:23+00:00",
+      "angle": "כיכר השבת מדגישה גם בקשת הנורמליזציה וגם אישור החיסול.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T06:44",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T06:50",
+  "auto": true
+}

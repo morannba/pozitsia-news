@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-28-beirut-strikes-lebanon-israel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T06:49",
+  "title": "דיווח על תקיפות בלילה בדאחייה, דרום ביירות",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "על פי דיווחים, צה\"ל תקף שלוש פעמים את העיר ביירות במהלך הלילה. התקיפות כוונו לדאחייה, הפרבר הדרומי המזוהה עם חיזבאללה. חבר פרלמנט מחיזבאללה טען שהפיצוצים נגרמו מתגובה כימית במפעל.",
+  "summary_left": "מקורות שמלווים את האירוע מציינים שצה\"ל הכחיש אחריותו לתקיפות.",
+  "summary_right": "כלי התקשורת הלבנוניים דיווחו על שלוש תקיפות בשכונת מאדי ברובע הדאחייה, וטענו שאמבולנסים נמצאים בזירה. דווח גם שתושבים טענו שהפיצוצים נבעו ממכוניות תופת.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על שלוש תקיפות בדאחייה, דרום ביירות, ועל הכחשת האחריות מצד צה\"ל.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "ביירות",
+    "דאחייה",
+    "חיזבאלה",
+    "רויטרס",
+    "אל-ג'זירה"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 67,
+    "c": 0,
+    "r": 33,
+    "count": {
+      "left": 2,
+      "center": 0,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-b9fc-dba8-a5f6-bdfed4930000/b4/e9/7f583cbf4608a809c25d6326a981/595024.jpg?precrop=2400,1395,x0,y102&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-b9fc-dba8-a5f6-bdfed4930000"
+  },
+  "sources": [
+    {
+      "source": "haaretz_en",
+      "title": "דיווח: שלושה תקיפות ישראליות כוונו לעבר ביירות בלילה",
+      "title_orig": "Report: Three Israeli Strikes Target Beirut Overnight",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYzhXcGlOSWtHV1NCSmJxcnpCMUJFODJFbW9DTjNiU1JWOGk0eVNVT0sxVlJubmZnamRmZi1hMlNJU2FWTGljbGxFbVV2WmdWUTRtSkRaVllxWWNJRi1xWFg3aHV6Y2VLTlRXY21qWFlaZGlSRmRlTnlCbVJmR0wtRWduYlhGZTVscnIxTG5wVVhvMHBBQnZfRmpHdW9DenBWRTRkUVlFOGgycEl5ekFmME5oOGQ2RXZHbzRKM1l2WFZma3BuS2NfcHY4cl9adGMyaUp3ZmI4cmJiVVlRd09TdmlCd3U4V0VnSWR0N3dzWS1HZE1nR2tKc3ZrZzlYWjRrVFdN?oc=5",
+      "author": "",
+      "published": "2026-12-28T00:43:00+00:00",
+      "angle": "הדיווח מתמקד בתקיפות עצמן ובמיקום שלהן.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "דיווח: צה\"ל תקף בביירות שלוש פעמים במהלך הלילה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-b9fc-dba8-a5f6-bdfed4930000",
+      "author": "הארץ",
+      "published": "2026-12-28T00:14:23+00:00",
+      "angle": "המקור מציג את האירוע כחלק מסכסוך רחב יותר, תוך ציון חיסול קודם של פעילי ארגון.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "דיווחים בלבנון: שלוש תקיפות ברובע הדאחייה שבביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22154508",
+      "author": "שחר קליימן",
+      "published": "2026-12-27T23:45:29+00:00",
+      "angle": "הכתבה מתמקדת בהכחשת האחריות מצד צבא ישראל, ובגרסאות הסותרות לגבי מקור הפיצוצים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T06:50",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T06:50",
+  "auto": true
+}
