@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-28-idf-investigates-underground-space-in-west-bank",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T22:45",
+  "title": "צה\"ל חוקר חלל תת-קרקעי שאותר בכפר פלסטיני בשומרון",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "כוחות צה\"ל חוקרים חלל תת-קרקעי שאותר בשטח בית מגורים בכפר פלסטיני סילת אל-חארת'יה, בצפון השומרון. החפירה, לפי ההערכות קיימת עשרות שנים, אינה ממוקמת בקרבת יישובים ישראליים או קו התפר, ובתוכה אותרו אמצעים טכנולוגיים ותחמושת. בעל הבית תוחקר.",
+  "summary_left": "",
+  "summary_right": "החלל ממוקם באמצע הכפר והמידע עליו הגיע באמצעות ערוצי תיאום בשבת האחרונה, דבר המצביע על שיתוף פעולה בין גורמים מסוימים. הדגש מושם על העובדה שהחפירה קיימת כבר עשרות שנים.",
+  "summary_center_frame": "הדיווחים מתמקדים בעובדות: מיקום החלל, אופן הגילוי, והעדר מידע המצביע על כוונה להשתמש בו לאיום ביטחוני מיידי. הכתבות מציינות את תחילת חקירה של צה\"ל.",
+  "common": "כל המקורות מדווחים כי צה\"ל חוקר חלל תת-קרקעי שאותר בכפר פלסטיני, וכי בו אותרו אמצעים טכנולוגיים ותחמושת.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "כפר פלסטיני סילת אל-חארת'יה",
+    "מערכת הביטחון",
+    "דובר צה\"ל",
+    "מחוז חטיבת מנשה",
+    "רם און"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2024/04/21/0342c440-ba85-11f1-815f-8b53a6fa9c9b__h1067_w1600.jpeg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/idf-underground-cavity-palestinian-village"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "בלב כפר פלסטיני: צה\"ל חוקר חלל תת-קרקעי שאותר מתחת לבית מגורים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-underground-cavity-palestinian-village",
+      "author": "i24NEWS",
+      "published": "2026-12-28T18:10:43+00:00",
+      "angle": "i24NEWS מתאר את האירוע כחקירה של חלל תת-קרקעי שאותר בלב כפר פלסטיני.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "חלל תת-קרקעי ובו חשד להימצאות תחמושת אותר בכפר פלסטיני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403380",
+      "author": "",
+      "published": "2026-12-28T18:00:27+00:00",
+      "angle": "מעריב מציג את האירוע כחלק מסדרה של חדשות מתפרצות.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "צה\"ל חוקר: חלל תת-קרקעי בן עשרות שנים התגלה בלב כפר פלסטיני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-underground-cavity-menashe-village",
+      "author": "כיכר השבת",
+      "published": "2026-12-28T18:04:13+00:00",
+      "angle": "כיכר השבת מדגיש את העובדה שהמידע הגיע באמצעות ערוצי תיאום בשבת האחרונה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בלב כפר פלסטיני: צה\"ל חשף חלל תת-קרקעי בשטח בית מגורים ביו\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22162188",
+      "author": "לילך שובל",
+      "published": "2026-12-28T18:01:11+00:00",
+      "angle": "ישראל היום מתאר את האירוע כחשיפה של חלל תת-קרקעי על ידי כוחות הביטחון.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T22:46",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T22:47",
+  "auto": true
+}

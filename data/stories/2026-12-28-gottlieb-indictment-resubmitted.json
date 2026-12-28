@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-28-gottlieb-indictment-resubmitted",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T22:41",
+  "title": "יועמשית הגישה מחדש כתב אישום נגד חכ גוטליב",
+  "tag": "פוליטי · משפט",
+  "arena": "ישראל",
+  "summary_center": "היועצת המשפטית לממשלה, גלי בהרב-מיארה, הגישה מחדש כתב אישום נגד חברת הכנסת טלי גוטליב בגין פרסום פרטיו של איש שב״כ. גוטליב צפויה לבקש חסינות מהכנסת.",
+  "summary_left": "מקורות השמאל מציינים כי הכנסת הקודמת העניקה לגוטליב חסינות, וכי היא הודיעה שתבקש זאת שוב למרות היעדר רוב בכנסת. גוטליב הודתה בהיעדר רוב.",
+  "summary_right": "מקורות הימין מתארים את ההחלטה כ'רדיפה', ומציינים כי גוטליב תקפה את היועצת המשפטית לממשלה והאשימה אותה בקיים מערכת יחסים עם פקידים בכירים. היא הכריזה שהיא לא תווותר על חסינותה.",
+  "summary_center_frame": "מקורות המרכז מדווחים כי גוטליב נאשמת בחשיפת זהות בן הזוג של שקמה ברסלר, איש שב״כ. הכנסת הקודמת העניקה לה חסינות.",
+  "common": "כל המקורות מדווחים על הגשת כתב האישום המחודש נגד טלי גוטליב בגין פרסום מידע חסוי, ועל כוונתה לבקש חסינות מהכנסת.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "טלי גוטליב",
+    "גלי בהרב-מיארה",
+    "שקמה ברסלר",
+    "כנסת ישראל",
+    "שב״כ",
+    "עוצמה יהודית"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2025/04/F250408YS107_pr-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/715669/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "היועמ\"שית החליטה להגיש מחדש את כתב האישום נגד טלי גוטליב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715669/",
+      "author": "",
+      "published": "2026-12-28T17:56:04+00:00",
+      "angle": "דבר מתמקד בכך שגוטליב צפויה לבקש חסינות למרות היעדר רוב לכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד טלי גוטליב, שפרסמה את שמו של איש שב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bd8e-da91-afeb-fd9feef50000",
+      "author": "חן מענית",
+      "published": "2026-12-28T16:49:50+00:00",
+      "angle": "הארץ מדגיש כי הכנסת הקודמת העניקה חסינות לגוטליב.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב - שתבקש חסינות שוב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjiuxzlfxe",
+      "author": "",
+      "published": "2026-12-28T16:58:06+00:00",
+      "angle": "ynet מציין כי גוטליב הודתה בהיעדר רוב בכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "היועמ\"שית מגישה מחדש את האישום נגד טלי גוטליב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403359",
+      "author": "",
+      "published": "2026-12-28T16:54:20+00:00",
+      "angle": "מעריב מתאר את ההגשה המחודשת של כתב האישום כעניין חדשותי.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד ח\"כ גוטליב, הכנסת תכריע אם להעניק לה חסינות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGV0Zrd010RjN4Tk9CaXlEWVFUOHdfRjFKX0p2SkpoWUotRVFncDJmc1BSejRmR3R5N0xsVFNHY3pfM1FLLUtMU0w0aVlFU0FFdV8tV0hsYU9QLVI1dEZJRDN1YVpySnlT?oc=5",
+      "author": "",
+      "published": "2026-12-28T16:53:00+00:00",
+      "angle": "כלכליסט מציין כי הכנסת תצטרך להכריע האם להעניק לגוטליב חסינות.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "רדיפה: היועמ\"שית הגישה מחדש כתב אישום נגד גוטליב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2796209/",
+      "author": "יענקי כהן",
+      "published": "2026-12-28T17:44:51+00:00",
+      "angle": "JDN מתאר את ההגשה המחודשת כ'רדיפה'.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"רודפת הימין, לא תטילי עליי אימה\": טלי גוטליב מגיבה ליועמ\"שית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22161714",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-28T17:11:50+00:00",
+      "angle": "ישראל היום מדגיש את תגובתה של גוטליב, שטענה כי היא קורבן 'רדיפה' וכי לא תוותר על חסינותה.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "האישום נגד גוטליב הוגש מחדש - הפעם בלי רוב לחסינות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFT0lzbVY2WE9sc3BGVnVHWFljSGFIWjRSeGpRdVBKQVZGRDB5dHQwOHBja2FjTlRTN2x0RklFSFlUaDhHdnNndmlzaw?oc=5",
+      "author": "",
+      "published": "2026-12-28T17:10:00+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T22:42",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T22:47",
+  "auto": true
+}

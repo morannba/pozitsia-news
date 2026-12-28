@@ -22,13 +22,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 18,
-    "c": 37,
-    "r": 45,
+    "l": 23,
+    "c": 31,
+    "r": 46,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 4,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -157,6 +157,28 @@
       "published": "2026-12-28T13:08:23+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "מה זה תקציב דו שנתי - ומדוע שרת האוצר בוחרת בו?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003667/",
+      "author": "",
+      "published": "2026-12-28T10:47:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "שר האוצר הישראלי מבקש תקציב לשנתיים כניסיון מכריע לממשלת איזנקוט",
+      "title_orig": "Israel Finance Minister Seeks Two-Year Budget in Key Test for Eisenkot Coalition",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOZlRZbGtGS0tkVmU5Ql9NQmNQVm11UUFoQUxxUTNPZW1NMmtEb3ZuV096LS1CODRCdHdkQlZheUttcFRQMHB4NVNVMFVCbGdGU09FM2xuWHVHcWphaEVuMEpvcFZhVkg5T05BZVhxWUZtRlN0bFVESVJfb3ZWTTlLb1N1U2ZVVURlamVFbE9nQUhGRm0zdHhGRXNKYUFSV1Q1RlV3TjBwRTR6amM5bG01Zy1XN2xreWxxN212VkhxV2hlTExFbnl6ZkQ5dXFEenNjdGtUNWlKN1hWSFBua3A1a2wxZ3J3ZDY2MlcyUEE2MlJGWTFpaVlId1dlbS1YaXJoeTNjbGZMRW84MTEzbEt2YnI4bGRvMHZfcVVsU1RNM3BCWmRLd0Z0SHNsaEVCT1hWY2pj",
+      "author": "",
+      "published": "2026-12-28T13:34:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -166,6 +188,6 @@
   },
   "published_at": "2026-12-28T14:55",
   "auto": true,
-  "updated_at": "2026-12-28T18:40",
-  "backfilled_at": "2026-12-28T18:40"
+  "updated_at": "2026-12-28T22:39",
+  "backfilled_at": "2026-12-28T22:39"
 }

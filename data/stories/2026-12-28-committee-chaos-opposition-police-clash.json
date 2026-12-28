@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 11,
-    "c": 33,
-    "r": 56,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 3,
       "right": 5
     }
@@ -136,6 +136,17 @@
       "published": "2026-12-28T08:28:04+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "המשטרה: 149 שוטרים נפצעו מתחילת הפגנות הימין נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bb92-d3dc-a3ba-fbdbbf960000",
+      "author": "",
+      "published": "2026-12-28T08:11:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +156,6 @@
   },
   "published_at": "2026-12-28T10:49",
   "auto": true,
-  "updated_at": "2026-12-28T18:40",
-  "backfilled_at": "2026-12-28T18:40"
+  "updated_at": "2026-12-28T22:39",
+  "backfilled_at": "2026-12-28T22:39"
 }

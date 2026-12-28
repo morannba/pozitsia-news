@@ -24,11 +24,11 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
-      "center": 1,
+      "center": 2,
       "right": 3
     }
   },
@@ -81,6 +81,17 @@
       "published": "2026-12-28T12:46:28+00:00",
       "angle": "ישראל היום מציגים את דברי נתניהו כהגדרה של משטר טוטליטרי דיקטטורי.",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "נתניהו: רוצים ששב\"כ ייכנס למחאה. זיני יודע שיש אצלו שתולים?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZ0NlMklVOHdhMllBaHpSNlQ3bmp1MnV0eGl2N2lTel9hTzFycnRNS2V6LUNkVnlVZ3ZWUWRjeEpWTlFpbS1aRXlOM0xtdDVYVENOcW5NUHpLTkVMdVRrNVdVem5PSjBZZWFVcnJON3M",
+      "author": "",
+      "published": "2026-12-28T13:40:24+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +100,7 @@
     "open": 0
   },
   "published_at": "2026-12-28T18:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T22:39",
+  "backfilled_at": "2026-12-28T22:39"
 }

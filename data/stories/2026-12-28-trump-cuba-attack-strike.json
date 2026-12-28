@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 15,
+    "l": 17,
     "c": 35,
-    "r": 50,
+    "r": 48,
     "count": {
-      "left": 3,
-      "center": 7,
-      "right": 10
+      "left": 4,
+      "center": 8,
+      "right": 11
     }
   },
   "image": {
@@ -257,6 +257,39 @@
       "published": "2026-12-27T18:47:21+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "התקיפה בקובה מגבירה את הסיכון הגיאופוליטי, אך לא מזעזעת את וול סטריט - בעולם - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0g4MEVGOHZLbC1ubVRMc1hiY0o4Vm5OdkM0VS1IZlM3Wm8zN1J2cG9BdXVod3N5cnd2eTB3MGxwRTBabGNCU2xrZ0pOejIxTV9SR3V6WXlvUHhtekREbDdaZ3NaMXBPZUZZR3pxSTMxX2dpc3NOQnFDU0U5a2Q4MEJqcDRsUHkzNVdvRnBLaWgwcHk4VTJ4cmtnYVFYaFNaMDVYYXBzMA",
+      "author": "",
+      "published": "2026-12-28T18:42:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "קובה מנתקת את היחסים עם ארה\"ב בעקבות התקיפה האווירית בהוואנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pdHU1R21QbHdDT2VBRjROLU1BenNJLUVQNmZtSjJyNWFtbV9Gd2lDRjFTVExERHRHZlkzdkhabERRbGcxcGg5TE9IWUFPMlZXMl84c1JIS0trYUh5dGVIWVdR",
+      "author": "",
+      "published": "2026-12-28T20:03:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "נשיא קובה על התקיפה האמריקנית: \"נגיב בכוח לכל תוקפנות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148279",
+      "author": "",
+      "published": "2026-12-28T12:01:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -266,6 +299,6 @@
   },
   "published_at": "2026-12-28T10:49",
   "auto": true,
-  "updated_at": "2026-12-28T18:39",
-  "backfilled_at": "2026-12-28T18:39"
+  "updated_at": "2026-12-28T22:39",
+  "backfilled_at": "2026-12-28T22:39"
 }
