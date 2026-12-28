@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 60,
-    "r": 20,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
-      "left": 1,
+      "left": 3,
       "center": 3,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -92,6 +92,50 @@
       "published": "2026-12-27T11:55:47+00:00",
       "angle": "הכתבה מתמקדת בהחלטה כאירוע דרמטי ומתארת את תונסי כפעיל.",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "העליון על מעצר פעיל \"עומדים ביחד\": \"סכנה ברורה ומיידית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42Skg0ZWtJdkJNZ081eURWUkhMMjRESHBfSXZTdUttTFY1Y1E3dkNCWXo1QW04SnRxc3ZfbUFIVXI4eWxxRV9FY1A2OFR3SEhvcXAyUmV0YUdoWUtmNnhLSHhYUWF1MVFYeGc",
+      "author": "",
+      "published": "2026-12-27T12:31:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "דפנה ברק ארז בהחלטה חריגה: “סכנה ברורה ומיידית”",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/laws/barak-erez-ruling-clear-immediate-danger",
+      "author": "",
+      "published": "2026-12-27T14:51:17+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "hamakom",
+      "title": "באופן חריג להליך בדלתיים סגורות: העליון פרסם פסק דין בערעור של מהדי תונסי על מעצרו המנהלי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ha-makom.co.il/tunsi-supreme-court-ruling/",
+      "author": "",
+      "published": "2026-12-27T15:13:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "בית המשפט העליון הישראלי דחה ערעור סטודנט פלסטיני הכלוא ללא משפטים",
+      "title_orig": "Israel's Top Court Rejects Appeal by Palestinian Student Detained Without Trial",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZVpMUmxicUN5MHpXLVFISjZfYUM4bF9MN3BRWkJ2Z1BrX2JsWVVxb3hYRjNYejhQaWFFVWs2TTlSOUJucGduVHVMVnhJTXJPWWRiMmkzSHlQZk82T2x1R0Q5WEYxQ0tyd1FMQnozTTZwUzJQbGZzelpPYXByWDBQZ1ZQVVdPQVFDTHBrWHIyR3EwR1prc1ROQkpkWGVrdGRvS2t0YXp6bzdiMHdMZ0VuVVQwNG1DU21Lel9sWURTX1Rob3J2c3ZKSS1obnZDV2Nld3BTYlZTeDZ0UWs1b2FsZDBaRXpYTWFfZjlBd243SFJBQm0tWVNXWHN1MzlXcnpEVHNGTE9XSmdyOHhaVWoyV2RFQTRXbEI5WXhOZHNUeUk",
+      "author": "",
+      "published": "2026-12-27T12:25:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -100,5 +144,7 @@
     "open": 0
   },
   "published_at": "2026-12-27T21:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T06:10",
+  "backfilled_at": "2026-12-28T06:10"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 12,
-    "c": 44,
+    "l": 11,
+    "c": 45,
     "r": 44,
     "count": {
       "left": 2,
-      "center": 7,
-      "right": 7
+      "center": 8,
+      "right": 8
     }
   },
   "image": {
@@ -213,6 +213,28 @@
       "published": "2026-12-27T09:48:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "\"למנוע אווירת חג עכורה\": חיזבאללה הודיע על הפוגה בהפגנות בביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uaWhIcXFQT1F5bnlvQURoai1nc1Q5Z0dhN25Ma1ZCQVdxS3dSOUxWTXVnRXVBNlA5U1B5TFZCMnE3YmEtdU9lRXB2czQ0dnNQcjJiYW5tSUc0bU5BaHJIcnZoVUhIenc",
+      "author": "",
+      "published": "2026-12-24T11:01:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "חיזבאללה משעה את ההפגנות נגד הממשלה לכבוד חג המולד",
+      "title_orig": "Hezbollah suspends anti-government protests for Christmas",
+      "lang": "en",
+      "link": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
+      "author": "",
+      "published": "2026-12-25T09:54:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -222,6 +244,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-27T14:41",
-  "backfilled_at": "2026-12-27T14:41"
+  "updated_at": "2026-12-28T06:10",
+  "backfilled_at": "2026-12-28T06:10"
 }

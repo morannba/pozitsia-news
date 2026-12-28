@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-27-us-iran-direct-talks-letter",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-28T06:12",
+  "title": "סגן נשיא ארהב שלח מכתב לאיראן בדרישה למומ ישיר",
+  "tag": "פוליטיקה · יחסים בינלאומיים",
+  "arena": "איראן",
+  "summary_center": "סגן נשיא ארה\"ב ג'יי.די ואנס ושר האוצר סקוט בסנט שיגרו בתחילת החודש מכתב לאיראן, בו הציעו לקיים משא ומתן ישיר בתוך ימים כדי למנוע הסלמה. המסר נמסר באמצעות איש עסקים הודי ולא קיבל תגובה מצד איראן.",
+  "summary_left": "",
+  "summary_right": "הדיווח מציג את הפנייה לאיראן כ\"מבוכה\" לארה\"ב, בשל העובדה שלא זכתה לתגובה. הדיווח מדגיש גם איומים מצד גורמים באיראן.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: מדווח על שליחת המכתב ואי תגובת איראן, תוך ציטוט המסר שבו נדרשת פנייה ישירה בתוך ימים.",
+  "common": "כל המקורות מדווחים כי סגן הנשיא ואנס ושר האוצר בסנט שיגרו מכתב לאיראן עם הצעה למו\"מ ישיר, אך טרם התקבלה תגובה מצד איראן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ג'יי.די ואנס",
+    "סקוט בסנט",
+    "איראן",
+    "טהרן",
+    "דונלד טראמפ",
+    "ארה\"ב"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 17,
+    "r": 83,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/06/22/r1TNto8zMl/r1TNto8zMl_0_26_3000_1689_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/s1opscc117g"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "ואנס פנה לאיראן: צריך מגעים ישירים \"כדי למנוע הסלמה\" | דיווח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1opscc117g",
+      "author": "",
+      "published": "2026-12-27T18:37:30+00:00",
+      "angle": "ynet מדווח על הפנייה כצורך במו\"מ ישיר למניעת הסלמה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מבוכה לארה\"ב: סגן הנשיא פנה לאיראן - אך לא קיבל תשובה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22153760",
+      "author": "נטע בר",
+      "published": "2026-12-27T19:00:34+00:00",
+      "angle": "ישראל היום מתאר את הפנייה כ'מבוכה' לארה\"ב בשל העובדה שלא זכתה לתגובה.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "דיווח: ארה\"ב שלחה לאיראן מכתב המבקש שיחות ישירות 'בימים הקרובים' כדי למנוע מלחמה || Axios וחדשות 12 מדווחות שוונס ובסנט שלחו לאיראן מכתב הדורש משא ומתן ישיר.",
+      "title_orig": "Report: US sent Iran a letter urging direct talks 'within days' to avert war",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701675",
+      "author": "",
+      "published": "2026-12-27T18:28:59+00:00",
+      "angle": "Israel National News מדווח על הפנייה כעל ניסיון למנוע חידוש עימותים.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ארה\"ב: נחדול מניהול משא ומתן עם איראן דרך מתווכים – דיווח",
+      "title_orig": "US tells Iran it will no longer negotiate through mediators, seeks direct talks - report",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/article-919520",
+      "author": "",
+      "published": "2026-12-27T18:27:09+00:00",
+      "angle": "Jerusalem Post מתאר את המסר כאזהרה לאיראן בנוגע להסלמה אפשרית.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "המכתב החשאי של ממשל טראמפ לאיראן: משא ומתן ישיר בתוך ימים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qMW4zMjNGSndMZENWVjBfUnpobHZabVRwZDNlaGhoMW5qOEx3c0dsd243U2RZMWJhSjlPdHkxT1NVSEU0SUFWWlgxZw?oc=5",
+      "author": "",
+      "published": "2026-12-27T18:21:00+00:00",
+      "angle": "בחדרי חרדים מדווח על המכתב כעל צעד של ממשל טראמפ לקידום משא ומתן ישיר.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "המכתב הסודי של ארה\"ב לאיראן: \"תוך ימים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020136-המכתב-הסודי-של-ארהב-לאיראן-תוך-ימים",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-27T18:07:20+00:00",
+      "angle": "הסרוגים מדווחים על הפנייה כעל ניסיון למנוע הסלמה נוספת.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T06:13",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T06:20",
+  "auto": true
+}

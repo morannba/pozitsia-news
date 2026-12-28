@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-27-daniel-gerri-appointed-national-spokesperson-and-head",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-28T06:15",
+  "title": "דניאל הגרי ימונה לדובר הלאומי ולראש מערך ההסברה",
+  "tag": "פוליטי · ממשל",
+  "arena": "ישראל",
+  "summary_center": "גדי איזנקוט, ראש הממשלה, הודיע על מינויו של דניאל הגרי לדובר הלאומי ולראש מערך ההסברה. תת-אלוף (במיל') גרי שימש בעבר כדובר צהל וכיהן בתפקידים שונים בצהל ובמסגרת המלחמה, ועתיד להוביל את הסדרת מעמדו וסמכויותיו של מערך ההסברה בחקיקה ובתקצוב. הוא יערוך תדריכים קבועים לתקשורת הישראלית והבינלאומית.",
+  "summary_left": "המינוי מלווה בהצהרה של איזנקוט לפיה הממשלה התחייבה 'לדבר עם אזרחי ישראל, להסביר להם את ההחלטות ואת השיקולים העומדים בבסיסן ולהקשיב לציבור'.",
+  "summary_right": "המינוי נועד לחזק את אמון הציבור מבית ולשקם את מעמדה של ישראל בזירה הבינלאומית, וכי הגרי הוכיח 'מנהיגות יוצאת דופן' בתפקידיו השונים.",
+  "summary_center_frame": "סיקור עובדתי. הכתבות מתמקדות במינויו ובפרטי תפקידו החדש של גרי.",
+  "common": "כל המקורות מדווחים על מינוי דניאל הגרי לראש מערך ההסברה ולתפקיד דובר לאומי, ועל כך שיערוך תדרוכים לתקשורת.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "דניאל הגרי",
+    "צה\"ל",
+    "ישראל",
+    "מערך ההסברה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 25,
+    "c": 37,
+    "r": 38,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2025/01/photo_2025-01-19_08-31-36-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/715408/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "איזנקוט הודיע על מינויו של דניאל הגרי לדובר הלאומי ולראש מערך ההסברה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715408/",
+      "author": "",
+      "published": "2026-12-27T17:00:46+00:00",
+      "angle": "הכתבה מתמקדת בהתחייבות של הממשלה לתקשור עם הציבור.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "איזנקוט מינה את דניאל הגרי לדובר הלאומי ולראש מערך ההסברה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/.premium/000001a2-b86f-da8c-a9e3-faff1e6d0000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-27T16:56:59+00:00",
+      "angle": "הכתבה מדגישה את החובות הבסיסיים של מדינה לתקשר עם אזרחיה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דניאל הגרי ימונה לדובר הלאומי של מדינת ישראל וראש מערך ההסברה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRFQ1Wkl4RVNuNUpsZkJLSUg1X2pMcFdZV2RzWW0wNzk5TVF4Qng5Z0ctSy0xUTc3c3hXd1VMUjZSSWw0Um9DTFRqbHNrLUhLcXRjZTRJSzFFSk03bTNzaG14bG56X2c?oc=5",
+      "author": "",
+      "published": "2026-12-27T17:43:09+00:00",
+      "angle": "הכתבה מציגה עובדות בצורה ניטרלית",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "רה\"מ איזנקוט הודיע: דובר צה\"ל לשעבר הגרי ימונה לראש מערך ההסברה ולדובר הלאומי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/daniel-hagari-named-national-spokesperson",
+      "author": "i24NEWS",
+      "published": "2026-12-27T17:13:43+00:00",
+      "angle": "מציינים את תפקידיו הקודמים של גרי, כולל דובר צה\"ל בתקופת המלחמה.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט ימנה את דניאל הגרי לראש מערך ההסברה: \"יפעל לחיזוק מעמד ישראל בעולם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1iu76rbqe",
+      "author": "",
+      "published": "2026-12-27T17:03:57+00:00",
+      "angle": "מדגישים את החזרה של גרי לקדמת הבמה התקשורתית.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "דניאל הגרי ימונה לדובר הלאומי ולראש מערך ההסברה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2795324/",
+      "author": "מערכת JDN",
+      "published": "2026-12-27T17:24:47+00:00",
+      "angle": "המינוי בא כתוצאה מחילופי השלטון.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הפעם בחליפה ועניבה: זה התפקיד החדש של 'דובר ה-7 באוקטובר' דניאל הגרי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/daniel-hagari-new-role-suit-tie",
+      "author": "כיכר השבת",
+      "published": "2026-12-27T17:15:52+00:00",
+      "angle": "מציגים את המינוי כאילו מביא 'עידן חדש של שקיפות ושיח ישיר עם האזרחים'.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "המינוי של איזנקוט: דניאל הגרי יהיה הדובר הלאומי וראש מערך ההסברה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22153272",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-27T16:58:17+00:00",
+      "angle": "מתמקדים בחיזוק אמון הציבור ומעמדה הבינלאומי.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T06:16",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T06:20",
+  "auto": true
+}

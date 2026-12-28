@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 17,
-    "c": 25,
-    "r": 58,
+    "l": 21,
+    "c": 22,
+    "r": 57,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 3,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -169,6 +169,28 @@
       "published": "2026-12-26T19:30:54+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "מפרקים את חמאס מנשק: צה\"ל השמיד אתרי ייצור אמצעי לחימה בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101019991-מפרקים-את-חמאס-מנשק-צהל-השמיד-אתרי-ייצור",
+      "author": "",
+      "published": "2026-12-25T10:02:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "חמאס מגנה על חיסול לוחם בכיר: 'חיסולים לא ישברו את רוח הפלסטינים'",
+      "title_orig": "'Assassination's won't break will of Palestinians': Hamas condemns top fighter's killing",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/assassinations-wont-break-will-palestinians-hamas-condemns-top-fighters",
+      "author": "",
+      "published": "2026-12-27T06:08:01+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -178,6 +200,6 @@
   },
   "published_at": "2026-12-26T22:54",
   "auto": true,
-  "updated_at": "2026-12-27T14:41",
-  "backfilled_at": "2026-12-27T14:41"
+  "updated_at": "2026-12-28T06:11",
+  "backfilled_at": "2026-12-28T06:11"
 }

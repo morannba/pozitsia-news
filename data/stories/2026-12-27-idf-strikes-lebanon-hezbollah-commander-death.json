@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 29,
+    "c": 28,
+    "r": 43,
     "count": {
-      "left": 1,
-      "center": 1,
-      "right": 1
+      "left": 2,
+      "center": 2,
+      "right": 3
     }
   },
   "image": {
@@ -70,6 +70,50 @@
       "published": "2026-12-27T09:34:46+00:00",
       "angle": "Israel Hayom English מדגיש את הפעולה הנחושה של ישראל נגד איומים ומתייחס לחיסול נוסף.",
       "kind": "news"
+    },
+    {
+      "source": "sky",
+      "title": "Hezbollah chief killed in Israel strike south of Lebanon capital",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
+      "author": "",
+      "published": "2026-12-27T01:13:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "Israel kills Hezbollah chief of staff in targeted strike, citing ‘immediate threat’",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYkFzRDcyZDN4UjJGZDZnbzdHNFV4QnJNcUQzcklGYkpKTExjaERoSk5zNFE2RTlaZkJJSmItRVJXUGZJWDNCTlhveDNxbEJ2NTE4b205TTVpY0JWcTdJcER0eWo2eVc2ZVR0OU5PUXlGbmtMclFVUXN2N0cwVWFDYjlBUmowWXVVVkl5VnpQTm1VY1YyTjJmYWZfVlhSaGJ6SWRIdw",
+      "author": "",
+      "published": "2026-12-27T16:57:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "IDF says it struck Hezbollah chief of staff, killed Hamas head of Judea and Samaria military wing",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jns.org/news/israel-news/idf-says-it-struck-hezbollah-chief-of-staff-killed-hamas-head-of-judea-and-samaria-military-wing",
+      "author": "",
+      "published": "2026-12-27T00:27:05+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnFBWXdZNlRRMGZnSEpfZ1k4SDlXLW5zQ3lmZklRdFRfdmZsV3ZBbmFXalROWms0VkpscmRNRGdjcDVLbndiZHl4S2h3NWhCTTFMYVJTV29sRU56WnJUaW43cXdFTy1ueVRucHJpOUdFcDdXOUZCSk1YaS1kWUEydXNjT284dVJraTh2RnlKRkJ2YWdRVU4tQ0Nnc2lDQlFoY2loRmJKVUlEdU1tLXVlTU5BN3TSAboBQVVfeXFMT2N0WGNQdVVTUGFWTjNkaUVLLWFIeHFQaXE3SGVDSEVkR1dWck1JNnBqX2N4V2N0aTJhVzNxdTBnTjE0RDlQUTN2aVNaYzVhal9tR25ELV9oY3k4cVB5UlltQ2RwOUM5QW9JOW9lcURHclBkSFA0ajhETDdJeDFYX290NlhyOWI5UU94NHRDQmdyV1VXYTJQUXVSd05sZnhUMVhfWERYdUszTkJmaFNoVmNiT2s3MUJCWjJ3",
+      "author": "",
+      "published": "2026-12-27T09:28:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -86,5 +130,7 @@
     "open": 1
   },
   "published_at": "2026-12-27T21:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T06:10",
+  "backfilled_at": "2026-12-28T06:10"
 }

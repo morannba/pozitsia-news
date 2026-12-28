@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 43,
-    "r": 57,
+    "c": 38,
+    "r": 62,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -114,6 +114,17 @@
       "published": "2026-12-27T11:21:23+00:00",
       "angle": "Israel National News מתמקד בגישה של הנער למידע מסווג ובקשת הפרקליטות למעצרו.",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "נער בן 17 עבד במפעל ביטחוני - ונאשם בביצוע משימות עבור סוכן זר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xZG9kX0tTUW04SUJzMFZvdHZKMDZ5dkdSRG83Y19rRW5wbExrLXp6SUQ0RzhlWGRiMWtYbWdCbHNTVEhoU015ZGxjZmpyTHYzQjZRLUFSX0cweXZsY1hTVDRGVGFFdw",
+      "author": "",
+      "published": "2026-12-27T10:33:38+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -130,5 +141,7 @@
     "open": 1
   },
   "published_at": "2026-12-27T21:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T06:10",
+  "backfilled_at": "2026-12-28T06:10"
 }

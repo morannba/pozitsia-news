@@ -22,13 +22,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 0,
+    "l": 10,
     "c": 50,
-    "r": 50,
+    "r": 40,
     "count": {
-      "left": 0,
-      "center": 3,
-      "right": 3
+      "left": 1,
+      "center": 5,
+      "right": 4
     }
   },
   "image": {
@@ -102,6 +102,50 @@
       "published": "2026-12-27T12:00:54+00:00",
       "angle": "ערוץ 7 מציג את גזר הדין כהמשך לפרשת הסרסור בסוהרות ומדגיש את העבירות שבוצעו.",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "8 שנות מאסר נוספות לאסיר מפרשת הסרסור בסוהרות בכלא גלבוע, שכבר מרצה מאסר עולם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTC13NGFlUVF2OHFhSWw5S2JRdEdkTFpYTXgzZmdpZjU2Nm5LOGVQcVZieGJEMGR2alNGZkNkM2ExblhoQlNFTjAxNjRJVnNHblVnTjZVOHA0U0w0dTV2RTkyUVk",
+      "author": "",
+      "published": "2026-12-27T12:40:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "פרשת הסרסור בסוהרות: זה העונש שנגזר על המחבל שמרצה מאסר עולם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003417/",
+      "author": "",
+      "published": "2026-12-27T12:08:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "עבירות מין בחמש סוהרות: 8 שנות מאסר נגזרו על המחבל מחמוד עטאללה המרצה מאסר עולם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383968005",
+      "author": "",
+      "published": "2026-12-27T12:35:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "שמונה שנות מאסר נגזרו על האסיר הביטחוני שביצע עבירות מין בחמש סוהרות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b762-dcd0-adbf-bf773f740000",
+      "author": "",
+      "published": "2026-12-27T12:50:31+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -110,5 +154,7 @@
     "open": 0
   },
   "published_at": "2026-12-27T21:54",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T06:10",
+  "backfilled_at": "2026-12-28T06:10"
 }
