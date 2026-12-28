@@ -32,6 +32,9 @@ def problems(d):
     heb, lat = len(HEB.findall(text)), len(LAT.findall(text))
     if heb < 0.8 * (heb + lat):
         out.append("not mostly Hebrew (translation failed?)")
+    th, tl = len(HEB.findall(title)), len(LAT.findall(title))
+    if th < 0.8 * (th + tl):
+        out.append("headline not in Hebrew")
     if re.search(r"[{}`]|\\n|null|undefined", text):
         out.append("model artefacts in text")
     if len(d.get("sources", [])) < settings().get("min_sources_per_story", 2):
