@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
-      "left": 1,
-      "center": 1,
-      "right": 1
+      "left": 2,
+      "center": 3,
+      "right": 6
     }
   },
   "image": {
@@ -70,6 +70,94 @@
       "published": "2026-12-28T10:24:20+00:00",
       "angle": "ישראל היום מתמקד בעמדה המסויגת של שב\"כ ובאזהרות מפני מעורבות איראנית.",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "איזנקוט טוען למעורבות של \"גורמים חיצוניים\" בהפגנות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003799/",
+      "author": "",
+      "published": "2026-12-28T15:47:27+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "עימות בדיון על האלימות בהפגנות: \"אתם מתחמקים מאחריות\"; שב\"כ: \"מה הקשר?\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hjvfo0yfqg",
+      "author": "",
+      "published": "2026-12-28T13:35:58+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "החלטה דרמטית במל\"ל: שב\"כ יופעל נגד הפגנות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020150-החלטה-דרמטית-במלל-שבכ-יופעל-נגד-הפגנות",
+      "author": "",
+      "published": "2026-12-28T03:53:14+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"המפכ\"ל צריך לתת תשובות\": ח\"כים דורשים דיון באלימות המשטרה בהפגנות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qSDA3WENqVm1pTGlFODN1WjhpMTJRMDdsVDR4Zk9ndy1udTh4bkJleTBBWFRkMXVXaDVuVVpXVjR6bWRhaTJpUDFLeUNWSzdKbldDZVJIMHUyc3J1MXZHSi1hZ1cwNDRET3c",
+      "author": "",
+      "published": "2026-12-28T10:19:32+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "משטרת ישראל: 29 עצורים בהפגנות נגד ממשלה; שוטרים נפצעו",
+      "title_orig": "Israeli police say 29 people arrested in anti-government protests, 31 officers injured",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31",
+      "author": "",
+      "published": "2026-12-27T02:36:47+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "bhol",
+      "title": "נתניהו על המתפרעים בהפגנות הימין: \"אולי יש שם גם שתולים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQYkhrdXo3Y29pLTI1cWNSeFBDYzY3T0I0RGNnYXdJQmh4cUxfdmZ2Rk15eExrc1Z1SlN3amJJMlR4Zi1NWUNfOTA2RQ",
+      "author": "",
+      "published": "2026-12-28T14:21:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "עשרות שוטרים נפצעו בהפגנות אלימות בתמיכת נתניהו בישראל",
+      "title_orig": "Dozens of police wounded as Netanyahu-backed protests turn violent in Israel",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZVdkaERNc0ZNV3dHd2lYYUhhSlVRbUVNYWZNUFBNb1YteWlWV3JTYVlWcHlacWEwSTJjY3k4LXB5V1dXblhZS3JjYmtIenB3bzJ2Qmt6Tno0ejUwaXJ3ai13SDFtTUMydEw5ZElWbm1RbERXaGg2S0RTSTRsZzBWaDJESkVrNHl3MnJjVE0yOEs2ZUtOUElhcTNLYVRTclZROEp0OUVlYXN6YjVtamR5M3lpUV9pbkRvTFBNWWlhQVY",
+      "author": "",
+      "published": "2026-12-27T16:55:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "127 אנשי משטרת ישראל נפצעו ועד 300 עצוריים בהפגנות נגד הממשלה",
+      "title_orig": "127 Israel Police officers injured, some 300 arrested in anti-government protests",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/127-israel-police-officers-injured-some-300-arrested-in-anti-government-protests",
+      "author": "",
+      "published": "2026-12-28T07:24:26+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -93,5 +181,7 @@
     "open": 2
   },
   "published_at": "2026-12-28T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }

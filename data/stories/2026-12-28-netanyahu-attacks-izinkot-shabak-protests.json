@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-28-netanyahu-attacks-izinkot-shabak-protests",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T18:42",
+  "title": "נתניהו תקף את איזנקוט על דיון בהפעלת שב\"כ נגד מפגינים",
+  "tag": "פוליטי · הפגנות",
+  "arena": "ישראל",
+  "summary_center": "ראש האופוזיציה בנימין נתניהו התייחס בפתח ישיבת סיעת הליכוד לדיון במעורבות השבכ בהפגנות, ותקף את ראש הממשלה גדי איזנקוט. הוא טען כי ישנה כוונה להפעיל את השבכ נגד מפגינים וכי הדבר מהווה משטר דיקטטורי.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין מציגים את ההתקפה של נתניהו כביקורת על ניסיון לדכא הפגנות, תוך השוואה למשטרים טוטליטריים ודיקטטוריים. כמו כן מציינים כי ראש האופוזיציה הציע פתרון חלופי בדמות שימוש ב-Starlink.",
+  "summary_center_frame": "מקורות המרכז מדווחים על דברי נתניהו כחלק מהמשך התקיפה בין הצדדים, תוך ציטוט ישיר של דבריו בנוגע להפעלת השב\"כ וכינוי הדבר כ'דיקטטורה'.",
+  "common": "כל המקורות מדווחים על אמירת נתניהו לפיה ראש הממשלה איזנקוט מעוניין בהפעלת השב\"כ נגד מפגינים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בנימין נתניהו",
+    "גדי איזנקוט",
+    "הליכוד",
+    "שב\"כ",
+    "אילון מאסק",
+    "Starlink"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/28/f273d300-02c0-11f2-b4e2-c5b14288d1ec__h2878_w4317.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/netanyahu-accuses-eisenkot-shin-bet-protesters"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "נתניהו תוקף: \"איזנקוט רוצה להפעיל את השב\"כ נגד המפגינים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/netanyahu-accuses-eisenkot-shin-bet-protesters",
+      "author": "i24NEWS",
+      "published": "2026-12-28T13:46:29+00:00",
+      "angle": "i24NEWS מדווח על דברי נתניהו כחלק מישיבת סיעת הליכוד.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נתניהו: \"הם רוצים להפעיל את השב\"כ נגד מפגינים – אולי צריך סטארלינק\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/netanyahu-likud-faction-totalitarian-regime",
+      "author": "כיכר השבת",
+      "published": "2026-12-28T13:50:52+00:00",
+      "angle": "כיכר השבת מתארים את דברי נתניהו כמתקפה חריפה על ממשלת איזנקוט ועל כינון משטר דיקטטורי.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "נתניהו בישיבת הליכוד: \"אני לא זוכר דבר כזה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020251-נתניהו-בישיבת-הליכוד-אני-לא-זוכר-דבר-כזה",
+      "author": "יוסי בן עטר",
+      "published": "2026-12-28T14:32:56+00:00",
+      "angle": "סרוגים מציגים את דברי נתניהו כביקורת על ממשלת איזנקוט בעקבות דיון במעורבות שב\"כ בהפגנות.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "נתניהו: \"רוצים להפעיל שב\"כ נגד אזרחי ישראל - זאת בדיוק ההגדרה לדיקטטורה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22158599",
+      "author": "אילי זילברברג",
+      "published": "2026-12-28T12:46:28+00:00",
+      "angle": "ישראל היום מציגים את דברי נתניהו כהגדרה של משטר טוטליטרי דיקטטורי.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T18:42",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T18:46",
+  "auto": true
+}

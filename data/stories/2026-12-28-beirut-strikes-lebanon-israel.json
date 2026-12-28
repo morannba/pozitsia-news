@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 25,
-    "c": 58,
-    "r": 17,
+    "l": 23,
+    "c": 54,
+    "r": 23,
     "count": {
       "left": 3,
       "center": 7,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -169,6 +169,17 @@
       "published": "2026-12-28T04:33:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "פיצוצים ובריחה המונית מבירות: צה\"ל מכחיש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020152-פיצוצים-ובריחה-המונית-מבירות-צהל-מכחיש",
+      "author": "",
+      "published": "2026-12-28T04:12:06+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -178,6 +189,6 @@
   },
   "published_at": "2026-12-28T06:50",
   "auto": true,
-  "updated_at": "2026-12-28T14:42",
-  "backfilled_at": "2026-12-28T14:42"
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }

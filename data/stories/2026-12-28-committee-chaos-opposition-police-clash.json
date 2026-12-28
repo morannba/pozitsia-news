@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 0,
+    "l": 11,
     "c": 33,
-    "r": 67,
+    "r": 56,
     "count": {
-      "left": 0,
-      "center": 2,
-      "right": 4
+      "left": 1,
+      "center": 3,
+      "right": 5
     }
   },
   "image": {
@@ -103,6 +103,39 @@
       "published": "2026-12-28T10:34:31+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "ח\"כים מהימין הוצאו מהדיון; פייגלין: \"טריבונל פוליטי\" | צפו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003609/",
+      "author": "",
+      "published": "2026-12-28T08:55:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "רוב הנחקרים קטינים, 193 אזרחים ו-149 שוטרים נפצעו: הנתונים מהמחאה - והמהומה בדיון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/h1rhwc1fxl",
+      "author": "",
+      "published": "2026-12-28T08:34:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "נחשף בכנסת: 149 שוטרים נפצעו בהפגנות נגד הממשלה, 137 קטינים נעצרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715524/",
+      "author": "",
+      "published": "2026-12-28T08:28:04+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +145,6 @@
   },
   "published_at": "2026-12-28T10:49",
   "auto": true,
-  "updated_at": "2026-12-28T14:42",
-  "backfilled_at": "2026-12-28T14:42"
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }

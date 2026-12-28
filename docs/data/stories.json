@@ -1,5 +1,160 @@
 [
  {
+  "id": "2026-12-28-operation-root-canal-arrest-hebron",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-operation-root-canal-arrest-hebron.html",
+  "title": "מבצע 'טיפול שורש': מעצר של יותר מ-50 מבוקשים בחברון",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "חמאס",
+   "מג״ב",
+   "צה״ל",
+   "חטיבת יהודה",
+   "גדוד 101",
+   "חברון"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "כוחות צה״ל ומג״ב פעלו במסגרת מבצע 'טיפול שורש' בחברון ועצרו יותר מ-50 מבוקשים המזוהים עם ארגון חמאס. במהלך הפעילות נתפסה תחמושת ואביזרי נשק.",
+  "frames": {
+   "left": "",
+   "right": "המבצע הוצג כפעולה רחבה היקף לסיכול תשתיות טרור."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403259",
+    "published": "2026-12-28T12:10:11+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22158223",
+    "published": "2026-12-28T12:00:12+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/hebron-raid-hamas-wanted-arrests",
+    "published": "2026-12-28T11:59:45+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020227-פשיטה-לילית-יותר-מ-50-מבוקשי-חמאס-נעצרו",
+    "published": "2026-12-28T11:46:53+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-eisenkot-warns-of-security-challenges",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-eisenkot-warns-of-security-challenges.html",
+  "title": "איזנקוט: ישראל עלולה להתמודד עם אתגרים ביטחוניים בתקופה הקרובה",
+  "tag": "ביטחון · פוליטיקה",
+  "entities": [
+   "גדי איזנקוט",
+   "ישר!",
+   "לירן אבישר בן חורין",
+   "ישראל",
+   "הפגנות"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "ראש הממשלה גדי איזנקוט הזהיר מפני אתגרים ביטחוניים בתקופה הקרובה. הוא התייחס גם לאפשרות שגורמים עוינים מנצלים הפגנות.",
+  "frames": {
+   "left": "",
+   "right": "ישראל היום הדגישה כי איזנקוט מתייחס להחלטה לגבש תקציב דו-שנתי לשנים 2028-2027, וכי הוא מקווה לצרף מפלגות נוספות ולהקים קואליציה רחבה. הסרוגים ציינו את התייחסותו לאפשרות של הרחבת הקואליציה."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403340",
+    "published": "2026-12-28T16:00:52+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22161195",
+    "published": "2026-12-28T15:57:29+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020262-איזנקוט-מזהיר-האויב-מנצל-את-ההפגנות",
+    "published": "2026-12-28T15:44:47+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701784",
+    "published": "2026-12-28T16:06:47+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-netanyahu-attacks-izinkot-shabak-protests",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-netanyahu-attacks-izinkot-shabak-protests.html",
+  "title": "נתניהו תקף את איזנקוט על דיון בהפעלת שב\"כ נגד מפגינים",
+  "tag": "פוליטי · הפגנות",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "הליכוד",
+   "שב\"כ",
+   "אילון מאסק",
+   "Starlink"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "ראש האופוזיציה בנימין נתניהו התייחס בפתח ישיבת סיעת הליכוד לדיון במעורבות השבכ בהפגנות, ותקף את ראש הממשלה גדי איזנקוט. הוא טען כי ישנה כוונה להפעיל את השבכ נגד מפגינים וכי הדבר מהווה משטר דיקטטורי.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין מציגים את ההתקפה של נתניהו כביקורת על ניסיון לדכא הפגנות, תוך השוואה למשטרים טוטליטריים ודיקטטוריים. כמו כן מציינים כי ראש האופוזיציה הציע פתרון חלופי בדמות שימוש ב-Starlink."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/netanyahu-accuses-eisenkot-shin-bet-protesters",
+    "published": "2026-12-28T13:46:29+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/netanyahu-likud-faction-totalitarian-regime",
+    "published": "2026-12-28T13:50:52+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020251-נתניהו-בישיבת-הליכוד-אני-לא-זוכר-דבר-כזה",
+    "published": "2026-12-28T14:32:56+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22158599",
+    "published": "2026-12-28T12:46:28+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-28-finance-minister-proposes-biennial-budget",
   "date": "2026-12-28",
   "url": "https://pozitsia.co.il/story/2026-12-28-finance-minister-proposes-biennial-budget.html",
@@ -14,9 +169,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 4
+   "left": 2,
+   "center": 4,
+   "right": 5
   },
   "summary": "לירן אבישר בן חורין, שרת האוצר, הודיעה כי בכוונתה להביא לאישור הממשלה תקציב דו-שנתי לשנים 2027–2028. התקציב ילווה בחוק הסדרים הכולל רפורמות לעידוד הצמיחה ולהפחתת יוקר המחיה, וצפויה להכריע אילו רפורמות ייכללו בחוק בימים הקרובים.",
   "frames": {
@@ -71,6 +226,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xR09DVEdvaGlQS1hMbHpnUTBWT3labXI3RGRUUHBaRWRPSzh3TmVaNm03TVJuT3lXdWRhRWpTZ0lSMHoyUG9yZDc5Yw?oc=5",
     "published": "2026-12-27T19:26:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715587/",
+    "published": "2026-12-28T11:19:20+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/finance-minister-two-year-budget-2027-2028",
+    "published": "2026-12-28T15:51:30+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israeli-finance-minister-announces-plans-for-two-year-state-budget",
+    "published": "2026-12-28T13:08:23+00:00"
    }
   ]
  },
@@ -92,7 +265,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 2
+   "right": 3
   },
   "summary": "שר הביטחון אביגדור ליברמן אישרה את המלצת הרמטכל אייל זמיר למנות את האלוף דן נוימן לראש אגף כוח אדם (אכא). במקביל, ימונה האלוף דדו בר-כליפא כמפקד פיקוד מרכז ויחליף את האלוף אבי בלוט.",
   "frames": {
@@ -141,6 +314,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020188-ליברמן-אישר-בר-כליפא-ייכנס-לתפקיד",
     "published": "2026-12-28T08:44:32+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003623/",
+    "published": "2026-12-28T08:48:18+00:00"
    }
   ]
  },
@@ -161,8 +340,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 3
+   "center": 6,
+   "right": 4
   },
   "summary": "יורם כהן, סגן ראש הממשלה והשר במשרד ראש הממשלה, התפטר מהכנסת במסגרת החוק הנורווגי. במקומו תושבע שי פישר, פרמדיקית שסייעה לפצועים ב-7 באוקטובר. חמד עמאר, סגן שר הביטחון, גם הוא התפטר, ובמקומו תושבע אלוירה קוליחמן, סגנית ראש העיר לוד.",
   "frames": {
@@ -217,6 +396,30 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22157341",
     "published": "2026-12-28T10:43:01+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/shay-fisher-youngest-knesset-member",
+    "published": "2026-12-28T10:41:53+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/syfit3jz7l",
+    "published": "2026-12-28T10:36:10+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sTGdMLThJOWJnUDdjZER6SFg3SHZUZm9zVTlCc0NYbVZIUGxFeEJkUHJOZGJNTW1XSGtYd1k1SjNPUVZRR2dlSHl2SUJDck5CaTg2UjVTTzA0LWpockZaeHdORmFERWZLdTJ2Qnhwcmo",
+    "published": "2026-12-28T10:35:26+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUkpvSHJxYWR6OW4wY1F0NmJJOVZna2RrQzFQYzBTMmRPRW1CV3doSFNKZVlKVTZiMFFvTzFuS2NhZGdNMWtnbERoZTVFTXc4cjZsNVotVkphVGtENTFFYUhibnllRVhXMFlkREtpMEFxZmRZNERWWkdJQXpubzQ4LTQxcW1NdDU2SFN4aXZfS2cyZjNFOTQtekhFUTBtRWNDTmZyLXZjVTU4UmEzWlZ1UXpIQQ",
+    "published": "2026-12-28T11:00:00+00:00"
    }
   ]
  },
@@ -358,9 +561,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 4
+   "left": 1,
+   "center": 3,
+   "right": 5
   },
   "summary": "במהלך דיון בוועדה לביטחון לאומי התפתח עימות בין חברי הכנסת מהאופוזיציה לנציגי המשטרה, שהסתיים בהדחת חלקם. 149 שוטרים ו-193 אזרחים נפצעו במהלך הפגנות הימין בשלושת השבועות האחרונים.",
   "frames": {
@@ -403,6 +606,24 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/political-news/amit-bachar-combat-veterans-knesset-clash",
     "published": "2026-12-28T10:34:31+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003609/",
+    "published": "2026-12-28T08:55:16+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/h1rhwc1fxl",
+    "published": "2026-12-28T08:34:55+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715524/",
+    "published": "2026-12-28T08:28:04+00:00"
    }
   ]
  },
@@ -422,9 +643,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 6,
-   "right": 5
+   "left": 3,
+   "center": 7,
+   "right": 10
   },
   "summary": "נשיא ארהב דונלד טראמפ הודיע כי צבא ארהב תקף מתקן צבאי ומספנה בנמל הוואנה, קובה. הוא איים בתגובה חריפה יותר אם קובה תגיב.",
   "frames": {
@@ -509,6 +730,48 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HRlZGaUdmSUhUaHlvblh2WG4tbGtES1pKclQxWDlvUG9wTFdvOUFYOXNnVFF1WnAtcEtSMUxfZENQTkFkZkFuTFMxSGQ0akZ1b2xXSG8zbmlXUHpYMnhZT2hfc19RWFE4",
     "published": "2026-12-28T07:18:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/trump-cuba-strike-warning-rubio-talks",
+    "published": "2026-12-28T15:17:27+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GMWxoUlN3dzVZX2J5X3ZZSGZYR01qRlIzbWtpLW11dWQwQjVDWFhUXzIxU21PbjBfOHhzT21ma3E4UXRRNHA5LWIwUldfS1BBZDNVdERCUTBPWHRFWV9SNFlBRERJSkV0cVRXdw?oc=5",
+    "published": "2026-12-28T06:58:18+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003605/",
+    "published": "2026-12-28T08:06:45+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+    "published": "2026-12-27T21:47:29+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701783",
+    "published": "2026-12-28T15:59:25+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR25NeS1BOWJKb2ZOMzloNWM3d3NPSnUtTHFqT3lXUTZOUndIMGZoMmQwZ240S0JaWS1Salc2WEIxMFVnUmFHc2hzdzc3bDk5emNQdURYc1haQ1JfRDB2Qjl3d0Z0bE1GZDlCaEFob1ZnaFdRRFM5UTFPaUlnVzhaZVJjdS1HTzV4UlhXOVRIWHhOUk5JT3hIOTRNMlZoM1c1Q0xRaTRENV81amtWVVRtS1cySG04SFFiaElnWGxVdGtqa05hRHlvUg",
+    "published": "2026-12-28T13:40:51+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/27/world-news/kamikaze-drones-in-cuba-could-reach-as-far-as-nyc-but-threat-level-is-low-experts/",
+    "published": "2026-12-27T18:47:21+00:00"
    }
   ]
  },
@@ -530,7 +793,7 @@
   "coverage": {
    "left": 3,
    "center": 7,
-   "right": 2
+   "right": 3
   },
   "summary": "דווח על שלוש תקיפות בדאחייה, פרבר דרומי של ביירות. צה\"ל הכחיש את מעורבותו בתקיפות. חבר פרלמנט מחיזבאללה טען שהפיצוצים נגרמו מתגובה כימית במפעל.",
   "frames": {
@@ -609,6 +872,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0VlXzFVMjRLeTItUldxSE9HeXZsTmdwUzN1dk52S3FvRm45N0w2RHVhM2w1Zkg3dVJIbzlRc3lWWUpPSnpqeFJhV09UNDJmZlFFbFFJN2xod1pkbTVqQUVGR25fVGRiUnBRVjhma184QmFLbkZkN1J5SzBOcmhXbEczTk9TdDY2LWVYRTJ2bW5sR2lCVFZsLTdOa2tWZ19VU3ROUWg4NnhxY2RaVEVYWi13c0hiaXhCeE5vbW5UdEZQMVdSZGMxQw",
     "published": "2026-12-28T04:33:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020152-פיצוצים-ובריחה-המונית-מבירות-צהל-מכחיש",
+    "published": "2026-12-28T04:12:06+00:00"
    }
   ]
  },
@@ -628,9 +897,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 1
+   "left": 2,
+   "center": 3,
+   "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט ערך דיון במלא בנוגע למחאות, בו הוסכם על מעורבות של שבכ בטיפול בהפגנות. השר יורם כהן צפוי להתמנות לפרויקטור לתיאום עבודת הממשלה מול האלימות במחאות, והוחלט שיש להביא ענישה מהירה יותר לשוהים בהפגנות. בדיון הוזהרו השרים מפני מעורבות איראנית בליבוי התסיסה ברשתות.",
   "frames": {
@@ -655,6 +924,54 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22157098",
     "published": "2026-12-28T10:24:20+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003799/",
+    "published": "2026-12-28T15:47:27+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjvfo0yfqg",
+    "published": "2026-12-28T13:35:58+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020150-החלטה-דרמטית-במלל-שבכ-יופעל-נגד-הפגנות",
+    "published": "2026-12-28T03:53:14+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qSDA3WENqVm1pTGlFODN1WjhpMTJRMDdsVDR4Zk9ndy1udTh4bkJleTBBWFRkMXVXaDVuVVpXVjR6bWRhaTJpUDFLeUNWSzdKbldDZVJIMHUyc3J1MXZHSi1hZ1cwNDRET3c",
+    "published": "2026-12-28T10:19:32+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31",
+    "published": "2026-12-27T02:36:47+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQYkhrdXo3Y29pLTI1cWNSeFBDYzY3T0I0RGNnYXdJQmh4cUxfdmZ2Rk15eExrc1Z1SlN3amJJMlR4Zi1NWUNfOTA2RQ",
+    "published": "2026-12-28T14:21:00+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZVdkaERNc0ZNV3dHd2lYYUhhSlVRbUVNYWZNUFBNb1YteWlWV3JTYVlWcHlacWEwSTJjY3k4LXB5V1dXblhZS3JjYmtIenB3bzJ2Qmt6Tno0ejUwaXJ3ai13SDFtTUMydEw5ZElWbm1RbERXaGg2S0RTSTRsZzBWaDJESkVrNHl3MnJjVE0yOEs2ZUtOUElhcTNLYVRTclZROEp0OUVlYXN6YjVtamR5M3lpUV9pbkRvTFBNWWlhQVY",
+    "published": "2026-12-27T16:55:56+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/127-israel-police-officers-injured-some-300-arrested-in-anti-government-protests",
+    "published": "2026-12-28T07:24:26+00:00"
    }
   ]
  },
@@ -676,7 +993,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 2
+   "right": 3
   },
   "summary": "דוח שהוזמן על ידי חיל האוויר/צבא ארהב ונחשף, מצביע על כשלים בתכנון ובמוכנות למלחמה מול איראן. הדוח מתייחס לאירועים שקרו בפברואר שעבר ומזהיר מפני פגיעות של ארצות הברית אל מול יריבים בעלי יכולות עדיפות, כמו סין.",
   "frames": {
@@ -719,6 +1036,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/s1ze22rzml",
     "published": "2026-12-27T18:13:40+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93dmpwUDhPRE1pRkFpOWx0RExoSHZ1RDNPMzBKbDliT2g4ZmM1MEw1VU56ckpTYWpfSlJKUHZfZF81OVhsaDc0WkdHZw",
+    "published": "2026-12-27T17:23:00+00:00"
    }
   ]
  },
@@ -738,9 +1061,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
-   "center": 5,
-   "right": 5
+   "left": 2,
+   "center": 6,
+   "right": 6
   },
   "summary": "ראש הממשלה גדי איזנקוט הנחה להקים צוות בין-משרדי לטפל באלימות ובהסתה. הדיון התקיים בהובלת המטה לביטחון לאומי, והשתתפו שרים, ראש השב\"כ, מפכ״ל המשטרה והיועצת המשפטית לממשלה.",
   "frames": {
@@ -813,6 +1136,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148009",
     "published": "2026-12-27T07:45:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/000001a2-b676-df37-aff6-bff678e00000",
+    "published": "2026-12-27T07:49:07+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2794687/",
+    "published": "2026-12-27T09:14:42+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUTB5QjhoWi1LUS1KWk81WXdTV3lUbWl3a2ZjNGVYZHUzOG9MWC1YQ2JqajhfSTJvWlFSNWhqTE5WUDdaakY1eFJRd0x0S0tmVXVPdnlHb1F5ZVVwUXRyRGE0akdnNzRheDdSQmNXZHlwbWl1LXZqMmY1OEpCM09pRml3",
+    "published": "2026-12-27T07:55:35+00:00"
    }
   ]
  },
@@ -834,7 +1175,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ אמר בריאיון לפוקס ניוז כי ביקש מראש הממשלה גדי איזנקוט לנרמל את היחסים בין ישראל לסוריה, וכי עודכן על ההתנקשות ברמטכ\"ל חיזבאללה בילאל אבו־עיסא.",
   "frames": {
@@ -895,6 +1236,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1403067",
     "published": "2026-12-27T20:48:39+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/world/israeli-druze-leaders-concerned-by-report-trump-asked-eisenkot-to-normalize-syria-ties",
+    "published": "2026-12-28T12:49:20+00:00"
    }
   ]
  },
@@ -913,7 +1260,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 7,
    "right": 5
   },
@@ -1006,6 +1353,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fYVdfSlNZbl9Ra0xjRnhTNDczZUpBZDlGSXIxMDhlQnhXTzU4MDBfVkx6VHhsdV9BVW5YMmJUWEhjdjJWWVJtVkdUSS1ndjc5TmNzbXZxMkNNS1Z5cEdSVXBqWmdDT3NGc1E",
     "published": "2026-12-27T15:23:02+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/israel-names-daniel-hagari-armys-voice-during-gaza-genocide-national-spokesperson",
+    "published": "2026-12-28T13:17:03+00:00"
    }
   ]
  },
@@ -1027,7 +1380,7 @@
   "coverage": {
    "left": 2,
    "center": 2,
-   "right": 6
+   "right": 7
   },
   "summary": "סגן נשיא ארה\"ב, ג'יי.די ואנס ושר האוצר סקוט בסנט, שיגרו מכתב לאיראן בתחילת החודש והציעו לקיים משא ומתן ישיר כדי למנוע הסלמה. המסר כלל מספר טלפון ליצירת קשר באמצעות וואטסאפ, אך איראן עדיין לא השיבה.",
   "frames": {
@@ -1094,6 +1447,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGwzYVBERTRBeGZFaHBvMzBnajRTMWN3NEJGU3dhc0RZZ2drOE1ONlJFUEVwemsxYW1RaXpUNWgtcVBKLVNjZTV3dXFPRTVuRGFvTXNmdWxDb3BXV01nT1RaZld0VkpNQkN6WTVJZmMzQXJwSHh2WFUxY0ExYnd3UnBkS1hsYVBGdDgxN2NWVVdPQ2ZjZnc4XzVNenAyYXg2LW1hVWNXWGE3RzNTQ0gzS2JnWXdTV3lTUmk2NUtILTVoVDM2WWZPcHJVU3U4ZUZSX0w5bzAtMHE",
     "published": "2026-12-28T05:16:19+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rbHNOSGFVb2JaQ0tpdWtQZmN4QXV6dGZxYW4zMF9WZXpuSzFfVF9OeDdJamtoQ0Z3OHEtVnFvZTV1Z1l3OEVaZ0lreElnT2JlN3FGcmtEUTFHWmNS",
+    "published": "2026-12-27T02:48:14+00:00"
    }
   ]
  },
@@ -1522,7 +1881,7 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 4,
+   "left": 5,
    "center": 7,
    "right": 10
   },
@@ -1657,6 +2016,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2J6a0g3NW8zSG9WcVpyNnpubVhWMkpudUV4eHFVejZRRE0xN2pDelUzVldpZ1IySTZuc0taSW1YY1gxNFVUVHFwN3dQWFgyNlJ5d1RjVFNQcVlMMmV6RFQ3VnJRT1lYNjVwUjlnemtNOHRfX29kVlYtRmxYRkdOc3huVlJnbFZhQjZBX0dzN05vWVdGQXhKRg",
     "published": "2026-12-28T03:14:03+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member",
+    "published": "2026-12-26T19:42:31+00:00"
    }
   ]
  },
@@ -2158,7 +2523,7 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 4,
+   "left": 5,
    "center": 4,
    "right": 9
   },
@@ -2269,6 +2634,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXNDeTRndXBEWXVsak52d205eDN3X1VJc3htQnlKNEtvVlJIZzhkN3BDbVNuQ2dXMVlvZ2FKVE05TWlwQXZkWU1QU2h3OUppTWF5QWdkQmFJdTVSQVFpRnZMa2ZxMnJaaUZucUJpdnNzZERNMDZSNXhkUTRHdE15ckpzblY5b2lpTlBhMWRjMWNTRWIwX0NxRUwtSzlfVjZBZEHSAacBQVVfeXFMT0NpTGpWVXRkeFUtdEp1R2tGZHNwQmZyZ3BaLUNqY3ktbEhNTG1ybkpQMjFiQWFtUFFkQk1jWEJadjV6Z1VkdDNTZC16dkRIX0dqazVvcEU1MUFhZVAwdnRTTU5CUDZLLWhPMHNCaUhTaGYxQ2taNFVvUTBaV1pPTDhJbHpMZU81VThUeENONzUzVlhhMmVVVmFmdmVqeTFRbFVTamZXREk",
     "published": "2026-12-25T10:03:52+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b6e9-dcd0-adbf-befd4e6a0000",
+    "published": "2026-12-27T10:36:56+00:00"
    }
   ]
  },

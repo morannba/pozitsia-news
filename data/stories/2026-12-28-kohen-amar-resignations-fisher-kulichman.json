@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 17,
+    "c": 50,
+    "r": 33,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 6,
+      "right": 4
     }
   },
   "image": {
@@ -125,6 +125,50 @@
       "published": "2026-12-28T10:43:01+00:00",
       "angle": "הכתבה מתייחסת להתפטרות כחלק מגל של חילופי דורות בכנסת.",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "סגן רה\"מ יורם כהן מתפטר מהכנסת: בת 24 תיכנס במקומו ותעשה היסטוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/shay-fisher-youngest-knesset-member",
+      "author": "",
+      "published": "2026-12-28T10:41:53+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "סגן רה\"מ התפטר מהכנסת: במקומו - הח\"כית הצעירה אי פעם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/syfit3jz7l",
+      "author": "",
+      "published": "2026-12-28T10:36:10+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "גולן וכהן פורשים מהכנסת: פישר בת ה-24 וזר קצנשטיין יושבעו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sTGdMLThJOWJnUDdjZER6SFg3SHZUZm9zVTlCc0NYbVZIUGxFeEJkUHJOZGJNTW1XSGtYd1k1SjNPUVZRR2dlSHl2SUJDck5CaTg2UjVTTzA0LWpockZaeHdORmFERWZLdTJ2Qnhwcmo",
+      "author": "",
+      "published": "2026-12-28T10:35:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "שאי פישר, בן 24, צפוי להפוך לחבר הכנסת הצעיר ביותר בישראל",
+      "title_orig": "Shai Fisher, 24, Set To Become Israel's Youngest Knesset Member",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUkpvSHJxYWR6OW4wY1F0NmJJOVZna2RrQzFQYzBTMmRPRW1CV3doSFNKZVlKVTZiMFFvTzFuS2NhZGdNMWtnbERoZTVFTXc4cjZsNVotVkphVGtENTFFYUhibnllRVhXMFlkREtpMEFxZmRZNERWWkdJQXpubzQ4LTQxcW1NdDU2SFN4aXZfS2cyZjNFOTQtekhFUTBtRWNDTmZyLXZjVTU4UmEzWlZ1UXpIQQ",
+      "author": "",
+      "published": "2026-12-28T11:00:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +177,7 @@
     "open": 0
   },
   "published_at": "2026-12-28T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }

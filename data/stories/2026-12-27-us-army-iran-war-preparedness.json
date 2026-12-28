@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 50,
-    "r": 33,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -103,6 +103,17 @@
       "published": "2026-12-27T18:13:40+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "דו\"ח סודי חושף: איראן השביתה את מערכות התקשורת של צבא ארה\"ב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93dmpwUDhPRE1pRkFpOWx0RExoSHZ1RDNPMzBKbDliT2g4ZmM1MEw1VU56ckpTYWpfSlJKUHZfZF81OVhsaDc0WkdHZw",
+      "author": "",
+      "published": "2026-12-27T17:23:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +123,6 @@
   },
   "published_at": "2026-12-28T10:49",
   "auto": true,
-  "updated_at": "2026-12-28T14:42",
-  "backfilled_at": "2026-12-28T14:42"
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }

@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-28-eisenkot-warns-of-security-challenges",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T18:43",
+  "title": "איזנקוט: ישראל עלולה להתמודד עם אתגרים ביטחוניים בתקופה הקרובה",
+  "tag": "ביטחון · פוליטיקה",
+  "arena": "ישראל",
+  "summary_center": "ראש הממשלה גדי איזנקוט הזהיר מפני אתגרים ביטחוניים בתקופה הקרובה. הוא התייחס גם לאפשרות שגורמים עוינים מנצלים הפגנות.",
+  "summary_left": "",
+  "summary_right": "ישראל היום הדגישה כי איזנקוט מתייחס להחלטה לגבש תקציב דו-שנתי לשנים 2028-2027, וכי הוא מקווה לצרף מפלגות נוספות ולהקים קואליציה רחבה. הסרוגים ציינו את התייחסותו לאפשרות של הרחבת הקואליציה.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על אזהרתו של איזנקוט בנוגע לאתגרים ביטחוניים קרובים, ועל התייחסותו לגורמים עוינים המנצלים הפגנות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "ישר!",
+    "לירן אבישר בן חורין",
+    "ישראל",
+    "הפגנות"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1181354",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1403340"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "איזנקוט מזהיר: \"אנחנו יכולים להימצא מול אתגרים ביטחוניים לא פשוטים גם בתקופה הקרובה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403340",
+      "author": "",
+      "published": "2026-12-28T16:00:52+00:00",
+      "angle": "מעריב מדווח על האזהרה של איזנקוט ללא הקשר פוליטי או כלכלי נוסף.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט: \"אנחנו יכולים להימצא מול אתגרים ביטחוניים בתקופה הקרובה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22161195",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-28T15:57:29+00:00",
+      "angle": "ישראל היום מתמקדת בהקשר הכלכלי של דברי איזנקוט ובהתייחסותו להפגנות.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "איזנקוט מזהיר: אתגרים ביטחוניים מורכבים כבר בתקופה הקרובה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020262-איזנקוט-מזהיר-האויב-מנצל-את-ההפגנות",
+      "author": "יוסי בן עטר",
+      "published": "2026-12-28T15:44:47+00:00",
+      "angle": "הסרוגים מתמקדים באזהרה של איזנקוט מפני גורמים חיצוניים המנצלים את השסע בחברה הישראלית.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "איזנקוט מזהיר: 'עלולים להיתקל באתגרים ביטחוניים חמורים גם בעתיד הקרוב'",
+      "title_orig": "Eisenkot warns: “We could face serious security challenges in the near future as well\"",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701784",
+      "author": "",
+      "published": "2026-12-28T16:06:47+00:00",
+      "angle": "Israel National News מתמקדת באזהרה של איזנקוט מפני ניצול חלוקות בחברה הישראלית.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T18:44",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T18:46",
+  "auto": true
+}

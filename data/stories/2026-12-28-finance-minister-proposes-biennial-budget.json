@@ -22,13 +22,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 18,
+    "c": 37,
+    "r": 45,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 4
+      "left": 2,
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -124,6 +124,39 @@
       "published": "2026-12-27T19:26:00+00:00",
       "angle": "הכתבה מתמקדת בהודעת השרה על התקציב הדו שנתי ועל הרפורמות הצפויות בחוק ההסדרים.",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "הממשלה תקדם תקציב דו-שנתי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715587/",
+      "author": "",
+      "published": "2026-12-28T11:19:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שרת האוצר: תקציב המדינה ל-2027-2028 יובא לממשלה כתקציב דו שנתי עם חוק הסדרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/finance-minister-two-year-budget-2027-2028",
+      "author": "",
+      "published": "2026-12-28T15:51:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "שר האוצר הישראלי הודיע על תוכניות לתקציב מדינה לשנתיים",
+      "title_orig": "Israeli finance minister announces plans for two-year state budget",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/israeli-finance-minister-announces-plans-for-two-year-state-budget",
+      "author": "",
+      "published": "2026-12-28T13:08:23+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -132,5 +165,7 @@
     "open": 0
   },
   "published_at": "2026-12-28T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }

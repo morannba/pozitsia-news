@@ -23,11 +23,11 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 19,
-    "c": 33,
-    "r": 48,
+    "l": 23,
+    "c": 32,
+    "r": 45,
     "count": {
-      "left": 4,
+      "left": 5,
       "center": 7,
       "right": 10
     }
@@ -268,6 +268,17 @@
       "published": "2026-12-28T03:14:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "הצבא הישראלי: חיסלנו חבר בכיר של חיזבאללה בלבנון",
+      "title_orig": "Israeli military says it struck senior Hezbollah member",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member",
+      "author": "",
+      "published": "2026-12-26T19:42:31+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -277,6 +288,6 @@
   },
   "published_at": "2026-12-27T10:44",
   "auto": true,
-  "updated_at": "2026-12-28T14:42",
-  "backfilled_at": "2026-12-28T14:42"
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }

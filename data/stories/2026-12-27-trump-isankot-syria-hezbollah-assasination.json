@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -136,6 +136,17 @@
       "published": "2026-12-27T20:48:39+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "מנהיגי דרוזים ישראלים מודאגים מדיווח שטראמפ ביקש מיזנקוט לנרמל קשרים עם סוריה",
+      "title_orig": "Israeli Druze leaders concerned by report Trump asked Eisenkot to normalize Syria ties",
+      "lang": "en",
+      "link": "https://www.jns.org/news/world/israeli-druze-leaders-concerned-by-report-trump-asked-eisenkot-to-normalize-syria-ties",
+      "author": "",
+      "published": "2026-12-28T12:49:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +156,6 @@
   },
   "published_at": "2026-12-28T06:50",
   "auto": true,
-  "updated_at": "2026-12-28T10:38",
-  "backfilled_at": "2026-12-28T14:42"
+  "updated_at": "2026-12-28T18:40",
+  "backfilled_at": "2026-12-28T18:40"
 }
