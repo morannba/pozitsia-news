@@ -1,28 +1,196 @@
 [
  {
-  "id": "2026-12-28-beirut-strikes-lebanon-israel",
+  "id": "2026-12-28-idf-confirms-footage-of-october-7th",
   "date": "2026-12-28",
-  "url": "https://pozitsia.co.il/story/2026-12-28-beirut-strikes-lebanon-israel.html",
-  "title": "דיווח על תקיפות בלילה בדאחייה, דרום ביירות",
-  "tag": "ביטחון · לבנון",
+  "url": "https://pozitsia.co.il/story/2026-12-28-idf-confirms-footage-of-october-7th.html",
+  "title": "צה\"ל אישר קיום סרטונים ותמונות נוספים של תצפיתניות מ־7 באוקטובר",
+  "tag": "ביטחון · צבא",
   "entities": [
+   "בג\"ץ",
    "צה\"ל",
-   "ביירות",
-   "דאחייה",
-   "חיזבאלה",
-   "רויטרס",
-   "אל-ג'זירה"
+   "נחל עוז",
+   "7 באוקטובר",
+   "גלעד יצחק בר־טל",
+   "ערוץ 7"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "שנתיים לאחר עתירה לבג\"ץ, צהל אישר כי ברשותו סרטונים ותמונות נוספים של תצפיתניות שנפלו ב־7 באוקטובר בבסיס נחל עוז שטרם הועברו למשפחותיהן. הצבא טען שהצגת החומרים כפופה לאישורים, וכי הם עשויים לשמש כראייה בהעמדת מחבלים לדין. עוד גלעד יצחק בר־טל המייצג את המשפחות השכולות אמר כי מצפים מהצבא להעביר את מלוא החומרים.",
+  "frames": {
+   "left": "",
+   "right": "הכתבות מתמקדות במאבק המשפחות על קבלת התיעוד האחרון של בנותיהן, ומציגות זאת כמאבק משפטי ארוך. עו\"ד גלעד יצחק בר־טל הדגיש כי המשפחות מצפות מהצבא להעביר את החומרים ללא דיחוי נוסף."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rk0w5fkz7g",
+    "published": "2026-12-28T08:11:44+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148222",
+    "published": "2026-12-28T08:11:07+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22155235",
+    "published": "2026-12-28T07:30:57+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-committee-chaos-opposition-police-clash",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-committee-chaos-opposition-police-clash.html",
+  "title": "מהומה בוועדה לביטחון לאומי: עימות בין נציגי האופוזיציה למשטרה",
+  "tag": "פוליטי · כנסת",
+  "entities": [
+   "כנסת ישראל",
+   "וועדת ביטחון לאומי",
+   "איתמר בן גביר",
+   "מירב כהן",
+   "יאיר לפיד",
+   "אריה דרעי"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "במהלך דיון בוועדה לביטחון לאומי התפתח עימות בין חברי הכנסת מהאופוזיציה לנציגי המשטרה, שהסתיים בהדחת חלקם. 149 שוטרים ו-193 אזרחים נפצעו במהלך הפגנות הימין בשלושת השבועות האחרונים.",
+  "frames": {
+   "left": "",
+   "right": "העימות בוועדה הוצג כניסיון של נציגי האופוזיציה להפנות שאלות לנציגי המשטרה בנוגע לאלימות כלפי מפגינים, וכלל טענה כי השוטרים פעלו באופן פרלמנטרי."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/ben-gvir-removed-committee-hearing-protests",
+    "published": "2026-12-28T07:54:24+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148219",
+    "published": "2026-12-28T08:04:58+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22155417",
+    "published": "2026-12-28T07:35:14+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-trump-cuba-attack-strike",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-trump-cuba-attack-strike.html",
+  "title": "טראמפ הודיע על תקיפה אמריקאית בקובה",
+  "tag": "ביטחון · קובה· ארצות הברית",
+  "entities": [
+   "דונלד טראמפ",
+   "קובה",
+   "הוואנה",
+   "ארצות הברית",
+   "צבא ארה\"ב",
+   "ים הקריבי"
   ],
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 0,
-   "right": 1
+   "center": 3,
+   "right": 3
   },
-  "summary": "על פי דיווחים, צה\"ל תקף שלוש פעמים את העיר ביירות במהלך הלילה. התקיפות כוונו לדאחייה, הפרבר הדרומי המזוהה עם חיזבאללה. חבר פרלמנט מחיזבאללה טען שהפיצוצים נגרמו מתגובה כימית במפעל.",
+  "summary": "נשיא ארהב דונלד טראמפ הודיע כי צבא ארהב תקף מתקן צבאי ומספנה בנמל הוואנה, קובה. הוא איים בתגובה חריפה יותר אם קובה תגיב.",
   "frames": {
-   "left": "מקורות שמלווים את האירוע מציינים שצה\"ל הכחיש אחריותו לתקיפות.",
-   "right": "כלי התקשורת הלבנוניים דיווחו על שלוש תקיפות בשכונת מאדי ברובע הדאחייה, וטענו שאמבולנסים נמצאים בזירה. דווח גם שתושבים טענו שהפיצוצים נבעו ממכוניות תופת."
+   "left": "הכתבות מציינות לחץ שהפעיל ממשל טראמפ על הנהגה קובנית לצאת לגלות בטורקיה, וניסיונות כושלים להשיג זאת. כמו כן מוזכר תרגילים צבאיים של ארה\"ב בים הקריבי בשבוע האחרון.",
+   "right": "הכתבות מדגישות את התקיפה כפעולה נגד תוכנית הכטב\"מים והטילים של קובה, ומתארות אותה כממוקדת ומדויקת."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715506/",
+    "published": "2026-12-28T07:16:03+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bb7c-da8c-a9e3-fbfe60b30000",
+    "published": "2026-12-28T07:10:20+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403123",
+    "published": "2026-12-28T07:14:21+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hji9jyyfqg",
+    "published": "2026-12-28T07:12:10+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/usa-canada/trump-says-us-struck-cuba",
+    "published": "2026-12-28T07:10:57+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2795561/",
+    "published": "2026-12-28T07:20:20+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/28/trump-announces-air-strikes-on-cuba/",
+    "published": "2026-12-28T07:12:21+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020172-טראמפ-הודיע-ארהב-תקפה-בקובה",
+    "published": "2026-12-28T07:11:19+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-beirut-strikes-lebanon-israel",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-beirut-strikes-lebanon-israel.html",
+  "title": "דיווח על תקיפות בדאחייה: צה\"ל הכחיש מעורבות",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "צה\"ל",
+   "חיזבאללה",
+   "ביירות",
+   "דאחייה",
+   "בילאל אבו עיסא",
+   "לבנון"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 2,
+   "center": 4,
+   "right": 2
+  },
+  "summary": "דווח על שלוש תקיפות בדאחייה, פרבר דרומי של ביירות. צה\"ל הכחיש את מעורבותו בתקיפות. חבר פרלמנט מחיזבאללה טען שהפיצוצים נגרמו מתגובה כימית במפעל.",
+  "frames": {
+   "left": "מקורות ביטחוניים לבנוניים טענו תחילה שמדובר בתקיפה ישראלית, לפני שחבר פרלמנט מחיזבאללה ייחס את הפיצוצים לתגובה כימית במפעל. Haaretz English התמקדה במיקום ובאופי התקיפות.",
+   "right": "ישראל היום הדגישה שהתקיפה היא הראשונה באזור מאז יוני, ומתרחשת יממה לאחר חיסול רמטכ\"ל חיזבאללה. הכתבה מציינת גם דיווחים על התפנות תושבים ותגובה של גורם ביטחוני לבנוני ששלל פעולת חיסול."
   },
   "sources": [
    {
@@ -38,10 +206,92 @@
     "published": "2026-12-28T00:14:23+00:00"
    },
    {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403079",
+    "published": "2026-12-27T23:41:17+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1eU9wdGt3MjM1NDhqTUN0Z1M4MHpvRHVUQ3BHbWRZc0psY0JJdHpsQU10dVlJN2NqTHBTcnRRZzl0UWg1TFJ3ZFRaWWQxSUpBcURCTDFkN1RlZTA4cFBsQ2FXZHFNNlhfbzZKQmRn",
+    "published": "2026-12-27T23:42:55+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41NUtiMjE0U3hPOHd1SlliOHlCUnNsTmVFRi1GSW43X1RpYzVCaVpMUlBfY3A2cm83dUVjZ1BGNTFiTXhKQ1RsUk5DZUsxejdPVXVRRjJ3ajVxT0wxSnNIZk04SmU4OTN2a2VvU2RObDdYN0JP",
+    "published": "2026-12-28T06:31:33+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1rbzm1z7g",
+    "published": "2026-12-27T23:42:45+00:00"
+   },
+   {
     "outlet": "israelhayom",
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22154508",
     "published": "2026-12-27T23:45:29+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-919538",
+    "published": "2026-12-27T23:59:06+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-us-army-iran-war-preparedness",
+  "date": "2026-12-27",
+  "url": "https://pozitsia.co.il/story/2026-12-27-us-army-iran-war-preparedness.html",
+  "title": "דוח סודי: צבא ארה\"ב לא היה מוכן למלחמה מול איראן",
+  "tag": "ביטחון · ארצות הברית·איראן",
+  "entities": [
+   "חיל האוויר",
+   "ארה\"ב (ארצות הברית)",
+   "איראן",
+   "סין",
+   "דונלד טראמפ",
+   "בינימין נתניהו"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "דוח שהוזמן על ידי חיל האוויר/צבא ארהב ונחשף, מצביע על כשלים בתכנון ובמוכנות למלחמה מול איראן. הדוח מתייחס לאירועים שקרו בפברואר שעבר ומזהיר מפני פגיעות של ארצות הברית אל מול יריבים בעלי יכולות עדיפות, כמו סין.",
+  "frames": {
+   "left": "הדוח מצביע על כך שמפקדי חיל האוויר העריכו בחסר את כמות החימוש הנדרשת למתקפה והכשלים בתחומי התכנון ובבחירת המטרות נבעו בין השאר מהשפעת לוחות זמנים שהכתיבו טראמפ ונתניהו שגרמו לפגיעה בהערכות.",
+   "right": "הדוח חושף ניגוד למסרים של הבית הלבן והפנטוגון, אשר מסרבים להתמודד עם ממצאי הבדיקה. נטען כי התחמושת הצריכה בקצב כפול מהתחזית וחידוש המאגרים עלול להימשך שנים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-27/ty-article/.premium/000001a2-b84b-dec4-a3a3-bd5bf1fe0000",
+    "published": "2026-12-27T17:00:08+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/secret-report-us-military-unprepared-iran-war",
+    "published": "2026-12-27T16:35:50+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyUFE1S3o1dVU4YTVDazBDTzRMYXYxS1dwS1pTb2Y1TGxSMVF0N08wMktYYUEzSU0wRXZCWWI1b2hId3lfUFRQZGhyNHZwemNXZjdJZHdLXy0yQ3BFYXJKbVRrNnRBeTVhZ09ySTQweXM?oc=5",
+    "published": "2026-12-27T16:28:46+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/us-air-force-unprepared-iran-war-report",
+    "published": "2026-12-27T18:39:34+00:00"
    }
   ]
  },
@@ -62,8 +312,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 1
+   "center": 3,
+   "right": 2
   },
   "summary": "ראש הממשלה גדי איזנקוט הנחה להקים צוות בין-משרדי לטפל באלימות ובהסתה. הדיון התקיים בהובלת המטה לביטחון לאומי, והשתתפו שרים, ראש השב\"כ, מפכ״ל המשטרה והיועצת המשפטית לממשלה.",
   "frames": {
@@ -88,6 +338,24 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020149-איזנקוט-הנחה-להקים-צוות-נגד-אלימות-והסתה",
     "published": "2026-12-27T21:01:28+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968072",
+    "published": "2026-12-27T18:12:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22154409",
+    "published": "2026-12-27T22:06:48+00:00"
+   },
+   {
+    "outlet": "npr",
+    "lean": "center",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "published": "2026-12-27T04:25:20+00:00"
    }
   ]
  },
@@ -107,8 +375,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 2,
+   "left": 2,
+   "center": 3,
    "right": 4
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ אמר בריאיון לפוקס ניוז כי ביקש מראש הממשלה גדי איזנקוט לנרמל את היחסים בין ישראל לסוריה, וכי עודכן על ההתנקשות ברמטכ\"ל חיזבאללה בילאל אבו־עיסא.",
@@ -158,6 +426,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/world-news/trump-asked-eisenkot-normalize-syria-ties",
     "published": "2026-12-27T20:52:23+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715495/",
+    "published": "2026-12-28T06:01:48+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403067",
+    "published": "2026-12-27T20:48:39+00:00"
    }
   ]
  },
@@ -178,7 +458,7 @@
   "coverage": {
    "left": 2,
    "center": 7,
-   "right": 3
+   "right": 4
   },
   "summary": "גדי איזנקוט, ראש הממשלה, הודיע על מינויו של דניאל הגרי לדובר הלאומי ולראש מערך ההסברה. תת-אלוף (במיל') גרי שימש בעבר כדובר צהל וכיהן בתפקידים שונים בצהל ובמסגרת המלחמה, ועתיד להוביל את הסדרת מעמדו וסמכויותיו של מערך ההסברה בחקיקה ובתקצוב. הוא יערוך תדריכים קבועים לתקשורת הישראלית והבינלאומית.",
   "frames": {
@@ -257,6 +537,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mWkRQb04ydjJuaGw5UDZFN3hnMVREd2Z5aF9MQWk1dkQzZ0hicGdLczZoaXNBRDZXRzQtMmVOZzZVUmdOWC1BRENwSjRESlZxbUdwR2RNekJ2Q0hNajlhbXhZVjZ3aGVqZVJuejhYR0c",
     "published": "2026-12-27T16:58:36+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020128-עוד-מקורב-איזנקוט-ממנה-את-דניאל-הגרי",
+    "published": "2026-12-27T16:56:11+00:00"
    }
   ]
  },
@@ -276,7 +562,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 6
   },
@@ -333,6 +619,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2003550/",
     "published": "2026-12-27T21:12:19+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-28/ty-article/.premium/000001a2-bb4a-dab1-a9bb-bb7eded00000",
+    "published": "2026-12-28T07:45:57+00:00"
    }
   ]
  },
@@ -352,7 +644,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 2,
    "right": 4
   },
@@ -409,6 +701,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/701601",
     "published": "2026-12-27T07:20:19+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander",
+    "published": "2026-12-27T20:28:09+00:00"
    }
   ]
  },
@@ -591,7 +889,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 5,
    "right": 4
   },
@@ -660,6 +958,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b762-dcd0-adbf-bf773f740000",
     "published": "2026-12-27T12:50:31+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQ2JkaFJDRzdoSFQ4RS1yUWYtVGc4U1U2d0NuMlRnLWlZQmxWZElNa1lodktyWHFCTUdkQnoweVBmRjhqRXVfS0p5M0E2WWVGV2Z5YnBna19UQ1VrTG5wMkxHRVM3RkhQR3VudnJlZGVJb1NxMTNmOEVXWDJuejViY2NqaGx3MU1xeHIzMTRsZDRTN2FSNmVlWV9zQ2lhaDNTSnp0NC1JTGljWmZsS2hEZW4tZVowenJRTW40OGo0N1dIYVh0N3dOalppdlZrX2FfbzJqaXpVS1JJLVZpVjBZRkhFWlRLQWpPNWRyWVd5YVVoMk5fRWc0UF9wZnFUUzNQdGR4RDByQzNlOERhUElXWkxWcm9SaUJnMG1fMExicVV5bG1iRGc",
+    "published": "2026-12-27T22:08:00+00:00"
    }
   ]
  },
@@ -749,9 +1053,9 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 6,
-   "right": 7
+   "right": 10
   },
   "summary": "דוברת צה\"ל בערבית פרסמה הודעת פינוי לתושבי הכפר נבי שית בלבנון, וקראה להם לפנות מבנים מסומנים ולהתרחק 300 מטרים. ההודעה הגיעה על רקע פעילות חיזבאללה והתייחסה לצורך תקיפת תשתיות צבאיות של הארגון.",
   "frames": {
@@ -854,6 +1158,30 @@
     "lean": "center",
     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
     "published": "2026-12-27T10:53:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020070-אחרי-החיסול-צהל-בגלי-תקיפות-בבקעת-הלבנון",
+    "published": "2026-12-27T10:00:33+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715303/",
+    "published": "2026-12-27T08:01:45+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmVk9ibGJVcEl0R3NOZVgwRTVSU0VHd0lxZU5wS1JBUmtXZGI2M05sYmU3d2lPUlhPMnBveHNRWXU1TTBzUzRhaFlMYkhaQ1J2c0llYUp3RTQtS2NyTkVPMUlxRzVoVU01",
+    "published": "2026-12-27T14:10:25+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-919537",
+    "published": "2026-12-27T23:36:39+00:00"
    }
   ]
  },
@@ -1356,7 +1684,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 3,
-   "center": 3,
+   "center": 4,
    "right": 9
   },
   "summary": "צה\"ל ושב\"כ תקפו בכיר בארגון חמאס ברצועת עזה, כחלק משבוע של תקיפות אינטנסיביות שכללו חיסול כ-30 מחבלים ותקיפה של שלושה מחסני אמצעי לחימה. לפי דיווח פלסטינים היעד הוא לואי אל-עוויווי (אבו באהר) אשר חוסל, ושוחרר במסגרת עסקת שליט.",
@@ -1454,6 +1782,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vcURqNHBhdDIwaHlpWWIxdHJGZUtxZ0xxak9TalQ5M18yU1h1NG5YSzBhd2VWX3AtX2FwV1pPakd0UWxMY20ybk9hNzRUZWlCTC1GTll0RzZkNDE0QlBQVjhkaU5fMG9ld3c",
     "published": "2026-12-25T03:26:00+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYzNxazJUZDJDZ2I1Ri1qTHJ2a1REX1JDQVotclFEdmxyWG56eWJ2WXBzTDlwSzl3NFp6SFhNUHFuWmM2eTRRQmxhYnBXT0VUS2hqRUFIYWpSdXVoRC03MUNWMmRCcktfbEtsNHhmSDdNejNOcVZha3hlX3hFSHR6Njg2ZWlRb19OajlPanRBQkhiRmNlVDFhUG5DVDdBMENPenBPbWlfTDFQZ3hFQktmZDQ5cmtZVENudnJPY1dfdTd3aEtVaU9BUmpuS2JBY1E5UHhDSmVR",
+    "published": "2026-12-24T20:13:00+00:00"
    }
   ]
  },
@@ -1765,9 +2099,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 2,
-   "center": 8,
-   "right": 9
+   "left": 3,
+   "center": 9,
+   "right": 11
   },
   "summary": "תומכי חיזבאלה חסמו דרכי גישה לנמל התעופה הבינלאומי רפיק אל-חרירי בביירות. הנושא מלווה בחסימות כבישים, הצתה לצמיגים והדלקת זיקוקים לעבר מטה הממשלה. לאחר הפוגה זמנית לרגל חג המולד, המחאה התחדשה.",
   "frames": {
@@ -1888,6 +2222,30 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22146286",
     "published": "2026-12-27T04:30:18+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-strikes-hezbollah-senior-mount-lebanon",
+    "published": "2026-12-26T19:59:25+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/shooting-reported-near-idf-post-southern-syria",
+    "published": "2026-12-27T04:24:55+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+    "published": "2026-12-26T21:51:28+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-919420",
+    "published": "2026-12-26T20:07:25+00:00"
    }
   ]
  },

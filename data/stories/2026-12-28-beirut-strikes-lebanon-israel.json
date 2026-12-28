@@ -4,32 +4,32 @@
   "status": "published",
   "date": "2026-12-28",
   "created": "2026-12-28T06:49",
-  "title": "דיווח על תקיפות בלילה בדאחייה, דרום ביירות",
+  "title": "דיווח על תקיפות בדאחייה: צה\"ל הכחיש מעורבות",
   "tag": "ביטחון · לבנון",
-  "arena": "לבנון",
-  "summary_center": "על פי דיווחים, צה\"ל תקף שלוש פעמים את העיר ביירות במהלך הלילה. התקיפות כוונו לדאחייה, הפרבר הדרומי המזוהה עם חיזבאללה. חבר פרלמנט מחיזבאללה טען שהפיצוצים נגרמו מתגובה כימית במפעל.",
-  "summary_left": "מקורות שמלווים את האירוע מציינים שצה\"ל הכחיש אחריותו לתקיפות.",
-  "summary_right": "כלי התקשורת הלבנוניים דיווחו על שלוש תקיפות בשכונת מאדי ברובע הדאחייה, וטענו שאמבולנסים נמצאים בזירה. דווח גם שתושבים טענו שהפיצוצים נבעו ממכוניות תופת.",
-  "summary_center_frame": "",
-  "common": "כל המקורות מדווחים על שלוש תקיפות בדאחייה, דרום ביירות, ועל הכחשת האחריות מצד צה\"ל.",
+  "arena": "",
+  "summary_center": "דווח על שלוש תקיפות בדאחייה, פרבר דרומי של ביירות. צה\"ל הכחיש את מעורבותו בתקיפות. חבר פרלמנט מחיזבאללה טען שהפיצוצים נגרמו מתגובה כימית במפעל.",
+  "summary_left": "מקורות ביטחוניים לבנוניים טענו תחילה שמדובר בתקיפה ישראלית, לפני שחבר פרלמנט מחיזבאללה ייחס את הפיצוצים לתגובה כימית במפעל. Haaretz English התמקדה במיקום ובאופי התקיפות.",
+  "summary_right": "ישראל היום הדגישה שהתקיפה היא הראשונה באזור מאז יוני, ומתרחשת יממה לאחר חיסול רמטכ\"ל חיזבאללה. הכתבה מציינת גם דיווחים על התפנות תושבים ותגובה של גורם ביטחוני לבנוני ששלל פעולת חיסול.",
+  "summary_center_frame": "מעריב ו-ynet דווחו על שלושה פיצוצים בדאחייה, תוך ציטוט דיווחים בלבנון והכחשת מעורבות ישראלית מצד צה\"ל. כאן חדשות וחדשות 13 סיקרו את האירוע באופן עובדתי.",
+  "common": "כל המקורות מדווחים על שלושה פיצוצים בדאחייה, הכחשת מעורבות של צה\"ל וציטוט טענה לבנונית לגבי תגובה כימית במפעל.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "צה\"ל",
+    "חיזבאללה",
     "ביירות",
     "דאחייה",
-    "חיזבאלה",
-    "רויטרס",
-    "אל-ג'זירה"
+    "בילאל אבו עיסא",
+    "לבנון"
   ],
-  "disagreement": 6,
+  "disagreement": 5,
   "bias": {
-    "l": 67,
-    "c": 0,
-    "r": 33,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
       "left": 2,
-      "center": 0,
-      "right": 1
+      "center": 4,
+      "right": 2
     }
   },
   "image": {
@@ -46,7 +46,7 @@
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYzhXcGlOSWtHV1NCSmJxcnpCMUJFODJFbW9DTjNiU1JWOGk0eVNVT0sxVlJubmZnamRmZi1hMlNJU2FWTGljbGxFbVV2WmdWUTRtSkRaVllxWWNJRi1xWFg3aHV6Y2VLTlRXY21qWFlaZGlSRmRlTnlCbVJmR0wtRWduYlhGZTVscnIxTG5wVVhvMHBBQnZfRmpHdW9DenBWRTRkUVlFOGgycEl5ekFmME5oOGQ2RXZHbzRKM1l2WFZma3BuS2NfcHY4cl9adGMyaUp3ZmI4cmJiVVlRd09TdmlCd3U4V0VnSWR0N3dzWS1HZE1nR2tKc3ZrZzlYWjRrVFdN?oc=5",
       "author": "",
       "published": "2026-12-28T00:43:00+00:00",
-      "angle": "הדיווח מתמקד בתקיפות עצמן ובמיקום שלהן.",
+      "angle": "התמקדה בפרטי התקיפות ובמיקומן.",
       "kind": "news"
     },
     {
@@ -57,7 +57,51 @@
       "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-b9fc-dba8-a5f6-bdfed4930000",
       "author": "הארץ",
       "published": "2026-12-28T00:14:23+00:00",
-      "angle": "המקור מציג את האירוע כחלק מסכסוך רחב יותר, תוך ציון חיסול קודם של פעילי ארגון.",
+      "angle": "דיווח על הטענה הראשונית בתקיפה ישראלית וציטוט חבר פרלמנט מחיזבאללה.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "דיווח ראשוני בלבנון: 3 תקיפות ישראליות בדאחייה שבביירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403079",
+      "author": "",
+      "published": "2026-12-27T23:41:17+00:00",
+      "angle": "סיקור עובדתי תוך ציון הטענה הישראלית על תגובה כימית.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווחים בלבנון: שלוש תקיפות ישראליות בדאחייה שבדרום ביירות; צה\"ל הכחיש כי ביצע את התקיפות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1eU9wdGt3MjM1NDhqTUN0Z1M4MHpvRHVUQ3BHbWRZc0psY0JJdHpsQU10dVlJN2NqTHBTcnRRZzl0UWg1TFJ3ZFRaWWQxSUpBcURCTDFkN1RlZTA4cFBsQ2FXZHFNNlhfbzZKQmRn",
+      "author": "",
+      "published": "2026-12-27T23:42:55+00:00",
+      "angle": "סיקור עובדתי תוך ציטוט הכחשת מעורבות מצד צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "בלבנון דווח על פיצוצים בדאחייה בביירות; צה\"ל מכחיש תקיפה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41NUtiMjE0U3hPOHd1SlliOHlCUnNsTmVFRi1GSW43X1RpYzVCaVpMUlBfY3A2cm83dUVjZ1BGNTFiTXhKQ1RsUk5DZUsxejdPVXVRRjJ3ajVxT0wxSnNIZk04SmU4OTN2a2VvU2RObDdYN0JP",
+      "author": "",
+      "published": "2026-12-28T06:31:33+00:00",
+      "angle": "סיקור עובדתי תוך ציטוט הכחשת מעורבות מצד צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "פיצוצים בדאחייה, בצה\"ל מכחישים תקיפות ישראליות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1rbzm1z7g",
+      "author": "",
+      "published": "2026-12-27T23:42:45+00:00",
+      "angle": "סיקור עובדתי תוך ציטוט הכחשת מעורבות מצד צה\"ל וציטוט חבר פרלמנט מחיזבאללה.",
       "kind": "news"
     },
     {
@@ -68,15 +112,28 @@
       "link": "https://www.israelhayom.co.il/news/defense/article/22154508",
       "author": "שחר קליימן",
       "published": "2026-12-27T23:45:29+00:00",
-      "angle": "הכתבה מתמקדת בהכחשת האחריות מצד צבא ישראל, ובגרסאות הסותרות לגבי מקור הפיצוצים.",
+      "angle": "הצגת האירוע כקשור לחיסול רמטכ\"ל חיזבאללה והדגשת ההתפנות של תושבים.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "צה\"ל מכחיש תקיפה בלבנון בעקבות דיווחים על פגיעה במעוז חיזבאללה בדאחייה",
+      "title_orig": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-919538",
+      "author": "",
+      "published": "2026-12-27T23:59:06+00:00",
+      "angle": "סיקור עובדתי תוך ציטוט הכחשת מעורבות מצד צה\"ל.",
       "kind": "news"
     }
   ],
   "verify": {
-    "at": "2026-12-28T06:50",
+    "at": "2026-12-28T10:40",
     "flags": [],
     "open": 0
   },
   "published_at": "2026-12-28T06:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T10:40",
+  "backfilled_at": "2026-12-28T10:40"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 34,
+    "l": 17,
+    "c": 50,
     "r": 33,
     "count": {
       "left": 1,
-      "center": 1,
-      "right": 1
+      "center": 3,
+      "right": 2
     }
   },
   "image": {
@@ -70,6 +70,39 @@
       "published": "2026-12-27T21:01:28+00:00",
       "angle": "הכתבה מתמקדת במינוי השר יורם כהן לראש צוות האלימות וההסתה.",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "יוזמה חדשה בכנסת: הקמת מטה בין-משרדי למאבק באלימות, בגזענות ובהקצנה בקרב נוער",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383968072",
+      "author": "",
+      "published": "2026-12-27T18:12:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "שילוב השב\"כ והקמת צוות מיוחד: הצעד של הממשלה נגד ההתפרעויות בהפגנות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22154409",
+      "author": "",
+      "published": "2026-12-27T22:06:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "npr",
+      "title": "המחאה נגד הממשלה התדרדרה לאלימות: איזנקוט הזהיר מפני הסתה",
+      "title_orig": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "lang": "en",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "author": "",
+      "published": "2026-12-27T04:25:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -86,5 +119,7 @@
     "open": 1
   },
   "published_at": "2026-12-28T06:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T10:40",
+  "backfilled_at": "2026-12-28T10:40"
 }

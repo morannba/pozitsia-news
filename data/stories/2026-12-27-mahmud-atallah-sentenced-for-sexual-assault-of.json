@@ -22,11 +22,11 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 10,
-    "c": 50,
-    "r": 40,
+    "l": 18,
+    "c": 46,
+    "r": 36,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 5,
       "right": 4
     }
@@ -146,6 +146,17 @@
       "published": "2026-12-27T12:50:31+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "אסיר פלסטיני נידון לשמונה שנות מאסר נוספות לאחר שהכה שומרות",
+      "title_orig": "Palestinian inmate handed eight more years for sexually assaulting women guards",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQ2JkaFJDRzdoSFQ4RS1yUWYtVGc4U1U2d0NuMlRnLWlZQmxWZElNa1lodktyWHFCTUdkQnoweVBmRjhqRXVfS0p5M0E2WWVGV2Z5YnBna19UQ1VrTG5wMkxHRVM3RkhQR3VudnJlZGVJb1NxMTNmOEVXWDJuejViY2NqaGx3MU1xeHIzMTRsZDRTN2FSNmVlWV9zQ2lhaDNTSnp0NC1JTGljWmZsS2hEZW4tZVowenJRTW40OGo0N1dIYVh0N3dOalppdlZrX2FfbzJqaXpVS1JJLVZpVjBZRkhFWlRLQWpPNWRyWVd5YVVoMk5fRWc0UF9wZnFUUzNQdGR4RDByQzNlOERhUElXWkxWcm9SaUJnMG1fMExicVV5bG1iRGc",
+      "author": "",
+      "published": "2026-12-27T22:08:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -155,6 +166,6 @@
   },
   "published_at": "2026-12-27T21:54",
   "auto": true,
-  "updated_at": "2026-12-28T06:10",
-  "backfilled_at": "2026-12-28T06:39"
+  "updated_at": "2026-12-28T10:40",
+  "backfilled_at": "2026-12-28T10:40"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 11,
-    "c": 42,
-    "r": 47,
+    "l": 13,
+    "c": 39,
+    "r": 48,
     "count": {
-      "left": 2,
-      "center": 8,
-      "right": 9
+      "left": 3,
+      "center": 9,
+      "right": 11
     }
   },
   "image": {
@@ -246,6 +246,50 @@
       "published": "2026-12-27T04:30:18+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "דרמה ליד ביירות: צה\"ל תקף את רמטכ\"ל חיזבאללה | אייל זמיר פיקד בעצמו על הביצוע המדויק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-strikes-hezbollah-senior-mount-lebanon",
+      "author": "",
+      "published": "2026-12-26T19:59:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "חיזבאללה מאשר: רמטכ\"ל הארגון חוסל בתקיפת צה\"ל בלבנון | עדכונים שוטפים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/shooting-reported-near-idf-post-southern-syria",
+      "author": "",
+      "published": "2026-12-27T04:24:55+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "guardian",
+      "title": "ישראל תקפה 'מטרה צבאית' ליד ביירות - הפרת ההסכם מיוני",
+      "title_orig": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "author": "",
+      "published": "2026-12-26T21:51:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "תקיפת חיל האוויר הישראלי כיוונה למפקד המטה של חיזבאללה ליד ביירות; הודעה מוקדמת ניתנה לארה\"ב",
+      "title_orig": "IDF strikes Hezbollah chief of staff near Beirut, notified US in advance, official tells 'Post'",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-919420",
+      "author": "",
+      "published": "2026-12-26T20:07:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -255,6 +299,6 @@
   },
   "published_at": "2026-12-26T18:50",
   "auto": true,
-  "updated_at": "2026-12-28T06:39",
-  "backfilled_at": "2026-12-28T06:39"
+  "updated_at": "2026-12-28T10:41",
+  "backfilled_at": "2026-12-28T10:41"
 }

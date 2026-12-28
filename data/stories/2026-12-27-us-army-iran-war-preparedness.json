@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-27-us-army-iran-war-preparedness",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-27",
+  "created": "2026-12-28T10:47",
+  "title": "דוח סודי: צבא ארה\"ב לא היה מוכן למלחמה מול איראן",
+  "tag": "ביטחון · ארצות הברית·איראן",
+  "arena": "איראן",
+  "summary_center": "דוח שהוזמן על ידי חיל האוויר/צבא ארהב ונחשף, מצביע על כשלים בתכנון ובמוכנות למלחמה מול איראן. הדוח מתייחס לאירועים שקרו בפברואר שעבר ומזהיר מפני פגיעות של ארצות הברית אל מול יריבים בעלי יכולות עדיפות, כמו סין.",
+  "summary_left": "הדוח מצביע על כך שמפקדי חיל האוויר העריכו בחסר את כמות החימוש הנדרשת למתקפה והכשלים בתחומי התכנון ובבחירת המטרות נבעו בין השאר מהשפעת לוחות זמנים שהכתיבו טראמפ ונתניהו שגרמו לפגיעה בהערכות.",
+  "summary_right": "הדוח חושף ניגוד למסרים של הבית הלבן והפנטוגון, אשר מסרבים להתמודד עם ממצאי הבדיקה. נטען כי התחמושת הצריכה בקצב כפול מהתחזית וחידוש המאגרים עלול להימשך שנים.",
+  "summary_center_frame": "הכתבות מציגות את הדוח כמסמך רשמי שחושף ליקויים בתכנון ובמוכנות הצבא האמריקני, תוך התמקדות בהשלכות אפשריות על יחסיה של ארצות הברית עם סין.",
+  "common": "כל המקורות מדווחים כי דוח סודי חשף כשלים בתוכניות צבאיות אמריקאית לקראת עימות פוטנציאלי עם איראן, ומצביע על חוסר מוכנות ועלול לפגוע ביחסיה של ארצות הברית מול סין.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חיל האוויר",
+    "ארה\"ב (ארצות הברית)",
+    "איראן",
+    "סין",
+    "דונלד טראמפ",
+    "בינימין נתניהו"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 25,
+    "c": 50,
+    "r": 25,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-b84b-dec4-a3a3-bd5bf1fe0000/02/96/02d1dc2f4c20bef18eb6c6583a10/114636.jpg?precrop=2400,1395,x0,y100&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-27/ty-article/.premium/000001a2-b84b-dec4-a3a3-bd5bf1fe0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "דו\"ח סודי: חיל האוויר האמריקאי יצא לא מוכן למלחמה מול איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-27/ty-article/.premium/000001a2-b84b-dec4-a3a3-bd5bf1fe0000",
+      "author": "ניו יורק טיימס",
+      "published": "2026-12-27T17:00:08+00:00",
+      "angle": "הכתבה מתמקדת בהשלכות של הכשלים על היכולות הצבאיות האמריקניות מול סין ומציינת את ההערכה בחסר שנעשתה לגבי כמות החימוש.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "דוח סודי חושף: צבא ארה\"ב לא היה ערוך למלחמה באיראן - ועלול לשלם בעימות מול סין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/secret-report-us-military-unprepared-iran-war",
+      "author": "i24NEWS",
+      "published": "2026-12-27T16:35:50+00:00",
+      "angle": "הכתבה מציינת את הכשלים בתכנון ובניהול המבצע ומתמקדת בשימוש בכמויות תחמושת גבוהות מהצפוי.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דו\"ח סודי: חיל האוויר האמריקני לא היה מוכן למלחמה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyUFE1S3o1dVU4YTVDazBDTzRMYXYxS1dwS1pTb2Y1TGxSMVF0N08wMktYYUEzSU0wRXZCWWI1b2hId3lfUFRQZGhyNHZwemNXZjdJZHdLXy0yQ3BFYXJKbVRrNnRBeTVhZ09ySTQweXM?oc=5",
+      "author": "",
+      "published": "2026-12-27T16:28:46+00:00",
+      "angle": "הכתבה מתמקדת בכשלים בתכנון ובמוכנות הצבא האמריקני.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הפחד הגדול של אמריקה נחשף: חיל האוויר לא היה מוכן למלחמה באיראן | הדו\"ח הסודי נחשף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/us-air-force-unprepared-iran-war-report",
+      "author": "כיכר השבת",
+      "published": "2026-12-27T18:39:34+00:00",
+      "angle": "הכתבה מתמקדת בניגוד בין ממצאי הדוח לבין הצהרות הבית הלבן והפנטוגון.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T10:47",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T10:49",
+  "auto": true
+}

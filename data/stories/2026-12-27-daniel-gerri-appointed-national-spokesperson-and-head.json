@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 58,
-    "r": 25,
+    "l": 15,
+    "c": 54,
+    "r": 31,
     "count": {
       "left": 2,
       "center": 7,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -168,6 +168,17 @@
       "published": "2026-12-27T16:58:36+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "עוד מקורב: איזנקוט ממנה את דניאל הגרי לתפקיד בכיר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020128-עוד-מקורב-איזנקוט-ממנה-את-דניאל-הגרי",
+      "author": "",
+      "published": "2026-12-27T16:56:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -177,6 +188,6 @@
   },
   "published_at": "2026-12-28T06:20",
   "auto": true,
-  "updated_at": "2026-12-28T06:39",
-  "backfilled_at": "2026-12-28T06:39"
+  "updated_at": "2026-12-28T10:40",
+  "backfilled_at": "2026-12-28T10:40"
 }

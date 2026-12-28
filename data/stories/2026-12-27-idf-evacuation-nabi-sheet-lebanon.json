@@ -23,13 +23,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 19,
-    "c": 37,
-    "r": 44,
+    "l": 20,
+    "c": 30,
+    "r": 50,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 6,
-      "right": 7
+      "right": 10
     }
   },
   "image": {
@@ -213,6 +213,50 @@
       "published": "2026-12-27T10:53:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי החיסול: צה\"ל בגלי תקיפות בבקעת הלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020070-אחרי-החיסול-צהל-בגלי-תקיפות-בבקעת-הלבנון",
+      "author": "",
+      "published": "2026-12-27T10:00:33+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "צה״ל תוקף תשתית חיזבאללה בבקעת הלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715303/",
+      "author": "",
+      "published": "2026-12-27T08:01:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "ישראל מגבירה את הלחץ על חיזבאללה: עשרות תקיפות בבקעת הלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmVk9ibGJVcEl0R3NOZVgwRTVSU0VHd0lxZU5wS1JBUmtXZGI2M05sYmU3d2lPUlhPMnBveHNRWXU1TTBzUzRhaFlMYkhaQ1J2c0llYUp3RTQtS2NyTkVPMUlxRzVoVU01",
+      "author": "",
+      "published": "2026-12-27T14:10:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "מגזה עד לבנון: המבצעים הצבאיים של ישראל בתקופת ממשלת איזנקוט",
+      "title_orig": "From Gaza to Lebanon: Israel's military operations under Eisenkot's government",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-919537",
+      "author": "",
+      "published": "2026-12-27T23:36:39+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -222,6 +266,6 @@
   },
   "published_at": "2026-12-27T10:44",
   "auto": true,
-  "updated_at": "2026-12-28T06:39",
-  "backfilled_at": "2026-12-28T06:39"
+  "updated_at": "2026-12-28T10:40",
+  "backfilled_at": "2026-12-28T10:40"
 }

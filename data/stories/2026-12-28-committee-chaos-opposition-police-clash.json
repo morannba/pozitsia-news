@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-28-committee-chaos-opposition-police-clash",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T10:45",
+  "title": "מהומה בוועדה לביטחון לאומי: עימות בין נציגי האופוזיציה למשטרה",
+  "tag": "פוליטי · כנסת",
+  "arena": "ישראל",
+  "summary_center": "במהלך דיון בוועדה לביטחון לאומי התפתח עימות בין חברי הכנסת מהאופוזיציה לנציגי המשטרה, שהסתיים בהדחת חלקם. 149 שוטרים ו-193 אזרחים נפצעו במהלך הפגנות הימין בשלושת השבועות האחרונים.",
+  "summary_left": "",
+  "summary_right": "העימות בוועדה הוצג כניסיון של נציגי האופוזיציה להפנות שאלות לנציגי המשטרה בנוגע לאלימות כלפי מפגינים, וכלל טענה כי השוטרים פעלו באופן פרלמנטרי.",
+  "summary_center_frame": "הדיווח מתמקד בעיקר בהדחת חברי הכנסת מהדיון והצגת הנתונים על הפצועים.",
+  "common": "כלל המקורות מדווחות על עימות בוועדה לביטחון לאומי שהוביל להדחת חברי כנסת מהאופוזיציה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "כנסת ישראל",
+    "וועדת ביטחון לאומי",
+    "איתמר בן גביר",
+    "מירב כהן",
+    "יאיר לפיד",
+    "אריה דרעי"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/28/5283e700-0297-11f2-9c69-855230299571__h3491_w5236.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/ben-gvir-removed-committee-hearing-protests"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "מהומה בדיוני הוועדה על ההפגנות: בן גביר הוצא מהדיון; ההצעה נגד הורי הקטינים שמתפרעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/ben-gvir-removed-committee-hearing-protests",
+      "author": "i24NEWS",
+      "published": "2026-12-28T07:54:24+00:00",
+      "angle": "i24NEWS מציג את האירוע תוך הצגת נתונים על פצועים בהפגנות.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "מהומה בוועדה: חברי כנסת מהאופוזיציה הוצאו מהדיון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148219",
+      "author": "",
+      "published": "2026-12-28T08:04:58+00:00",
+      "angle": "ערוץ 7 מתמקד בתקיפה לכאורה של המשטרה נגד מפגינים ומציג את התנהלות הווכמה כסתימת פיות.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מהומה בוועדה לביטחון לאומי: ח\"כים מהימין הוצאו מהדיון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22155417",
+      "author": "כתבי היום",
+      "published": "2026-12-28T07:35:14+00:00",
+      "angle": "ישראל היום מתמקד בהדחת נציגי האופוזיציה ומצטטת אמירות של בן גביר ודרעי.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T10:45",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T10:49",
+  "auto": true
+}
