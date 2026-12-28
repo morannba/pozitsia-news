@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-28-noyman-appointed-head-personnel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T14:50",
+  "title": "מינוי האלוף דן נוימן לראש אכ”א, ודדו בר כליפא למפקד פיקוד מרכז",
+  "tag": "צבא · מינויים",
+  "arena": "ישראל",
+  "summary_center": "שר הביטחון אביגדור ליברמן אישרה את המלצת הרמטכל אייל זמיר למנות את האלוף דן נוימן לראש אגף כוח אדם (אכא). במקביל, ימונה האלוף דדו בר-כליפא כמפקד פיקוד מרכז ויחליף את האלוף אבי בלוט.",
+  "summary_left": "הכתבות מציינות כי המינויים הם חלק מסבב מינויים רחבים יותר בצבא.",
+  "summary_right": "",
+  "summary_center_frame": "הכתבות מציינות כי המינויים הם השלמה לסאגת מינוי שהחלה באוגוסט האחרון, אז אושר המינוי של בר-כליפא לתפקיד מפקד פיקוד מרכז.",
+  "common": "כל הדיווחים מסכימים ששר הביטחון אישרה את המלצת הרמטכ\"ל למנות את האלוף דן נוימן לראש אגף כוח אדם, ואת מינויו של בר-כליפא כמפקד פיקוד מרכז.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אביגדור ליברמן",
+    "דן נוימן",
+    "דדו בר כליפא",
+    "אייל זמיר",
+    "צה\"ל",
+    "פיקוד המרכז"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 14,
+    "c": 57,
+    "r": 29,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/dan-688x387.jpeg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/715536/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "אושר מינוי האלוף דן נוימן לראש אכ\"א; אלוף דדו בר כליפא ייכנס לתפקיד מפקד פיקוד המרכז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715536/",
+      "author": "",
+      "published": "2026-12-28T08:53:28+00:00",
+      "angle": "הכתבה מתמקדת בהשלמת תהליך מינוי שהתחיל לפני מספר חודשים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "אין שינוי בתוכנית: זה אלוף פיקוד המרכז הבא, שיחליף את הקצין שכ\"ץ הדיח בשידור חי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bk8nfiyfxe",
+      "author": "",
+      "published": "2026-12-28T09:28:37+00:00",
+      "angle": "הכתבה מציינת את הרקע לסערת ההדחה הקודמת של קצין אחר.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "ברקע אירועי הפשיעה הלאומנית: אלוף דדו בר כליפא ימונה למפקד פיקוד מרכז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/bar-kalifa-replace-bluth-central-command",
+      "author": "i24NEWS",
+      "published": "2026-12-28T09:00:57+00:00",
+      "angle": "הכתבה מציינת את הרקע לאירועי הפשיעה הלאומית",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל: ליברמן אישר את מינוי אלוף דן נוימן לראש אכ\"א",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGFHaHVWOGh2NXlzc09nMTJrdGt6VDZKZUtvRnpIMjYwZHRpcDBTMFJlX0RVTzAyVU9wZTNXd3ZzclVOd3ZOQmF4VE9vN21uSEtWWWRCRUs0NkZXdXlDMjBJeWlBTkpBQXhacV9uMXFIRTJ2TXpmS0UwS0dsb0Jic293?oc=5",
+      "author": "",
+      "published": "2026-12-28T08:53:20+00:00",
+      "angle": "הכתבה מציגה את המינויים כאקט של שר הביטחון.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "שר הביטחון אישר את מינוי האלוף דן נוימן לתפקיד ראש אכ\"א",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403162",
+      "author": "",
+      "published": "2026-12-28T08:49:41+00:00",
+      "angle": "הכתבה מציגה את המינויים כחלק מסבב רחב יותר.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "ליברמן אישר את המלצת הרמטכ\"ל: זה האלוף שייכנס לנעלי בר כליפא באכ\"א",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-neuman-manpower-bar-kalifa-central-command",
+      "author": "כיכר השבת",
+      "published": "2026-12-28T08:54:27+00:00",
+      "angle": "הכתבה מציינת שהמינויים הם סיום לסאגת המינוי.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "ליברמן אישר תפקיד לשני אלופים במטכ\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020188-ליברמן-אישר-בר-כליפא-ייכנס-לתפקיד",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-28T08:44:32+00:00",
+      "angle": "הכתבה מתמקדת בסבב מינויים משמעותי במטה הכללי.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T14:51",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T14:55",
+  "auto": true
+}

@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
+    "l": 17,
     "c": 50,
-    "r": 25,
+    "r": 33,
     "count": {
       "left": 1,
-      "center": 2,
-      "right": 1
+      "center": 3,
+      "right": 2
     }
   },
   "image": {
@@ -81,6 +81,28 @@
       "published": "2026-12-27T18:39:34+00:00",
       "angle": "הכתבה מתמקדת בניגוד בין ממצאי הדוח לבין הצהרות הבית הלבן והפנטוגון.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "תחקיר פנימי חושף: חיל האוויר האמריקני הגיע לא מוכן למלחמה עם איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22153116",
+      "author": "",
+      "published": "2026-12-27T17:01:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "דוח סודי חושף את כשלי ארה\"ב במלחמה באיראן: \"לא ערוכים לעימות מול סין\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/s1ze22rzml",
+      "author": "",
+      "published": "2026-12-27T18:13:40+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-28T10:49",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T14:42",
+  "backfilled_at": "2026-12-28T14:42"
 }

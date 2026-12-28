@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 37,
+    "l": 15,
+    "c": 47,
     "r": 38,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 6,
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,61 @@
       "published": "2026-12-28T07:11:19+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "טראמפ הודיע שארה\"ב תקפה בקובה: \"כל הנשקים שלהם הושמדו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XRWRQT2F0QzZ2MVFZa2xlamYxbnpFcExuSDBudGxINUpyS3E3NnJTak1JSXp6REI2VnJ3dExhem5rVUtjdWkyYTRzYms4UFNYMUFXX2tCRE1hNUdsMDZqUw",
+      "author": "",
+      "published": "2026-12-28T07:13:33+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "טראמפ: \"ארה\"ב תקפה בקובה - אם תגיב, תספוג מתקפה חזקה הרבה יותר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22154900",
+      "author": "",
+      "published": "2026-12-28T06:48:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "טראמפ: פתחנו במתקפה על קובה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMbzI3MnloS0N6Q2hpV05VeE1uLXlxanRPMEdoYTRJX2NKM0p4MndBS0VCMWZ2RXJrNzV2bWtUc05vMTBKYmVhbEIxNjVoQ3VFWGs0VjZoNUNPYXdneU1Rb0Zhc1JaZw",
+      "author": "",
+      "published": "2026-12-28T07:21:51+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "טראמפ אחרי התקיפה בקובה: 32 פצצות הוטלו - \"כל פצצה פגעה במטרה שלה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FWlp4YUlUMmcxbjBITnZQc2oyYzhINlJTVHBIbFp1bXN3OUlyRU96MmZZUmpfR1RLQTd0dU9HWGhoSWhMSEZkb05hSQ",
+      "author": "",
+      "published": "2026-12-28T09:32:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "ארה״ב תקפה בקובה: ״כדי לחסל את תוכנית הרחפנים והטילים״",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HRlZGaUdmSUhUaHlvblh2WG4tbGtES1pKclQxWDlvUG9wTFdvOUFYOXNnVFF1WnAtcEtSMUxfZENQTkFkZkFuTFMxSGQ0akZ1b2xXSG8zbmlXUHpYMnhZT2hfc19RWFE4",
+      "author": "",
+      "published": "2026-12-28T07:18:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +188,7 @@
     "open": 0
   },
   "published_at": "2026-12-28T10:49",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-28T14:42",
+  "backfilled_at": "2026-12-28T14:42"
 }

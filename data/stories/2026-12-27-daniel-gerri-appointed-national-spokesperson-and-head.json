@@ -22,13 +22,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 15,
-    "c": 54,
-    "r": 31,
+    "l": 14,
+    "c": 50,
+    "r": 36,
     "count": {
       "left": 2,
       "center": 7,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -179,6 +179,17 @@
       "published": "2026-12-27T16:56:11+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "המטכ\"ל של איזנקוט מתכנס מחדש: דניאל הגרי חוזר לתפקיד ציבורי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fYVdfSlNZbl9Ra0xjRnhTNDczZUpBZDlGSXIxMDhlQnhXTzU4MDBfVkx6VHhsdV9BVW5YMmJUWEhjdjJWWVJtVkdUSS1ndjc5TmNzbXZxMkNNS1Z5cEdSVXBqWmdDT3NGc1E",
+      "author": "",
+      "published": "2026-12-27T15:23:02+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -188,6 +199,6 @@
   },
   "published_at": "2026-12-28T06:20",
   "auto": true,
-  "updated_at": "2026-12-28T10:40",
-  "backfilled_at": "2026-12-28T10:40"
+  "updated_at": "2026-12-28T14:42",
+  "backfilled_at": "2026-12-28T14:42"
 }

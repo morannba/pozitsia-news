@@ -23,12 +23,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 20,
-    "c": 30,
-    "r": 50,
+    "l": 19,
+    "c": 33,
+    "r": 48,
     "count": {
       "left": 4,
-      "center": 6,
+      "center": 7,
       "right": 10
     }
   },
@@ -257,6 +257,17 @@
       "published": "2026-12-27T23:36:39+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "לבנון לא תישאר בתפקיד בני ערובה של חיזבאללה או ישראל",
+      "title_orig": "Lebanon must not be held hostage by Hezbollah or Israel",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2J6a0g3NW8zSG9WcVpyNnpubVhWMkpudUV4eHFVejZRRE0xN2pDelUzVldpZ1IySTZuc0taSW1YY1gxNFVUVHFwN3dQWFgyNlJ5d1RjVFNQcVlMMmV6RFQ3VnJRT1lYNjVwUjlnemtNOHRfX29kVlYtRmxYRkdOc3huVlJnbFZhQjZBX0dzN05vWVdGQXhKRg",
+      "author": "",
+      "published": "2026-12-28T03:14:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -266,6 +277,6 @@
   },
   "published_at": "2026-12-27T10:44",
   "auto": true,
-  "updated_at": "2026-12-28T10:40",
-  "backfilled_at": "2026-12-28T10:40"
+  "updated_at": "2026-12-28T14:42",
+  "backfilled_at": "2026-12-28T14:42"
 }

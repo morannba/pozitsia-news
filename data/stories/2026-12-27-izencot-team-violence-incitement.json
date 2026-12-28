@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 17,
-    "c": 50,
-    "r": 33,
+    "l": 9,
+    "c": 46,
+    "r": 45,
     "count": {
       "left": 1,
-      "center": 3,
-      "right": 2
+      "center": 5,
+      "right": 5
     }
   },
   "image": {
@@ -103,6 +103,61 @@
       "published": "2026-12-27T04:25:20+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "הצוות הבין-משרדי שיטפל באלימות ובהסתה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92Y1pISGpnRTFLYXdMSHF1YWNnMW1kaTJxVV9DdVo0U25YNThEWkxrUXNVV3U1eXpyY0d3cE1KaE9kNWxvTG1IQlZhd2c",
+      "author": "",
+      "published": "2026-12-28T08:09:07+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "איזנקוט מזהיר: אפס סובלנות לאלימות בהפגנות נגד הממשלה",
+      "title_orig": "Eisenkot vows zero tolerance for violence following anti-government protests",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/eisenkot-vows-zero-tolerance-for-violence-following-anti-government-protests",
+      "author": "",
+      "published": "2026-12-27T10:58:44+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "sky",
+      "title": "ראש הממשלה הישראלי מזהיר מפני 'הסתה מסוכנת' בעקבות פציעתם של לפחות 74 בהפגנות.",
+      "title_orig": "Israeli PM warns against 'dangerous incitement' as at least 74 injured in protests",
+      "lang": "en",
+      "link": "https://news.sky.com/story/at-least-74-injured-as-pro-netanyahu-protesters-clash-with-israeli-police-13627765",
+      "author": "",
+      "published": "2026-12-26T23:42:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איזנקוט מזהיר מאלימות והסתה: \"סכנה לעתיד המשותף של כולנו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBY3hGVUFQaGlDRXNLVVNjZXo1U1NPQzZTQWU1eEdKd1BuSHhFUkV2Y0FEdE1LeXB0Rm9PSVE1OWRvNjRTNzBwTzc3QQ",
+      "author": "",
+      "published": "2026-12-27T09:40:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "איזנקוט בפתח ישיבת הממשלה: \"נהיה חסרי סבלנות כלפי אלימות בהפגנות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148009",
+      "author": "",
+      "published": "2026-12-27T07:45:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -120,6 +175,6 @@
   },
   "published_at": "2026-12-28T06:50",
   "auto": true,
-  "updated_at": "2026-12-28T10:40",
-  "backfilled_at": "2026-12-28T10:40"
+  "updated_at": "2026-12-28T14:42",
+  "backfilled_at": "2026-12-28T14:42"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 22,
-    "c": 11,
-    "r": 67,
+    "l": 20,
+    "c": 20,
+    "r": 60,
     "count": {
       "left": 2,
-      "center": 1,
+      "center": 2,
       "right": 6
     }
   },
@@ -136,6 +136,17 @@
       "published": "2026-12-28T07:45:57+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "מכתב סודי של טראמפ לאיראן: טהראן דוחה הצעה לשיח ישיר כדי למנוע חידוש מלחמה",
+      "title_orig": "Trump's secret letter to Iran: Tehran rejects offer for direct talks to avert renewed war",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGwzYVBERTRBeGZFaHBvMzBnajRTMWN3NEJGU3dhc0RZZ2drOE1ONlJFUEVwemsxYW1RaXpUNWgtcVBKLVNjZTV3dXFPRTVuRGFvTXNmdWxDb3BXV01nT1RaZld0VkpNQkN6WTVJZmMzQXJwSHh2WFUxY0ExYnd3UnBkS1hsYVBGdDgxN2NWVVdPQ2ZjZnc4XzVNenAyYXg2LW1hVWNXWGE3RzNTQ0gzS2JnWXdTV3lTUmk2NUtILTVoVDM2WWZPcHJVU3U4ZUZSX0w5bzAtMHE",
+      "author": "",
+      "published": "2026-12-28T05:16:19+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +156,6 @@
   },
   "published_at": "2026-12-28T06:20",
   "auto": true,
-  "updated_at": "2026-12-28T10:40",
-  "backfilled_at": "2026-12-28T10:40"
+  "updated_at": "2026-12-28T14:42",
+  "backfilled_at": "2026-12-28T14:42"
 }

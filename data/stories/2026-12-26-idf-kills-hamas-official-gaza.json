@@ -23,11 +23,11 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 19,
-    "c": 25,
-    "r": 56,
+    "l": 24,
+    "c": 23,
+    "r": 53,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 4,
       "right": 9
     }
@@ -213,6 +213,17 @@
       "published": "2026-12-24T20:13:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "חקירת צה\"ל העלתה: חיילים ישראליים הרגו חייל שלהם בעזה",
+      "title_orig": "Israeli army probe finds it killed its own soldier in Gaza",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXNDeTRndXBEWXVsak52d205eDN3X1VJc3htQnlKNEtvVlJIZzhkN3BDbVNuQ2dXMVlvZ2FKVE05TWlwQXZkWU1QU2h3OUppTWF5QWdkQmFJdTVSQVFpRnZMa2ZxMnJaaUZucUJpdnNzZERNMDZSNXhkUTRHdE15ckpzblY5b2lpTlBhMWRjMWNTRWIwX0NxRUwtSzlfVjZBZEHSAacBQVVfeXFMT0NpTGpWVXRkeFUtdEp1R2tGZHNwQmZyZ3BaLUNqY3ktbEhNTG1ybkpQMjFiQWFtUFFkQk1jWEJadjV6Z1VkdDNTZC16dkRIX0dqazVvcEU1MUFhZVAwdnRTTU5CUDZLLWhPMHNCaUhTaGYxQ2taNFVvUTBaV1pPTDhJbHpMZU81VThUeENONzUzVlhhMmVVVmFmdmVqeTFRbFVTamZXREk",
+      "author": "",
+      "published": "2026-12-25T10:03:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -222,6 +233,6 @@
   },
   "published_at": "2026-12-26T22:54",
   "auto": true,
-  "updated_at": "2026-12-28T10:41",
-  "backfilled_at": "2026-12-28T10:41"
+  "updated_at": "2026-12-28T14:42",
+  "backfilled_at": "2026-12-28T14:42"
 }

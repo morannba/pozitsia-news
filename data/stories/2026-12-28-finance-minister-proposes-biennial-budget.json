@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-28-finance-minister-proposes-biennial-budget",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-28T14:54",
+  "title": "שרת האוצר מתכננת להביא לאישור הממשלה תקציב דו שנתי",
+  "tag": "כלכלה · ממשל",
+  "arena": "ישראל",
+  "summary_center": "לירן אבישר בן חורין, שרת האוצר, הודיעה כי בכוונתה להביא לאישור הממשלה תקציב דו-שנתי לשנים 2027–2028. התקציב ילווה בחוק הסדרים הכולל רפורמות לעידוד הצמיחה ולהפחתת יוקר המחיה, וצפויה להכריע אילו רפורמות ייכללו בחוק בימים הקרובים.",
+  "summary_left": "",
+  "summary_right": "השרה אבישר בן חורין אמרה כי התקציב החדש יתחשב באתגרי תקציב הביטחון המתמשכים ובבור התקציבי החמור, וכי היא מתכוונת לתגמל ולהקל על הציבור העובד והמשרת.",
+  "summary_center_frame": "השרה אבישר בן חורין ציינה כי המטרה בתקציב החדש היא לבצע מהלכים ארוכי טווח בכלכלה הישראלית, להבטיח את יציבות הממשלה והמשק.",
+  "common": "כל המקורות מדווחים על כוונת שרת האוצר לקידום תקציב דו-שנתי לשנים 2027–2028, לצד חוק הסדרים הכולל רפורמות כלכליות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "לירן אבישר בן חורין",
+    "משרד האוצר",
+    "הממשלה",
+    "ישראל",
+    "חוק הסדרים"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 12,
+    "c": 38,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1181327",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1403208"
+  },
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "שרת האוצר אבישר בן חורין: מתכוונת להביא לאישור הממשלה תקציב דו־שנתי - חדשות - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbFV6dTV1ZDBpT3c2UjNra3lsYjlsazcycE40VmQtaFA0TXJ2WVZvMmdjMzY4QmFUT2p5bXRSMktlZzFJaXRYTTJGQnUyQXI1d3pkaHJWdkhYRmdzbkxYVnBqWFpWWjY3S2NOVmdBRVY4UHN0b09MN2NSUFk2ZGd2ZEl3NlZ5ak13ZmlRbHVtMVRQRG8?oc=5",
+      "author": "",
+      "published": "2026-12-28T10:19:00+00:00",
+      "angle": "הכתבה מתמקדת בהודעת השרה על התקציב הדו-שנתי ועל הרפורמות הצפויות בחוק ההסדרים.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שרת האוצר אבישר בן חורין: \"נקדם תקציב דו-שנתי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRGtvYUdOQ1d0RHNXR1M2eExVYlF1X19ZcDZZOG1GY2xHY05QUmxtV1V6a0doaDhFWThNQjRiV2xzNUdVczgxVmNKQXpFa3FkNV91LWM2Sm1FLS1nYXJjVkRKQkc3Z0NHb0JBTEVybmw0c0pELUFJOG9aNXVzRWxYN3ln?oc=5",
+      "author": "",
+      "published": "2026-12-28T10:26:19+00:00",
+      "angle": "הכתבה מדווחת על ההחלטה לקדם תקציב דו-שנתי ומתייחסת גם לאתגרים הכלכליים העומדים בפני הממשלה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "שרת האוצר הודיעה רשמית: \"החלטנו לקדם תקציב דו-שנתי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxeGNPRW9pamtBY29vRHNDcDZOZVIxcU1heW1RODhpbFluWGRYei1BT1ZWZFdITW5wYmJheVZPaTdVeUV3RGhULWlOZ3BWQVdhWUUwMUx0Z09Cc01RV3F6ZjJoamt4czQ?oc=5",
+      "author": "",
+      "published": "2026-12-28T10:25:41+00:00",
+      "angle": "הכתבה מתמקדת בהודעה של השרה על התקציב הדו שנתי ועל הרפורמות הצפויות בחוק ההסדרים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "שרת האוצר לירן אבישר בן חורין הודיעה: אביא תקציב דו-שנתי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403208",
+      "author": "",
+      "published": "2026-12-28T10:18:28+00:00",
+      "angle": "הכתבה מדווחת על הודעת השרה בנוגע לתקציב הדו שנתי ומתייחסת גם לדיונים המתקיימים במשרד האוצר.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "שרת האוצר הודיעה: נקדם תקציב דו-שנתי לשנים 2027-2028",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2795844/",
+      "author": "מערכת JDN",
+      "published": "2026-12-28T10:59:16+00:00",
+      "angle": "הכתבה מתמקדת בהודעת השרה על התקציב הדו שנתי ועל הרפורמות הצפויות בחוק ההסדרים. כמו כן מציינת את החשיבות של תגמול הציבור העובד.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "שרת האוצר הודיעה: בכוונתי לקדם תקציב מדינה דו־שנתי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22157237",
+      "author": "ניצן כהן",
+      "published": "2026-12-28T10:32:13+00:00",
+      "angle": "הכתבה מתמקדת בהודעת השרה על התקציב הדו שנתי ועל הרפורמות הצפויות בחוק ההסדרים. כמו כן מציינת את החשיבות של תגמול הציבור העובד.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "שרת האוצר הכריזה: נעביר תקציב דו שנתי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020212-שרת-האוצר-הכריזה-נעביר-תקציב-דו-שנתי",
+      "author": "אריה יואלי",
+      "published": "2026-12-28T10:20:49+00:00",
+      "angle": "הכתבה מתמקדת בהודעת השרה על התקציב הדו שנתי ועל הרפורמות הצפויות בחוק ההסדרים.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איזנקוט הכריע: הממשלה תנסה להעביר תקציב דו-שנתי עד ערב פסח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xR09DVEdvaGlQS1hMbHpnUTBWT3labXI3RGRUUHBaRWRPSzh3TmVaNm03TVJuT3lXdWRhRWpTZ0lSMHoyUG9yZDc5Yw?oc=5",
+      "author": "",
+      "published": "2026-12-27T19:26:00+00:00",
+      "angle": "הכתבה מתמקדת בהודעת השרה על התקציב הדו שנתי ועל הרפורמות הצפויות בחוק ההסדרים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-28T14:55",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-28T14:55",
+  "auto": true
+}
