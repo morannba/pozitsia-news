@@ -23,12 +23,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 26,
-    "c": 31,
-    "r": 43,
+    "l": 25,
+    "c": 33,
+    "r": 42,
     "count": {
       "left": 6,
-      "center": 7,
+      "center": 8,
       "right": 10
     }
   },
@@ -290,6 +290,17 @@
       "published": "2026-12-28T14:39:28+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "בהלוויית הרמטכ”ל: חיזבאללה מאיים על ישראל ומאשים את ממשלת לבנון בשיתוף פעולה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383968020",
+      "author": "",
+      "published": "2026-12-27T13:31:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -299,6 +310,6 @@
   },
   "published_at": "2026-12-27T10:44",
   "auto": true,
-  "updated_at": "2026-12-28T22:39",
-  "backfilled_at": "2026-12-28T22:39"
+  "updated_at": "2026-12-29T09:08",
+  "backfilled_at": "2026-12-29T09:08"
 }

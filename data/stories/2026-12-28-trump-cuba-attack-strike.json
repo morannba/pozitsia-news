@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 35,
-    "r": 48,
+    "l": 15,
+    "c": 33,
+    "r": 52,
     "count": {
       "left": 4,
-      "center": 8,
-      "right": 11
+      "center": 9,
+      "right": 14
     }
   },
   "image": {
@@ -290,6 +290,50 @@
       "published": "2026-12-28T12:01:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "wsj",
+      "title": "טראמפ מכנה תקיפה בקובה 'שלב ראשון' - גורמים מטילים ספק בשימוש במזל\"טים",
+      "title_orig": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+      "lang": "en",
+      "link": "https://www.wsj.com/world/trump-calls-cuba-strike-phase-one-as-officials-question-the-drone-rationale-1ccc78e8",
+      "author": "",
+      "published": "2026-12-28T23:14:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "תקיפות קובה מזהירות את רוסיה, סין ואיראן – טראמפ מחייה דוקטרינת מונרו",
+      "title_orig": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+      "author": "",
+      "published": "2026-12-28T20:52:52+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "ממשל טראמפ מתאר איום דומה באמצעות מזל\"טים אך מכחיש קשר ישיר בין קובה לאיראן",
+      "title_orig": "Trump admin describes similar drone threat but no direct link between Cuba, Iran",
+      "lang": "en",
+      "link": "https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran",
+      "author": "",
+      "published": "2026-12-28T22:47:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ניתוח: התקיפה הקובנית של טראמפ – הזדמנות וסיכון לישראל",
+      "title_orig": "Why Trump's Cuba offensive is both an opportunity and a risk for Israel - analysis",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615",
+      "author": "",
+      "published": "2026-12-28T18:02:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -299,6 +343,6 @@
   },
   "published_at": "2026-12-28T10:49",
   "auto": true,
-  "updated_at": "2026-12-28T22:39",
-  "backfilled_at": "2026-12-28T22:39"
+  "updated_at": "2026-12-29T09:07",
+  "backfilled_at": "2026-12-29T09:07"
 }

@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-29-gaza-health-ministry-death-toll",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T09:13",
+  "title": "משרד הבריאות בעזה: 75 אלף הרוגים מאז תחילת המלחמה",
+  "tag": "סכסוך · עזה",
+  "arena": "עזה",
+  "summary_center": "משרד הבריאות בעזה דיווח כי מניין ההרוגים ברצועה מאז ה־7 באוקטובר 2023 עומד על 75 אלף. לפי הנתונים, 1,128 תינוקות נהרגו מתחת לגיל שנה ו-47% מההרוגים הם נשים וילדים.",
+  "summary_left": "משרד הבריאות בעזה דיווח על מותו של אנואר אבו ריאלה, אח בבית החולים שיפא, שנפגע מירי צה\"ל באזור א-סודאניה שממערב לעיר עזה.",
+  "summary_right": "Israel National News ו'ערוץ 7' מתארים את משרד הבריאות בעזה כמשרד הנתון לשליטת ארגון הטרור חמאס, או שנשלט על ידי החמאס.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים כי משרד הבריאות בעזה טוען שמניין ההרוגים ברצועה עומד על 75 אלף.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חמאס",
+    "עזה",
+    "משרד הבריאות",
+    "אנואר אבו ריאלה",
+    "שיפא",
+    "צה\"ל"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 33,
+    "c": 0,
+    "r": 67,
+    "count": {
+      "left": 1,
+      "center": 0,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-bc0e-dc6a-adf7-fe0e6b0f0000/f5/bd/a068258b4cd894810ac8949c4a85/589575-2.jpg?precrop=2400,1395,x0,y99&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bc0e-dc6a-adf7-fe0e6b0f0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "משרד הבריאות בעזה הודיע כי מאז 7 באוקטובר נהרגו 75 אלף בני אדם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bc0e-dc6a-adf7-fe0e6b0f0000",
+      "author": "ניר חסון",
+      "published": "2026-12-28T16:01:24+00:00",
+      "angle": "הכתבה מתמקדת במספר ההרוגים ונתונים דמוגרפיים.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "משרד הבריאות של חמאס טוען: 75 אלף הרוגים ברצועת עזה מאז תחילת המלחמה",
+      "title_orig": "Hamas health ministry claims 75,000 killed in Gaza since start of war",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701821",
+      "author": "",
+      "published": "2026-12-29T04:02:33+00:00",
+      "angle": "הכתבה מדגישה את השליטה של חמאס במשרד הבריאות.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "משרד הבריאות של חמאס טוען: 75 אלף פלסטינים נהרגו בעזה מתחילת המלחמה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148385",
+      "author": "",
+      "published": "2026-12-29T01:42:16+00:00",
+      "angle": "הכתבה מדגישה את השליטה של חמאס במשרד הבריאות.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T09:13",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-29T09:14",
+  "auto": true
+}

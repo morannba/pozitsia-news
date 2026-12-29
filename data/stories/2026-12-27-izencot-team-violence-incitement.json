@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 13,
-    "c": 40,
-    "r": 47,
+    "l": 12,
+    "c": 44,
+    "r": 44,
     "count": {
       "left": 2,
-      "center": 6,
+      "center": 7,
       "right": 7
     }
   },
@@ -202,6 +202,17 @@
       "published": "2026-12-27T08:01:14+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "wapo",
+      "title": "איזנקוט מבטיח 'יד קשה' בעקבות מחאות אלימות נגד הממשלה || המחאה השבועית השלישית נגד ממשלת איזנקוט הסתיימה בוונדליזם בעימותים עם משטרה ואזרחים.",
+      "title_orig": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
+      "lang": "en",
+      "link": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+      "author": "",
+      "published": "2026-12-27T19:00:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -219,6 +230,6 @@
   },
   "published_at": "2026-12-28T06:50",
   "auto": true,
-  "updated_at": "2026-12-28T22:39",
-  "backfilled_at": "2026-12-28T22:39"
+  "updated_at": "2026-12-29T09:08",
+  "backfilled_at": "2026-12-29T09:08"
 }

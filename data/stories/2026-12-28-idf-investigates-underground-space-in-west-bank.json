@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -81,6 +81,28 @@
       "published": "2026-12-28T18:01:11+00:00",
       "angle": "ישראל היום מתאר את האירוע כחשיפה של חלל תת-קרקעי על ידי כוחות הביטחון.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "עשרות שנים מתחת לאדמה: החלל התת-קרקעי שהתגלה בכפר הפלסטיני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uaF9VQm1SMW5HbWgxdTQwRDZhS21qSDNuem5kS2xXZHpqa2xaWXl4c05uLUFTNWxLWVVyUjBhaUhnaE1sV1Y3N01EWQ",
+      "author": "",
+      "published": "2026-12-28T18:07:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "כוחות הביטחון הישראליים חוקרים חפירה תת-קרקעית מתחת לבית בכפר בשומרון",
+      "title_orig": "Israeli security forces investigate underground excavation beneath home in Samaria village",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/israeli-security-forces-investigate-underground-excavation-beneath-home-in-samaria-village",
+      "author": "",
+      "published": "2026-12-28T20:05:54+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-28T22:47",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-29T09:07",
+  "backfilled_at": "2026-12-29T09:07"
 }

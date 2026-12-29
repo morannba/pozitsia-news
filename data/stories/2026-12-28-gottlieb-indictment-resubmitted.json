@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 15,
+    "c": 39,
+    "r": 46,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -125,6 +125,61 @@
       "published": "2026-12-28T17:10:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "שוב: היועמ\"שית הגישה כתב אישום נגד טלי גוטליב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020268-שוב-היועמשית-הגישה-כתב-אישום-נגד-טלי",
+      "author": "",
+      "published": "2026-12-28T16:52:32+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "גילתה מידע חסוי: היועמ\"שית שוב הגישה כתב אישום נגד טלי גוטליב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/law/attorney-general-indicts-gotliv-classified-info",
+      "author": "",
+      "published": "2026-12-28T16:52:27+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "היועמ\"שית מנסה שוב: כתב אישום נגד ח\"כ טלי גוטליב בגין פרסום זהות איש שב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wcTZFVDlRVHc0YzEzcmdvdXF6T2puOUtqbjVDdVhRNjNWQUN5X3U4RXV6Sl9TMlVMTndMVkdPM0hqMHBRYzI1cEFFdW92bnNvRVlnN1VXbXBTNzAxX0M0aTlmMA?oc=5",
+      "author": "",
+      "published": "2026-12-28T15:03:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "לאחר שקיבלה חסינות בכנסת הקודמת: היועמ\"שית הגישה מחדש את כתב האישום נגד טלי גוטליב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MaFNvREZkeGh5QmdTWnpZS0NfNUF4bTZDblBaMUx6QXplRW5ZUmlPQ1ZLb29tb09kbkw2Vks2VkxDanRWWmpfb3U2LUVBQWJUTDZPNjdPbWhBb1pUMUJiSkVVd2RnMTQ",
+      "author": "",
+      "published": "2026-12-28T16:50:19+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי פקיעת החסינות: היועמ\"שית מגישה שוב כתב אישום נגד ח\"כ טלי גוטליב, שהשיבה: \"לא תטילי עלי אימה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/tali-gottlieb-indictment-shabak-leak",
+      "author": "",
+      "published": "2026-12-28T16:54:04+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +188,7 @@
     "open": 0
   },
   "published_at": "2026-12-28T22:47",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-29T09:07",
+  "backfilled_at": "2026-12-29T09:07"
 }

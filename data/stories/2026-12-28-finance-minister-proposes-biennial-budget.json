@@ -22,13 +22,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 23,
-    "c": 31,
-    "r": 46,
+    "l": 20,
+    "c": 33,
+    "r": 47,
     "count": {
       "left": 3,
-      "center": 4,
-      "right": 6
+      "center": 5,
+      "right": 7
     }
   },
   "image": {
@@ -179,6 +179,28 @@
       "published": "2026-12-28T13:34:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "שרת האוצר תביא תקציב דו-שנתי - סמוטריץ' מזהיר מהעלאת מע\"מ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02MG9OekJkckFuQ3hVTFp2ekYtcDdTcjZvcmdpcWgtT0NDWlpnLXBISzhJMk9VQmtYenozX2xzWnR5XzEtakF4QXNqLXd0Szd5cUIzVmdrSzdnUHlkZHJ3RXl3?oc=5",
+      "author": "",
+      "published": "2026-12-28T22:04:14+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "מערכת הביטחון כבר החליטה לשרת האוצר מה סדרי העדיפויות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83eUdyUEMwNnJBTTdWbWM3V2ZRZU5nX21MQUJhTlF5T0dRUDRMTlB3NDhvclVnRVo5emo2NzVrTjN0YUJjMmxpZXlsMWhPWjMzeHVSVVNVWDlXRVJQS3pWc3lpS1huSWha",
+      "author": "",
+      "published": "2026-12-28T06:26:32+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -188,6 +210,6 @@
   },
   "published_at": "2026-12-28T14:55",
   "auto": true,
-  "updated_at": "2026-12-28T22:39",
-  "backfilled_at": "2026-12-28T22:39"
+  "updated_at": "2026-12-29T09:07",
+  "backfilled_at": "2026-12-29T09:07"
 }

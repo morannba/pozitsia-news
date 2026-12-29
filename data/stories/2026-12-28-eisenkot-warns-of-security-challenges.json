@@ -23,11 +23,11 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
-      "center": 1,
+      "center": 2,
       "right": 3
     }
   },
@@ -80,6 +80,17 @@
       "published": "2026-12-28T16:06:47+00:00",
       "angle": "Israel National News מתמקדת באזהרה של איזנקוט מפני ניצול חלוקות בחברה הישראלית.",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "רה\"מ: ייתכנו אתגרים ביטחוניים; השסע – נקודת תורפה ונשק לאויב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qd200aGpKc0pmcnBWMmVxZGVUVzhvUTZKaUh6ZVRoekpUOXRoWDRqTmlVb1RRRXkzV0drWll0Mmt5Zk5yblpNSGdwRy1jcm9hTWNYejlybFFLdkhUcm1FdkJfVUZrMXJSTnJ1cnR1SFo",
+      "author": "",
+      "published": "2026-12-28T15:49:38+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +100,6 @@
   },
   "published_at": "2026-12-28T18:46",
   "auto": true,
-  "backfilled_at": "2026-12-28T22:39"
+  "backfilled_at": "2026-12-29T09:07",
+  "updated_at": "2026-12-29T09:07"
 }
