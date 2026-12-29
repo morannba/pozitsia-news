@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 40,
-    "r": 60,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -92,6 +92,17 @@
       "published": "2026-12-29T10:26:31+00:00",
       "angle": "הכתבה מתמקדת בעובדה שהנאשם הוא יהודי שריגל למען איראן.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "חיפש מה העונש, פעל עבור איראן - ונשלח לחמש וחצי שנות מאסר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GV1kydzZwMHFiM0x6SVlKRUczRHlfWHRlakRzWlFSd09yOFFHdlpvd3ZwTDkydTRNZ3FoamthWDJkaFBOSUZuSHpJWQ",
+      "author": "",
+      "published": "2026-12-29T10:45:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -100,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-29T14:45",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-29T18:39",
+  "backfilled_at": "2026-12-29T18:39"
 }

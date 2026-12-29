@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-28-us-cuba-regime-change-attempt",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-29T18:46",
+  "title": "ארה\"ב שוב מנסה להפיל את המשטר בקובה, תוך התמודדות עם כישלונות קודמים",
+  "tag": "בינלאומיים · אמריקה הלטינית",
+  "arena": "ארה\"ב",
+  "summary_center": "דונלד טראמפ משוכנע שארהב תוכל להפיל את המשטר בקובה, לאחר שניסיונות קודמים של נשיאים אמריקאים לא צלחו. ב-2 בדצמבר 1956 הפליגו 82 מהפכנים מקסיקו לקובה, בהנהגתו של פידל קסטרו, שהקים משטר קומוניסטי במרחק 145 קמ מפלורידה.",
+  "summary_left": "הכתבה ב'הארץ' מציינת כי טראמפ נחוש לחצוב לעצמו מקום בספרי ההיסטוריה, גם אם הדבר כרוך במחיר עבור העם הקובני. הכתבה מזכירה ניסיונות קודמים של נשיאים אמריקאיים להפיל את המשטר בקובה אשר כשלו.",
+  "summary_right": "",
+  "summary_center_frame": "הכתבה ב'כאן חדשות' מציגה פרשנות לפיה ארה\"ב רוצה להפיל את המשטר בקובה, אך התקיפה עלולה להעניק לו חבל הצלה.",
+  "common": "כל המקורות מציינים שניסיונות קודמים של נשיאים אמריקאים להפיל את המשטר הקובני לא צלחו.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "פידל קסטרו",
+    "קובה",
+    "ארצות הברית",
+    "מקסיקו",
+    "המהפכה הקובנית"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-bc54-df37-aff6-bff6d6730000/4f/b0/51aaa4b4493aadc959d11e5b7c96/584389.jpg?precrop=2200,1279,x0,y106&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bc54-df37-aff6-bff6d6730000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "נשיאים לפניו כשלו, אבל טראמפ נחוש להפיל את המשטר בקובה. גם אם זה כרוך באמלול אזרחיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bc54-df37-aff6-bff6d6730000",
+      "author": "נתנאל שלומוביץ",
+      "published": "2026-12-28T11:51:53+00:00",
+      "angle": "הכתבה מתמקדת בניסיונות קודמים של נשיאים אמריקאיים להפיל את המשטר בקובה והשאלה האם טראמפ יצליח שם.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ארה\"ב רוצה להפיל את המשטר בקובה, אבל התקיפה עלולה להעניק לו חבל הצלה | פרשנות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BdU80aUpSRmswZHVEbFRpTUtaSC1LbG5Ia19qcnRWMWNVLUlIZmg0b05odXRRbzhiVzFUU01RbllERGpIc2RNZXVwUElZemV2QVFpWmVoVkFMaU5TeVpaU2ptZ2h4eUF5?oc=5",
+      "author": "",
+      "published": "2026-12-28T18:55:56+00:00",
+      "angle": "הכתבה מציגה פרשנות לגבי ההשלכות האפשריות של פעולה אמריקאית.",
+      "kind": "opinion"
+    },
+    {
+      "source": "wexaminer",
+      "title": "להפיל את משטר איראן: אמריקה וישראל חייבים לפעול בשטח",
+      "title_orig": "To topple Iran’s regime, America and Israel must put boots on the ground",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1huRnZUcHl6cnFIbEY0b3RYY0F5enJQanlzbmoyeU9wY0R2ZVZfb1A3MTI4ZXlLbWhXcllNbkUxR0tYZ3VuOUhrc0lvQzJYdzNfV2lES0RQMVBPa0l3bC1nZFA4TDQ3VXREdzd3dkFoanhRZzZxY3V0QmQ0NlZ0OXV3?oc=5",
+      "author": "",
+      "published": "2026-12-29T13:00:00+00:00",
+      "angle": "הכתבה קוראת לארה\"ב ולישראלים להגביר מעורבות צבאית באזור כדי לערער על יציבות המשטר האירני.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T18:46",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "spelling",
+        "fixed": true,
+        "text": "אמריקאיים -> אמריקאים"
+      },
+      {
+        "field": "common",
+        "kind": "spelling",
+        "fixed": true,
+        "text": "אמריקאיים -> אמריקאים"
+      }
+    ],
+    "open": 0
+  },
+  "published_at": "2026-12-29T18:48",
+  "auto": true
+}

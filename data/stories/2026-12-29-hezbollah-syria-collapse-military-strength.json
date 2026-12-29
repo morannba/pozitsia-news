@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 22,
-    "c": 45,
-    "r": 33,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -136,6 +136,17 @@
       "published": "2026-12-29T05:01:12+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "\"לא מכת מוות, אלא חבל הצלה\": כך ניצל חיזבאללה את כאוס קריסת אסד כדי להתעצם מחדש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wbjYyVVJPYVI2VE9OMXdpaWhHaDdFemx0ZVhUcE5IWk9sQTI1aU5QU3dXX0E3MlZrc2tkbFBJWUtjOE1lTG1mcTBZWQ",
+      "author": "",
+      "published": "2026-12-29T08:45:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +156,6 @@
   },
   "published_at": "2026-12-29T10:51",
   "auto": true,
-  "updated_at": "2026-12-29T14:40",
-  "backfilled_at": "2026-12-29T14:40"
+  "updated_at": "2026-12-29T18:39",
+  "backfilled_at": "2026-12-29T18:39"
 }

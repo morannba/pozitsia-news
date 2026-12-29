@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-29-ben-gvir-committee-chairmanship",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T18:48",
+  "title": "בן גביר נבחר ליו״ר הוועדה לזכויות הילד, סעדה לועדת ביקורת המדינה",
+  "tag": "פוליטי · כנסת",
+  "arena": "ישראל",
+  "summary_center": "חבר הכנסת איתמר בן גביר נבחר ליו״ר הוועדה המיוחדת לזכויות הילד, וחבר הכנסת משה סעדה נבחר לעמוד בראשות הוועדה לביקורת המדינה. בן גביר התחייב להגן על זכות הקטינים להפגין וסעדה הדגיש את הצורך במעקב אחר דוחות ביקורת.",
+  "summary_left": "",
+  "summary_right": "בן גביר הביע דאגה ממעצרי קטינים וממעשי אלימות כלפיהם והדגיש כי הוועדה תפעל עבור כלל המגזרים, כולל ילדים מהנגב, הגליל והפזורה.",
+  "summary_center_frame": "הדיווח מתמקד בבחירת שני חברי הכנסת לתפקידי יו״ר ועדות בכנסת ומציין את דבריהם הראשונים בתפקידם החדש.",
+  "common": "כל המקורות מדווחים על מינוי בן גביר ליו״ר הוועדה לזכויות הילד וסעדה לועדת ביקורת המדינה, ומציינים את דבריהם הראשונים בתפקידם החדש.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "איתמר בן גביר",
+    "משה סעדה",
+    "מתן כהנא",
+    "יושב ראש הכנסת",
+    "כנסת ישראל",
+    "ועדה לזכויות הילד"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/29/26fc3f80-0371-11f2-8118-21bdffd2e4d1__h3096_w4644.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/ben-gvir-new-knesset-role-after-ministry"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "אחרי שסיים את כהונתו כשר: זה התפקיד החדש של איתמר בן גביר בכנסת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/ben-gvir-new-knesset-role-after-ministry",
+      "author": "i24NEWS",
+      "published": "2026-12-29T10:09:39+00:00",
+      "angle": "מדווח על בחירתו של בן גביר ליו״ר הוועדה לזכויות הילד ועל התפקיד החדש שלו לאחר סיום כהונתו כשר.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "בן גביר נבחר ליו\"ר הוועדה לזכויות הילד: \"אלחם על זכותם להפגין\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2796964/",
+      "author": "מערכת JDN",
+      "published": "2026-12-29T14:53:28+00:00",
+      "angle": "מציג את בחירתו של בן גביר ליו״ר הוועדה תוך הדגשת מחויבותו להגן על זכות הקטינים.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "סעדה ישמש כיו\"ר הוועדה לביקורת המדינה, כהנא החמיא: \"האיש הנכון\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22166879",
+      "author": "אילי זילברברג",
+      "published": "2026-12-29T11:35:44+00:00",
+      "angle": "מדווח על בחירתו של סעדה לוועדת ביקורת המדינה ועל התייחסותו לחשיבות מעקב אחר דוחות הביקורת.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"האיש הנכון לתפקיד\": יו\"ר הכנסת מחמיא לח\"כ מהליכוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OHpDNlVZdmF2NjN3a0hIT2RyMVdTLWc2NUtJRWlkMlcxbzdzODR3azVhU3BzQlc0cERfZlN6aWJaZTBZV0pxRVNGUzFjZk1HSU9nempXck0wQmpZNFR0ZS1QSGdkTHBfS3c?oc=5",
+      "author": "",
+      "published": "2026-12-29T09:55:08+00:00",
+      "angle": "מציין את המחמאות של יו״ר הכנסת לחבר הכנסת סעדה בעקבות בחירתו לתפקיד.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T18:48",
+    "flags": [
+      {
+        "field": "title",
+        "kind": "spelling",
+        "fixed": true,
+        "text": "וועדת -> ועדת"
+      },
+      {
+        "field": "common",
+        "kind": "spelling",
+        "fixed": true,
+        "text": "וועדת -> ועדת"
+      }
+    ],
+    "open": 0
+  },
+  "published_at": "2026-12-29T18:48",
+  "auto": true
+}

@@ -23,11 +23,11 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 30,
+    "c": 30,
+    "r": 40,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 3,
       "right": 4
     }
@@ -136,6 +136,17 @@
       "published": "2026-12-27T10:28:20+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "נתניהו מסרב לפנות מדירת ראש הממשלה בבעלות המדינה",
+      "title_orig": "Netanyahu refuses to vacate state-owned 'prime ministerial' apartment",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-refuses-vacate-state-owned-prime-ministerial-apartment",
+      "author": "",
+      "published": "2026-12-29T16:10:01+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -152,6 +163,6 @@
   },
   "published_at": "2026-12-28T22:47",
   "auto": true,
-  "updated_at": "2026-12-29T10:39",
-  "backfilled_at": "2026-12-29T14:41"
+  "updated_at": "2026-12-29T18:40",
+  "backfilled_at": "2026-12-29T18:40"
 }

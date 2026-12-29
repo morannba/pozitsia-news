@@ -24,12 +24,12 @@
   "disagreement": 2,
   "bias": {
     "l": 0,
-    "c": 60,
-    "r": 40,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -92,6 +92,28 @@
       "published": "2026-12-29T06:30:02+00:00",
       "angle": "מקור ראשון מתאר את הפגישה כתוצאה ישירה של כך שנותרו מחוץ לכנסת.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "שיתוף הפעולה של עופר וינטר ויועז הנדל | פרסום ראשון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22164016",
+      "author": "",
+      "published": "2026-12-29T07:05:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי ההפסד בבחירות: החיבור המפתיע של עופר וינטר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020317-אחרי-ההפסד-בבחירות-החיבור-המפתיע-של-עופר",
+      "author": "",
+      "published": "2026-12-29T07:05:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -108,5 +130,7 @@
     "open": 1
   },
   "published_at": "2026-12-29T14:45",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-29T18:39",
+  "backfilled_at": "2026-12-29T18:39"
 }

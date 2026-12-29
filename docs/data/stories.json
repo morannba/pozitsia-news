@@ -1,5 +1,109 @@
 [
  {
+  "id": "2026-12-29-ben-gvir-committee-chairmanship",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-ben-gvir-committee-chairmanship.html",
+  "title": "בן גביר נבחר ליו״ר הוועדה לזכויות הילד, סעדה לועדת ביקורת המדינה",
+  "tag": "פוליטי · כנסת",
+  "entities": [
+   "איתמר בן גביר",
+   "משה סעדה",
+   "מתן כהנא",
+   "יושב ראש הכנסת",
+   "כנסת ישראל",
+   "ועדה לזכויות הילד"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "חבר הכנסת איתמר בן גביר נבחר ליו״ר הוועדה המיוחדת לזכויות הילד, וחבר הכנסת משה סעדה נבחר לעמוד בראשות הוועדה לביקורת המדינה. בן גביר התחייב להגן על זכות הקטינים להפגין וסעדה הדגיש את הצורך במעקב אחר דוחות ביקורת.",
+  "frames": {
+   "left": "",
+   "right": "בן גביר הביע דאגה ממעצרי קטינים וממעשי אלימות כלפיהם והדגיש כי הוועדה תפעל עבור כלל המגזרים, כולל ילדים מהנגב, הגליל והפזורה."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/ben-gvir-new-knesset-role-after-ministry",
+    "published": "2026-12-29T10:09:39+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2796964/",
+    "published": "2026-12-29T14:53:28+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22166879",
+    "published": "2026-12-29T11:35:44+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OHpDNlVZdmF2NjN3a0hIT2RyMVdTLWc2NUtJRWlkMlcxbzdzODR3azVhU3BzQlc0cERfZlN6aWJaZTBZV0pxRVNGUzFjZk1HSU9nempXck0wQmpZNFR0ZS1QSGdkTHBfS3c?oc=5",
+    "published": "2026-12-29T09:55:08+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-prosecutors-seek-to-dismiss-election-appeals",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-prosecutors-seek-to-dismiss-election-appeals.html",
+  "title": "הפרקליטות ביקשה לדחות ערעורי הליכוד ועוצמה יהודית על תוצאות הבחירות",
+  "tag": "פוליטי · בחירות",
+  "entities": [
+   "הליכוד",
+   "עוצמה יהודית",
+   "כנסת ה-26",
+   "בית המשפט המחוזי בירושלים",
+   "ועדת הבחירות המרכזית",
+   "פרקליטות מחוז ירושלים (אזרחי)"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "הפרקליטות ביקשה לדחות את הערעורים שהגישו הליכוד ועוצמה יהודית על תוצאות הבחירות לכנסת ה-26. הפרקליטות טוענת כי הערעורים מבוססים על ספקולציות ואין ראיות להמרצת בוחרים, ומדגישה שהבחירות התנהלו כסדרה.",
+  "frames": {
+   "left": "הפרקליטות ציינה כי עולה רושם שהערעורים הוגשו 'כדי להשאיר בשיח הציבורי את הטענה שהבחירות מוטלות בספק'.",
+   "right": "הליכוד מבקש לבטל את תוצאות הבחירות ב-120 קלפיות, ועוצמה יהודית מבקשים לערוך הצבעה חוזרת."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c248-da91-afeb-eadf7f910000",
+    "published": "2026-12-29T14:54:51+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797029/",
+    "published": "2026-12-29T15:45:43+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004096/",
+    "published": "2026-12-29T15:29:38+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020401-חודשיים-אחרי-הבחירות-מכה-כואבת-לליכוד",
+    "published": "2026-12-29T15:05:41+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29-hendel-winter-cooperation-service",
   "date": "2026-12-29",
   "url": "https://pozitsia.co.il/story/2026-12-29-hendel-winter-cooperation-service.html",
@@ -17,7 +121,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 2
+   "right": 4
   },
   "summary": "יועז הנדל, יור מפלגת המילואימניקים, ועופר וינטר, יור מפלגת עמך ישראל, נפגשו וסיכמו על שיתוף פעולה למען המשרתים. הפגישה התקיימה לאחר שבשתי המפלגות לא הצליחו לעבור את אחוז החסימה בבחירות האחרונות.",
   "frames": {
@@ -54,6 +158,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1cWNHaUVXVFVVeEVBZXAyVHlhRV85U1ZNNUVBYTg3OWhncnQwYTIwcFBoa3IteTBpQWpwRlhreldPeGpXa19HeVJLX1A3NnN5c2tRZFF2TTRoWGJxUVhZZGJtSDN1cWhkbEE?oc=5",
     "published": "2026-12-29T06:30:02+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22164016",
+    "published": "2026-12-29T07:05:37+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020317-אחרי-ההפסד-בבחירות-החיבור-המפתיע-של-עופר",
+    "published": "2026-12-29T07:05:12+00:00"
    }
   ]
  },
@@ -75,7 +191,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "דניאל כי טוב מפתח תקווה הורשע בריגול לאיראן ונגזר עונשו: 5.5 שנות מאסר וקנס של 20 אלף שקלים. הוא ביצע עבור גורמים איראניים עשרות משימות, ריסס גרפיטי והציע לצלם את ביתו של חבר הכנסת בני גנץ.",
   "frames": {
@@ -112,6 +228,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020355-בית-המשפט-גזר-5-וחצי-שנות-מאסר-על-יהודי",
     "published": "2026-12-29T10:26:31+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GV1kydzZwMHFiM0x6SVlKRUczRHlfWHRlakRzWlFSd09yOFFHdlpvd3ZwTDkydTRNZ3FoamthWDJkaFBOSUZuSHpJWQ",
+    "published": "2026-12-29T10:45:00+00:00"
    }
   ]
  },
@@ -260,7 +382,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 3
+   "right": 4
   },
   "summary": "תחקירים שפורסמו מציינים כי חיזבאללה ניצל את הכאוס בעקבות קריסת משטר אסד בסוריה כדי לשקם יכולות צבאית, בין היתר באמצעות ביזה של בסיסים סוריים וגיוס מומחים בתחומים שונים. איראן תמכה הלוגיסטית בהברחת נשק לארגון דרך עיראק וסוריה.",
   "frames": {
@@ -321,6 +443,12 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
     "published": "2026-12-29T05:01:12+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wbjYyVVJPYVI2VE9OMXdpaWhHaDdFemx0ZVhUcE5IWk9sQTI1aU5QU3dXX0E3MlZrc2tkbFBJWUtjOE1lTG1mcTBZWQ",
+    "published": "2026-12-29T08:45:00+00:00"
    }
   ]
  },
@@ -341,7 +469,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 1,
+   "center": 2,
    "right": 2
   },
   "summary": "משרד הבריאות בעזה דיווח כי מספר ההרוגים ברצועה מאז ה-7 באוקטובר 2023 עומד על 75 אלף. בכתבות מצוינים שמותיהם של 1,128 תינוקות שמתו לפני גיל שנה, ושיעור הנשים והילדים מבין ההרוגים הוא 47%. מאז הפסקת האש באוקטובר 2025 נהרגו 1,845 בני אדם.",
@@ -391,6 +519,58 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor",
     "published": "2026-12-29T10:02:09+00:00"
+   },
+   {
+    "outlet": "wapo",
+    "lean": "center",
+    "link": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
+    "published": "2026-12-29T15:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-us-cuba-regime-change-attempt",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-us-cuba-regime-change-attempt.html",
+  "title": "ארה\"ב שוב מנסה להפיל את המשטר בקובה, תוך התמודדות עם כישלונות קודמים",
+  "tag": "בינלאומיים · אמריקה הלטינית",
+  "entities": [
+   "דונלד טראמפ",
+   "פידל קסטרו",
+   "קובה",
+   "ארצות הברית",
+   "מקסיקו",
+   "המהפכה הקובנית"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "דונלד טראמפ משוכנע שארהב תוכל להפיל את המשטר בקובה, לאחר שניסיונות קודמים של נשיאים אמריקאים לא צלחו. ב-2 בדצמבר 1956 הפליגו 82 מהפכנים מקסיקו לקובה, בהנהגתו של פידל קסטרו, שהקים משטר קומוניסטי במרחק 145 קמ מפלורידה.",
+  "frames": {
+   "left": "הכתבה ב'הארץ' מציינת כי טראמפ נחוש לחצוב לעצמו מקום בספרי ההיסטוריה, גם אם הדבר כרוך במחיר עבור העם הקובני. הכתבה מזכירה ניסיונות קודמים של נשיאים אמריקאיים להפיל את המשטר בקובה אשר כשלו.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bc54-df37-aff6-bff6d6730000",
+    "published": "2026-12-28T11:51:53+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BdU80aUpSRmswZHVEbFRpTUtaSC1LbG5Ia19qcnRWMWNVLUlIZmg0b05odXRRbzhiVzFUU01RbllERGpIc2RNZXVwUElZemV2QVFpWmVoVkFMaU5TeVpaU2ptZ2h4eUF5?oc=5",
+    "published": "2026-12-28T18:55:56+00:00"
+   },
+   {
+    "outlet": "wexaminer",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1huRnZUcHl6cnFIbEY0b3RYY0F5enJQanlzbmoyeU9wY0R2ZVZfb1A3MTI4ZXlLbWhXcllNbkUxR0tYZ3VuOUhrc0lvQzJYdzNfV2lES0RQMVBPa0l3bC1nZFA4TDQ3VXREdzd3dkFoanhRZzZxY3V0QmQ0NlZ0OXV3?oc=5",
+    "published": "2026-12-29T13:00:00+00:00"
    }
   ]
  },
@@ -409,7 +589,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 4
+   "right": 6
   },
   "summary": "תוכנית חדשה של צה\"ל כוללת שילוב נרחב של רחפנים ורובוטים. התוכנית כוללת מיליון רחפנים, 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים.",
   "frames": {
@@ -488,6 +668,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/28/idf-bets-on-a-million-drones-and-thousands-of-robots-to-transform-warfare/",
     "published": "2026-12-28T20:14:33+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2796146/",
+    "published": "2026-12-28T16:52:28+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai",
+    "published": "2026-12-28T18:08:03+00:00"
    }
   ]
  },
@@ -509,7 +701,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "כוחות צה\"ל חוקרים חלל תת-קרקעי שאותר בשטח בית מגורים בכפר פלסטיני סילת אל-חארת'יה, בצפון השומרון. החפירה, לפי ההערכות קיימת עשרות שנים, אינה ממוקמת בקרבת יישובים ישראליים או קו התפר, ובתוכה אותרו אמצעים טכנולוגיים ותחמושת. בעל הבית תוחקר.",
   "frames": {
@@ -552,6 +744,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/israeli-security-forces-investigate-underground-excavation-beneath-home-in-samaria-village",
     "published": "2026-12-28T20:05:54+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020388-אחרי-יומיים-של-שקט-צהל-תוקף-בכפר-סמוך",
+    "published": "2026-12-29T13:28:48+00:00"
    }
   ]
  },
@@ -571,7 +769,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 2,
+   "left": 3,
    "center": 3,
    "right": 4
   },
@@ -634,6 +832,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22148656",
     "published": "2026-12-27T10:28:20+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-refuses-vacate-state-owned-prime-ministerial-apartment",
+    "published": "2026-12-29T16:10:01+00:00"
    }
   ]
  },
@@ -655,7 +859,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 6
+   "right": 7
   },
   "summary": "היועצת המשפטית לממשלה, גלי בהרב-מיארה, הגישה מחדש כתב אישום נגד חברת הכנסת טלי גוטליב בגין פרסום פרטיו של איש שב״כ. גוטליב צפויה לבקש חסינות מהכנסת.",
   "frames": {
@@ -746,6 +950,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VzFtZXllUlFsYnE0TzBRSHpkM09haHJtV19SMDVtcVdsR3k4X1BTajdMbEFCSkJ2SmViUFVEeGNsVG5KTURtSkR0ZHcxQlUtMXRERGNrTFBjX0YyV1RWYnlGWFZadTU4UmJJZ1dMeWlqRUZoa3Z3Ums0cno",
     "published": "2026-12-28T16:49:11+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004102/",
+    "published": "2026-12-29T16:06:01+00:00"
    }
   ]
  },
@@ -993,7 +1203,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 7
+   "right": 8
   },
   "summary": "לירן אבישר בן חורין, שרת האוצר, הודיעה כי בכוונתה להביא לאישור הממשלה תקציב דו-שנתי לשנים 2027–2028. התקציב ילווה בחוק הסדרים הכולל רפורמות לעידוד הצמיחה ולהפחתת יוקר המחיה, וצפויה להכריע אילו רפורמות ייכללו בחוק בימים הקרובים.",
   "frames": {
@@ -1090,6 +1300,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83eUdyUEMwNnJBTTdWbWM3V2ZRZU5nX21MQUJhTlF5T0dRUDRMTlB3NDhvclVnRVo5emo2NzVrTjN0YUJjMmxpZXlsMWhPWjMzeHVSVVNVWDlXRVJQS3pWc3lpS1huSWha",
     "published": "2026-12-28T06:26:32+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/economy-israel/finance-minister-denies-vat-increase",
+    "published": "2026-12-29T16:08:57+00:00"
    }
   ]
  },
@@ -1703,7 +1919,7 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 4,
+   "left": 5,
    "center": 8,
    "right": 6
   },
@@ -1820,6 +2036,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/28/hezbollah-investigating-possible-mossad-involvement-in-dahiyeh-explosion/",
     "published": "2026-12-28T19:53:22+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715828/",
+    "published": "2026-12-29T14:14:23+00:00"
    }
   ]
  },
@@ -2028,7 +2250,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 4,
-   "center": 8,
+   "center": 9,
    "right": 7
   },
   "summary": "ראש הממשלה גדי איזנקוט הנחה להקים צוות בין-משרדי לטפל באלימות ובהסתה. הדיון התקיים בהובלת המטה לביטחון לאומי, והשתתפו שרים, ראש השב\"כ, מפכ״ל המשטרה והיועצת המשפטית לממשלה.",
@@ -2150,6 +2372,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/byxup2jgql",
     "published": "2026-12-28T13:24:11+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1402817",
+    "published": "2026-12-27T08:37:05+00:00"
    }
   ]
  },

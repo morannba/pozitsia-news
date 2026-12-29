@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 13,
+    "c": 40,
+    "r": 47,
     "count": {
       "left": 2,
       "center": 6,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -191,6 +191,17 @@
       "published": "2026-12-28T16:49:11+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "אחרי הגשת כתב האישום: מי שמר מחדש את ציר הזמנים בתיק 4000?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004102/",
+      "author": "",
+      "published": "2026-12-29T16:06:01+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -200,6 +211,6 @@
   },
   "published_at": "2026-12-28T22:47",
   "auto": true,
-  "updated_at": "2026-12-29T10:39",
-  "backfilled_at": "2026-12-29T14:41"
+  "updated_at": "2026-12-29T18:40",
+  "backfilled_at": "2026-12-29T18:40"
 }

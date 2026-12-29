@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 57,
-    "c": 14,
-    "r": 29,
+    "l": 50,
+    "c": 25,
+    "r": 25,
     "count": {
       "left": 4,
-      "center": 1,
+      "center": 2,
       "right": 2
     }
   },
@@ -114,6 +114,17 @@
       "published": "2026-12-29T10:02:09+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "wapo",
+      "title": "מספר ההרוגים בעזה עובר את ה-75 אלף, כך על פי משרד הבריאות",
+      "title_orig": "Gaza death toll passes 75,000, Health Ministry says",
+      "lang": "en",
+      "link": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
+      "author": "",
+      "published": "2026-12-29T15:00:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -131,6 +142,6 @@
   },
   "published_at": "2026-12-29T09:14",
   "auto": true,
-  "updated_at": "2026-12-29T14:40",
-  "backfilled_at": "2026-12-29T14:40"
+  "updated_at": "2026-12-29T18:39",
+  "backfilled_at": "2026-12-29T18:39"
 }
