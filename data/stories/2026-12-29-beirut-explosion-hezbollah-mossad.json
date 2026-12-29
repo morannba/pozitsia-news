@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-29-beirut-explosion-hezbollah-mossad",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T22:52",
+  "title": "פיצוץ בדאחייה: חיזבאללה חושד במעורבות מוסד, דיווחים על מפעל רחפנים",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "התרחש פיצוץ בדרום ביירות בשכונת הדאחייה. חיזבאללה טוען כי מדובר בתקלה במפעל, אך ישנם דיווחים המצביעים על מעורבות של מפעל לייצור רחפנים. חלק מהדיווחים מייחסים את הפיצוץ למוסד.",
+  "summary_left": "",
+  "summary_right": "",
+  "summary_center_frame": "מקורות רבים מציינים כי חיזבאללה מנע גישה של צבא לבנון לזירת הפיצוץ, וכי הארגון חרש את השטח בדחפורים.",
+  "common": "כל המקורות מדווחים על פיצוץ בשכונת הדאחייה בביירות והחשד מצד חיזבאללה למעורבות מוסד.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "חיזבאללה",
+    "מוסד",
+    "לבנון",
+    "ביירות",
+    "הדאחייה",
+    "פוקס ניוז"
+  ],
+  "disagreement": 8,
+  "bias": {
+    "l": 0,
+    "c": 100,
+    "r": 0,
+    "count": {
+      "left": 0,
+      "center": 4,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/27/67c2b700-0250-11f2-9c69-855230299571__h900_w1600.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-members-irgc-officer-killed-beirut-blast"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "איש משמרות המהפכה נהרג: נחשף מקור הפיצוץ בדאחייה - שחיזבאללה ניסה לטשטש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-members-irgc-officer-killed-beirut-blast",
+      "author": "i24NEWS",
+      "published": "2026-12-29T18:53:11+00:00",
+      "angle": "דיווח על מקור הפיצוץ כמפעל כטב\"מים של חיזבאללה וניסיון טיוח מצד הארגון.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "הפיצוץ המסתורי בדאחייה: \"חיזבאללה חושד שהמוסד מעורב\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1idUJPcXdzd3lQcGRfZkE3N0NSMk5JQU01SVhVQVF3LUFKU0ZzWmd3bm03eU5sRlNleTZ0Ml93dzRRV3puNnhJazFxck1UaGtVVWtMT1BIV1hIRUkzZWRUQ3RyQWhGN1FFaXNpX1kzZUw?oc=5",
+      "author": "",
+      "published": "2026-12-29T16:59:17+00:00",
+      "angle": "דיווח על חשד מצד חיזבאללה למעורבות המוסד.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "דיווחים: תקלה במפעל רחפנים גרמה לפיצוץ המסתורי בדאחייה, חיזבאללה חושד במוסד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hjs11hu11g7g",
+      "author": "",
+      "published": "2026-12-29T16:43:45+00:00",
+      "angle": "דיווח על תקלה במפעל רחפנים וחשד למעורבות מוסד, תוך ציטוט דיווחים סעודים.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווח בלבנון: המוסד הוא ככל הנראה האחראי לפיצוצים בדאחייה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CbVl1YkQ2Y09wdzBKZ2xRLURrOURsS1RvNWF4MjdMa05WMGZZNkNiWkkzaXdKd2EtOU4xY1dQemJfOXBqN3NzWVdJaHFhZE1xQVpzYVRwQm5vZU1QRDc4aHdLQU5YZHc?oc=5",
+      "author": "",
+      "published": "2026-12-29T05:54:54+00:00",
+      "angle": "הצגת הפיצוצים כמעשה של מוסד.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T22:53",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-29T22:57",
+  "auto": true
+}

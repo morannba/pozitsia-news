@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 40,
+    "c": 30,
+    "r": 30,
     "count": {
       "left": 4,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -125,6 +125,28 @@
       "published": "2026-12-29T15:00:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מנהל אונר\"א בעזה מודה: \"חמאס שולט בכל מקום\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxWU52cmFuNE1SVS1IalZaWmRqWHFLSm1UWnZ2M29zY3BJNXFaS2xrdUY5UkwtcjYyU3E3ajFURmVXS3NuZnNaeXphYw",
+      "author": "",
+      "published": "2026-12-26T15:47:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שתי נשים אושפזו לאחר שרכשו תרופת הרזיה ניסיונית בטלגרם | משרד הבריאות באזהרה לציבור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/health/two-women-hospitalized-experimental-weight-loss",
+      "author": "",
+      "published": "2026-12-29T09:30:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -142,6 +164,6 @@
   },
   "published_at": "2026-12-29T09:14",
   "auto": true,
-  "updated_at": "2026-12-29T18:39",
-  "backfilled_at": "2026-12-29T18:39"
+  "updated_at": "2026-12-29T22:41",
+  "backfilled_at": "2026-12-29T22:41"
 }

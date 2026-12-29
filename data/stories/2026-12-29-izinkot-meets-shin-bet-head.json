@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-29-izinkot-meets-shin-bet-head",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T22:48",
+  "title": "איזנקוט נפגש עם ראש שב\"כ: הבעת אמון ותיעול ביקורתי על מעורבות השירות",
+  "tag": "פוליטי · צבא וביטחון",
+  "arena": "ישראל",
+  "summary_center": "ראש הממשלה גדי איזנקוט קיים פגישת עבודה עם ראש שבכ דוד זיני במטה הארגון, במהלכה הביע אמון בזיני ובשבכ. במסגרת הפגישה הוצגו סקירות מודיעיניות ומבצעיות והודגשו הצורך בפעולה ממלכתית ושמירה על סדרי השלטון הדמוקרטיים.",
+  "summary_left": "הארץ מציינת כי ראש הממשלה הבהיר במהלך הפגישה שהניסיונות להכניס ארגונים ביטחוניים לתוך ויכוח פנים-ישראלי אינם רצויים. בדיון שלשום במל”ל על האלימות בהפגנות, שרים מחו על השירות.",
+  "summary_right": "כיכר השבת וישראל היום מדגישות את הכוונה לשלב את שב\"כ בטיפול באלימות בהפגנות ואת ההבהרה של איזנקוט בנוגע להימנעות מעורבות ארגוני הביטחון בוויכוח פוליטי.",
+  "summary_center_frame": "ynet ומעריב מדווחות על הפגישה תוך ציטוט ההצהרה של איזנקוט לפיה יש לו אמון בזיני והדגשת תפקידם בשמירה על המשטר הדמוקרטי.",
+  "common": "כל המקורות מדווחים על פגישתו של ראש הממשלה עם ראשי שב\"כ ועל הצגת האמון שלו בארגון, כמו גם את ההנחיות להימנע מעורבות בוויכוח הפוליטי.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "גדי איזנקוט",
+    "דוד זיני",
+    "שב״ק",
+    "מטה שב\"כ",
+    "מלל (מועצת ביטחון לאומית)",
+    "יורם כהן"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 12,
+    "c": 50,
+    "r": 38,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-c2c7-d32d-adea-f6f7d4300000/79/6c/cd540ecf48ac8064759ce9fc829d/whatsapp-image-2026-12-29-at-19-15-35.jpg?precrop=2400,1395,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c2c7-d32d-adea-f6f7d4300000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איזנקוט בתום פגישתו עם זיני: יש לי אמון בו; ראש שב\"כ: נפעל תמיד בממלכתיות ולפי חוק",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c2c7-d32d-adea-f6f7d4300000",
+      "author": "יהונתן ליס",
+      "published": "2026-12-29T17:10:05+00:00",
+      "angle": "הארץ מתמקדת בהבהרה של ראש הממשלה על אי-מעורבות שב\"כ בוויכוחי פנימיים וביקורת השירות.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ראש הממשלה איזנקוט: \"יש לי אמון בראש שב\"כ\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhYTlraGNiaXh5NEE1T09CN0VhY203MW43RkswQW80c25pSkRnVXo3Y3BYcjJ5dWdDa3RtdjNjYnoyWTI4RmVqQk9oS3M1V1RoMnRLamdMVUpvUWVKZHU0LWtPNHd1VWs?oc=5",
+      "author": "",
+      "published": "2026-12-29T18:11:19+00:00",
+      "angle": "כיכר השבת מדגישה את ההקשר של הפגישה בהינתן הכוונה לשלב שב\"כ בטיפול באלימות.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט במטה שב\"כ: \"יש לי אמון בזיני, ניסיונות להכניס את הארגון לוויכוח הפנימי לא רצויים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/skpvipzmqx",
+      "author": "",
+      "published": "2026-12-29T17:22:06+00:00",
+      "angle": "ynet מתמקד בהבעת האמון של איזנקוט בזיני ובצורך לשמור על המשטר הדמוקרטי.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "איזנקוט נפגש עם ראש שב\"כ: יש לי אמון בו. הממלכתיות קריטית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0td2dhU3drelNzYnRtbTQydmVRVG54Q0xYcXZuTXlKT05JR1R5eUZoR3RqZkMzTkpYeHlzNzRjaXFsdUZPelhOdXZIbXFTUlBtYXNrVUxZZlktOFJ1enNMd3F0MG1kZ3RuTHBIaUk3ZEk?oc=5",
+      "author": "",
+      "published": "2026-12-29T17:14:04+00:00",
+      "angle": "ישראל היום מציג את הפגישה כהבעת תמיכה בשב\"ק תוך התייחסות לאווירה המתוחה סביבה.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "איזנקוט מגבה את זיני: \"יש לי אמון בראש השב\"כ\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403712",
+      "author": "",
+      "published": "2026-12-29T17:13:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי הדיווחים על כוונה לפטרו: זיני ואיזנקוט נפגשו - ושיגרו חיוכים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/pm-eisenkot-meets-shin-bet-chief-zini",
+      "author": "כיכר השבת",
+      "published": "2026-12-29T17:22:31+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "איזנקוט נפגש עם זיני: \"יש לי אמון בראש השב\"כ\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020424-איזנקוט-נפגש-עם-זיני-יש-לי-אמון-בראש",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-29T17:12:52+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט לזיני במטה השב\"כ: יש אמון בך, הציפייה מהארגון היא לממלכתיות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22170331",
+      "author": "ביני אשכנזי",
+      "published": "2026-12-29T17:09:32+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T22:49",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-29T22:57",
+  "auto": true
+}

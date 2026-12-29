@@ -20,13 +20,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 13,
+    "c": 40,
+    "r": 47,
     "count": {
       "left": 2,
       "center": 6,
-      "right": 6
+      "right": 7
     }
   },
   "image": null,
@@ -184,6 +184,17 @@
       "published": "2026-12-28T18:08:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "מיליון רחפנים? ייתכן שהצבא מתכנן בקטן מדי בנושא לוחמה רובוטית – ניתוח",
+      "title_orig": "One million drones? The IDF may be thinking too small about robotic warfare - analysis",
+      "lang": "en",
+      "link": "https://www.jpost.com/defense-and-tech/article-919697",
+      "author": "",
+      "published": "2026-12-29T13:48:04+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -201,6 +212,6 @@
   },
   "published_at": "2026-12-29T10:51",
   "auto": true,
-  "updated_at": "2026-12-29T18:40",
-  "backfilled_at": "2026-12-29T18:40"
+  "updated_at": "2026-12-29T22:42",
+  "backfilled_at": "2026-12-29T22:42"
 }

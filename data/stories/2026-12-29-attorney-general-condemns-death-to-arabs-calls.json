@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-29-attorney-general-condemns-death-to-arabs-calls",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T22:56",
+  "title": "יועמ״שית התנגדה לקריאות 'מוות לערבים', משטרה תחקור כותביהן",
+  "tag": "משפט · חברה",
+  "arena": "ישראל",
+  "summary_center": "היועמ״שית התנגדה לקריאה 'מוות לערבים' וכינתה אותה הסתה מסוכנת ואסורה. המשטרה נערכת לאכוף את הקריאות הללו, והמשטרה תחקור מי שיכתוב את הטקסט ברשתות.",
+  "summary_left": "",
+  "summary_right": "מקור ראשון מתמקד בתגובה של המשטרה ובחקירות שיתבצעו בעקבות הנאום.",
+  "summary_center_frame": "כאן חדשות וכלכליסט מדווחים על התנגדות היועמ״שית לקריאה 'מוות לערבים' וההיערכות של המשטרה לאכיפה, תוך הדגשת חומרת ההסתה.",
+  "common": "לפי כל המקורות, היועמ״שית גינתה את הקריאות 'מוות לערבים', ומשטרת ישראל תחקור כותביהן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים על אותן עובדות.",
+  "entities": [
+    "היועמ״שית",
+    "המשטרה",
+    "רשתות חברתיות"
+  ],
+  "disagreement": 1,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": null,
+  "sources": [
+    {
+      "source": "kan",
+      "title": "היועמ\"שית: יש לפעול נגד הקריאה \"מוות לערבים\"; במשטרה נערכים לאכוף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WeFRJeXFHeFBjd3ZWNksyNV90by02ZzR5TFZmMEVacGtBUW9zQ2VoZU40ZFdoMzAxRTJqNERzVE9YWm5waElycU1TN1gxYmo0a3EyY0FBbGRmMGlMMDBTMVJoU1k1enRZREltWEN5cXJYS0FzeVE?oc=5",
+      "author": "",
+      "published": "2026-12-29T18:46:43+00:00",
+      "angle": "כאן חדשות מדווח על התנגדות היועמ\"שית ועל הכוננות של המשטרה.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "היועמ\"שית נגד גל האלימות הגזענית: \"הקריאה 'מוות לערבים' היא הסתה מסוכנת ואסורה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NQ0FpbzZKVmxNM296bndQOVVxVFZNcGFKZk4xVzVqVFZqakRRQzg2aW0zb0dDaUxZQlZabDZsOHl4aGdYRGUtYzJxWnd2Zl9MRDRlOFVUQ3E3S3VUX1RTZHduM2U4ejRM?oc=5",
+      "author": "",
+      "published": "2026-12-29T10:00:00+00:00",
+      "angle": "כלכליסט מתמקד בחומרת ההסתה.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "בעקבות נאום היועמ\"שית: המשטרה תחקור מי שיכתוב \"מוות לערבים\" ברשתות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xYlFVWlBycVB4SjZvMzJNSFRaWmVVZkswc0lGNUppYlJwRnFOaF9ZM0JWei1YU2hBU2VISm5pbDhxWHNPanJTUDJkQUhpc1pkQ21VT2VMdnRHQ3JWZ3hhNHBuRVR4Zw?oc=5",
+      "author": "",
+      "published": "2026-12-29T10:32:00+00:00",
+      "angle": "מקור ראשון מתמקד בתגובה של המשטרה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T22:56",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-29T22:57",
+  "auto": true
+}

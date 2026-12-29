@@ -1,5 +1,304 @@
 [
  {
+  "id": "2026-12-29-attorney-general-condemns-death-to-arabs-calls",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-attorney-general-condemns-death-to-arabs-calls.html",
+  "title": "יועמ״שית התנגדה לקריאות 'מוות לערבים', משטרה תחקור כותביהן",
+  "tag": "משפט · חברה",
+  "entities": [
+   "היועמ״שית",
+   "המשטרה",
+   "רשתות חברתיות"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "היועמ״שית התנגדה לקריאה 'מוות לערבים' וכינתה אותה הסתה מסוכנת ואסורה. המשטרה נערכת לאכוף את הקריאות הללו, והמשטרה תחקור מי שיכתוב את הטקסט ברשתות.",
+  "frames": {
+   "left": "",
+   "right": "מקור ראשון מתמקד בתגובה של המשטרה ובחקירות שיתבצעו בעקבות הנאום."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WeFRJeXFHeFBjd3ZWNksyNV90by02ZzR5TFZmMEVacGtBUW9zQ2VoZU40ZFdoMzAxRTJqNERzVE9YWm5waElycU1TN1gxYmo0a3EyY0FBbGRmMGlMMDBTMVJoU1k1enRZREltWEN5cXJYS0FzeVE?oc=5",
+    "published": "2026-12-29T18:46:43+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NQ0FpbzZKVmxNM296bndQOVVxVFZNcGFKZk4xVzVqVFZqakRRQzg2aW0zb0dDaUxZQlZabDZsOHl4aGdYRGUtYzJxWnd2Zl9MRDRlOFVUQ3E3S3VUX1RTZHduM2U4ejRM?oc=5",
+    "published": "2026-12-29T10:00:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xYlFVWlBycVB4SjZvMzJNSFRaWmVVZkswc0lGNUppYlJwRnFOaF9ZM0JWei1YU2hBU2VISm5pbDhxWHNPanJTUDJkQUhpc1pkQ21VT2VMdnRHQ3JWZ3hhNHBuRVR4Zw?oc=5",
+    "published": "2026-12-29T10:32:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-stabbing-attack-benny-brak",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-stabbing-attack-benny-brak.html",
+  "title": "אירוע דקירה בבני ברק: גבר כבן 45 נפצע בינוני, מצוד אחר חשוד",
+  "tag": "פלילים · בני ברק",
+  "entities": [
+   "בני ברק",
+   "שיבא תל השומר",
+   "שב\"כ",
+   "המשטרה",
+   "מד״א",
+   "חיד"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 4
+  },
+  "summary": "גבר בן 45 נפצע באורח בינוני לאחר שנדקר בבני ברק. המשטרה פתחה בחקירה, ובשלב זה כל כיווני החקירה נבדקים.",
+  "frames": {
+   "left": "",
+   "right": "מקורות ימין טוענים כי מדובר בחשד לפיגוע או אירוע בעל רקע לאומני. מקור אחד אף מציין חשד שהחשוד הוא בן מיעוטים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715875/",
+    "published": "2026-12-29T16:31:48+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/bnei-brak-stabbing-shin-bet-joins-investigation",
+    "published": "2026-12-29T18:38:17+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403706",
+    "published": "2026-12-29T17:02:46+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797093/",
+    "published": "2026-12-29T18:17:46+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22170842",
+    "published": "2026-12-29T18:16:10+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020425-דיווח-ראשוני-אירוע-דקירה-בבני-ברק-הדוקר",
+    "published": "2026-12-29T17:20:08+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/haredim/bnei-brak-stabbing-attack-suspected",
+    "published": "2026-12-29T16:52:53+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-beirut-explosion-hezbollah-mossad",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-beirut-explosion-hezbollah-mossad.html",
+  "title": "פיצוץ בדאחייה: חיזבאללה חושד במעורבות מוסד, דיווחים על מפעל רחפנים",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "חיזבאללה",
+   "מוסד",
+   "לבנון",
+   "ביירות",
+   "הדאחייה",
+   "פוקס ניוז"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 0,
+   "center": 4,
+   "right": 0
+  },
+  "summary": "התרחש פיצוץ בדרום ביירות בשכונת הדאחייה. חיזבאללה טוען כי מדובר בתקלה במפעל, אך ישנם דיווחים המצביעים על מעורבות של מפעל לייצור רחפנים. חלק מהדיווחים מייחסים את הפיצוץ למוסד.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-members-irgc-officer-killed-beirut-blast",
+    "published": "2026-12-29T18:53:11+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1idUJPcXdzd3lQcGRfZkE3N0NSMk5JQU01SVhVQVF3LUFKU0ZzWmd3bm03eU5sRlNleTZ0Ml93dzRRV3puNnhJazFxck1UaGtVVWtMT1BIV1hIRUkzZWRUQ3RyQWhGN1FFaXNpX1kzZUw?oc=5",
+    "published": "2026-12-29T16:59:17+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hjs11hu11g7g",
+    "published": "2026-12-29T16:43:45+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CbVl1YkQ2Y09wdzBKZ2xRLURrOURsS1RvNWF4MjdMa05WMGZZNkNiWkkzaXdKd2EtOU4xY1dQemJfOXBqN3NzWVdJaHFhZE1xQVpzYVRwQm5vZU1QRDc4aHdLQU5YZHc?oc=5",
+    "published": "2026-12-29T05:54:54+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-alon-meets-us-vp-iran-talks",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-alon-meets-us-vp-iran-talks.html",
+  "title": "ניצן אלון נפגש עם סגן הנשיא האמריקאי, דיונים על איראן",
+  "tag": "פוליטי · ביטחון לאומי",
+  "entities": [
+   "ניצן אלון",
+   "ג’יי די ואנס",
+   "דונלד טראמפ",
+   "גדי איזנקוט",
+   "טהרן",
+   "ארה\"ב"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "ראש המלב ניצן אלון הגיע לארהב וצפוי להיפגש עם סגן הנשיא ג’יי.די ואנס, כחלק מדיאלוג אסטרטגי שעליו סיכמו ראש הממשלה (הפעיל) גדי איזנקוט ונשיא ארצות הברית דונלד טראמפ בשבוע האחרון. הפגישה תתקיים בעיר סינסינטי ותכלול גם את השליח האמריקאי סטיב ויטקוף ובכירים משתי הממשלות, כאשר אחד הנושאים העיקריים הוא איראן.",
+  "frames": {
+   "left": "",
+   "right": "הפגישה מתמקדת באפשרות של חידוש פעולת הלחימה נגד איראן בשבועות הקרובים, בעוד הנשיא טראמפ שוקל את הצעדים הבאים. המגעים נועדו להבטיח תיאום בין ירושלים לוושינגטון בנושא האסטרטגיה מול טהראן."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403696",
+    "published": "2026-12-29T16:18:47+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1urclwmxg",
+    "published": "2026-12-29T16:17:56+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/israeli-official-meets-vance-tonight-iran",
+    "published": "2026-12-29T16:51:06+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22169625",
+    "published": "2026-12-29T16:50:39+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020414-לקראת-תקיפה-באיראן-בכיר-אמריקני-ייפגש-עם",
+    "published": "2026-12-29T16:11:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-izinkot-meets-shin-bet-head",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-izinkot-meets-shin-bet-head.html",
+  "title": "איזנקוט נפגש עם ראש שב\"כ: הבעת אמון ותיעול ביקורתי על מעורבות השירות",
+  "tag": "פוליטי · צבא וביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "דוד זיני",
+   "שב״ק",
+   "מטה שב\"כ",
+   "מלל (מועצת ביטחון לאומית)",
+   "יורם כהן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 3
+  },
+  "summary": "ראש הממשלה גדי איזנקוט קיים פגישת עבודה עם ראש שבכ דוד זיני במטה הארגון, במהלכה הביע אמון בזיני ובשבכ. במסגרת הפגישה הוצגו סקירות מודיעיניות ומבצעיות והודגשו הצורך בפעולה ממלכתית ושמירה על סדרי השלטון הדמוקרטיים.",
+  "frames": {
+   "left": "הארץ מציינת כי ראש הממשלה הבהיר במהלך הפגישה שהניסיונות להכניס ארגונים ביטחוניים לתוך ויכוח פנים-ישראלי אינם רצויים. בדיון שלשום במל”ל על האלימות בהפגנות, שרים מחו על השירות.",
+   "right": "כיכר השבת וישראל היום מדגישות את הכוונה לשלב את שב\"כ בטיפול באלימות בהפגנות ואת ההבהרה של איזנקוט בנוגע להימנעות מעורבות ארגוני הביטחון בוויכוח פוליטי."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c2c7-d32d-adea-f6f7d4300000",
+    "published": "2026-12-29T17:10:05+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhYTlraGNiaXh5NEE1T09CN0VhY203MW43RkswQW80c25pSkRnVXo3Y3BYcjJ5dWdDa3RtdjNjYnoyWTI4RmVqQk9oS3M1V1RoMnRLamdMVUpvUWVKZHU0LWtPNHd1VWs?oc=5",
+    "published": "2026-12-29T18:11:19+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skpvipzmqx",
+    "published": "2026-12-29T17:22:06+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0td2dhU3drelNzYnRtbTQydmVRVG54Q0xYcXZuTXlKT05JR1R5eUZoR3RqZkMzTkpYeHlzNzRjaXFsdUZPelhOdXZIbXFTUlBtYXNrVUxZZlktOFJ1enNMd3F0MG1kZ3RuTHBIaUk3ZEk?oc=5",
+    "published": "2026-12-29T17:14:04+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403712",
+    "published": "2026-12-29T17:13:55+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/pm-eisenkot-meets-shin-bet-chief-zini",
+    "published": "2026-12-29T17:22:31+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020424-איזנקוט-נפגש-עם-זיני-יש-לי-אמון-בראש",
+    "published": "2026-12-29T17:12:52+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22170331",
+    "published": "2026-12-29T17:09:32+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29-ben-gvir-committee-chairmanship",
   "date": "2026-12-29",
   "url": "https://pozitsia.co.il/story/2026-12-29-ben-gvir-committee-chairmanship.html",
@@ -15,9 +314,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
-   "right": 3
+   "right": 4
   },
   "summary": "חבר הכנסת איתמר בן גביר נבחר ליו״ר הוועדה המיוחדת לזכויות הילד, וחבר הכנסת משה סעדה נבחר לעמוד בראשות הוועדה לביקורת המדינה. בן גביר התחייב להגן על זכות הקטינים להפגין וסעדה הדגיש את הצורך במעקב אחר דוחות ביקורת.",
   "frames": {
@@ -48,6 +347,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52OHpDNlVZdmF2NjN3a0hIT2RyMVdTLWc2NUtJRWlkMlcxbzdzODR3azVhU3BzQlc0cERfZlN6aWJaZTBZV0pxRVNGUzFjZk1HSU9nempXck0wQmpZNFR0ZS1QSGdkTHBfS3c?oc=5",
     "published": "2026-12-29T09:55:08+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715730/",
+    "published": "2026-12-29T08:51:34+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004019/",
+    "published": "2026-12-29T12:06:10+00:00"
    }
   ]
  },
@@ -58,23 +369,23 @@
   "title": "הפרקליטות ביקשה לדחות ערעורי הליכוד ועוצמה יהודית על תוצאות הבחירות",
   "tag": "פוליטי · בחירות",
   "entities": [
+   "הפרקליטות",
+   "וועדת הבחירות המרכזית",
    "הליכוד",
    "עוצמה יהודית",
-   "כנסת ה-26",
-   "בית המשפט המחוזי בירושלים",
-   "ועדת הבחירות המרכזית",
-   "פרקליטות מחוז ירושלים (אזרחי)"
+   "כנסת ישראל",
+   "שב\"כ"
   ],
-  "disagreement": 7,
+  "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 0,
-   "right": 3
+   "left": 2,
+   "center": 1,
+   "right": 4
   },
-  "summary": "הפרקליטות ביקשה לדחות את הערעורים שהגישו הליכוד ועוצמה יהודית על תוצאות הבחירות לכנסת ה-26. הפרקליטות טוענת כי הערעורים מבוססים על ספקולציות ואין ראיות להמרצת בוחרים, ומדגישה שהבחירות התנהלו כסדרה.",
+  "summary": "הפרקליטות ביקשה לדחות את הערעורים שהגישו הליכוד ועוצמה יהודית על תוצאות הבחירות לכנסת, בנימוק שהם 'מבוססים על השערות חסרות תשתית ראייתית'. ועדת הבחירות המרכזית טוענת כי מערכת הבחירות התנהלה כסדרה. הליכוד מבקש לבטל את תוצאות הבחירות ב-120 קלפיות, ועוצמה יהודית דורשת ביטול כולל של הבחירות.",
   "frames": {
-   "left": "הפרקליטות ציינה כי עולה רושם שהערעורים הוגשו 'כדי להשאיר בשיח הציבורי את הטענה שהבחירות מוטלות בספק'.",
-   "right": "הליכוד מבקש לבטל את תוצאות הבחירות ב-120 קלפיות, ועוצמה יהודית מבקשים לערוך הצבעה חוזרת."
+   "left": "הפרקליטות טענה שהערעורים הוגשו 'כדי להשאיר בשיח הציבורי את הטענה שהבחירות מוטלות בספק'.",
+   "right": "מקורות ימין מציינים כי חלק מהחקירות עדיין מתנהלות, וכי בליכוד טוענים כי העלייה בשיעור ההצבעה בחברה הערבית הייתה חריגה מבחינה סטטיסטית."
   },
   "sources": [
    {
@@ -82,6 +393,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c248-da91-afeb-eadf7f910000",
     "published": "2026-12-29T14:54:51+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOME01bzFyWnBEY1g4aXNhMzhSbUxoZGdSYmx2b182Wi1fNFdBWGpHYVB6SU1BQnRaT2JXQWV3TUtmdEhqalZHeWRRVHh3ZFA5eW5veC1qTGViSDNPdFlDdkwtRkNvV1VUcEI1SGphRmRyOVFjbExsdHlOSGx2U055R3RuMFowRjZtb1hPMndGNmE4RTlQVkN5RzZTSTNjSURCdGxFdlhmN1RsbWVvZE52a0lJRnd1TlZaTWZxX2lfZ19pTEZCa1dwXzRBc1dYdUdUdHpmWlI3bF9sMFhWcl85SDJSVlRvaGFfdXFtRWE2dUY1VzVxa0kwVk5ZbjBITy1uWENSMTVLa1NPeXhPSmRLdEpOR2VuY25TWUw0ZnJ3",
+    "published": "2026-12-29T17:17:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b14r00lzzml",
+    "published": "2026-12-29T17:47:39+00:00"
    },
    {
     "outlet": "jdn",
@@ -100,6 +423,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020401-חודשיים-אחרי-הבחירות-מכה-כואבת-לליכוד",
     "published": "2026-12-29T15:05:41+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rUUFtZG91YTQyMnFoMHd6dENDamkyV2RuOEI2ODdCazZnS0xCLTJBTDBDRGlHdnZZd005TVlnWDZrNjJTMS1vUGpuaw",
+    "published": "2026-12-29T16:04:00+00:00"
    }
   ]
  },
@@ -191,7 +520,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "דניאל כי טוב מפתח תקווה הורשע בריגול לאיראן ונגזר עונשו: 5.5 שנות מאסר וקנס של 20 אלף שקלים. הוא ביצע עבור גורמים איראניים עשרות משימות, ריסס גרפיטי והציע לצלם את ביתו של חבר הכנסת בני גנץ.",
   "frames": {
@@ -234,6 +563,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GV1kydzZwMHFiM0x6SVlKRUczRHlfWHRlakRzWlFSd09yOFFHdlpvd3ZwTDkydTRNZ3FoamthWDJkaFBOSUZuSHpJWQ",
     "published": "2026-12-29T10:45:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/laws/iran-agent-sentenced-after-search-query",
+    "published": "2026-12-29T10:32:47+00:00"
    }
   ]
  },
@@ -382,7 +717,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 4
+   "right": 5
   },
   "summary": "תחקירים שפורסמו מציינים כי חיזבאללה ניצל את הכאוס בעקבות קריסת משטר אסד בסוריה כדי לשקם יכולות צבאית, בין היתר באמצעות ביזה של בסיסים סוריים וגיוס מומחים בתחומים שונים. איראן תמכה הלוגיסטית בהברחת נשק לארגון דרך עיראק וסוריה.",
   "frames": {
@@ -449,6 +784,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wbjYyVVJPYVI2VE9OMXdpaWhHaDdFemx0ZVhUcE5IWk9sQTI1aU5QU3dXX0E3MlZrc2tkbFBJWUtjOE1lTG1mcTBZWQ",
     "published": "2026-12-29T08:45:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797105/",
+    "published": "2026-12-29T19:19:53+00:00"
    }
   ]
  },
@@ -469,8 +810,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 3
   },
   "summary": "משרד הבריאות בעזה דיווח כי מספר ההרוגים ברצועה מאז ה-7 באוקטובר 2023 עומד על 75 אלף. בכתבות מצוינים שמותיהם של 1,128 תינוקות שמתו לפני גיל שנה, ושיעור הנשים והילדים מבין ההרוגים הוא 47%. מאז הפסקת האש באוקטובר 2025 נהרגו 1,845 בני אדם.",
   "frames": {
@@ -525,6 +866,18 @@
     "lean": "center",
     "link": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
     "published": "2026-12-29T15:00:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxWU52cmFuNE1SVS1IalZaWmRqWHFLSm1UWnZ2M29zY3BJNXFaS2xrdUY5UkwtcjYyU3E3ajFURmVXS3NuZnNaeXphYw",
+    "published": "2026-12-26T15:47:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/health/two-women-hospitalized-experimental-weight-loss",
+    "published": "2026-12-29T09:30:00+00:00"
    }
   ]
  },
@@ -544,7 +897,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
    "right": 1
   },
@@ -571,6 +924,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1huRnZUcHl6cnFIbEY0b3RYY0F5enJQanlzbmoyeU9wY0R2ZVZfb1A3MTI4ZXlLbWhXcllNbkUxR0tYZ3VuOUhrc0lvQzJYdzNfV2lES0RQMVBPa0l3bC1nZFA4TDQ3VXREdzd3dkFoanhRZzZxY3V0QmQ0NlZ0OXV3?oc=5",
     "published": "2026-12-29T13:00:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715609/",
+    "published": "2026-12-28T14:21:06+00:00"
    }
   ]
  },
@@ -589,7 +948,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 6
+   "right": 7
   },
   "summary": "תוכנית חדשה של צה\"ל כוללת שילוב נרחב של רחפנים ורובוטים. התוכנית כוללת מיליון רחפנים, 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים.",
   "frames": {
@@ -680,6 +1039,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai",
     "published": "2026-12-28T18:08:03+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/defense-and-tech/article-919697",
+    "published": "2026-12-29T13:48:04+00:00"
    }
   ]
  },
@@ -770,8 +1135,8 @@
   "disagreement": 4,
   "coverage": {
    "left": 3,
-   "center": 3,
-   "right": 4
+   "center": 4,
+   "right": 5
   },
   "summary": "ראש האופוזיציה בנימין נתניהו לא פנה את מעון רה״מ הזמני בירושלים, שאמור היה לשמש את גדי איזנקוט. נתניהו דורש להישאר במעון עד לסיום עבודות מיגון בביתו הפרטי ברחוב עזה. המדינה הקצתה את המעון באופן זמני עבור ראש הממשלה.",
   "frames": {
@@ -838,6 +1203,18 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-refuses-vacate-state-owned-prime-ministerial-apartment",
     "published": "2026-12-29T16:10:01+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/29/world-news/netanyahu-refuses-to-leave-state-owned-apartment-as-new-israel-prime-minister-waits-to-move-in-report/",
+    "published": "2026-12-29T18:41:55+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxTnBjNjBUZ3RGc1VsdVJNelQ0SDltSTQwSzZVdEc5dUJZZnZwemhOVHg2RlpnR0R3bHF3UTYtRUVNc3FZZVNuVlZ6RXdORHlSbmF1bzlRbm8tRzl3eFV6dV9rdHMtTV9XQkxuU1NBS05hdUNKWnc",
+    "published": "2026-12-29T18:14:42+00:00"
    }
   ]
  },
@@ -859,7 +1236,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 7
+   "right": 8
   },
   "summary": "היועצת המשפטית לממשלה, גלי בהרב-מיארה, הגישה מחדש כתב אישום נגד חברת הכנסת טלי גוטליב בגין פרסום פרטיו של איש שב״כ. גוטליב צפויה לבקש חסינות מהכנסת.",
   "frames": {
@@ -956,6 +1333,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2004102/",
     "published": "2026-12-29T16:06:01+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148564",
+    "published": "2026-12-29T20:06:14+00:00"
    }
   ]
  },
@@ -1097,7 +1480,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 6,
    "right": 6
   },
   "summary": "ראש האופוזיציה בנימין נתניהו התייחס בפתח ישיבת סיעת הליכוד לדיון במעורבות השבכ בהפגנות, ותקף את ראש הממשלה גדי איזנקוט. הוא טען כי ישנה כוונה להפעיל את השבכ נגד מפגינים וכי הדבר מהווה משטר דיקטטורי.",
@@ -1183,6 +1566,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/000001a2-bd4c-da91-afeb-fddf02ed0000",
     "published": "2026-12-28T18:12:45+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403712",
+    "published": "2026-12-29T17:13:55+00:00"
    }
   ]
  },
@@ -2251,7 +2640,7 @@
   "coverage": {
    "left": 4,
    "center": 9,
-   "right": 7
+   "right": 9
   },
   "summary": "ראש הממשלה גדי איזנקוט הנחה להקים צוות בין-משרדי לטפל באלימות ובהסתה. הדיון התקיים בהובלת המטה לביטחון לאומי, והשתתפו שרים, ראש השב\"כ, מפכ״ל המשטרה והיועצת המשפטית לממשלה.",
   "frames": {
@@ -2378,6 +2767,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1402817",
     "published": "2026-12-27T08:37:05+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/eisenkot-cabinet-security-violence-cohesion",
+    "published": "2026-12-27T09:08:29+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjOVlRVHF0ZWg5bFNEUjR0Q3YxLWRSRnVlbW9xc3AwblNIVWljbUxLbk10NHZ3VnZ4c3o1ZTVVSGhCdG9idHM3QTdlV0hhZVZiWGdOM05PTWR6N09lY0dRLWVsOVFpZw",
+    "published": "2026-12-27T07:55:49+00:00"
    }
   ]
  },

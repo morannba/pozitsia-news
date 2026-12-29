@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 30,
-    "c": 30,
-    "r": 40,
+    "l": 25,
+    "c": 33,
+    "r": 42,
     "count": {
       "left": 3,
-      "center": 3,
-      "right": 4
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -147,6 +147,28 @@
       "published": "2026-12-29T16:10:01+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "nypost",
+      "title": "נתניהו מסרב לפנות מדירת ראש הממשלה: דיווח",
+      "title_orig": "Netanyahu refuses to leave state-owned apartment as new Israel PM waits to move in: report",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/29/world-news/netanyahu-refuses-to-leave-state-owned-apartment-as-new-israel-prime-minister-waits-to-move-in-report/",
+      "author": "",
+      "published": "2026-12-29T18:41:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שבועות אחרי שסיים את תפקידו: נתניהו מסרב לפנות את מעון רה\"מ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxTnBjNjBUZ3RGc1VsdVJNelQ0SDltSTQwSzZVdEc5dUJZZnZwemhOVHg2RlpnR0R3bHF3UTYtRUVNc3FZZVNuVlZ6RXdORHlSbmF1bzlRbm8tRzl3eFV6dV9rdHMtTV9XQkxuU1NBS05hdUNKWnc",
+      "author": "",
+      "published": "2026-12-29T18:14:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -163,6 +185,6 @@
   },
   "published_at": "2026-12-28T22:47",
   "auto": true,
-  "updated_at": "2026-12-29T18:40",
-  "backfilled_at": "2026-12-29T18:40"
+  "updated_at": "2026-12-29T22:41",
+  "backfilled_at": "2026-12-29T22:41"
 }

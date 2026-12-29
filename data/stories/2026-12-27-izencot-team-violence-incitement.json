@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 20,
-    "c": 45,
-    "r": 35,
+    "l": 18,
+    "c": 41,
+    "r": 41,
     "count": {
       "left": 4,
       "center": 9,
-      "right": 7
+      "right": 9
     }
   },
   "image": {
@@ -257,6 +257,28 @@
       "published": "2026-12-27T08:37:05+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי ההכאות והפצועים בהפגנות: המסר של איזנקוט למנהיגים \"מכל הצדדים\" | גל תקיפות נרחב בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-cabinet-security-violence-cohesion",
+      "author": "",
+      "published": "2026-12-27T09:08:29+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "רה\"מ איזנקוט על המחאות: \"משבחים את גילויי הדמוקרטיה, אבל נגד האלימות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjOVlRVHF0ZWg5bFNEUjR0Q3YxLWRSRnVlbW9xc3AwblNIVWljbUxLbk10NHZ3VnZ4c3o1ZTVVSGhCdG9idHM3QTdlV0hhZVZiWGdOM05PTWR6N09lY0dRLWVsOVFpZw",
+      "author": "",
+      "published": "2026-12-27T07:55:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -274,6 +296,6 @@
   },
   "published_at": "2026-12-28T06:50",
   "auto": true,
-  "updated_at": "2026-12-29T18:40",
-  "backfilled_at": "2026-12-29T18:40"
+  "updated_at": "2026-12-29T22:42",
+  "backfilled_at": "2026-12-29T22:42"
 }

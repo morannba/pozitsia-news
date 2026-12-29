@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 0,
-    "c": 25,
-    "r": 75,
+    "l": 17,
+    "c": 16,
+    "r": 67,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 1,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -81,6 +81,28 @@
       "published": "2026-12-29T09:55:08+00:00",
       "angle": "מציין את המחמאות של יו״ר הכנסת לחבר הכנסת סעדה בעקבות בחירתו לתפקיד.",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "בן גביר ימונה ליו\"ר הוועדה לזכויות הילד: יכנס דיון על \"אלימות כלפי קטינים בהפגנות הימין\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715730/",
+      "author": "",
+      "published": "2026-12-29T08:51:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "אושרו המינויים בוועדות: סעדה בביקורת המדינה, טייב בעלייה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004019/",
+      "author": "",
+      "published": "2026-12-29T12:06:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -102,5 +124,7 @@
     "open": 0
   },
   "published_at": "2026-12-29T18:48",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-29T22:41",
+  "backfilled_at": "2026-12-29T22:41"
 }

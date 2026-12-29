@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 29,
+    "r": 71,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -103,6 +103,17 @@
       "published": "2026-12-29T10:45:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "עבד עבור איראן וחיפש מה עונשו אם ייתפס: זה עונשו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/laws/iran-agent-sentenced-after-search-query",
+      "author": "",
+      "published": "2026-12-29T10:32:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +123,6 @@
   },
   "published_at": "2026-12-29T14:45",
   "auto": true,
-  "updated_at": "2026-12-29T18:39",
-  "backfilled_at": "2026-12-29T18:39"
+  "updated_at": "2026-12-29T22:41",
+  "backfilled_at": "2026-12-29T22:41"
 }

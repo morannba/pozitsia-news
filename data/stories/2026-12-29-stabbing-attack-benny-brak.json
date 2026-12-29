@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-29-stabbing-attack-benny-brak",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T22:54",
+  "title": "אירוע דקירה בבני ברק: גבר כבן 45 נפצע בינוני, מצוד אחר חשוד",
+  "tag": "פלילים · בני ברק",
+  "arena": "ישראל",
+  "summary_center": "גבר בן 45 נפצע באורח בינוני לאחר שנדקר בבני ברק. המשטרה פתחה בחקירה, ובשלב זה כל כיווני החקירה נבדקים.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין טוענים כי מדובר בחשד לפיגוע או אירוע בעל רקע לאומני. מקור אחד אף מציין חשד שהחשוד הוא בן מיעוטים.",
+  "summary_center_frame": "מקורות במרכז מדווחים על חקירה ראשונית, תוך ציון שכל כיווני החקירה נבדקים.",
+  "common": "לפי כל המקורות, הפצוע פונה לבית החולים שיבא בתל השומר במצב בינוני והמשטרה עורכת סריקות לאיתור חשודים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים על אירוע דקירה בבני ברק, פציעה בינונית וסריקות משטרתיות.",
+  "entities": [
+    "בני ברק",
+    "שיבא תל השומר",
+    "שב\"כ",
+    "המשטרה",
+    "מד״א",
+    "חיד"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 14,
+    "c": 29,
+    "r": 57,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/29/4b5496c0-03b7-11f2-8118-21bdffd2e4d1__h900_w1600.jpeg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/criminal/bnei-brak-stabbing-shin-bet-joins-investigation"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "בן 45 נפצע בינוני בתקרית אלימה בבני ברק; הרקע פלילי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715875/",
+      "author": "",
+      "published": "2026-12-29T16:31:48+00:00",
+      "angle": "מדווח על הפצוע כבן 45 שנפצע בינוני בתקרית אלימה פלילית.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "כל הכיוונים נבדקים: גבר נדקר בבני ברק, שב\"כ מעורב בחקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/criminal/bnei-brak-stabbing-shin-bet-joins-investigation",
+      "author": "i24NEWS",
+      "published": "2026-12-29T18:38:17+00:00",
+      "angle": "מציין מעורבות של שב\"כ בחקירה וכי כל הכיוונים נבדקים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "אירוע דקירה בבני ברק: גבר נפצע בינוני, מצוד אחר חשוד - נבדק חשד לאירוע לאומני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403706",
+      "author": "",
+      "published": "2026-12-29T17:02:46+00:00",
+      "angle": "מציין חשד לאירוע לאומני ופותח בחקירה.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "חשד לפיגוע בבני ברק: אברך בן 45 נדקר בגבו, מצוד אחר החשודים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2797093/",
+      "author": "מערכת JDN",
+      "published": "2026-12-29T18:17:46+00:00",
+      "angle": "מציג את האירוע כחשד לפיגוע ומתייחס לפצוע כאברך.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "גבר נדקר בבני ברק - במשטרה בודקים את כל כיווני החקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22170842",
+      "author": "אבי כהן",
+      "published": "2026-12-29T18:16:10+00:00",
+      "angle": "מציין את האפשרות שמדובר בפיגוע.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "דיווח ראשוני: אירוע דקירה בבני ברק; הדוקר נמלט",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020425-דיווח-ראשוני-אירוע-דקירה-בבני-ברק-הדוקר",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-29T17:20:08+00:00",
+      "angle": "מתאר אירוע דקירה ופותח בחקירה ובמצוד.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "חשד לפיגוע בלב בני ברק: אברך בן 45 נדקר בגבו על ידי בן מיעוטים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/haredim/bnei-brak-stabbing-attack-suspected",
+      "author": "כיכר השבת",
+      "published": "2026-12-29T16:52:53+00:00",
+      "angle": "טוען שהדוקר הוא בן מיעוטים וכי מדובר באירוע בעל רקע לאומני.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T22:55",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-29T22:57",
+  "auto": true
+}
