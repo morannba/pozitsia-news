@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 15,
-    "c": 39,
-    "r": 46,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 2,
-      "center": 5,
+      "center": 6,
       "right": 6
     }
   },
@@ -180,6 +180,17 @@
       "published": "2026-12-28T16:54:04+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "היועמ\"שית הגישה כתב אישום נגד גוטליב על חשיפת בכיר בשב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VzFtZXllUlFsYnE0TzBRSHpkM09haHJtV19SMDVtcVdsR3k4X1BTajdMbEFCSkJ2SmViUFVEeGNsVG5KTURtSkR0ZHcxQlUtMXRERGNrTFBjX0YyV1RWYnlGWFZadTU4UmJJZ1dMeWlqRUZoa3Z3Ums0cno",
+      "author": "",
+      "published": "2026-12-28T16:49:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -189,6 +200,6 @@
   },
   "published_at": "2026-12-28T22:47",
   "auto": true,
-  "updated_at": "2026-12-29T09:07",
-  "backfilled_at": "2026-12-29T09:07"
+  "updated_at": "2026-12-29T10:39",
+  "backfilled_at": "2026-12-29T10:39"
 }

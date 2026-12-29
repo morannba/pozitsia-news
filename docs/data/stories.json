@@ -1,5 +1,184 @@
 [
  {
+  "id": "2026-12-29-us-destroys-iranian-drone-hormuz",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-us-destroys-iranian-drone-hormuz.html",
+  "title": "צבא ארה\"ב השמיד כלי שיט איראני בלתי מאויש במצר הורמוז",
+  "tag": "ביטחון · מזרח התיכון",
+  "entities": [
+   "ארצות הברית",
+   "איראן",
+   "מצר הורמוז",
+   "משמרות המהפכה האסלאמית",
+   "פיקוד המרכז של צבא ארה\"ב (CENTCOM)"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 4
+  },
+  "summary": "צבא ארצות הברית השמיד כלי שיט איראני בלתי מאויש במצר הורמוז. הכלי שוגר על ידי משמרות המהפכה האסלאמית מחופי איראן, ונחשד בניסיון להנחת מוקשים ימיים. האירוע התרחש בין יום שני לשלישי.",
+  "frames": {
+   "left": "",
+   "right": "כוחות פיקוד המרכז של צבא ארצות הברית ביצעו תקיפה אווירית במצר הורמוז, והשמידו כלי שיט בלתי מאויש ששיגרו משמרות המהפכה. הכלי הושמד באמצעות חימוש מדויק."
+  },
+  "sources": [
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWHF6WkN0QTJwMkt2TF9aLVYtaGxORUg1aEhoaHNfTVAyVEJCcDhMbTdCTWV1NWNGQlNtV0FWY1NJYm9WekU4Z0NnaDJXMWVYSFNQeWxMUXdINHV6cnlwTGJHMVkyRldEb1p0U1poMGM4Q2RqLWtYN1hTV1JYdlNrY0E3NllMamI2Q3NyM28zWWw1RjN2NGdpTF9YaVdHZmpVTzBmMUdRSE54eGs5YThuT3ppajhrWjl5SElfdkkxNGR0cENvdGZodDltanMta2pJTENtVDF5eU1vTUsxc2dJ?oc=5",
+    "published": "2026-12-29T04:57:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403441",
+    "published": "2026-12-29T00:21:17+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/world/us-destroys-suspected-iranian-mine-laying-sea-drone",
+    "published": "2026-12-29T08:22:52+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/video/2796484/",
+    "published": "2026-12-29T05:50:18+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/us-centcom-destroys-iran-drone-hormuz",
+    "published": "2026-12-29T05:07:46+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+    "published": "2026-12-29T01:15:45+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-bent-attacks-izencot-coalition-conscription",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-bent-attacks-izencot-coalition-conscription.html",
+  "title": "בנט תקף את איזנקוט ואת הקואליציה על מדיניות הגיוס",
+  "tag": "פוליטי · גיוס",
+  "entities": [
+   "נפתלי בנט",
+   "גדי איזנקוט",
+   "אביגדור ליברמן",
+   "יאיר לפיד",
+   "מפלגת ביחד",
+   "הכנסת"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 4
+  },
+  "summary": "נפתלי בנט, יו\"ר מפלגת \"ביחד\", תקף את ראש הממשלה גדי איזנקוט ואת הקואליציה במהלך נאום במליאת הכנסת. הוא האשים אותם בהפרת הבטחות בנושא השוויון בנטל ובהעדפת דרישות של מפלגות חרדיות וערביות על פני צורכי המשרתים, כמו גם בהפקרת משרתי המילואימנים. הוא כינה את איזנקוט \"ראש ממשלה בהונאה\".",
+  "frames": {
+   "left": "",
+   "right": "המקורות הימניים מתארים את הנאום כמתקפה חריפה, תוך ציטוט של בנט שאמר: \"זאת לא הייתה הבטחת בחירות - זו הייתה ההבטחה של הבחירות\" והוסיף כי הממשלה היא \"ממשלה שקמה על הונאת הבחירות הגדולה בתולדות ישראל\". הם מדגישים את הטענות של בנט לפיהן איזנקוט ושותפיו לקואליציה הפרו הבטחות בנושא גיוס החרדים."
+  },
+  "sources": [
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020319-בנט-במתקפה-חריפה-נעמד-דום-בפני-טיבי",
+    "published": "2026-12-29T07:19:14+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22163511",
+    "published": "2026-12-29T04:45:50+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBndmdBV0xLVV9WZUhFYThsUEJrMUZWYlZUdXZkUlhXQTZQZnk1LXZva3VTWVBqNW5JOWRvYTB2VGtUdWU5TGQ4MHNvbw?oc=5",
+    "published": "2026-12-28T20:59:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/bennett-attacks-eisenkot-draft-fraud",
+    "published": "2026-12-28T18:11:48+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-hezbollah-syria-collapse-military-strength",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-hezbollah-syria-collapse-military-strength.html",
+  "title": "חיזבאללה ניצל קריסת משטר אסד לשיקום כוחו הצבאי - תחקיר",
+  "tag": "ביטחון · לבנון· סוריה",
+  "entities": [
+   "חיזבאללה",
+   "בשאר אל-אסד",
+   "איראן",
+   "סוריה",
+   "לבנון",
+   "ניו יורק טיימס"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "תחקירים שפורסמו מציינים כי חיזבאללה ניצל את הכאוס בעקבות קריסת משטר אסד בסוריה כדי לשקם יכולות צבאית, בין היתר באמצעות ביזה של בסיסים סוריים וגיוס מומחים בתחומים שונים. איראן תמכה הלוגיסטית בהברחת נשק לארגון דרך עיראק וסוריה.",
+  "frames": {
+   "left": "הארץ מציין כי חיזבאללה גייס מאות יוצאי מנגנוני הביטחון של המשטר הסורי, כולל מומחים לסייבר ולנשק כימי. הכתבה מדגישה את תפקידה של איראן בהקמת נתיבי הברחה חדשים.",
+   "right": "ערוץ 14 וכיכר השבת מציינים שהתחקירים חושפים גיוס מדעני הנשק הכימי הסורים על ידי חיזבאללה, כמו גם ביזה של בסיסים צבאים סוריים לפני תקיפות ישראליות. ישראל היום מתמקדת בהברחת נשקים דרך לבנון וגבול עיראק."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-29/ty-article/.premium/000001a2-c0a3-da8c-a9e3-daffde090000",
+    "published": "2026-12-29T07:15:43+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/hezbollah-recruited-chemical-weapons-experts-after",
+    "published": "2026-12-29T07:31:22+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkpbv0gfxx",
+    "published": "2026-12-29T07:06:38+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003914/",
+    "published": "2026-12-29T08:21:08+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/hezbollah-recruits-syrian-chemical-weapons-experts",
+    "published": "2026-12-29T07:36:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22164061",
+    "published": "2026-12-29T07:13:15+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29-gaza-health-ministry-death-toll",
   "date": "2026-12-29",
   "url": "https://pozitsia.co.il/story/2026-12-29-gaza-health-ministry-death-toll.html",
@@ -7,22 +186,22 @@
   "tag": "סכסוך · עזה",
   "entities": [
    "חמאס",
+   "ישראל",
    "עזה",
-   "משרד הבריאות",
-   "אנואר אבו ריאלה",
-   "שיפא",
-   "צה\"ל"
+   "גדי איזנקוט",
+   "משרד הבריאות (בעזה)",
+   "אנואר אבו ריאלה"
   ],
-  "disagreement": 4,
+  "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 0,
+   "left": 2,
+   "center": 1,
    "right": 2
   },
-  "summary": "משרד הבריאות בעזה דיווח כי מניין ההרוגים ברצועה מאז ה־7 באוקטובר 2023 עומד על 75 אלף. לפי הנתונים, 1,128 תינוקות נהרגו מתחת לגיל שנה ו-47% מההרוגים הם נשים וילדים.",
+  "summary": "משרד הבריאות בעזה דיווח כי מספר ההרוגים ברצועה מאז ה-7 באוקטובר 2023 עומד על 75 אלף. בכתבות מצוינים שמותיהם של 1,128 תינוקות שמתו לפני גיל שנה, ושיעור הנשים והילדים מבין ההרוגים הוא 47%. מאז הפסקת האש באוקטובר 2025 נהרגו 1,845 בני אדם.",
   "frames": {
-   "left": "משרד הבריאות בעזה דיווח על מותו של אנואר אבו ריאלה, אח בבית החולים שיפא, שנפגע מירי צה\"ל באזור א-סודאניה שממערב לעיר עזה.",
-   "right": "Israel National News ו'ערוץ 7' מתארים את משרד הבריאות בעזה כמשרד הנתון לשליטת ארגון הטרור חמאס, או שנשלט על ידי החמאס."
+   "left": "מקורות השמאל מציינים כי ב-7 באוקטובר התרחש ההתקפה הקטלנית ביותר בישראל בהיסטוריה, שבה נהרגו כ-1,200 איש ולכדו 251 בני ערובה. הכתבות מזכירות את המעורבות של ממשלת איזנקוט בניהול הלחימה.",
+   "right": "מקורות הימין מציינים כי משרד הבריאות בעזה נמצא בשליטת ארגון חמאס, המתואר כארגון טרור. הם מדגישים את הטענה של משרד הבריאות עצמו."
   },
   "sources": [
    {
@@ -30,6 +209,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bc0e-dc6a-adf7-fe0e6b0f0000",
     "published": "2026-12-28T16:01:24+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR0VGS0JhMkVQMENWa0ozMlNtQnJNTkYyc1IxYTY1X2doX0F2a0Q5c1ZneUJxZ2dSd3hFU24wckhpdUFtZHVUUzI5emx0enpCdUtreW9KZHduazlEMllsMnFKNHB6dVpVZ3dSY2YtOG1Ic3hVR3JNRXJCOVNSeGw0ckJhZmRac3pLQ3NmNkIyY1F5NFYyUXJKRUxYelU1cVlmWUdhbVAtMWlfQUk2aFM3aHYwUnFka3BGRFFfdGRpRXoyaTB2NUtqbkxuZU9vZWdUNVZnVVMySzFvZTB5VFFUYk9Yak84QVFvbWtlMGZHSUloS1RlQ0lj",
+    "published": "2026-12-28T17:49:00+00:00"
+   },
+   {
+    "outlet": "npr",
+    "lean": "center",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "published": "2026-12-29T06:57:28+00:00"
    },
    {
     "outlet": "inn_en",
@@ -42,6 +233,55 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148385",
     "published": "2026-12-29T01:42:16+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28-israel-military-drones-robots-future-warfare",
+  "date": "2026-12-28",
+  "url": "https://pozitsia.co.il/story/2026-12-28-israel-military-drones-robots-future-warfare.html",
+  "title": "תוכנית צה\"ל: מיליון רחפנים, עשרת אלפים רובוטים ושינוי שדה הקרב",
+  "tag": "ביטחון · טכנולוגיה צבאית",
+  "entities": [
+   "צה\"ל",
+   "ישראל",
+   "האיחוד האמירויות"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "תוכנית חדשה של צה\"ל כוללת שילוב נרחב של רחפנים ורובוטים. התוכנית כוללת מיליון רחפנים, 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים.",
+  "frames": {
+   "left": "TheMarker מתמקד בשאלה האם תוכנית צה\"ל לחשבוב טכנולוגי תוביל לחיסכון בכסף או לבזבוז משאבים.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnZTQmZ2bW9qT2c1bVVEYnlwNEFIdTRSME9ZZW5uWEtsbDljR1ZFQ0NiU25KN3cyR2luN1JSaHJLc0VyNE04OF9QNXlZZW8tUE9wc256V09uMHRnMW9kS0x2NGk5aXVVdFhIUExsN3h5T29QcmNsM1pON0hrbGdSOERYVGJsTlZMQ0lpdm9YV3FPUGo2c2tfczVnZkNGdWFnU2xzYjBSWnM4TUE?oc=5",
+    "published": "2026-12-28T16:30:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSEFPWTFLMlZFRGRTUXc5M1RwbFV2ZTdka3BBeGJTdFdqWEFYOUhmU3NYMnlhZkZYRkgtbXBKbGtyeFNsQXMxZEtEOVdRYzVkSzdvajJ3MXFQY1JaMkZ0aEI0N3BTS2RXSElhN1B2Umw?oc=5",
+    "published": "2026-12-28T16:31:21+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdFc3SHJoWFFlbHZUTnpadVpCOXUwcE9tVUFMalhwN3NGZ28xUFlxMld1THN3QkRWaHJiNEp4a1VJazJGOE5BNlRLcTRvQ0hDQVJzd2l4bWc2NFBEQmw3ODd3RkJBaTM5?oc=5",
+    "published": "2026-12-28T16:30:00+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHRENnlXZlA5MXRNbWhtN01nX0NtdlN1MkdBeTVSbUtLM2Q0bTc1bHVWY2FRRnF4dC1rWjhCWkhoTzgtQ28xTjNWY3JMbXpfNzNwNWk1d0Z1YzNuUEVsNWEwN2JLUkthMW84NTdvMGdyUGJTUXEyN1FHOEtNQ25yVU1Rbmh4c2QwcGJJWnUzUlRGU2xGc1BwVXRESDJ4MVltWm1VR1FfbUhuZjF0T0hUaDlpOEdmdGpGMGhIRUphbFVpaGc?oc=5",
+    "published": "2026-12-29T06:27:51+00:00"
    }
   ]
  },
@@ -127,7 +367,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "ראש האופוזיציה בנימין נתניהו לא פנה את מעון רה״מ הזמני בירושלים, שאמור היה לשמש את גדי איזנקוט. נתניהו דורש להישאר במעון עד לסיום עבודות מיגון בביתו הפרטי ברחוב עזה. המדינה הקצתה את המעון באופן זמני עבור ראש הממשלה.",
   "frames": {
@@ -182,6 +422,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/sjrlsmgmme",
     "published": "2026-12-28T19:11:02+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22148656",
+    "published": "2026-12-27T10:28:20+00:00"
    }
   ]
  },
@@ -202,7 +448,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 6,
    "right": 6
   },
   "summary": "היועצת המשפטית לממשלה, גלי בהרב-מיארה, הגישה מחדש כתב אישום נגד חברת הכנסת טלי גוטליב בגין פרסום פרטיו של איש שב״כ. גוטליב צפויה לבקש חסינות מהכנסת.",
@@ -288,6 +534,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/news/tali-gottlieb-indictment-shabak-leak",
     "published": "2026-12-28T16:54:04+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VzFtZXllUlFsYnE0TzBRSHpkM09haHJtV19SMDVtcVdsR3k4X1BTajdMbEFCSkJ2SmViUFVEeGNsVG5KTURtSkR0ZHcxQlUtMXRERGNrTFBjX0YyV1RWYnlGWFZadTU4UmJJZ1dMeWlqRUZoa3Z3Ums0cno",
+    "published": "2026-12-28T16:49:11+00:00"
    }
   ]
  },
@@ -430,7 +682,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "ראש האופוזיציה בנימין נתניהו התייחס בפתח ישיבת סיעת הליכוד לדיון במעורבות השבכ בהפגנות, ותקף את ראש הממשלה גדי איזנקוט. הוא טען כי ישנה כוונה להפעיל את השבכ נגד מפגינים וכי הדבר מהווה משטר דיקטטורי.",
   "frames": {
@@ -485,6 +737,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQSFR2amZTTVlTdnpVM1A4M0NzTTVnbnp5NHpja0JFUkVyVkNER0lMYkRYLW1URlEyalFvaHg4R3J6R25vMEs5TzhsVzktaVA5cnhDcDlPWXRFeTIzZ0xieXlDejZVLUg0eGc",
     "published": "2026-12-27T12:04:38+00:00"
+   },
+   {
+    "outlet": "kolyehudi",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxORDNzdTh2OERlN01TcXE1OHc3ek9Bb2c0TGstSDBnNlJndnZtNHdIejV5cjg3T2ZDU3Fmbk9oOUZ3ZW1CSk5URUNvZ3FHMzhHby1HYXZIS2J5VzhkMEVOa3BJbV9WV3VkbmNiYTF0RHppb0NkcDhBczV2N2RPcGhTUXk3X0RiMVh2akZsaWg4THB2ZUxqUC1wRFYtcXo5Y05uTDJkZ1Z1Y3NfWDZOME8tRmVwOU5UUmNXWVBRdjNXd0dZR01jYnZnU3hoa2NiLU5ELVhjQjgzZURZMUowTWdzd01jUkhoMUNSN1lzbzZvWHVwUFhZZ1JwWEtqYWVUOUNWbjhzRjFDVkw2X3NkNS14Y25Gb3Y0WlRkaWdoVDFBd2NSTi1rS0U2YnVEMXVlWVZWNHJsQVhyWjFZdE1nWG9rWGp0UEotZzFESEVveDJ1cUJXaU9IRTZSVWljdUdnSXNzMXdUUGdVdVhtTHRDVWxJaXF3bG56NWNLWlVtSlU4aTJoY205dGxpMTN1WWZzV1hqWllQaEQ1ZXJwNFdtbUpNQTZfVkJYWnRzTkU5ZGFNRFlyOUR1eFBvSVB0ZnNWMloyTmh2OVlWczZjYnNTRDAtMUFSQjk5Nm04QlRPWWhwWUx6SmhsMXprOFdMbFhVcnplc1Y5ZGxqenVjVXhPYzdSTzZjcmRfMzkyYmF4WnRRS1hvZVBON3FDZzcyaXNSN1NtYnF6VkRfTk80cDM0b1gzRVR0NEE1aVRzTmllcTFzU1lPUQ",
+    "published": "2026-12-28T11:41:00+00:00"
    }
   ]
  },
@@ -1533,7 +1791,7 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 2,
+   "left": 4,
    "center": 7,
    "right": 7
   },
@@ -1638,6 +1896,18 @@
     "lean": "center",
     "link": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
     "published": "2026-12-27T19:00:00+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+    "published": "2026-12-27T01:52:53+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "published": "2026-12-26T13:32:54+00:00"
    }
   ]
  },
@@ -1869,7 +2139,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 3,
-   "center": 2,
+   "center": 3,
    "right": 8
   },
   "summary": "סגן נשיא ארה\"ב, ג'יי.די ואנס ושר האוצר סקוט בסנט, שיגרו מכתב לאיראן בתחילת החודש והציעו לקיים משא ומתן ישיר כדי למנוע הסלמה. המסר כלל מספר טלפון ליצירת קשר באמצעות וואטסאפ, אך איראן עדיין לא השיבה.",
@@ -1955,6 +2225,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/world-news/trump-letter-to-iran-via-vance",
     "published": "2026-12-27T18:23:14+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/usa-canada/trump-threatens-iran-during-santa-claus-call",
+    "published": "2026-12-25T05:26:45+00:00"
    }
   ]
  },
@@ -2395,7 +2671,7 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 6,
+   "left": 7,
    "center": 8,
    "right": 10
   },
@@ -2548,6 +2824,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383968020",
     "published": "2026-12-27T13:31:53+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGtWSVNRMkFsQkdNcUlmWkZNclpzd0c1NWdQb3ZLY1pFWEV4Qm5GUHVIZUpldWotakJNY2ZhTDVXSUNrODJ5ckNjTGxXRmhpTkJXSUtuZWZmNF9lVFBJOFI4eTFINXoxNElfaHVEQ3NqVjlWc0hYNGFWcHFmcHdhX1BhVVE4dzc5blZmOV83QXBfZkV4cVE2aFF2TTBodEFZ0gGmAUFVX3lxTE8zWlJTWEdCWVVORjRDY19yQVVBTERNQl9nQndIYjBrS1ZSSXdQOG9oSlJmTkFjLTlKWlFudzdNNkVYVTVYdTRHQk1Sc0NraXYtekFoYTdBOEs4eGRwWEZBb2xiNXltLUdlbUpyMHVOQW5BeEU0Z2JFaVNGWGttQ08tMk9jcGNrQ0FJZmFER01YS3gxV2NNZ2FPN0I4bGhZT3BWSnBsUVE",
+    "published": "2026-12-28T01:55:44+00:00"
    }
   ]
  },

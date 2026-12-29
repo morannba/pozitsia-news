@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 11,
+    "c": 33,
+    "r": 56,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,17 @@
       "published": "2026-12-27T12:04:38+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kolyehudi",
+      "title": "הממשלה מודאגת מהתרחבות המחאה ומכניסה את השב\"כ; בימין חוששים מסתימת פיות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxORDNzdTh2OERlN01TcXE1OHc3ek9Bb2c0TGstSDBnNlJndnZtNHdIejV5cjg3T2ZDU3Fmbk9oOUZ3ZW1CSk5URUNvZ3FHMzhHby1HYXZIS2J5VzhkMEVOa3BJbV9WV3VkbmNiYTF0RHppb0NkcDhBczV2N2RPcGhTUXk3X0RiMVh2akZsaWg4THB2ZUxqUC1wRFYtcXo5Y05uTDJkZ1Z1Y3NfWDZOME8tRmVwOU5UUmNXWVBRdjNXd0dZR01jYnZnU3hoa2NiLU5ELVhjQjgzZURZMUowTWdzd01jUkhoMUNSN1lzbzZvWHVwUFhZZ1JwWEtqYWVUOUNWbjhzRjFDVkw2X3NkNS14Y25Gb3Y0WlRkaWdoVDFBd2NSTi1rS0U2YnVEMXVlWVZWNHJsQVhyWjFZdE1nWG9rWGp0UEotZzFESEVveDJ1cUJXaU9IRTZSVWljdUdnSXNzMXdUUGdVdVhtTHRDVWxJaXF3bG56NWNLWlVtSlU4aTJoY205dGxpMTN1WWZzV1hqWllQaEQ1ZXJwNFdtbUpNQTZfVkJYWnRzTkU5ZGFNRFlyOUR1eFBvSVB0ZnNWMloyTmh2OVlWczZjYnNTRDAtMUFSQjk5Nm04QlRPWWhwWUx6SmhsMXprOFdMbFhVcnplc1Y5ZGxqenVjVXhPYzdSTzZjcmRfMzkyYmF4WnRRS1hvZVBON3FDZzcyaXNSN1NtYnF6VkRfTk80cDM0b1gzRVR0NEE1aVRzTmllcTFzU1lPUQ",
+      "author": "",
+      "published": "2026-12-28T11:41:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -134,6 +145,6 @@
   },
   "published_at": "2026-12-28T18:46",
   "auto": true,
-  "updated_at": "2026-12-29T09:07",
-  "backfilled_at": "2026-12-29T09:07"
+  "updated_at": "2026-12-29T10:39",
+  "backfilled_at": "2026-12-29T10:39"
 }

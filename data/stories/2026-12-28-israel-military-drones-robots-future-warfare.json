@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-28-israel-military-drones-robots-future-warfare",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-28",
+  "created": "2026-12-29T10:49",
+  "title": "תוכנית צה\"ל: מיליון רחפנים, עשרת אלפים רובוטים ושינוי שדה הקרב",
+  "tag": "ביטחון · טכנולוגיה צבאית",
+  "arena": "ישראל",
+  "summary_center": "תוכנית חדשה של צה\"ל כוללת שילוב נרחב של רחפנים ורובוטים. התוכנית כוללת מיליון רחפנים, 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים.",
+  "summary_left": "TheMarker מתמקד בשאלה האם תוכנית צה\"ל לחשבוב טכנולוגי תוביל לחיסכון בכסף או לבזבוז משאבים.",
+  "summary_right": "",
+  "summary_center_frame": "חדשות 13 וכלכליסט מתארים את התוכנית כשינוי בשדה הקרב, הכולל שילוב של רחפנים, רובוטים וכלי שיט אוטונומיים.",
+  "common": "הדיווחים מוסכם על כך שהתוכנית כוללת מיליון רחפנים ו-10,000 רובוטים.",
+  "dispute": "כלכליסט מציין כי התוכנית צפויה להתממש תוך שנה, בעוד ששאר המקורות אינם מציינים מסגרת זמן ספציפית.",
+  "entities": [
+    "צה\"ל",
+    "ישראל",
+    "האיחוד האמירויות"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 25,
+    "c": 75,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": null,
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "מיליון רחפנים ועשרת אלפים רובוטים: האם צה\"ל יחסוך כסף או יבזבז יותר?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnZTQmZ2bW9qT2c1bVVEYnlwNEFIdTRSME9ZZW5uWEtsbDljR1ZFQ0NiU25KN3cyR2luN1JSaHJLc0VyNE04OF9QNXlZZW8tUE9wc256V09uMHRnMW9kS0x2NGk5aXVVdFhIUExsN3h5T29QcmNsM1pON0hrbGdSOERYVGJsTlZMQ0lpdm9YV3FPUGo2c2tfczVnZkNGdWFnU2xzYjBSWnM4TUE?oc=5",
+      "author": "",
+      "published": "2026-12-28T16:30:00+00:00",
+      "angle": "TheMarker בוחן את ההיבטים הכלכליים של התוכנית ואת השאלה אם היא תחסוך או תוסיף הוצאות.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "מיליון רחפנים ו-10,000 רובוטים ב-2028: צה\"ל משנה את שדה הקרב",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSEFPWTFLMlZFRGRTUXc5M1RwbFV2ZTdka3BBeGJTdFdqWEFYOUhmU3NYMnlhZkZYRkgtbXBKbGtyeFNsQXMxZEtEOVdRYzVkSzdvajJ3MXFQY1JaMkZ0aEI0N3BTS2RXSElhN1B2Umw?oc=5",
+      "author": "",
+      "published": "2026-12-28T16:31:21+00:00",
+      "angle": "חדשות 13 מתמקדות בהשלכות הטקטיות והאסטרטגיות של שילוב טכנולוגיות חדשות בשדה הקרב.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "לא רק מיליון רחפנים: צה\"ל רוצה 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים בתוך שנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OdFc3SHJoWFFlbHZUTnpadVpCOXUwcE9tVUFMalhwN3NGZ28xUFlxMld1THN3QkRWaHJiNEp4a1VJazJGOE5BNlRLcTRvQ0hDQVJzd2l4bWc2NFBEQmw3ODd3RkJBaTM5?oc=5",
+      "author": "",
+      "published": "2026-12-28T16:30:00+00:00",
+      "angle": "כלכליסט מדגיש את המהירות הצפויה ליישום התוכנית ואת היעדים הכמותיים שלה.",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "מיליון רחפנים ו-10 אלף רובוטים: התוכנית החדשה של ישראל למלחמה עתידית",
+      "title_orig": "One million drones and 10,000 robots: Israel's new plan for future warfare",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHRENnlXZlA5MXRNbWhtN01nX0NtdlN1MkdBeTVSbUtLM2Q0bTc1bHVWY2FRRnF4dC1rWjhCWkhoTzgtQ28xTjNWY3JMbXpfNzNwNWk1d0Z1YzNuUEVsNWEwN2JLUkthMW84NTdvMGdyUGJTUXEyN1FHOEtNQ25yVU1Rbmh4c2QwcGJJWnUzUlRGU2xGc1BwVXRESDJ4MVltWm1VR1FfbUhuZjF0T0hUaDlpOEdmdGpGMGhIRUphbFVpaGc?oc=5",
+      "author": "",
+      "published": "2026-12-29T06:27:51+00:00",
+      "angle": "The National (UAE) מדווח על התוכנית כחלק מהיערכות של צה\"ל לעידן חדש של לחימה רובוטית.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T10:50",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "התוכנית כוללת מיליון רחפנים, 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים.",
+        "detail": "המשפט מזכיר כלי שיט אוטונומיים, דבר שאינו מופיע בכתבה הראשונה (1). הוא כן מופיע בכתבה השלישית."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-29T10:51",
+  "auto": true
+}

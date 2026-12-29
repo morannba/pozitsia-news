@@ -23,11 +23,11 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 25,
-    "c": 33,
-    "r": 42,
+    "l": 28,
+    "c": 32,
+    "r": 40,
     "count": {
-      "left": 6,
+      "left": 7,
       "center": 8,
       "right": 10
     }
@@ -301,6 +301,17 @@
       "published": "2026-12-27T13:31:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "שלושה פיצוצים הרסו בניינים בפרברי ביירות, לבנון",
+      "title_orig": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGtWSVNRMkFsQkdNcUlmWkZNclpzd0c1NWdQb3ZLY1pFWEV4Qm5GUHVIZUpldWotakJNY2ZhTDVXSUNrODJ5ckNjTGxXRmhpTkJXSUtuZWZmNF9lVFBJOFI4eTFINXoxNElfaHVEQ3NqVjlWc0hYNGFWcHFmcHdhX1BhVVE4dzc5blZmOV83QXBfZkV4cVE2aFF2TTBodEFZ0gGmAUFVX3lxTE8zWlJTWEdCWVVORjRDY19yQVVBTERNQl9nQndIYjBrS1ZSSXdQOG9oSlJmTkFjLTlKWlFudzdNNkVYVTVYdTRHQk1Sc0NraXYtekFoYTdBOEs4eGRwWEZBb2xiNXltLUdlbUpyMHVOQW5BeEU0Z2JFaVNGWGttQ08tMk9jcGNrQ0FJZmFER01YS3gxV2NNZ2FPN0I4bGhZT3BWSnBsUVE",
+      "author": "",
+      "published": "2026-12-28T01:55:44+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -310,6 +321,6 @@
   },
   "published_at": "2026-12-27T10:44",
   "auto": true,
-  "updated_at": "2026-12-29T09:08",
-  "backfilled_at": "2026-12-29T09:08"
+  "updated_at": "2026-12-29T10:39",
+  "backfilled_at": "2026-12-29T10:39"
 }

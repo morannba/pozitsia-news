@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-29-us-destroys-iranian-drone-hormuz",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T10:48",
+  "title": "צבא ארה\"ב השמיד כלי שיט איראני בלתי מאויש במצר הורמוז",
+  "tag": "ביטחון · מזרח התיכון",
+  "arena": "המפרץ",
+  "summary_center": "צבא ארצות הברית השמיד כלי שיט איראני בלתי מאויש במצר הורמוז. הכלי שוגר על ידי משמרות המהפכה האסלאמית מחופי איראן, ונחשד בניסיון להנחת מוקשים ימיים. האירוע התרחש בין יום שני לשלישי.",
+  "summary_left": "",
+  "summary_right": "כוחות פיקוד המרכז של צבא ארצות הברית ביצעו תקיפה אווירית במצר הורמוז, והשמידו כלי שיט בלתי מאויש ששיגרו משמרות המהפכה. הכלי הושמד באמצעות חימוש מדויק.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: הדיווח מתמקד בעובדות האירוע - השמדת הכלי השיט האיראני על ידי צבא ארה\"ב והחשד לשימוש בו להנחת מוקשים.",
+  "common": "כל המקורות מדווחים כי כלי שיט בלתי מאויש שוגר מאיראן, הושמד על ידי צבא ארצות הברית במצר הורמוז, ונחשד בניסיון להניח מוקשים ימיים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ארצות הברית",
+    "איראן",
+    "מצר הורמוז",
+    "משמרות המהפכה האסלאמית",
+    "פיקוד המרכז של צבא ארה\"ב (CENTCOM)"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1131304",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1403441"
+  },
+  "sources": [
+    {
+      "source": "i24en",
+      "title": "ארצות הברית השמידה כטב\"ם ימי איראני בחשד לניסיון הטמנת מוקשים במצר הורמוז",
+      "title_orig": "US destroys Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz | LIVE BLOG",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWHF6WkN0QTJwMkt2TF9aLVYtaGxORUg1aEhoaHNfTVAyVEJCcDhMbTdCTWV1NWNGQlNtV0FWY1NJYm9WekU4Z0NnaDJXMWVYSFNQeWxMUXdINHV6cnlwTGJHMVkyRldEb1p0U1poMGM4Q2RqLWtYN1hTV1JYdlNrY0E3NllMamI2Q3NyM28zWWw1RjN2NGdpTF9YaVdHZmpVTzBmMUdRSE54eGs5YThuT3ppajhrWjl5SElfdkkxNGR0cENvdGZodDltanMta2pJTENtVDF5eU1vTUsxc2dJ?oc=5",
+      "author": "",
+      "published": "2026-12-29T04:57:00+00:00",
+      "angle": "i24NEWS English מדווח על האירוע כחלק ממזכרת חדשות.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "צבא ארה\"ב השמיד כלי שיט איראני בלתי מאויש במצר הורמוז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403441",
+      "author": "",
+      "published": "2026-12-29T00:21:17+00:00",
+      "angle": "מעריב מציג את הדיווח כחדשה פוליטית-מדינית.",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "ארה\"ב השמידה לכודנית ימית איראנית חשודה",
+      "title_orig": "US destroys suspected Iranian mine-laying sea drone",
+      "lang": "en",
+      "link": "https://www.jns.org/news/world/us-destroys-suspected-iranian-mine-laying-sea-drone",
+      "author": "JNS Staff",
+      "published": "2026-12-29T08:22:52+00:00",
+      "angle": "JNS מתאר את האירוע כפעולה אמריקאית מדויקת נגד משמרות המהפכה.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "ארה\"ב סיכלה ניסיון איראני חשוד להנחת מוקשים במצר הורמוז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/video/2796484/",
+      "author": "מערכת JDN",
+      "published": "2026-12-29T05:50:18+00:00",
+      "angle": "JDN מציג את האירוע כסיכול ניסיון איראני להנחת מוקשים.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "תקיפה מדויקת מהאוויר: ארה\"ב בלמה ניסיון איראני למקש את מצר הורמוז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/us-centcom-destroys-iran-drone-hormuz",
+      "author": "כיכר השבת",
+      "published": "2026-12-29T05:07:46+00:00",
+      "angle": "כיכר השבת מדגיש את המתיחות הגוברת במפרץ ואת הסיכול השלישי בתוך חודש.",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "כוחות אמריקאים השמידו כלי שיט איראני חשוד בניסיון הטמנת מוקשים במפרץ הורמוז",
+      "title_orig": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+      "author": "",
+      "published": "2026-12-29T01:15:45+00:00",
+      "angle": "Fox News מתאר את האירוע כפעולה של צבא ארה\"ב במעבר סחר חיוני.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T10:49",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "האירוע התרחש בין יום שני לשלישי.",
+        "detail": "הכתבות לא מציינות יום ספציפי. הן מזכירות 'אתמול (שני)' אבל זה לא נותן טווח מדויק."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-29T10:51",
+  "auto": true
+}
