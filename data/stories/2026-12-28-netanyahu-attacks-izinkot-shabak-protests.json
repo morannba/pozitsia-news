@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 11,
-    "c": 33,
-    "r": 56,
+    "l": 15,
+    "c": 39,
+    "r": 46,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 5
+      "left": 2,
+      "center": 5,
+      "right": 6
     }
   },
   "image": {
@@ -136,6 +136,50 @@
       "published": "2026-12-28T11:41:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "היעד היה איזנקוט: פרטים חדשים על החשוד שנעצר בשב\"כ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EcUFuckRqcUxMcTVPaFZ2TWtGekx3S1h4bWZTb25Ba19DRmhzYnF4NlZsN0tia0lDQ3JzQ3pXZVBkZGF0TnpxWUpNRQ",
+      "author": "",
+      "published": "2026-12-26T19:10:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "אדוני ראש השב\"כ, מצאנו את מה שחיפשת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/yokra15001208",
+      "author": "",
+      "published": "2026-12-27T04:27:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "השב\"כ יגיע לקפלן? ההיערכות המוגברת - והחשש במערכת הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383967849",
+      "author": "",
+      "published": "2026-12-26T16:24:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "מקורות בקואליציה: העימות עם שב\"כ על ההפגנות הוא אבן דרך נוספת באובדן האמון בזיני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/000001a2-bd4c-da91-afeb-fddf02ed0000",
+      "author": "",
+      "published": "2026-12-28T18:12:45+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +189,6 @@
   },
   "published_at": "2026-12-28T18:46",
   "auto": true,
-  "updated_at": "2026-12-29T10:39",
-  "backfilled_at": "2026-12-29T10:39"
+  "updated_at": "2026-12-29T14:41",
+  "backfilled_at": "2026-12-29T14:41"
 }

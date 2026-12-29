@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-29-hendel-winter-cooperation-service",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-29",
+  "created": "2026-12-29T14:45",
+  "title": "יועז הנדל ועופר וינטר סיכמו על שיתוף פעולה למען המשרתים",
+  "tag": "פוליטי · בחירות",
+  "arena": "ישראל",
+  "summary_center": "יועז הנדל, יור מפלגת המילואימניקים, ועופר וינטר, יור מפלגת עמך ישראל, נפגשו וסיכמו על שיתוף פעולה למען המשרתים. הפגישה התקיימה לאחר שבשתי המפלגות לא הצליחו לעבור את אחוז החסימה בבחירות האחרונות.",
+  "summary_left": "",
+  "summary_right": "כיכר השבת מציין שהפגישה התקיימה אחרי הכישלון בבחירות שהוביל לנפילת גוש הימין. המפלגות מבטיחות: 'לא ניתן שקל למי שלא מתגייס'.",
+  "summary_center_frame": "i24NEWS מציין כי הפגישה התקיימה לאחר שבשתי המפלגות לא הצליחו לעבור את אחוז החסימה, וכי הן ייאבקו למען המשרתים.",
+  "common": "כל המקורות מדווחים על פגישה בין הנדל ווינטר ועל שיתוף הפעולה שלהם למען המשרתים לאחר שלא עברו את אחוז החסימה בבחירות האחרונות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יועז הנדל",
+    "עופר וינטר",
+    "המילואימניקים",
+    "עמך ישראל",
+    "כנסת ישראל",
+    "גוש הימין"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 60,
+    "r": 40,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1182595",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1403480"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "יועז הנדל ועופר וינטר סיכמו על שיתוף פעולה למען המשרתים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403480",
+      "author": "",
+      "published": "2026-12-29T07:27:21+00:00",
+      "angle": "מעריב מדווח על הפגישה באופן עובדתי.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "אחרי שלא עברו את אחוז החסימה: יועז הנדל ועופר וינטר ישתפו פעולה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/hendel-and-winter-join-forces-after-threshold",
+      "author": "i24NEWS",
+      "published": "2026-12-29T07:12:45+00:00",
+      "angle": "i24NEWS מציג את הפגישה כתוצאה ישירה מכך שהמפלגות לא עברו את אחוז החסימה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "וינטר והנדל סיכמו על שיתוף פעולה: \"למשרתים אין ייצוג בכנסת\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wOGxFT1AyVGhLZGNfd3hWQndiTVZyVVJxTjVaTnM1VHZYLTdudHF0V3JFNFhySWdDNVl2UW1EVHJTUHFreVA3WnJoVTZ5ekRYTGNhQkMzb3VyLWxOZzlZdDl6QjQ0dzc2M0Z5cGhELXZnS0QxdGctZjlMWQ?oc=5",
+      "author": "",
+      "published": "2026-12-29T07:09:35+00:00",
+      "angle": "חדשות 13 מתמקד בטענה שהמשרתים אינם מיוצגים בכנסת.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי הכישלון בבחירות: עופר וינטר ויועז הנדל נפגשו - וזה מה שהם סיכמו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/hendel-winter-reservists-alliance",
+      "author": "כיכר השבת",
+      "published": "2026-12-29T07:25:03+00:00",
+      "angle": "כיכר השבת מדגיש את ההקשר הפוליטי של הכישלון בבחירות ואת ההבטחה לא לתת כסף למי שלא מתגייס.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "אחרי שנותרו מחוץ לכנסת: יועז הנדל ועופר וינטר משלבים כוחות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1cWNHaUVXVFVVeEVBZXAyVHlhRV85U1ZNNUVBYTg3OWhncnQwYTIwcFBoa3IteTBpQWpwRlhreldPeGpXa19HeVJLX1A3NnN5c2tRZFF2TTRoWGJxUVhZZGJtSDN1cWhkbEE?oc=5",
+      "author": "",
+      "published": "2026-12-29T06:30:02+00:00",
+      "angle": "מקור ראשון מתאר את הפגישה כתוצאה ישירה של כך שנותרו מחוץ לכנסת.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-29T14:45",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "יועז הנדל, יור מפלגת המילואימניקים, ועופר וינטר, יור מפלגת עמך ישראל, נפגשו וסיכמו על שיתוף פעולה למען המשרתים.",
+        "detail": "יו"
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-29T14:45",
+  "auto": true
+}

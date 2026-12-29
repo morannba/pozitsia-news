@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 15,
-    "c": 33,
-    "r": 52,
+    "l": 18,
+    "c": 32,
+    "r": 50,
     "count": {
-      "left": 4,
+      "left": 5,
       "center": 9,
       "right": 14
     }
@@ -334,6 +334,17 @@
       "published": "2026-12-28T18:02:42+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "פקידים באיראן מגנים על תקיפה אמריקאית בקובה: מזהירים מפני 'איום דחוף' לשלום",
+      "title_orig": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0lKZnhJcVpJRUJrTl9jQzNzTFpxU3BGc2h6YVVtR1Yxc0VRVHpxZE9Iclp5YThMaUZaWmpEWnNRWEVhbFNwck5mSjJTNVhHUnNvUWFUNmtZaXpOOWE0MkVhUFBoNEJqa2dkMnAwaEdhVmptOHBNdnRSTzJUWmZSeVpjWUxWZjlQQTk3RVNGSy0wUU9MX0U4eFp4ME40NE14UGFId09jOUtZbW5MUlFLTXdOR1c",
+      "author": "",
+      "published": "2026-12-29T09:45:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -343,6 +354,6 @@
   },
   "published_at": "2026-12-28T10:49",
   "auto": true,
-  "updated_at": "2026-12-29T09:07",
-  "backfilled_at": "2026-12-29T10:39"
+  "updated_at": "2026-12-29T14:40",
+  "backfilled_at": "2026-12-29T14:40"
 }

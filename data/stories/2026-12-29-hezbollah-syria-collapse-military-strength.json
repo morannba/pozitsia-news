@@ -23,12 +23,12 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 22,
+    "c": 45,
+    "r": 33,
     "count": {
-      "left": 1,
-      "center": 2,
+      "left": 2,
+      "center": 4,
       "right": 3
     }
   },
@@ -103,6 +103,39 @@
       "published": "2026-12-29T07:13:15+00:00",
       "angle": "הכתבה מתמקדת בשימוש בנתיבי ההברחה כדי להעביר נשקים",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "תחקיר: חיזבאללה מגייס את מומחי הנשק הכימי של משטר אסד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NcDBzcS16MDJadnhpd1ZSUVJYUVRYTFE5ZlA4VUhtcFpIaUo5aTVWbVkxTzVrOHE4dVRaTF92RzZ4djZ4cVVtSkpUWDFtWktHQlNxUkhzb1E5SHlkcUg5emdhejFsQk4xQUdvSnZGVUpFT0RX",
+      "author": "",
+      "published": "2026-12-29T08:10:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווח: חיזבאללה ניצל את קריסת משטר אסד - וגייס מומחים לפיתוח נשק כימי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5raXE0S1ZHYW1JRlpRY1pvY1ZnOUE2T2wtTVRHSk9CUjRzbUQtM1kxWWNkYXk4U2hvOUFLc3B6eVNvT1BGMGxzdkpkbHdlTk5rN0lTdzNUNXpjX2xick55Ri1takRndw",
+      "author": "",
+      "published": "2026-12-29T07:39:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nyt",
+      "title": "חיזבאללה שוקם בסיוע נשק מארגון אסד המודח בסוריה",
+      "title_orig": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "author": "",
+      "published": "2026-12-29T05:01:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -111,5 +144,7 @@
     "open": 0
   },
   "published_at": "2026-12-29T10:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-29T14:40",
+  "backfilled_at": "2026-12-29T14:40"
 }

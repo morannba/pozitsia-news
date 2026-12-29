@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 40,
-    "c": 20,
-    "r": 40,
+    "l": 57,
+    "c": 14,
+    "r": 29,
     "count": {
-      "left": 2,
+      "left": 4,
       "center": 1,
       "right": 2
     }
@@ -92,6 +92,28 @@
       "published": "2026-12-29T01:42:16+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "מספר ההרוגים במלחמתה הגנוסיידית של ישראל בעזה עולה ל-75 אלף",
+      "title_orig": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRkTEc1a0V1bk5peEZkWG5oY1hmWkFfOHBfM1Y3cG5ZTThMak9BWExaNEotdmdOcFFFV2JVQl9HRGhoazZKdmJlMEdSNGtybFZqUUVSeVp2MEYwWTJVRTZzRDlpNFI1RzVGcG50YlZmcXdkQjJaS0RMaTAyNjNmM0VIWVV5TE5JWVVyRXhZSlFnZzJfdTRVWkM5VUJzeTIteTV3QVlzejg2cFdOMEHSAbMBQVVfeXFMUDUzT1VibVY0YVgyNGFzM29LUk1fUlVFbzZHZDd5RkR0T0NURmw4aE1UNVRMVTdyTWtkQ1gzZXF6WDNvSWNHX0dZd2dsb0dTb2ZQS3FhVlZxTElUamRFdFh1YnlEVmQyTkd6Nk9ORjFsNDl5NXJJNzhUbWhvMmVWWU1vWGg2TjAwMHp1YTZfQ0M0aTJTZkpoWDEtUVdMQWktWFhlYzdiXzFibVZDNW1vWnp6TEk",
+      "author": "",
+      "published": "2026-12-28T15:41:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "מספר ההרוגים ברצועת עזה חצה את ה-75 אלפים: הרוג נוסף הוא רופא פלסטיני",
+      "title_orig": "With killing of doctor, death toll of Israel's genocide in Gaza exceeds 75,000",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor",
+      "author": "",
+      "published": "2026-12-29T10:02:09+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -109,6 +131,6 @@
   },
   "published_at": "2026-12-29T09:14",
   "auto": true,
-  "updated_at": "2026-12-29T10:39",
-  "backfilled_at": "2026-12-29T10:39"
+  "updated_at": "2026-12-29T14:40",
+  "backfilled_at": "2026-12-29T14:40"
 }

@@ -23,11 +23,11 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 4
     }
   },
@@ -102,6 +102,17 @@
       "published": "2026-12-29T01:15:45+00:00",
       "angle": "Fox News מתאר את האירוע כפעולה של צבא ארה\"ב במעבר סחר חיוני.",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "סנטקום: הושמד כלי שיט איראני שניסה להניח מוקשים במצר הורמוז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5X09BQzVaUmxWNTQ5eC1KcG1rcVQwMHNlRTF6bzlPSHRkRHdNTTJWSXBPVDNNdmNrWDF3aUI1bVFVOG9MX1VmSktmMEsyYklLYVhVTzI0ZEJVVzBjMUU0bGJUcFdzTy1tdDBRcENkOGZ5N0hv",
+      "author": "",
+      "published": "2026-12-29T12:07:51+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -118,5 +129,7 @@
     "open": 1
   },
   "published_at": "2026-12-29T10:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-29T14:40",
+  "backfilled_at": "2026-12-29T14:40"
 }

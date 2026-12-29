@@ -1,5 +1,121 @@
 [
  {
+  "id": "2026-12-29-hendel-winter-cooperation-service",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-hendel-winter-cooperation-service.html",
+  "title": "יועז הנדל ועופר וינטר סיכמו על שיתוף פעולה למען המשרתים",
+  "tag": "פוליטי · בחירות",
+  "entities": [
+   "יועז הנדל",
+   "עופר וינטר",
+   "המילואימניקים",
+   "עמך ישראל",
+   "כנסת ישראל",
+   "גוש הימין"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "יועז הנדל, יור מפלגת המילואימניקים, ועופר וינטר, יור מפלגת עמך ישראל, נפגשו וסיכמו על שיתוף פעולה למען המשרתים. הפגישה התקיימה לאחר שבשתי המפלגות לא הצליחו לעבור את אחוז החסימה בבחירות האחרונות.",
+  "frames": {
+   "left": "",
+   "right": "כיכר השבת מציין שהפגישה התקיימה אחרי הכישלון בבחירות שהוביל לנפילת גוש הימין. המפלגות מבטיחות: 'לא ניתן שקל למי שלא מתגייס'."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403480",
+    "published": "2026-12-29T07:27:21+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/hendel-and-winter-join-forces-after-threshold",
+    "published": "2026-12-29T07:12:45+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wOGxFT1AyVGhLZGNfd3hWQndiTVZyVVJxTjVaTnM1VHZYLTdudHF0V3JFNFhySWdDNVl2UW1EVHJTUHFreVA3WnJoVTZ5ekRYTGNhQkMzb3VyLWxOZzlZdDl6QjQ0dzc2M0Z5cGhELXZnS0QxdGctZjlMWQ?oc=5",
+    "published": "2026-12-29T07:09:35+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/hendel-winter-reservists-alliance",
+    "published": "2026-12-29T07:25:03+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1cWNHaUVXVFVVeEVBZXAyVHlhRV85U1ZNNUVBYTg3OWhncnQwYTIwcFBoa3IteTBpQWpwRlhreldPeGpXa19HeVJLX1A3NnN5c2tRZFF2TTRoWGJxUVhZZGJtSDN1cWhkbEE?oc=5",
+    "published": "2026-12-29T06:30:02+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-israeli-jailed-iran-espionage",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-israeli-jailed-iran-espionage.html",
+  "title": "צעיר הורשע בריגול לאיראן ונגזר עונשו: 5.5 שנות מאסר",
+  "tag": "ביטחון · משפט פלילי",
+  "entities": [
+   "דניאל כי טוב",
+   "פתח תקווה",
+   "איראן",
+   "בני גנץ",
+   "בית המשפט המחוזי בלוד",
+   "רונן בר"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "דניאל כי טוב מפתח תקווה הורשע בריגול לאיראן ונגזר עונשו: 5.5 שנות מאסר וקנס של 20 אלף שקלים. הוא ביצע עבור גורמים איראניים עשרות משימות, ריסס גרפיטי והציע לצלם את ביתו של חבר הכנסת בני גנץ.",
+  "frames": {
+   "left": "",
+   "right": "בית המשפט קבע כי מעשיו פגעו במידה רבה בביטחון המדינה, וכי לא הסתפק במשימות שקיבל אלא הציע יוזמות משלו. כי טוב טען לפעולה ממניעים כספיים."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/skq1100fwm7g",
+    "published": "2026-12-29T11:25:45+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/law/israeli-sentenced-5-5-years-contact-foreign-agent",
+    "published": "2026-12-29T10:25:32+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003985/",
+    "published": "2026-12-29T10:40:20+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/law/article/22166134",
+    "published": "2026-12-29T10:31:02+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020355-בית-המשפט-גזר-5-וחצי-שנות-מאסר-על-יהודי",
+    "published": "2026-12-29T10:26:31+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29-us-destroys-iranian-drone-hormuz",
   "date": "2026-12-29",
   "url": "https://pozitsia.co.il/story/2026-12-29-us-destroys-iranian-drone-hormuz.html",
@@ -15,7 +131,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 4
   },
   "summary": "צבא ארצות הברית השמיד כלי שיט איראני בלתי מאויש במצר הורמוז. הכלי שוגר על ידי משמרות המהפכה האסלאמית מחופי איראן, ונחשד בניסיון להנחת מוקשים ימיים. האירוע התרחש בין יום שני לשלישי.",
@@ -59,6 +175,12 @@
     "lean": "right",
     "link": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
     "published": "2026-12-29T01:15:45+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5X09BQzVaUmxWNTQ5eC1KcG1rcVQwMHNlRTF6bzlPSHRkRHdNTTJWSXBPVDNNdmNrWDF3aUI1bVFVOG9MX1VmSktmMEsyYklLYVhVTzI0ZEJVVzBjMUU0bGJUcFdzTy1tdDBRcENkOGZ5N0hv",
+    "published": "2026-12-29T12:07:51+00:00"
    }
   ]
  },
@@ -80,7 +202,7 @@
   "coverage": {
    "left": 0,
    "center": 0,
-   "right": 4
+   "right": 5
   },
   "summary": "נפתלי בנט, יו\"ר מפלגת \"ביחד\", תקף את ראש הממשלה גדי איזנקוט ואת הקואליציה במהלך נאום במליאת הכנסת. הוא האשים אותם בהפרת הבטחות בנושא השוויון בנטל ובהעדפת דרישות של מפלגות חרדיות וערביות על פני צורכי המשרתים, כמו גם בהפקרת משרתי המילואימנים. הוא כינה את איזנקוט \"ראש ממשלה בהונאה\".",
   "frames": {
@@ -111,6 +233,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/news/bennett-attacks-eisenkot-draft-fraud",
     "published": "2026-12-28T18:11:48+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003841/",
+    "published": "2026-12-28T19:50:41+00:00"
    }
   ]
  },
@@ -130,8 +258,8 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
-   "center": 2,
+   "left": 2,
+   "center": 4,
    "right": 3
   },
   "summary": "תחקירים שפורסמו מציינים כי חיזבאללה ניצל את הכאוס בעקבות קריסת משטר אסד בסוריה כדי לשקם יכולות צבאית, בין היתר באמצעות ביזה של בסיסים סוריים וגיוס מומחים בתחומים שונים. איראן תמכה הלוגיסטית בהברחת נשק לארגון דרך עיראק וסוריה.",
@@ -175,6 +303,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22164061",
     "published": "2026-12-29T07:13:15+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NcDBzcS16MDJadnhpd1ZSUVJYUVRYTFE5ZlA4VUhtcFpIaUo5aTVWbVkxTzVrOHE4dVRaTF92RzZ4djZ4cVVtSkpUWDFtWktHQlNxUkhzb1E5SHlkcUg5emdhejFsQk4xQUdvSnZGVUpFT0RX",
+    "published": "2026-12-29T08:10:12+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5raXE0S1ZHYW1JRlpRY1pvY1ZnOUE2T2wtTVRHSk9CUjRzbUQtM1kxWWNkYXk4U2hvOUFLc3B6eVNvT1BGMGxzdkpkbHdlTk5rN0lTdzNUNXpjX2xick55Ri1takRndw",
+    "published": "2026-12-29T07:39:45+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+    "published": "2026-12-29T05:01:12+00:00"
    }
   ]
  },
@@ -194,7 +340,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
+   "left": 4,
    "center": 1,
    "right": 2
   },
@@ -233,6 +379,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148385",
     "published": "2026-12-29T01:42:16+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRkTEc1a0V1bk5peEZkWG5oY1hmWkFfOHBfM1Y3cG5ZTThMak9BWExaNEotdmdOcFFFV2JVQl9HRGhoazZKdmJlMEdSNGtybFZqUUVSeVp2MEYwWTJVRTZzRDlpNFI1RzVGcG50YlZmcXdkQjJaS0RMaTAyNjNmM0VIWVV5TE5JWVVyRXhZSlFnZzJfdTRVWkM5VUJzeTIteTV3QVlzejg2cFdOMEHSAbMBQVVfeXFMUDUzT1VibVY0YVgyNGFzM29LUk1fUlVFbzZHZDd5RkR0T0NURmw4aE1UNVRMVTdyTWtkQ1gzZXF6WDNvSWNHX0dZd2dsb0dTb2ZQS3FhVlZxTElUamRFdFh1YnlEVmQyTkd6Nk9ORjFsNDl5NXJJNzhUbWhvMmVWWU1vWGg2TjAwMHp1YTZfQ0M0aTJTZkpoWDEtUVdMQWktWFhlYzdiXzFibVZDNW1vWnp6TEk",
+    "published": "2026-12-28T15:41:40+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/gaza-genocide-death-toll-exceeds-75000-israel-kills-doctor",
+    "published": "2026-12-29T10:02:09+00:00"
    }
   ]
  },
@@ -249,9 +407,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 0
+   "left": 2,
+   "center": 6,
+   "right": 4
   },
   "summary": "תוכנית חדשה של צה\"ל כוללת שילוב נרחב של רחפנים ורובוטים. התוכנית כוללת מיליון רחפנים, 10,000 רובוטים ו-1,000 כלי שיט אוטונומיים.",
   "frames": {
@@ -282,6 +440,54 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHRENnlXZlA5MXRNbWhtN01nX0NtdlN1MkdBeTVSbUtLM2Q0bTc1bHVWY2FRRnF4dC1rWjhCWkhoTzgtQ28xTjNWY3JMbXpfNzNwNWk1d0Z1YzNuUEVsNWEwN2JLUkthMW84NTdvMGdyUGJTUXEyN1FHOEtNQ25yVU1Rbmh4c2QwcGJJWnUzUlRGU2xGc1BwVXRESDJ4MVltWm1VR1FfbUhuZjF0T0hUaDlpOEdmdGpGMGhIRUphbFVpaGc?oc=5",
     "published": "2026-12-29T06:27:51+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-new-robotics-arm-drones-2028",
+    "published": "2026-12-28T16:29:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/s1mk7wem7g",
+    "published": "2026-12-28T16:29:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22161378",
+    "published": "2026-12-28T16:27:03+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xS1gxUVFrRFBlOERwTC1mSzhWVTBrNGlXM0lrcmUtb2tEX2t5OWNUSEVXTEFQQTN3akF0bWh5ZE9BUnVTMHN1Q0JLc3FWQWZjdDc0S2V6VTJUNzM5VzBxMy1hNFJJT29r",
+    "published": "2026-12-28T14:30:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715639/",
+    "published": "2026-12-28T17:17:37+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vTEVLcE1LU0FHR3hFTE84a1hMYXpXSTFoVGhIbWVHM0VOdXo3QUFNYnJfWHg5SC1nbzd2QlA5TzJraDVqSXJRQkNVRUFSb2RKdXZldmNHMnFVRVNaMG1SNG5haXduSlU",
+    "published": "2026-12-28T16:30:32+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-robotics-arm-million-drones",
+    "published": "2026-12-28T16:35:51+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/28/idf-bets-on-a-million-drones-and-thousands-of-robots-to-transform-warfare/",
+    "published": "2026-12-28T20:14:33+00:00"
    }
   ]
  },
@@ -680,9 +886,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 5
+   "left": 2,
+   "center": 5,
+   "right": 6
   },
   "summary": "ראש האופוזיציה בנימין נתניהו התייחס בפתח ישיבת סיעת הליכוד לדיון במעורבות השבכ בהפגנות, ותקף את ראש הממשלה גדי איזנקוט. הוא טען כי ישנה כוונה להפעיל את השבכ נגד מפגינים וכי הדבר מהווה משטר דיקטטורי.",
   "frames": {
@@ -743,6 +949,30 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxORDNzdTh2OERlN01TcXE1OHc3ek9Bb2c0TGstSDBnNlJndnZtNHdIejV5cjg3T2ZDU3Fmbk9oOUZ3ZW1CSk5URUNvZ3FHMzhHby1HYXZIS2J5VzhkMEVOa3BJbV9WV3VkbmNiYTF0RHppb0NkcDhBczV2N2RPcGhTUXk3X0RiMVh2akZsaWg4THB2ZUxqUC1wRFYtcXo5Y05uTDJkZ1Z1Y3NfWDZOME8tRmVwOU5UUmNXWVBRdjNXd0dZR01jYnZnU3hoa2NiLU5ELVhjQjgzZURZMUowTWdzd01jUkhoMUNSN1lzbzZvWHVwUFhZZ1JwWEtqYWVUOUNWbjhzRjFDVkw2X3NkNS14Y25Gb3Y0WlRkaWdoVDFBd2NSTi1rS0U2YnVEMXVlWVZWNHJsQVhyWjFZdE1nWG9rWGp0UEotZzFESEVveDJ1cUJXaU9IRTZSVWljdUdnSXNzMXdUUGdVdVhtTHRDVWxJaXF3bG56NWNLWlVtSlU4aTJoY205dGxpMTN1WWZzV1hqWllQaEQ1ZXJwNFdtbUpNQTZfVkJYWnRzTkU5ZGFNRFlyOUR1eFBvSVB0ZnNWMloyTmh2OVlWczZjYnNTRDAtMUFSQjk5Nm04QlRPWWhwWUx6SmhsMXprOFdMbFhVcnplc1Y5ZGxqenVjVXhPYzdSTzZjcmRfMzkyYmF4WnRRS1hvZVBON3FDZzcyaXNSN1NtYnF6VkRfTk80cDM0b1gzRVR0NEE1aVRzTmllcTFzU1lPUQ",
     "published": "2026-12-28T11:41:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EcUFuckRqcUxMcTVPaFZ2TWtGekx3S1h4bWZTb25Ba19DRmhzYnF4NlZsN0tia0lDQ3JzQ3pXZVBkZGF0TnpxWUpNRQ",
+    "published": "2026-12-26T19:10:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/yokra15001208",
+    "published": "2026-12-27T04:27:48+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383967849",
+    "published": "2026-12-26T16:24:09+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/000001a2-bd4c-da91-afeb-fddf02ed0000",
+    "published": "2026-12-28T18:12:45+00:00"
    }
   ]
  },
@@ -1277,7 +1507,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 4,
+   "left": 5,
    "center": 9,
    "right": 14
   },
@@ -1448,6 +1678,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615",
     "published": "2026-12-28T18:02:42+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0lKZnhJcVpJRUJrTl9jQzNzTFpxU3BGc2h6YVVtR1Yxc0VRVHpxZE9Iclp5YThMaUZaWmpEWnNRWEVhbFNwck5mSjJTNVhHUnNvUWFUNmtZaXpOOWE0MkVhUFBoNEJqa2dkMnAwaEdhVmptOHBNdnRSTzJUWmZSeVpjWUxWZjlQQTk3RVNGSy0wUU9MX0U4eFp4ME40NE14UGFId09jOUtZbW5MUlFLTXdOR1c",
+    "published": "2026-12-29T09:45:00+00:00"
    }
   ]
  },
@@ -1792,7 +2028,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 4,
-   "center": 7,
+   "center": 8,
    "right": 7
   },
   "summary": "ראש הממשלה גדי איזנקוט הנחה להקים צוות בין-משרדי לטפל באלימות ובהסתה. הדיון התקיים בהובלת המטה לביטחון לאומי, והשתתפו שרים, ראש השב\"כ, מפכ״ל המשטרה והיועצת המשפטית לממשלה.",
@@ -1908,6 +2144,12 @@
     "lean": "left",
     "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
     "published": "2026-12-26T13:32:54+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/byxup2jgql",
+    "published": "2026-12-28T13:24:11+00:00"
    }
   ]
  },
@@ -2140,7 +2382,7 @@
   "coverage": {
    "left": 3,
    "center": 3,
-   "right": 8
+   "right": 9
   },
   "summary": "סגן נשיא ארה\"ב, ג'יי.די ואנס ושר האוצר סקוט בסנט, שיגרו מכתב לאיראן בתחילת החודש והציעו לקיים משא ומתן ישיר כדי למנוע הסלמה. המסר כלל מספר טלפון ליצירת קשר באמצעות וואטסאפ, אך איראן עדיין לא השיבה.",
   "frames": {
@@ -2231,6 +2473,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/international/usa-canada/trump-threatens-iran-during-santa-claus-call",
     "published": "2026-12-25T05:26:45+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/dm-liberman-israelis-and-iranians-share-a-common-enemy",
+    "published": "2026-12-28T08:17:06+00:00"
    }
   ]
  },
