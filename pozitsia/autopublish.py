@@ -12,6 +12,7 @@ from . import build
 from .common import ANALYSES, DRAFTS, STORIES, load_json, log, save_json, settings
 from .review import git_publish
 from .verify import queue
+from .names import fix_story_names
 
 HEB = re.compile(r"[֐-׿]")
 LAT = re.compile(r"[A-Za-z]")
@@ -61,6 +62,7 @@ def main():
             held.append(d["id"])
             log(f"autopublish: held {d['id']}: {', '.join(why)}")
             continue
+        fix_story_names(d)  # last pass on spellings/abbreviations, whatever path made the draft
         d["status"] = "published"
         d["published_at"] = dt.datetime.now().isoformat(timespec="minutes")
         d["auto"] = True
