@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 13,
+    "c": 40,
+    "r": 47,
     "count": {
       "left": 2,
       "center": 6,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -191,6 +191,17 @@
       "published": "2026-12-29T17:13:55+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "איזנקוט תומך בראש השב\"כ זיני בהפוכה מפתיעה, מזעזעת בעלי בריתו שביקשו את הדחתו",
+      "title_orig": "Eisenkot backs Shin Bet chief Zini in surprise reversal, stunning allies who sought his ouster",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919729",
+      "author": "",
+      "published": "2026-12-29T17:56:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -200,6 +211,6 @@
   },
   "published_at": "2026-12-28T18:46",
   "auto": true,
-  "updated_at": "2026-12-29T22:41",
-  "backfilled_at": "2026-12-29T22:41"
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

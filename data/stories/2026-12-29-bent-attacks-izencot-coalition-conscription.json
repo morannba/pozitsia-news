@@ -24,11 +24,11 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 0,
-    "r": 100,
+    "c": 17,
+    "r": 83,
     "count": {
       "left": 0,
-      "center": 0,
+      "center": 1,
       "right": 5
     }
   },
@@ -92,6 +92,17 @@
       "published": "2026-12-28T19:50:41+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "איזנקוט 2.0",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/yokra15005916",
+      "author": "",
+      "published": "2026-12-29T22:02:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -101,6 +112,6 @@
   },
   "published_at": "2026-12-29T10:51",
   "auto": true,
-  "updated_at": "2026-12-29T14:40",
-  "backfilled_at": "2026-12-29T22:41"
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

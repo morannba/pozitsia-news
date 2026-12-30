@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 18,
-    "c": 32,
-    "r": 50,
+    "l": 23,
+    "c": 30,
+    "r": 47,
     "count": {
-      "left": 5,
+      "left": 7,
       "center": 9,
       "right": 14
     }
@@ -345,6 +345,28 @@
       "published": "2026-12-29T09:45:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "'טראמפ קיבל תדרוך מודיעיני ישראלי על איום של כטב\"מים מקובה': דיווח || טראמפ עודכן על כך.",
+      "title_orig": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Report",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone",
+      "author": "Fleur Hargreaves",
+      "published": "2026-12-29T22:44:23+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "טראמפ קיבל תדרוך מודיעיני ישראלי על מל\"טים איראניים בקובה",
+      "title_orig": "Trump Was Briefed on Israeli Intel About Iranian Drones in Cuba, Sources Say",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLU84OFFWNzVlbDVJSEhuY0syZ0s5UzFxaXB1VW4tNlZrbm50WndqWS1qczllaEVjOWJRQmllRGgzYjlKZUpHWHNHa1g2eGdabFhGbmtIVjlPeVRDekIyakFmZUZZSzV1QUZPVGh2bTFIUVhUN190OWhhR0duaTFFMm5CU3JwNmVmWThGdVJ6eVo3NFFoR2oteFhnUkhaS0J1dmhCM2FHbThuU1I5MU8yVTRvbmVhNndzdy0xNXZNWkdTaXRJSjUySmEzN2s2TGtfQUFIVlhXZnpXMGFtcmxBWFBtSW1HODQ0V2pIZG5xaTJiN09IQlJFeUtn?oc=5",
+      "author": "",
+      "published": "2026-12-29T21:54:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -354,6 +376,6 @@
   },
   "published_at": "2026-12-28T10:49",
   "auto": true,
-  "updated_at": "2026-12-29T14:40",
-  "backfilled_at": "2026-12-29T22:41"
+  "updated_at": "2026-12-30T06:40",
+  "backfilled_at": "2026-12-30T06:41"
 }

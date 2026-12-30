@@ -1,5 +1,155 @@
 [
  {
+  "id": "2026-12-30-houthis-attack-saudi-energy-facilities",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-houthis-attack-saudi-energy-facilities.html",
+  "title": "החות'ים טוענים לתקיפת מתקני אנרגיה בסעודיה ודורשים פינוי נמלים",
+  "tag": "ביטחון · מזרח התיכון",
+  "entities": [
+   "החות'ים",
+   "סעודיה",
+   "אראמקו",
+   "ים האדום",
+   "נג'ראן",
+   "ג'אזאן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 0,
+   "right": 2
+  },
+  "summary": "כוח החות'ים הטיל אחריותו להתקפות על מתקני אנרגיה בסעודיה ושיגר הודעה המאיימת לפגוע בנתיבי הספנות באזור ים האדום. לפי החות'ים, הותקפו שני מתקני אחסון דלק במחוזות נג'ראן וג'אזאן ותחנת שאיבה של חברת אראמקו סמוך לינבוע.",
+  "frames": {
+   "left": "Al Jazeera ו-Middle East Eye מדווחים על התקיפות. דובר חות'י, יחיה סארי, טען שהתקיפות גרמו לשריפה במתקנים.",
+   "right": "ערוץ 7 ו-Israel National News מדווחים כי החות'ים דורשים לפנות את נמלי הממלכה בים האדום. הדיווחים מציינים שהארגון, הנתמך על ידי איראן, טוען לתקיפת מתקני אנרגיה. בסעודיה טרם אישרו את הדיווחים."
+  },
+  "sources": [
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5",
+    "published": "2026-12-30T02:34:02+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+    "published": "2026-12-29T21:19:15+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148589",
+    "published": "2026-12-30T04:00:07+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701954",
+    "published": "2026-12-30T03:17:30+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-idf-cuts-war-allowances-permanent-soldiers",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-idf-cuts-war-allowances-permanent-soldiers.html",
+  "title": "צבא ההגנה לישראל מקצץ מענקי מלחמה ללוחמי קבע ותומכי לחימה",
+  "tag": "ביטחון · צה\"ל",
+  "entities": [
+   "צה\"ל",
+   "אגף כוח אדם (אכ״א)",
+   "אוצר המדינה",
+   "בן גביר",
+   "לוחמי קבע",
+   "תומכי לחימה"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "צה״ל מקצץ את מענקי המלחמה ללוחמי קבע ותומכי לחימה, החל מדצמבר. לוחם קבע יקבל 1,000 שקל במקום 3,000 שקל, ותומך לחימה יקבל 500 שקל במקום 1,000 שקל. ההחלטה נובעת ממעבר למצב 'שגרת לחימה'.",
+  "frames": {
+   "left": "דבר מציין שהשינויים סוכמו בשיח עם הממונה על השכר באוצר.",
+   "right": "כיכר השבת מדגישה שהקיצוץ מגיע בשלב של משבר שימור אנשי הקבע. בן גביר זעם על הקיצוצים."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715888/",
+    "published": "2026-12-29T19:14:06+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-cuts-career-soldier-grants",
+    "published": "2026-12-29T13:57:43+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/idf-cuts-career-soldiers-war-bonus-ben-gvir",
+    "published": "2026-12-29T16:16:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-gaza-border-incident-israeli-soldier-killed",
+  "date": "2026-12-29",
+  "url": "https://pozitsia.co.il/story/2026-12-29-gaza-border-incident-israeli-soldier-killed.html",
+  "title": "חיסול מחבל שחצה את הקו הצהוב בצפון רצועת עזה",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "צה\"ל",
+   "חמאס",
+   "רצועת עזה",
+   "נחל עוז",
+   "פורום עוטף ישראל",
+   "תנועת עתיד לעוטף"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "כוחות צה\"ל חיסלו מחבל שחצה את הקו הצהוב בצפון רצועת עזה והתקרב לכוחות. האירוע התרחש במרחב בארי, יומיים לאחר צמצום הכוחות ברצועה.",
+  "frames": {
+   "left": "",
+   "right": "פורום עוטף ישראל קרא לנקוט יד קשה נגד חמאס ולהעביר מסר חד-משמעי. תנועת עתיד לעוטף חיזקה את הלוחמים וטענה שהאירוע מאשר שאיום מעזה לא הוסר."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403769",
+    "published": "2026-12-29T21:01:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wSlpRS0Z3bVVrbU9SWmxjQ3k2RExOa2EwV2Z2TGZBUHBuZHhaMEFvV2Q2ZHFGUEhpVGljTlBrYTVkNUs2eFNFSzdyaw?oc=5",
+    "published": "2026-12-29T21:11:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/flashes/2797138/",
+    "published": "2026-12-29T21:03:33+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22171549",
+    "published": "2026-12-29T20:55:26+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29-attorney-general-condemns-death-to-arabs-calls",
   "date": "2026-12-29",
   "url": "https://pozitsia.co.il/story/2026-12-29-attorney-general-condemns-death-to-arabs-calls.html",
@@ -12,9 +162,9 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 1
+   "left": 3,
+   "center": 4,
+   "right": 4
   },
   "summary": "היועמ״שית התנגדה לקריאה 'מוות לערבים' וכינתה אותה הסתה מסוכנת ואסורה. המשטרה נערכת לאכוף את הקריאות הללו, והמשטרה תחקור מי שיכתוב את הטקסט ברשתות.",
   "frames": {
@@ -39,6 +189,54 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xYlFVWlBycVB4SjZvMzJNSFRaWmVVZkswc0lGNUppYlJwRnFOaF9ZM0JWei1YU2hBU2VISm5pbDhxWHNPanJTUDJkQUhpc1pkQ21VT2VMdnRHQ3JWZ3hhNHBuRVR4Zw?oc=5",
     "published": "2026-12-29T10:32:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22166319",
+    "published": "2026-12-29T10:58:42+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2796710/",
+    "published": "2026-12-29T10:58:31+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/law/attorney-general-death-to-arabs-chant-is",
+    "published": "2026-12-29T10:28:51+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715729/",
+    "published": "2026-12-29T09:06:48+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bk68me11z7g",
+    "published": "2026-12-29T08:47:32+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/attorney-general-death-to-arabs-incitement",
+    "published": "2026-12-29T08:56:32+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTllVQUVyOF8xb19DeTA2X05UWjFhYkt2V0diZUlvVS13cWdkNUxmdHNjN0p6emRYVEVSQ2lyTm1FY25XRkhlcFktU2RPdThyOXh6b0lsVVpmZVo5VWtqSW1SZnZ2eW1UMXlXd0hvNW1lNzhFVER0UUtwUWZKcUtUeElObW9Bd2ExZ3FFbG1vMHlUMFdCLW9yZDY0TmRHR21OZkZnUVM1aHhVVGdZMmIySUIwdG5jUG5fRGx4V01pYUZfZEFzN2hFZnhKa3VidVhnX05BcndsU1BveTEwRDhZUEt6TFgyRGoxbEk1NFdqUGxfT1lXOHFOa3ZQMkpmTzNNNlM3SmdiWXJDVXBpUzVncm1Zc3A3VVhnZkpB",
+    "published": "2026-12-29T15:11:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/000001a2-c0e8-da91-afeb-e8ffd0520000",
+    "published": "2026-12-29T08:52:12+00:00"
    }
   ]
  },
@@ -60,7 +258,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "גבר בן 45 נפצע באורח בינוני לאחר שנדקר בבני ברק. המשטרה פתחה בחקירה, ובשלב זה כל כיווני החקירה נבדקים.",
   "frames": {
@@ -109,6 +307,12 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/haredim/bnei-brak-stabbing-attack-suspected",
     "published": "2026-12-29T16:52:53+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148587",
+    "published": "2026-12-30T02:49:23+00:00"
    }
   ]
  },
@@ -130,7 +334,7 @@
   "coverage": {
    "left": 0,
    "center": 4,
-   "right": 0
+   "right": 4
   },
   "summary": "התרחש פיצוץ בדרום ביירות בשכונת הדאחייה. חיזבאללה טוען כי מדובר בתקלה במפעל, אך ישנם דיווחים המצביעים על מעורבות של מפעל לייצור רחפנים. חלק מהדיווחים מייחסים את הפיצוץ למוסד.",
   "frames": {
@@ -161,6 +365,30 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CbVl1YkQ2Y09wdzBKZ2xRLURrOURsS1RvNWF4MjdMa05WMGZZNkNiWkkzaXdKd2EtOU4xY1dQemJfOXBqN3NzWVdJaHFhZE1xQVpzYVRwQm5vZU1QRDc4aHdLQU5YZHc?oc=5",
     "published": "2026-12-29T05:54:54+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22166713",
+    "published": "2026-12-29T11:31:46+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nbWZqeEdLOU5heV92WnVRN0RBSng0N3RkalhtclRYcWhZM3NuM0dQM09WeC0zcXU1QWFHWnlpR0pvWG9EYUVkYnJrTQ",
+    "published": "2026-12-29T17:17:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148360",
+    "published": "2026-12-28T19:57:53+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2003870/",
+    "published": "2026-12-29T04:12:35+00:00"
    }
   ]
  },
@@ -180,9 +408,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 3
+   "right": 5
   },
   "summary": "ראש המלב ניצן אלון הגיע לארהב וצפוי להיפגש עם סגן הנשיא ג’יי.די ואנס, כחלק מדיאלוג אסטרטגי שעליו סיכמו ראש הממשלה (הפעיל) גדי איזנקוט ונשיא ארצות הברית דונלד טראמפ בשבוע האחרון. הפגישה תתקיים בעיר סינסינטי ותכלול גם את השליח האמריקאי סטיב ויטקוף ובכירים משתי הממשלות, כאשר אחד הנושאים העיקריים הוא איראן.",
   "frames": {
@@ -219,6 +447,24 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020414-לקראת-תקיפה-באיראן-בכיר-אמריקני-ייפגש-עם",
     "published": "2026-12-29T16:11:33+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c2a8-da91-afeb-eabfaf480000",
+    "published": "2026-12-29T17:07:59+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/u-s-news/vance-to-meet-with-head-of-israeli-national-security-council",
+    "published": "2026-12-29T18:10:06+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-919725",
+    "published": "2026-12-29T17:36:23+00:00"
    }
   ]
  },
@@ -238,9 +484,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
-   "center": 4,
-   "right": 3
+   "left": 2,
+   "center": 5,
+   "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט קיים פגישת עבודה עם ראש שבכ דוד זיני במטה הארגון, במהלכה הביע אמון בזיני ובשבכ. במסגרת הפגישה הוצגו סקירות מודיעיניות ומבצעיות והודגשו הצורך בפעולה ממלכתית ושמירה על סדרי השלטון הדמוקרטיים.",
   "frames": {
@@ -295,6 +541,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22170331",
     "published": "2026-12-29T17:09:32+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96NEsySEltMnFpbTRYYW9RazhEc3lubEZMc3Y5YnhZbDhWZS1MR2t3LUhGNmIwWEVxektmUXo3UzFrb0dtbHZfQmdWYkV0WjF2WmlhcnFNU082cHNpcWtyTnF6bzhhZmM2?oc=5",
+    "published": "2026-12-29T15:24:54+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-29",
+    "published": "2026-12-29T09:07:43+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLXAtMlFCNk9RNmtqN2tOWmRjS1cxdlNZWDJFY1pvZjJ3LWxFZlBsVFZWRGNncGIxZVR3TGo4Q0VXaUE5aTBwSjFEbWRESkxHNnJ6RFhEYkczZzgya05tbUtneGpFRzNXOF8xVHJlRlByNl9oOE1hTUljMmJKYnhzN3R2c2d5TkNoMFVuMjZYVGRMNlhXRmg0eG9wd0cwMWo3SjFHQ3JRTjF4LW01UHFwWWFnaElOdXVkXzBqYlBPdjU2empzSGh4VGVVNUhiUEt2MVYwa1A3eHk2R3hzT3hrcEl5bS15TWM4VE1qWENrTHZoT3c1cHdTYnNhUFN3c0pXaDU3ZWkxN1o",
+    "published": "2026-12-29T17:56:00+00:00"
    }
   ]
  },
@@ -379,7 +643,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 4
   },
   "summary": "הפרקליטות ביקשה לדחות את הערעורים שהגישו הליכוד ועוצמה יהודית על תוצאות הבחירות לכנסת, בנימוק שהם 'מבוססים על השערות חסרות תשתית ראייתית'. ועדת הבחירות המרכזית טוענת כי מערכת הבחירות התנהלה כסדרה. הליכוד מבקש לבטל את תוצאות הבחירות ב-120 קלפיות, ועוצמה יהודית דורשת ביטול כולל של הבחירות.",
@@ -429,6 +693,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rUUFtZG91YTQyMnFoMHd6dENDamkyV2RuOEI2ODdCazZnS0xCLTJBTDBDRGlHdnZZd005TVlnWDZrNjJTMS1vUGpuaw",
     "published": "2026-12-29T16:04:00+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/753966/",
+    "published": "2026-12-28T05:11:01+00:00"
    }
   ]
  },
@@ -589,7 +859,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "צבא ארצות הברית השמיד כלי שיט איראני בלתי מאויש במצר הורמוז. הכלי שוגר על ידי משמרות המהפכה האסלאמית מחופי איראן, ונחשד בניסיון להנחת מוקשים ימיים. האירוע התרחש בין יום שני לשלישי.",
   "frames": {
@@ -638,6 +908,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5X09BQzVaUmxWNTQ5eC1KcG1rcVQwMHNlRTF6bzlPSHRkRHdNTTJWSXBPVDNNdmNrWDF3aUI1bVFVOG9MX1VmSktmMEsyYklLYVhVTzI0ZEJVVzBjMUU0bGJUcFdzTy1tdDBRcENkOGZ5N0hv",
     "published": "2026-12-29T12:07:51+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148586",
+    "published": "2026-12-30T02:34:07+00:00"
    }
   ]
  },
@@ -658,7 +934,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 0,
-   "center": 0,
+   "center": 1,
    "right": 5
   },
   "summary": "נפתלי בנט, יו\"ר מפלגת \"ביחד\", תקף את ראש הממשלה גדי איזנקוט ואת הקואליציה במהלך נאום במליאת הכנסת. הוא האשים אותם בהפרת הבטחות בנושא השוויון בנטל ובהעדפת דרישות של מפלגות חרדיות וערביות על פני צורכי המשרתים, כמו גם בהפקרת משרתי המילואימנים. הוא כינה את איזנקוט \"ראש ממשלה בהונאה\".",
@@ -696,6 +972,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2003841/",
     "published": "2026-12-28T19:50:41+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/yokra15005916",
+    "published": "2026-12-29T22:02:00+00:00"
    }
   ]
  },
@@ -717,7 +999,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 5
+   "right": 6
   },
   "summary": "תחקירים שפורסמו מציינים כי חיזבאללה ניצל את הכאוס בעקבות קריסת משטר אסד בסוריה כדי לשקם יכולות צבאית, בין היתר באמצעות ביזה של בסיסים סוריים וגיוס מומחים בתחומים שונים. איראן תמכה הלוגיסטית בהברחת נשק לארגון דרך עיראק וסוריה.",
   "frames": {
@@ -790,6 +1072,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2797105/",
     "published": "2026-12-29T19:19:53+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWGk1RUk2MUE1a2NWWEhXRllUMmttOHVzbWlsS29JZEFheUV4dlZVanJCMERaZEJQUU9GYk5uaHlQWS0xdjRNV1A4VzNWeGtSaElOcmw2RDVkM0stN19fWFZncW1rM2lJR2RWOQ",
+    "published": "2026-12-28T04:10:43+00:00"
    }
   ]
  },
@@ -810,8 +1098,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 4
   },
   "summary": "משרד הבריאות בעזה דיווח כי מספר ההרוגים ברצועה מאז ה-7 באוקטובר 2023 עומד על 75 אלף. בכתבות מצוינים שמותיהם של 1,128 תינוקות שמתו לפני גיל שנה, ושיעור הנשים והילדים מבין ההרוגים הוא 47%. מאז הפסקת האש באוקטובר 2025 נהרגו 1,845 בני אדם.",
   "frames": {
@@ -878,6 +1166,18 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/health/two-women-hospitalized-experimental-weight-loss",
     "published": "2026-12-29T09:30:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1F5U0JKd1NwblhHQ1hkV1lhUXlJQ09wQktIQ1lmRGJQc3QwTkZZbHdUOVE1R3BtSkNHS1lMQVp2WUZEd0JOZHVOX1lXV2ZNQUgwblptNWpaWk5aNEhfMkdqU3AzVThKdTE5bEJEc1VYUHhudnc",
+    "published": "2026-12-29T18:45:43+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/weight-loss-injection-hospitalizes-two-women",
+    "published": "2026-12-29T18:07:52+00:00"
    }
   ]
  },
@@ -898,8 +1198,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 1,
-   "right": 1
+   "center": 2,
+   "right": 2
   },
   "summary": "דונלד טראמפ משוכנע שארהב תוכל להפיל את המשטר בקובה, לאחר שניסיונות קודמים של נשיאים אמריקאים לא צלחו. ב-2 בדצמבר 1956 הפליגו 82 מהפכנים מקסיקו לקובה, בהנהגתו של פידל קסטרו, שהקים משטר קומוניסטי במרחק 145 קמ מפלורידה.",
   "frames": {
@@ -930,6 +1230,18 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/715609/",
     "published": "2026-12-28T14:21:06+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/b1kj00dab7l",
+    "published": "2026-12-27T12:20:40+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53OGl3SjJYR0hrcHhsN2UwRFJKcnBqNlFEMVRlVlRwQ0U1bXRLcUhHZXZwcExmSkR4WS1jQ2otUk5ZMlV5c0FESlQ1aGdCZHRNaDVZNWZVXzVDR0ZsVEZKam9ucjZqTWtQclFaeg",
+    "published": "2026-12-28T05:25:53+00:00"
    }
   ]
  },
@@ -1136,7 +1448,7 @@
   "coverage": {
    "left": 3,
    "center": 4,
-   "right": 5
+   "right": 6
   },
   "summary": "ראש האופוזיציה בנימין נתניהו לא פנה את מעון רה״מ הזמני בירושלים, שאמור היה לשמש את גדי איזנקוט. נתניהו דורש להישאר במעון עד לסיום עבודות מיגון בביתו הפרטי ברחוב עזה. המדינה הקצתה את המעון באופן זמני עבור ראש הממשלה.",
   "frames": {
@@ -1215,6 +1527,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxTnBjNjBUZ3RGc1VsdVJNelQ0SDltSTQwSzZVdEc5dUJZZnZwemhOVHg2RlpnR0R3bHF3UTYtRUVNc3FZZVNuVlZ6RXdORHlSbmF1bzlRbm8tRzl3eFV6dV9rdHMtTV9XQkxuU1NBS05hdUNKWnc",
     "published": "2026-12-29T18:14:42+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797109/",
+    "published": "2026-12-29T19:36:56+00:00"
    }
   ]
  },
@@ -1235,7 +1553,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 2,
-   "center": 6,
+   "center": 7,
    "right": 8
   },
   "summary": "היועצת המשפטית לממשלה, גלי בהרב-מיארה, הגישה מחדש כתב אישום נגד חברת הכנסת טלי גוטליב בגין פרסום פרטיו של איש שב״כ. גוטליב צפויה לבקש חסינות מהכנסת.",
@@ -1339,6 +1657,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148564",
     "published": "2026-12-29T20:06:14+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968511",
+    "published": "2026-12-29T19:18:04+00:00"
    }
   ]
  },
@@ -1481,7 +1805,7 @@
   "coverage": {
    "left": 2,
    "center": 6,
-   "right": 6
+   "right": 7
   },
   "summary": "ראש האופוזיציה בנימין נתניהו התייחס בפתח ישיבת סיעת הליכוד לדיון במעורבות השבכ בהפגנות, ותקף את ראש הממשלה גדי איזנקוט. הוא טען כי ישנה כוונה להפעיל את השבכ נגד מפגינים וכי הדבר מהווה משטר דיקטטורי.",
   "frames": {
@@ -1572,6 +1896,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1403712",
     "published": "2026-12-29T17:13:55+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919729",
+    "published": "2026-12-29T17:56:53+00:00"
    }
   ]
  },
@@ -2112,7 +2442,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 5,
+   "left": 7,
    "center": 9,
    "right": 14
   },
@@ -2289,6 +2619,18 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0lKZnhJcVpJRUJrTl9jQzNzTFpxU3BGc2h6YVVtR1Yxc0VRVHpxZE9Iclp5YThMaUZaWmpEWnNRWEVhbFNwck5mSjJTNVhHUnNvUWFUNmtZaXpOOWE0MkVhUFBoNEJqa2dkMnAwaEdhVmptOHBNdnRSTzJUWmZSeVpjWUxWZjlQQTk3RVNGSy0wUU9MX0U4eFp4ME40NE14UGFId09jOUtZbW5MUlFLTXdOR1c",
     "published": "2026-12-29T09:45:00+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone",
+    "published": "2026-12-29T22:44:23+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLU84OFFWNzVlbDVJSEhuY0syZ0s5UzFxaXB1VW4tNlZrbm50WndqWS1qczllaEVjOWJRQmllRGgzYjlKZUpHWHNHa1g2eGdabFhGbmtIVjlPeVRDekIyakFmZUZZSzV1QUZPVGh2bTFIUVhUN190OWhhR0duaTFFMm5CU3JwNmVmWThGdVJ6eVo3NFFoR2oteFhnUkhaS0J1dmhCM2FHbThuU1I5MU8yVTRvbmVhNndzdy0xNXZNWkdTaXRJSjUySmEzN2s2TGtfQUFIVlhXZnpXMGFtcmxBWFBtSW1HODQ0V2pIZG5xaTJiN09IQlJFeUtn?oc=5",
+    "published": "2026-12-29T21:54:00+00:00"
    }
   ]
  },

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 40,
-    "r": 60,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 2,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -92,6 +92,39 @@
       "published": "2026-12-29T16:11:33+00:00",
       "angle": "הכתבה מציינת כי הפגישה היא המשך לשיחה בין איזנקוט וטראמפ.",
       "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "ראש המל\"ל ניצן אלון נפגש עם סגן נשיא ארה\"ב ודן עימו על איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c2a8-da91-afeb-eabfaf480000",
+      "author": "",
+      "published": "2026-12-29T17:07:59+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "וואנס ייפגש עם ראש מועצת הביטחון הלאומית הישראלית || סטיב ויטקוף, השליח האמריקאי למשימות שלום, צפוי להשתתף בפגישה",
+      "title_orig": "Vance to meet with head of Israeli national security council",
+      "lang": "en",
+      "link": "https://www.jns.org/news/u-s-news/vance-to-meet-with-head-of-israeli-national-security-council",
+      "author": "",
+      "published": "2026-12-29T18:10:06+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "ניסן אלון הישראלי ייפגוש את ג'יי.די. ואנס באוהיו בזמן שארה\"ב שוקלת הסכם אפשרי עם איראן",
+      "title_orig": "Israel's Nitzan Alon to meet JD Vance in Ohio as US weighs possible Iran deal",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-919725",
+      "author": "",
+      "published": "2026-12-29T17:36:23+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -100,5 +133,7 @@
     "open": 0
   },
   "published_at": "2026-12-29T22:57",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

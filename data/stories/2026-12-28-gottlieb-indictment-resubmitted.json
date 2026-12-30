@@ -24,11 +24,11 @@
   "disagreement": 6,
   "bias": {
     "l": 12,
-    "c": 38,
-    "r": 50,
+    "c": 41,
+    "r": 47,
     "count": {
       "left": 2,
-      "center": 6,
+      "center": 7,
       "right": 8
     }
   },
@@ -213,6 +213,17 @@
       "published": "2026-12-29T20:06:14+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "אחרי \"אחמד טיבי התבלבל\": טלי גוטליב מכה שוב - והפעם עם \"יונתן הקטן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383968511",
+      "author": "",
+      "published": "2026-12-29T19:18:04+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -222,6 +233,6 @@
   },
   "published_at": "2026-12-28T22:47",
   "auto": true,
-  "updated_at": "2026-12-29T22:42",
-  "backfilled_at": "2026-12-29T22:42"
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

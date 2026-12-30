@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 50,
-    "r": 38,
+    "l": 18,
+    "c": 46,
+    "r": 36,
     "count": {
-      "left": 1,
-      "center": 4,
-      "right": 3
+      "left": 2,
+      "center": 5,
+      "right": 4
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2026-12-29T17:09:32+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "איזנקוט: \"יש לי אמון בראש השב\"כ\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96NEsySEltMnFpbTRYYW9RazhEc3lubEZMc3Y5YnhZbDhWZS1MR2t3LUhGNmIwWEVxektmUXo3UzFrb0dtbHZfQmdWYkV0WjF2WmlhcnFNU082cHNpcWtyTnF6bzhhZmM2?oc=5",
+      "author": "",
+      "published": "2026-12-29T15:24:54+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "איזנקוט נפגש עם זיני: יש לי אמון בראש השב\"כ, אין להכניס ארגונים ביטחוניים לוויכוח פוליטי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-29",
+      "author": "",
+      "published": "2026-12-29T09:07:43+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "איזנקוט הצהיר על אמון ראשיו שב\"כ דוד זיני",
+      "title_orig": "Eisenkot Declares Confidence in Shin Bet Chief David Zini",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLXAtMlFCNk9RNmtqN2tOWmRjS1cxdlNZWDJFY1pvZjJ3LWxFZlBsVFZWRGNncGIxZVR3TGo4Q0VXaUE5aTBwSjFEbWRESkxHNnJ6RFhEYkczZzgya05tbUtneGpFRzNXOF8xVHJlRlByNl9oOE1hTUljMmJKYnhzN3R2c2d5TkNoMFVuMjZYVGRMNlhXRmg0eG9wd0cwMWo3SjFHQ3JRTjF4LW01UHFwWWFnaElOdXVkXzBqYlBPdjU2empzSGh4VGVVNUhiUEt2MVYwa1A3eHk2R3hzT3hrcEl5bS15TWM4VE1qWENrTHZoT3c1cHdTYnNhUFN3c0pXaDU3ZWkxN1o",
+      "author": "",
+      "published": "2026-12-29T17:56:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +166,7 @@
     "open": 0
   },
   "published_at": "2026-12-29T22:57",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

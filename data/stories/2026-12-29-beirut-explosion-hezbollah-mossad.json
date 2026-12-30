@@ -24,12 +24,12 @@
   "disagreement": 8,
   "bias": {
     "l": 0,
-    "c": 100,
-    "r": 0,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
       "center": 4,
-      "right": 0
+      "right": 4
     }
   },
   "image": {
@@ -81,6 +81,50 @@
       "published": "2026-12-29T05:54:54+00:00",
       "angle": "הצגת הפיצוצים כמעשה של מוסד.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בלבנון טוענים: המוסד אחראי לפיצוץ המסתורי בדאחייה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22166713",
+      "author": "",
+      "published": "2026-12-29T11:31:46+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הפיצוץ ב\"מפעל הנעליים\" בדאחייה: תאונת עבודה במפעל כטב\"מים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nbWZqeEdLOU5heV92WnVRN0RBSng0N3RkalhtclRYcWhZM3NuM0dQM09WeC0zcXU1QWFHWnlpR0pvWG9EYUVkYnJrTQ",
+      "author": "",
+      "published": "2026-12-29T17:17:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "דיווח: הפיצוץ בדאחיה אירע במחסן של התעשיות הצבאיות של חיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148360",
+      "author": "",
+      "published": "2026-12-28T19:57:53+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "מפעל נעליים? בלבנון חושפים מה באמת התפוצץ בדאחייה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2003870/",
+      "author": "",
+      "published": "2026-12-29T04:12:35+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +133,7 @@
     "open": 0
   },
   "published_at": "2026-12-29T22:57",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

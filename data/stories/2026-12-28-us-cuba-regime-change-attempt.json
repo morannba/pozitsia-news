@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 2,
-      "center": 1,
-      "right": 1
+      "center": 2,
+      "right": 2
     }
   },
   "image": {
@@ -81,6 +81,28 @@
       "published": "2026-12-28T14:21:06+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "ארה\"ב: \"המשטר בקובה מאבד אחיזה\", הוואנה השיגה כטב\"מים מאיראן: \"לא ניכנע\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/b1kj00dab7l",
+      "author": "",
+      "published": "2026-12-27T12:20:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "אחרי ונצואלה: ארה\"ב תקפה בקובה, טראמפ מאיים במכה נוספת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53OGl3SjJYR0hrcHhsN2UwRFJKcnBqNlFEMVRlVlRwQ0U1bXRLcUhHZXZwcExmSkR4WS1jQ2otUk5ZMlV5c0FESlQ1aGdCZHRNaDVZNWZVXzVDR0ZsVEZKam9ucjZqTWtQclFaeg",
+      "author": "",
+      "published": "2026-12-28T05:25:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -103,6 +125,6 @@
   },
   "published_at": "2026-12-29T18:48",
   "auto": true,
-  "updated_at": "2026-12-29T22:41",
-  "backfilled_at": "2026-12-29T22:41"
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

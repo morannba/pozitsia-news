@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 40,
-    "c": 30,
-    "r": 30,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 4,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 4
     }
   },
   "image": {
@@ -147,6 +147,28 @@
       "published": "2026-12-29T09:30:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אחרי ששתי נשים אושפזו: משרד הבריאות מזהיר מזריקת ההרזיה מהטלגרם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1F5U0JKd1NwblhHQ1hkV1lhUXlJQ09wQktIQ1lmRGJQc3QwTkZZbHdUOVE1R3BtSkNHS1lMQVp2WUZEd0JOZHVOX1lXV2ZNQUgwblptNWpaWk5aNEhfMkdqU3AzVThKdTE5bEJEc1VYUHhudnc",
+      "author": "",
+      "published": "2026-12-29T18:45:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הזריקה שקנו בטלגרם שלחה אותן לבית החולים: משרד הבריאות באזהרה חמורה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/news/weight-loss-injection-hospitalizes-two-women",
+      "author": "",
+      "published": "2026-12-29T18:07:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -164,6 +186,6 @@
   },
   "published_at": "2026-12-29T09:14",
   "auto": true,
-  "updated_at": "2026-12-29T22:41",
-  "backfilled_at": "2026-12-29T22:41"
+  "updated_at": "2026-12-30T06:41",
+  "backfilled_at": "2026-12-30T06:41"
 }

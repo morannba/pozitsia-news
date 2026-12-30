@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-30-houthis-attack-saudi-energy-facilities",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T06:44",
+  "title": "החות'ים טוענים לתקיפת מתקני אנרגיה בסעודיה ודורשים פינוי נמלים",
+  "tag": "ביטחון · מזרח התיכון",
+  "arena": "המפרץ",
+  "summary_center": "כוח החות'ים הטיל אחריותו להתקפות על מתקני אנרגיה בסעודיה ושיגר הודעה המאיימת לפגוע בנתיבי הספנות באזור ים האדום. לפי החות'ים, הותקפו שני מתקני אחסון דלק במחוזות נג'ראן וג'אזאן ותחנת שאיבה של חברת אראמקו סמוך לינבוע.",
+  "summary_left": "Al Jazeera ו-Middle East Eye מדווחים על התקיפות. דובר חות'י, יחיה סארי, טען שהתקיפות גרמו לשריפה במתקנים.",
+  "summary_right": "ערוץ 7 ו-Israel National News מדווחים כי החות'ים דורשים לפנות את נמלי הממלכה בים האדום. הדיווחים מציינים שהארגון, הנתמך על ידי איראן, טוען לתקיפת מתקני אנרגיה. בסעודיה טרם אישרו את הדיווחים.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על הטענה של החות'ים לפיה תקפו תשתיות אנרגיה בסעודיה ועל דרישתם לפינוי נמלי ים האדום.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "החות'ים",
+    "סעודיה",
+    "אראמקו",
+    "ים האדום",
+    "נג'ראן",
+    "ג'אזאן"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 50,
+    "c": 0,
+    "r": 50,
+    "count": {
+      "left": 2,
+      "center": 0,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261228__E3HC8UR__v5__MidRes__TopshotIranUsIsraelWarBillboard.jpg",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia"
+  },
+  "sources": [
+    {
+      "source": "aljazeera",
+      "title": "החות'ים בתימן טוענים על התקפה על אתרי אנרגיה סעודית ומזהירים מפני נמלי אדום הים",
+      "title_orig": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5",
+      "author": "",
+      "published": "2026-12-30T02:34:02+00:00",
+      "angle": "מציג את האירוע כפעולת תגמול.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "חות'יזת תימן טוענת שתקפו תשתיות אנרגיה בערסון",
+      "title_orig": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
+      "author": "Fleur Hargreaves",
+      "published": "2026-12-29T21:19:15+00:00",
+      "angle": "מתאר את התקיפות כתגובה לתקיפה על מתקני החות'ים.",
+      "kind": "live"
+    },
+    {
+      "source": "inn",
+      "title": "החות'ים טוענים שתקפו מתקני אנרגיה בסעודיה ודורשים לפנות את נמלי הממלכה בים האדום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148589",
+      "author": "",
+      "published": "2026-12-30T04:00:07+00:00",
+      "angle": "מדווח על הטענות והדרישות של החות'ים תוך ציון תמיכת איראן בארגון.",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "החות'ים דורשים פינוי נמלי אדום הים בסעודיה",
+      "title_orig": "Houthis demand evacuation of Saudi Arabia's Red Sea ports",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/701954",
+      "author": "",
+      "published": "2026-12-30T03:17:30+00:00",
+      "angle": "מתמקד בדרישת החות'ים לפינוי נמלים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T06:44",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-30T06:47",
+  "auto": true
+}
