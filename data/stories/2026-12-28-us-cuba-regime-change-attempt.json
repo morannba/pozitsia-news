@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 20,
-    "c": 33,
+    "l": 18,
+    "c": 35,
     "r": 47,
     "count": {
       "left": 3,
-      "center": 5,
-      "right": 7
+      "center": 6,
+      "right": 8
     }
   },
   "image": {
@@ -202,6 +202,28 @@
       "published": "2026-12-28T14:55:22+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "מה המשמעות של התקיפה האמריקאית בקובה עבור איראן?",
+      "title_orig": "What the US strike on Cuba could mean for Iran",
+      "lang": "en",
+      "link": "https://www.jns.org/jns-tv/the-quad/what-the-us-strike-on-cuba-could-mean-for-iran",
+      "author": "",
+      "published": "2026-12-29T12:01:14+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "תקועה לארה\"ב כמו עצם בגרון: האינטרסים של טראמפ מאחורי המבצע בקובה | עמיחי שטיין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/opinion-and-analysis/us-strike-in-cuba-major-operation-or-one-off",
+      "author": "",
+      "published": "2026-12-28T10:13:46+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -224,6 +246,6 @@
   },
   "published_at": "2026-12-29T18:48",
   "auto": true,
-  "updated_at": "2026-12-30T18:39",
-  "backfilled_at": "2026-12-30T18:39"
+  "updated_at": "2026-12-30T22:39",
+  "backfilled_at": "2026-12-30T22:39"
 }

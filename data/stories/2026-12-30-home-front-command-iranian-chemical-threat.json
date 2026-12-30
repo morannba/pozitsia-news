@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-30-home-front-command-iranian-chemical-threat",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T22:46",
+  "title": "פיקוד העורף נערך להיערכות מול איום כימי אפשרי מאיראן",
+  "tag": "ביטחון · ישראל–אירן",
+  "arena": "איראן",
+  "summary_center": "פיקוד העורף נערך לתרחיש שבו איראן תפתח נשק כימי, במסגרת עבודת מטה הכוללת גופים רלוונטיים ומוסדות חינוך. לפי הערכת המודיעין אין איום כימי מיידי על ישראל אך צה\"ל מגבש תוכנית להגנה על האזרחים למקרה של שימוש בנשק כימי.",
+  "summary_left": "",
+  "summary_right": "פיקוד העורף נערך לאפשרות של מתקפת נשק כימי מאיראן, וציין שהמודיעין 'לא יודע הכל' כמשנה זהירות. בכירים בצה\"ל הדגישו שאין איום קונקרטי.",
+  "summary_center_frame": "הכתבות מציגות את ההיערכות של פיקוד העורף כאמצעי פרואקטיבי, תוך ציון הערכה מודיעינית שלא מצביע על סכנה מיידית. הדיווחים מדגישים כי התוכניות נועדו להגן על האזרחים.",
+  "common": "כל המקורות מדווחים שההערכות אינן מעידות כרגע על איום קונקרטי, אך פיקוד העורף נערך למצב חירום.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "פיקוד העורף",
+    "צה\"ל",
+    "איראן",
+    "ישראל",
+    "ירושלים",
+    "שיי קולפר (Shay Klepper)"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/04/05/3f391ed0-d6ec-11f1-addc-7b6204e5dfb0__h720_w1280.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/home-front-command-prepares-iran-chemical-weapons"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "בפיקוד העורף נערכים לאפשרות שאיראן תפתח נשק כימי - ומגבשים תוכנית פעולה | יוסי יהושוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/home-front-command-prepares-iran-chemical-weapons",
+      "author": "i24NEWS",
+      "published": "2026-12-30T17:15:52+00:00",
+      "angle": "i24NEWS מדווחת על ההכנות של פיקוד העורף תוך ציון שיתוף פעולה עם גופים רלוונטיים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "חשיפה: פיקוד העורף מגבש תוכנית להגנה מנשק כימי מאיראן; צה\"ל: אין איום מיידי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/sycqoymgml",
+      "author": "",
+      "published": "2026-12-30T16:52:58+00:00",
+      "angle": "ynet מתמקד בתוכנית ההגנה על האזרחים למקרה של שימוש בנשק כימי.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "\"המודיעין לא יודע הכל\": פיקוד העורף נערך לנשק כימי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2797744/",
+      "author": "יענקי כהן",
+      "published": "2026-12-30T17:31:15+00:00",
+      "angle": "JDN מדגישה את הצורך במשנה זהירות ואת המגבלות של המודיעין.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "פיקוד העורף נערך למתקפה חריגה מאיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020535-פיקוד-העורף-נערך-למתקפה-חריגה-מאיראן",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-30T17:07:26+00:00",
+      "angle": "סרוגים מציגה את ההיערכות כתוצאה מאזהרות מהדרג המדיני.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "צבא ההגנה לישראל מכין תוכנית מגירה לאיום של נשק כימי איראני - דיווח",
+      "title_orig": "IDF prepares contingency plan for Iranian chemical weapons threat, no immediate danger - report",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-919865",
+      "author": "",
+      "published": "2026-12-30T18:29:22+00:00",
+      "angle": "The Jerusalem Post מתמקד בהכנות פיקוד בית הנטיל כצעד זהירות, תוך ציטוט תגובות של דובר צה\"ל.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T22:47",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-30T22:50",
+  "auto": true
+}

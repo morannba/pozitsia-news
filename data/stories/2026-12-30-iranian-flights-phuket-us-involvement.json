@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 4
     }
   },
@@ -103,6 +103,17 @@
       "published": "2026-12-28T15:30:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אנשי משמרות המהפכה נפשו בתאילנד - בארה״ב פעלו לביטול טיסתם לאיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KbTRJVzlXMnUtYnhVRFVJSVJqQldWNWhXZWtBc3BqeHZFdEpvQU1iYUtvdmtMbExIT2h6a21nQjBlcWpSN05keFpET0xzQWlBY044S3RNbzBGTU5oLXp1czV1SGNyeGtuWG5ab0xWNW1GNEJtN0E",
+      "author": "",
+      "published": "2026-12-30T19:02:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +123,6 @@
   },
   "published_at": "2026-12-30T10:45",
   "auto": true,
-  "updated_at": "2026-12-30T14:39",
-  "backfilled_at": "2026-12-30T18:37"
+  "updated_at": "2026-12-30T22:38",
+  "backfilled_at": "2026-12-30T22:38"
 }

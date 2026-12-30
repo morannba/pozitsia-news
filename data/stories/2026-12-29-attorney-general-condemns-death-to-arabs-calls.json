@@ -20,13 +20,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 19,
-    "c": 37,
-    "r": 44,
+    "l": 18,
+    "c": 35,
+    "r": 47,
     "count": {
       "left": 3,
       "center": 6,
-      "right": 7
+      "right": 8
     }
   },
   "image": null,
@@ -206,6 +206,17 @@
       "published": "2026-12-30T15:31:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "הליכוד באזהרה בעקבות התנהלות היועמ\"שית: \"כך זה מתחיל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004164/",
+      "author": "",
+      "published": "2026-12-29T20:12:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -215,6 +226,6 @@
   },
   "published_at": "2026-12-29T22:57",
   "auto": true,
-  "updated_at": "2026-12-30T18:39",
-  "backfilled_at": "2026-12-30T18:39"
+  "updated_at": "2026-12-30T22:38",
+  "backfilled_at": "2026-12-30T22:38"
 }

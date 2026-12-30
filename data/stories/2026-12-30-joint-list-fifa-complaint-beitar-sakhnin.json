@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -81,6 +81,17 @@
       "published": "2026-12-30T14:45:37+00:00",
       "angle": "מציג את האירועים כחלק ממסגרת רחבה יותר של גזענות וכישלון במניעתה.",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "הרשימה המשותפת מתלוננת בפפ\"א על גזענות והסתה באצטדיונים",
+      "title_orig": "Joint List files complaint with FIFA over racism, incitement to violence at football stadiums",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/sports/article-919836",
+      "author": "",
+      "published": "2026-12-30T14:41:36+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -96,5 +107,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T18:45",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T22:38",
+  "backfilled_at": "2026-12-30T22:38"
 }

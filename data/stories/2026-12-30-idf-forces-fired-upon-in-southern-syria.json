@@ -1,0 +1,145 @@
+{
+  "id": "2026-12-30-idf-forces-fired-upon-in-southern-syria",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T22:49",
+  "title": "ירי לעבר כוחות צה״ל בדרום סוריה: אין נפגעים, מסוקי קרב הוקפצו",
+  "tag": "ביטחון · דרום סוריה",
+  "arena": "סוריה",
+  "summary_center": "כוחות צה״ל פעלו במרחב האבטחה בדרום סוריה, אז בוצע ירי לעברם. אין נפגעים לכוחותינו והוקפצו מסופי קרב לאזור . במהלך השבוע קרו שני אירועים דומים.",
+  "summary_left": "",
+  "summary_right": "האירוע מצטרף לשורה של תקרית בגבול סוריה, וצה״ל פועל להסיר איומים על אזרחי ישראל.",
+  "summary_center_frame": "הדיווחים מצביעים על המשכיות של אירועי ירי בגבול סוריה, כאשר צה״ל מגיב בהקפצת מסוקי קרב וסריקות באזור.",
+  "common": "כל המקורות מדווחות כי בוצע ירי לעבר כוחות צה\"ל בדרום הסוריה ולא היו נפגעים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה״ל",
+    "דרום סוריה",
+    "כפר עאבדין",
+    "ישראל",
+    "סוריה",
+    "חיל האוויר הישראלי"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 12,
+    "c": 38,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/894192",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1404104"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "צה\"ל: ירי בוצע לעבר כוחותינו בדרום סוריה - אין נפגעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716036/",
+      "author": "",
+      "published": "2026-12-30T19:50:09+00:00",
+      "angle": "מדווח על ירי לעבר כוחות צה״ל בדרום סוריה ללא נפגעים.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "בפעם השנייה השבוע: ירי בוצע לעבור כוחות צה\"ל במרחב האבטחה בדרום סוריה, אין נפגעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404104",
+      "author": "",
+      "published": "2026-12-30T19:50:38+00:00",
+      "angle": "מציין כי זהו האירוע השני השבוע מסוג זה",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "חילופי אש בין צה\"ל לחמושים בדרום סוריה, ללא נפגעים: \"ירו עלינו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hkgnpcgz7e",
+      "author": "",
+      "published": "2026-12-30T19:40:03+00:00",
+      "angle": "מציין כי חילופי אש התקיימו בין חיילים לחמושים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "לוחמי צה\"ל שביצעו פטרול בדרום סוריה דיווחו שירו עליהם - מסוקי קרב הוקפצו, אין נפגעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
+      "author": "i24NEWS",
+      "published": "2026-12-30T11:50:19+00:00",
+      "angle": "מציין כי מסוקי קרב הוקפצו וכי ישראלים חיסלו מדען בטהרן",
+      "kind": "live"
+    },
+    {
+      "source": "jdn",
+      "title": "הגבול בסוריה לא נרגע: ירי הערב לעבר כוחות צה\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2797788/",
+      "author": "יענקי כהן",
+      "published": "2026-12-30T20:27:15+00:00",
+      "angle": "מציין כי הכוחות הסורים מדווחים על ירי ארטילריי",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "תקרית חריגה בגבול סוריה: חיל האוויר הוקפץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020551-תקרית-חריגה-בגבול-סוריה-לוחמים-פתחו-בירי",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-30T19:52:57+00:00",
+      "angle": "דיווח קצר וקולע המציין כי חיל האוויר הוקפץ.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "ירי לעבר לוחמי צה\"ל בדרום סוריה; כוחות ומסוקי קרב הוקפצו לזירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/gunfire-idf-troops-southern-syria",
+      "author": "כיכר השבת",
+      "published": "2026-12-30T19:50:22+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "ירי לעבר כוחות צה\"ל בדרום סוריה - מסוקי קרב הוקפצו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22179752",
+      "author": "לילך שובל",
+      "published": "2026-12-30T19:47:17+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T22:49",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "במהלך השבוע קרו שני אירועים דומים.",
+        "detail": "במהלך השבוע קרו שני אירועים דומים: לא מוזכר בשום כתבה שהיו שני אירועים דומים."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-30T22:50",
+  "auto": true
+}

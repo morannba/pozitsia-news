@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 15,
+    "c": 31,
+    "r": 54,
     "count": {
       "left": 2,
       "center": 4,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -169,6 +169,17 @@
       "published": "2026-12-28T04:10:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "צבא ההגנה לישראל מכין תוכנית מגירה לאיום של נשק כימי איראני - דיווח",
+      "title_orig": "IDF prepares contingency plan for Iranian chemical weapons threat, no immediate danger - report",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/article-919865",
+      "author": "",
+      "published": "2026-12-30T18:29:22+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -178,6 +189,6 @@
   },
   "published_at": "2026-12-29T10:51",
   "auto": true,
-  "updated_at": "2026-12-30T06:41",
-  "backfilled_at": "2026-12-30T18:39"
+  "updated_at": "2026-12-30T22:38",
+  "backfilled_at": "2026-12-30T22:38"
 }

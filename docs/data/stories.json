@@ -1,5 +1,319 @@
 [
  {
+  "id": "2026-12-30-idf-forces-fired-upon-in-southern-syria",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-idf-forces-fired-upon-in-southern-syria.html",
+  "title": "ירי לעבר כוחות צה״ל בדרום סוריה: אין נפגעים, מסוקי קרב הוקפצו",
+  "tag": "ביטחון · דרום סוריה",
+  "entities": [
+   "צה״ל",
+   "דרום סוריה",
+   "כפר עאבדין",
+   "ישראל",
+   "סוריה",
+   "חיל האוויר הישראלי"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 4
+  },
+  "summary": "כוחות צה״ל פעלו במרחב האבטחה בדרום סוריה, אז בוצע ירי לעברם. אין נפגעים לכוחותינו והוקפצו מסופי קרב לאזור . במהלך השבוע קרו שני אירועים דומים.",
+  "frames": {
+   "left": "",
+   "right": "האירוע מצטרף לשורה של תקרית בגבול סוריה, וצה״ל פועל להסיר איומים על אזרחי ישראל."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716036/",
+    "published": "2026-12-30T19:50:09+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404104",
+    "published": "2026-12-30T19:50:38+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkgnpcgz7e",
+    "published": "2026-12-30T19:40:03+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/live-news-2026-12-30",
+    "published": "2026-12-30T11:50:19+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797788/",
+    "published": "2026-12-30T20:27:15+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020551-תקרית-חריגה-בגבול-סוריה-לוחמים-פתחו-בירי",
+    "published": "2026-12-30T19:52:57+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/gunfire-idf-troops-southern-syria",
+    "published": "2026-12-30T19:50:22+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22179752",
+    "published": "2026-12-30T19:47:17+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-home-front-command-iranian-chemical-threat",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-home-front-command-iranian-chemical-threat.html",
+  "title": "פיקוד העורף נערך להיערכות מול איום כימי אפשרי מאיראן",
+  "tag": "ביטחון · ישראל–אירן",
+  "entities": [
+   "פיקוד העורף",
+   "צה\"ל",
+   "איראן",
+   "ישראל",
+   "ירושלים",
+   "שיי קולפר (Shay Klepper)"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "פיקוד העורף נערך לתרחיש שבו איראן תפתח נשק כימי, במסגרת עבודת מטה הכוללת גופים רלוונטיים ומוסדות חינוך. לפי הערכת המודיעין אין איום כימי מיידי על ישראל אך צה\"ל מגבש תוכנית להגנה על האזרחים למקרה של שימוש בנשק כימי.",
+  "frames": {
+   "left": "",
+   "right": "פיקוד העורף נערך לאפשרות של מתקפת נשק כימי מאיראן, וציין שהמודיעין 'לא יודע הכל' כמשנה זהירות. בכירים בצה\"ל הדגישו שאין איום קונקרטי."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/home-front-command-prepares-iran-chemical-weapons",
+    "published": "2026-12-30T17:15:52+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/sycqoymgml",
+    "published": "2026-12-30T16:52:58+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797744/",
+    "published": "2026-12-30T17:31:15+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020535-פיקוד-העורף-נערך-למתקפה-חריגה-מאיראן",
+    "published": "2026-12-30T17:07:26+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-919865",
+    "published": "2026-12-30T18:29:22+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-izinkot-national-security-concept",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-izinkot-national-security-concept.html",
+  "title": "איזנקוט הציג תפיסת ביטחון חדשה והתייחס למתיחות הפנימית",
+  "tag": "פוליטיקה · ביטחון פנים",
+  "entities": [
+   "גדי איזנקוט",
+   "יאיר גולן",
+   "משרד לביטחון הפנים",
+   "משטרת ישראל",
+   "שירות בתי הסוהר",
+   "כבאות והצלה"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "ראש הממשלה גדי איזנקוט הודיע בביקור במשרד לביטחון הפנים כי יציג בתוך 140 יום תפיסת ביטחון לאומי חדשה, שבה יינתן משקל משמעותי לביטחון הפנים. הוא התחייב להשקיע תקציבים במאבק בפשיעה בחברה הערבית והדגיש את חשיבות הממלכתיות בגופי הביטחון.",
+  "frames": {
+   "left": "הכתבה בדבר מתמקדת בהתחייבות של איזנקוט 'לעשות הכל כדי להוריד את מפלס הכעס הציבורי' וכי האמון של אזרחי ישראל בכל המערכות הביטחוניות הוא קריטי.",
+   "right": "ישראל היום מדגישה כי איזנקוט הדגיש את חשיבות הממלכתיות בגופי הביטחון ואת כפיפותם לממשלה, ללא קשר לזהות העומדים בראשה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716020/",
+    "published": "2026-12-30T18:27:05+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968698",
+    "published": "2026-12-30T16:53:35+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/eisenkot-new-national-security-concept-140-days",
+    "published": "2026-12-30T16:53:33+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22178186",
+    "published": "2026-12-30T17:10:22+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-netanyahu-residence-dispute-isankot",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-netanyahu-residence-dispute-isankot.html",
+  "title": "סערה סביב מעון ראש הממשלה: נתניהו לא מפנה, איזנקוט דורש",
+  "tag": "פוליטי · ממשל",
+  "entities": [
+   "בנימין נתניהו",
+   "גדי איזנקוט",
+   "שרה נתניהו",
+   "ניר חפץ",
+   "משרד ראש הממשלה",
+   "ירושלים"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "ראש הממשלה גדי איזנקוט דרש מבנימין נתניהו לפנות את מעון ראש הממשלה הזמני בירושלים, אך נתניהו האריך את חוזה השכירות. בעל הדירה אינו מעוניין להאריך את החוזה עם המדינה, ונתניהו צפוי לשלם עבור הדירה מכיסו הפרטי.",
+  "frames": {
+   "left": "",
+   "right": "ניר חפץ טען כי משפחת נתניהו ניהלה 'מלחמת התשה יומיומית' מול שומרי הסף, וכי ראש הממשלה לשעבר רואה את עצמו ואת משפחתו כמי שמגיעה למימון הוצאות אישיות על חשבון המדינה."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qR1BoZnRRVWZKM09aR2dzdzBxaG02R1VmRWEta2pYLXZDbk5fV1VGamFkMDRpRzNtekxKX18zNUFmbnFwbUdlcXpCRDlwUkVfalQyaGN0NXlHUWNLQm44TTBIYzdsRVE?oc=5",
+    "published": "2026-12-30T17:20:56+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968548",
+    "published": "2026-12-30T07:02:06+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/netanyahu-couple-bypass-eisenkot-residence",
+    "published": "2026-12-30T19:22:09+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797755/",
+    "published": "2026-12-30T18:08:22+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020539-מכה-לאיזנקוט-התפתחות-מפתיעה-בקרב-על-מעון",
+    "published": "2026-12-30T17:27:41+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-barak-nominates-for-judges-committee",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-barak-nominates-for-judges-committee.html",
+  "title": "ח״כ ברקת הגיש מועמדות לוועדה לבחירת שופטים",
+  "tag": "פוליטי · בחירות בוועדות",
+  "entities": [
+   "ניר ברקת",
+   "בנימין נתניהו",
+   "הליכוד",
+   "מזכירות הכנסת",
+   "כנסת ישראל",
+   "וועדה לבחירת שופטים"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 5,
+   "right": 2
+  },
+  "summary": "ניר ברקת, ח״כ מהליכוד לשעבר ושר הכלכלה והתעשייה בעברו, הגיש את מועמדותו לוועדה לבחירת שופטים. ההצבעה החשאית על נציגי האופוזיציה והקואליציה בוועדה תתקיים ב-13 בינואר.",
+  "frames": {
+   "left": "",
+   "right": "ברקת הגיש מועמדות לוועדה לבחירת שופטים בשבועיים לפני ההצבעה במליאת הכנסת, מהלך שעשוי לפתוח חזית חדשה מול ראש האופוזיציה בנימין נתניהו וסיעת הליכוד."
+  },
+  "sources": [
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sdGRFQVdNTDVrbDB1eDZuVWFrTXVVd1Y4SjFyVGRnSF9nbmxDUmJSZzlCVE5PUm1iSXdOeFpEejE1anJlWUpoeV9nNWdtaU4zWTZybUg0SThjbHVHa3NVUnpwMHlXWjRQMXIzVU4zeFY?oc=5",
+    "published": "2026-12-30T16:46:03+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rkilx2fgql",
+    "published": "2026-12-30T16:41:05+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/barkat-candidate-judicial-selection-committee",
+    "published": "2026-12-30T16:39:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404060",
+    "published": "2026-12-30T16:38:08+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96bTVsR29Vd3VPZmdlSDNocHpXODFBZ1NPWEVGYktUM282UGRnVUtTN29iNHU3TmhhRV8taWhNeE1lT0VhcUJLY0JGNjBtOEIxSDhjcmk1NW9HeTVSVG1SY2FOaE54OHQyUXFjNWh3?oc=5",
+    "published": "2026-12-30T03:33:30+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020530-מביך-את-נתניהו-ניר-ברקת-הגיש-מועמדות",
+    "published": "2026-12-30T16:39:37+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22178036",
+    "published": "2026-12-30T16:39:24+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-30-israel-returns-bodies-syria",
   "date": "2026-12-30",
   "url": "https://pozitsia.co.il/story/2026-12-30-israel-returns-bodies-syria.html",
@@ -17,7 +331,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 4
+   "right": 5
   },
   "summary": "שלושה שבועות לאחר ניסיון חדירה לשטח ישראל, החזירה ישראל את גופותיהם של שישה מחבלים לסוריה. ההחלטה התקבלה על ידי ראש הממשלה ויכולה להוות מחווה לקראת פתיחת שיחות בין ישראל לסוריה לבקשת הנשיא טראמפ.",
   "frames": {
@@ -60,6 +374,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjSGRxTGRSWlBRRldvLUFZYVZrWWY2MWM4OXJGckVpckxkZ2haZkhZS2ZUTkJhbHROUl90cmlSNm1rUXhUWFRxSlJwcWpxdDlIa3V3NXRJcTl4cmc5MHZYVU40bHh5ck12TVdIRg?oc=5",
     "published": "2026-12-30T13:12:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9icGFaWW5xOWtqN2JoSEY3Ql83Vjh3THBVOHZ5d3MtaWRwRmxpM0lMbU9OeUpkdXFwVU80VFRXUUtQNGlsOHd5TnpiRQ",
+    "published": "2026-12-30T14:24:00+00:00"
    }
   ]
  },
@@ -81,7 +401,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "ההרשימה המשותפת הגישה תלונה לפיפא בעקבות קריאות גזעניות והנפה של דמות ראש חזיר עטויה בכאפיה במהלך משחק בין ביתר ירושלים לבני סכנין. ההתאחדות לכדורגל בישראל הגיבה בהודעה נגדית, תוך ציון מחויבות למאבק בגילויי גזענות.",
   "frames": {
@@ -112,6 +432,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2004393/",
     "published": "2026-12-30T14:45:37+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/sports/article-919836",
+    "published": "2026-12-30T14:41:36+00:00"
    }
   ]
  },
@@ -133,7 +459,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 5
   },
   "summary": "במהלך דיון בכנסת, יו\"ר האופוזיציה בנימין נתניהו תקף את ראש הממשלה גדי איזנקוט ואת אביגדור ליברמן בנוגע להקמת ממשלה ללא רוב יהודי. הוא טען כי השניים הפרו הבטחות בחירות קודמות.",
   "frames": {
@@ -170,6 +496,18 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148739",
     "published": "2026-12-30T15:58:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/netanyahu-slams-eisenkot-knesset-speech",
+    "published": "2026-12-30T16:45:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22177798",
+    "published": "2026-12-30T16:33:12+00:00"
    }
   ]
  },
@@ -249,7 +587,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 6
+   "right": 7
   },
   "summary": "התובע הכללי באיחוד האמירויות הורה להעמיד לדין את הומאם אל־הומאמי, טייס משנה של טיסת פליי דובאי מדובאי לתל אביב, בגין ניסיון פיגוע התאבדות, חטיפת מטוס וניסיון רצח. הטייס הודה בחקירתו כי תכנן לרסק את המטוס בנמל התעופה בן־גוריון.",
   "frames": {
@@ -322,6 +660,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020468-טייס-פליי-דובאי-מואשם-בניסיון-רצח-וקידום",
     "published": "2026-12-30T09:09:13+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israel-welcomes-uae-decision-to-put-flydubai-co-pilot-on-trial",
+    "published": "2026-12-30T18:27:43+00:00"
    }
   ]
  },
@@ -530,7 +874,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 4
   },
   "summary": "טיסות חזרה לאיראן של מאות נוסעים איראנים מתאילנד הושבתו ב-24 בדצמבר. שר האוצר האמריקני, סקוט בסנט, פרסם תיעוד של הנוסעים התקועים בפוקט וחשף כי הממשל האמריקני עמד מאחורי הסיכול.",
@@ -574,6 +918,12 @@
     "lean": "center",
     "link": "https://www.zman.co.il/753690/",
     "published": "2026-12-28T15:30:03+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KbTRJVzlXMnUtYnhVRFVJSVJqQldWNWhXZWtBc3BqeHZFdEpvQU1iYUtvdmtMbExIT2h6a21nQjBlcWpSN05keFpET0xzQWlBY044S3RNbzBGTU5oLXp1czV1SGNyeGtuWG5ab0xWNW1GNEJtN0E",
+    "published": "2026-12-30T19:02:42+00:00"
    }
   ]
  },
@@ -594,7 +944,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 3,
+   "center": 4,
    "right": 5
   },
   "summary": "לאחר 25 שנים, נעצר חשוד נוסף במעורבות ברצח מוטי כהן ז״ל אשר נרצח בשנת 2001 סמוך לקיסריה. החשוד הנוסף הוא קרוב משפחתו של אשרף בן מסעד אלבויראת, שהורשע ברצח ונידון למאסר עולם.",
@@ -656,6 +1006,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148625",
     "published": "2026-12-30T07:42:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYamgxSjFvSEhZVl8tZVBQTHR0WlhzZHBJeWVQYjlrV3JuR09WRktjOHdIUDJqMjNFdlhheFYyUThhVXlGemRWVDEzRUdXMnF1OVBJZUQteXc1WVR5UktxVUVQU0VUellZWEs4dFZ5eDVhVENYM1E",
+    "published": "2026-12-30T18:27:41+00:00"
    }
   ]
  },
@@ -872,7 +1228,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 7
+   "right": 8
   },
   "summary": "היועמ״שית התנגדה לקריאה 'מוות לערבים' וכינתה אותה הסתה מסוכנת ואסורה. המשטרה נערכת לאכוף את הקריאות הללו, והמשטרה תחקור מי שיכתוב את הטקסט ברשתות.",
   "frames": {
@@ -975,6 +1331,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YY0JMZlF6QWQxSEEtX3R1SWNUZkZKSV9KTnBUOEtWNXc5UC1lWjh0Sm8zUE00NUFWaXpkTEp6U3RrVWJ4T2k5T0MyYVJ6Tk1RMXNRWnNGbWlDYy1ZMy1odTlLcw",
     "published": "2026-12-30T15:31:43+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004164/",
+    "published": "2026-12-29T20:12:03+00:00"
    }
   ]
  },
@@ -1266,7 +1628,7 @@
   "coverage": {
    "left": 2,
    "center": 5,
-   "right": 4
+   "right": 5
   },
   "summary": "ראש הממשלה גדי איזנקוט קיים פגישת עבודה עם ראש שב\"כ דוד זיני במטה הארגון, במהלכה הביע אמון בזיני ובשב\"כ. במסגרת הפגישה הוצגו סקירות מודיעיניות ומבצעיות והודגשו הצורך בפעולה ממלכתית ושמירה על סדרי השלטון הדמוקרטיים.",
   "frames": {
@@ -1339,6 +1701,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLXAtMlFCNk9RNmtqN2tOWmRjS1cxdlNZWDJFY1pvZjJ3LWxFZlBsVFZWRGNncGIxZVR3TGo4Q0VXaUE5aTBwSjFEbWRESkxHNnJ6RFhEYkczZzgya05tbUtneGpFRzNXOF8xVHJlRlByNl9oOE1hTUljMmJKYnhzN3R2c2d5TkNoMFVuMjZYVGRMNlhXRmg0eG9wd0cwMWo3SjFHQ3JRTjF4LW01UHFwWWFnaElOdXVkXzBqYlBPdjU2empzSGh4VGVVNUhiUEt2MVYwa1A3eHk2R3hzT3hrcEl5bS15TWM4VE1qWENrTHZoT3c1cHdTYnNhUFN3c0pXaDU3ZWkxN1o",
     "published": "2026-12-29T17:56:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zNW5RMHNQaWVEU1ozSEp6MHA1RUM2RzdhSXNEVUw2RTR1RHdpelo2ZDROM1lWTXhzQ0RrZnBaN1BoMnpDQ05pU2hvcw",
+    "published": "2026-12-29T17:48:00+00:00"
    }
   ]
  },
@@ -1803,7 +2171,7 @@
   "coverage": {
    "left": 2,
    "center": 4,
-   "right": 6
+   "right": 7
   },
   "summary": "תחקירים שפורסמו מציינים כי חיזבאללה ניצל את הכאוס בעקבות קריסת משטר אסד בסוריה כדי לשקם יכולות צבאית, בין היתר באמצעות ביזה של בסיסים סוריים וגיוס מומחים בתחומים שונים. איראן תמכה הלוגיסטית בהברחת נשק לארגון דרך עיראק וסוריה.",
   "frames": {
@@ -1882,6 +2250,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWGk1RUk2MUE1a2NWWEhXRllUMmttOHVzbWlsS29JZEFheUV4dlZVanJCMERaZEJQUU9GYk5uaHlQWS0xdjRNV1A4VzNWeGtSaElOcmw2RDVkM0stN19fWFZncW1rM2lJR2RWOQ",
     "published": "2026-12-28T04:10:43+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-919865",
+    "published": "2026-12-30T18:29:22+00:00"
    }
   ]
  },
@@ -1901,9 +2275,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 4,
-   "center": 8,
-   "right": 7
+   "left": 6,
+   "center": 9,
+   "right": 9
   },
   "summary": "משרד הבריאות בעזה דיווח כי מספר ההרוגים ברצועה מאז ה-7 באוקטובר 2023 עומד על 75 אלף. בכתבות מצוינים שמותיהם של 1,128 תינוקות שמתו לפני גיל שנה, ושיעור הנשים והילדים מבין ההרוגים הוא 47%. מאז הפסקת האש באוקטובר 2025 נהרגו 1,845 בני אדם.",
   "frames": {
@@ -2024,6 +2398,36 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Um1QZnprc0MxYlBSTTVreF93MUhLQnllMTVrcWY2dWZOS01rdFYzRFV6ZlhraWhrVlFqWVU0UU1sV1pnUmxLbHJoWEw3Q3oxekw0LVlQWHRrTVJGdVJDN3FTZFJHblU",
     "published": "2026-12-30T13:28:57+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004390/",
+    "published": "2026-12-30T14:24:24+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/health/2797607/",
+    "published": "2026-12-30T14:14:59+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715976/",
+    "published": "2026-12-30T13:31:14+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rj6x5dc11mg",
+    "published": "2026-12-27T12:48:50+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+    "published": "2026-12-29T21:16:47+00:00"
    }
   ]
  },
@@ -2044,8 +2448,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 3,
-   "center": 5,
-   "right": 7
+   "center": 6,
+   "right": 8
   },
   "summary": "דונלד טראמפ משוכנע שארה\"ב תוכל להפיל את המשטר בקובה, לאחר שניסיונות קודמים של נשיאים אמריקאים לא צלחו. ב-2 בדצמבר 1956 הפליגו 82 מהפכנים מקסיקו לקובה, בהנהגתו של פידל קסטרו, שהקים משטר קומוניסטי במרחק 145 קמ מפלורידה.",
   "frames": {
@@ -2142,6 +2546,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1403323",
     "published": "2026-12-28T14:55:22+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/jns-tv/the-quad/what-the-us-strike-on-cuba-could-mean-for-iran",
+    "published": "2026-12-29T12:01:14+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/opinion-and-analysis/us-strike-in-cuba-major-operation-or-one-off",
+    "published": "2026-12-28T10:13:46+00:00"
    }
   ]
  },
