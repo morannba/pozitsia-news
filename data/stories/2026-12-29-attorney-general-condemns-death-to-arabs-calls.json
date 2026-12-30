@@ -20,13 +20,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 27,
-    "c": 37,
-    "r": 36,
+    "l": 23,
+    "c": 39,
+    "r": 38,
     "count": {
       "left": 3,
-      "center": 4,
-      "right": 4
+      "center": 5,
+      "right": 5
     }
   },
   "image": null,
@@ -151,6 +151,28 @@
       "published": "2026-12-29T08:52:12+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "גורמים במשטרה: נוכל לאכוף קריאות \"מוות לערבים\" רק ברשת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55U1BtSHctUldRcFd5OGJqQWQtUFFvOE00OEpjNUM5ZE94LTB4aklVWUgxbmtvUVhBVWItTmJObUVLS2NVUUl6aEw4NFl2enA1R0VJTDY2RW9LdXZWeldKSUNxV0hFa2NCMjhaa2ZPU1hzUm1PNG42bjVUYXg",
+      "author": "",
+      "published": "2026-12-29T18:09:46+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי נאום היועמ\"שית: המשטרה נערכת לאכיפה נגד מפגיני הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020357-אחרי-נאום-היועמשית-המשטרה-נערכת-לאכיפה",
+      "author": "",
+      "published": "2026-12-29T10:33:25+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -160,6 +182,6 @@
   },
   "published_at": "2026-12-29T22:57",
   "auto": true,
-  "updated_at": "2026-12-30T06:41",
-  "backfilled_at": "2026-12-30T06:41"
+  "updated_at": "2026-12-30T10:39",
+  "backfilled_at": "2026-12-30T10:39"
 }

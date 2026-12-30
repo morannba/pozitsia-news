@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-30-additional-suspect-arrested-murder-moti-cohen",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T10:41",
+  "title": "חשוד נוסף נעצר במעורבות ברצח מוטי כהן, לאחר 25 שנה",
+  "tag": "פלילים · רצח",
+  "arena": "יהודה ושומרון",
+  "summary_center": "חשוד נוסף נעצר בחשד למעורבות ברצח מוטי כהן, שנרצח בשנת 2001. אשרף בן מסעד אלבויראת הורשע כבר ברצח ונידון ל-30 שנות מאסר. המשטרה עצרה את החשוד הנוסף בפעילות מבצעית בשטחי יהודה ושומרון.",
+  "summary_left": "",
+  "summary_right": "המעצר מוצג כ\"תפנית דרמטית בחקירה\". מוזכר כי הרצח עורר סערה ציבורית ומשפטית, והייתה התנגדות של המשפחה לשחרור מוקדם של הרוצח המרכזי.",
+  "summary_center_frame": "הכתבות מתמקדות בעובדה שהחקירה לא נסגרה למרות חלוף 25 שנים, והמעצר בוצע בפעילות ממוקדת בשטחים הפלסטיניים.",
+  "common": "כל המקורות מציינים כי גופתו של מוטי כהן אותרה בחולות סמוך לקיסריה בשנת 2001, ושם נעצרו הרוצח אשרף אלבויראת והחשוד הנוסף.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "מוטי כהן",
+    "אשרף בן מסעד אלבויראת",
+    "יהודה ושומרון",
+    "חדרה",
+    "קיסריה",
+    "אום אל פחם"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 29,
+    "r": 71,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/30/b93adb90-0425-11f2-8118-21bdffd2e4d1__h700_w1249.PNG",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/suspect-arrested-2001-motti-cohen-murder"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "לאחר 25 שנים: נעצר חשוד נוסף פלסטיני ברצח מוטי כהן בשנת 2001",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/suspect-arrested-2001-motti-cohen-murder",
+      "author": "i24NEWS",
+      "published": "2026-12-30T08:00:29+00:00",
+      "angle": "i24NEWS מדווח על המעצר כהתפתחות בחקירה שנסגרה.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "25 שנה אחרי: נעצר חשוד נוסף במעורבות בפיגוע החטיפה והרצח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjyg84fgqx",
+      "author": "",
+      "published": "2026-12-30T07:47:44+00:00",
+      "angle": "ynet מתמקד בנסיבות מעצרו של החשוד הנוסף ובקשר המשפחתי שלו לרוצח המורשע.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "25 שנה אחרי שנמצא בחולות קיסריה: חשוד נוסף ברצח מוטי כהן ז\"ל נעצר במבצע מיוחד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/motti-cohen-murder-suspect-arrest-25-years",
+      "author": "כיכר השבת",
+      "published": "2026-12-30T07:57:02+00:00",
+      "angle": "כיכר השבת מדגישה את העובדה שהמשטרה לא ויתרה על החקירה למרות חלוף הזמן.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "נעצר חשוד בפיגוע הרצחני סמוך לקיסריה לפני 25 שנה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004231/",
+      "author": "דסק C14",
+      "published": "2026-12-30T07:52:08+00:00",
+      "angle": "ערוץ 14 מציין את המחלוקת סביב הרקע לרצח ואת בריחת החשוד לשטחים.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי 25 שנה: חשוד נוסף ברצח מוטי כהן נעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020454-אחרי-25-שנה-חשוד-נוסף-ברצח-מוטי-כהן-נעצר",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-30T07:49:38+00:00",
+      "angle": "הסרוגים מתייחסים למעצר כ\"התפתחות דרמטית בחקירה\".",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "לאחר 25 שנה: נעצר פלסטיני שחשוד במעורבות ברצח מוטי כהן ז\"ל בקיסריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22173010",
+      "author": "ירון דורון",
+      "published": "2026-12-30T07:43:05+00:00",
+      "angle": "ישראל היום מתאר את המעצר כ\"תפנית דרמטית בחקירה\", ומדגיש את הפעילות הממוקדת של הכוחות.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "25 שנה אחרי רצח מוטי כהן בחולות קיסריה: מחבל נוסף נעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148625",
+      "author": "",
+      "published": "2026-12-30T07:42:00+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T10:42",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-30T10:45",
+  "auto": true
+}

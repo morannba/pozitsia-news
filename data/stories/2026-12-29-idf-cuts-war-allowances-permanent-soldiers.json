@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 29,
+    "c": 14,
+    "r": 57,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
-      "right": 1
+      "right": 4
     }
   },
   "image": {
@@ -70,6 +70,50 @@
       "published": "2026-12-29T16:16:01+00:00",
       "angle": "הכתבה מדגישה את הקיצוצים כפוגעים בלוחמים בשירות קבע ותומכי לחימה ומציינת תגובה של בן גביר.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "גזרה נוספת נגד הלוחמים: צה\"ל מקצץ באופן משמעותי את מענקי המלחמה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22164838",
+      "author": "",
+      "published": "2026-12-29T08:39:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "קיצוץ של 2,000 שקל בחודש: צה\"ל חותך במענקים ללוחמי הקבע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004014/",
+      "author": "",
+      "published": "2026-12-29T11:46:33+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "צה\"ל הודיע על קיצוץ דרמטי במענקי המלחמה; אלה הסכומים החדשים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020391-צהל-הודיע-על-קיצוץ-דרמטי-במענקי-המלחמה",
+      "author": "",
+      "published": "2026-12-29T14:07:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "קיצוץ של 2,000 שקל בחודש: בצה\"ל מעבירים את אנשי הקבע למצב \"שגרת לחימה\" - כלכלת ביטחון - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZm4zQW9fUXp2MlBkTDg0b19wTVpnOVo2R29xT19faHhXSllrQTMwZnpadXRTbFIzR3pxSTVHdzBpNE03aEV1bUxVSE9kMDBMbFprR3hEV1htV3dKQ2pwdTBSY1FlUUpBU2JaS1RiZ1RzWHR5a3ZqVWhSMDk1YkpzSEUtVVk2MlFOSVRwcldsbXIwbHZhQjFpQlhoTXNxci10S3JrTmFwTkhaaEk",
+      "author": "",
+      "published": "2026-12-29T15:38:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +122,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T06:47",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T10:39",
+  "backfilled_at": "2026-12-30T10:39"
 }

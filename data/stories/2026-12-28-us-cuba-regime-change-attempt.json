@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
       "left": 2,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -103,6 +103,28 @@
       "published": "2026-12-28T05:25:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "דיווחים בארה\"ב: טראמפ שוקל פלישה והפלת המשטר בקובה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TNEZCVDFWZUdfTkkwR3ctcGhpaGJNcjNkUDFiQUNxRkVKV1lzVjV5dnVNbDN1ajdobWhkTVhacHlZYkYyMVA1a3ZsOA",
+      "author": "",
+      "published": "2026-12-28T06:09:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "טראמפ: ייתכן שנתקוף שוב בקובה. רוביו רמז ל\"תרחיש ונצואלה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMlFjZ3pOaUkzWnI2aHljMUZ1UC16ZF9kTDdJQVdlYUVmRlBrQUJ2TE1SY0thZVJuYzJEa2hCVzZlUXJxcmdmdGVQblJlQ09BejI5ckJINWJwcWh0eTdQWkRn",
+      "author": "",
+      "published": "2026-12-28T12:27:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -125,6 +147,6 @@
   },
   "published_at": "2026-12-29T18:48",
   "auto": true,
-  "updated_at": "2026-12-30T06:41",
-  "backfilled_at": "2026-12-30T06:41"
+  "updated_at": "2026-12-30T10:39",
+  "backfilled_at": "2026-12-30T10:39"
 }

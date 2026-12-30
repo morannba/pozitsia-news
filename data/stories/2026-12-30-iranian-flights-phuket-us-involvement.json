@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-30-iranian-flights-phuket-us-involvement",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T10:43",
+  "title": "טיסות איראנים לפוקט הושבתו: שר האוצר האמריקני חשף מעורבות אמריקנית",
+  "tag": "עולם · איראן · תאילנד",
+  "arena": "איראן",
+  "summary_center": "טיסות חזרה לאיראן של מאות נוסעים איראנים מתאילנד הושבתו ב-24 בדצמבר. שר האוצר האמריקני, סקוט בסנט, פרסם תיעוד של הנוסעים התקועים בפוקט וחשף כי הממשל האמריקני עמד מאחורי הסיכול.",
+  "summary_left": "",
+  "summary_right": "האירוע הוצג ככישלון של משמרות המהפכה, כאשר פעילי המשמרת ניסו לברוח לחופשה אקזוטית כדי להתחמק מהמשבר הכלכלי באיראן. סקוט בסנט תיאר זאת כהישג אכיפה ולעג לפער בין מצוקת האזרחים לבין מאמצי הבריחה.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: הדיווח מתמקד בהשבתת הטיסות ובהצהרת שר האוצר האמריקני.",
+  "common": "כל המקורות מדווחים על השבתת טיסות איראנים מפוקט, חשיפת מעורבות אמריקנית והצגתם כנושא של תגובות זועמות מצד הנוסעים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "סקוט בסנט",
+    "משמרות המהפכה",
+    "טהרן",
+    "פוקט",
+    "תאילנד",
+    "ארצות הברית"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 20,
+    "r": 80,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/29/ab3b0210-03e2-11f2-b4e2-c5b14288d1ec__h675_w1200.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/international/irgc-members-stranded-phuket"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "אנשי משמרות המהפכה נתקעו בתאילנד: \"ניסו לברוח לחופשה - ומצאו כאוס\" | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/irgc-members-stranded-phuket",
+      "author": "i24NEWS",
+      "published": "2026-12-29T23:49:22+00:00",
+      "angle": "דיווח על השבתת הטיסות ועל הצהרת שר האוצר האמריקני.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מהחופשה בפוקט אל הכאוס בטרמינל: כך סוכלה חזרתם של אנשי משמרות המהפכה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/revolutionary-guard-members-return-thwarted-phuket",
+      "author": "כיכר השבת",
+      "published": "2026-12-30T08:20:57+00:00",
+      "angle": "הדגשת מעורבות פעילי משמרות המהפכה בטיסות והצגת האירוע ככישלון של הארגון.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "אנשי משמרות המהפכה נפשו בתאילנד - עד שארה\"ב התערבה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004234/",
+      "author": "ציון בנג'ו",
+      "published": "2026-12-30T08:04:00+00:00",
+      "angle": "דיווח על השבתת הטיסות והדגשת מעורבות אמריקנית, תוך ביקורת על משמרות המהפכה.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "ארה\"ב ותאילנד בצעד דרמטי נגד אנשי משמרות המהפכה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020452-ארהב-ותאילנד-בצעד-דרמטי-נגד-אנשי-משמרות",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-30T07:41:07+00:00",
+      "angle": "דיווח על השבתת הטיסות והדגשת מעורבות אמריקנית",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "הרשויות בארה\"ב ובתוניס עיכבו טיסות עם איראנים בחופשה בפוקט",
+      "title_orig": "US, Thai authorities ground flights carrying Iranians vacationing in Phuket, Bessent says",
+      "lang": "en",
+      "link": "https://www.jpost.com/middle-east/iran-news/article-919766",
+      "author": "",
+      "published": "2026-12-30T07:06:35+00:00",
+      "angle": "דיווח על השבתת הטיסות והדגשת מעורבות אמריקנית.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T10:44",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-30T10:45",
+  "auto": true
+}

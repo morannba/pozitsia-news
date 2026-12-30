@@ -1,28 +1,156 @@
 [
  {
-  "id": "2026-12-30-houthis-attack-saudi-energy-facilities",
+  "id": "2026-12-30-iranian-flights-phuket-us-involvement",
   "date": "2026-12-30",
-  "url": "https://pozitsia.co.il/story/2026-12-30-houthis-attack-saudi-energy-facilities.html",
-  "title": "החות'ים טוענים לתקיפת מתקני אנרגיה בסעודיה ודורשים פינוי נמלים",
-  "tag": "ביטחון · מזרח התיכון",
+  "url": "https://pozitsia.co.il/story/2026-12-30-iranian-flights-phuket-us-involvement.html",
+  "title": "טיסות איראנים לפוקט הושבתו: שר האוצר האמריקני חשף מעורבות אמריקנית",
+  "tag": "עולם · איראן · תאילנד",
   "entities": [
-   "החות'ים",
-   "סעודיה",
-   "אראמקו",
-   "ים האדום",
-   "נג'ראן",
-   "ג'אזאן"
+   "סקוט בסנט",
+   "משמרות המהפכה",
+   "טהרן",
+   "פוקט",
+   "תאילנד",
+   "ארצות הברית"
   ],
   "disagreement": 3,
   "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 4
+  },
+  "summary": "טיסות חזרה לאיראן של מאות נוסעים איראנים מתאילנד הושבתו ב-24 בדצמבר. שר האוצר האמריקני, סקוט בסנט, פרסם תיעוד של הנוסעים התקועים בפוקט וחשף כי הממשל האמריקני עמד מאחורי הסיכול.",
+  "frames": {
+   "left": "",
+   "right": "האירוע הוצג ככישלון של משמרות המהפכה, כאשר פעילי המשמרת ניסו לברוח לחופשה אקזוטית כדי להתחמק מהמשבר הכלכלי באיראן. סקוט בסנט תיאר זאת כהישג אכיפה ולעג לפער בין מצוקת האזרחים לבין מאמצי הבריחה."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/irgc-members-stranded-phuket",
+    "published": "2026-12-29T23:49:22+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/revolutionary-guard-members-return-thwarted-phuket",
+    "published": "2026-12-30T08:20:57+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004234/",
+    "published": "2026-12-30T08:04:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020452-ארהב-ותאילנד-בצעד-דרמטי-נגד-אנשי-משמרות",
+    "published": "2026-12-30T07:41:07+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-919766",
+    "published": "2026-12-30T07:06:35+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-additional-suspect-arrested-murder-moti-cohen",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-additional-suspect-arrested-murder-moti-cohen.html",
+  "title": "חשוד נוסף נעצר במעורבות ברצח מוטי כהן, לאחר 25 שנה",
+  "tag": "פלילים · רצח",
+  "entities": [
+   "מוטי כהן",
+   "אשרף בן מסעד אלבויראת",
+   "יהודה ושומרון",
+   "חדרה",
+   "קיסריה",
+   "אום אל פחם"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 5
+  },
+  "summary": "חשוד נוסף נעצר בחשד למעורבות ברצח מוטי כהן, שנרצח בשנת 2001. אשרף בן מסעד אלבויראת הורשע כבר ברצח ונידון ל-30 שנות מאסר. המשטרה עצרה את החשוד הנוסף בפעילות מבצעית בשטחי יהודה ושומרון.",
+  "frames": {
+   "left": "",
+   "right": "המעצר מוצג כ\"תפנית דרמטית בחקירה\". מוזכר כי הרצח עורר סערה ציבורית ומשפטית, והייתה התנגדות של המשפחה לשחרור מוקדם של הרוצח המרכזי."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/suspect-arrested-2001-motti-cohen-murder",
+    "published": "2026-12-30T08:00:29+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjyg84fgqx",
+    "published": "2026-12-30T07:47:44+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/motti-cohen-murder-suspect-arrest-25-years",
+    "published": "2026-12-30T07:57:02+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004231/",
+    "published": "2026-12-30T07:52:08+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020454-אחרי-25-שנה-חשוד-נוסף-ברצח-מוטי-כהן-נעצר",
+    "published": "2026-12-30T07:49:38+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/crime/article/22173010",
+    "published": "2026-12-30T07:43:05+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148625",
+    "published": "2026-12-30T07:42:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-houthis-attack-saudi-energy-facilities",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-houthis-attack-saudi-energy-facilities.html",
+  "title": "החות'ים טוענים לתקיפת תשתיות אנרגיה בסעודיה ודורשים פינוי נמלים",
+  "tag": "ביטחון · מזרח התיכון",
+  "entities": [
+   "תימן",
+   "סעודיה",
+   "החות'ים",
+   "נג'ראן",
+   "ג'אזאן",
+   "ינבוע"
+  ],
+  "disagreement": 1,
+  "coverage": {
    "left": 2,
-   "center": 0,
+   "center": 1,
    "right": 2
   },
-  "summary": "כוח החות'ים הטיל אחריותו להתקפות על מתקני אנרגיה בסעודיה ושיגר הודעה המאיימת לפגוע בנתיבי הספנות באזור ים האדום. לפי החות'ים, הותקפו שני מתקני אחסון דלק במחוזות נג'ראן וג'אזאן ותחנת שאיבה של חברת אראמקו סמוך לינבוע.",
+  "summary": "החות'ים בתימן טענו כי ביצעו ארבע תקיפות על מתקני אנרגיה בסעודיה, במחוזות נג'ראן וג'אזאן ובסמוך לעיר ינבוע. החות'ים טוענים שהתקיפות בוצעו כתגמול על תקיפות קודמות של סעודיה על מתקני הנפט שלהם בתימן, ודרשו לפנות את נמלי הממלכה בים האדום. דובר החות'ים יחיא שריע אמר שהתקיפות גרמו לשריפה במתקנים.",
   "frames": {
-   "left": "Al Jazeera ו-Middle East Eye מדווחים על התקיפות. דובר חות'י, יחיה סארי, טען שהתקיפות גרמו לשריפה במתקנים.",
-   "right": "ערוץ 7 ו-Israel National News מדווחים כי החות'ים דורשים לפנות את נמלי הממלכה בים האדום. הדיווחים מציינים שהארגון, הנתמך על ידי איראן, טוען לתקיפת מתקני אנרגיה. בסעודיה טרם אישרו את הדיווחים."
+   "left": "המקורות השמאלה ממסגרים את התקיפות כפעולת תגמול על פעולה סעודית קודמת, תוך ציטוט הצהרות של דובר החות'ים.",
+   "right": ""
   },
   "sources": [
    {
@@ -36,6 +164,12 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia",
     "published": "2026-12-29T21:19:15+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXFTdXlabjVLWkJXT1VNY2JxNExtclpsTnhsNExxSk81VkQ0dTF6M3dCOTY2d3BTUk03ZTFDUkRrNmR2SG9pMmNDbS0tSVpmdE55azNWeEFPWERpZDh3VUFsZlJyMmFEZkRISU16WFdPbVp3b0IyNF85VjAxV2R4WXRmY1lDTlpsVVZEWnZpNjFRTkR6NVlhbWUzbEVLcDZCLVd0Ym5HWVYzZTVPcVZfTWg5OG5pSWdSVXZ1cHpBVEE5R29PSnhaSG9FLVhDQQ",
+    "published": "2026-12-30T03:26:04+00:00"
    },
    {
     "outlet": "inn",
@@ -67,9 +201,9 @@
   ],
   "disagreement": 4,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
-   "right": 1
+   "right": 4
   },
   "summary": "צה״ל מקצץ את מענקי המלחמה ללוחמי קבע ותומכי לחימה, החל מדצמבר. לוחם קבע יקבל 1,000 שקל במקום 3,000 שקל, ותומך לחימה יקבל 500 שקל במקום 1,000 שקל. ההחלטה נובעת ממעבר למצב 'שגרת לחימה'.",
   "frames": {
@@ -94,6 +228,30 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/news/idf-cuts-career-soldiers-war-bonus-ben-gvir",
     "published": "2026-12-29T16:16:01+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22164838",
+    "published": "2026-12-29T08:39:15+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004014/",
+    "published": "2026-12-29T11:46:33+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020391-צהל-הודיע-על-קיצוץ-דרמטי-במענקי-המלחמה",
+    "published": "2026-12-29T14:07:01+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZm4zQW9fUXp2MlBkTDg0b19wTVpnOVo2R29xT19faHhXSllrQTMwZnpadXRTbFIzR3pxSTVHdzBpNE03aEV1bUxVSE9kMDBMbFprR3hEV1htV3dKQ2pwdTBSY1FlUUpBU2JaS1RiZ1RzWHR5a3ZqVWhSMDk1YkpzSEUtVVk2MlFOSVRwcldsbXIwbHZhQjFpQlhoTXNxci10S3JrTmFwTkhaaEk",
+    "published": "2026-12-29T15:38:00+00:00"
    }
   ]
  },
@@ -163,8 +321,8 @@
   "disagreement": 1,
   "coverage": {
    "left": 3,
-   "center": 4,
-   "right": 4
+   "center": 5,
+   "right": 5
   },
   "summary": "היועמ״שית התנגדה לקריאה 'מוות לערבים' וכינתה אותה הסתה מסוכנת ואסורה. המשטרה נערכת לאכוף את הקריאות הללו, והמשטרה תחקור מי שיכתוב את הטקסט ברשתות.",
   "frames": {
@@ -237,6 +395,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/000001a2-c0e8-da91-afeb-e8ffd0520000",
     "published": "2026-12-29T08:52:12+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55U1BtSHctUldRcFd5OGJqQWQtUFFvOE00OEpjNUM5ZE94LTB4aklVWUgxbmtvUVhBVWItTmJObUVLS2NVUUl6aEw4NFl2enA1R0VJTDY2RW9LdXZWeldKSUNxV0hFa2NCMjhaa2ZPU1hzUm1PNG42bjVUYXg",
+    "published": "2026-12-29T18:09:46+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020357-אחרי-נאום-היועמשית-המשטרה-נערכת-לאכיפה",
+    "published": "2026-12-29T10:33:25+00:00"
    }
   ]
  },
@@ -257,7 +427,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 5
   },
   "summary": "גבר בן 45 נפצע באורח בינוני לאחר שנדקר בבני ברק. המשטרה פתחה בחקירה, ובשלב זה כל כיווני החקירה נבדקים.",
@@ -313,6 +483,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148587",
     "published": "2026-12-30T02:49:23+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968570",
+    "published": "2026-12-30T08:20:26+00:00"
    }
   ]
  },
@@ -333,7 +509,7 @@
   "disagreement": 8,
   "coverage": {
    "left": 0,
-   "center": 4,
+   "center": 5,
    "right": 4
   },
   "summary": "התרחש פיצוץ בדרום ביירות בשכונת הדאחייה. חיזבאללה טוען כי מדובר בתקלה במפעל, אך ישנם דיווחים המצביעים על מעורבות של מפעל לייצור רחפנים. חלק מהדיווחים מייחסים את הפיצוץ למוסד.",
@@ -389,6 +565,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2003870/",
     "published": "2026-12-29T04:12:35+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403083",
+    "published": "2026-12-28T00:13:06+00:00"
    }
   ]
  },
@@ -409,8 +591,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 2,
-   "right": 5
+   "center": 3,
+   "right": 6
   },
   "summary": "ראש המלב ניצן אלון הגיע לארה\"ב וצפוי להיפגש עם סגן הנשיא ג’יי.די ואנס, כחלק מדיאלוג אסטרטגי שעליו סיכמו ראש הממשלה (הפעיל) גדי איזנקוט ונשיא ארצות הברית דונלד טראמפ בשבוע האחרון. הפגישה תתקיים בעיר סינסינטי ותכלול גם את השליח האמריקאי סטיב ויטקוף ובכירים משתי הממשלות, כאשר אחד הנושאים העיקריים הוא איראן.",
   "frames": {
@@ -465,6 +647,18 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/article-919725",
     "published": "2026-12-29T17:36:23+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbmdISDB0X2lYRFBzNy1PcDhxeGtuVkV6cTVScXNqbFdjZ3gyVnFnTG1mMjA1RUZMUjdZUGo5VGNhNXhmQ0pUcWFEZERURGZKQXFwRlI5SkY1RURha1ozX002eWhOZHVCV19TcFkzVEprUnRtbnc",
+    "published": "2026-12-29T16:46:57+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701948",
+    "published": "2026-12-30T00:53:37+00:00"
    }
   ]
  },
@@ -859,7 +1053,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 5
+   "right": 6
   },
   "summary": "צבא ארצות הברית השמיד כלי שיט איראני בלתי מאויש במצר הורמוז. הכלי שוגר על ידי משמרות המהפכה האסלאמית מחופי איראן, ונחשד בניסיון להנחת מוקשים ימיים. האירוע התרחש בין יום שני לשלישי.",
   "frames": {
@@ -914,6 +1108,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148586",
     "published": "2026-12-30T02:34:07+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22172401",
+    "published": "2026-12-30T06:45:51+00:00"
    }
   ]
  },
@@ -934,7 +1134,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 5
   },
   "summary": "נפתלי בנט, יו\"ר מפלגת \"ביחד\", תקף את ראש הממשלה גדי איזנקוט ואת הקואליציה במהלך נאום במליאת הכנסת. הוא האשים אותם בהפרת הבטחות בנושא השוויון בנטל ובהעדפת דרישות של מפלגות חרדיות וערביות על פני צורכי המשרתים, כמו גם בהפקרת משרתי המילואימנים. הוא כינה את איזנקוט \"ראש ממשלה בהונאה\".",
@@ -978,6 +1178,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/yokra15005916",
     "published": "2026-12-29T22:02:00+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/754675/",
+    "published": "2026-12-30T06:30:03+00:00"
    }
   ]
  },
@@ -1098,8 +1304,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 4,
-   "right": 4
+   "center": 5,
+   "right": 5
   },
   "summary": "משרד הבריאות בעזה דיווח כי מספר ההרוגים ברצועה מאז ה-7 באוקטובר 2023 עומד על 75 אלף. בכתבות מצוינים שמותיהם של 1,128 תינוקות שמתו לפני גיל שנה, ושיעור הנשים והילדים מבין ההרוגים הוא 47%. מאז הפסקת האש באוקטובר 2025 נהרגו 1,845 בני אדם.",
   "frames": {
@@ -1178,6 +1384,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/news/weight-loss-injection-hospitalizes-two-women",
     "published": "2026-12-29T18:07:52+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968385",
+    "published": "2026-12-29T09:40:05+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/health/article/22165454",
+    "published": "2026-12-29T09:41:58+00:00"
    }
   ]
  },
@@ -1198,8 +1416,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 2,
-   "right": 2
+   "center": 3,
+   "right": 3
   },
   "summary": "דונלד טראמפ משוכנע שארה\"ב תוכל להפיל את המשטר בקובה, לאחר שניסיונות קודמים של נשיאים אמריקאים לא צלחו. ב-2 בדצמבר 1956 הפליגו 82 מהפכנים מקסיקו לקובה, בהנהגתו של פידל קסטרו, שהקים משטר קומוניסטי במרחק 145 קמ מפלורידה.",
   "frames": {
@@ -1242,6 +1460,18 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53OGl3SjJYR0hrcHhsN2UwRFJKcnBqNlFEMVRlVlRwQ0U1bXRLcUhHZXZwcExmSkR4WS1jQ2otUk5ZMlV5c0FESlQ1aGdCZHRNaDVZNWZVXzVDR0ZsVEZKam9ucjZqTWtQclFaeg",
     "published": "2026-12-28T05:25:53+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TNEZCVDFWZUdfTkkwR3ctcGhpaGJNcjNkUDFiQUNxRkVKV1lzVjV5dnVNbDN1ajdobWhkTVhacHlZYkYyMVA1a3ZsOA",
+    "published": "2026-12-28T06:09:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMlFjZ3pOaUkzWnI2aHljMUZ1UC16ZF9kTDdJQVdlYUVmRlBrQUJ2TE1SY0thZVJuYzJEa2hCVzZlUXJxcmdmdGVQblJlQ09BejI5ckJINWJwcWh0eTdQWkRn",
+    "published": "2026-12-28T12:27:12+00:00"
    }
   ]
  },
