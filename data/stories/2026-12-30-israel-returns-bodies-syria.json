@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-30-israel-returns-bodies-syria",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T18:44",
+  "title": "ישראל החזירה את גופות ששת המחבלים שניסו לחדור מסוריה",
+  "tag": "ביטחון · סוריה",
+  "arena": "סוריה",
+  "summary_center": "שלושה שבועות לאחר ניסיון חדירה לשטח ישראל, החזירה ישראל את גופותיהם של שישה מחבלים לסוריה. ההחלטה התקבלה על ידי ראש הממשלה ויכולה להוות מחווה לקראת פתיחת שיחות בין ישראל לסוריה לבקשת הנשיא טראמפ.",
+  "summary_left": "",
+  "summary_right": "ישראל העבירה את גופות המחבלים למרות החשד כי פעלו בהכוונה איראנית. חבר הכנסת יצחק קרויזר תקף את ההחלטה וכינה אותה 'כניעה לג'יהאדיסט ג'ולאני'.",
+  "summary_center_frame": "מקורות המרכז מדווחים על האירוע כעל החזרה של הגופות, תוך ציון האפשרות שמדובר במחווה לקראת פתיחת שיחות עם סוריה.",
+  "common": "כל המקורות מסכימים כי ישראל החזירה את גופות המחבלים לסוריה לאחר ניסיון חדירה שהתרחש לפני כשלושה שבועות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ישראל",
+    "סוריה",
+    "דמשק",
+    "ראש הממשלה",
+    "יצחק קרויזר",
+    "טראמפ"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 4
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/04/28b533c0-efe1-11f1-a883-2f4edf61e769__h1098_w1600.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/israel-returns-bodies-militants-syria-border"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "ישראל החזירה את גופות המחבלים שניסו לחדור את הגבול מסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/israel-returns-bodies-militants-syria-border",
+      "author": "i24NEWS",
+      "published": "2026-12-30T13:44:15+00:00",
+      "angle": "i24NEWS מדווח על החזרת הגופות כאירוע שקרה לפני כשלושה שבועות.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ישראל החזירה לסוריה את גופות ששת המחבלים מניסיון הפיגוע בגבול",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81SFduUlJNNWtNVTE3LW91NzZmRTRNN3lBUkpEQ1BBMkVBamFUM0hqd01OT0ZPUWc4MUt6RHVhdjZWamZFR0c1bl9td29tVGs4YXpjbmNkRDVxRF9tVm5tMXB0bGhkakE?oc=5",
+      "author": "",
+      "published": "2026-12-30T13:12:36+00:00",
+      "angle": "כאן חדשות מתאר את האירוע כהחזרת גופות של מחבלים שניסו לבצע פיגוע בגבול.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "איזנקוט מתקפל: ישראל החזירה את גופות המחבלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020516-איזנקוט-מתקפל-ישראל-החזירה-את-גופות",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-30T14:51:39+00:00",
+      "angle": "הסרוגים מתארים את האירוע כ'איזנקוט מתקפל', ומציינים חשד לפעולה איראנית בהכוונה.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "ישראל החזירה לסוריה ששת גופות מחבלים; קרויזר תוקף: \"כניעה לג'ולאני\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2797593/",
+      "author": "מערכת JDN",
+      "published": "2026-12-30T13:45:32+00:00",
+      "angle": "JDN מציג את האירוע כ'כניעה לג'ולאני', ומצטט תקיפה של חבר הכנסת יצחק קרויזר.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "צעד כחלק מהשיח המדיני? ישראל החזירה את גופות המחבלים שניסו לחדור מסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22176395",
+      "author": "שירית אביטן כהן",
+      "published": "2026-12-30T13:39:54+00:00",
+      "angle": "ידיעות אחרונות מציינים שההחזרה יכולה להיות חלק משיח מדיני עם סוריה.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "בצל המגעים עם דמשק: ישראל החזירה את גופות ששת המחבלים לסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjSGRxTGRSWlBRRldvLUFZYVZrWWY2MWM4OXJGckVpckxkZ2haZkhZS2ZUTkJhbHROUl90cmlSNm1rUXhUWFRxSlJwcWpxdDlIa3V3NXRJcTl4cmc5MHZYVU40bHh5ck12TVdIRg?oc=5",
+      "author": "",
+      "published": "2026-12-30T13:12:00+00:00",
+      "angle": "מקור ראשון מציג את האירוע בהקשר של שיחות אפשריות עם דמשק.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T18:45",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-30T18:45",
+  "auto": true
+}

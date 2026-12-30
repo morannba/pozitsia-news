@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 11,
+    "c": 33,
+    "r": 56,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,17 @@
       "published": "2026-12-30T07:43:05+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "25 שנה אחרי רצח מוטי כהן בחולות קיסריה: מחבל נוסף נעצר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148625",
+      "author": "",
+      "published": "2026-12-30T07:42:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -142,6 +153,6 @@
   },
   "published_at": "2026-12-30T10:45",
   "auto": true,
-  "updated_at": "2026-12-30T14:40",
-  "backfilled_at": "2026-12-30T14:40"
+  "updated_at": "2026-12-30T18:38",
+  "backfilled_at": "2026-12-30T18:38"
 }

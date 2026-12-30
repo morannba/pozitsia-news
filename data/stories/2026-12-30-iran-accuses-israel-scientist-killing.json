@@ -4,31 +4,31 @@
   "status": "published",
   "date": "2026-12-30",
   "created": "2026-12-30T14:49",
-  "title": "איראן מאשימה את ישראל בהרג מדען בכיר בתחום הנשק הכימי",
-  "tag": "ביטחון · איראן",
-  "arena": "איראן",
-  "summary_center": "מדען בשם עלוי אסכאר אבהארי נהרג בפיצוץ ברכב בפרברי טהרן ב-20 בדצמבר. איראן מאשימה את ישראל בהרגה, וכן מדען נוסף בשם רזא שאהראבי פרהני.",
-  "summary_left": "Haaretz English דיווח כי איראן מאשימה את ישראל בהרג המדען. הדיווח מציין כי רזא שאהראבי פרהני, שעסק בתחום הנשק הכימי, נהרג באותו פיצוץ.",
-  "summary_right": "Israel National News ו-Israel Hayom English מדווחות שאיראן מאשימה את ישראל בהריגת המדען עלוי אסכאר אבהארי. Israel Hayom מציינת כי הטסנים דיווחה שהמדען היה קשור לארגון 'בסיג' והוא יובא להלוויה בטבריז.",
-  "summary_center_frame": "",
-  "common": "כל המקורות מדווחים שאיראן מאשימה את ישראל בהרג המדען עלוי אסכאר אבהארי, וכי האירוע התרחש בפרברי טהרן.",
+  "title": "איראן מאשימה ישראל בהרג מדען ובהפסקת פעילות תוכנית נשק כימי",
+  "tag": "ביטחון · איראן · ישראל",
+  "arena": "",
+  "summary_center": "מדען איראני בשם עליאסגר אבהרי נהרג בפיצוץ ברכב סמוך לתכרון. איראן מאשימה את ישראל בהרגה, כמו גם מדען נוסף בשם רזא שאהראבי פרהאני.",
+  "summary_left": "Haaretz English מדווחת כי איראן מאשימה את ישראל בהרג המדען, תוך ציון מעורבותו של מדען נוסף בתחום הנשק הכימי.",
+  "summary_right": "Israel National News ו- Israel Hayom English מדווחות שאיראן מאשימה ישירות את ישראל ברצח עליאסגר אבהרי, ומציינות כי רזא שאהראבי פרהאני היה אחראי לכאורה על היבטים מרכזיים של תוכנית הנשק הכימי האיראנית. Israel Hayom English מדווחת שאיראן דיווחה שהגופה של אבהרי תיובע בהלויה בטבריז.",
+  "summary_center_frame": "i24NEWS English מדווח על ההאשמה האיראנית כפי שנמסרה.",
+  "common": "כל המקורות מדווחים שאיראן מאשימה את ישראל במעורבות בהרג של שני מדענים איראניים בפיצוץ ברכב סמוך לתכרון.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
-    "עלוי אסכאר אבהארי",
-    "רזא שאהראבי פרהני",
-    "טהרן",
+    "עליאסגר אבהרי",
+    "רזא שאהראבי פרהאני",
+    "תכרון",
     "טבריז",
-    "בסיג",
+    "Tasnim",
     "ישראל"
   ],
-  "disagreement": 3,
+  "disagreement": 7,
   "bias": {
-    "l": 25,
-    "c": 0,
-    "r": 75,
+    "l": 20,
+    "c": 20,
+    "r": 60,
     "count": {
       "left": 1,
-      "center": 0,
+      "center": 1,
       "right": 3
     }
   },
@@ -46,7 +46,18 @@
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYW1VVUVvUTRFVG9oVlNDYmVoLUlKbWhtTTZHaEJpd09EajVSMUZ2bWRDbjROSzdzelN1NU9OODVIZGNmSjlBaHJmeFBTQXNlZzFNb09sX1hUdHItNDNTTUo2Mnc2eUhPNUNEbGxNQXV2LXprakNodmVhNjBzMGZ2cmRtRVJTZGVtanlPOExxdUdqc1FXVlpnOTc4SHEtaThSMHpfZXhlTWZJOTFaTk5NUmhxZW82dy0xQjExLWpYcW03YjZrWGhOSDU0WmF5ekZIbkZrdHQ4ekxfaHRUbzExUzA2dlBvam5jVEhnQVVTZjBnWTVXTGxJdXRmSXBSemt4X3FOWFpRZm8wOTQ?oc=5",
       "author": "",
       "published": "2026-12-30T11:51:00+00:00",
-      "angle": "Haaretz English מדווח על ההאשמה האיראנית תוך ציון מעורבותו של המדען השני בתחום הנשק הכימי.",
+      "angle": "מציג את ההאשמה האיראנית תוך התמקדות במעורבותו של מדען נוסף בתחום הנשק הכימי.",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "Iran Accuses Israel Of Killing Scientist In Van Explosion Near Tehran",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFVoelhaTGlMdGt3V1F6Sl82MVFMeC1FRHE4a091MXhoVGxqSFdUS3YyMndmS2J4R2JZQ2s5YjlOSFdHWDdKRjhFS3JMMDhvTFh1eDR6UlFrUXhQODdLaExHamJCTWgta2xwQ2xSR0VBMUxFREVVM0VkMFdnTjMtUTRlZnY5UTRpaXBpbkMwcEFDWW13UTF4b1hXdlRpVExrMW1hT1lKM0wtb3hzZVQ0bmg5SldmejVyRVJTRmtYV2xLMkt3a3pfYWxlVFg2UVVDTkZn",
+      "author": "",
+      "published": "2026-12-30T14:15:00+00:00",
+      "angle": "מדווח על ההאשמה האיראנית כפי שהיא הוצגה.",
       "kind": "news"
     },
     {
@@ -57,7 +68,7 @@
       "link": "https://www.israelnationalnews.com/flashes/701999",
       "author": "",
       "published": "2026-12-30T12:09:57+00:00",
-      "angle": "Israel National News מדווח על ההאשמה האיראנית תוך התמקדות בקשר של המדען לארגון 'בסיג'.",
+      "angle": "מדגיש את ההאשמה הישראלית ברצח ומציג פרטים נוספים על המדען השני שנפגע.",
       "kind": "news"
     },
     {
@@ -68,7 +79,7 @@
       "link": "https://www.israelhayom.com/2026/12/30/tasnim-blames-israel-iran-scientist-assassination/",
       "author": "ErezL",
       "published": "2026-12-30T11:58:31+00:00",
-      "angle": "Israel Hayom English מדווח על ההאשמה האיראנית תוך ציטוט ישיר של סוכנות הידיעות טסנים וציון פרטי הלוויה.",
+      "angle": "מדווח על האשמת ישראל ברצח תוך ציון תפקידו של המדען השני בתוכנית הנשק הכימי ופרטי ההלויה.",
       "kind": "news"
     },
     {
@@ -79,15 +90,17 @@
       "link": "https://www.jpost.com/middle-east/iran-news/article-919816",
       "author": "",
       "published": "2026-12-30T11:56:42+00:00",
-      "angle": "Jerusalem Post מדווח על ההאשמה האיראנית תוך ציטוט סוכנות הידיעות טסנים ודיווח על תגובת שירותי החרום.",
+      "angle": "מציג את האשמת ישראל ברצח כפי שנמסרה על ידי סוכנות הידיעות Tasnim.",
       "kind": "news"
     }
   ],
   "verify": {
-    "at": "2026-12-30T14:50",
+    "at": "2026-12-30T18:38",
     "flags": [],
     "open": 0
   },
   "published_at": "2026-12-30T14:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T18:38",
+  "backfilled_at": "2026-12-30T18:38"
 }

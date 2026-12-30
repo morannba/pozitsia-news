@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 12,
-    "c": 50,
-    "r": 38,
+    "l": 9,
+    "c": 36,
+    "r": 55,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 3
+      "right": 6
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2026-12-30T09:16:46+00:00",
       "angle": "ישראל היום מתמקד בהפצת תכנים הקשורים לארגון אל-קעידה.",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "הטייס מטיסת פליי דובאי מואשם בעבירות טרור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004261/",
+      "author": "",
+      "published": "2026-12-30T09:09:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "התביעה באיחוד האמירויות מכריעה: הטייס מטיסת פליי דובאי יועמד לדין טרור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/flydubai-pilot-terror-charges-uae",
+      "author": "",
+      "published": "2026-12-30T09:13:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "טייס \"פליי דובאי\" מואשם בניסיון רצח וקידום טרור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020468-טייס-פליי-דובאי-מואשם-בניסיון-רצח-וקידום",
+      "author": "",
+      "published": "2026-12-30T09:09:13+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +166,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T14:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T18:38",
+  "backfilled_at": "2026-12-30T18:38"
 }

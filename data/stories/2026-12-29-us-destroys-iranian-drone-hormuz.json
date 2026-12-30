@@ -22,11 +22,11 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 0,
-    "c": 40,
-    "r": 60,
+    "l": 9,
+    "c": 36,
+    "r": 55,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 4,
       "right": 6
     }
@@ -146,6 +146,17 @@
       "published": "2026-12-29T03:11:15+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "דוֹי שתי מכליות דלק התפוצצו ליד עומן במצר הורמוז: משמרת המהפכה האיראנית",
+      "title_orig": "Two oil tankers explode near Oman on Strait of Hormuz: IRGC",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-explode-near-oman-strait-hormuz-irgc",
+      "author": "",
+      "published": "2026-12-28T13:00:10+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -163,6 +174,6 @@
   },
   "published_at": "2026-12-29T10:51",
   "auto": true,
-  "updated_at": "2026-12-30T14:40",
-  "backfilled_at": "2026-12-30T14:40"
+  "updated_at": "2026-12-30T18:39",
+  "backfilled_at": "2026-12-30T18:39"
 }

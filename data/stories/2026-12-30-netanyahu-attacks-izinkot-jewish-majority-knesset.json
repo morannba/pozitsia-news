@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-30-netanyahu-attacks-izinkot-jewish-majority-knesset",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T18:41",
+  "title": "נתניהו תקף את איזנקוט במליאת הכנסת בנושא הרוב היהודי",
+  "tag": "פוליטי · כנסת",
+  "arena": "ישראל",
+  "summary_center": "במהלך דיון בכנסת, יו\"ר האופוזיציה בנימין נתניהו תקף את ראש הממשלה גדי איזנקוט ואת אביגדור ליברמן בנוגע להקמת ממשלה ללא רוב יהודי. הוא טען כי השניים הפרו הבטחות בחירות קודמות.",
+  "summary_left": "",
+  "summary_right": "נתניהו טען כי איזנקוט וליברמן שיקרו לציבור כאשר הבטיחו להקים ממשלה עם רוב יהודי, והאשים את השניים בהצגת הציונות כגזענות.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על נאומו של בנימין נתניהו במליאת הכנסת בו תקף את גדי איזנקוט ואת אביגדור ליברמן בנוגע להקמת ממשלה ללא רוב יהודי.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בנימין נתניהו",
+    "גדי איזנקוט",
+    "אביגדור ליברמן",
+    "כנסת ישראל",
+    "רע\"ם",
+    "חיים הרצוג"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/28/f273d300-02c0-11f2-b4e2-c5b14288d1ec__h2878_w4317.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/politics/netanyahu-knesset-jewish-majority-zionism-racism"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "נתניהו בכנסת למתנגדים לשימוש בביטוי \"רוב יהודי\": \"אתם בעצם אומרים שהציונות היא גזענות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/politics/netanyahu-knesset-jewish-majority-zionism-racism",
+      "author": "i24NEWS",
+      "published": "2026-12-30T16:00:33+00:00",
+      "angle": "i24NEWS מדווח על הנאום תוך התמקדות בהמשלה ללא רוב יהודי.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "נתניהו תוקף את איזנקוט במליאה: \"כופר במושג של רוב יהודי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404049",
+      "author": "",
+      "published": "2026-12-30T15:55:29+00:00",
+      "angle": "מעריב מדווח על הנאום תוך התמקדות בתקיפת איזנקוט.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "נתניהו תוקף את איזנקוט במליאה: \"כופר במושג של רוב יהודי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2797712/",
+      "author": "מערכת JDN",
+      "published": "2026-12-30T16:10:30+00:00",
+      "angle": "JDN מציג את נתניהו כמי שתקף את השניים על הפרת הבטחות בחירות.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "נתניהו זועק: \"הוא אמר את זה יומיים לפני הבחירות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020524-נתניהו-זועק-הוא-אמר-את-זה-יומיים-לפני",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-30T16:04:36+00:00",
+      "angle": "סרוגים מציג את נתניהו כאומר שהשניים שיקרו לבוחרים.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "נתניהו לשמאל: ממתי רוב יהודי הוא גזענות?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148739",
+      "author": "",
+      "published": "2026-12-30T15:58:00+00:00",
+      "angle": "ערוץ 7 מציג את נתניהו כמי שתוקף את השמאל בנוגע למושג הרוב היהודי.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T18:41",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-30T18:45",
+  "auto": true
+}

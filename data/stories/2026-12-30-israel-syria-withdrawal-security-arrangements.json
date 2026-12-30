@@ -23,13 +23,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 12,
-    "c": 50,
-    "r": 38,
+    "l": 10,
+    "c": 40,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,28 @@
       "published": "2026-12-30T10:36:06+00:00",
       "angle": "הדיווח מתמקד בהכחשת הדיווחים ובהדגשת הנכונות להידברות ראשונית בלבד.",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "מקורות אמריקניים: איזנקוט הביע נכונות לנסיגה חלקית מסוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004191/",
+      "author": "",
+      "published": "2026-12-30T04:13:24+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "דיווח: איזנקוט הביע נכונות לנסיגה מסוריה; בימין מזהירים מהפקרת הצפון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Jb19TZTZTZFE3ZjNKekpEV2RILW96X3NoZ0xPeUVORjVfOWFmZXNwaGExbFdEdUNMZFVkSmVxSmZBeGxOQmlCd29JaDdabmhvamltVm0wb184QnZMNTlKVkVtSDV5S3c3YVd5ckV3",
+      "author": "",
+      "published": "2026-12-30T07:41:53+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +155,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T14:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T18:37",
+  "backfilled_at": "2026-12-30T18:37"
 }
