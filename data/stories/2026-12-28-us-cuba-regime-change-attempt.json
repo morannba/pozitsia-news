@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
+    "l": 18,
     "c": 37,
-    "r": 38,
+    "r": 45,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 3
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2026-12-28T12:27:12+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "טראמפ: \"לא חושב שתקיפה נוספת בקובה נחוצה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22160333",
+      "author": "",
+      "published": "2026-12-28T14:38:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "בלי אוצרות נפט: מה מחפש טראמפ בקובה?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KU3gxYlZWbzhoeVlnREZycUZBTmZqS2YxNFhkQlBHRWd6N1U5NWx2bTNzWU1oYnAtQTlQbEJPcEctTnlhWTlqbXRQYVNoRTFhUnB3SEpPcnJPMGVOQmtISldOUWVNV0h3",
+      "author": "",
+      "published": "2026-12-28T20:24:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "בעקבות התקיפה בקובה: חלום הילדות של רוביו חוזר לכותרות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004125/",
+      "author": "",
+      "published": "2026-12-29T16:42:34+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -147,6 +180,6 @@
   },
   "published_at": "2026-12-29T18:48",
   "auto": true,
-  "updated_at": "2026-12-30T10:39",
-  "backfilled_at": "2026-12-30T10:39"
+  "updated_at": "2026-12-30T14:41",
+  "backfilled_at": "2026-12-30T14:41"
 }

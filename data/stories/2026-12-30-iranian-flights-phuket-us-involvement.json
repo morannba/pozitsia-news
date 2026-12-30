@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 20,
-    "r": 80,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
+      "center": 2,
       "right": 4
     }
   },
@@ -92,6 +92,17 @@
       "published": "2026-12-30T07:06:35+00:00",
       "angle": "דיווח על השבתת הטיסות והדגשת מעורבות אמריקנית.",
       "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "ד\"ר אלינה רוזנפלד: המהפכה הטכנולוגית כבר כאן, אבל מי יישארו מאחור?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/753690/",
+      "author": "",
+      "published": "2026-12-28T15:30:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -100,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T10:45",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-30T14:39",
+  "backfilled_at": "2026-12-30T14:39"
 }

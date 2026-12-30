@@ -23,11 +23,11 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 33,
-    "r": 67,
+    "c": 40,
+    "r": 60,
     "count": {
       "left": 0,
-      "center": 3,
+      "center": 4,
       "right": 6
     }
   },
@@ -135,6 +135,17 @@
       "published": "2026-12-30T06:45:51+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "סיפורי שנת 2026: צער משפחות של ימאים שנרגו בהתקפות איראן במצר הורמוז",
+      "title_orig": "The stories of 2026: Anguish of families of sailors killed in Iran attacks in Strait of Hormuz",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZEJidFRtZVBpMlZ5MW5mXzR5VEJET1Zsb3pVQVFQUTZpYWFaeUoxeVdNNlltbFJQT3ZCUUxYU1pEZWdZN0xWOXJ2a2gxNm11Ny1oc1B5c0otQkUwN3BqVEEwVGt3SDRkNGxlbVRfYW9lUFdqVm10WERJc1g5WG1mbF85RG9mcC1HZloxZy1SV0p3b3o3ZzRUcTFoOVlRdmw5VkNFMTFfeU9mSGNBTVl0ekE1dVlmUXZ0blV3QmpvZmRJS1VzX25uUFk3ZEF2Z0UzUWVOanB2UG1DNkIwZ1dJ",
+      "author": "",
+      "published": "2026-12-29T03:11:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -152,6 +163,6 @@
   },
   "published_at": "2026-12-29T10:51",
   "auto": true,
-  "updated_at": "2026-12-30T10:39",
-  "backfilled_at": "2026-12-30T10:39"
+  "updated_at": "2026-12-30T14:40",
+  "backfilled_at": "2026-12-30T14:40"
 }

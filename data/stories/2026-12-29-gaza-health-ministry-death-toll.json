@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 29,
-    "c": 35,
-    "r": 36,
+    "l": 24,
+    "c": 41,
+    "r": 35,
     "count": {
       "left": 4,
-      "center": 5,
-      "right": 5
+      "center": 7,
+      "right": 6
     }
   },
   "image": {
@@ -191,6 +191,39 @@
       "published": "2026-12-29T09:41:58+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "שתי צעירות אושפזו אחרי שהזריקו תרופת הרזיה שקנו בטלגרם דרך מאמן כושר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BQS1zZjdVMGVLaXlrSjB1aDFUUS1rUjBnWWFteVVNNkZaYktkZ1JMMDRWeHlDNW9teHcwd3d1TEdsWDNPWTFnZ25WdVVlNEFsTXllbkE2cWtVSFRZMy1RYmxEN25qdDlG",
+      "author": "",
+      "published": "2026-12-29T10:03:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "קנו זריקת הרזיה ניסיונית ממאמן כושר ובטלגרם – ואושפזו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54aEJCRGtiUHVKZXNKWk05UzZ0emJRSjQ5Y2VsanRhTWZOU1RuVHhFblR1WENCR25wOXhFRVNtMXE1bUs1RV9xLWFPVFVscDBXdnNTZUg1QVdFVk52OThjeTgtV29kcVFjcDd0cFNn",
+      "author": "",
+      "published": "2026-12-29T16:25:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "שתי צעירות אושפזו בעקבות זריקות הרזיה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020405-שתי-צעירות-אושפזו-בעקבות-זריקות-הרזיה",
+      "author": "",
+      "published": "2026-12-29T15:35:30+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -208,6 +241,6 @@
   },
   "published_at": "2026-12-29T09:14",
   "auto": true,
-  "updated_at": "2026-12-30T10:39",
-  "backfilled_at": "2026-12-30T10:39"
+  "updated_at": "2026-12-30T14:41",
+  "backfilled_at": "2026-12-30T14:41"
 }

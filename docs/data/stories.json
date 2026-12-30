@@ -1,5 +1,279 @@
 [
  {
+  "id": "2026-12-30-iran-accuses-israel-scientist-killing",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-iran-accuses-israel-scientist-killing.html",
+  "title": "איראן מאשימה את ישראל בהרג מדען בכיר בתחום הנשק הכימי",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "עלוי אסכאר אבהארי",
+   "רזא שאהראבי פרהני",
+   "טהרן",
+   "טבריז",
+   "בסיג",
+   "ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "מדען בשם עלוי אסכאר אבהארי נהרג בפיצוץ ברכב בפרברי טהרן ב-20 בדצמבר. איראן מאשימה את ישראל בהרגה, וכן מדען נוסף בשם רזא שאהראבי פרהני.",
+  "frames": {
+   "left": "Haaretz English דיווח כי איראן מאשימה את ישראל בהרג המדען. הדיווח מציין כי רזא שאהראבי פרהני, שעסק בתחום הנשק הכימי, נהרג באותו פיצוץ.",
+   "right": "Israel National News ו-Israel Hayom English מדווחות שאיראן מאשימה את ישראל בהריגת המדען עלוי אסכאר אבהארי. Israel Hayom מציינת כי הטסנים דיווחה שהמדען היה קשור לארגון 'בסיג' והוא יובא להלוויה בטבריז."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYW1VVUVvUTRFVG9oVlNDYmVoLUlKbWhtTTZHaEJpd09EajVSMUZ2bWRDbjROSzdzelN1NU9OODVIZGNmSjlBaHJmeFBTQXNlZzFNb09sX1hUdHItNDNTTUo2Mnc2eUhPNUNEbGxNQXV2LXprakNodmVhNjBzMGZ2cmRtRVJTZGVtanlPOExxdUdqc1FXVlpnOTc4SHEtaThSMHpfZXhlTWZJOTFaTk5NUmhxZW82dy0xQjExLWpYcW03YjZrWGhOSDU0WmF5ekZIbkZrdHQ4ekxfaHRUbzExUzA2dlBvam5jVEhnQVVTZjBnWTVXTGxJdXRmSXBSemt4X3FOWFpRZm8wOTQ?oc=5",
+    "published": "2026-12-30T11:51:00+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/701999",
+    "published": "2026-12-30T12:09:57+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/30/tasnim-blames-israel-iran-scientist-assassination/",
+    "published": "2026-12-30T11:58:31+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-919816",
+    "published": "2026-12-30T11:56:42+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-flydubai-co-pilot-charged-terror-attempt",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-flydubai-co-pilot-charged-terror-attempt.html",
+  "title": "טייס משנה מטיסת פליי דובאי הואשם בניסיון פיגוע התאבדות",
+  "tag": "ביטחון · איחוד האמירויות",
+  "entities": [
+   "הומאם אל־הומאמי",
+   "פליי דובאי",
+   "איחוד האמירויות",
+   "תל אביב",
+   "נמל התעופה בן גוריון",
+   "אל-קעידה"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 3
+  },
+  "summary": "התובע הכללי באיחוד האמירויות הורה להעמיד לדין את הומאם אל־הומאמי, טייס משנה של טיסת פליי דובאי מדובאי לתל אביב, בגין ניסיון פיגוע התאבדות, חטיפת מטוס וניסיון רצח. הטייס הודה בחקירתו כי תכנן לרסק את המטוס בנמל התעופה בן־גוריון.",
+  "frames": {
+   "left": "הארץ הדגיש שהטייס ניסה לחטוף את המטוס ולרסק אותו בנמל התעופה, והוסיף כי הוא ביקר פעמיים בתל אביב כדי ללמוד את מסלול הטיסה ונמל התעופה. כמו כן צוין שמוקדם יותר החודש פליי דובאי חידשה טיסות לישראל לאחר הפסקה של כחודשיים.",
+   "right": "ישראל היום ו-JDN הדגישו שהטייס שאב השראה לפיגועי התאומים, הכין מבעוד מועד סרטונים שבהם הביע תמיכה בארגון הטרור אל-קאעידה. ynet ציין כי הנוסעים לא קיבלו כל הכרה על גבורתם."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c67f-d02c-affb-ef7f3bfe0000",
+    "published": "2026-12-30T10:48:15+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/flydubai-pilot-charged-with-terrorism",
+    "published": "2026-12-30T09:14:11+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZTjRsZ29wT0hkQ001YloyaHJGR0hMYmFfN0M1WnowcnA1QmloR04wLURvc2NNZWFSbnMtOE94M2N1S2hTSExfLUcwb1J3ajlKbmpLZl9pVDItUUFVXzlNTUlmbWd2Zw?oc=5",
+    "published": "2026-12-30T09:09:22+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403894",
+    "published": "2026-12-30T09:05:37+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hk9uwrzgml",
+    "published": "2026-12-30T09:00:18+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/article-919791",
+    "published": "2026-12-30T09:39:43+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797445/",
+    "published": "2026-12-30T09:39:24+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22173822",
+    "published": "2026-12-30T09:16:46+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-israel-syria-withdrawal-security-arrangements",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-israel-syria-withdrawal-security-arrangements.html",
+  "title": "דיווחים סותרים על התייחסות ישראל לנסיגה מסוריה בתמורה להסדרים ביטחוניים",
+  "tag": "פוליטי · מדיני",
+  "entities": [
+   "גדי איזנקוט",
+   "דונלד טראמפ",
+   "אחמד א-שרע",
+   "ישראל",
+   "סוריה",
+   "ארצות הברית"
+  ],
+  "disagreement": 8,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 3
+  },
+  "summary": "לשכת ראש הממשלה הכחישה דיווחים בתקשורת הזרה על מגעים בנוגע לסידורים ביטחוניים בגבול סוריה. ראש הממשלה הביע נכונות לקדם הידברות ראשונית עם סוריה לבקשת הנשיא טראמפ, אך בלשכה הדגישה כי לא מתקיים שיח על פריסת כוחות.",
+  "frames": {
+   "left": "הדיווחים בתקשורת הזרה מעוררים שאלות לגבי הידברות בין ישראל לסוריה ופריסת הכוחות בגבול. ראש הממשלה הביע נכונות להידברות, אך בלשכה מיהרה להכחיש דיונים בנושא.",
+   "right": "הדיווחים על נכונות ישראלית לנסיגה מסוריה מהווים 'מתקפה' ו'ביקורת חריפה', והם כוזבים ולא מבוססים. ראש הממשלה הביע נכונות להידברות בלבד, לבקשת הנשיא טראמפ."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715954/",
+    "published": "2026-12-30T10:37:01+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968636",
+    "published": "2026-12-30T11:39:38+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lXy1kRFEySHEtMXBjUFpXUmt5THpxTEpBQXFQM2VsbHBkbjUyeDF6VTREX1dGU3NuVF82Nl80UGdaeE1OalV1YzJMb0FZYXNuWU5ScjVwNDVLQ0NQSHlHT3hMS0NIUXl4VkVFZmtuZnM3ZlF5b3c?oc=5",
+    "published": "2026-12-30T10:41:56+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjqn98mzmg",
+    "published": "2026-12-30T10:41:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403931",
+    "published": "2026-12-30T10:33:39+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797467/",
+    "published": "2026-12-30T10:42:32+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/eisenkot-office-denies-syria-reports",
+    "published": "2026-12-30T11:15:26+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020475-איזנקוט-מבהיר-לא-התקיים-ולא-מתקיים-שיח",
+    "published": "2026-12-30T10:36:06+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-iran-israel-scientist-assasination",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-iran-israel-scientist-assasination.html",
+  "title": "איראן: ישראל אחראית להתנקשות במדען בטהרן - תגובות ודיווחים",
+  "tag": "ביטחון · איראן·ישראל",
+  "entities": [
+   "עלי אסגר אבהרי",
+   "רזא שהראבי פרהאני",
+   "טהרן",
+   "תסנים",
+   "משמרות המהפכה",
+   "ישראל"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "ב-20 בדצמבר התפוצצה מכונית ממערב לטהרן, בה נהרגו המדען עלי אסגר אבהרי והמהנדס רזא שהראבי פרהאני. סוכנות הידיעות תסנים, המזוהה עם משמרות המהפכה, ייחסה את הפיצוץ לישראל. גורמים רשמיים בטהרן מאשימים לראשונה באופן רשמי את ישראל באחריות לפיצוץ.",
+  "frames": {
+   "left": "הארץ מדווח כי סוכנות הידיעות תסנים, המזוהה עם משמרות המהפכה, ייחסה לישראל את הפיצוץ.",
+   "right": "ערוץ 7 וכיכר השבת מדווחים כי גורמים רשמיים בטהרן מאשימים בפעם הראשונה את ישראל בהפעלת המטען שגרם לפיצוץ. ערוץ 7 מציין שהמדענים היו מעורבים בתוכנית הנשק הכימי."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c6c7-d077-adbe-d7e780cc0000",
+    "published": "2026-12-30T11:48:13+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hyq5rwmzxe",
+    "published": "2026-12-30T12:02:23+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/iran-blames-israel-scientist-killing-tehran",
+    "published": "2026-12-30T11:56:31+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403970",
+    "published": "2026-12-30T11:47:38+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148685",
+    "published": "2026-12-30T11:49:53+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/iran-accuses-israel-tehran-scientist-killing",
+    "published": "2026-12-30T11:49:47+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22175447",
+    "published": "2026-12-30T11:46:52+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-30-iranian-flights-phuket-us-involvement",
   "date": "2026-12-30",
   "url": "https://pozitsia.co.il/story/2026-12-30-iranian-flights-phuket-us-involvement.html",
@@ -16,7 +290,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
+   "center": 2,
    "right": 4
   },
   "summary": "טיסות חזרה לאיראן של מאות נוסעים איראנים מתאילנד הושבתו ב-24 בדצמבר. שר האוצר האמריקני, סקוט בסנט, פרסם תיעוד של הנוסעים התקועים בפוקט וחשף כי הממשל האמריקני עמד מאחורי הסיכול.",
@@ -54,6 +328,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/iran-news/article-919766",
     "published": "2026-12-30T07:06:35+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/753690/",
+    "published": "2026-12-28T15:30:03+00:00"
    }
   ]
  },
@@ -61,28 +341,34 @@
   "id": "2026-12-30-additional-suspect-arrested-murder-moti-cohen",
   "date": "2026-12-30",
   "url": "https://pozitsia.co.il/story/2026-12-30-additional-suspect-arrested-murder-moti-cohen.html",
-  "title": "חשוד נוסף נעצר במעורבות ברצח מוטי כהן, לאחר 25 שנה",
-  "tag": "פלילים · רצח",
+  "title": "חשוד נוסף נעצר במעורבות ברצח מוטי כהן סמוך לקיסריה לאחר 25 שנה",
+  "tag": "פלילים · קיסריה",
   "entities": [
    "מוטי כהן",
    "אשרף בן מסעד אלבויראת",
-   "יהודה ושומרון",
-   "חדרה",
+   "ימ\"ר חוף",
    "קיסריה",
-   "אום אל פחם"
+   "יהודה ושומרון",
+   "קבאטיה"
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 5
+   "left": 1,
+   "center": 3,
+   "right": 4
   },
-  "summary": "חשוד נוסף נעצר בחשד למעורבות ברצח מוטי כהן, שנרצח בשנת 2001. אשרף בן מסעד אלבויראת הורשע כבר ברצח ונידון ל-30 שנות מאסר. המשטרה עצרה את החשוד הנוסף בפעילות מבצעית בשטחי יהודה ושומרון.",
+  "summary": "לאחר 25 שנים, נעצר חשוד נוסף במעורבות ברצח מוטי כהן ז״ל אשר נרצח בשנת 2001 סמוך לקיסריה. החשוד הנוסף הוא קרוב משפחתו של אשרף בן מסעד אלבויראת, שהורשע ברצח ונידון למאסר עולם.",
   "frames": {
-   "left": "",
-   "right": "המעצר מוצג כ\"תפנית דרמטית בחקירה\". מוזכר כי הרצח עורר סערה ציבורית ומשפטית, והייתה התנגדות של המשפחה לשחרור מוקדם של הרוצח המרכזי."
+   "left": "הכתבות מדגישות את העובדה שחשוד נוסף נעצר במעורבות ברצח מוטי כהן לאחר 25 שנה.",
+   "right": "כיכר השבת וערוץ 14 מדגישות את העובדה שהחקירה לא נסגרה למרות חלוף הזמן, ושהמשטרה ממשיכה לפעול."
   },
   "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/715937/",
+    "published": "2026-12-30T08:27:00+00:00"
+   },
    {
     "outlet": "i24he",
     "lean": "center",
@@ -94,6 +380,12 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/rjyg84fgqx",
     "published": "2026-12-30T07:47:44+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YLXBKRnFEdWNQWFZyazVHS0dkODJodC1nYWx5UmRSREZNekpWWDlXZllBNGNLRVg5a2I2aktGY2RjY2I3MkF1M1pLVDM3ZlJjR3NCT21SQ2szaGFzTjVfdFZLa255ZlVETk5fR0hkSXNOdTFRVjN4YS1wLTI",
+    "published": "2026-12-30T07:50:03+00:00"
    },
    {
     "outlet": "kikar",
@@ -118,12 +410,6 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/crime/article/22173010",
     "published": "2026-12-30T07:43:05+00:00"
-   },
-   {
-    "outlet": "inn",
-    "lean": "right",
-    "link": "https://www.inn.co.il/flashes/1148625",
-    "published": "2026-12-30T07:42:00+00:00"
    }
   ]
  },
@@ -144,7 +430,7 @@
   "disagreement": 1,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 3,
    "right": 2
   },
   "summary": "החות'ים בתימן טענו כי ביצעו ארבע תקיפות על מתקני אנרגיה בסעודיה, במחוזות נג'ראן וג'אזאן ובסמוך לעיר ינבוע. החות'ים טוענים שהתקיפות בוצעו כתגמול על תקיפות קודמות של סעודיה על מתקני הנפט שלהם בתימן, ודרשו לפנות את נמלי הממלכה בים האדום. דובר החות'ים יחיא שריע אמר שהתקיפות גרמו לשריפה במתקנים.",
@@ -182,6 +468,18 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/701954",
     "published": "2026-12-30T03:17:30+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+    "published": "2026-12-30T09:34:05+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTzhlRFl2WGFtdC03M0JiMS1XazIxUUwwRC12cnZVUHI3dE5xMFVSMVVXVEluSTk4T0k4TzJUWUU1bnB5QXl0cDFTUGxQVF9DRXBCSG1waHRnNlpMbWNubUJZeTZnRVV1VEhLTVVRcThHbmVQWS1wQmVsOTRndzhlS1QyZXVLSW1jSVQxSFlGRUhZS3liNjRreHA3OUQycjJsMzJrSGNSamZPSVYtOUdwTl9xOHp5bkk3U25qd0xQUi0teURoVTFzaW5LcklXWVZ2ZU5nZmlxckRyYW8",
+    "published": "2026-12-30T04:20:00+00:00"
    }
   ]
  },
@@ -203,7 +501,7 @@
   "coverage": {
    "left": 2,
    "center": 1,
-   "right": 4
+   "right": 5
   },
   "summary": "צה״ל מקצץ את מענקי המלחמה ללוחמי קבע ותומכי לחימה, החל מדצמבר. לוחם קבע יקבל 1,000 שקל במקום 3,000 שקל, ותומך לחימה יקבל 500 שקל במקום 1,000 שקל. ההחלטה נובעת ממעבר למצב 'שגרת לחימה'.",
   "frames": {
@@ -252,6 +550,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZm4zQW9fUXp2MlBkTDg0b19wTVpnOVo2R29xT19faHhXSllrQTMwZnpadXRTbFIzR3pxSTVHdzBpNE03aEV1bUxVSE9kMDBMbFprR3hEV1htV3dKQ2pwdTBSY1FlUUpBU2JaS1RiZ1RzWHR5a3ZqVWhSMDk1YkpzSEUtVVk2MlFOSVRwcldsbXIwbHZhQjFpQlhoTXNxci10S3JrTmFwTkhaaEk",
     "published": "2026-12-29T15:38:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JZlRxQ1FLeTJhMjlnUzM2SzJRb3c2M1BpOTZ6aGRXbWJYeTFqdWswamhxSHlTeUNiZE1pT2FrOFBEeW5ySXJIaHM1bnItRDBZQWRhMEVWT0RSQXVYNm5xVzZPTDduTXoz",
+    "published": "2026-12-29T07:43:31+00:00"
    }
   ]
  },
@@ -322,7 +626,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 5
+   "right": 7
   },
   "summary": "היועמ״שית התנגדה לקריאה 'מוות לערבים' וכינתה אותה הסתה מסוכנת ואסורה. המשטרה נערכת לאכוף את הקריאות הללו, והמשטרה תחקור מי שיכתוב את הטקסט ברשתות.",
   "frames": {
@@ -407,6 +711,18 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020357-אחרי-נאום-היועמשית-המשטרה-נערכת-לאכיפה",
     "published": "2026-12-29T10:33:25+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kTmVKMVRQZXF0Z2lVN3NNcHlSdG1pM0JWXzdEYmNucUZHU0dEa1NmZVc2c0FiTkR6QlcxNzJlbHZ4N3EzMTl6eE9UOA",
+    "published": "2026-12-29T09:08:00+00:00"
+   },
+   {
+    "outlet": "wexaminer",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdUpHdVY3Mm96TkZEVmswN0ZpdW5lSlZ0NHoxNHQxOFF6MXROS1pEZlBSSE1vRXVPcW5KM2c5ajlRSnpxYlQ4QU1uVENRTS1iTEpSdjNyZTBLaEJXTjNtY053a256QzMwV3c5NWxILThoTVRsUDBvdEhNOVZ4aXVMSmk0SURhY3ZZbUdRVEQ4bk1HeTB2Tk5nLV81c2RMUUc5T1J5c3o1YjJMQzVmQkU4UThYbmFwUnJ1UnFN",
+    "published": "2026-12-29T23:02:26+00:00"
    }
   ]
  },
@@ -427,7 +743,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 3,
+   "center": 4,
    "right": 5
   },
   "summary": "גבר בן 45 נפצע באורח בינוני לאחר שנדקר בבני ברק. המשטרה פתחה בחקירה, ובשלב זה כל כיווני החקירה נבדקים.",
@@ -489,6 +805,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383968570",
     "published": "2026-12-30T08:20:26+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WTHRYM1VrWlZTemhQWmVDWXp1TkxvZllsWURWWUtEazVfQWcteVNjWFlEN1NWOVJvZ09mZHlvbDRYUHRiRW9FOGFyYUFkMHJIOFVaSWRtbnBhd3M1MVBVM0oyeGNtdnRKX01NVmJIam5uQmU2cllEakdrV3A",
+    "published": "2026-12-29T17:24:55+00:00"
    }
   ]
  },
@@ -510,7 +832,7 @@
   "coverage": {
    "left": 0,
    "center": 5,
-   "right": 4
+   "right": 5
   },
   "summary": "התרחש פיצוץ בדרום ביירות בשכונת הדאחייה. חיזבאללה טוען כי מדובר בתקלה במפעל, אך ישנם דיווחים המצביעים על מעורבות של מפעל לייצור רחפנים. חלק מהדיווחים מייחסים את הפיצוץ למוסד.",
   "frames": {
@@ -571,6 +893,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1403083",
     "published": "2026-12-28T00:13:06+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/arab-news/beirut-night-explosion-echoes-port-memory",
+    "published": "2026-12-28T14:16:03+00:00"
    }
   ]
  },
@@ -592,7 +920,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 6
+   "right": 7
   },
   "summary": "ראש המלב ניצן אלון הגיע לארה\"ב וצפוי להיפגש עם סגן הנשיא ג’יי.די ואנס, כחלק מדיאלוג אסטרטגי שעליו סיכמו ראש הממשלה (הפעיל) גדי איזנקוט ונשיא ארצות הברית דונלד טראמפ בשבוע האחרון. הפגישה תתקיים בעיר סינסינטי ותכלול גם את השליח האמריקאי סטיב ויטקוף ובכירים משתי הממשלות, כאשר אחד הנושאים העיקריים הוא איראן.",
   "frames": {
@@ -659,6 +987,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/701948",
     "published": "2026-12-30T00:53:37+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148325",
+    "published": "2026-12-28T15:52:27+00:00"
    }
   ]
  },
@@ -1052,7 +1386,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 0,
-   "center": 3,
+   "center": 4,
    "right": 6
   },
   "summary": "צבא ארצות הברית השמיד כלי שיט איראני בלתי מאויש במצר הורמוז. הכלי שוגר על ידי משמרות המהפכה האסלאמית מחופי איראן, ונחשד בניסיון להנחת מוקשים ימיים. האירוע התרחש בין יום שני לשלישי.",
@@ -1114,6 +1448,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22172401",
     "published": "2026-12-30T06:45:51+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZEJidFRtZVBpMlZ5MW5mXzR5VEJET1Zsb3pVQVFQUTZpYWFaeUoxeVdNNlltbFJQT3ZCUUxYU1pEZWdZN0xWOXJ2a2gxNm11Ny1oc1B5c0otQkUwN3BqVEEwVGt3SDRkNGxlbVRfYW9lUFdqVm10WERJc1g5WG1mbF85RG9mcC1HZloxZy1SV0p3b3o3ZzRUcTFoOVlRdmw5VkNFMTFfeU9mSGNBTVl0ekE1dVlmUXZ0blV3QmpvZmRJS1VzX25uUFk3ZEF2Z0UzUWVOanB2UG1DNkIwZ1dJ",
+    "published": "2026-12-29T03:11:15+00:00"
    }
   ]
  },
@@ -1304,8 +1644,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 4,
-   "center": 5,
-   "right": 5
+   "center": 7,
+   "right": 6
   },
   "summary": "משרד הבריאות בעזה דיווח כי מספר ההרוגים ברצועה מאז ה-7 באוקטובר 2023 עומד על 75 אלף. בכתבות מצוינים שמותיהם של 1,128 תינוקות שמתו לפני גיל שנה, ושיעור הנשים והילדים מבין ההרוגים הוא 47%. מאז הפסקת האש באוקטובר 2025 נהרגו 1,845 בני אדם.",
   "frames": {
@@ -1396,6 +1736,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/health/article/22165454",
     "published": "2026-12-29T09:41:58+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BQS1zZjdVMGVLaXlrSjB1aDFUUS1rUjBnWWFteVVNNkZaYktkZ1JMMDRWeHlDNW9teHcwd3d1TEdsWDNPWTFnZ25WdVVlNEFsTXllbkE2cWtVSFRZMy1RYmxEN25qdDlG",
+    "published": "2026-12-29T10:03:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54aEJCRGtiUHVKZXNKWk05UzZ0emJRSjQ5Y2VsanRhTWZOU1RuVHhFblR1WENCR25wOXhFRVNtMXE1bUs1RV9xLWFPVFVscDBXdnNTZUg1QVdFVk52OThjeTgtV29kcVFjcDd0cFNn",
+    "published": "2026-12-29T16:25:12+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020405-שתי-צעירות-אושפזו-בעקבות-זריקות-הרזיה",
+    "published": "2026-12-29T15:35:30+00:00"
    }
   ]
  },
@@ -1416,8 +1774,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 3
+   "center": 4,
+   "right": 5
   },
   "summary": "דונלד טראמפ משוכנע שארה\"ב תוכל להפיל את המשטר בקובה, לאחר שניסיונות קודמים של נשיאים אמריקאים לא צלחו. ב-2 בדצמבר 1956 הפליגו 82 מהפכנים מקסיקו לקובה, בהנהגתו של פידל קסטרו, שהקים משטר קומוניסטי במרחק 145 קמ מפלורידה.",
   "frames": {
@@ -1472,6 +1830,24 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMlFjZ3pOaUkzWnI2aHljMUZ1UC16ZF9kTDdJQVdlYUVmRlBrQUJ2TE1SY0thZVJuYzJEa2hCVzZlUXJxcmdmdGVQblJlQ09BejI5ckJINWJwcWh0eTdQWkRn",
     "published": "2026-12-28T12:27:12+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22160333",
+    "published": "2026-12-28T14:38:37+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KU3gxYlZWbzhoeVlnREZycUZBTmZqS2YxNFhkQlBHRWd6N1U5NWx2bTNzWU1oYnAtQTlQbEJPcEctTnlhWTlqbXRQYVNoRTFhUnB3SEpPcnJPMGVOQmtISldOUWVNV0h3",
+    "published": "2026-12-28T20:24:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004125/",
+    "published": "2026-12-29T16:42:34+00:00"
    }
   ]
  },
@@ -2882,7 +3258,7 @@
   "coverage": {
    "left": 5,
    "center": 8,
-   "right": 6
+   "right": 7
   },
   "summary": "דווח על שלוש תקיפות בדאחייה, פרבר דרומי של ביירות. צה\"ל הכחיש את מעורבותו בתקיפות. חבר פרלמנט מחיזבאללה טען שהפיצוצים נגרמו מתגובה כימית במפעל.",
   "frames": {
@@ -3003,6 +3379,12 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/715828/",
     "published": "2026-12-29T14:14:23+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1feFdHeEtqWlI1djRYclI2X2NyMHc3d3hZUFlxaHd1TG1XcDhwYkNDX0dwVkE1dTBTRnBJeU9FZm1mY0RBV1Y2Wl9IWQ",
+    "published": "2026-12-26T19:49:00+00:00"
    }
   ]
  },

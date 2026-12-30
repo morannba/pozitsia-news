@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 10,
-    "c": 30,
-    "r": 60,
+    "l": 9,
+    "c": 27,
+    "r": 64,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -147,6 +147,17 @@
       "published": "2026-12-30T00:53:37+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "אמסלם נגד איזנקוט: שיקר ואנס את עם ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148325",
+      "author": "",
+      "published": "2026-12-28T15:52:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -156,6 +167,6 @@
   },
   "published_at": "2026-12-29T22:57",
   "auto": true,
-  "updated_at": "2026-12-30T10:39",
-  "backfilled_at": "2026-12-30T10:39"
+  "updated_at": "2026-12-30T14:41",
+  "backfilled_at": "2026-12-30T14:41"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 40,
-    "c": 20,
-    "r": 40,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
       "left": 2,
-      "center": 1,
+      "center": 3,
       "right": 2
     }
   },
@@ -92,6 +92,28 @@
       "published": "2026-12-30T03:17:30+00:00",
       "angle": "Israel National News מדווח על דרישת החות'ים לפינוי נמלים.",
       "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "מיכל נרגש בנמל סעודי – החות'ים תימנים טוענים לתקיפת תשתיות אנרגיה",
+      "title_orig": "Tanker hit at Saudi Arabian port",
+      "lang": "en",
+      "link": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+      "author": "",
+      "published": "2026-12-30T09:34:05+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "פרויקטיל פגע במכלית נפט ליד זיזאן בסעודיה - סוכנות ימית בריטית | בלוג חי",
+      "title_orig": "Projectile hits oil tanker at Saudi Arabia's Jizan refinery, UK maritime agency says | LIVE BLOG",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTzhlRFl2WGFtdC03M0JiMS1XazIxUUwwRC12cnZVUHI3dE5xMFVSMVVXVEluSTk4T0k4TzJUWUU1bnB5QXl0cDFTUGxQVF9DRXBCSG1waHRnNlpMbWNubUJZeTZnRVV1VEhLTVVRcThHbmVQWS1wQmVsOTRndzhlS1QyZXVLSW1jSVQxSFlGRUhZS3liNjRreHA3OUQycjJsMzJrSGNSamZPSVYtOUdwTl9xOHp5bkk3U25qd0xQUi0teURoVTFzaW5LcklXWVZ2ZU5nZmlxckRyYW8",
+      "author": "",
+      "published": "2026-12-30T04:20:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -101,6 +123,6 @@
   },
   "published_at": "2026-12-30T06:47",
   "auto": true,
-  "updated_at": "2026-12-30T10:39",
-  "backfilled_at": "2026-12-30T10:39"
+  "updated_at": "2026-12-30T14:39",
+  "backfilled_at": "2026-12-30T14:39"
 }

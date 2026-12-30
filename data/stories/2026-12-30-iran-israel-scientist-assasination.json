@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-30-iran-israel-scientist-assasination",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-30T14:43",
+  "title": "איראן: ישראל אחראית להתנקשות במדען בטהרן - תגובות ודיווחים",
+  "tag": "ביטחון · איראן·ישראל",
+  "arena": "איראן",
+  "summary_center": "ב-20 בדצמבר התפוצצה מכונית ממערב לטהרן, בה נהרגו המדען עלי אסגר אבהרי והמהנדס רזא שהראבי פרהאני. סוכנות הידיעות תסנים, המזוהה עם משמרות המהפכה, ייחסה את הפיצוץ לישראל. גורמים רשמיים בטהרן מאשימים לראשונה באופן רשמי את ישראל באחריות לפיצוץ.",
+  "summary_left": "הארץ מדווח כי סוכנות הידיעות תסנים, המזוהה עם משמרות המהפכה, ייחסה לישראל את הפיצוץ.",
+  "summary_right": "ערוץ 7 וכיכר השבת מדווחים כי גורמים רשמיים בטהרן מאשימים בפעם הראשונה את ישראל בהפעלת המטען שגרם לפיצוץ. ערוץ 7 מציין שהמדענים היו מעורבים בתוכנית הנשק הכימי.",
+  "summary_center_frame": "ynet, מעריב ו-i24NEWS מדווחים על ההאשמה של איראן כלפי ישראל. ynet מציין שישראל לא קיבלה אחריות לחיסולים. i24NEWS מדגישה שהתקשורת הרשמית בטהרן מטילה את האחריות לירושלים.",
+  "common": "כל המקורות מדווחים על ההאשמה האיראנית כלפי ישראל בנוגע לפיצוץ שבו נהרגו שני אזרחים איראנים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "עלי אסגר אבהרי",
+    "רזא שהראבי פרהאני",
+    "טהרן",
+    "תסנים",
+    "משמרות המהפכה",
+    "ישראל"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 14,
+    "c": 43,
+    "r": 43,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-c6c7-d077-adbe-d7e780cc0000/63/41/a5af58394986a2ae505bbbcc3891/irann.jfif?precrop=1510,878,x26,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c6c7-d077-adbe-d7e780cc0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "איראן: ישראל אחראית להתנקשות החודש במומחה לנשק כימי בטהראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c6c7-d077-adbe-d7e780cc0000",
+      "author": "הארץ",
+      "published": "2026-12-30T11:48:13+00:00",
+      "angle": "הארץ מתמקד בהאשמה של סוכנות הידיעות תסנס ובהצהרות נקם איראניות.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "חיסול המדענים המסתורי ליד טהרן: באיראן מאשימים לראשונה את ישראל באופן רשמי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hyq5rwmzxe",
+      "author": "",
+      "published": "2026-12-30T12:02:23+00:00",
+      "angle": "ynet מציג את ההאשמה כהתפתחות חדשה ומתעד את העובדה שישראל לא קיבלה אחריות.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "איראן מאשימה לראשונה: ישראל אחראית לחיסול המדען סמוך לטהרן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/iran-blames-israel-scientist-killing-tehran",
+      "author": "i24NEWS",
+      "published": "2026-12-30T11:56:31+00:00",
+      "angle": "i24NEWS מדגישה את ההאשמה הרשמית מצד התקשורת בטהרן.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "באיראן מאשימים את ישראל בחיסול המדען הבכיר סמוך לטהרן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403970",
+      "author": "",
+      "published": "2026-12-30T11:47:38+00:00",
+      "angle": "מעריב מדווח על ההאשמות תוך התמקדות בפרטים טכניים.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "באיראן מאשימים: ישראל עומדת מאחורי חיסול המדען האיראני בפאתי טהראן לפני כ-10 ימים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148685",
+      "author": "",
+      "published": "2026-12-30T11:49:53+00:00",
+      "angle": "ערוץ 7 מדגיש את הקשר של הנפגעים לפרויקטים צבאיים איראניים.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "איראן מאשימה בפעם הראשונה: ישראל הפעילה את המטען והיא האחראית על חיסול המדען הבכיר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/iran-accuses-israel-tehran-scientist-killing",
+      "author": "כיכר השבת",
+      "published": "2026-12-30T11:49:47+00:00",
+      "angle": "כיכר השבת מציג את ההאשמה כרשמית ומתייחסת ללוויה הקרובה.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איראן מאשימה: ישראל התנקשה במדען הפרויקט הכימי ליד טהרן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22175447",
+      "author": "דודי קוגן",
+      "published": "2026-12-30T11:46:52+00:00",
+      "angle": "ישראל היום מציין היסטוריה של האשמות קודמות ומדגיש את הקשר לפרויקטים צבאיים.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-30T14:43",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-30T14:51",
+  "auto": true
+}

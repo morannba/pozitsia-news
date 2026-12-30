@@ -20,13 +20,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 23,
-    "c": 39,
-    "r": 38,
+    "l": 20,
+    "c": 33,
+    "r": 47,
     "count": {
       "left": 3,
       "center": 5,
-      "right": 5
+      "right": 7
     }
   },
   "image": null,
@@ -173,6 +173,28 @@
       "published": "2026-12-29T10:33:25+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "היועמ\"שית הודיעה: הקריאה \"מוות לערבים\" אסורה, יש לבטל את חוק מח\"ש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kTmVKMVRQZXF0Z2lVN3NNcHlSdG1pM0JWXzdEYmNucUZHU0dEa1NmZVc2c0FiTkR6QlcxNzJlbHZ4N3EzMTl6eE9UOA",
+      "author": "",
+      "published": "2026-12-29T09:08:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "ישראל אוסרת סיסמאות כמו 'מוות לערבים' תוך כדי מחאות אלים התומכות בנתניהו",
+      "title_orig": "Israel bans ‘Death to Arabs’ and similar slogans as violent protests continue in support of Netanyahu",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdUpHdVY3Mm96TkZEVmswN0ZpdW5lSlZ0NHoxNHQxOFF6MXROS1pEZlBSSE1vRXVPcW5KM2c5ajlRSnpxYlQ4QU1uVENRTS1iTEpSdjNyZTBLaEJXTjNtY053a256QzMwV3c5NWxILThoTVRsUDBvdEhNOVZ4aXVMSmk0SURhY3ZZbUdRVEQ4bk1HeTB2Tk5nLV81c2RMUUc5T1J5c3o1YjJMQzVmQkU4UThYbmFwUnJ1UnFN",
+      "author": "",
+      "published": "2026-12-29T23:02:26+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -182,6 +204,6 @@
   },
   "published_at": "2026-12-29T22:57",
   "auto": true,
-  "updated_at": "2026-12-30T10:39",
-  "backfilled_at": "2026-12-30T10:39"
+  "updated_at": "2026-12-30T14:41",
+  "backfilled_at": "2026-12-30T14:41"
 }
