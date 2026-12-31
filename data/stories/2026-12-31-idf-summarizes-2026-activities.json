@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 30,
-    "r": 70,
+    "c": 27,
+    "r": 73,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -147,6 +147,17 @@
       "published": "2026-12-31T04:03:47+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "חמינאי חוסל, אפס שיגורים מעזה: נתוני 2026 נחשפים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anhjbnJLNWFJZ3VNWlctWFpCUmhoZU1DQmtkMkNkdkpXcDBWZzByVTVUcS1hZ1lPTzh4OVJaTHVyQnAwZEw1T2dhdw",
+      "author": "",
+      "published": "2026-12-31T05:43:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -164,6 +175,6 @@
   },
   "published_at": "2026-12-31T06:51",
   "auto": true,
-  "updated_at": "2026-12-31T18:42",
-  "backfilled_at": "2026-12-31T18:42"
+  "updated_at": "2026-12-31T22:43",
+  "backfilled_at": "2026-12-31T22:43"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 50,
-    "c": 25,
+    "l": 38,
+    "c": 37,
     "r": 25,
     "count": {
-      "left": 2,
-      "center": 1,
-      "right": 1
+      "left": 3,
+      "center": 3,
+      "right": 2
     }
   },
   "image": {
@@ -81,6 +81,50 @@
       "published": "2026-12-31T15:49:15+00:00",
       "angle": "ערוץ 14 מתמקד בהפגנות של תנועת \"זו ארצנו\" ו\"אם תרצו\".",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מחיפה ועד מצפה רמון: הפגנות נגד הממשלה בשורת מוקדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hy0atznz7e",
+      "author": "",
+      "published": "2026-12-31T18:18:44+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "מחאה נגד הממשלה חוסמת את הכניסה לירושלים; עשרות הפגנות ברחבי ישראל",
+      "title_orig": "Anti-government protesters block Jerusalem entrance; rallies set across Israel",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeEVMdG90Y0VYT3ctaVk4bzE0X1ByMXMtWHBkZl9UZlVZWExqUmVaNklfVWl3RXhJd2tFeEFqcVFJOGdrTFpyd1Zic3ZSTExaOHcwenZ0eEdLZkZzWG1kWkNvUkphQVRVTUFUVnIySGFrdERRQ0p2cXZKVEJ0bWtETGVnX09MNERUeUxFQkpZYks1VTBOdUcxT1JpXzVwVUJzQUt4YlF2U0NOdm9Pc0xkUzRobGFtTEkzOENLby1xX1d6c1JKODhTYkc3UmdBTzlsdEtHbTh6ZDBJenFCdjM0NVRxUUNndTdvVGFZTlpHTmFVUEFjV1J3QmFzWGJsZ2s2Ml9GLVJSNkF6NEVTeFE",
+      "author": "",
+      "published": "2026-12-31T18:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "מאור עקיבא ועד ירושלים: ההפגנות נגד ממשלת איזנקוט התחדשו ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/local/right-wing-protests-against-eisenkot-government",
+      "author": "",
+      "published": "2026-12-31T19:59:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "מחאות על ממשלת איזנקוט התקיימו ברחבי ישראל",
+      "title_orig": "Protests against Eisenkot government held across Israel",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/protests-against-eisenkot-government-held-across-israel",
+      "author": "",
+      "published": "2026-12-31T18:33:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -97,5 +141,7 @@
     "open": 1
   },
   "published_at": "2026-12-31T18:56",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T22:43",
+  "backfilled_at": "2026-12-31T22:43"
 }

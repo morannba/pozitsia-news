@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 27,
-    "r": 40,
+    "l": 28,
+    "c": 33,
+    "r": 39,
     "count": {
       "left": 5,
-      "center": 4,
-      "right": 6
+      "center": 6,
+      "right": 7
     }
   },
   "image": {
@@ -202,6 +202,39 @@
       "published": "2026-12-31T16:00:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "wapo",
+      "title": "לפי שר החוץ האיראני: איראן מוכנה למלחמה ב-2027 – דיווח",
+      "title_orig": "Iran’s foreign minister says country is primed for more war in 2027",
+      "lang": "en",
+      "link": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
+      "author": "",
+      "published": "2026-12-31T15:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "בכיר איראני ל-CNN: אם ארה\"ב תתקוף - נצא למלחמה רחבה וכואבת יותר במזרח התיכון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYXhzQWx2b0pDV2R6Ymo3cU1hd05KeG9pRFhHZUJiMjUwWGlPWEJSejljQ2JReE0xQnk1QzlRWTYzeDFDQTNjci1MUldwelRiOGVOVUhqVm9jc0tMTmZwUFFVb0gzVWFYM0cxYWlKYnVMT0JFX1RhNExhdmx6a1JSejd3",
+      "author": "",
+      "published": "2026-12-31T11:58:51+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "טראמפ על תקיפות מחודשות באיראן: 'לא קיבלנו החלטה'",
+      "title_orig": "Trump on renewed strikes against Iran: 'We haven't made a decision'",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/702192",
+      "author": "",
+      "published": "2026-12-31T19:06:24+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -211,6 +244,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2026-12-31T18:42",
-  "backfilled_at": "2026-12-31T18:42"
+  "updated_at": "2026-12-31T22:43",
+  "backfilled_at": "2026-12-31T22:43"
 }

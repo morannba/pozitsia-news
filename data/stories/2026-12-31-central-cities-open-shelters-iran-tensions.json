@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -103,6 +103,17 @@
       "published": "2026-12-31T09:13:39+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "המקלטים נפתחים, צמרת צה\"ל מתכנסת: הדריכות בישראל לקראת השבת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjcUoybzYwS3BZTGJvMFRmLWtpVUd2V3A0LWZBb2hBc0c3UWQyZk01WVdHOEJuRGZVMzV0d0NrbG4xcXVsWHVwSXFxRQ",
+      "author": "",
+      "published": "2026-12-31T10:05:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +123,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2026-12-31T18:42",
-  "backfilled_at": "2026-12-31T18:42"
+  "updated_at": "2026-12-31T22:43",
+  "backfilled_at": "2026-12-31T22:43"
 }

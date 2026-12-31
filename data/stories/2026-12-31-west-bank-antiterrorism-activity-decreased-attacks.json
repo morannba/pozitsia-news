@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-31-west-bank-antiterrorism-activity-decreased-attacks",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2026-12-31T22:51",
+  "title": "אוגדת יהודה ושומרון: ירידה במספר הפיגועים, עלייה בפעילות לסיכול טרור בשנת 2026",
+  "tag": "ביטחון · יהודה ושומרון",
+  "arena": "יהודה ושומרון",
+  "summary_center": "נתוני אוגדת יהודה ושומרון מלמדים כי שנת 2026 רשמה את מספר פיגועי הטרור הנמוך ביותר מאז 2011. במהלך השנה בוצעו למעלה מ-26 אלף פעילויות לסיכול טרור, נעצרו כ-3,500 חשודים ומבוקשים, הוחרמו יותר מ-3,000 כלי נשק והושמדו 16 בתי מחבלים. הפעילות מתבצעת במסגרת מבצע 'טיפול שורש'.",
+  "summary_left": "",
+  "summary_right": "הדגשת הזינוק של כ-50% במאמץ ההתקפי נגד חמאס והג'יהאד האסלאמי.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על ירידה במספר הפיגועים ביהודה ושומרון בשנת 2026 ועל עלייה בפעילות לסיכול טרור.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "אוגדת יהודה ושומרון",
+    "חמאס",
+    "הג'יהאד האסלאמי",
+    "צה\"ל",
+    "שב\"כ",
+    "מג\"ב"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://i.kikar.co.il/2026/12/31/f2b9ac40-054a-11f2-b1c5-2bc89e1baf6a__h1066_w1600.jpeg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+    "credit": "כיכר השבת",
+    "credit_link": "https://www.kikar.co.il/security-news/judea-samaria-division-2026-terror-summary"
+  },
+  "sources": [
+    {
+      "source": "kikar",
+      "title": "26 אלף פעולות בשנה אחת: אוגדת איו\"ש חושפת מה קרה למספר הפיגועים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/judea-samaria-division-2026-terror-summary",
+      "author": "כיכר השבת",
+      "published": "2026-12-31T18:54:11+00:00",
+      "angle": "כיכר השבת מתמקדת בזינוק בפעילות נגד חמאס והג'יהאד האסלאמי.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "צה\"ל מסכם שנה: מספר הפיגועים ביהודה ושומרון - הנמוך ביותר מאז 2011",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22187174",
+      "author": "יותם דשא",
+      "published": "2026-12-31T18:52:29+00:00",
+      "angle": "ישראל היום מדגיש את הירידה במספר הפיגועים כנמוך ביותר מאז 2011.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "נתוני אוגדת איו\"ש: הכי מעט פיגועים מאז 2011",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020674-נתוני-אוגדת-איוש-הכי-מעט-פיגועים-מאז",
+      "author": "קובי פינקלר",
+      "published": "2026-12-31T17:54:40+00:00",
+      "angle": "הסרוגים מציינים את הפעילות המוגברת כ'אגרסיבית משתלמת'.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T22:51",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-31T22:51",
+  "auto": true
+}

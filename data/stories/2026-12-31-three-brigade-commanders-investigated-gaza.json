@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 31,
-    "c": 38,
-    "r": 31,
+    "l": 24,
+    "c": 41,
+    "r": 35,
     "count": {
       "left": 4,
-      "center": 5,
-      "right": 4
+      "center": 7,
+      "right": 6
     }
   },
   "image": {
@@ -180,6 +180,50 @@
       "published": "2026-12-31T12:07:54+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "שלושה מג\"דים נחקרו באזהרה בחשד לשימוש ב\"נוהל יתוש\" בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOUpfbzB3ZU5NVGV1TFM4VklBY0duSGNTb0R6eURraWVjeE9fdTIxN2JiM25Yb1ZJUjFaZmFEX0JuOUNvX1d5TUpPVQ",
+      "author": "",
+      "published": "2026-12-31T06:35:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "3 מג\"דים נחקרים בחשד להפעלת \"נוהל יתוש\" בעזה: \"יקבלו גיבוי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TUG5xNGl6cjlQSHB4QzA5QnFFcUJ5UGhNcHljNmdMdHBWeUc2NGZJcnIzQzlLcUVRS004UVhYaExsSFJmYVViNlJSWlhCTGJSZjFKUERhTVMtREtTNUJma2VCbXoyTk11X0hNZ3h4SQ",
+      "author": "",
+      "published": "2026-12-31T18:33:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "הרמטכ\"ל מגבה את המג\"דים שנחקרו בחשד לשימוש ב\"נוהל יתוש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404436",
+      "author": "",
+      "published": "2026-12-31T16:35:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "ראש אמ\"ן תומך בחקירת פרשת קציני צה״ל בעזה",
+      "title_orig": "IDF chief backs military prosecutors' probe of Gaza officers",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-chief-backs-military-prosecutors-probe-of-gaza-officers",
+      "author": "",
+      "published": "2026-12-31T17:55:50+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -272,6 +316,6 @@
       }
     ]
   },
-  "updated_at": "2026-12-31T18:42",
-  "backfilled_at": "2026-12-31T18:42"
+  "updated_at": "2026-12-31T22:43",
+  "backfilled_at": "2026-12-31T22:43"
 }

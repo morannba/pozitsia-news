@@ -1,5 +1,230 @@
 [
  {
+  "id": "2026-12-31-west-bank-antiterrorism-activity-decreased-attacks",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-west-bank-antiterrorism-activity-decreased-attacks.html",
+  "title": "אוגדת יהודה ושומרון: ירידה במספר הפיגועים, עלייה בפעילות לסיכול טרור בשנת 2026",
+  "tag": "ביטחון · יהודה ושומרון",
+  "entities": [
+   "אוגדת יהודה ושומרון",
+   "חמאס",
+   "הג'יהאד האסלאמי",
+   "צה\"ל",
+   "שב\"כ",
+   "מג\"ב"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 0,
+   "center": 0,
+   "right": 3
+  },
+  "summary": "נתוני אוגדת יהודה ושומרון מלמדים כי שנת 2026 רשמה את מספר פיגועי הטרור הנמוך ביותר מאז 2011. במהלך השנה בוצעו למעלה מ-26 אלף פעילויות לסיכול טרור, נעצרו כ-3,500 חשודים ומבוקשים, הוחרמו יותר מ-3,000 כלי נשק והושמדו 16 בתי מחבלים. הפעילות מתבצעת במסגרת מבצע 'טיפול שורש'.",
+  "frames": {
+   "left": "",
+   "right": "הדגשת הזינוק של כ-50% במאמץ ההתקפי נגד חמאס והג'יהאד האסלאמי."
+  },
+  "sources": [
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/judea-samaria-division-2026-terror-summary",
+    "published": "2026-12-31T18:54:11+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22187174",
+    "published": "2026-12-31T18:52:29+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020674-נתוני-אוגדת-איוש-הכי-מעט-פיגועים-מאז",
+    "published": "2026-12-31T17:54:40+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-iranian-hackers-claim-airbase-breach",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-iranian-hackers-claim-airbase-breach.html",
+  "title": "קבוצת האקרים איראנית טוענת שפרצה למצלמות של שב\"כ ובסיס חיל האוויר בחצרים",
+  "tag": "ביטחון · סייבר",
+  "entities": [
+   "שב\"כ",
+   "בסיס חיל האוויר חצרים",
+   "משרד המודיעין האיראני",
+   "קבוצת ההאקרים 'חנדלה'",
+   "גדי איזנקוט",
+   "צה\"ל"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "קבוצת ההאקרים 'חנדלה', המזוהה עם משרד המודיעין האיראני, טוענת כי פרצה למצלמות השב\"כ בבסיס חיל האוויר חצרים וצילמה את הבסיס. גורמים צבאיים מסרו בתגובה כי לא הייתה פריצה למצלמות הבסיס והתיעודים הגיעו מאזורים היקפיים.",
+  "frames": {
+   "left": "",
+   "right": "הקבוצה טוענת שעקבה במשך שנים אחר הבסיס, אולם בסרטונים שפורסמו נראות בעיקר גדרות היקפיות ולא מטוסי קרב."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/science-and-technology/pro-iranian-hackers-claim-air-force-base-cameras",
+    "published": "2026-12-31T14:08:36+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bk4yqcxg7x",
+    "published": "2026-12-31T13:58:50+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnRm5GcDRGdlY0bFhYMkpjbGc0WFowalNZLUdlZS0weGNnSkQyTTVqcUF0TkVqWk9peTNYc0ZZLUdJNVBpbTB5cDNuYy1lZ1BoR09wbkhRWkFEUzNxMi1Wb3I3YTBFWVZMc0FQWEMxWU0?oc=5",
+    "published": "2026-12-31T12:25:52+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/article/22185193",
+    "published": "2026-12-31T14:17:36+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-settlers-attack-palestinian-vehicles-west-bank",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-settlers-attack-palestinian-vehicles-west-bank.html",
+  "title": "פינוי מאחז: מתנחלים יידו אבנים על כלי רכב פלסטיניים בשומרון",
+  "tag": "ביטחון · שומרון",
+  "entities": [
+   "תל תלפיות",
+   "כביש 505",
+   "צומת תפוח",
+   "קוסרה",
+   "מסתכלים לכיבוש בעיניים"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 2,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "עשרות מתנחלים חסמו את כביש 505 בשומרון ויידו אבנים על רכבים פלסטיניים, בעקבות פינוי המאחז 'תל תלפיות'. שלושה חשודים עוכבו. חלק מהפורעים הגיעו לכפר קוסרה.",
+  "frames": {
+   "left": "המתנחלים השליכו סלעים על כלי רכב וחסמו את הכביש, וחלקם תקפו פלסטינים שנתקלו בהם. פעילים של 'מסתכלים לכיבוש בעיניים' דיווחו כי המתנחלים יידו אבנים וסלעים על רכבים פלסטיניים.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cd07-de77-a7e7-ffb7f1ed0000",
+    "published": "2026-12-31T17:52:49+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZGJqbWU2ZmRSLVdPakVVTVM0NGVsR18zNlQ4WGM3WDY2OVdRM1otelJKRlJCU3dLODJWVnQ0UGpaZHFqVzE1MHNmNHNZb3hKcEN4aVlicjd4Y1Yxck9PNzRSY2JGZW5HMVRuN0hMTjJUbmhWTkdrYzdSOE1vQ2l3OWxtbHUtMkpXSzdhV2UxUmtlRFdRUTRZVlN4S2lIS1lkSnBqZVA5dVhXYnF1Y3BpR1FSWUFqNG5HWlN3cjVqRjRYX3BEWWJ3T3RDcUlLUkxVMTdiTm1zTDh6U016Wnp1MllIMkg1ZUxMUFE4X0N2dTJSZGpuOF9NajY5VWFMR3Z6M2FBVGIyY1IxeHluV3c?oc=5",
+    "published": "2026-12-31T20:04:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/outpost-evacuation-samaria-road-blocked-by",
+    "published": "2026-12-31T16:43:16+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1y7xxngxl",
+    "published": "2026-12-31T15:28:08+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-netanyahu-security-panel-sparks-likud-backlash",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-netanyahu-security-panel-sparks-likud-backlash.html",
+  "title": "מינוי ועדה לאבטחת אישים של נתניהו מעורר תגובות בליכוד",
+  "tag": "פוליטי · ביטחון",
+  "entities": [
+   "גדי איזנקוט",
+   "בנימין נתניהו",
+   "ליכוד",
+   "שרה נתניהו",
+   "יאיר נתניהו",
+   "אבנר נתניהו"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 4,
+   "right": 4
+  },
+  "summary": "ראש הממשלה גדי איזנקוט מינה ועדה ציבורית מייעצת לענייני אבטחת אישים שתדון בין היתר בסדרי האבטחה של ראש הממשלה לשעבר בנימין נתניהו ומשפחתו. בליכוד תקפו את ההחלטה בטענה שהיא מסוכנת ומבוססת על שיקולים פוליטיים, תוך ציון התבטאויות קודמות של חברי הוועדה נגד נתניהו.",
+  "frames": {
+   "left": "",
+   "right": "בליכוד טענו כי איזנקוט מסכן את חייו וחיי משפחתו של ראש הממשלה לשעבר בנימין נתניהו, וכי הוועדה מורכבת מאנשים מהשמאל הקיצוני השונאים אותו. הם הזכירו איומים מצד המשטר האיראני על נתניהו ובני משפחתו."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968919",
+    "published": "2026-12-31T17:37:57+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/politics/eisenkot-approves-security-advisory-committee",
+    "published": "2026-12-31T17:26:23+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404454",
+    "published": "2026-12-31T17:22:52+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkhe8jvmqe",
+    "published": "2026-12-31T14:36:31+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/likud-attacks-eisenkot-security-committee",
+    "published": "2026-12-31T17:30:05+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020667-בליכוד-תוקפים-בחריפות-איזנקוט-מסכן-את",
+    "published": "2026-12-31T17:12:16+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22186848",
+    "published": "2026-12-31T17:12:10+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/likud-eisenkots-far-left-vip-security-panel-puts-netanyahus-at-risk",
+    "published": "2026-12-31T18:50:42+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-31-idf-commanders-support-officers-investigated-in-gaza",
   "date": "2026-12-31",
   "url": "https://pozitsia.co.il/story/2026-12-31-idf-commanders-support-officers-investigated-in-gaza.html",
@@ -17,7 +242,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "שלושה מגדים בצבא זומנו לחקירה על ידי מצח בחשד לשימוש ב'נוהל יתוש', שיטה שבה פלסטינים סרקו מבנים ברצועת עזה. בעקבות הפרסום, קבוצת מפקדי מילואים בכירים פרסמה עצומה התומכת במג״דים וקוראת לעצור את החקירה.",
   "frames": {
@@ -54,6 +279,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZVRyRHRkRDNLemh3YlBnS25mV3BKWEFTMGsweFM2a0ZtTnZKbl9ON245eUR5ZWFXUGo4RUl4Z19FT3B5QTNPSEpiNUdUR0Uwa2NGLTNYV1F5VEM5eThtTkgtQzFZYWhC?oc=5",
     "published": "2026-12-31T11:31:31+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/60-idf-reserve-officers-demand-end-to-criminal-probe-of-gaza-commanders",
+    "published": "2026-12-31T17:43:11+00:00"
    }
   ]
  },
@@ -73,9 +304,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 1,
-   "right": 1
+   "left": 3,
+   "center": 3,
+   "right": 2
   },
   "summary": "הערב (יום חמישי) ייערכו הפגנות נגד הממשלה במספר מוקדים ברחבי הארץ, כולל כיכר הבימה בתל אביב, משכן אמנויות הבמה בבאר שבע, מרכז חורב בחיפה וצומת אור עקיבא. חלק מהמפגינים יתאספו גם מחוץ לביתו של השר יאיר גולן בראש העין. המשטרה נערכת לאפשרות של הפרות סדר.",
   "frames": {
@@ -106,6 +337,30 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2004707/",
     "published": "2026-12-31T15:49:15+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hy0atznz7e",
+    "published": "2026-12-31T18:18:44+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeEVMdG90Y0VYT3ctaVk4bzE0X1ByMXMtWHBkZl9UZlVZWExqUmVaNklfVWl3RXhJd2tFeEFqcVFJOGdrTFpyd1Zic3ZSTExaOHcwenZ0eEdLZkZzWG1kWkNvUkphQVRVTUFUVnIySGFrdERRQ0p2cXZKVEJ0bWtETGVnX09MNERUeUxFQkpZYks1VTBOdUcxT1JpXzVwVUJzQUt4YlF2U0NOdm9Pc0xkUzRobGFtTEkzOENLby1xX1d6c1JKODhTYkc3UmdBTzlsdEtHbTh6ZDBJenFCdjM0NVRxUUNndTdvVGFZTlpHTmFVUEFjV1J3QmFzWGJsZ2s2Ml9GLVJSNkF6NEVTeFE",
+    "published": "2026-12-31T18:30:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/local/right-wing-protests-against-eisenkot-government",
+    "published": "2026-12-31T19:59:38+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/protests-against-eisenkot-government-held-across-israel",
+    "published": "2026-12-31T18:33:48+00:00"
    }
   ]
  },
@@ -125,7 +380,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 2,
    "right": 3
   },
@@ -170,6 +425,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020640-בראיון-לחול-מנסור-עבאס-בהצהרה-דרמטית",
     "published": "2026-12-31T13:48:12+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWnFEYjBBdi1CZ0k0a3BHOC1wdGx6elBtQWRSNEF5dTlBNWZpa3FHbDktY0k1UHdoZ0ZlZ3VRVlR6akdVdVFWU2sybTFQWUJuNHlpZThONXAySmNsWk5tbGlfcUpPWm5POVlLc3dfbkZ5SHh0VlZYZFFGUjFaZjFqTjR0S3ZYV1BfMnBwRzdzN3BFajRUVWxiQnEtWXRmWnlWcC1ENUR0ZUJkNmRzbnRlcEFwY2dseVNKbktfXzVJSDQ1MXZyVFZMZ25XSlFRdnpIWlZLdmk4MTdmVnpCWTNCTWhoQ3oyUVVfcVVEaWV1aUF4NkE2YXQ0Z3JXdW5jRF9fMzcyb1VfT0U5R2o2T09DcklFczg4WHg1MEZnVHpCanRFT3BS",
+    "published": "2026-12-31T17:26:00+00:00"
    }
   ]
  },
@@ -261,7 +522,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "מספר ערים במרכז הארץ, ביניהן רמת גן וההרצליה, החליטו לפתוח מקלטים ציבוריים. ההודעה הגיעה על רקע דיווחים על מתיחות אזורית. פיקוד העורף ציין כי לא ניתנה הנחיה חדשה וכי המקלטים נפתחו כצעד היערכות מקומי.",
   "frames": {
@@ -304,6 +565,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2004558/",
     "published": "2026-12-31T09:13:39+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjcUoybzYwS3BZTGJvMFRmLWtpVUd2V3A0LWZBb2hBc0c3UWQyZk01WVdHOEJuRGZVMzV0d0NrbG4xcXVsWHVwSXFxRQ",
+    "published": "2026-12-31T10:05:00+00:00"
    }
   ]
  },
@@ -325,7 +592,7 @@
   "coverage": {
    "left": 3,
    "center": 3,
-   "right": 3
+   "right": 5
   },
   "summary": "'מנהלת חומה' במשרד הביטחון וחברת רפאל השלימו ניסוי מוצלח במערכת ההגנה האווירית 'כיפת ברזל', שכלל תרחישים המדמים איומי רקטות, טילי שיוט וכטב\"מים. הניסוי נועד לבחון יכולות חדשות ולשלב לקחים שהופקו.",
   "frames": {
@@ -386,6 +653,18 @@
     "lean": "right",
     "link": "https://www.jpost.com/defense-and-tech/article-919919",
     "published": "2026-12-31T09:00:08+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/israel-upgrades-iron-dome-amid-iran-war-tension",
+    "published": "2026-12-31T10:52:39+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/31/israel-unveils-major-iron-dome-upgrade-amid-fears-of-renewed-war/",
+    "published": "2026-12-31T15:55:35+00:00"
    }
   ]
  },
@@ -406,8 +685,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 5,
-   "center": 4,
-   "right": 6
+   "center": 6,
+   "right": 7
   },
   "summary": "שר החוץ האיראני, עבאס אראצ'י, הצהיר על מוכנות למלחמה בעקבות דיווחים שארה\"ב בוחנת צעדים צבאיים חדשים נגד איראן. ספינות מלחמה אמריקניות שבדרך למזרח התיכון מעוררות דריכות בישראל, אך עדיין אין תגבורת משמעותית באזור.",
   "frames": {
@@ -504,6 +783,24 @@
     "lean": "right",
     "link": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
     "published": "2026-12-31T16:00:50+00:00"
+   },
+   {
+    "outlet": "wapo",
+    "lean": "center",
+    "link": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
+    "published": "2026-12-31T15:30:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYXhzQWx2b0pDV2R6Ymo3cU1hd05KeG9pRFhHZUJiMjUwWGlPWEJSejljQ2JReE0xQnk1QzlRWTYzeDFDQTNjci1MUldwelRiOGVOVUhqVm9jc0tMTmZwUFFVb0gzVWFYM0cxYWlKYnVMT0JFX1RhNExhdmx6a1JSejd3",
+    "published": "2026-12-31T11:58:51+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702192",
+    "published": "2026-12-31T19:06:24+00:00"
    }
   ]
  },
@@ -524,8 +821,8 @@
   "disagreement": 0,
   "coverage": {
    "left": 4,
-   "center": 5,
-   "right": 4
+   "center": 7,
+   "right": 6
   },
   "summary": "שלושה קצינים ששירתו כמפקדי גדודים ברצועת עזה במהלך המלחמה נמצאים בחקירה בחשד למעורבות ב\"נוהל יתוש\", שבו לפי החשד נשלחו פלסטינים בלתי מעורבים לסרוק מבנים לפני כניסת הכוחות. דובר צה\"ל מסר שלפי פקודות צה\"ל אין לעשות שימוש באזרחים כמגנים אנושיים.",
   "frames": {
@@ -610,6 +907,30 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2004638/",
     "published": "2026-12-31T12:07:54+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOUpfbzB3ZU5NVGV1TFM4VklBY0duSGNTb0R6eURraWVjeE9fdTIxN2JiM25Yb1ZJUjFaZmFEX0JuOUNvX1d5TUpPVQ",
+    "published": "2026-12-31T06:35:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TUG5xNGl6cjlQSHB4QzA5QnFFcUJ5UGhNcHljNmdMdHBWeUc2NGZJcnIzQzlLcUVRS004UVhYaExsSFJmYVViNlJSWlhCTGJSZjFKUERhTVMtREtTNUJma2VCbXoyTk11X0hNZ3h4SQ",
+    "published": "2026-12-31T18:33:43+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404436",
+    "published": "2026-12-31T16:35:30+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-chief-backs-military-prosecutors-probe-of-gaza-officers",
+    "published": "2026-12-31T17:55:50+00:00"
    }
   ]
  },
@@ -631,7 +952,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 7
+   "right": 8
   },
   "summary": "צה\"ל פרסם סיכום פעילותו לשנת 2026, הכולל אפס שיגורים מרצועת עזה, יותר מ-10,800 תקיפות באיראן ו-11,700 מטרות שהותקפו בצפון. הושמדו כ-153 ק\"מ של מנהרות בעזה.",
   "frames": {
@@ -698,6 +1019,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NWFl4TzR3UEdLWnp3Si1PSEtYdzBtcVFBUmdZZTZubzRZVWhSUUtfWlRKdjQ5ZXRucGRWTFJLU0hWdTl4MVpMMUtOQmMyOGRHeEdBM0U1M2FaTVhLVDZKSm5paEh6U28",
     "published": "2026-12-31T04:03:47+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3anhjbnJLNWFJZ3VNWlctWFpCUmhoZU1DQmtkMkNkdkpXcDBWZzByVTVUcS1hZ1lPTzh4OVJaTHVyQnAwZEw1T2dhdw",
+    "published": "2026-12-31T05:43:00+00:00"
    }
   ]
  },
@@ -719,7 +1046,7 @@
   "coverage": {
    "left": 3,
    "center": 5,
-   "right": 7
+   "right": 8
   },
   "summary": "צה\"ל תקף אוטובוס באזור טריפולי, צפון לבנון. לפי דובר צה\"ל וכתבות מימין, האוטובוס היה אמור להעביר אמצעי לחימה לחיזבאללה. צבא לבנון מסר שבדיקה ראשונית לא מצא כלי נשק או תחמושת באוטובוס.",
   "frames": {
@@ -816,6 +1143,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-strikes-hezbollah-bound-arms-shipment-deep-in-lebanon",
     "published": "2026-12-30T18:24:26+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004394/",
+    "published": "2026-12-30T14:42:41+00:00"
    }
   ]
  },
@@ -956,8 +1289,8 @@
   "disagreement": 7,
   "coverage": {
    "left": 2,
-   "center": 6,
-   "right": 10
+   "center": 7,
+   "right": 12
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ כינס דיון עם בכירי ממשלו בנושא איראן. הדיווחים מגיעים ברקע המתיחות הגוברת בין ארה\"ב לאיראן.",
   "frames": {
@@ -1072,6 +1405,24 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/defense-news/article-919941",
     "published": "2026-12-31T11:05:15+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2798498/",
+    "published": "2026-12-31T19:19:19+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zZmNqaG1FTFlMRGY2cktEbE5jb0NVZm5RZFQ1eDl5ekxBQXdaTUVHZVE4eE1rRW85QTdtYU80RWZZV21nUHdtTzlOZ3JXSDlYTUFqQ1RxUE5kZk40VVVBY3R3?oc=5",
+    "published": "2026-12-31T11:47:54+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/netanyahu-denies-discussing-cuban-threat-with-trump",
+    "published": "2026-12-30T13:35:29+00:00"
    }
   ]
  },
@@ -1138,7 +1489,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 5,
+   "center": 6,
    "right": 7
   },
   "summary": "צה\"ל תקף והשמיד פיר תת-קרקעי של חיזבאללה בדרום לבנון, שהוקם בסמוך למסגד.",
@@ -1230,6 +1581,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sV0xObkotME1pd1NCaGJ2Z2hTczh3U3VGVEZLczhzOGVMOXNmNVdhRnJEd25XOW0xTlRDdDZoUGhlQUJ5a1ZKX3NaYTdueTFpVjBCSHhjeUxGdjh1Qy10elZR",
     "published": "2026-12-31T14:20:50+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/yokra14996910",
+    "published": "2026-12-30T04:41:55+00:00"
    }
   ]
  },
@@ -1427,7 +1784,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "ראש הממשלה גדי איזנקוט הודיע בביקור במשרד לביטחון הפנים כי יציג בתוך 140 יום תפיסת ביטחון לאומי חדשה, שבה יינתן משקל משמעותי לביטחון הפנים. הוא התחייב להשקיע תקציבים במאבק בפשיעה בחברה הערבית והדגיש את חשיבות הממלכתיות בגופי הביטחון.",
   "frames": {
@@ -1482,6 +1839,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PSUVtTVBHM2NUT21JT21GbTdfNm5saXlFWE9lbkNDWXlGdExiNkdjNm1uU2hGTXNOUzRyUE9wLXVKQks1QWhYaHViRHJvM0JOdUZ0TUQ0dW91eS1Zd3ZHa0F3",
     "published": "2026-12-30T17:35:10+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004705/",
+    "published": "2026-12-31T16:21:01+00:00"
    }
   ]
  },
@@ -1501,7 +1864,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 2,
    "right": 6
   },
@@ -1564,6 +1927,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919750",
     "published": "2026-12-29T21:54:16+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+    "published": "2026-12-31T18:14:49+00:00"
    }
   ]
  },
@@ -1749,7 +2118,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "ההרשימה המשותפת הגישה תלונה לפיפא בעקבות קריאות גזעניות והנפה של דמות ראש חזיר עטויה בכאפיה במהלך משחק בין ביתר ירושלים לבני סכנין. ההתאחדות לכדורגל בישראל הגיבה בהודעה נגדית, תוך ציון מחויבות למאבק בגילויי גזענות.",
   "frames": {
@@ -1804,6 +2173,12 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/news/palestinian-led-joint-list-calls-fifa-investigate-racism-islamophobia-israeli-stadiums",
     "published": "2026-12-31T15:03:23+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/politics/article/22181624",
+    "published": "2026-12-31T08:28:30+00:00"
    }
   ]
  },
