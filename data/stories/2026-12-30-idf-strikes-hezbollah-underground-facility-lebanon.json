@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 25,
-    "c": 37,
-    "r": 38,
+    "l": 18,
+    "c": 27,
+    "r": 55,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 3
+      "right": 6
     }
   },
   "image": {
@@ -114,6 +114,50 @@
       "published": "2026-12-30T21:55:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "צה\"ל הרס פירקוּן תת-קרקעי של חיזבאללה ליד מסגד בלבנון",
+      "title_orig": "IDF destroys Hezbollah underground shaft near mosque in Lebanon",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-destroys-hezbollah-underground-shaft-near-mosque-in-lebanon",
+      "author": "JNS Staff",
+      "published": "2026-12-31T06:38:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "בלב שטח אזרחי וסמוך למסגד: צה\"ל השמיד פיר טרור של חיזבאללה בדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-destroys-hezbollah-terror-shaft-south-lebanon",
+      "author": "",
+      "published": "2026-12-31T05:05:50+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "צה\"ל השמיד פיר טרור של חיזבאללה שנבנה בסמוך למסגד בדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84OTBhSDNCTm03RHV0b25fQTJaS2I3RldDZDNZNHJEdGY3M2ItUHNxbl95bFJxN2MzeUpnMy15eVRZVjd6dGduemxQRnpEMlZGWTJpSGkyVHdGcW9BX0RGQm1oaUxXRUc1?oc=5",
+      "author": "",
+      "published": "2026-12-31T03:23:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "חילופי אש בין כוחות צה\"ל לשתי ערים בדרום לבנון",
+      "title_orig": "Israeli forces shell and open fire on two southern Lebanese towns",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns",
+      "author": "",
+      "published": "2026-12-29T13:37:17+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -130,5 +174,7 @@
     "open": 1
   },
   "published_at": "2026-12-31T06:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T10:39",
+  "backfilled_at": "2026-12-31T10:39"
 }

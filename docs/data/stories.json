@@ -1,5 +1,75 @@
 [
  {
+  "id": "2026-12-31-three-brigade-commanders-investigated-gaza",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-three-brigade-commanders-investigated-gaza.html",
+  "title": "חקירה: שלושה מג\"דים נחשודים בהפעלת 'נוהל יתוש' בעזה",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "איתי אופיר",
+   "גלי צה\"ל",
+   "צה\"ל",
+   "הרמטכ\"ל",
+   "עזה",
+   "הפרקליט הצבאי הראשי"
+  ],
+  "disagreement": 0,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "שלושה מגדים נחקרו באזהרה בחשד למעורבות ב'נוהל יתוש', בו נעשה שימוש בפלסטינים בלתי מעורבים לסריקת מבנים בעזה. הפרקליט הצבאי הראשי, האלוף איתי אופיר, אישר את החקירות. צה\"ל מציין כי נפתחו 16 חקירות פליליות בגין שימוש באזרחים כמגנים אנושיים בעזה ובשומרון.",
+  "frames": {
+   "left": "הארץ מדווחת שהשימוש בפלסטינים כמגינים אנושיים מכונה 'נוהל יתוש'. הכתבה מציינת עדויות של לוחמים ומפקדים שטענו שהשימוש נעשה בידיעת קצינים בכירים.",
+   "right": "ישראל היום וסרוגים מדגישות כי צה\"ל מחויב לחוק הבין-לאומי ולערכי הצבא. הכתבות מציינות שהנוהל הוא 'פרקטיקה מבצעית בלתי רשמית' שנועדה להציל חיים, ומדגישות את הטענה של לוחמים כי הנוהל עשה זאת."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716073/",
+    "published": "2026-12-31T07:26:55+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cabb-d304-a5e7-fbffa9180000",
+    "published": "2026-12-31T06:17:30+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTbkZKbm4tOFpuWk96UXBtUnJIOE1HLV9YM0ktcWhHVVkxTUh1SDR6M3VFWTJNcDFwTHFLcU5Vc3htZmlRMkY4OWZRWGZlcFg0RzhTWEhsWDdsU1k3aUdkUUdZMW9sREU?oc=5",
+    "published": "2026-12-31T06:37:34+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/three-battalion-commanders-questioned-mosquito",
+    "published": "2026-12-31T06:29:55+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ski7rp7fml",
+    "published": "2026-12-31T05:34:17+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22180739",
+    "published": "2026-12-31T06:21:42+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020563-באישור-הפצר-שלושה-מגדים-שנלחמו-בעזה",
+    "published": "2026-12-31T05:39:39+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-31-idf-summarizes-2026-activities",
   "date": "2026-12-31",
   "url": "https://pozitsia.co.il/story/2026-12-31-idf-summarizes-2026-activities.html",
@@ -17,7 +87,7 @@
   "coverage": {
    "left": 0,
    "center": 1,
-   "right": 3
+   "right": 5
   },
   "summary": "צה\"ל פרסם סיכום פעילותו לשנת 2026, הכולל אפס שיגורים מרצועת עזה, יותר מ-10,800 תקיפות באיראן ו-11,700 מטרות שהותקפו בצפון. הושמדו כ-153 ק\"מ של מנהרות בעזה.",
   "frames": {
@@ -48,6 +118,63 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/defense-news/article-919881",
     "published": "2026-12-31T04:00:04+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797927/",
+    "published": "2026-12-31T08:17:50+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702083",
+    "published": "2026-12-31T04:16:19+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-israel-uae-ambassador-recall",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-israel-uae-ambassador-recall.html",
+  "title": "שר החוץ הורה להחזיר את שגריר ישראל באיחוד האמירויות להתייעצויות",
+  "tag": "פוליטיקה · יחסים בינלאומיים",
+  "entities": [
+   "יאיר לפיד",
+   "יוסי שלי",
+   "אמירויות",
+   "באבו דאבי",
+   "שר החוץ האמירתי עבדאללה בן זאיד"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "שר החוץ יאיר לפיד הורה להחזיר את השגריר יוסי שלי להתייעצות, ולבחון את המשך תפקידו. שלי לא היה מעורב בארגון הנסיעה של שר החוץ לאמירויות לפני כשבועיים.",
+  "frames": {
+   "left": "אם שלי לא יודיע על פרישה מרצון, הדחתו תהיה מורכבת.",
+   "right": "לפיד הורה להחזיר את השגריר ארצה להתייעצות."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.premium/000001a2-c704-d295-a7ef-dfcd5db00000",
+    "published": "2026-12-30T12:54:41+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UUEtGSjZsZ2Itc3d2X0d3Wl93LTJSZGxCVXBYTnJkNFJ4dHMxRWdNd2JCMzVBYzM3UmtxcXRwTGhBMmVjZnVucGZNR0FPekdVR3FEZ2p5UGhuajhNVUpicVJVSVMtRHc?oc=5",
+    "published": "2026-12-30T13:13:58+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52M3p6dzlFd1pPMHlfQ3VWSERrNUlUYUJERjhLOXVpRDZ4cTdNTWFsUTJpV2RwN2N6YlMzYWlLYjBXcTB0eko0UWRkYw?oc=5",
+    "published": "2026-12-30T13:00:00+00:00"
    }
   ]
  },
@@ -114,7 +241,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 3
+   "right": 6
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ כינס דיון עם בכירי ממשלו בנושא איראן. הדיווחים מגיעים ברקע המתיחות הגוברת בין ארה\"ב לאיראן.",
   "frames": {
@@ -163,6 +290,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22179895",
     "published": "2026-12-30T20:20:30+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148776",
+    "published": "2026-12-30T20:16:00+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
+    "published": "2026-12-31T01:24:43+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+    "published": "2026-12-30T23:45:09+00:00"
    }
   ]
  },
@@ -230,7 +375,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 3
+   "right": 6
   },
   "summary": "צה\"ל תקף והשמיד פיר תת-קרקעי של חיזבאללה בדרום לבנון, שהוקם בסמוך למסגד.",
   "frames": {
@@ -279,6 +424,30 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mRUdJdmNNblBhbWtCdVJiV2ZtcEc3QXAxVFNuQ3lRVkNNMFpueHhoWWdxM1RPZGcwRHAwSTQwZ1dYc2laRmlJTTZIbw?oc=5",
     "published": "2026-12-30T21:55:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-destroys-hezbollah-underground-shaft-near-mosque-in-lebanon",
+    "published": "2026-12-31T06:38:30+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/idf-destroys-hezbollah-terror-shaft-south-lebanon",
+    "published": "2026-12-31T05:05:50+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84OTBhSDNCTm03RHV0b25fQTJaS2I3RldDZDNZNHJEdGY3M2ItUHNxbl95bFJxN2MzeUpnMy15eVRZVjd6dGduemxQRnpEMlZGWTJpSGkyVHdGcW9BX0RGQm1oaUxXRUc1?oc=5",
+    "published": "2026-12-31T03:23:34+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns",
+    "published": "2026-12-29T13:37:17+00:00"
    }
   ]
  },
@@ -458,7 +627,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "ראש הממשלה גדי איזנקוט הודיע בביקור במשרד לביטחון הפנים כי יציג בתוך 140 יום תפיסת ביטחון לאומי חדשה, שבה יינתן משקל משמעותי לביטחון הפנים. הוא התחייב להשקיע תקציבים במאבק בפשיעה בחברה הערבית והדגיש את חשיבות הממלכתיות בגופי הביטחון.",
   "frames": {
@@ -495,6 +664,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MakZKZ004ZlJLQ0RwNVlZbDVFZEpaU3pnNzNEQWVPaDlRNmpVWEZzVUZwMmRzNm5EamVKU1RBWGFNZVpxSFo0TnJBWQ",
     "published": "2026-12-30T17:44:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020532-לקראת-הפגנות-הימין-איזנקוט-ביקר-במשרד",
+    "published": "2026-12-30T16:46:53+00:00"
    }
   ]
  },
@@ -516,7 +691,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 6
   },
   "summary": "ראש האופוזיציה בנימין נתניהו מסרב להתפנות ממעון ראש הממשלה הזמני בירושלים, שאמור היה להיות מוכן לשימוש של ראש הממשלה גדי איזנקוט. איזנקוט מתגורר כעת במלון בירושלים. בעל הדירה סגר חוזה עם נתניהו.",
   "frames": {
@@ -559,6 +734,24 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020539-מכה-לאיזנקוט-התפתחות-מפתיעה-בקרב-על-מעון",
     "published": "2026-12-30T17:27:41+00:00"
+   },
+   {
+    "outlet": "wexaminer",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTjVCNlllZGRWWlltUDhjTWUwX21JNTZiTEQ4clNhQ3JOeGpyRExEX0loSG1PMGdXdE80d1ZxRzFrU2EwSkNYZnd3dlRlaFdSQ01FbXpMTHJMUmZWYTNTNVB1YUE0MEl3MlN2ZHZnTVZGZksxN0dmbDZwYU53TGtNT3hKTjFHNEQxTHpfYmhXN0JXMDNrR004YmczRUdnU1Ni",
+    "published": "2026-12-29T23:07:57+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oYk5fR3U3c281VzMzaXNNUndrbVdaZGczNlk0bk1pd3gzVHgzRTFOM3ZsV0FOaFJ6SHZENFpEbDBUWGVVX2JBaFdZNA",
+    "published": "2026-12-30T18:27:00+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919750",
+    "published": "2026-12-29T21:54:16+00:00"
    }
   ]
  },
@@ -580,7 +773,7 @@
   "coverage": {
    "left": 0,
    "center": 5,
-   "right": 3
+   "right": 4
   },
   "summary": "ניר ברקת, ח״כ מהליכוד לשעבר ושר הכלכלה והתעשייה בעברו, הגיש את מועמדותו לוועדה לבחירת שופטים. ההצבעה החשאית על נציגי האופוזיציה והקואליציה בוועדה תתקיים ב-13 בינואר.",
   "frames": {
@@ -635,6 +828,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pMDJzQWVkTW1zSFNEYmR1UjlJQ0J2cHVSOE4yUzczaDRkQW5IaU5RZ3Rsck5uankzODNXb0FwY2s3dE51RU1Kazl2NA",
     "published": "2026-12-30T16:38:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/barkat-judges-committee-candidacy",
+    "published": "2026-12-30T17:54:24+00:00"
    }
   ]
  },
@@ -924,7 +1123,7 @@
   "coverage": {
    "left": 1,
    "center": 5,
-   "right": 9
+   "right": 10
   },
   "summary": "התובע הכללי באיחוד האמירויות הורה להעמיד לדין את הומאם אל־הומאמי, טייס משנה של טיסת פליי דובאי מדובאי לתל אביב, בגין ניסיון פיגוע התאבדות, חטיפת מטוס וניסיון רצח. הטייס הודה בחקירתו כי תכנן לרסק את המטוס בנמל התעופה בן־גוריון.",
   "frames": {
@@ -1021,6 +1220,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/702077",
     "published": "2026-12-31T02:17:08+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2026/12/30/world-news/flydubai-pilot-who-hijacked-israeli-flight-made-video-praising-al-qaeda-before-attack-uae-says/",
+    "published": "2026-12-31T01:43:51+00:00"
    }
   ]
  },
@@ -1041,7 +1246,7 @@
   "disagreement": 8,
   "coverage": {
    "left": 1,
-   "center": 4,
+   "center": 5,
    "right": 6
   },
   "summary": "לשכת ראש הממשלה הכחישה דיווחים בתקשורת הזרה על מגעים בנוגע לסידורים ביטחוניים בגבול סוריה. ראש הממשלה הביע נכונות לקדם הידברות ראשונית עם סוריה לבקשת הנשיא טראמפ, אך בלשכה הדגישה כי לא מתקיים שיח על פריסת כוחות.",
@@ -1115,6 +1320,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01d3RhanNjVm80czVoV3RHU09MNS1PNHh0N3VQNmhkQUJJUGl1dUk2QUxCNFBoeEJOY3N2Nk9ZLVUzRmwyWGtjREpPOA",
     "published": "2026-12-30T11:18:00+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUVhYd21TeGV0OHUyb1pwUnZ5OGxMSEI3TC1MajQ1c2NTUnRGNWJvSnl2d3NoRmVBUXNmZXBWQVp1QmRnRk1xU3NWYVhNWWVucHg4Q0hmUUt3MGxJRENZMEd6aEFCTHVhNVVXWDhndEFlem9UTXVCUTY2aUdOdlJHZ1FLVFZRN0NBTlRKZHozVTRwSkRHaHBma2FIYWpPVzhaaURMSk5FYWlMSEZMeUVFSF96YjBRUEx2V3JSSEdnV3JFRGhLMXFldzFvWQ",
+    "published": "2026-12-31T04:57:00+00:00"
    }
   ]
  },
@@ -1236,7 +1447,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 4
+   "right": 6
   },
   "summary": "טיסות חזרה לאיראן של מאות נוסעים איראנים מתאילנד הושבתו ב-24 בדצמבר. שר האוצר האמריקני, סקוט בסנט, פרסם תיעוד של הנוסעים התקועים בפוקט וחשף כי הממשל האמריקני עמד מאחורי הסיכול.",
   "frames": {
@@ -1285,6 +1496,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KbTRJVzlXMnUtYnhVRFVJSVJqQldWNWhXZWtBc3BqeHZFdEpvQU1iYUtvdmtMbExIT2h6a21nQjBlcWpSN05keFpET0xzQWlBY044S3RNbzBGTU5oLXp1czV1SGNyeGtuWG5ab0xWNW1GNEJtN0E",
     "published": "2026-12-30T19:02:42+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45alBMQ09ad1BuUjVCdE4xdXBadUpzSlViZzc2aTlGcjhONDFRNmd1SzVCNXpYNzNpTW9xT1A4YndrMTkxb25VRkgtOA",
+    "published": "2026-12-30T08:32:00+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+    "published": "2026-12-31T06:25:10+00:00"
    }
   ]
  },

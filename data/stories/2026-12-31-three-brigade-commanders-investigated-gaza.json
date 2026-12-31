@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-31-three-brigade-commanders-investigated-gaza",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2026-12-31T10:41",
+  "title": "חקירה: שלושה מג\"דים נחשודים בהפעלת 'נוהל יתוש' בעזה",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "שלושה מגדים נחקרו באזהרה בחשד למעורבות ב'נוהל יתוש', בו נעשה שימוש בפלסטינים בלתי מעורבים לסריקת מבנים בעזה. הפרקליט הצבאי הראשי, האלוף איתי אופיר, אישר את החקירות. צה\"ל מציין כי נפתחו 16 חקירות פליליות בגין שימוש באזרחים כמגנים אנושיים בעזה ובשומרון.",
+  "summary_left": "הארץ מדווחת שהשימוש בפלסטינים כמגינים אנושיים מכונה 'נוהל יתוש'. הכתבה מציינת עדויות של לוחמים ומפקדים שטענו שהשימוש נעשה בידיעת קצינים בכירים.",
+  "summary_right": "ישראל היום וסרוגים מדגישות כי צה\"ל מחויב לחוק הבין-לאומי ולערכי הצבא. הכתבות מציינות שהנוהל הוא 'פרקטיקה מבצעית בלתי רשמית' שנועדה להציל חיים, ומדגישות את הטענה של לוחמים כי הנוהל עשה זאת.",
+  "summary_center_frame": "כאן חדשות ו-i24NEWS מדווחות על החקירות באופן עובדתי, תוך ציון אישור הפרקליט הצבאי הראשי והתייחסות ל'נוהל יתוש'. i24NEWS מציינת את הרקע של סרט 'נזא'",
+  "common": "כל המקורות מדווחים על החקירה של שלושה מג\"דים בחשד למעורבות ב'נוהל יתוש', ועל אישור הפרקליט הצבאי הראשי לחקירתם.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "איתי אופיר",
+    "גלי צה\"ל",
+    "צה\"ל",
+    "הרמטכ\"ל",
+    "עזה",
+    "הפרקליט הצבאי הראשי"
+  ],
+  "disagreement": 0,
+  "bias": {
+    "l": 29,
+    "c": 42,
+    "r": 29,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2023/11/2023-11-20T075507Z_1_LYNXMPEJAJ06M_RTROPTP_4_ISRAEL-PALESTINIANS-GAZA-Medium-640x387.jpeg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/716073/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "שלושה מג\"דים נחקרו באזהרה בחשד להפעלת \"נוהל יתוש\" בעזה תחת פיקודם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716073/",
+      "author": "",
+      "published": "2026-12-31T07:26:55+00:00",
+      "angle": "דבר מתמקד באישור החקירה על ידי הפצ\"ר ובהיקף החקירות.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "שלושה מג\"דים בסדיר נחקרו בחשד לשימוש בפלסטינים כמגינים אנושיים בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cabb-d304-a5e7-fbffa9180000",
+      "author": "בר פלג",
+      "published": "2026-12-31T06:17:30+00:00",
+      "angle": "הארץ מדגיש את החשיפה הקודמת בנושא ואת הטענות על מעורבות של קצינים בכירים.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "שלושה מג\"דים נחקרו בחשד למעורבות בשימוש ב\"נוהל יתוש\" במלחמה בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTbkZKbm4tOFpuWk96UXBtUnJIOE1HLV9YM0ktcWhHVVkxTUh1SDR6M3VFWTJNcDFwTHFLcU5Vc3htZmlRMkY4OWZRWGZlcFg0RzhTWEhsWDdsU1k3aUdkUUdZMW9sREU?oc=5",
+      "author": "",
+      "published": "2026-12-31T06:37:34+00:00",
+      "angle": "כאן חדשות מדווחת באופן עובדתי על החקירה.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שלושה מפקדי גדודים ייחקרו בחשד למעורבות ב\"נוהל יתוש\" בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/three-battalion-commanders-questioned-mosquito",
+      "author": "i24NEWS",
+      "published": "2026-12-31T06:29:55+00:00",
+      "angle": "i24NEWS מציין את הרקע של סרט 'נזא'",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "3 קצינים ששירתו כמג\"דים בעזה נחקרו באזהרה בחשד למעורבות ב\"נוהל יתוש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ski7rp7fml",
+      "author": "",
+      "published": "2026-12-31T05:34:17+00:00",
+      "angle": "ynet מתמקד בשאלת מעורבות המג\"דים ובהיקף החקירות.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "שלושה מג\"דים זומנו לחקירה בחשד למעורבות ב\"נוהל יתוש\" בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22180739",
+      "author": "לילך שובל",
+      "published": "2026-12-31T06:21:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "באישור הפצ\"ר: שלושה מג\"דים שנלחמו בעזה נחקרו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020563-באישור-הפצר-שלושה-מגדים-שנלחמו-בעזה",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-31T05:39:39+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T10:41",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-31T10:43",
+  "auto": true
+}

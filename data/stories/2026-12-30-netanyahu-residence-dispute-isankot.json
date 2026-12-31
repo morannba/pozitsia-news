@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 11,
+    "c": 22,
+    "r": 67,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 3
+      "right": 6
     }
   },
   "image": {
@@ -103,6 +103,39 @@
       "published": "2026-12-30T17:27:41+00:00",
       "angle": "הסרוגים מתייחסים לסירוב כ'מכה לאיזנקוט', ומציין כי בעל הדירה אינו מעוניין להאריך את חוזה השכירות.",
       "kind": "news"
+    },
+    {
+      "source": "wexaminer",
+      "title": "בזמן שנאתניהו מסרב לעזוב את מעון ראש הממשלה: איזנקוט מתאכלל במלון",
+      "title_orig": "Eisenkot stays in hotel as Netanyahu refuses to leave PM’s residence over security concerns",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTjVCNlllZGRWWlltUDhjTWUwX21JNTZiTEQ4clNhQ3JOeGpyRExEX0loSG1PMGdXdE80d1ZxRzFrU2EwSkNYZnd3dlRlaFdSQ01FbXpMTHJMUmZWYTNTNVB1YUE0MEl3MlN2ZHZnTVZGZksxN0dmbDZwYU53TGtNT3hKTjFHNEQxTHpfYmhXN0JXMDNrR004YmczRUdnU1Ni",
+      "author": "",
+      "published": "2026-12-29T23:07:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "נתניהו שכר מכספו את המעון שאיזנקוט ביקש לפנות - ופרסם סיור מצולם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oYk5fR3U3c281VzMzaXNNUndrbVdaZGczNlk0bk1pd3gzVHgzRTFOM3ZsV0FOaFJ6SHZENFpEbDBUWGVVX2JBaFdZNA",
+      "author": "",
+      "published": "2026-12-30T18:27:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "נתניהו מסרב לפנות מעוניי הממשלה עד לסיום שדרוגי אבטחה בביתו הפרטי",
+      "title_orig": "Netanyahu refuses to vacate PM’s residence until security upgrades at private home are completed",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919750",
+      "author": "",
+      "published": "2026-12-29T21:54:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +145,6 @@
   },
   "published_at": "2026-12-30T22:50",
   "auto": true,
-  "updated_at": "2026-12-31T06:39",
-  "backfilled_at": "2026-12-31T06:39"
+  "updated_at": "2026-12-31T10:38",
+  "backfilled_at": "2026-12-31T10:38"
 }

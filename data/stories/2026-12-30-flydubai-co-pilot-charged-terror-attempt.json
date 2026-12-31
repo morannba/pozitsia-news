@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 7,
-    "c": 33,
-    "r": 60,
+    "l": 6,
+    "c": 32,
+    "r": 62,
     "count": {
       "left": 1,
       "center": 5,
-      "right": 9
+      "right": 10
     }
   },
   "image": {
@@ -202,6 +202,17 @@
       "published": "2026-12-31T02:17:08+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "טיס מדובאי שהשתלט על טיסה ישראלית צילם וידאו בשבח אל-קאעידה לפני הפיגוע",
+      "title_orig": "FlyDubai pilot who hijacked Israeli flight made video praising Al Qaeda before attack, UAE says",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/30/world-news/flydubai-pilot-who-hijacked-israeli-flight-made-video-praising-al-qaeda-before-attack-uae-says/",
+      "author": "",
+      "published": "2026-12-31T01:43:51+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -211,6 +222,6 @@
   },
   "published_at": "2026-12-30T14:51",
   "auto": true,
-  "updated_at": "2026-12-31T06:40",
-  "backfilled_at": "2026-12-31T06:40"
+  "updated_at": "2026-12-31T10:39",
+  "backfilled_at": "2026-12-31T10:39"
 }

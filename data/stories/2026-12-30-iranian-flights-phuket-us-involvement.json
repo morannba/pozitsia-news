@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 43,
-    "r": 57,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 4
+      "right": 6
     }
   },
   "image": {
@@ -114,6 +114,28 @@
       "published": "2026-12-30T19:02:42+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ארה\"ב עצרה טיסות של בכירי משמרות המהפכה ומשפחותיהם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45alBMQ09ad1BuUjVCdE4xdXBadUpzSlViZzc2aTlGcjhONDFRNmd1SzVCNXpYNzNpTW9xT1A4YndrMTkxb25VRkgtOA",
+      "author": "",
+      "published": "2026-12-30T08:32:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "שר האוצר האמריקני: ארה\"ב פעלה עם תאילנד כדי למנוע מאנשי חיזד-אללה להיכנס",
+      "title_orig": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+      "author": "",
+      "published": "2026-12-31T06:25:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -123,6 +145,6 @@
   },
   "published_at": "2026-12-30T10:45",
   "auto": true,
-  "updated_at": "2026-12-30T22:38",
-  "backfilled_at": "2026-12-31T06:40"
+  "updated_at": "2026-12-31T10:39",
+  "backfilled_at": "2026-12-31T10:39"
 }

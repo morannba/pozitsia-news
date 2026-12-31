@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 10,
+    "c": 30,
+    "r": 60,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 3
+      "right": 6
     }
   },
   "image": {
@@ -114,6 +114,39 @@
       "published": "2026-12-30T20:20:30+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "בכיר אמריקני: הנשיא טראמפ ייכנס הערב דיון עם יועציו הבכירים בנושא איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148776",
+      "author": "",
+      "published": "2026-12-30T20:16:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "טראמפ דן בפעולה צבאית נגד איראן במקביל לישיבת הקבינט",
+      "title_orig": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
+      "lang": "en",
+      "link": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
+      "author": "",
+      "published": "2026-12-31T01:24:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "טראמפ קיים דיון ביטחוני במאר-א-לגו כדי לשקול צעד נגד איראן",
+      "title_orig": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
+      "author": "",
+      "published": "2026-12-30T23:45:09+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -137,5 +170,7 @@
     "open": 2
   },
   "published_at": "2026-12-31T06:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T10:38",
+  "backfilled_at": "2026-12-31T10:38"
 }
