@@ -349,3 +349,17 @@ footer.site a { color: #777; margin: 0 6px; }
 .dp-list { padding-inline-start: 18px; margin: 8px 0 12px; } .dp-list li { margin: 6px 0; line-height: 1.5; font-size: 14.5px; }
 .dp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .dp-topic h3 { font-size: 16px; margin: 16px 0 6px; }
 @media (max-width: 720px) { .dp-cols { grid-template-columns: 1fr; } }
+/* facts block: agreed / who reported what / contradictions */
+.facts-h { font-size: 18px; margin: 0 0 10px; }
+.facts-h3 { font-size: 15px; margin: 16px 0 8px; }
+.facts ul { margin: 0; padding-inline-start: 18px; line-height: 1.7; }
+.facts li { margin-bottom: 6px; }
+.st { display: inline-block; font-size: 11px; font-weight: 700; border-radius: 10px; padding: 1px 8px; margin-inline-start: 4px; white-space: nowrap; }
+.st-ok { background: rgba(46,160,67,.18); color: #3fb950; }
+.st-one { background: rgba(242,184,75,.18); color: #f2b84b; }
+.st-unk { background: rgba(139,148,158,.18); color: #a9b4c0; }
+.facts-dep { font-size: 13px; color: var(--ink2, #555); margin: 8px 0 0; }
+.facts-con blockquote { margin: 6px 0; padding: 6px 12px; border-inline-start: 3px solid var(--alert, #c00); font-size: 14px; }
+.facts-con cite { display: block; font-style: normal; font-size: 12px; margin-top: 2px; }
+.facts-diff { font-size: 14px; margin: 6px 0 12px; }
+.facts-none { font-size: 14px; margin: 0; }

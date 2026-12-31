@@ -350,6 +350,47 @@ def story_card(s, srcs, lead=False):
 </div></a>"""
 
 
+STATUS_CLS = {"אושר רשמית": "st-ok", "דווח רק במקור אחד": "st-one", "עדיין לא ידוע": "st-unk"}
+
+
+def _src_link(srcs, sid, link):
+    name = srcs.get(sid, {}).get("name", sid)
+    return f'<a href="{esc(link)}" target="_blank" rel="noopener">{esc(name)}</a>'
+
+
+def render_facts(s, srcs):
+    """'What's agreed / who reported what / contradictions' block (story["facts"]); empty if missing."""
+    f = s.get("facts")
+    if not f:
+        return ""
+    out = ['<div class="card facts"><h2 class="facts-h">מה מוסכם ואם אושר רשמית</h2><ul class="facts-agreed">']
+    for a in f.get("agreed", []):
+        off = (f' <span class="st st-ok">אושר רשמית</span> <a href="{esc(a["official_link"])}" target="_blank" rel="noopener">'
+               f'{esc(a.get("official_name", "המקור הרשמי"))}</a>' if a.get("official_link")
+               else ' <span class="st st-unk">לא אושר רשמית</span>')
+        out.append(f'<li>{esc(a["text"])}{off}</li>')
+    out.append('</ul><h3 class="facts-h3">מי דיווח מה</h3><ul class="facts-claims">')
+    for c in f.get("claims", []):
+        st = c.get("status", "עדיין לא ידוע")
+        out.append(f'<li>{esc(c["text"])} <span class="facts-src">({_src_link(srcs, c["source"], c["link"])})</span> '
+                   f'<span class="st {STATUS_CLS.get(st, "st-unk")}">{esc(st)}</span></li>')
+    out.append("</ul>")
+    for d in f.get("dependent", []):
+        names = ", ".join(srcs.get(x, {}).get("name", x) for x in d.get("sources", []))
+        basis = f'<a href="{esc(d["link"])}" target="_blank" rel="noopener">{esc(d["basis"])}</a>' if d.get("link") else esc(d["basis"])
+        out.append(f'<p class="facts-dep">הכתבות של {esc(names)} מתבססות על אותו מקור: {basis}. לכן הן לא אימות נפרד.</p>')
+    cons = f.get("contradictions", [])
+    out.append('<h3 class="facts-h3">סתירה</h3>')
+    if not cons:
+        out.append('<p class="facts-none">לא נמצאה סתירה.</p>')
+    for x in cons:
+        out.append('<div class="facts-con">' + "".join(
+            f'<blockquote>"{esc(q["quote"])}" <cite>{_src_link(srcs, q["source"], q["link"])}</cite></blockquote>'
+            for q in (x["a"], x["b"])) + f'<p class="facts-diff">{esc(x["diff"])}</p></div>')
+    out.append("</div>")
+    return "".join(out)
+
+
 def render_story(s, srcs):
     b = s["bias"]
     tabs = [("center", "מרכז", s["summary_center"])]
@@ -389,7 +430,7 @@ def render_story(s, srcs):
 <div class="hero">{f'<img src="{esc(img)}" alt="">' if img else ''}{credit}
 <div class="hero-overlay"><div class="hero-inner"><div class="hero-date">{heb_date(s['date'])} · {esc(s['tag'])}</div><h1 class="hero-title">{esc(s['title'])}</h1></div></div></div>
 <main id="main"><div class="page"><article>
-{story_topics(s)}<div class="card first">{coverage(s, srcs, big=True)}</div>
+{story_topics(s)}{render_facts(s, srcs)}<div class="card first">{coverage(s, srcs, big=True)}</div>
 {blindspot_explain(s, srcs)}
 {f'<div class="card">{framing(s, srcs, big=True)}</div>' if (s.get("summary_left") or s.get("summary_right") or center_frame(s, srcs)) else ''}
 <div class="card consensus"><div><div class="c-ok">✓ משותף לכל המקורות</div><div class="c-text">{esc(s['common'])}</div></div>
