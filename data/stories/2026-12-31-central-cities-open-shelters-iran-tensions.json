@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 60,
-    "r": 40,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -92,6 +92,17 @@
       "published": "2026-12-31T10:13:24+00:00",
       "angle": "סרוגים מציינים את פרסום תזכורת של פיקוד העורף בנוגע לאפליציה.",
       "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "ערים במרכז הודיעו על פתיחת מקלטים: \"נערכים לכל תרחיש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004558/",
+      "author": "",
+      "published": "2026-12-31T09:13:39+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -100,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-31T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T18:42",
+  "backfilled_at": "2026-12-31T18:42"
 }

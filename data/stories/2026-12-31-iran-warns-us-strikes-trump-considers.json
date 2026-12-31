@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 33,
+    "c": 27,
+    "r": 40,
     "count": {
-      "left": 4,
-      "center": 2,
-      "right": 2
+      "left": 5,
+      "center": 4,
+      "right": 6
     }
   },
   "image": {
@@ -125,6 +125,83 @@
       "published": "2026-12-31T08:11:05+00:00",
       "angle": "דיווח על הצהרת השר האיראני כאיום ישיר לישראל.",
       "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "טהרן: כוחותנו מוכנים לקרב – טראמפ שוקל תקיפות נוספות",
+      "title_orig": "Tehran says armed forces ‘locked and loaded’ as Trump weighs more strikes",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWk2Umg5a2JEMVhNQ3FzYkRHV3BfTml0US1QTG9oMVFrSUFQci1wY0g4cTNXeXBtaFIzSnNSd3BWUXdTNU50alR0X2JTa0QyYjJ2bW1pS0xFY0Y0R3dvTGdYbmdWSFdMbW16VmhoTGNRck11YmlLTGdLX2RRWmJENTVYamdwRXpoN0lnQm43MU5VS2d3N1V2alBFNnZWN2o2Zkh1N1ItX2d3VTgwdnJCaGtKbVRwWXZfcEJUQ2ladGlGbW8?oc=5",
+      "author": "",
+      "published": "2026-12-31T15:33:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "שר החוץ של אירן מאיים: מוכנים למלחמה יותר מתמיד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mVnVfZEV5NTdlZFBQMzFnNmtiMGxvM2lhcllsVnp1NGJoU0hXQXFnczdXSWM0SzAxN1Q4RUt5emE3WG9EWHFESjN2SHRtSzYwbjVQSzRDN2pjWGw2aklSWGdn?oc=5",
+      "author": "",
+      "published": "2026-12-31T13:18:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "שר החוץ של איראן: אין מה לאיים עלינו, אנחנו מוכנים יותר מתמיד למלחמה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cc15-d607-a7ff-fe1dedad0000",
+      "author": "אי־פי",
+      "published": "2026-12-31T12:59:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "שר החוץ האיראני: \"אנו ערוכים למלחמה יותר מאי פעם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004531/",
+      "author": "",
+      "published": "2026-12-31T08:14:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הניו יורק טיימס חושף את התוכנית הסודית על חיסול המנהיג והבוגד | ערקאצ'י היום: \"מוכנים למלחמה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/iran-plan-110-khamenei-shamkhani-probe",
+      "author": "",
+      "published": "2026-12-31T08:13:27+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "טראמפ שוקל לחדש את התקיפות באיראן; בטהראן מאיימים במלחמה כוללת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ib0M1a1Bwei1RMGlTSFJkNVhmQTR2WHdmaUpmOF92SXU1dFJDSUhpUDBXLWhMYUxqWDBKVXpHdHAtMUVyaHg4Nm90QQ",
+      "author": "",
+      "published": "2026-12-31T12:24:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "איראן מכריזה שהיא 'מוכנה למלחמה' בזמן שנתניהו שוקל תקיפות צבאיות מחודשות",
+      "title_orig": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+      "author": "",
+      "published": "2026-12-31T16:00:50+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +210,7 @@
     "open": 0
   },
   "published_at": "2026-12-31T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T18:42",
+  "backfilled_at": "2026-12-31T18:42"
 }

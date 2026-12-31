@@ -24,12 +24,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 29,
+    "r": 71,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 3
+      "center": 2,
+      "right": 5
     }
   },
   "image": {
@@ -81,6 +81,39 @@
       "published": "2026-12-31T11:08:31+00:00",
       "angle": "המקור מדגיש את מספר הפצועים ומתאר את המצב כתוצאה של שימוש לא מידתי באמצעי פיזור ההמון.",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "בן גביר דורש לאסור שימוש ברימוני הלם בהפגנות - בג״ץ הורה למשטרה להשיב עד מחר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383968877",
+      "author": "",
+      "published": "2026-12-31T13:31:24+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "סוף לשימוש ברימוני הלם בהפגנות? בג״ץ דורש תגובה דחופה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtU2NEbW1ua1U5bE8xYXE2WXV4M0xKTm1TZ1BlZDRYeUluZ3Uwc0UxLWRmUjhlc1pCVnNuOUdIUGt0cmxVN3ptMEw0VQ",
+      "author": "",
+      "published": "2026-12-31T12:45:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "בג\"ץ למשטרה: השיבו עד מחר לעתירות נגד השימוש ברימוני הלם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13ckxnYjFoTWtwZnJFWnBWSjZlUnZBMEp2ZEkya3hmWmg2Q0d4MHM0MFY2MV9UY05zaWNKYlY2OUlVNFRkVFVpM1JYc05ILWoxd1VZdkp6bXh2M3hLOG1Pbm1tZVBTdw",
+      "author": "",
+      "published": "2026-12-31T10:46:41+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -96,5 +129,7 @@
     "open": 1
   },
   "published_at": "2026-12-31T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T18:42",
+  "backfilled_at": "2026-12-31T18:42"
 }

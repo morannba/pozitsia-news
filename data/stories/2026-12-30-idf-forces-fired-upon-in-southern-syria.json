@@ -23,12 +23,12 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 17,
-    "c": 25,
-    "r": 58,
+    "l": 15,
+    "c": 31,
+    "r": 54,
     "count": {
       "left": 2,
-      "center": 3,
+      "center": 4,
       "right": 7
     }
   },
@@ -169,6 +169,17 @@
       "published": "2026-12-29T17:27:09+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "news1",
+      "title": "ירי לעבר כוחות צה\"ל בדרום סוריה - לא היו נפגעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SRk1FQ0czcTZldjRxYVBwWTRPaHlvMlF3S2pGRnBIX3hFMUZWUmppTjk5ODE5d0tnNjE5ZngzZEV0d185bVQ5bUdJd2drSU16RE1XS1FLdWxDTGlNT3g3OFln",
+      "author": "",
+      "published": "2026-12-31T12:56:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -186,6 +197,6 @@
   },
   "published_at": "2026-12-30T22:50",
   "auto": true,
-  "updated_at": "2026-12-31T14:40",
-  "backfilled_at": "2026-12-31T14:40"
+  "updated_at": "2026-12-31T18:43",
+  "backfilled_at": "2026-12-31T18:43"
 }

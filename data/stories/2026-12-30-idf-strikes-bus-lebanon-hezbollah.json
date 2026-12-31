@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 50,
-    "r": 33,
+    "l": 20,
+    "c": 33,
+    "r": 47,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 2
+      "left": 3,
+      "center": 5,
+      "right": 7
     }
   },
   "image": {
@@ -103,6 +103,105 @@
       "published": "2026-12-30T12:45:14+00:00",
       "angle": "הכתבה מתארת את האירוע כתקיפה חריגה.",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "צה\"ל תקף משלוח אמצעי לחימה של חיזבאללה בצפון לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22176946",
+      "author": "",
+      "published": "2026-12-30T14:43:52+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "צה\"ל תקף משלוח אמצעי לחימה של חיזבאללה באזור טריפולי בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UVUI4Wkw5WVZaQXM4TWMydnlLRFRRNTAwMnBSM3A1cVZ4N0g0MGw0VXVDckM4djVPVTdVcHI5TWx6SWxfQy11Z1UwUm5yQjZHSWVnZFozbmlKamxfQ1ZZbzdB",
+      "author": "",
+      "published": "2026-12-30T16:18:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "צה\"ל תקף משלוח אמצעי לחימה לחיזבאללה במרחב טריפולי שבלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2797657/",
+      "author": "",
+      "published": "2026-12-30T15:13:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "אוטובוס נפגע בתקיפה בצפון לבנון, צה\"ל: תקפנו משלוח של אמצעי לחימה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/715984/",
+      "author": "",
+      "published": "2026-12-30T14:38:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "דובר צה\"ל: צה\"ל תקף אוטובוס שהוביל נשק של חיזבאללה בצפון לבנון - טריפולי",
+      "title_orig": "IDF Says It Struck Bus Carrying Hezbollah Weapons in North Lebanon's Tripoli",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNVjMtU1lTdzVuWHZoTXdpcU0wWjR5Ymdhb3JtYlN0X3pZTFJuQ0prWlRzalZydXpFWjZjT0tNdzZpUjFHUG94R09mc2lvM0Z2dTZHV3Q1RzY0LVloRmlKdGpsc1o0b0Z0bk1oQmpCeEgxbXR0M1lvWm5icFNNM3lSTk5jVDlna185VHpjcE1hcEVYLVVNekcwNlBvQzRza3dDZUhkc0NGTjJGOGEwRVpmZ1ozaF9FOGZna05BY28zTlgyNmlEcjY3ZDdhTkNmaDRUTlZydndpUlhyYk1lUHMyVk54NGhBZEFqS3RFMldsek5lZjdVZ0lfX1NRSlpyMUJYQXVFMDktTFlwMGktcHNWNHd3LXVrOXRKN01sSnNwTFU3Zw",
+      "author": "",
+      "published": "2026-12-30T14:58:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "התקיפה הדרמטית מלבנון: צה''ל מאשר; תקפנו משלוח מסוריה שיועד לחיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/idf-strikes-tripoli-lebanon-hezbollah-weapons",
+      "author": "",
+      "published": "2026-12-30T14:46:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "תקיפה חריגה בצפון לבנון: צה\"ל תקף אוטובוס במרחק כ-130 ק\"מ מהגבול",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
+      "author": "",
+      "published": "2026-12-30T14:37:34+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "פרטים חדשים על תקיפת אוטובוס הטרור בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020519-פרטים-חדשים-על-תקיפת-האוטובוס-בלבנון",
+      "author": "",
+      "published": "2026-12-30T15:12:37+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "צה\"ל תקף משלוח נשק המיועד לחזבאללה עמוק בלובנון",
+      "title_orig": "IDF strikes Hezbollah-bound arms shipment deep in Lebanon",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-strikes-hezbollah-bound-arms-shipment-deep-in-lebanon",
+      "author": "",
+      "published": "2026-12-30T18:24:26+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -111,5 +210,7 @@
     "open": 0
   },
   "published_at": "2026-12-31T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T18:43",
+  "backfilled_at": "2026-12-31T18:43"
 }

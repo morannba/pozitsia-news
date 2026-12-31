@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-31-atlantic-ccb056",
+  "type": "intel",
+  "date": "2026-12-31",
+  "created": "2026-12-31T18:56",
+  "institute": "atlantic",
+  "institute_name": "Atlantic Council",
+  "institute_full": "Atlantic Council",
+  "title_orig": "Europe must act to defend against Russia’s escalating information war",
+  "link": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/",
+  "published": "2026-12-29T18:19:39+00:00",
+  "image": {
+    "url": "https://www.atlanticcouncil.org/wp-content/uploads/2026/12/2025-08-28T201126Z_1461056534_RC2GGGAMIGPB_RTRMADP_3_RUSSIA-CITYSCAPE.jpg",
+    "credit": "Atlantic Council",
+    "credit_link": "https://www.atlanticcouncil.org/blogs/ukrainealert/europe-must-act-to-defend-against-russias-escalating-information-war/"
+  },
+  "headline": "מלחמה במידע של רוסיה נגד אירופה מתגברת",
+  "region": "רוסיה-אוקראינה",
+  "bluf": "לפי Atlantic Council, לקראת יום השנה החמישי לפלישה הרוסית לאוקראינה, מלחמות המידע של הקרמלין נגד אירופה מתעצמות.",
+  "points": [
+    "Atlantic Council מציינת כי הפעילות הרוסית כוללת הגברת מאמצי מידע כנגד אירופה.",
+    "הפרסום מדגיש את החשיבות של התמודדות עם המאמצים הללו."
+  ],
+  "watch": ""
+}

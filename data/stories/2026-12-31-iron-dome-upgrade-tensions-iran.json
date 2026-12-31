@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 43,
-    "c": 28,
-    "r": 29,
+    "l": 33,
+    "c": 34,
+    "r": 33,
     "count": {
       "left": 3,
-      "center": 2,
-      "right": 2
+      "center": 3,
+      "right": 3
     }
   },
   "image": {
@@ -114,6 +114,28 @@
       "published": "2026-12-31T08:55:00+00:00",
       "angle": "ישראל היום מתמקדת בשדרוג הדרמטי במערכת 'כיפת ברזל'.",
       "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "ישראל ביצעה בהצלחה ניסויים במערכת 'כיפת ברזל' משודרגת",
+      "title_orig": "Israel Successfully Tests Upgraded Iron Dome Against Rockets, Cruise Missiles, And Drones",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMG9zVWxGdWxuQ3BmMGN6aC1KR1NjQXJNZzRKaFdWdHczX2k0MUtEcjZRR1c2NkdwZXUwWDVfZmlwVXdZSDZfeHlNak9PSjhMWWNGOWczWG9ib3d5aTlaYkt4U281TFQ0RlVtdU5mWjJ3SHMxeDhHSHFEenRWc0JYTTBCRldIeFFObFhSWXFBN2NBbWtIX3l6U3NmR29QRUx0LURSb1JmLTZGWDBZRmxRc2hiUno0UzdLb2pTUXJJeDhxNEE3RDJnVXFMbmdQUGc4NTJMUQ",
+      "author": "",
+      "published": "2026-12-31T09:01:47+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "'כיפת ברזל' השלימה בהצלחה ניסוי תפעולי לאור הלחימה בכטב\"מים",
+      "title_orig": "Iron Dome completes successful operational test set in age of fighting drone swarms",
+      "lang": "en",
+      "link": "https://www.jpost.com/defense-and-tech/article-919919",
+      "author": "",
+      "published": "2026-12-31T09:00:08+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -130,5 +152,7 @@
     "open": 1
   },
   "published_at": "2026-12-31T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T18:42",
+  "backfilled_at": "2026-12-31T18:42"
 }

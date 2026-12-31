@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 22,
-    "r": 78,
+    "c": 30,
+    "r": 70,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 7
     }
   },
@@ -136,6 +136,17 @@
       "published": "2026-12-31T04:33:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "סיכום 2026 בצה\"ל: יותר מ-4,000 מטרות הותקפו באיראן ויותר מ-11,700 בגזרת הצפון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NWFl4TzR3UEdLWnp3Si1PSEtYdzBtcVFBUmdZZTZubzRZVWhSUUtfWlRKdjQ5ZXRucGRWTFJLU0hWdTl4MVpMMUtOQmMyOGRHeEdBM0U1M2FaTVhLVDZKSm5paEh6U28",
+      "author": "",
+      "published": "2026-12-31T04:03:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -153,6 +164,6 @@
   },
   "published_at": "2026-12-31T06:51",
   "auto": true,
-  "updated_at": "2026-12-31T14:40",
-  "backfilled_at": "2026-12-31T14:40"
+  "updated_at": "2026-12-31T18:42",
+  "backfilled_at": "2026-12-31T18:42"
 }

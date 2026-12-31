@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-31-idf-commanders-support-officers-investigated-in-gaza",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2026-12-31T18:54",
+  "title": "עשרות מפקדי מילואים תומכים במג״דים החשודים בהתנהלות לא תקינה בעזה",
+  "tag": "ביטחון · צבא",
+  "arena": "ישראל",
+  "summary_center": "שלושה מגדים בצבא זומנו לחקירה על ידי מצח בחשד לשימוש ב'נוהל יתוש', שיטה שבה פלסטינים סרקו מבנים ברצועת עזה. בעקבות הפרסום, קבוצת מפקדי מילואים בכירים פרסמה עצומה התומכת במג״דים וקוראת לעצור את החקירה.",
+  "summary_left": "",
+  "summary_right": "מפקדי המילואים טוענים שהחקירה פוגעת בלוחמים ובצה״ל, ומאשימים כי היא עלולה לגרום למפקדים להיסוס בשדה הקרב. הם מתארים את החקירה כניסיון להפוך מפקדים ל'שעיר לעזאזל'.",
+  "summary_center_frame": "מקורות המרכז מציינים כי הרמטכ\"ל עודכן בזימון שלושת המגדים לחקירה, וכי גורמי ביטחון טוענים שהחקירה בוצעה למרות התנגדות. הכתבות מדווחות גם על כך שלוחמים מעידים כי השימוש בנוהל היה ידוע לרמות גבוהות יותר בצבא.",
+  "common": "כל המקורות מדווחים על זימון שלושת המגדים לחקירה, פרסום עצומה התומכת בהם ועל הטענה שהחקירה פוגעת בצה\"ל.",
+  "dispute": "הדגש העיקרי: מקורות ימין מדגישים את ההשלכות הפוטנציאליות של החקירה על קבלת החלטות בשדה הקרב, בעוד שמקורות המרכז מתמקדים בפרטים הטכניים של החקירה ובעדויות שהוצגו.",
+  "entities": [
+    "הרמטכ״ל",
+    "מצ״ח",
+    "צה״ל",
+    "עזה",
+    "מפקדי מילואים",
+    "שלושה מג״דים"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 0,
+    "c": 40,
+    "r": 60,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/08/24/9e16d380-c7ff-11f1-87df-c1990f9f4d1f__h1066_w1600.jpeg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/idf-commanders-petition-against-mosquito-procedure"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "עשרות מפקדים בצה\"ל בעצומה נגד חקירת המג\"דים על \"נוהל יתוש\": \"לא נפקיר את חברינו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-commanders-petition-against-mosquito-procedure",
+      "author": "i24NEWS",
+      "published": "2026-12-31T13:59:59+00:00",
+      "angle": "i24NEWS מתאר את העצומה כביטוי לתמיכה במג״דים ומניעת הפקרתם.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "16 החקירות על \"נוהל יתוש\", ועצומת קציני המילואים: \"אתם מפרקים את הצבא!\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/skqvoc7zxe",
+      "author": "",
+      "published": "2026-12-31T13:18:43+00:00",
+      "angle": "ynet מציג את החקירה כעניין רחב יותר, תוך ציטוט עדויות של לוחמים וטענות לגבי מעורבות ברמות גבוהות בצבא.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "קצינים בכירים בעצומה: \"אתם מפרקים את הצבא\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020656-קצינים-בכירים-בעצומה-אתם-מפרקים-את-הצבא",
+      "author": "סרוגים",
+      "published": "2026-12-31T15:25:39+00:00",
+      "angle": "סרוגים מתמקד בהיבט הפוליטי של האירוע ומדגיש את הביקורת על החקירה כפוגעת בצבא.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "פרשת \"נוהל יתוש\": מפקדים דורשים לעצור את חקירת המג\"דים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22184793",
+      "author": "מערכת היום",
+      "published": "2026-12-31T13:44:37+00:00",
+      "angle": "ישראל היום מדגיש את ההגנה על המפקדים ומצייר אותם כלוחמים שעמדו בחזית.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "כ־60 מפקדים בכירים במילואים נגד חקירת המג\"דים: \"אתם מפרקים את הצבא\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZVRyRHRkRDNLemh3YlBnS25mV3BKWEFTMGsweFM2a0ZtTnZKbl9ON245eUR5ZWFXUGo4RUl4Z19FT3B5QTNPSEpiNUdUR0Uwa2NGLTNYV1F5VEM5eThtTkgtQzFZYWhC?oc=5",
+      "author": "",
+      "published": "2026-12-31T11:31:31+00:00",
+      "angle": "מקור ראשון מתאר את האירוע כביטוי לתמיכה רחבה במפקדי השדה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T18:55",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-31T18:56",
+  "auto": true
+}
