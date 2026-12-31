@@ -22,13 +22,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 12,
+    "c": 50,
+    "r": 38,
     "count": {
       "left": 1,
-      "center": 1,
-      "right": 1
+      "center": 4,
+      "right": 3
     }
   },
   "image": {
@@ -69,6 +69,61 @@
       "published": "2026-12-30T13:00:00+00:00",
       "angle": "הכתבה מתמקדת באפשרות להדחת השגריר.",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "השגריר באיחוד האמירויות יוסי שלי יוחזר לישראל, המשך כהונתו ייבחן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403990",
+      "author": "",
+      "published": "2026-12-30T13:00:54+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "לפיד מחזיר את שגריר ישראל באיחוד האמירויות - המשך כהונתו נבחן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fZVUxa0V0bVBLaTJCMm5ESmtoaE4wcEhvNHBINzNDMEd5X3VHdUF1U01QTjY5LUlnT2FiR3paNUd6MktYWkh3TGl3TVNiN1c2NHcxdWVqQlVJRFlQUGdScXR3",
+      "author": "",
+      "published": "2026-12-30T18:43:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "לפיד מחזיר את השגריר באמירויות יוסי שלי ויבחן את המשך כהונתו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1ekr00ggmg",
+      "author": "",
+      "published": "2026-12-30T12:55:46+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בהוראת לפיד: שגריר ישראל באמירויות יוסי שלי יוחזר ארצה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22176126",
+      "author": "",
+      "published": "2026-12-30T13:07:23+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "לפיד מעביר את שגריר ישראל באיחוד האמירויות, בוחן עתידו בתפקיד",
+      "title_orig": "Lapid recalls Israel's UAE envoy, weighs his future in post",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/lapid-recalls-israels-uae-envoy-weighs-his-future-in-post",
+      "author": "",
+      "published": "2026-12-30T13:59:14+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -77,5 +132,7 @@
     "open": 0
   },
   "published_at": "2026-12-31T10:43",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T14:40",
+  "backfilled_at": "2026-12-31T14:40"
 }

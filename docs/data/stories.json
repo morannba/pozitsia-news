@@ -1,5 +1,261 @@
 [
  {
+  "id": "2026-12-31-riot-grenades-supreme-court-response",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-riot-grenades-supreme-court-response.html",
+  "title": "בג\"ץ הורה למשטרה להשיב לעתירה נגד שימוש ברימוני הלם בהפגנות",
+  "tag": "משפט · הפגנות",
+  "entities": [
+   "בית המשפט העליון",
+   "איתמר בן גביר",
+   "מפכ\"ל המשטרה",
+   "יועצת ממשלת ישראל הראשונה (המשפטית)",
+   "בצלמו",
+   "כוח ההתערבות"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "בית המשפט הורה למשטרה להשיב לעתירה שהוגשה נגד השימוש ברימוני הלם בהפגנות עד מחר בשעה 10:00. העתירות הוגשו על ידי בצלמ, כוח ההתערבות וח\"כ בן גביר.",
+  "frames": {
+   "left": "",
+   "right": "השימוש ברימוני ההלם הוצג כבלתי מידתי ומסוכן במהלך הפגנות ימין. ח\"כ בן גביר טען כי נפצעו 193 בני אדם בשלושה שבועות, תוך ציון פציעות קשות כמו פגיעת עין וכוויות."
+  },
+  "sources": [
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404326",
+    "published": "2026-12-31T12:11:23+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004636/",
+    "published": "2026-12-31T12:21:51+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148908",
+    "published": "2026-12-31T12:15:49+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/ben-gvir-demands-court-ban-stun-grenades",
+    "published": "2026-12-31T11:08:31+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-central-cities-open-shelters-iran-tensions",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-central-cities-open-shelters-iran-tensions.html",
+  "title": "עיריות במרכז פתחו מקלטים בעקבות דיווחים על מתחים באזור",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "כרמל שאמה הכהן",
+   "רמת גן",
+   "הרצליה",
+   "פיקוד העורף",
+   "איראן",
+   "ארצות הברית"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "מספר ערים במרכז הארץ, ביניהן רמת גן וההרצליה, החליטו לפתוח מקלטים ציבוריים. ההודעה הגיעה על רקע דיווחים על מתיחות אזורית. פיקוד העורף ציין כי לא ניתנה הנחיה חדשה וכי המקלטים נפתחו כצעד היערכות מקומי.",
+  "frames": {
+   "left": "",
+   "right": "העיריות פתחו את המקלטים על רקע דיווחים על מתיחות אזורית. ראש העיר רמת גן, כרמל שאמה הכהן ציין כי ישנם 'סימנים גלויים' שמחייבים היערכות."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/cities-open-shelters-possible-iran-strike",
+    "published": "2026-12-31T09:47:18+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/ryeofcqmqx",
+    "published": "2026-12-31T09:11:51+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968794",
+    "published": "2026-12-31T08:51:41+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/ramat-gan-herzliya-shelters-iran-alert",
+    "published": "2026-12-31T09:54:44+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020603-אחרי-פתיחת-המקלטים-פיקוד-העורף-בעדכון",
+    "published": "2026-12-31T10:13:24+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-iron-dome-upgrade-tensions-iran",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-iron-dome-upgrade-tensions-iran.html",
+  "title": "ניסוי מוצלח במערכת 'כיפת ברזל'",
+  "tag": "ביטחון · טכנולוגיה צבאית",
+  "entities": [
+   "כיפת ברזל",
+   "איראן",
+   "מנהלת חומה",
+   "רפאל",
+   "ישראל",
+   "דני גולד"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 3,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "'מנהלת חומה' במשרד הביטחון וחברת רפאל השלימו ניסוי מוצלח במערכת ההגנה האווירית 'כיפת ברזל', שכלל תרחישים המדמים איומי רקטות, טילי שיוט וכטב\"מים. הניסוי נועד לבחון יכולות חדשות ולשלב לקחים שהופקו.",
+  "frames": {
+   "left": "הדיווחים מציינים כי הניסוי מתקיים על רקע התפתחויות ביטחוניות אפשריות (Haaretz English).",
+   "right": "הימין מדגיש כי הניסוי מתבצע בזמן מתיחות שיא במערכת הביטחון מחשש להסתלקות הזירה עם איראן, וכי המערך מהווה נדבך מרכזי בהגנה האווירית הרב-שכבתי של ישראל (כיכר השבת, ישראל היום)."
+  },
+  "sources": [
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFJXUmdnRjdBMUJxcHI4Yk44VldLM2ZFSEw3Q2NLWk9VaklrbVYwQmtYeFREbE56MWRwQ3Yxdnp4em5XcTNTb0ZQVlhESF93eXh3SVpBbVQ1aWVCNGNYTXJad2tOVGVhMEFEUC1kSVp0eWQ3dW54V05JYl9La2FoajNtdGpBQzNDZ2pWaHVLVkVPamlrMmg3d1RWNDYxRWs?oc=5",
+    "published": "2026-12-31T09:13:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716099/",
+    "published": "2026-12-31T09:00:07+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNaWlRMG1kNXl5ZmNlNmNXWmxyVnRhQjl6dmI1cUowWElPa0xKakVlcGdaOG85eXR1eURJWjVHbzg4eFVxUW9iVnkyUnE5N2lfa0lvZmFwdjVlVWtzbUlMQ3hXWFFrWUZ6dkJnQzZiWGZ3aks3THZBRFNYQWNZeTZkbTB0WXdNZWhLV1JyVTRFVHZfc0FxZ1d2RnRxaUQ3dFJSZlAzU2pFVmFkNTI0TndoUFBQNUhUUkdHWVJKM0xJeGJaeWRwLWNvQkxDNEVrNV9pUllFckZUY3VXMm10LUJDeXNqNUpaYjB3UzdldWJxb1pPN0NkNFVqWlFjV2tXaWFfb3RZbDU3eHhuNXR0N3ZjNV9FOGhvMW5oUklUNUFR?oc=5",
+    "published": "2026-12-31T10:05:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/iron-dome-capabilities-upgrade-war-lessons",
+    "published": "2026-12-31T09:00:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bkj00jymgql",
+    "published": "2026-12-31T08:57:36+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/iron-dome-interception-upgrade-iran-tension",
+    "published": "2026-12-31T09:05:54+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22181536",
+    "published": "2026-12-31T08:55:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-iran-warns-us-strikes-trump-considers",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-iran-warns-us-strikes-trump-considers.html",
+  "title": "איראן מזהירה מפני תקיפה אפשרית של ארה\"ב; טראמפ שוקל צעדים חדשים",
+  "tag": "ביטחון · המזרח התיכון",
+  "entities": [
+   "עבאס אראצ'י",
+   "טראמפ",
+   "ישראל",
+   "ארה\"ב",
+   "טהרן",
+   "מצר הורמוז"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 4,
+   "center": 2,
+   "right": 2
+  },
+  "summary": "שר החוץ האיראני, עבאס אראצ'י, הצהיר על מוכנות למלחמה בעקבות דיווחים שארה\"ב בוחנת צעדים צבאיים חדשים נגד איראן. ספינות מלחמה אמריקניות שבדרך למזרח התיכון מעוררות דריכות בישראל, אך עדיין אין תגבורת משמעותית באזור.",
+  "frames": {
+   "left": "מקורות השמאל מדגישים את האיום הצבאי הגובר מצד ארה\"ב ואיראן ומתייחסים לדיווחים על דיון בממשל טראמפ לגבי חידוש תקיפות באיראן. חלקם מזכירים אירוע קודם של פגיעה בילדים במהלך תקיפה אמריקאית-ישראלית.",
+   "right": "מקורות הימין מתמקדים בהצהרת שר החוץ האיראני על מוכנות למלחמה ומציגים זאת כאיום ישיר לישראל. הם מציינים את ההיערכות הצבאית של ארה\"ב ואת המתיחות הגואה בין וושינגטון לטהרן."
+  },
+  "sources": [
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+    "published": "2026-12-31T12:18:57+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-loaded-locked-trump-reportedly-mulls-new-strikes",
+    "published": "2026-12-31T12:05:27+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+    "published": "2026-12-31T11:43:09+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716122/",
+    "published": "2026-12-31T10:11:47+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pVEE2VGxlVlRreVJtWGJDcnc0Z0lWWmRhTXFvNF9zVXA0YU1NQTNzeUpXTldYNjFaMTAyeE9pM3RuOVNUWGw3bkNKRTlKckdTYUdQSU1wV2pJMDRMUGJrcThobHNWcjhpZGYtNFlfdlFwQQ?oc=5",
+    "published": "2026-12-31T10:08:43+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1m111qxg7l",
+    "published": "2026-12-31T09:18:42+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148905",
+    "published": "2026-12-31T12:10:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020584-איום-נוסף-על-ישראל-אנחנו-מוכנים-למלחמה",
+    "published": "2026-12-31T08:11:05+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-31-three-brigade-commanders-investigated-gaza",
   "date": "2026-12-31",
   "url": "https://pozitsia.co.il/story/2026-12-31-three-brigade-commanders-investigated-gaza.html",
@@ -15,9 +271,9 @@
   ],
   "disagreement": 0,
   "coverage": {
-   "left": 2,
-   "center": 3,
-   "right": 2
+   "left": 4,
+   "center": 4,
+   "right": 3
   },
   "summary": "שלושה קצינים ששירתו כמפקדי גדודים ברצועת עזה במהלך המלחמה נמצאים בחקירה בחשד למעורבות ב\"נוהל יתוש\", שבו לפי החשד נשלחו פלסטינים בלתי מעורבים לסרוק מבנים לפני כניסת הכוחות. דובר צה\"ל מסר שלפי פקודות צה\"ל אין לעשות שימוש באזרחים כמגנים אנושיים.",
   "frames": {
@@ -66,6 +322,30 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020563-באישור-הפצר-שלושה-מגדים-שנלחמו-בעזה",
     "published": "2026-12-31T05:39:39+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/idf-battalion-commanders-questioned-mosquito-protocol-gaza",
+    "published": "2026-12-31T10:58:50+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUElqc1lMam1UZzJ1bUFpa2RJUHdkdWxDTDFUV3VCZDRTTWM4MS1rSzRFVEpwX3BSNTROV1pEQmNiVjJBNEhXOFVmRVY2QmQ4RUxKYnpnaDV4TDdCUG1Gdmd5aW80aDJGRGdOclU0M2pvc044N012NlVmck5wZFc4S1VCZWh1WHkzOUVQWndJUWF2Nk5tX25FcTEzNzBYdlFoTHYwdC1RWVhCaTZ6X0lWa1hpS2cyWFpfWUpUdzVvODR2aVdldzA2TzUyY19COXhSdlFIMThUWEJrR0RXYThB",
+    "published": "2026-12-31T12:18:04+00:00"
+   },
+   {
+    "outlet": "hamakom",
+    "lean": "left",
+    "link": "https://www.ha-makom.co.il/idf-commanders-investigated-human-shields/",
+    "published": "2026-12-31T10:10:49+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWHNJYlp0T2Nqb2ZlNkZuZkJHci0xbENqNHNRNnpLcGtKQnFpcmhFSVZLXzVVSEtFMU91RUxzV1dFS19OT0F0UWxMSHRkT2RnOGRlTUpOSEVMOFRBN3JyTWRFdG11Q0hUVFZONFR5Qnpad1BteDNOSWZzbDhYc3dURkhSWFpKSkhnN0ZYNVl3cDdBZXFkVXRZYVFGUVo4YWJ4eHFhU2JrVFJnTmF4TXY0Z1o4UGtzQUd4SUNMRFFmcUV4dFlTbXVyTjhPc0Z2RkRTajJoRXUtWkI3aU10OVZVQ0lFeGdBdnpxQ2tSOGRNa0diaWYycDFWTVVob1BjTjBheWJ1ZWF4TEp6OEN6dm9ldm1veE13cXFmcW1Z",
+    "published": "2026-12-31T06:31:00+00:00"
    }
   ]
  },
@@ -86,8 +366,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 5
+   "center": 2,
+   "right": 7
   },
   "summary": "צה\"ל פרסם סיכום פעילותו לשנת 2026, הכולל אפס שיגורים מרצועת עזה, יותר מ-10,800 תקיפות באיראן ו-11,700 מטרות שהותקפו בצפון. הושמדו כ-153 ק\"מ של מנהרות בעזה.",
   "frames": {
@@ -130,6 +410,88 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/702083",
     "published": "2026-12-31T04:16:19+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-releases-annual-operational-summary-for-2026",
+    "published": "2026-12-31T09:33:57+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nUHJkY1drQ1QyM3VsaHFHT0VLTUdDMHBBeHl2cWxaTG85Yk1GMXJkSXdKbFBSTVNPcS12dmk5ekk4R1V1ZHZ5MEdpVVhPS1Y4ZWIzVk9UdnI4RzktZnM5ejhwR3cxN2lO",
+    "published": "2026-12-31T02:01:00+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMEFxbVctaTdfcWRFZXlOaHNWVF9kLWQwV0QxdWJValZRb1E4WTM1OW1ZWEEwY1hTVjVDTmMzcVdlelVna1EtZ2dpbFJaNVZtZkpuc3pJUVBqWDJNMWkzVTVJTkt1d19yMWZjMFRfYV93VDh1OHEwY3pjWld4WlFNNWhJQkpNZHRKSk1MQkFqN3dXTFE4a2tFMXotcERKQkx0TVNGLS03b0IzMXgxOGZGX3Z5VUlzdHpoQTFmRWlkdWE5UkQ1N1I4bVNYZ0JldDlxYTZ4bjhCaEY1ZzYycWZJM09mdksyN3c",
+    "published": "2026-12-31T04:33:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-idf-strikes-bus-lebanon-hezbollah",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-idf-strikes-bus-lebanon-hezbollah.html",
+  "title": "צה\"ל תקף אוטובוס בלבנון – טענה: משלוח אמצעי לחימה לחיזבאללה",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "צה\"ל",
+   "לבנון",
+   "טריפולי",
+   "חיזבאללה",
+   "סוריה",
+   "צבא לבנון"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 2
+  },
+  "summary": "צה\"ל תקף אוטובוס באזור טריפולי, צפון לבנון. לפי דובר צה\"ל וכתבות מימין, האוטובוס היה אמור להעביר אמצעי לחימה לחיזבאללה. צבא לבנון מסר שבדיקה ראשונית לא מצא כלי נשק או תחמושת באוטובוס.",
+  "frames": {
+   "left": "מקורות לבנוניים טוענים כי האוטובוס שנפגע היה בעל לוחית רישוי סורית. שני אזרחים סורים ברחו מהאוטובוס לפני התקיפה, נעצרו ונלקחו לחקירה.",
+   "right": "התקיפה בוצעה בצפון לבנון. צה\"ל השמיד משלוח נשק שיועד לחיזבאללה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c760-def8-a1aa-ff732edc0000",
+    "published": "2026-12-30T14:34:59+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-strikes-hezbollah-weapons-shipment-tripoli",
+    "published": "2026-12-30T15:20:27+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UejBZYk5SMmtvZjRmQnAteXFVTmREOXVkbDJSRVJyVXBEdml1Mi1yRlUzUnR0bXNSOWh0eUpTaDRtN1REenVkMnQxY1dyNUNubEZZakd0OWdyWXA2c2FCU29RMlFaVVU?oc=5",
+    "published": "2026-12-30T15:10:29+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13RURoQWF4SWNURlA0Nm5fSm9YYjhhYTlIVkRFOWNXMHJDVXIzQVZwbF9LRm5jX0dQSGdWdTJzemExX3EzS2xIWVczSWRwMVN4MGpFN2lhaklFcGhVVWs3STFvVTFselZOUkpKQ0RUb2s?oc=5",
+    "published": "2026-12-30T14:33:02+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nRk5STzVaZU5VMFJtb0VrSG9vaW9tTnZrVFRZdzhJS1ZIZ1k5QjRrRmlaaWdxdG9zbEpGelR2ZXY5eUFwaGRGcHJ4dw?oc=5",
+    "published": "2026-12-30T14:50:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94eVlOZ1JTWXFNZzhWcER2cW1KejdNQncwZGhIbFhNVTkzOFFDVHQ0bThMOUZpN3hUV216OUEwVXI2TlpTQUp6a2xMdFhEd3Y2M2h1NzB4Sk9mWkVqWl95c3ZHQkQtLVBjVEFpdQ?oc=5",
+    "published": "2026-12-30T12:45:14+00:00"
    }
   ]
  },
@@ -149,8 +511,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
-   "right": 1
+   "center": 4,
+   "right": 3
   },
   "summary": "שר החוץ יאיר לפיד הורה להחזיר את השגריר יוסי שלי להתייעצות, ולבחון את המשך תפקידו. שלי לא היה מעורב בארגון הנסיעה של שר החוץ לאמירויות לפני כשבועיים.",
   "frames": {
@@ -175,6 +537,36 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52M3p6dzlFd1pPMHlfQ3VWSERrNUlUYUJERjhLOXVpRDZ4cTdNTWFsUTJpV2RwN2N6YlMzYWlLYjBXcTB0eko0UWRkYw?oc=5",
     "published": "2026-12-30T13:00:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403990",
+    "published": "2026-12-30T13:00:54+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fZVUxa0V0bVBLaTJCMm5ESmtoaE4wcEhvNHBINzNDMEd5X3VHdUF1U01QTjY5LUlnT2FiR3paNUd6MktYWkh3TGl3TVNiN1c2NHcxdWVqQlVJRFlQUGdScXR3",
+    "published": "2026-12-30T18:43:15+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/r1ekr00ggmg",
+    "published": "2026-12-30T12:55:46+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22176126",
+    "published": "2026-12-30T13:07:23+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/lapid-recalls-israels-uae-envoy-weighs-his-future-in-post",
+    "published": "2026-12-30T13:59:14+00:00"
    }
   ]
  },
@@ -239,9 +631,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
-   "center": 3,
-   "right": 6
+   "left": 2,
+   "center": 5,
+   "right": 9
   },
   "summary": "נשיא ארצות הברית דונלד טראמפ כינס דיון עם בכירי ממשלו בנושא איראן. הדיווחים מגיעים ברקע המתיחות הגוברת בין ארה\"ב לאיראן.",
   "frames": {
@@ -308,6 +700,42 @@
     "lean": "right",
     "link": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago",
     "published": "2026-12-30T23:45:09+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702095",
+    "published": "2026-12-31T06:49:21+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/world-news/trump-convenes-advisers-on-iran",
+    "published": "2026-12-30T20:27:41+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQzdsMGdwYjBMUkNSVEdiR0xuUE9uLWJFWHRtWEtIY29uLTZXcGlicldKNlUtZE9LTUZlTzR3eUhjUk9IMll1cDZfZld6YmlXcUZDcFV0OUFWdjNKck56cU1IcHR3UmJwblkzNVJTam5FNlE2WWEtemJMMzN1VmdmbWRkMVNjXy1PMnBPVXJIRDlQOTFTUkNadXBpZVFNSXFnVEtiekFnMl8yQW1RYzJPaUVYS0pVNDRWWm0tQXZ6RTdaVDk5VDVSN29BLU9aXzhMTzJ2a1RzTjNYSV9uaGlYZ2xSSWVKREJOc3VjcTVoYmk5SzNxMzBwOG5Qcmc4QTQ",
+    "published": "2026-12-31T04:50:00+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+    "published": "2026-12-31T02:29:02+00:00"
+   },
+   {
+    "outlet": "ih_en",
+    "lean": "right",
+    "link": "https://www.israelhayom.com/2026/12/30/israel-on-alert-as-trump-weighs-fresh-strikes-on-iran/",
+    "published": "2026-12-30T21:28:16+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55Wkxpck5vcmtRNkl5TWtFUGctQ0RiUklhS0MtY0VxV2tWQld6Yzg2OEdvTkRHMEMzem9mWVhxR2RKVWZubWV2NmpqYzNBNlUtWEpYZW1YYVpyc0RYWDhZOEJKMjN3bjA",
+    "published": "2026-12-31T01:35:10+00:00"
    }
   ]
  },
@@ -374,8 +802,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 3,
-   "right": 6
+   "center": 4,
+   "right": 7
   },
   "summary": "צה\"ל תקף והשמיד פיר תת-קרקעי של חיזבאללה בדרום לבנון, שהוקם בסמוך למסגד.",
   "frames": {
@@ -448,6 +876,18 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-shell-and-open-fire-two-southern-lebanese-towns",
     "published": "2026-12-29T13:37:17+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWY0OFQ3Z1VXc2FrRnJ5aXpaWDVNYmIwMEl4NTA5Y1ctVW9aMlI5RGl1eE8xeHFvQ1dzV042YTE1S1Ftd3RrTm1mM3JNMC1JQW5ENGFPZHBfQ1pETEhVZ2plZEFwVkFDaVlSQlByVmpmWGRJRF82bmJjazAxUnJOZE40UC1JMXZ4UG1pVzJPQ0ZkdDdLQUYxd05yWQ",
+    "published": "2026-12-31T06:39:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020514-צהל-תקף-באופן-חריג-בצפון-לבנון",
+    "published": "2026-12-30T15:01:00+00:00"
    }
   ]
  },
@@ -467,7 +907,7 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
    "right": 7
   },
@@ -542,6 +982,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UZF9LWWV0TDFPanlVYUJVVWNqUERDWmpkQmR6QWV2SDJNdGU2dGVQLUJWb0RIS3lvSlkyWXdzTHpWSnF6NkNtSHhmOA",
     "published": "2026-12-30T19:49:00+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-they-have-neutralised-863-houthi-fighters",
+    "published": "2026-12-29T17:27:09+00:00"
    }
   ]
  },
@@ -563,7 +1009,7 @@
   "coverage": {
    "left": 0,
    "center": 3,
-   "right": 3
+   "right": 4
   },
   "summary": "פיקוד העורף נערך לתרחיש שבו איראן תפתח נשק כימי, במסגרת עבודת מטה הכוללת גופים רלוונטיים ומוסדות חינוך. לפי הערכת המודיעין אין איום כימי מיידי על ישראל אך צה\"ל מגבש תוכנית להגנה על האזרחים למקרה של שימוש בנשק כימי.",
   "frames": {
@@ -606,6 +1052,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92dThETFlQUXFFbF9XNFBzV05HQ0ppZkNISk1Ybkd2OGtMeFo2UG5ObXNjR1lvR3h5VzMyMjBmQS1sTC02dmNiUzVfU09UZnpHbVE2X1ZGNE1VNXJpdTQxdXgtbUZoM2FuNWFXbFNKR1Q",
     "published": "2026-12-30T18:07:46+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/home-front-command-no-need-open-shelters",
+    "published": "2026-12-31T12:07:48+00:00"
    }
   ]
  },
@@ -627,7 +1079,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 4
   },
   "summary": "ראש הממשלה גדי איזנקוט הודיע בביקור במשרד לביטחון הפנים כי יציג בתוך 140 יום תפיסת ביטחון לאומי חדשה, שבה יינתן משקל משמעותי לביטחון הפנים. הוא התחייב להשקיע תקציבים במאבק בפשיעה בחברה הערבית והדגיש את חשיבות הממלכתיות בגופי הביטחון.",
   "frames": {
@@ -670,6 +1122,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020532-לקראת-הפגנות-הימין-איזנקוט-ביקר-במשרד",
     "published": "2026-12-30T16:46:53+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2797727/",
+    "published": "2026-12-30T16:48:32+00:00"
    }
   ]
  },
@@ -855,7 +1313,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 6
+   "right": 7
   },
   "summary": "שלושה שבועות לאחר ניסיון חדירה לשטח ישראל, החזירה ישראל את גופותיהם של שישה מחבלים לסוריה. ההחלטה התקבלה על ידי ראש הממשלה ויכולה להוות מחווה לקראת פתיחת שיחות בין ישראל לסוריה לבקשת הנשיא טראמפ.",
   "frames": {
@@ -910,6 +1368,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-hands-over-bodies-of-six-terrorists-eliminated-in-southern-syria",
     "published": "2026-12-30T18:21:49+00:00"
+   },
+   {
+    "outlet": "kolyehudi",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxQcDgzU0NiTklCRWY1a0dBSnRkY3NtMlhnTlg3NFJhenFENFdGZFN3YkdaaURNcFZiN3JFRDJYNDlSUHJMb0NtckN2YzItZ1E5OEhTakRrQ3FoVElvUnNFeEo1UWtxV1FtZEZ5Z0t1LXBqbHFBREk4SU5lUkw5d01IdjYxRWg4OVU4WXFVUXhUN3U2ajdJYVZDeDRlM3Y4eDB0SFdZM0FzQTZmcFJCNHlEclJCc3F4V1RqQkRieS1CYzhCUlpVVVMwdTZNTWtISWZ2U1lCUTRtYXZOLWs0RzkteE5HZ1phOFQ4cTFWNjBWVHhmTjliRy1CSjZMRnVEbmR4VUtWU0U2MmhxVHNvV1g0cmNMRVRpaTZXblBnUjJXY3FRNS1tS19EZnR4bk9HbVliUHV4dWtMc25saDdFOVJKTEc3aGtCUERWWkNLZXJQT2RoZURnSlQxaGZpdF9iQzdWWFFCR1ZfYUQtUDJhY2dkTDNKQ2YtVXEzVi1ILWFhTnJQUjJxdFRCNkJzU1RZRGRTR2w5T2xjMWdsTVpNUkR1aEJoOEkxN1JCNVREdkFBeURCRnE2Nkk1bVJnV3I2MEJ2TnlfSEJqZWxfOFNHckZOa2hldnIzVWZxeVhHc09VeVpZeEctQi1Xd3ZSV0FWYlVtX0tHNmF0aDNuZzlHZzk5dS0zT3RhemJZVFNUUFkwS25jLVJaTGFSVTlkMnUxdE03",
+    "published": "2026-12-29T09:06:00+00:00"
    }
   ]
  },
@@ -930,7 +1394,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 3
   },
   "summary": "ההרשימה המשותפת הגישה תלונה לפיפא בעקבות קריאות גזעניות והנפה של דמות ראש חזיר עטויה בכאפיה במהלך משחק בין ביתר ירושלים לבני סכנין. ההתאחדות לכדורגל בישראל הגיבה בהודעה נגדית, תוך ציון מחויבות למאבק בגילויי גזענות.",
@@ -974,6 +1438,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/702080",
     "published": "2026-12-31T03:09:27+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNM0liOTJGSG5hWmFfNTVrc2R5dXFXbExlaE1IQXBLNkdJZHRJbFEzM01CNHFUX1d6czJjbU0wUldDWGl0dnZrYVJMUklmRlBBdGM5enFuRjR4RnhubFVDcnF3",
+    "published": "2026-12-31T11:02:07+00:00"
    }
   ]
  },
@@ -1122,7 +1592,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 5,
+   "center": 6,
    "right": 10
   },
   "summary": "התובע הכללי באיחוד האמירויות הורה להעמיד לדין את הומאם אל־הומאמי, טייס משנה של טיסת פליי דובאי מדובאי לתל אביב, בגין ניסיון פיגוע התאבדות, חטיפת מטוס וניסיון רצח. הטייס הודה בחקירתו כי תכנן לרסק את המטוס בנמל התעופה בן־גוריון.",
@@ -1226,6 +1696,12 @@
     "lean": "right",
     "link": "https://nypost.com/2026/12/30/world-news/flydubai-pilot-who-hijacked-israeli-flight-made-video-praising-al-qaeda-before-attack-uae-says/",
     "published": "2026-12-31T01:43:51+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRDZBZ3pQRERTX05Vc3NtNXRqNFBiOHNkcF9JczFKYl9Vc0VYRjVJZFZITVpoOVpqRlh5VGhhNWgtQkZSQ2JjY2VIMTNEVjhfa0dVX2ZCNGVSbmtpQVpDRm9wdnpwWjdPS0c3ZWVJTktEZU9xdlZfUXlTcG5pRXdoYllxUVRyUWtidDFGeXpXWVI3NS12ZGRKWDNORzhCRmpXQXFCS2dsN2pFOVB5ZnltR04tS0tKZ2JROFl0OFZrTlFpbG9vc3Z6aTg5OEpLYlhwQVFOSlhSS1Z3aVBieU1kSHNyUUhtbmM4MS1GZjlNbGRuQjhBSmZsU2JOYw",
+    "published": "2026-12-31T06:04:31+00:00"
    }
   ]
  },

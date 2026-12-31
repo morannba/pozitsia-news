@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 29,
-    "c": 42,
-    "r": 29,
+    "l": 36,
+    "c": 37,
+    "r": 27,
     "count": {
-      "left": 2,
-      "center": 3,
-      "right": 2
+      "left": 4,
+      "center": 4,
+      "right": 3
     }
   },
   "image": {
@@ -112,6 +112,50 @@
       "link": "https://www.srugim.co.il/101020563-באישור-הפצר-שלושה-מגדים-שנלחמו-בעזה",
       "author": "חדשות סרוגים",
       "published": "2026-12-31T05:39:39+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "אחרי שנלחמו בעזה - הם בחדר החקירות: 3 מג\"דים נחקרו באזהרה על \"נוהל יתוש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/idf-battalion-commanders-questioned-mosquito-protocol-gaza",
+      "author": "",
+      "published": "2026-12-31T10:58:50+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "שלושה מפקדי צה\"ל נחקרו בחשד לשימוש בפלסטינים כמגן אנושי בעזה – דיווח",
+      "title_orig": "Three IDF commanders questioned over alleged use of Palestinians as human shields in Gaza - report",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUElqc1lMam1UZzJ1bUFpa2RJUHdkdWxDTDFUV3VCZDRTTWM4MS1rSzRFVEpwX3BSNTROV1pEQmNiVjJBNEhXOFVmRVY2QmQ4RUxKYnpnaDV4TDdCUG1Gdmd5aW80aDJGRGdOclU0M2pvc044N012NlVmck5wZFc4S1VCZWh1WHkzOUVQWndJUWF2Nk5tX25FcTEzNzBYdlFoTHYwdC1RWVhCaTZ6X0lWa1hpS2cyWFpfWUpUdzVvODR2aVdldzA2TzUyY19COXhSdlFIMThUWEJrR0RXYThB",
+      "author": "",
+      "published": "2026-12-31T12:18:04+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "hamakom",
+      "title": "אחרי שנה וחצי של חשיפות: שלושה מג״דים נחקרו באזהרה במצ״ח בחשד לשימוש במגנים אנושיים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ha-makom.co.il/idf-commanders-investigated-human-shields/",
+      "author": "",
+      "published": "2026-12-31T10:10:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "שלושה מפקדי צה\"ל בבחינה בעקבות שימוש בפלסטינים כמגני פנים בעזה",
+      "title_orig": "Three IDF commanders probed over use of Palestinians as human shields in Gaza",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOWHNJYlp0T2Nqb2ZlNkZuZkJHci0xbENqNHNRNnpLcGtKQnFpcmhFSVZLXzVVSEtFMU91RUxzV1dFS19OT0F0UWxMSHRkT2RnOGRlTUpOSEVMOFRBN3JyTWRFdG11Q0hUVFZONFR5Qnpad1BteDNOSWZzbDhYc3dURkhSWFpKSkhnN0ZYNVl3cDdBZXFkVXRZYVFGUVo4YWJ4eHFhU2JrVFJnTmF4TXY0Z1o4UGtzQUd4SUNMRFFmcUV4dFlTbXVyTjhPc0Z2RkRTajJoRXUtWkI3aU10OVZVQ0lFeGdBdnpxQ2tSOGRNa0diaWYycDFWTVVob1BjTjBheWJ1ZWF4TEp6OEN6dm9ldm1veE13cXFmcW1Z",
+      "author": "",
+      "published": "2026-12-31T06:31:00+00:00",
       "angle": "",
       "kind": "news"
     }
@@ -205,5 +249,7 @@
         "diff": "הארץ מציג אישור שניתן לפני חודשים רבים; i24NEWS מציג אישור שניתן היום."
       }
     ]
-  }
+  },
+  "updated_at": "2026-12-31T14:40",
+  "backfilled_at": "2026-12-31T14:40"
 }

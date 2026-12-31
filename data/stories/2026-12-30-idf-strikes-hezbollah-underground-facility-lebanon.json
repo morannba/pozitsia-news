@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 18,
-    "c": 27,
-    "r": 55,
+    "l": 15,
+    "c": 31,
+    "r": 54,
     "count": {
       "left": 2,
-      "center": 3,
-      "right": 6
+      "center": 4,
+      "right": 7
     }
   },
   "image": {
@@ -158,6 +158,28 @@
       "published": "2026-12-29T13:37:17+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "thenational",
+      "title": "ישראל תקפה בצורה נדירה בדרום לבנון",
+      "title_orig": "Israel launches rare strike on northern Lebanon",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWY0OFQ3Z1VXc2FrRnJ5aXpaWDVNYmIwMEl4NTA5Y1ctVW9aMlI5RGl1eE8xeHFvQ1dzV042YTE1S1Ftd3RrTm1mM3JNMC1JQW5ENGFPZHBfQ1pETEhVZ2plZEFwVkFDaVlSQlByVmpmWGRJRF82bmJjazAxUnJOZE40UC1JMXZ4UG1pVzJPQ0ZkdDdLQUYxd05yWQ",
+      "author": "",
+      "published": "2026-12-31T06:39:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "צה\"ל בתקיפה חריגה בצפון לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020514-צהל-תקף-באופן-חריג-בצפון-לבנון",
+      "author": "",
+      "published": "2026-12-30T15:01:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -175,6 +197,6 @@
   },
   "published_at": "2026-12-31T06:51",
   "auto": true,
-  "updated_at": "2026-12-31T10:39",
-  "backfilled_at": "2026-12-31T10:39"
+  "updated_at": "2026-12-31T14:40",
+  "backfilled_at": "2026-12-31T14:40"
 }

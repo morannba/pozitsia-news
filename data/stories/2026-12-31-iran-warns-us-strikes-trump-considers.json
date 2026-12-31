@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-31-iran-warns-us-strikes-trump-considers",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2026-12-31T14:43",
+  "title": "איראן מזהירה מפני תקיפה אפשרית של ארה\"ב; טראמפ שוקל צעדים חדשים",
+  "tag": "ביטחון · המזרח התיכון",
+  "arena": "איראן",
+  "summary_center": "שר החוץ האיראני, עבאס אראצ'י, הצהיר על מוכנות למלחמה בעקבות דיווחים שארה\"ב בוחנת צעדים צבאיים חדשים נגד איראן. ספינות מלחמה אמריקניות שבדרך למזרח התיכון מעוררות דריכות בישראל, אך עדיין אין תגבורת משמעותית באזור.",
+  "summary_left": "מקורות השמאל מדגישים את האיום הצבאי הגובר מצד ארה\"ב ואיראן ומתייחסים לדיווחים על דיון בממשל טראמפ לגבי חידוש תקיפות באיראן. חלקם מזכירים אירוע קודם של פגיעה בילדים במהלך תקיפה אמריקאית-ישראלית.",
+  "summary_right": "מקורות הימין מתמקדים בהצהרת שר החוץ האיראני על מוכנות למלחמה ומציגים זאת כאיום ישיר לישראל. הם מציינים את ההיערכות הצבאית של ארה\"ב ואת המתיחות הגואה בין וושינגטון לטהרן.",
+  "summary_center_frame": "מקורות המרכז מדווחים על המתיחות בין ארה\"ב לאיראן ועל האפשרות לחידוש הלחימה, תוך ציון תיאום בין ישראל לארה\"ב. הם מציינים את ההצהרות של שר החוץ האיראני כאיום.",
+  "common": "כל המקורות מדווחים על הצהרת השר האיראני עבאס אראצ'י לפיה איראן מוכנה למלחמה, ועל כך שארה\"ב בוחנת צעדים צבאיים חדשים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "עבאס אראצ'י",
+    "טראמפ",
+    "ישראל",
+    "ארה\"ב",
+    "טהרן",
+    "מצר הורמוז"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 50,
+    "c": 25,
+    "r": 25,
+    "count": {
+      "left": 4,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+    "credit": "New York Times",
+    "credit_link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
+  },
+  "sources": [
+    {
+      "source": "nyt",
+      "title": "איראן: 'מוכנים למלחמה', בזמן שארה\"ב שוקלת תקיפות",
+      "title_orig": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+      "lang": "en",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+      "author": "Yeganeh Torbati and Sanam Mahoozi",
+      "published": "2026-12-31T12:18:57+00:00",
+      "angle": "דיווח על הצהרת השר האיראני כמענה לדיונים בארה\"ב.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "ארה\"ב שוקלת תקיפות חדשות באיראן: טהראן מזהירה - 'מוכנים וטעינים'",
+      "title_orig": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-loaded-locked-trump-reportedly-mulls-new-strikes",
+      "author": "Alex MacDonald",
+      "published": "2026-12-31T12:05:27+00:00",
+      "angle": "הדגשת מוכנות איראן לתגובה צבאית.",
+      "kind": "live"
+    },
+    {
+      "source": "guardian",
+      "title": "איראן מזהירה: 'מוכנים לקרב' לאחר דיווחים על תקיפה אמריקנית רחבת היקף",
+      "title_orig": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "author": "Patrick Wintour Diplomatic editor",
+      "published": "2026-12-31T11:43:09+00:00",
+      "angle": "דיווח על הצהרת השר האיראני כחלק מהמתח הגובר בין ארה\"ב לאיראן.",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "ממשל טראמפ שוקל לחדש את התקיפות באיראן; ערקצ'י: \"מוכנים למלחמה יותר מאי פעם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716122/",
+      "author": "",
+      "published": "2026-12-31T10:11:47+00:00",
+      "angle": "דיווח על דיון בממשל טראמפ בנוגע לתקיפות באיראן וחקירת ריגול נגד עלי שמחאני.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דיווח: איראן גיבשה תוכניות למלחמה נוספת מול ארה\"ב וישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pVEE2VGxlVlRreVJtWGJDcnc0Z0lWWmRhTXFvNF9zVXA0YU1NQTNzeUpXTldYNjFaMTAyeE9pM3RuOVNUWGw3bkNKRTlKckdTYUdQSU1wV2pJMDRMUGJrcThobHNWcjhpZGYtNFlfdlFwQQ?oc=5",
+      "author": "",
+      "published": "2026-12-31T10:08:43+00:00",
+      "angle": "דיווח על תוכניות איראניות למלחמה נוספת.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "ספינות המלחמה שבדרך למזה\"ת - והאיום מטהרן: \"מוכנים למלחמה יותר מאי פעם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/r1m111qxg7l",
+      "author": "",
+      "published": "2026-12-31T09:18:42+00:00",
+      "angle": "התמקדות במתיחות בין וושינגטון לטהרן והאיום האיראני.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "שר החוץ האיראני: איראן ערוכה למלחמה יותר מאי פעם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148905",
+      "author": "",
+      "published": "2026-12-31T12:10:00+00:00",
+      "angle": "דיווח על הצהרת השר האיראני כחלק מהיערכות צבאית.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "איום נוסף על ישראל: \"אנחנו מוכנים למלחמה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020584-איום-נוסף-על-ישראל-אנחנו-מוכנים-למלחמה",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-31T08:11:05+00:00",
+      "angle": "דיווח על הצהרת השר האיראני כאיום ישיר לישראל.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T14:43",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-31T14:55",
+  "auto": true
+}

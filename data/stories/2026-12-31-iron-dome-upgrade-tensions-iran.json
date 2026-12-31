@@ -1,0 +1,134 @@
+{
+  "id": "2026-12-31-iron-dome-upgrade-tensions-iran",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2026-12-31T14:47",
+  "title": "ניסוי מוצלח במערכת 'כיפת ברזל'",
+  "tag": "ביטחון · טכנולוגיה צבאית",
+  "arena": "איראן",
+  "summary_center": "'מנהלת חומה' במשרד הביטחון וחברת רפאל השלימו ניסוי מוצלח במערכת ההגנה האווירית 'כיפת ברזל', שכלל תרחישים המדמים איומי רקטות, טילי שיוט וכטב\"מים. הניסוי נועד לבחון יכולות חדשות ולשלב לקחים שהופקו.",
+  "summary_left": "הדיווחים מציינים כי הניסוי מתקיים על רקע התפתחויות ביטחוניות אפשריות (Haaretz English).",
+  "summary_right": "הימין מדגיש כי הניסוי מתבצע בזמן מתיחות שיא במערכת הביטחון מחשש להסתלקות הזירה עם איראן, וכי המערך מהווה נדבך מרכזי בהגנה האווירית הרב-שכבתי של ישראל (כיכר השבת, ישראל היום).",
+  "summary_center_frame": "מקורות במרכז מציינים כי הניסוי משלב לקחי מלחמה ויכולות חדשות, ונועד לסייע ל'כיפת ברזל' להתמודד עם איומים נוספים (i24NEWS).",
+  "common": "כל המקורות מסכים שהניסוי הוא חלק מתהליך שדרוג מערכת 'כיפת הברזל'.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "כיפת ברזל",
+    "איראן",
+    "מנהלת חומה",
+    "רפאל",
+    "ישראל",
+    "דני גולד"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 43,
+    "c": 28,
+    "r": 29,
+    "count": {
+      "left": 3,
+      "center": 2,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2026/12/irondomb31122026-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/716099/"
+  },
+  "sources": [
+    {
+      "source": "themarker",
+      "title": "אחרי 10,000 יירוטים: משרד הביטחון דיווח על קפיצה ביכולות כיפת ברזל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFJXUmdnRjdBMUJxcHI4Yk44VldLM2ZFSEw3Q2NLWk9VaklrbVYwQmtYeFREbE56MWRwQ3Yxdnp4em5XcTNTb0ZQVlhESF93eXh3SVpBbVQ1aWVCNGNYTXJad2tOVGVhMEFEUC1kSVp0eWQ3dW54V05JYl9La2FoajNtdGpBQzNDZ2pWaHVLVkVPamlrMmg3d1RWNDYxRWs?oc=5",
+      "author": "",
+      "published": "2026-12-31T09:13:00+00:00",
+      "angle": "TheMarker מתמקדת בעליית היכולות של כיפת הברזל.",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "בעקבות לקחי המלחמה: הושלם בהצלחה ניסוי במערכת \"כיפת ברזל\" הכולל יכולות חדשות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716099/",
+      "author": "",
+      "published": "2026-12-31T09:00:07+00:00",
+      "angle": "דבר מדגיש את השילוב בין לקחים מהמלחמה וטכנולוגיות חדשות",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "משרד ההגנה הישראלי מדגיש שדרוגים למערכת 'כיפת ברזל' בזמן מתיחות עם איראן",
+      "title_orig": "Israel's Defense Ministry touts Iron Dome upgrades amid tensions with Iran",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNaWlRMG1kNXl5ZmNlNmNXWmxyVnRhQjl6dmI1cUowWElPa0xKakVlcGdaOG85eXR1eURJWjVHbzg4eFVxUW9iVnkyUnE5N2lfa0lvZmFwdjVlVWtzbUlMQ3hXWFFrWUZ6dkJnQzZiWGZ3aks3THZBRFNYQWNZeTZkbTB0WXdNZWhLV1JyVTRFVHZfc0FxZ1d2RnRxaUQ3dFJSZlAzU2pFVmFkNTI0TndoUFBQNUhUUkdHWVJKM0xJeGJaeWRwLWNvQkxDNEVrNV9pUllFckZUY3VXMm10LUJDeXNqNUpaYjB3UzdldWJxb1pPN0NkNFVqWlFjV2tXaWFfb3RZbDU3eHhuNXR0N3ZjNV9FOGhvMW5oUklUNUFR?oc=5",
+      "author": "",
+      "published": "2026-12-31T10:05:00+00:00",
+      "angle": "Haaretz English שמתייחסת למתיחות עם איראן כסיבה לניסוי.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "לקחי המלחמה הופקו: קפיצת מדרגה נוספת ביכולות של \"כיפת ברזל\" | צפו בניסוי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/iron-dome-capabilities-upgrade-war-lessons",
+      "author": "i24NEWS",
+      "published": "2026-12-31T09:00:00+00:00",
+      "angle": "i24NEWS מציג את הדיווח באופן עובדתי",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "בזמן כוננות למלחמה עם איראן: יכולות חדשות של כיפת ברזל נוסו בהצלחה | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bkj00jymgql",
+      "author": "",
+      "published": "2026-12-31T08:57:36+00:00",
+      "angle": "ynet מתייחסת לכוננות למלחמה עם איראן כרקע לניסוי.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "המתיחות הכבדה מול איראן: יכולות היירוט של כיפת ברזל שודרגו בענק | תיעוד וסיקור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/iron-dome-interception-upgrade-iran-tension",
+      "author": "כיכר השבת",
+      "published": "2026-12-31T09:05:54+00:00",
+      "angle": "כיכר השבת מדגישה את המתיחות מול אירן ואת החשיבות של מערכת ההגנה",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "על רקע האפשרות של חידוש הלחימה - נחשף השדרוג הדרמטי של \"כיפת ברזל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22181536",
+      "author": "לילך שובל",
+      "published": "2026-12-31T08:55:00+00:00",
+      "angle": "ישראל היום מתמקדת בשדרוג הדרמטי במערכת 'כיפת ברזל'.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T14:48",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "wrong",
+        "fixed": false,
+        "text": "'מנהלת חומה' במשרד הביטחון וחברת רפאל השלימו ניסוי מוצלח במערכת ההגנה האווירית 'כיפת ברזל', שכלל תרחישים המדמים איומי רקטות, טילי שיוט וכטב\"מים.",
+        "detail": "הכתבות לא מציינות שרפאל השתתפה בניסוי. הניסוי בוצע על ידי מנהלת חומה במשרד הביטחון."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-31T14:55",
+  "auto": true
+}

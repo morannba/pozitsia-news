@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 43,
+    "r": 57,
     "count": {
       "left": 0,
       "center": 3,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -103,6 +103,17 @@
       "published": "2026-12-30T18:07:46+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "פתיחת המקלטים לסופ\"ש: פיקוד העורף עושה סדר בבהלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/home-front-command-no-need-open-shelters",
+      "author": "",
+      "published": "2026-12-31T12:07:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +123,6 @@
   },
   "published_at": "2026-12-30T22:50",
   "auto": true,
-  "updated_at": "2026-12-31T06:40",
-  "backfilled_at": "2026-12-31T10:39"
+  "updated_at": "2026-12-31T14:41",
+  "backfilled_at": "2026-12-31T14:41"
 }

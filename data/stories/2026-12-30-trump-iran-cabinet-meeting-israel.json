@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 10,
-    "c": 30,
-    "r": 60,
+    "l": 12,
+    "c": 32,
+    "r": 56,
     "count": {
-      "left": 1,
-      "center": 3,
-      "right": 6
+      "left": 2,
+      "center": 5,
+      "right": 9
     }
   },
   "image": {
@@ -147,6 +147,72 @@
       "published": "2026-12-30T23:45:09+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "בכירי ארה\"ב נפגשו עם טראמפ בנושא תקיפות באיראן",
+      "title_orig": "Top US officials meet with Trump on Iran strikes",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/702095",
+      "author": "",
+      "published": "2026-12-31T06:49:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "חשש מהסלמה מול איראן: הנשיא טראמפ יכנס דיון חירום עם יועציו הבכירים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/world-news/trump-convenes-advisers-on-iran",
+      "author": "",
+      "published": "2026-12-30T20:27:41+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "דיווח: טראמפ שוקל פעולה צבאית נגד איראן בתוך ימים",
+      "title_orig": "'Considering a strike within days': Trump convenes senior administration officials on Iran, i24NEWS learns",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQzdsMGdwYjBMUkNSVEdiR0xuUE9uLWJFWHRtWEtIY29uLTZXcGlicldKNlUtZE9LTUZlTzR3eUhjUk9IMll1cDZfZld6YmlXcUZDcFV0OUFWdjNKck56cU1IcHR3UmJwblkzNVJTam5FNlE2WWEtemJMMzN1VmdmbWRkMVNjXy1PMnBPVXJIRDlQOTFTUkNadXBpZVFNSXFnVEtiekFnMl8yQW1RYzJPaUVYS0pVNDRWWm0tQXZ6RTdaVDk5VDVSN29BLU9aXzhMTzJ2a1RzTjNYSV9uaGlYZ2xSSWVKREJOc3VjcTVoYmk5SzNxMzBwOG5Qcmc4QTQ",
+      "author": "",
+      "published": "2026-12-31T04:50:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "דיווח: טראמפ שוקל תקיפות מחודשות נגד איראן",
+      "title_orig": "Trump reportedly mulling new attacks on Iran",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "author": "",
+      "published": "2026-12-31T02:29:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ih_en",
+      "title": "ישראל בהכונתיות: טראמפ שוקל תקיפה נוספת באיראן",
+      "title_orig": "Israel on alert as Trump weighs fresh strikes on Iran",
+      "lang": "en",
+      "link": "https://www.israelhayom.com/2026/12/30/israel-on-alert-as-trump-weighs-fresh-strikes-on-iran/",
+      "author": "",
+      "published": "2026-12-30T21:28:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "דיווח: טראמפ שוקל לחדש את התקיפות הנרחבות באיראן, צה\"ל בכוננות גבוהה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55Wkxpck5vcmtRNkl5TWtFUGctQ0RiUklhS0MtY0VxV2tWQld6Yzg2OEdvTkRHMEMzem9mWVhxR2RKVWZubWV2NmpqYzNBNlUtWEpYZW1YYVpyc0RYWDhZOEJKMjN3bjA",
+      "author": "",
+      "published": "2026-12-31T01:35:10+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -171,6 +237,6 @@
   },
   "published_at": "2026-12-31T06:51",
   "auto": true,
-  "updated_at": "2026-12-31T10:38",
-  "backfilled_at": "2026-12-31T10:38"
+  "updated_at": "2026-12-31T14:40",
+  "backfilled_at": "2026-12-31T14:40"
 }

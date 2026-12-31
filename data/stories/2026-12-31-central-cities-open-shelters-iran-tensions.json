@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-31-central-cities-open-shelters-iran-tensions",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2026-12-31T14:50",
+  "title": "עיריות במרכז פתחו מקלטים בעקבות דיווחים על מתחים באזור",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "מספר ערים במרכז הארץ, ביניהן רמת גן וההרצליה, החליטו לפתוח מקלטים ציבוריים. ההודעה הגיעה על רקע דיווחים על מתיחות אזורית. פיקוד העורף ציין כי לא ניתנה הנחיה חדשה וכי המקלטים נפתחו כצעד היערכות מקומי.",
+  "summary_left": "",
+  "summary_right": "העיריות פתחו את המקלטים על רקע דיווחים על מתיחות אזורית. ראש העיר רמת גן, כרמל שאמה הכהן ציין כי ישנם 'סימנים גלויים' שמחייבים היערכות.",
+  "summary_center_frame": "הכתבות מציגות את פתיחת המקלטים כצעד מקומי של ערים שונות, ללא הנחיה חדשה מצד פיקוד העורף. ראש עיריית רמת גן הסביר כי ההחלטה התקבלה בעקבות 'סימנים גלויים'.",
+  "common": "כל המקורות מדווחים על פתיחת מקלטים ברמת גן וההרצליה, ללא הנחיות חדשות מצד פיקוד העורף ובצל דיווחים על מתחים אזוריים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "כרמל שאמה הכהן",
+    "רמת גן",
+    "הרצליה",
+    "פיקוד העורף",
+    "איראן",
+    "ארצות הברית"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 0,
+    "c": 60,
+    "r": 40,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/03/03/10bcdce0-bad1-11f1-815f-8b53a6fa9c9b__h1125_w2000.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/cities-open-shelters-possible-iran-strike"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "בלי פאניקה: הערים שפתחו מקלטים, ברקע הדיווחים על תקיפה אפשרית באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/cities-open-shelters-possible-iran-strike",
+      "author": "i24NEWS",
+      "published": "2026-12-31T09:47:18+00:00",
+      "angle": "i24NEWS מציג את פתיחת המקלטים כצעד שנועד בין היתר לבדיקת תקינות.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "עיריות במרכז פותחות מקלטים: \"צירוף נסיבות וסימנים גלויים שמחייבים ערנות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ryeofcqmqx",
+      "author": "",
+      "published": "2026-12-31T09:11:51+00:00",
+      "angle": "ynet מתמקד בהודעות ראש העיר רמת גן ובהדגשת היעדר מידע על מתקפה קרובה.",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "ערים במרכז הודיעו על פתיחת מקלטים: \"המצב מחייב הגברת עירנות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383968794",
+      "author": "",
+      "published": "2026-12-31T08:51:41+00:00",
+      "angle": "וואלה מדווחת בפירוט רב יותר על ההנחיות ועל הבדיקות שייערכו.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "הדריכות מול איראן עולה: ערים במרכז פותחות את המקלטים לסוף השבוע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/ramat-gan-herzliya-shelters-iran-alert",
+      "author": "כיכר השבת",
+      "published": "2026-12-31T09:54:44+00:00",
+      "angle": "כיכר השבת מדגיש את הדיווחים בארה”ב בנוגע לאפשרות לתקיפות ב איראן כגורם לפתיחת המקלטים.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "אחרי פתיחת המקלטים: פיקוד העורף בעדכון לציבור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020603-אחרי-פתיחת-המקלטים-פיקוד-העורף-בעדכון",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-31T10:13:24+00:00",
+      "angle": "סרוגים מציינים את פרסום תזכורת של פיקוד העורף בנוגע לאפליציה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T14:50",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-31T14:55",
+  "auto": true
+}

@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 17,
-    "r": 83,
+    "c": 22,
+    "r": 78,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 5
+      "center": 2,
+      "right": 7
     }
   },
   "image": {
@@ -103,6 +103,39 @@
       "published": "2026-12-31T04:16:19+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "צה\"ל פרסם סיכום שנתי של פעילותו לשנת 2026",
+      "title_orig": "IDF releases annual operational summary for 2026",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-releases-annual-operational-summary-for-2026",
+      "author": "",
+      "published": "2026-12-31T09:33:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "מחיסולי הבכירים ועד להקמת החטיבות החדשות: צה\"ל מסכם את 2026",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nUHJkY1drQ1QyM3VsaHFHT0VLTUdDMHBBeHl2cWxaTG85Yk1GMXJkSXdKbFBSTVNPcS12dmk5ekk4R1V1ZHZ5MEdpVVhPS1Y4ZWIzVk9UdnI4RzktZnM5ejhwR3cxN2lO",
+      "author": "",
+      "published": "2026-12-31T02:01:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "צה\"ל תיעד כ-17 אלף מטרות באיראן, לבנון, סוריה ועזה בסיכום שנתי",
+      "title_orig": "IDF records nearly 17,0000 targets across Iran, Lebanon, Syria and Gaza in 2026 annual summary | LIVE BLOG",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMEFxbVctaTdfcWRFZXlOaHNWVF9kLWQwV0QxdWJValZRb1E4WTM1OW1ZWEEwY1hTVjVDTmMzcVdlelVna1EtZ2dpbFJaNVZtZkpuc3pJUVBqWDJNMWkzVTVJTkt1d19yMWZjMFRfYV93VDh1OHEwY3pjWld4WlFNNWhJQkpNZHRKSk1MQkFqN3dXTFE4a2tFMXotcERKQkx0TVNGLS03b0IzMXgxOGZGX3Z5VUlzdHpoQTFmRWlkdWE5UkQ1N1I4bVNYZ0JldDlxYTZ4bjhCaEY1ZzYycWZJM09mdksyN3c",
+      "author": "",
+      "published": "2026-12-31T04:33:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -120,6 +153,6 @@
   },
   "published_at": "2026-12-31T06:51",
   "auto": true,
-  "updated_at": "2026-12-31T10:38",
-  "backfilled_at": "2026-12-31T10:38"
+  "updated_at": "2026-12-31T14:40",
+  "backfilled_at": "2026-12-31T14:40"
 }

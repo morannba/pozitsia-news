@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-30-idf-strikes-bus-lebanon-hezbollah",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-31T14:45",
+  "title": "צה\"ל תקף אוטובוס בלבנון – טענה: משלוח אמצעי לחימה לחיזבאללה",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "צה\"ל תקף אוטובוס באזור טריפולי, צפון לבנון. לפי דובר צה\"ל וכתבות מימין, האוטובוס היה אמור להעביר אמצעי לחימה לחיזבאללה. צבא לבנון מסר שבדיקה ראשונית לא מצא כלי נשק או תחמושת באוטובוס.",
+  "summary_left": "מקורות לבנוניים טוענים כי האוטובוס שנפגע היה בעל לוחית רישוי סורית. שני אזרחים סורים ברחו מהאוטובוס לפני התקיפה, נעצרו ונלקחו לחקירה.",
+  "summary_right": "התקיפה בוצעה בצפון לבנון. צה\"ל השמיד משלוח נשק שיועד לחיזבאללה.",
+  "summary_center_frame": "סיקור עובדתי, דומה לשאר המקורות: הדיווחים מתמקדים בתקיפה עצמה ובהצהרות הצבאים.",
+  "common": "כל המקורות מדווחים על תקיפת אוטובוס בצפון לבנון על ידי צה\"ל, ומייחסים לכך מטרה של העברת אמצעי לחימה לחיזבאללה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "לבנון",
+    "טריפולי",
+    "חיזבאללה",
+    "סוריה",
+    "צבא לבנון"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 17,
+    "c": 50,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-c760-def8-a1aa-ff732edc0000/8d/76/6be20a584343ab6c138fe9578990/whatsapp-image-2026-12-30-at-16-33-24.jpeg?precrop=1001,582,x0,y0&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c760-def8-a1aa-ff732edc0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "צה\"ל תקף אוטובוס בטריפולי שבלבנון: \"היעד – משלוח אמצעי לחימה לחיזבאללה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c760-def8-a1aa-ff732edc0000",
+      "author": "מייסאן מאדי",
+      "published": "2026-12-30T14:34:59+00:00",
+      "angle": "הכתבה מתמקדת בהצהרת צה\"ל על התקיפה ומתארת את תגובת צבא לבנון.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "צה\"ל תקף בלבנון משלוח של העברת אמל\"ח שיועדו לחיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-strikes-hezbollah-weapons-shipment-tripoli",
+      "author": "i24NEWS",
+      "published": "2026-12-30T15:20:27+00:00",
+      "angle": "הכתבה מדווחת על התקיפה בהתאם להודעת דובר צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל תקף בצפון לבנון אוטובוס שהעביר אמל\"ח שיועד לחיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UejBZYk5SMmtvZjRmQnAteXFVTmREOXVkbDJSRVJyVXBEdml1Mi1yRlUzUnR0bXNSOWh0eUpTaDRtN1REenVkMnQxY1dyNUNubEZZakd0OWdyWXA2c2FCU29RMlFaVVU?oc=5",
+      "author": "",
+      "published": "2026-12-30T15:10:29+00:00",
+      "angle": "הכתבה מציגה את האירוע כמידע עובדתי.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "צה\"ל תקף אוטובוס שהעביר תחמושת לחיזבאללה בצפון לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13RURoQWF4SWNURlA0Nm5fSm9YYjhhYTlIVkRFOWNXMHJDVXIzQVZwbF9LRm5jX0dQSGdWdTJzemExX3EzS2xIWVczSWRwMVN4MGpFN2lhaklFcGhVVWs3STFvVTFselZOUkpKQ0RUb2s?oc=5",
+      "author": "",
+      "published": "2026-12-30T14:33:02+00:00",
+      "angle": "הכתבה מדווחת על התקיפה בהתאם להודעת דובר צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "130 ק\"מ מהגבול: צה''ל תקף אוטובוס מלא אמל\"ח בלבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nRk5STzVaZU5VMFJtb0VrSG9vaW9tTnZrVFRZdzhJS1ZIZ1k5QjRrRmlaaWdxdG9zbEpGelR2ZXY5eUFwaGRGcHJ4dw?oc=5",
+      "author": "",
+      "published": "2026-12-30T14:50:00+00:00",
+      "angle": "הכתבה מדגישה את המרחק של התקיפה מהגבול.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "תקיפה חריגה בצפון לבנון: צה\"ל השמיד משלוח נשק שיועד לחיזבאללה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94eVlOZ1JTWXFNZzhWcER2cW1KejdNQncwZGhIbFhNVTkzOFFDVHQ0bThMOUZpN3hUV216OUEwVXI2TlpTQUp6a2xMdFhEd3Y2M2h1NzB4Sk9mWkVqWl95c3ZHQkQtLVBjVEFpdQ?oc=5",
+      "author": "",
+      "published": "2026-12-30T12:45:14+00:00",
+      "angle": "הכתבה מתארת את האירוע כתקיפה חריגה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T14:45",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-31T14:55",
+  "auto": true
+}

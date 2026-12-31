@@ -24,11 +24,11 @@
   "disagreement": 2,
   "bias": {
     "l": 6,
-    "c": 32,
-    "r": 62,
+    "c": 35,
+    "r": 59,
     "count": {
       "left": 1,
-      "center": 5,
+      "center": 6,
       "right": 10
     }
   },
@@ -213,6 +213,17 @@
       "published": "2026-12-31T01:43:51+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "ישראל תקפה משלוח נשק של חיזבאללה, טייס שותף בחברת flydubai עומד לדין ואיחוד האמירויות מקבלת את השנה 2027",
+      "title_orig": "Israel strikes Hezbollah weapons shipment, flydubai co-pilot faces trial and UAE welcomes 2027",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRDZBZ3pQRERTX05Vc3NtNXRqNFBiOHNkcF9JczFKYl9Vc0VYRjVJZFZITVpoOVpqRlh5VGhhNWgtQkZSQ2JjY2VIMTNEVjhfa0dVX2ZCNGVSbmtpQVpDRm9wdnpwWjdPS0c3ZWVJTktEZU9xdlZfUXlTcG5pRXdoYllxUVRyUWtidDFGeXpXWVI3NS12ZGRKWDNORzhCRmpXQXFCS2dsN2pFOVB5ZnltR04tS0tKZ2JROFl0OFZrTlFpbG9vc3Z6aTg5OEpLYlhwQVFOSlhSS1Z3aVBieU1kSHNyUUhtbmM4MS1GZjlNbGRuQjhBSmZsU2JOYw",
+      "author": "",
+      "published": "2026-12-31T06:04:31+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -222,6 +233,6 @@
   },
   "published_at": "2026-12-30T14:51",
   "auto": true,
-  "updated_at": "2026-12-31T10:39",
-  "backfilled_at": "2026-12-31T10:39"
+  "updated_at": "2026-12-31T14:41",
+  "backfilled_at": "2026-12-31T14:41"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 14,
+    "c": 43,
+    "r": 43,
     "count": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 3
     }
   },
@@ -103,6 +103,17 @@
       "published": "2026-12-31T03:09:27+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "הרשימה המשותפת פנתה לנשיא פיפ\"א בדרישה לחקור אלימות וגזענות במגרשי הכדורגל בישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNM0liOTJGSG5hWmFfNTVrc2R5dXFXbExlaE1IQXBLNkdJZHRJbFEzM01CNHFUX1d6czJjbU0wUldDWGl0dnZrYVJMUklmRlBBdGM5enFuRjR4RnhubFVDcnF3",
+      "author": "",
+      "published": "2026-12-31T11:02:07+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -119,6 +130,6 @@
   },
   "published_at": "2026-12-30T18:45",
   "auto": true,
-  "updated_at": "2026-12-31T06:40",
-  "backfilled_at": "2026-12-31T10:39"
+  "updated_at": "2026-12-31T14:40",
+  "backfilled_at": "2026-12-31T14:40"
 }
