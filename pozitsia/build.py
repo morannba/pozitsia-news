@@ -362,7 +362,14 @@ def render_facts(s, srcs):
     """'What's agreed / who reported what / contradictions' block (story["facts"]); empty if missing."""
     f = s.get("facts")
     if not f:
-        return ""
+        # not checked against the full articles yet: show only what each outlet itself wrote (its headline)
+        items = "".join(
+            f'<li>"{esc(x["title"])}" <span class="facts-src">({_src_link(srcs, x["source"], x["link"])})</span> '
+            f'<span class="st st-unk">עדיין לא ידוע</span></li>' for x in s.get("sources", []) if x.get("title"))
+        return ('<div class="card facts facts-pending"><h2 class="facts-h">מה מוסכם ואם אושר רשמית</h2>'
+                '<p class="facts-none">טרם נבדק מול הכתבות המלאות.</p>'
+                f'<h3 class="facts-h3">מי דיווח מה</h3><ul class="facts-claims">{items}</ul>'
+                '<h3 class="facts-h3">סתירה</h3><p class="facts-none">טרם נבדק.</p></div>')
     out = ['<div class="card facts"><h2 class="facts-h">מה מוסכם ואם אושר רשמית</h2><ul class="facts-agreed">']
     for a in f.get("agreed", []):
         off = (f' <span class="st st-ok">אושר רשמית</span> <a href="{esc(a["official_link"])}" target="_blank" rel="noopener">'
