@@ -1,5 +1,294 @@
 [
  {
+  "id": "2026-12-31-idf-summarizes-2026-activities",
+  "date": "2026-12-31",
+  "url": "https://pozitsia.co.il/story/2026-12-31-idf-summarizes-2026-activities.html",
+  "title": "צה\"ל סיכם את שנת 2026: אפס שיגורים מעזה, אלפי תקיפות באיראן",
+  "tag": "ביטחון · איראן · עזה",
+  "entities": [
+   "צה\"ל",
+   "רצועת עזה",
+   "איראן",
+   "ישראל",
+   "צפון",
+   "מנהרות"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "צה\"ל פרסם סיכום פעילותו לשנת 2026, הכולל אפס שיגורים מרצועת עזה, יותר מ-10,800 תקיפות באיראן ו-11,700 מטרות שהותקפו בצפון. הושמדו כ-153 קמ של מנהרות בעזה.",
+  "frames": {
+   "left": "",
+   "right": "הדיווחים מדגישים את ההיסטוריה שנוצרה עם היעדר שיגורים מעזה, לצד תיאור התקיפות באיראן."
+  },
+  "sources": [
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-2026-summary-zero-launches-gaza",
+    "published": "2026-12-31T03:58:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020557-צהל-מסכם-שנה-היסטוריה-בעזה-ומכת-אש",
+    "published": "2026-12-31T04:17:52+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148801",
+    "published": "2026-12-31T04:11:16+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-919881",
+    "published": "2026-12-31T04:00:04+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-solberg-opposes-supreme-court-judge-leading-inquiry",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-solberg-opposes-supreme-court-judge-leading-inquiry.html",
+  "title": "סולברג מתנגד לבחירת שופט עליון כראש ועדת החקירה ל-7 באוקטובר",
+  "tag": "פוליטי · משפט פלילים",
+  "entities": [
+   "נעם סולברג",
+   "יצחק עמית",
+   "נשיא המדינה",
+   "יו\"ר הכנסת",
+   "ועדת חקירה ממלכתית ל-7 באוקטובר"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "לקראת פרסום הרכב הוועדה הממלכתית לחקירת אירועי ה-7 באוקטובר, השופט נעם סולברג אמר בשיחות פנימיות כי אין הכרח שראש ועדתה יהיה שופט עליון. ההכרעה הסופית צפויה בימים הקרובים לאחר התייעצות עם מספר גורמים.",
+  "frames": {
+   "left": "",
+   "right": "השופט נעם סולברג מתנגד לבחירת שופט עליון כראש ועדת החקירה, מתוך הנחה שאפשרות זו תואמת את חוק ועדות החקירה ותאפשר הרחבת רשימת המועמדים."
+  },
+  "sources": [
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCdTF6ZzZsTGxGYTFscjBKRmlSLWFLbXBVSk5sOFMtSlU3SE9wRHJxZi1aOGV0bTEtWTI1XzIxMWlBdko5NnY4ZTVkcXVrbnVPQ1BkSjB5UzBCcm9NMlFJdTl2bzgwcXlhM0VaUnZQcy1XZ05pa0xVZDlpb0g?oc=5",
+    "published": "2026-12-30T18:17:03+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Rel8zbnplYzZ5OFhzaHJFSDZJeDFYNmdGbXBQOVNOUlJkQTR2NVpHNDNUUHRWOFFRcjQ4RmZ0c19rT2hoamtFc2tvUQ?oc=5",
+    "published": "2026-12-30T20:39:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020545-השופט-סולברג-מתנגד-לשופט-עליון-בראש-ועדת",
+    "published": "2026-12-30T18:30:46+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-trump-iran-cabinet-meeting-israel",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-trump-iran-cabinet-meeting-israel.html",
+  "title": "טראמפ כינס דיון קבינט בנושא איראן",
+  "tag": "ביטחון · איראן, ארצות הברית",
+  "entities": [
+   "דונלד טראמפ",
+   "איראן",
+   "ישראל",
+   "טהרן",
+   "CBS",
+   "i24NEWS"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "נשיא ארצות הברית דונלד טראמפ כינס דיון עם בכירי ממשלו בנושא איראן. הדיווחים מגיעים ברקע המתיחות הגוברת בין ארה\"ב לאיראן.",
+  "frames": {
+   "left": "מקור מסר ל-CBS כי הנשיא שוקל פעולה צבאית עצימה באיראן בימים הקרובים, והקבינט המדיני־ביטחוני הישראלי יתכנס היום כדי לדון במשבר הביטחוני האזורי.",
+   "right": "ישראל נערכת למצב ביטחוני מוגבר, כפי שמצוין בחדשות 'בחדרי חרדים'. ישראל היום מדווח על האשמות איראניות נגד ישראל בחיסול מדענים."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000",
+    "published": "2026-12-30T20:16:49+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/usa-canada/trump-convenes-officials-iran-tensions",
+    "published": "2026-12-30T20:39:45+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jbXVYWXlRVVgxNm5CZkxlQVlsRzZ2WW5iOThDTk02NlZIQUFFSVBnN0dOb1BFSzVWUy14MElzUlFTUzR4WHFWeVR5Q3otbGtQbVVtMUF1NFlXd1MyRFhHTnVR?oc=5",
+    "published": "2026-12-30T20:27:10+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404114",
+    "published": "2026-12-30T20:22:19+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXWG96eHluUW1qMXd3Nk15eVlqUVRFNDlSZHlQd3dYOVQ1dlIxZUYtVno4TkNlakdQUTFPVFZQdEVqSXdQSE54OFJPMA?oc=5",
+    "published": "2026-12-30T21:24:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020553-מתיחות-שיא-טראמפ-מכנס-דיון-חירום-לגבי",
+    "published": "2026-12-30T21:05:50+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22179895",
+    "published": "2026-12-30T20:20:30+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-wertheimer-involved-in-anti-government-protests-funding",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-wertheimer-involved-in-anti-government-protests-funding.html",
+  "title": "דרורית ורטהיים מעורבת במימון הפגנות נגד ממשלת איזנקוט",
+  "tag": "פוליטיקה · מחאה",
+  "entities": [
+   "דרורית ורטהיים",
+   "בנימין נתניהו",
+   "אבי גרוס",
+   "ברל'ה קרומבי",
+   "מוזי ורטהיים",
+   "קשת 12"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "אשת העסקים דרורית ורטהיים השקיעה עשרות אלפי שקלים במימון הפגנות נגד ממשלת איזנקוט. היא קיימה פגישה עם מארגני ההפגנות המקורבים לראש הממשלה לשעבר בנימין נתניהו, ואירחה פגישה נוספת בביתה שבמושב בני עטרות.",
+  "frames": {
+   "left": "לפי 'הארץ', ורטהיים עומדת בקשר עם מארגני ההפגנות המקורבים לראש הממשלה לשעבר בנימין נתניהו, ואירחה פגישה בביתה שעסקה במחאה. קרומבי מסר בתגובה כי לא קיבל שקל מורטהיים.",
+   "right": "על פי 'סרוגים', ורטהיים היא בתו של מוזי ורטהיים ומבעלי השליטה בקשת 12, בבנק מזרחי טפחות ובקוקה-קולה ישראל. הדיווח מציין כי הפגישה שהתקיימה בביתה ארכה שלוש שעות."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/.premium/000001a2-c355-d347-a7a3-c7d5a2eb0000",
+    "published": "2026-12-30T13:00:35+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MWk8yRWRYc2Jsc3pTTTRqSkN5MkhKMnRnQTRJbHlhMFBfQ01ma1pFUW5aQ19hNlpjU3dqbTJfLUVjV0NsMmEyWFdVMUdwc3dTenRsWkVxNlRtS2ptLUV0ZTZQWVg?oc=5",
+    "published": "2026-12-30T14:32:17+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020556-מבעלי-ערוץ-12-זו-הטייקונית-שמממנת-את",
+    "published": "2026-12-31T04:10:07+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-idf-strikes-hezbollah-underground-facility-lebanon",
+  "date": "2026-12-30",
+  "url": "https://pozitsia.co.il/story/2026-12-30-idf-strikes-hezbollah-underground-facility-lebanon.html",
+  "title": "צה\"ל תקף והשמיד פיר תת-קרקעי של חיזבאללה בדרום לבנון",
+  "tag": "ביטחון · לבנון",
+  "entities": [
+   "צה\"ל",
+   "חיזבאללה",
+   "לבנון",
+   "טריפולי",
+   "ישראל היום",
+   "ערוץ 14"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "צבא ההגנה לישראל תקף והשמיד פיר תת-קרקעי של חיזבאללה בדרום לבנון, בסמוך למסגד. צבא לבנון מסר כי בבדיקה ראשונית לא נמצאו כלי נשק או תחמושת באוטובוס.",
+  "frames": {
+   "left": "דבר והארץ מדווחות על תקיפה של אוטובוס בטריפולי, לבנון, ועל טענה כי הוא נושא אמצעי לחימה המיועדים לחיזבאללה. צבא לבנון מסר שבדיקה ראשונית לא מצאה כלי נשק באוטובוס.",
+   "right": "ערוץ 14 ומעריב מציינים כי הפיר הוקם בסמוך למסגד תוך ניצול האוכלוסייה האזרחית בלבנון, וכי חיזבאללה עושה שימוש בתשתיות אזרחיות. ישראל היום מדגישה שהתקיפה בוצעה לאחר זיהוי הפיר כאיום על הכוחות."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716052/",
+    "published": "2026-12-30T22:28:52+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c760-def8-a1aa-ff732edc0000",
+    "published": "2026-12-30T14:34:59+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-2026-12-31",
+    "published": "2026-12-30T23:14:01+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PVWhfLVBYRUJ1T043SU4xLVQ0ZmZfT2ZaVXQ3X2RiRFFDNm9hZW5WanZoYWdLbTdKYXRlRlNld0dMb0lBQlYxdVVXcV9LQnpEUThaQ29WbENpQ185M3lNMzlRSWVQYjR5Umt4WnV3?oc=5",
+    "published": "2026-12-30T21:58:29+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404141",
+    "published": "2026-12-30T21:57:38+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004482/",
+    "published": "2026-12-30T22:00:49+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22180318",
+    "published": "2026-12-30T21:58:27+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mRUdJdmNNblBhbWtCdVJiV2ZtcEc3QXAxVFNuQ3lRVkNNMFpueHhoWWdxM1RPZGcwRHAwSTQwZ1dYc2laRmlJTTZIbw?oc=5",
+    "published": "2026-12-30T21:55:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2026-12-30-idf-forces-fired-upon-in-southern-syria",
   "date": "2026-12-30",
   "url": "https://pozitsia.co.il/story/2026-12-30-idf-forces-fired-upon-in-southern-syria.html",
@@ -17,7 +306,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 4
+   "right": 7
   },
   "summary": "כוחות צה״ל פעלו במרחב האבטחה בדרום סוריה, אז בוצע ירי לעברם. אין נפגעים לכוחותינו והוקפצו מסופי קרב לאזור . במהלך השבוע קרו שני אירועים דומים.",
   "frames": {
@@ -72,6 +361,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22179752",
     "published": "2026-12-30T19:47:17+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148769",
+    "published": "2026-12-30T19:40:00+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004459/",
+    "published": "2026-12-30T19:43:56+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UZF9LWWV0TDFPanlVYUJVVWNqUERDWmpkQmR6QWV2SDJNdGU2dGVQLUJWb0RIS3lvSlkyWXdzTHpWSnF6NkNtSHhmOA",
+    "published": "2026-12-30T19:49:00+00:00"
    }
   ]
  },
@@ -92,7 +399,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 3
   },
   "summary": "פיקוד העורף נערך לתרחיש שבו איראן תפתח נשק כימי, במסגרת עבודת מטה הכוללת גופים רלוונטיים ומוסדות חינוך. לפי הערכת המודיעין אין איום כימי מיידי על ישראל אך צה\"ל מגבש תוכנית להגנה על האזרחים למקרה של שימוש בנשק כימי.",
@@ -130,6 +437,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/article-919865",
     "published": "2026-12-30T18:29:22+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92dThETFlQUXFFbF9XNFBzV05HQ0ppZkNISk1Ybkd2OGtMeFo2UG5ObXNjR1lvR3h5VzMyMjBmQS1sTC02dmNiUzVfU09UZnpHbVE2X1ZGNE1VNXJpdTQxdXgtbUZoM2FuNWFXbFNKR1Q",
+    "published": "2026-12-30T18:07:46+00:00"
    }
   ]
  },
@@ -151,7 +464,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "ראש הממשלה גדי איזנקוט הודיע בביקור במשרד לביטחון הפנים כי יציג בתוך 140 יום תפיסת ביטחון לאומי חדשה, שבה יינתן משקל משמעותי לביטחון הפנים. הוא התחייב להשקיע תקציבים במאבק בפשיעה בחברה הערבית והדגיש את חשיבות הממלכתיות בגופי הביטחון.",
   "frames": {
@@ -182,6 +495,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22178186",
     "published": "2026-12-30T17:10:22+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MakZKZ004ZlJLQ0RwNVlZbDVFZEpaU3pnNzNEQWVPaDlRNmpVWEZzVUZwMmRzNm5EamVKU1RBWGFNZVpxSFo0TnJBWQ",
+    "published": "2026-12-30T17:44:00+00:00"
    }
   ]
  },
@@ -189,28 +508,34 @@
   "id": "2026-12-30-netanyahu-residence-dispute-isankot",
   "date": "2026-12-30",
   "url": "https://pozitsia.co.il/story/2026-12-30-netanyahu-residence-dispute-isankot.html",
-  "title": "סערה סביב מעון ראש הממשלה: נתניהו לא מפנה, איזנקוט דורש",
-  "tag": "פוליטי · ממשל",
+  "title": "נתניהו מסרב להתפנות ממעון רה״מ הזמני, ויזנקוט יחפש דירה חלופית",
+  "tag": "פוליטי · מעונות רשמיים",
   "entities": [
    "בנימין נתניהו",
    "גדי איזנקוט",
    "שרה נתניהו",
-   "ניר חפץ",
    "משרד ראש הממשלה",
-   "ירושלים"
+   "ירושלים",
+   "רחוב עזה"
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
    "right": 3
   },
-  "summary": "ראש הממשלה גדי איזנקוט דרש מבנימין נתניהו לפנות את מעון ראש הממשלה הזמני בירושלים, אך נתניהו האריך את חוזה השכירות. בעל הדירה אינו מעוניין להאריך את החוזה עם המדינה, ונתניהו צפוי לשלם עבור הדירה מכיסו הפרטי.",
+  "summary": "ראש האופוזיציה בנימין נתניהו מסרב להתפנות ממעון ראש הממשלה הזמני בירושלים, שאמור היה להיות מוכן לשימוש של ראש הממשלה גדי איזנקוט. איזנקוט מתגורר כעת במלון בירושלים. בעל הדירה סגר חוזה עם נתניהו.",
   "frames": {
-   "left": "",
-   "right": "ניר חפץ טען כי משפחת נתניהו ניהלה 'מלחמת התשה יומיומית' מול שומרי הסף, וכי ראש הממשלה לשעבר רואה את עצמו ואת משפחתו כמי שמגיעה למימון הוצאות אישיות על חשבון המדינה."
+   "left": "Middle East Eye מדווח כי נתניהו מסרב להתפנות מהמעון עד שיסיימו עבודות מיגון בביתו הפרטי ברחוב עזה, וכי הדבר קשור למחלוקות על היקף העבודות. הכתבה מציינת שבעבר נתניהו סירב לפנות את מעון רה״מ לאחר הפסד.",
+   "right": "כיכר השבת מדווח כי בנימין ושרה נתניהו האריכו באופן פרטי את חוזה השכירות של המעון, תוך התעלמות מדרישתו של איזנקוט. הכתבה מציינת שהמהלך בוצע ביוזמתה של שרה נתניהו."
   },
   "sources": [
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/netanyahu-refuses-vacate-state-owned-prime-ministerial-apartment",
+    "published": "2026-12-29T13:15:21+00:00"
+   },
    {
     "outlet": "kan",
     "lean": "center",
@@ -261,7 +586,7 @@
   "coverage": {
    "left": 0,
    "center": 5,
-   "right": 2
+   "right": 3
   },
   "summary": "ניר ברקת, ח״כ מהליכוד לשעבר ושר הכלכלה והתעשייה בעברו, הגיש את מועמדותו לוועדה לבחירת שופטים. ההצבעה החשאית על נציגי האופוזיציה והקואליציה בוועדה תתקיים ב-13 בינואר.",
   "frames": {
@@ -310,6 +635,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/politics/article/22178036",
     "published": "2026-12-30T16:39:24+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pMDJzQWVkTW1zSFNEYmR1UjlJQ0J2cHVSOE4yUzczaDRkQW5IaU5RZ3Rsck5uankzODNXb0FwY2s3dE51RU1Kazl2NA",
+    "published": "2026-12-30T16:38:00+00:00"
    }
   ]
  },
@@ -331,7 +662,7 @@
   "coverage": {
    "left": 0,
    "center": 2,
-   "right": 5
+   "right": 6
   },
   "summary": "שלושה שבועות לאחר ניסיון חדירה לשטח ישראל, החזירה ישראל את גופותיהם של שישה מחבלים לסוריה. ההחלטה התקבלה על ידי ראש הממשלה ויכולה להוות מחווה לקראת פתיחת שיחות בין ישראל לסוריה לבקשת הנשיא טראמפ.",
   "frames": {
@@ -380,6 +711,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9icGFaWW5xOWtqN2JoSEY3Ql83Vjh3THBVOHZ5d3MtaWRwRmxpM0lMbU9OeUpkdXFwVU80VFRXUUtQNGlsOHd5TnpiRQ",
     "published": "2026-12-30T14:24:00+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-hands-over-bodies-of-six-terrorists-eliminated-in-southern-syria",
+    "published": "2026-12-30T18:21:49+00:00"
    }
   ]
  },
@@ -401,7 +738,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 2
+   "right": 3
   },
   "summary": "ההרשימה המשותפת הגישה תלונה לפיפא בעקבות קריאות גזעניות והנפה של דמות ראש חזיר עטויה בכאפיה במהלך משחק בין ביתר ירושלים לבני סכנין. ההתאחדות לכדורגל בישראל הגיבה בהודעה נגדית, תוך ציון מחויבות למאבק בגילויי גזענות.",
   "frames": {
@@ -438,6 +775,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/sports/article-919836",
     "published": "2026-12-30T14:41:36+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702080",
+    "published": "2026-12-31T03:09:27+00:00"
    }
   ]
  },
@@ -586,8 +929,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 1,
-   "center": 4,
-   "right": 7
+   "center": 5,
+   "right": 9
   },
   "summary": "התובע הכללי באיחוד האמירויות הורה להעמיד לדין את הומאם אל־הומאמי, טייס משנה של טיסת פליי דובאי מדובאי לתל אביב, בגין ניסיון פיגוע התאבדות, חטיפת מטוס וניסיון רצח. הטייס הודה בחקירתו כי תכנן לרסק את המטוס בנמל התעופה בן־גוריון.",
   "frames": {
@@ -666,6 +1009,24 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/israel-welcomes-uae-decision-to-put-flydubai-co-pilot-on-trial",
     "published": "2026-12-30T18:27:43+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IMDRCajNhTjlqaWhHX25RdmdPVS1XdkdfSEF0Zzg2OVo2LXpnS2kyUXZRZk95YS1waWNsY2dzOE9VRGNkQjMzRWxUdWUtWlA5Vld3REZNRkNOZnFadFFINnduaDBzUkZBQ1RtTA",
+    "published": "2026-12-30T13:46:28+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3OUkzZzlsZ3BCTVMzaTJ6d24tOUd3TG5uTGxMazVhMi1mREhqd0k0bGtpVVZoNHE1bzVaeEgtTGpHLTJQb09QX1RGTllBVGZ4VXV2b0xYMzJOdXIxRkluUnNnUHJvamNCUkRpRU0weWE",
+    "published": "2026-12-30T11:02:35+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702077",
+    "published": "2026-12-31T02:17:08+00:00"
    }
   ]
  },
@@ -687,7 +1048,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 5
+   "right": 6
   },
   "summary": "לשכת ראש הממשלה הכחישה דיווחים בתקשורת הזרה על מגעים בנוגע לסידורים ביטחוניים בגבול סוריה. ראש הממשלה הביע נכונות לקדם הידברות ראשונית עם סוריה לבקשת הנשיא טראמפ, אך בלשכה הדגישה כי לא מתקיים שיח על פריסת כוחות.",
   "frames": {
@@ -754,6 +1115,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Jb19TZTZTZFE3ZjNKekpEV2RILW96X3NoZ0xPeUVORjVfOWFmZXNwaGExbFdEdUNMZFVkSmVxSmZBeGxOQmlCd29JaDdabmhvamltVm0wb184QnZMNTlKVkVtSDV5S3c3YVd5ckV3",
     "published": "2026-12-30T07:41:53+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01d3RhanNjVm80czVoV3RHU09MNS1PNHh0N3VQNmhkQUJJUGl1dUk2QUxCNFBoeEJOY3N2Nk9ZLVUzRmwyWGtjREpPOA",
+    "published": "2026-12-30T11:18:00+00:00"
    }
   ]
  },
@@ -945,7 +1312,7 @@
   "coverage": {
    "left": 1,
    "center": 4,
-   "right": 5
+   "right": 6
   },
   "summary": "לאחר 25 שנים, נעצר חשוד נוסף במעורבות ברצח מוטי כהן ז״ל אשר נרצח בשנת 2001 סמוך לקיסריה. החשוד הנוסף הוא קרוב משפחתו של אשרף בן מסעד אלבויראת, שהורשע ברצח ונידון למאסר עולם.",
   "frames": {
@@ -1012,6 +1379,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYamgxSjFvSEhZVl8tZVBQTHR0WlhzZHBJeWVQYjlrV3JuR09WRktjOHdIUDJqMjNFdlhheFYyUThhVXlGemRWVDEzRUdXMnF1OVBJZUQteXc1WVR5UktxVUVQU0VUellZWEs4dFZ5eDVhVENYM1E",
     "published": "2026-12-30T18:27:41+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRTFVQXZiYnRVUHRubkZOVnF6eGEyV19ncm5PSnVIT2lKZDV0UlQ4eFJGbloxUVFWM3c1MWNGY1pBYzV5NUFpMjc1dw",
+    "published": "2026-12-30T08:35:00+00:00"
    }
   ]
  },

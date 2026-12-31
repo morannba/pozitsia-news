@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 50,
-    "r": 25,
+    "l": 20,
+    "c": 40,
+    "r": 40,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -81,6 +81,17 @@
       "published": "2026-12-30T17:10:22+00:00",
       "angle": "הכתבה מדגישה את חשיבות הממלכתיות בגופי הביטחון ואת כפיפותם לממשלה.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "תוך 140 יום: התוכנית של איזנקוט לשינוי תפיסת הביטחון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MakZKZ004ZlJLQ0RwNVlZbDVFZEpaU3pnNzNEQWVPaDlRNmpVWEZzVUZwMmRzNm5EamVKU1RBWGFNZVpxSFo0TnJBWQ",
+      "author": "",
+      "published": "2026-12-30T17:44:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -89,5 +100,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T22:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T06:40",
+  "backfilled_at": "2026-12-31T06:40"
 }

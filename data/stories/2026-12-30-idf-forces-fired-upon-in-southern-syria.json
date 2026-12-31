@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 12,
-    "c": 38,
-    "r": 50,
+    "l": 9,
+    "c": 27,
+    "r": 64,
     "count": {
       "left": 1,
       "center": 3,
-      "right": 4
+      "right": 7
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2026-12-30T19:47:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "צה\"ל מאשר: בוצע ירי לעבר כוחות שפעלו בדרום סוריה, אין נפגעים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148769",
+      "author": "",
+      "published": "2026-12-30T19:40:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "אירוע חריג: ירי לעבר כוח צה\"ל בסוריה, מטוסי קרב הוקפצו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004459/",
+      "author": "",
+      "published": "2026-12-30T19:43:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "בפעם השנייה השבוע: אש נפתחה לעבר כוח צה\"ל בדרום סוריה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UZF9LWWV0TDFPanlVYUJVVWNqUERDWmpkQmR6QWV2SDJNdGU2dGVQLUJWb0RIS3lvSlkyWXdzTHpWSnF6NkNtSHhmOA",
+      "author": "",
+      "published": "2026-12-30T19:49:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -141,5 +174,7 @@
     "open": 1
   },
   "published_at": "2026-12-30T22:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T06:40",
+  "backfilled_at": "2026-12-31T06:40"
 }

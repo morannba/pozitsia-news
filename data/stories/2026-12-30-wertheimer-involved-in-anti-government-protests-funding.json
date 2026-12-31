@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-30-wertheimer-involved-in-anti-government-protests-funding",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-31T06:45",
+  "title": "דרורית ורטהיים מעורבת במימון הפגנות נגד ממשלת איזנקוט",
+  "tag": "פוליטיקה · מחאה",
+  "arena": "ישראל",
+  "summary_center": "אשת העסקים דרורית ורטהיים השקיעה עשרות אלפי שקלים במימון הפגנות נגד ממשלת איזנקוט. היא קיימה פגישה עם מארגני ההפגנות המקורבים לראש הממשלה לשעבר בנימין נתניהו, ואירחה פגישה נוספת בביתה שבמושב בני עטרות.",
+  "summary_left": "לפי 'הארץ', ורטהיים עומדת בקשר עם מארגני ההפגנות המקורבים לראש הממשלה לשעבר בנימין נתניהו, ואירחה פגישה בביתה שעסקה במחאה. קרומבי מסר בתגובה כי לא קיבל שקל מורטהיים.",
+  "summary_right": "על פי 'סרוגים', ורטהיים היא בתו של מוזי ורטהיים ומבעלי השליטה בקשת 12, בבנק מזרחי טפחות ובקוקה-קולה ישראל. הדיווח מציין כי הפגישה שהתקיימה בביתה ארכה שלוש שעות.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מסכימים שאשת העסקים דרורית ורטהיים מעורבת במימון הפגנות נגד ממשלת איזנקוט, ומקיימת קשר עם מארגני ההפגנות.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דרורית ורטהיים",
+    "בנימין נתניהו",
+    "אבי גרוס",
+    "ברל'ה קרומבי",
+    "מוזי ורטהיים",
+    "קשת 12"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-c355-d347-a7a3-c7d5a2eb0000/ad/d4/fdbc58da43db8dcdba0ca2aec449/drorit-regular01-jpg-1.jpeg?&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/.premium/000001a2-c355-d347-a7a3-c7d5a2eb0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "אשת העסקים דרורית ורטהיים, מבכירות המשק, מעורבת במימון הפגנות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/.premium/000001a2-c355-d347-a7a3-c7d5a2eb0000",
+      "author": "יהושע (ג'וש) בריינר",
+      "published": "2026-12-30T13:00:35+00:00",
+      "angle": "הדיווח מתמקד בקשר בין אשת העסקים להפגנות נגד הממשלה ולדמותו של בנימין נתניהו.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אשת העסקים דרורית ורטהיים מעורבת במימון ההפגנות נגד הממשלה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MWk8yRWRYc2Jsc3pTTTRqSkN5MkhKMnRnQTRJbHlhMFBfQ01ma1pFUW5aQ19hNlpjU3dqbTJfLUVjV0NsMmEyWFdVMUdwc3dTenRsWkVxNlRtS2ptLUV0ZTZQWVg?oc=5",
+      "author": "",
+      "published": "2026-12-30T14:32:17+00:00",
+      "angle": "הדיווח מציג את העובדות באופן ענייני תוך התמקדות במימון ההפגנות ובקשרים של ורטהיים.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "מבעלי ערוץ 12: זו הטייקונית שמממנת את הפגנות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020556-מבעלי-ערוץ-12-זו-הטייקונית-שמממנת-את",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-31T04:10:07+00:00",
+      "angle": "הדיווח מדגיש את מעמדה הכלכלי של ורטהיים ואת השקעותיה בהפגנות.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T06:45",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2026-12-31T06:51",
+  "auto": true
+}

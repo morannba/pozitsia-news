@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 40,
-    "r": 60,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 3
     }
   },
@@ -92,6 +92,17 @@
       "published": "2026-12-30T18:29:22+00:00",
       "angle": "The Jerusalem Post מתמקד בהכנות פיקוד בית הנטיל כצעד זהירות, תוך ציטוט תגובות של דובר צה\"ל.",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "ארה\"ב נערכת להסלמה עם איראן; צה\"ל: איום הנשק הכימי לא מיידי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92dThETFlQUXFFbF9XNFBzV05HQ0ppZkNISk1Ybkd2OGtMeFo2UG5ObXNjR1lvR3h5VzMyMjBmQS1sTC02dmNiUzVfU09UZnpHbVE2X1ZGNE1VNXJpdTQxdXgtbUZoM2FuNWFXbFNKR1Q",
+      "author": "",
+      "published": "2026-12-30T18:07:46+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -100,5 +111,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T22:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T06:40",
+  "backfilled_at": "2026-12-31T06:40"
 }

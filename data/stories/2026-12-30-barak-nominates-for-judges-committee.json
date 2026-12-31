@@ -24,12 +24,12 @@
   "disagreement": 4,
   "bias": {
     "l": 0,
-    "c": 71,
-    "r": 29,
+    "c": 62,
+    "r": 38,
     "count": {
       "left": 0,
       "center": 5,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -114,6 +114,17 @@
       "published": "2026-12-30T16:39:24+00:00",
       "angle": "ישראל היום מתמקדים בהשלכות הפוליטיות של המהלך על הקואליציה.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ח\"כ ניר ברקת, הגיש כעת במזכירות הכנסת את מועמדותו לוועדה לבחירת שופטים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pMDJzQWVkTW1zSFNEYmR1UjlJQ0J2cHVSOE4yUzczaDRkQW5IaU5RZ3Rsck5uankzODNXb0FwY2s3dE51RU1Kazl2NA",
+      "author": "",
+      "published": "2026-12-30T16:38:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -122,5 +133,7 @@
     "open": 0
   },
   "published_at": "2026-12-30T22:50",
-  "auto": true
+  "auto": true,
+  "updated_at": "2026-12-31T06:40",
+  "backfilled_at": "2026-12-31T06:40"
 }

@@ -1,0 +1,141 @@
+{
+  "id": "2026-12-30-trump-iran-cabinet-meeting-israel",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-31T06:47",
+  "title": "טראמפ כינס דיון קבינט בנושא איראן",
+  "tag": "ביטחון · איראן, ארצות הברית",
+  "arena": "איראן | ארה\"ב",
+  "summary_center": "נשיא ארצות הברית דונלד טראמפ כינס דיון עם בכירי ממשלו בנושא איראן. הדיווחים מגיעים ברקע המתיחות הגוברת בין ארה\"ב לאיראן.",
+  "summary_left": "מקור מסר ל-CBS כי הנשיא שוקל פעולה צבאית עצימה באיראן בימים הקרובים, והקבינט המדיני־ביטחוני הישראלי יתכנס היום כדי לדון במשבר הביטחוני האזורי.",
+  "summary_right": "ישראל נערכת למצב ביטחוני מוגבר, כפי שמצוין בחדשות 'בחדרי חרדים'. ישראל היום מדווח על האשמות איראניות נגד ישראל בחיסול מדענים.",
+  "summary_center_frame": "מקור המעורה בפרטים ל-i24NEWS מסר כי דיון יתקיים בנושא זה על ידי חברי המועצה לביטחון לאומי האמריקני. מעריב מדווח שהדיווח הגיע בעקבות פרסום של רשת CBS.",
+  "common": "כלל הכלי התקשורת מדווחים כי נערך דיון בין בכירי ממשל אמריקאים בנושא איראן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "איראן",
+    "ישראל",
+    "טהרן",
+    "CBS",
+    "i24NEWS"
+  ],
+  "disagreement": 7,
+  "bias": {
+    "l": 14,
+    "c": 43,
+    "r": 43,
+    "count": {
+      "left": 1,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-c89a-de77-a7e7-fabbc32f0001/99/9b/b9ad25bf4e0daf4acf169f32a4d5/614487.jpg?width=108&height=81",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "מקורות ל־CBS: טראמפ כינס הלילה את הקבינט לדיון על איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000",
+      "author": "הארץ",
+      "published": "2026-12-30T20:16:49+00:00",
+      "angle": "מקור ל-CBS דיווח כי הנשיא שוקל פעולה צבאית עצימה באיראן בימים הקרובים.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "ברקע המתיחות מול איראן: טראמפ כינס את בכירי הממשל; דיווח: \"שוקל תקיפה כבר בימים הקרובים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/usa-canada/trump-convenes-officials-iran-tensions",
+      "author": "i24NEWS",
+      "published": "2026-12-30T20:39:45+00:00",
+      "angle": "גורם המעורה בפרטים מסר לב-i24NEWS כי דיון בנושא יתקיים בממשל האמריקאי.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "ארה\"ב נערכת לאפשרות של הסלמה: \"טראמפ מכנס דיון על איראן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jbXVYWXlRVVgxNm5CZkxlQVlsRzZ2WW5iOThDTk02NlZIQUFFSVBnN0dOb1BFSzVWUy14MElzUlFTUzR4WHFWeVR5Q3otbGtQbVVtMUF1NFlXd1MyRFhHTnVR?oc=5",
+      "author": "",
+      "published": "2026-12-30T20:27:10+00:00",
+      "angle": "טראמפ יקיים דיון קבינט בנושא איראן.",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "טראמפ יקיים היום דיון קבינט בנושא איראן | דיווח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404114",
+      "author": "",
+      "published": "2026-12-30T20:22:19+00:00",
+      "angle": "ישראל נערכת לחידוש המלחמה באיראן.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ישראל נערכת לחידוש המלחמה באיראן: טראמפ מכנס דיון עם בכירי הממשל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXWG96eHluUW1qMXd3Nk15eVlqUVRFNDlSZHlQd3dYOVQ1dlIxZUYtVno4TkNlakdQUTFPVFZQdEVqSXdQSE54OFJPMA?oc=5",
+      "author": "",
+      "published": "2026-12-30T21:24:00+00:00",
+      "angle": "טראמפ יכנס הלילה דיון מיוחד על איראן.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "מתיחות שיא: טראמפ מכנס דיון חירום לגבי איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020553-מתיחות-שיא-טראמפ-מכנס-דיון-חירום-לגבי",
+      "author": "יאיר אמר",
+      "published": "2026-12-30T21:05:50+00:00",
+      "angle": "טראמפ יכנס הלילה דיון בנושא איראן. באקסיוס דווח כי הנשיא שוקל תקיפה נרחבת.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "דיווח: טראמפ יכנס הלילה דיון בנושא איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22179895",
+      "author": "מערכת היום",
+      "published": "2026-12-30T20:20:30+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T06:48",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "wrong",
+        "fixed": false,
+        "text": "נשיא ארצות הברית דונלד טראמפ כינס דיון עם בכירי ממשלו בנושא איראן.",
+        "detail": "הנשיא דונלד טראמפ לא מוזכר בשם בכתבות. רק 'טראמפ'."
+      },
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "הדיווחים מגיעים ברקע המתיחות הגוברת בין ארה\"ב לאיראן.",
+        "detail": "אין התייחסות למתיחות בין ארה\"ב ואיראן."
+      }
+    ],
+    "open": 2
+  },
+  "published_at": "2026-12-31T06:51",
+  "auto": true
+}

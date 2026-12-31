@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-30-solberg-opposes-supreme-court-judge-leading-inquiry",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-30",
+  "created": "2026-12-31T06:50",
+  "title": "סולברג מתנגד לבחירת שופט עליון כראש ועדת החקירה ל-7 באוקטובר",
+  "tag": "פוליטי · משפט פלילים",
+  "arena": "ישראל",
+  "summary_center": "לקראת פרסום הרכב הוועדה הממלכתית לחקירת אירועי ה-7 באוקטובר, השופט נעם סולברג אמר בשיחות פנימיות כי אין הכרח שראש ועדתה יהיה שופט עליון. ההכרעה הסופית צפויה בימים הקרובים לאחר התייעצות עם מספר גורמים.",
+  "summary_left": "",
+  "summary_right": "השופט נעם סולברג מתנגד לבחירת שופט עליון כראש ועדת החקירה, מתוך הנחה שאפשרות זו תואמת את חוק ועדות החקירה ותאפשר הרחבת רשימת המועמדים.",
+  "summary_center_frame": "חדשות 13 דיווחה כי השופט נעם סולברג מתנגד לבחירת שופט עליון כראש ועדת החקירה, תוך ציון שהנושא צפוי להיות מובא להכרעה בימים הקרובים.",
+  "common": "כל המקורות מציינים כי השופט נעם סולברג מתנגד לבחירת שופט עליון כראש ועדת החקירה ל-7 באוקטובר, ומצפים להתערבות של הנשיא יצחק עמית בנושא.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "נעם סולברג",
+    "יצחק עמית",
+    "נשיא המדינה",
+    "יו\"ר הכנסת",
+    "ועדת חקירה ממלכתית ל-7 באוקטובר"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 33,
+    "r": 67,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://images.srugim.co.il/cdn-cgi/image/format=jpeg,fit=cover,width=1200,height=675,quality=85/2025/11/09/441df0b0-52e4-11f1-a5e3-63c7c4313518__h1707_w2560.jpg",
+    "credit": "סרוגים",
+    "credit_link": "https://www.srugim.co.il/101020545-השופט-סולברג-מתנגד-לשופט-עליון-בראש-ועדת"
+  },
+  "sources": [
+    {
+      "source": "n13",
+      "title": "סולברג נגד שופט עליון בראש ועדת 7.10: \"לחשוב מחוץ לקופסה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCdTF6ZzZsTGxGYTFscjBKRmlSLWFLbXBVSk5sOFMtSlU3SE9wRHJxZi1aOGV0bTEtWTI1XzIxMWlBdko5NnY4ZTVkcXVrbnVPQ1BkSjB5UzBCcm9NMlFJdTl2bzgwcXlhM0VaUnZQcy1XZ05pa0xVZDlpb0g?oc=5",
+      "author": "",
+      "published": "2026-12-30T18:17:03+00:00",
+      "angle": "מדווח על התנגדות השופט סולברג לבחירת שופט עליון כראש הוועדה.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "סולברג מתנגד לשופט עליון בראש ועדת החקירה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Rel8zbnplYzZ5OFhzaHJFSDZJeDFYNmdGbXBQOVNOUlJkQTR2NVpHNDNUUHRWOFFRcjQ4RmZ0c19rT2hoamtFc2tvUQ?oc=5",
+      "author": "",
+      "published": "2026-12-30T20:39:00+00:00",
+      "angle": "מציג את התנגדות השופט סולברג כעולה עם חוק ועדות החקירה.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "השופט סולברג: מתנגד לשופט עליון בראש ועדת החקירה ל-7.10",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020545-השופט-סולברג-מתנגד-לשופט-עליון-בראש-ועדת",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-30T18:30:46+00:00",
+      "angle": "מציין את התנגדות השופט סולברג לבחירת שופט כעומדת בקנה אחד עם חוק ועדות.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T06:50",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "ההכרעה הסופית צפויה בימים הקרובים לאחר התייעצות עם מספר גורמים.",
+        "detail": "ההכרעה הסופית צפויה בימים הקרובים לאחר התייעצות עם מספר גורמים - אין מידע על כך בכתבות."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-31T06:51",
+  "auto": true
+}

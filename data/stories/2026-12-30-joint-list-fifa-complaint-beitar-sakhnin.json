@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 20,
-    "c": 40,
-    "r": 40,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 2
+      "right": 3
     }
   },
   "image": {
@@ -92,6 +92,17 @@
       "published": "2026-12-30T14:41:36+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "הרשימה המאוחדת מעבירה קריאה ל-FIFA בעקבות שירו של אוהדי בית\"ר ירושלים",
+      "title_orig": "‘Death to Arabs’: Joint List takes Teddy Stadium chants to FIFA",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/702080",
+      "author": "",
+      "published": "2026-12-31T03:09:27+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -108,6 +119,6 @@
   },
   "published_at": "2026-12-30T18:45",
   "auto": true,
-  "updated_at": "2026-12-30T22:38",
-  "backfilled_at": "2026-12-30T22:38"
+  "updated_at": "2026-12-31T06:40",
+  "backfilled_at": "2026-12-31T06:40"
 }

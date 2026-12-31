@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 8,
-    "c": 34,
-    "r": 58,
+    "l": 7,
+    "c": 33,
+    "r": 60,
     "count": {
       "left": 1,
-      "center": 4,
-      "right": 7
+      "center": 5,
+      "right": 9
     }
   },
   "image": {
@@ -169,6 +169,39 @@
       "published": "2026-12-30T18:27:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "שלושה חודשים אחרי סיכול הפיגוע: טייס פליי דובאי יועמד לדין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IMDRCajNhTjlqaWhHX25RdmdPVS1XdkdfSEF0Zzg2OVo2LXpnS2kyUXZRZk95YS1waWNsY2dzOE9VRGNkQjMzRWxUdWUtWlA5Vld3REZNRkNOZnFadFFINnduaDBzUkZBQ1RtTA",
+      "author": "",
+      "published": "2026-12-30T13:46:28+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "בגין עבירות טרור: החשוד בחטיפת מטוס פליי דובאי יועמד לדין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3OUkzZzlsZ3BCTVMzaTJ6d24tOUd3TG5uTGxMazVhMi1mREhqd0k0bGtpVVZoNHE1bzVaeEgtTGpHLTJQb09QX1RGTllBVGZ4VXV2b0xYMzJOdXIxRkluUnNnUHJvamNCUkRpRU0weWE",
+      "author": "",
+      "published": "2026-12-30T11:02:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "איש טיסה מדובאיי יועמד לדין באמירויות בגין ניסיון פגיעה בישראל",
+      "title_orig": "UAE to prosecute Flydubai co-pilot accused of targeting Israel",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/702077",
+      "author": "",
+      "published": "2026-12-31T02:17:08+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -178,6 +211,6 @@
   },
   "published_at": "2026-12-30T14:51",
   "auto": true,
-  "updated_at": "2026-12-30T22:38",
-  "backfilled_at": "2026-12-30T22:38"
+  "updated_at": "2026-12-31T06:40",
+  "backfilled_at": "2026-12-31T06:40"
 }

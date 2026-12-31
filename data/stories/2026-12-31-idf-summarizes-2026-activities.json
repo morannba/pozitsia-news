@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-31-idf-summarizes-2026-activities",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2026-12-31T06:43",
+  "title": "צה\"ל סיכם את שנת 2026: אפס שיגורים מעזה, אלפי תקיפות באיראן",
+  "tag": "ביטחון · איראן · עזה",
+  "arena": "איראן | לבנון | עזה",
+  "summary_center": "צה\"ל פרסם סיכום פעילותו לשנת 2026, הכולל אפס שיגורים מרצועת עזה, יותר מ-10,800 תקיפות באיראן ו-11,700 מטרות שהותקפו בצפון. הושמדו כ-153 קמ של מנהרות בעזה.",
+  "summary_left": "",
+  "summary_right": "הדיווחים מדגישים את ההיסטוריה שנוצרה עם היעדר שיגורים מעזה, לצד תיאור התקיפות באיראן.",
+  "summary_center_frame": "סיקור עובדתי המתמקד במספרים ונתונים סטטיסטיים של פעילות צה\"ל בגזרות השונות.",
+  "common": "כל המקורות מדווחים על סיכום הפעילות הצבאית לשנת 2026, כולל היעדר שיגורים מעזה ותקיפות באיראן ובצפון.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "רצועת עזה",
+    "איראן",
+    "ישראל",
+    "צפון",
+    "מנהרות"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/12/30/0dcafc90-049d-11f2-b4e2-c5b14288d1ec__h1706_w2560.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/idf-2026-summary-zero-launches-gaza"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "אפס שיגורים מרצועת עזה, 8,500 גיחות לאיראן: צה\"ל מסכם את שנת 2026 בכל הגזרות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-2026-summary-zero-launches-gaza",
+      "author": "i24NEWS",
+      "published": "2026-12-31T03:58:00+00:00",
+      "angle": "i24NEWS מציג את הסיכום כעובדתי ומסכם פעילות צבאית בגזרות שונות.",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "צה\"ל מסכם שנה: היסטוריה בעזה ומכת אש באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020557-צהל-מסכם-שנה-היסטוריה-בעזה-ומכת-אש",
+      "author": "חדשות סרוגים",
+      "published": "2026-12-31T04:17:52+00:00",
+      "angle": "הסרוגים מדגישים את ההיסטוריה של היעדר שיגורים מעזה ואת עוצמת התקיפות באיראן.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "צה\"ל מסכם את 2026: אלפי תקיפות וחיסולים בצמרת ארגוני הטרור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148801",
+      "author": "",
+      "published": "2026-12-31T04:11:16+00:00",
+      "angle": "ערוץ 7 מתמקד במספרים של תקיפות וחיסולים שבוצעו בגזרות השונות.",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "צה\"ל בשנת 2026 במספרים: אלפי תקיפות באיראן, לבנון ושקט מעזה",
+      "title_orig": "IDF's 2026 in numbers: Thousands of strikes in Iran, Lebanon, no rocket fire from Gaza",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-919881",
+      "author": "",
+      "published": "2026-12-31T04:00:04+00:00",
+      "angle": "The Jerusalem Post מציג את הסיכום כעובדתי ומציין את היעדר שיגורים מעזה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2026-12-31T06:44",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "הושמדו כ-153 קמ של מנהרות בעזה.",
+        "detail": "הושמדו כ-153 קמ של מנהרות בעזה - הנתון על המנהרות (153 ק\"מ) מופיע רק בכתבה [1], ולא ב[2] או [3]."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2026-12-31T06:51",
+  "auto": true
+}

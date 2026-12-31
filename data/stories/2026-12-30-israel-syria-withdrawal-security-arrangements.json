@@ -23,13 +23,13 @@
   ],
   "disagreement": 8,
   "bias": {
-    "l": 10,
-    "c": 40,
-    "r": 50,
+    "l": 9,
+    "c": 36,
+    "r": 55,
     "count": {
       "left": 1,
       "center": 4,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -147,6 +147,17 @@
       "published": "2026-12-30T07:41:53+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "איזנקוט מכחיש את הדיווחים על נסיגה מסוריה: ״לא התקיים שיח כזה״",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01d3RhanNjVm80czVoV3RHU09MNS1PNHh0N3VQNmhkQUJJUGl1dUk2QUxCNFBoeEJOY3N2Nk9ZLVUzRmwyWGtjREpPOA",
+      "author": "",
+      "published": "2026-12-30T11:18:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -156,6 +167,6 @@
   },
   "published_at": "2026-12-30T14:51",
   "auto": true,
-  "updated_at": "2026-12-30T18:37",
-  "backfilled_at": "2026-12-30T22:38"
+  "updated_at": "2026-12-31T06:40",
+  "backfilled_at": "2026-12-31T06:40"
 }
