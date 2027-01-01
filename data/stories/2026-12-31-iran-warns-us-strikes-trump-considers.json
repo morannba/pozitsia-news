@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 26,
-    "c": 31,
-    "r": 43,
+    "l": 23,
+    "c": 39,
+    "r": 38,
     "count": {
       "left": 6,
-      "center": 7,
+      "center": 10,
       "right": 10
     }
   },
@@ -290,6 +290,39 @@
       "published": "2027-01-01T12:23:19+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "zman",
+      "title": "והיה אם תפרוץ מלחמה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.zman.co.il/755293/",
+      "author": "",
+      "published": "2027-01-01T06:30:03+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "דובר צבא איראן: \"מלחמה מוגבלת - טעות, לא נסכים לכך\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404426",
+      "author": "",
+      "published": "2026-12-31T16:14:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24en",
+      "title": "כיכר העיר בניו יורק: חגיגות ראש השנה האזרחי תחת אבטחה הדוקה על רקע איום של חידוש מלחמה עם איראן",
+      "title_orig": "Times Square: New Year’s Eve Under Tight Security Amid The Threat Of Renewed War With Iran",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMTNyWEV6cDB5WjRsOVlHY1paNWVld3pLcnRHclFoQzZBM3hwTnJpUjBhZ09hanc3dTlmQVdMR1FVRFZITkxiZ3JCYVlqZHh5RHV3cHpqSHl1R1NoanZadWN0X1RnNWpJdTFISWZTemk2REdid3Nld3ZuOXBvODQwc0d1bmtvRU9zVUtzSldVSEw4a0Z3eUJKVWFoQi1qTXdock1nODBmbG5udHl6bWtFYmlFN3VYc0ZmbUpwV3AxSlAtaUpwVzJ0bkxXcUVLdHRGVXdDaTZ6TjJqS0F1SjRrSkN3",
+      "author": "",
+      "published": "2026-12-31T09:18:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -299,6 +332,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T14:46",
-  "backfilled_at": "2027-01-01T14:46"
+  "updated_at": "2027-01-01T18:41",
+  "backfilled_at": "2027-01-01T18:41"
 }

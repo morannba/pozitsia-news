@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 57,
-    "c": 43,
-    "r": 0,
+    "l": 50,
+    "c": 40,
+    "r": 10,
     "count": {
-      "left": 4,
-      "center": 3,
-      "right": 0
+      "left": 5,
+      "center": 4,
+      "right": 1
     }
   },
   "image": {
@@ -114,6 +114,39 @@
       "published": "2027-01-01T10:59:50+00:00",
       "angle": "מדווח על ההרג של לפחות 15 פלסטינים ומעלה שאלות לגבי הסלמה במתיחות הביטחונית.",
       "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "תקיפות ישראליות בעזה הרגו לפחות 18 פלסטינים",
+      "title_orig": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "author": "",
+      "published": "2027-01-01T15:56:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "18 הרוגים בעזה – ההרוג היומי הגבוה ביותר בתקופת איזנקוט",
+      "title_orig": "Israeli strikes kill 18 in Gaza — highest daily death toll under PM Eisenkot",
+      "lang": "en",
+      "link": "https://nypost.com/2027/01/01/world-news/israeli-strikes-kill-18-in-gaza-highest-daily-death-toll-under-pm-eisenkot/",
+      "author": "",
+      "published": "2027-01-01T16:15:29+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דיווחים על 10 הרוגים בתקיפה ישראלית במרכז רצועת עזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByZzJPcXZwOTBYQ1QtcjJRMlI0bC1ld0Rkc0stV1FIOHJESzRxSU95cHJrZ201YUR4TE0wVENZb25GWlJjUy1RVW96bkpxdm93NktUWkx6bjNxYUw1SkNzSGNSZzg2ekZHcmNQZzBTcGI0LVBY",
+      "author": "",
+      "published": "2027-01-01T05:01:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -148,5 +181,7 @@
     "open": 1
   },
   "published_at": "2027-01-01T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-01T18:41",
+  "backfilled_at": "2027-01-01T18:41"
 }

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 12,
+    "c": 26,
+    "r": 62,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 3
+      "right": 5
     }
   },
   "image": {
@@ -103,6 +103,28 @@
       "published": "2027-01-01T03:57:00+00:00",
       "angle": "ישראל היום מדווח על העלייה במספר מקרי האובדנות ומציין את הצעדים שעושה הצבא.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "צה\"ל מסכם את 2026: 113 חללים בשנה החולפת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1149016",
+      "author": "",
+      "published": "2027-01-01T04:10:36+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "113 חללים לצה\"ל ב-2026: 50 הרוגים; 26 מתאבדים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020669-113-חללים-לצהל-ב-2026-50-הרוגים-26",
+      "author": "",
+      "published": "2027-01-01T04:00:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -119,5 +141,7 @@
     "open": 1
   },
   "published_at": "2027-01-01T14:55",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-01T18:40",
+  "backfilled_at": "2027-01-01T18:40"
 }

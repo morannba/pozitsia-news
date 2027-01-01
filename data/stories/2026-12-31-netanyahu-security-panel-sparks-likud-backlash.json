@@ -24,12 +24,12 @@
   "disagreement": 7,
   "bias": {
     "l": 7,
-    "c": 36,
-    "r": 57,
+    "c": 33,
+    "r": 60,
     "count": {
       "left": 1,
       "center": 5,
-      "right": 8
+      "right": 9
     }
   },
   "image": {
@@ -191,6 +191,17 @@
       "published": "2026-12-31T14:48:41+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "הליכוד בעקבות מעצר האח השכול: אכיפה בררנית",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1149097",
+      "author": "",
+      "published": "2027-01-01T12:20:55+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -200,8 +211,8 @@
   },
   "published_at": "2026-12-31T22:51",
   "auto": true,
-  "updated_at": "2027-01-01T14:46",
-  "backfilled_at": "2027-01-01T14:46",
+  "updated_at": "2027-01-01T18:41",
+  "backfilled_at": "2027-01-01T18:41",
   "facts": {
     "agreed": [
       {

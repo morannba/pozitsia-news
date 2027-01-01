@@ -22,13 +22,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 33,
-    "c": 50,
-    "r": 17,
+    "l": 29,
+    "c": 42,
+    "r": 29,
     "count": {
       "left": 2,
       "center": 3,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -102,6 +102,17 @@
       "published": "2026-12-31T20:44:31+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "\"התושבים אינם בני ערובה\": עשרות נסיעות אוטובוס בשומרון הופסקו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22191149",
+      "author": "",
+      "published": "2027-01-01T14:41:32+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -111,6 +122,6 @@
   },
   "published_at": "2026-12-31T22:51",
   "auto": true,
-  "updated_at": "2027-01-01T06:39",
-  "backfilled_at": "2027-01-01T14:45"
+  "updated_at": "2027-01-01T18:41",
+  "backfilled_at": "2027-01-01T18:41"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 22,
-    "c": 45,
-    "r": 33,
+    "l": 20,
+    "c": 50,
+    "r": 30,
     "count": {
       "left": 2,
-      "center": 4,
+      "center": 5,
       "right": 3
     }
   },
@@ -136,6 +136,17 @@
       "published": "2027-01-01T11:13:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "משטרה גרמנית רודפת האקרים רוסים החשודים בתקיפות מפריזי סופרמרקט",
+      "title_orig": "German police hunt Russian hackers who claimed supermarket freezer attacks",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORGo0VmRwc0RQVjZteDdhcU5tektFNUhwWTFkN2hJUUcwXzNhTy0tT0x5cG1ROUI3aXJocFlmdzdhYVVFTmY3RVRGQlFsc0NNOXJ1azFXNE1kRFY4RE1hc0lsOWppcjN4c1dVMWtqRXNGZW9mS2FoZGdPRXRNVTZIVS1ZSXpOTmM2S0kyMEh4TGJROWFaODlEU2ZUSXowLWxaV0NLYkdDNzB6RHZXX1FDMUxYMU9nQnNMdXN4TGlONy1UUHZFR19RcWNn",
+      "author": "",
+      "published": "2027-01-01T12:59:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -145,6 +156,6 @@
   },
   "published_at": "2026-12-31T22:51",
   "auto": true,
-  "updated_at": "2027-01-01T14:46",
-  "backfilled_at": "2027-01-01T14:46"
+  "updated_at": "2027-01-01T18:41",
+  "backfilled_at": "2027-01-01T18:41"
 }

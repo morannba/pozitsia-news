@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 26,
-    "c": 32,
-    "r": 42,
+    "l": 25,
+    "c": 35,
+    "r": 40,
     "count": {
       "left": 5,
-      "center": 6,
+      "center": 7,
       "right": 8
     }
   },
@@ -246,6 +246,17 @@
       "published": "2026-12-31T09:16:47+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "dw",
+      "title": "האם דיכוי קטאייב חיזבאללה בעיראק יכול לסייע ללבנון?",
+      "title_orig": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+      "lang": "en",
+      "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366",
+      "author": "",
+      "published": "2026-12-29T17:33:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -255,6 +266,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T14:46",
-  "backfilled_at": "2027-01-01T14:46"
+  "updated_at": "2027-01-01T18:41",
+  "backfilled_at": "2027-01-01T18:41"
 }

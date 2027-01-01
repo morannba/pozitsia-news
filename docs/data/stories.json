@@ -1,5 +1,51 @@
 [
  {
+  "id": "2027-01-01-dreary-netanyahu-shabbat-observance",
+  "date": "2027-01-01",
+  "url": "https://pozitsia.co.il/story/2027-01-01-dreary-netanyahu-shabbat-observance.html",
+  "title": "דרעי ביקר את נתניהו על שמירת מצוות: 'הייתי רוצה שהוא יודע מה זה שבת'",
+  "tag": "פוליטי · דת",
+  "entities": [
+   "אריה דרעי",
+   "בנימין נתניהו",
+   "ש\"ס",
+   "יאיר לפיד",
+   "יהדות התורה",
+   "ישראל"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "יו״ר ש”ס, אריה דרעי, התייחס בריאיון לפודקאסט לראש האופוזיציה בנימין נתניהו וציין כי היה רוצה לראות אותו מקפיד יותר על שמירת מצוות. דרעי שיבח את ניסיונו ותחושת השליחות של נתניהו, אך הביע ציפייה שיהיה ראש ממשלה “שיודע מה זה שבת”.",
+  "frames": {
+   "left": "",
+   "right": "הכתבה ב'סרוגים' מתמקדת בהערותיו של דרעי כלפי נתניהו ומתארת זאת כ\"עוקץ\". הכתבה מדגישה את ההתייחסות לנתניהו בנוגע לשמירת מצוות."
+  },
+  "sources": [
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968995",
+    "published": "2027-01-01T09:56:18+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020699-אריה-דרעי-עוקץ-את-נתניהו-ציפיתי-ממנו",
+    "published": "2027-01-01T10:41:21+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jOG9CanJLbXlwaWFGYlZWVGwzTkVwMUdBME1sMjBoTnRHS2k0djhmYjhFbGU0SHZBbHh5T0toT2lUM1hZOWN0cEpSSQ?oc=5",
+    "published": "2027-01-01T09:57:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2027-01-01-idf-casualty-figures-suicide-rise-2026",
   "date": "2027-01-01",
   "url": "https://pozitsia.co.il/story/2027-01-01-idf-casualty-figures-suicide-rise-2026.html",
@@ -17,7 +63,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 3
+   "right": 5
   },
   "summary": "נתוני צה״ל לשנה 2026 מציינים 113 חללים, מתוכם 50 נפלו בפעילות מבצעית. נרשמו 26 מקרי אובדנות - הנתון הגבוה ביותר מאז שנת 2010 – ו-13 חללים נוספים בתאונות דרכים, לצד ירידה במספר ניסיונות האובדנות.",
   "frames": {
@@ -60,6 +106,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22187586",
     "published": "2027-01-01T03:57:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1149016",
+    "published": "2027-01-01T04:10:36+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020669-113-חללים-לצהל-ב-2026-50-הרוגים-26",
+    "published": "2027-01-01T04:00:00+00:00"
    }
   ]
  },
@@ -79,9 +137,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 4,
-   "center": 3,
-   "right": 0
+   "left": 5,
+   "center": 4,
+   "right": 1
   },
   "summary": "לפחות 15 פלסטיניים נהרגו בתקיפות ברצועת עזה בראשית השנה החדשה, ביניהם שני ילדים. בין ההרוגים גם וליד אל-חלילי, פרמדיק שעבד עבור אגודת הסיוע הפלסטינית ושבעה מבני משפחתו.",
   "frames": {
@@ -130,6 +188,24 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelBmRmJ5RFNwWmowLUF4QThhTWs0TndGcGhnaGJvY2twelYtUUw2NHdlOUtqemc5NkhxYU42SVdCQkVOaUpwN2xkWWJPZGFtbi1pSlRtRnlibGluQ3ZvRG9aZlB5WGZKcGNDYld4TzRTRWdUdmEwSDFpRXNqM25MM0EwZlpPUGxKYzRGVTRPSVB5X0c0SXhYTHRmdHBxOFRuWFptbW5TMG9kR2ZYcUhZLWt5Y19CNktWSFE?oc=5",
     "published": "2027-01-01T10:59:50+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+    "published": "2027-01-01T15:56:35+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2027/01/01/world-news/israeli-strikes-kill-18-in-gaza-highest-daily-death-toll-under-pm-eisenkot/",
+    "published": "2027-01-01T16:15:29+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByZzJPcXZwOTBYQ1QtcjJRMlI0bC1ld0Rkc0stV1FIOHJESzRxSU95cHJrZ201YUR4TE0wVENZb25GWlJjUy1RVW96bkpxdm93NktUWkx6bjNxYUw1SkNzSGNSZzg2ekZHcmNQZzBTcGI0LVBY",
+    "published": "2027-01-01T05:01:49+00:00"
    }
   ]
  },
@@ -150,7 +226,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 3,
+   "center": 4,
    "right": 6
   },
   "summary": "צה\"ל ושב\"כ חיסלו שני מחבלים מרצועת עזה, ביניהם ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר. התקיפה בוצעה במרכז הרצועה וגרמה לפגיעתם של מחבלים נוספים. משרד הבריאות הפלסטיני דיווח על תשעה הרוגים בעזה.",
@@ -212,6 +288,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-slays-two-hamas-terrorists-in-central-gaza-including-oct-7-attacker",
     "published": "2027-01-01T09:25:42+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTVB2VjdfNW1uQWFyTFpWcjF2T2l2Tkk1Tm1zNHN1WXp5TXQzSlJ5c2gzRk1uaFprcEczR2ZDZWhSb0hHa3N1LTJxWXhla1hObmkzOUh0S3VxbzhlOFBZRmlTVUNJR0hkSnVCdEdiY1QtWDlf",
+    "published": "2026-12-30T05:11:26+00:00"
    }
   ]
  },
@@ -231,7 +313,7 @@
   "coverage": {
    "left": 0,
    "center": 6,
-   "right": 3
+   "right": 4
   },
   "summary": "כוחות יוניפי\"ל (יוניפיל) החלו תהליך נסיגה מדרום לבנון, לאחר כמעט 50 שנה. הנסיגה צפויה להיות הדרגתית ומסודרת ותושלם עד סוף שנת 2027; כיום פרוסים בכ-48 מוצבים כ-7,000 חיילים ואזרחים.",
   "frames": {
@@ -292,6 +374,12 @@
     "lean": "center",
     "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
     "published": "2027-01-01T09:28:48+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/world/unifil-mandate-reaches-its-end",
+    "published": "2026-12-31T21:16:37+00:00"
    }
   ]
  },
@@ -312,7 +400,7 @@
   "disagreement": 2,
   "coverage": {
    "left": 2,
-   "center": 1,
+   "center": 2,
    "right": 4
   },
   "summary": "אמיר קטאר שוחח טלפונית עם הנשיא לשעבר דונלד טראמפ, בה דיברו על מאמצים להרגעת המתחים במזרח התיכון ומניעת הסלמה. השניים הדגישו את החשיבות של קידום דיאלוג ודרכים דיפלומטיות לפתרון סכסוכים.",
@@ -362,6 +450,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/702215",
     "published": "2027-01-01T01:14:28+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cU55VkVBSnB0QWlSa2RQTEw0MGJHczd5SWdYMERLNlRlYmE0NGRka096bU9kdjQ2YmRxU25pbVpGcGl4d19QZXJKUmZ5OHc5RnJVVDVHaXo5RFdTdlc3VFVxVWI",
+    "published": "2026-12-31T15:26:00+00:00"
    }
   ]
  },
@@ -383,7 +477,7 @@
   "coverage": {
    "left": 0,
    "center": 0,
-   "right": 7
+   "right": 8
   },
   "summary": "על רקע דריכות ביטחונית, ראש עיריית ראשון לציון, רז קינסטליך, ביטל טיסתו המתוכננת. דובר צבא איראן, מוחמד אכרמי ניא, הזהיר מפני תגובה מיידית ובלתי מוגבלת לתוקפנות כלשהי. שר הביטחון ליברמן הצהיר כי ישראל ערוכה לכל התפתחות.",
   "frames": {
@@ -432,6 +526,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/liberman-israel-ready-for-any-development-amid-iran-tensions",
     "published": "2026-12-31T17:38:17+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020431-לקראת-הימים-הקרובים-מדא-בהנחיות-לציבור",
+    "published": "2026-12-29T18:39:08+00:00"
    }
   ]
  },
@@ -592,7 +692,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 4,
+   "center": 5,
    "right": 3
   },
   "summary": "קבוצת ההאקרים 'חנדלה', המזוהה עם משרד המודיעין האיראני, טוענת כי פרצה למצלמות השב\"כ בבסיס חיל האוויר חצרים וצילמה את הבסיס. גורמים צבאיים מסרו בתגובה כי לא הייתה פריצה למצלמות הבסיס והתיעודים הגיעו מאזורים היקפיים.",
@@ -654,6 +754,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdkcwbHZMZk55bWVHWTd5d1JXYWl2NTRSaUJoSFFCRGhKQ2hGYzNQWlk3dVpYTVE0UDUyZ2ZSdk1kNWVjNHVfSVNGeW4tMl9uWXNhZnJvQ0Y5Wmh0d1diWHRTUVRCX29xQnlHdzk1MjFCZmV5R1lTd19OU0lkYUs0aDJiNHlrV0NneERpaURKSFZrRm42eVJJZkk0QnJ1UHNGcnMwcFNWYXZzZ2Z4NWZ0Q3ZWVUlVRkZtaVJ1MGNXeWNoX09ZS2N0aU1xVHdfMHhkOUZkTF91S0JsYWQ0eVV4R2V5V0x4SkdwT0VMWk5SOC1vNXdzalMwaEstZTNOeTdhYlgyY1BmbmFpVzBsOE4xYU0zd29rUQ",
     "published": "2027-01-01T11:13:00+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORGo0VmRwc0RQVjZteDdhcU5tektFNUhwWTFkN2hJUUcwXzNhTy0tT0x5cG1ROUI3aXJocFlmdzdhYVVFTmY3RVRGQlFsc0NNOXJ1azFXNE1kRFY4RE1hc0lsOWppcjN4c1dVMWtqRXNGZW9mS2FoZGdPRXRNVTZIVS1ZSXpOTmM2S0kyMEh4TGJROWFaODlEU2ZUSXowLWxaV0NLYkdDNzB6RHZXX1FDMUxYMU9nQnNMdXN4TGlONy1UUHZFR19RcWNn",
+    "published": "2027-01-01T12:59:52+00:00"
    }
   ]
  },
@@ -674,7 +780,7 @@
   "coverage": {
    "left": 2,
    "center": 3,
-   "right": 1
+   "right": 2
   },
   "summary": "עשרות מתנחלים חסמו את כביש 505 בשומרון ויידו אבנים על רכבים פלסטיניים, בעקבות פינוי המאחז 'תל תלפיות'. שלושה חשודים עוכבו. חלק מהפורעים הגיעו לכפר קוסרה.",
   "frames": {
@@ -717,6 +823,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1404505",
     "published": "2026-12-31T20:44:31+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22191149",
+    "published": "2027-01-01T14:41:32+00:00"
    }
   ]
  },
@@ -738,7 +850,7 @@
   "coverage": {
    "left": 1,
    "center": 5,
-   "right": 8
+   "right": 9
   },
   "summary": "ראש הממשלה גדי איזנקוט מינה ועדה ציבורית מייעצת לענייני אבטחת אישים שתדון בין היתר בסדרי האבטחה של ראש הממשלה לשעבר בנימין נתניהו ומשפחתו. בליכוד תקפו את ההחלטה בטענה שהיא מסוכנת ומבוססת על שיקולים פוליטיים, תוך ציון התבטאויות קודמות של חברי הוועדה נגד נתניהו.",
   "frames": {
@@ -829,6 +941,12 @@
     "lean": "right",
     "link": "https://www.jdn.co.il/news/2798332/",
     "published": "2026-12-31T14:48:41+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1149097",
+    "published": "2027-01-01T12:20:55+00:00"
    }
   ]
  },
@@ -849,7 +967,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 3,
+   "center": 4,
    "right": 6
   },
   "summary": "כ-60 מפקדים בכירים במילואים חתמו על עצומה שדורשת לעצור את החקירה הפלילית נגד שלושה מג\"דים ששירתו בעזה. השלושה נחקרו בידי מצ\"ח בחשד למעורבות ב\"נוהל יתוש\", שבו לפי החשד נשלחו פלסטינים בלתי מעורבים לסרוק מבנים ומנהרות לפני כניסת הכוחות.",
@@ -911,6 +1029,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zektabC1iM2xyQ3dVZ19RT3FQcm81NmE2TFoxc2tJVTJpYmo2UjNSd0RfUTZTOEMybzdKYmpmQnJ5NXlma2JBZTdYZGx1bkJIcU5xODBmNXhNcnlqS252TEVRbFp1WExIejZVQ01MWXhJcWl6bzMw",
     "published": "2026-12-31T18:33:43+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fbVRsVmpFUEFSc2xzVUZyTXVvNlZPTURnTVpIaDl1bHhCejI5VFlWTlRMWjNJek1ETXhWc0l6cUVDcS1GRGNCV3lvMUY3d0ZCTlNreEEzOXR1ZGsyU3piYm53",
+    "published": "2026-12-31T11:40:28+00:00"
    }
   ]
  },
@@ -932,7 +1056,7 @@
   "coverage": {
    "left": 3,
    "center": 4,
-   "right": 6
+   "right": 8
   },
   "summary": "הפגנות של הימין נגד ממשלת איזנקוט נערכו ביום חמישי בערב במוקדים רבים ברחבי הארץ, בשבוע השלישי ברציפות. בירושלים נחסם גשר המיתרים ותנועת הרכבת הקלה הופסקה אחרי שמפגינים ירדו למסילה. המשטרה עצרה מפגין שבית משפט אסר עליו להשתתף בהתקהלויות.",
   "frames": {
@@ -1017,6 +1141,18 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/israel-news/gedera-protester-hit-by-truck-protests",
     "published": "2026-12-31T19:04:18+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/economy/2798178/",
+    "published": "2026-12-31T12:08:02+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1148903",
+    "published": "2026-12-31T12:05:00+00:00"
    }
   ]
  },
@@ -1118,9 +1254,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
-   "right": 6
+   "right": 9
   },
   "summary": "בית המשפט העליון הורה למשטרה וליועמשית להשיב עד מחר לעתירה שהוגשה נגד השימוש ברימוני הלם בהפגנות. בן גביר עתר לבגץ בדרישת הפסקת שימוש ברימונים, בטענה לפגיעות קשות במחאות ימין.",
   "frames": {
@@ -1187,6 +1323,30 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020623-עתירה-דחופה-לבגץ-ברקע-הפגנות-הימין",
     "published": "2026-12-31T12:16:52+00:00"
+   },
+   {
+    "outlet": "hamakom",
+    "lean": "left",
+    "link": "https://www.ha-makom.co.il/ben-gvir-stun-grenades-petition/",
+    "published": "2027-01-01T13:20:08+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/local/article/22172098",
+    "published": "2026-12-30T05:14:39+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2798788/",
+    "published": "2027-01-01T10:14:24+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/mk-feiglin-urges-police-to-refuse-orders-to-use-stun-grenades-at-protests",
+    "published": "2027-01-01T09:39:14+00:00"
    }
   ]
  },
@@ -1389,7 +1549,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 6,
-   "center": 7,
+   "center": 10,
    "right": 10
   },
   "summary": "שר החוץ האיראני, עבאס אראצ'י, הצהיר על מוכנות למלחמה בעקבות דיווחים שארה\"ב בוחנת צעדים צבאיים חדשים נגד איראן. ספינות מלחמה אמריקניות שבדרך למזרח התיכון מעוררות דריכות בישראל, אך עדיין אין תגבורת משמעותית באזור.",
@@ -1535,6 +1695,24 @@
     "lean": "center",
     "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
     "published": "2027-01-01T12:23:19+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/755293/",
+    "published": "2027-01-01T06:30:03+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404426",
+    "published": "2026-12-31T16:14:12+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMTNyWEV6cDB5WjRsOVlHY1paNWVld3pLcnRHclFoQzZBM3hwTnJpUjBhZ09hanc3dTlmQVdMR1FVRFZITkxiZ3JCYVlqZHh5RHV3cHpqSHl1R1NoanZadWN0X1RnNWpJdTFISWZTemk2REdid3Nld3ZuOXBvODQwc0d1bmtvRU9zVUtzSldVSEw4a0Z3eUJKVWFoQi1qTXdock1nODBmbG5udHl6bWtFYmlFN3VYc0ZmbUpwV3AxSlAtaUpwVzJ0bkxXcUVLdHRGVXdDaTZ6TjJqS0F1SjRrSkN3",
+    "published": "2026-12-31T09:18:00+00:00"
    }
   ]
  },
@@ -1791,7 +1969,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 5,
-   "center": 6,
+   "center": 7,
    "right": 8
   },
   "summary": "צה\"ל תקף אוטובוס באזור טריפולי, צפון לבנון. לפי דובר צה\"ל וכתבות מימין, האוטובוס היה אמור להעביר אמצעי לחימה לחיזבאללה. צבא לבנון מסר שבדיקה ראשונית לא מצא כלי נשק או תחמושת באוטובוס.",
@@ -1913,6 +2091,12 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlZ4U25nZXQ0WWgtRXFQNUxoTFI5UzNTZWRqdWs0SEVyVTNrekN5LUU5N1VGUTZfQ3M5eVhHNE5YSmNRWVhibU54bW9tVXpvdTdBcWlfZkUtdm9jbXk2ZHFueWhCbnNhZWxGX1hnc25FaG5VOGhfNGdxRFc5Y0c3cWhIZWhQZU93YkpkU3lDMEFhT0ZiSXF2QkNQbm5UQnhTRzMw0gGoAUFVX3lxTE9rdGtkNWdwRHV3M2hTSzY1V3ZIOGVLNS0weVkxY0NaVE5fcVk3Y1dYTUJJajlRQ3p6czltX3pUUlIxalRKTWMzVkF3UVJoczA5Q2E1TGRqcnZrdUpXTkZCdjREWG1mZ2p6b0tNNEpfNW9rakJkS0tuTXltRDJFakdCRHN4Y0ZCZW1jSTd5UUF0ZDBhRUdCdUROSkt6b01jT0RIWk0weUl6NQ",
     "published": "2026-12-31T09:16:47+00:00"
+   },
+   {
+    "outlet": "dw",
+    "lean": "center",
+    "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366",
+    "published": "2026-12-29T17:33:00+00:00"
    }
   ]
  },
