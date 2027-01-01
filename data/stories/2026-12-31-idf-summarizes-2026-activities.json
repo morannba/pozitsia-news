@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 0,
-    "c": 27,
-    "r": 73,
+    "l": 8,
+    "c": 25,
+    "r": 67,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 3,
       "right": 8
     }
@@ -158,6 +158,17 @@
       "published": "2026-12-31T05:43:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "שנת הישרדות וטבח: תמונות מעזה בשנת 2026",
+      "title_orig": "A year of ongoing genocide and survival: Gaza 2026 in pictures",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/news/year-ongoing-genocide-and-survival-gaza-2026-pictures",
+      "author": "",
+      "published": "2026-12-31T12:03:07+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -175,6 +186,6 @@
   },
   "published_at": "2026-12-31T06:51",
   "auto": true,
-  "updated_at": "2026-12-31T22:43",
-  "backfilled_at": "2026-12-31T22:43"
+  "updated_at": "2027-01-01T06:39",
+  "backfilled_at": "2027-01-01T06:39"
 }

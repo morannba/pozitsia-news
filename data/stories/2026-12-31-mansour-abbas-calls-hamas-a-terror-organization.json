@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 29,
-    "c": 28,
-    "r": 43,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 3
+      "right": 4
     }
   },
   "image": {
@@ -114,6 +114,17 @@
       "published": "2026-12-31T17:26:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "מסעוד עבאס: חמאס 'בהחלט' ארגון טרור וישראל מדינה יהודית ודמוקרטית",
+      "title_orig": "Mansour Abbas: Hamas 'absolutely' a terrorist group, Israel a Jewish, democratic state - report",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920019",
+      "author": "",
+      "published": "2027-01-01T00:36:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -123,6 +134,6 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2026-12-31T22:43",
-  "backfilled_at": "2026-12-31T22:43"
+  "updated_at": "2027-01-01T06:39",
+  "backfilled_at": "2027-01-01T06:39"
 }

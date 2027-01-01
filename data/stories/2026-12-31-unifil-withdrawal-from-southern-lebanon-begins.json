@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-31-unifil-withdrawal-from-southern-lebanon-begins",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2027-01-01T06:45",
+  "title": "יוניפי”ל יחל נסיגה מדרום לבנון לאחר כמעט 50 שנה",
+  "tag": "ביטחון · לבנון",
+  "arena": "לבנון",
+  "summary_center": "כוחות יוניפי\"ל (יוניפיל) החלו תהליך נסיגה מדרום לבנון, לאחר כמעט 50 שנה. הנסיגה צפויה להיות הדרגתית ומסודרת ותושלם עד סוף שנת 2027; כיום פרוסים בכ-48 מוצבים כ-7,000 חיילים ואזרחים.",
+  "summary_left": "",
+  "summary_right": "הנסיגה מתוארת כאילו מסיימת עידן.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על תחילת נסיגת כוחות יוניפי\"ל מדרום לבנון, ועל משך הזמן הצפוי לתהליך.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "יוניפי”ל",
+    "דרום לבנון",
+    "ירושלים",
+    "חיזבאללה"
+  ],
+  "disagreement": 1,
+  "bias": {
+    "l": 0,
+    "c": 67,
+    "r": 33,
+    "count": {
+      "left": 0,
+      "center": 2,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://images.i24news.co.il/cdn-cgi/image/format=auto,quality=80,fit=cover,width=1200,height=630/2026/11/18/7e3e6bc0-e368-11f1-a673-976a4232f809__h4000_w5756.jpg",
+    "credit": "i24NEWS",
+    "credit_link": "https://www.i24news.tv/he/news/news/defense-news/unifil-begins-withdrawal-from-south-lebanon"
+  },
+  "sources": [
+    {
+      "source": "i24he",
+      "title": "סופו של עידן: כוח יוניפי\"ל יחל לסגת מחר מדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/unifil-begins-withdrawal-from-south-lebanon",
+      "author": "i24NEWS",
+      "published": "2026-12-31T09:27:36+00:00",
+      "angle": "i24NEWS מדווח על תחילת הנסיגה הצפויה ועל מספר החיילים והמוצבים.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "אחרי כמעט 50 שנה: כוחות יוניפי\"ל יחלו בנסיגה מדרום לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96MVdmTUc3dUw1cExoaFA5cGlVcE1HUnhJOE5hckdjTDZPV1JnV3BjNkp6VVJRMGtFTVNwRnUxcnpFMF9za3RaemxlUlUyUU1yYTI4Wk5KeXlzUjRkbFpBdzEtcWNoUQ?oc=5",
+      "author": "",
+      "published": "2026-12-31T09:00:43+00:00",
+      "angle": "כאן חדשות מציין את משך הזמן של כמעט חמישים שנה מאז שהחלה הפעילות",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "אחרי כמעט חמישה עשורים: יוניפי\"ל מתחיל לעזוב את לבנון",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWTdlQXF4eFlmY1JoVHN5WkloT1RIS3hJSFl3MnNRbEdDMnJvRXh0aml4dFQ2UzAtelBOOXp0OGRpY0I5ZlVnZ3BQdXBMUjRmLVJ6b2hHUE5ZbWxaMno5WWJaNEdKMjl4WWZhVg?oc=5",
+      "author": "",
+      "published": "2026-12-31T08:28:30+00:00",
+      "angle": "מקור ראשון מתאר את האירוע כסיום של עידן.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-01T06:45",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-01T06:46",
+  "auto": true
+}

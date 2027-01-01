@@ -23,11 +23,11 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 10,
-    "c": 33,
-    "r": 57,
+    "l": 14,
+    "c": 31,
+    "r": 55,
     "count": {
-      "left": 2,
+      "left": 3,
       "center": 7,
       "right": 12
     }
@@ -268,6 +268,17 @@
       "published": "2026-12-30T13:35:29+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "דיווח חי: המלחמה באיראן - אל ג'זירה",
+      "title_orig": "Iran war live - Al Jazeera",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanNGaE91V1JSOHE5X0MzWFZhSDFRX0Frb215M0h3ZEJkQ05LN2V2MFZLNW8tdlV2REZVY3VhM0NyYXpiTkxsaE0ySWE2T0NaOEZnMGNuNW13NVAtZWZYMUZjbDdMQmJVc2dTVlVrcFBXS0VaMVJQV3BSQVlxb1pNWVozVGkyV0l4bndHR2VNaEdMeEdTNDNELWRCRGdEYlJaZ3V1Tk43eTB5WlcyRlkzbjB0YXVrdVBHSWx5dmk3emxnWUdRMWlvS2c5TjFvMlk1R05uSzM0dw",
+      "author": "",
+      "published": "2026-12-31T05:34:59+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -292,6 +303,6 @@
   },
   "published_at": "2026-12-31T06:51",
   "auto": true,
-  "updated_at": "2026-12-31T22:43",
-  "backfilled_at": "2026-12-31T22:43"
+  "updated_at": "2027-01-01T06:39",
+  "backfilled_at": "2027-01-01T06:39"
 }

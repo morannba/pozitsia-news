@@ -23,13 +23,13 @@
   ],
   "disagreement": 0,
   "bias": {
-    "l": 24,
-    "c": 41,
-    "r": 35,
+    "l": 22,
+    "c": 39,
+    "r": 39,
     "count": {
       "left": 4,
       "center": 7,
-      "right": 6
+      "right": 7
     }
   },
   "image": {
@@ -224,6 +224,17 @@
       "published": "2026-12-31T17:55:50+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "חקירת המג\"דים: איתם דורש את התערבות ליברמן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1148846",
+      "author": "",
+      "published": "2026-12-31T08:13:19+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -316,6 +327,6 @@
       }
     ]
   },
-  "updated_at": "2026-12-31T22:43",
-  "backfilled_at": "2026-12-31T22:43"
+  "updated_at": "2027-01-01T06:39",
+  "backfilled_at": "2027-01-01T06:39"
 }

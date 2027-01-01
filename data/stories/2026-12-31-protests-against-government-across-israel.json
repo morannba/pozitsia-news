@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 38,
+    "l": 27,
     "c": 37,
-    "r": 25,
+    "r": 36,
     "count": {
       "left": 3,
-      "center": 3,
-      "right": 2
+      "center": 4,
+      "right": 4
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2026-12-31T18:33:48+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מחאת הימין נגד הממשלה: מפגינים חוסמים את הכניסה לירושלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22187152",
+      "author": "לידור סולטן",
+      "published": "2026-12-31T18:02:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "מחאות הימין נגד הממשלה יצאו לדרך: הפגנות בעשרות מוקדים ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqUlM4RzJnM1lsM2RuTU5GWUl5Z2EwdkJWdkJhNFNSMFktSnYwNW93c2RVV2ZDMUhjTzdWYThpNnlfaWtZNTlUS1ppNA?oc=5",
+      "author": "",
+      "published": "2026-12-31T17:31:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "הפגנות נגד הממשלה בכמה מוקדים בארץ, מוחים חסמו כבישים בי-ם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hbG9LanNhYVlabXFfVC1aZ2d0OHRGanZVeThoNFJLOVJLRzE4X3Zqa0lkREZQOGdHVTR4aVpiN2RIRFN2SVJFMU1JMnkxaGYzRjFCUFViMWhqeFFMOU5hbkpvM2o",
+      "author": "",
+      "published": "2026-12-31T17:59:35+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -142,6 +175,6 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2026-12-31T22:43",
-  "backfilled_at": "2026-12-31T22:43"
+  "updated_at": "2027-01-01T06:39",
+  "backfilled_at": "2027-01-01T06:39"
 }

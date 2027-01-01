@@ -24,12 +24,12 @@
   "disagreement": 6,
   "bias": {
     "l": 0,
-    "c": 29,
-    "r": 71,
+    "c": 22,
+    "r": 78,
     "count": {
       "left": 0,
       "center": 2,
-      "right": 5
+      "right": 7
     }
   },
   "image": {
@@ -114,6 +114,28 @@
       "published": "2026-12-31T10:46:41+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בעקבות הפציעות בהפגנות: דרישה לעצור את השימוש במכת\"זיות וברימוני הלם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/local/article/22172098",
+      "author": "",
+      "published": "2026-12-30T05:14:39+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "עתירה דחופה לבג\"ץ ברקע הפגנות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020623-עתירה-דחופה-לבגץ-ברקע-הפגנות-הימין",
+      "author": "",
+      "published": "2026-12-31T12:16:52+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -130,6 +152,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2026-12-31T18:42",
-  "backfilled_at": "2026-12-31T22:43"
+  "updated_at": "2027-01-01T06:39",
+  "backfilled_at": "2027-01-01T06:39"
 }

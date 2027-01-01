@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 0,
-    "c": 50,
-    "r": 50,
+    "l": 9,
+    "c": 36,
+    "r": 55,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 4,
-      "right": 4
+      "right": 6
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2026-12-31T18:50:42+00:00",
       "angle": "מציג את התקיפה תוך ציון טענות הליכוד על קשר בין הוועדה לבין איומים מצד המשטר האיראני.",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "הליכוד מאשים את איזנקוט בסיכון חיי נתניהו ובני משפחתו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VSjFEZERiSDF5OFF3SGpXRllmeElqMzZKUU5UMF80UW1Jc0x5VUNEUEY3TlZlY1BHdkdfRkhsek9KeUkxQVl2NEwtNA",
+      "author": "",
+      "published": "2026-12-31T17:21:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "איזנקוט מינה יועצי אבטחה אישיים; נתניהו: ראש הממשלה מסכן את חיי",
+      "title_orig": "Eisenkot taps personal security advisers; Netanyahu: PM 'endangering' my life",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxONmswVFhiMWRQa0RDWWkwckkxOXp2S2tBbk5ELVVsYXRydmtnRmh2VnJONWNVcTZiV3dFQmVCNThLUHBpQjB2RzIyZGZzR0tQM05XTVp5bWcyOXJ6T0Flbm5DaFlxSWs0U1paaU12S3EyT2xoSUN1ZklYc2o1aERmZGp5YjRQWER3ckxIVUxiZzFBdVAwUk9PbHRSa3gxM3YwbTNvVzBNWjZaUVBpanlETnNIOWtreHg2RUFxNzk5YWcxY2I2Ri1QSkJvMkxGd0dBd3ptWkpZZ3RHeTVSTEtJODN6c1h4OERXRUFkdVJSUWpqSlMyQzJvbEpEY0NBOWdUbTZJSzJISUNZTC1JYXdZVm11VXlwbVpaTTQyQlJB",
+      "author": "",
+      "published": "2026-12-31T21:54:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "הליכוד לאיזנקוט וגולן לאחר חשיפת חדשות 14: \"נפלתם על הראש?\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004461/",
+      "author": "",
+      "published": "2026-12-30T19:51:54+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,5 +166,7 @@
     "open": 0
   },
   "published_at": "2026-12-31T22:51",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-01T06:39",
+  "backfilled_at": "2027-01-01T06:39"
 }

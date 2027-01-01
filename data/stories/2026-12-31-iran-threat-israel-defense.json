@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-31-iran-threat-israel-defense",
+  "type": "story",
+  "status": "published",
+  "date": "2026-12-31",
+  "created": "2027-01-01T06:42",
+  "title": "דריכות ביטחונית: איראן מזהירה, אין שינוי בהנחיות פיקוד העורף",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "על רקע דריכות ביטחונית, ראש עיריית ראשון לציון, רז קינסטליך, ביטל טיסתו המתוכננת. דובר צבא איראן, מוחמד אכרמי ניא, הזהיר מפני תגובה מיידית ובלתי מוגבלת לתוקפנות כלשהי. שר הביטחון ליברמן הצהיר כי ישראל ערוכה לכל התפתחות.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין מדגישים את האיום מצד איראן, תוך ציטוט של דובר צבא איראן המזהיר מפני תגובה מיידית ובלתי מוגבלת. הכתבות מתייחסות לביטול טיסתו של ראש העירייה כחלק מהדריכות.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על איום מצד איראן ועל כך שאין שינוי בהנחיות פיקוד העורף.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ראשון לציון",
+    "רז קינסטליך",
+    "איראן",
+    "מוחמד אכרמי ניא",
+    "פיקוד העורף",
+    "ליברמן"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 0,
+    "r": 100,
+    "count": {
+      "left": 0,
+      "center": 0,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://www.jdn.co.il/wp-content/uploads/2026/08/1405042017442525837506514.jpg",
+    "credit": "JDN",
+    "credit_link": "https://www.jdn.co.il/news/2798371/"
+  },
+  "sources": [
+    {
+      "source": "jdn",
+      "title": "דריכות בישראל: באיראן מאיימים בהסלמה – אין שינוי בהנחיות פיקוד העורף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2798371/",
+      "author": "מערכת JDN",
+      "published": "2026-12-31T16:17:56+00:00",
+      "angle": "הכתבה מתמקדת באיום האיראני ובביטול הטיסה של ראש עיריית ראשון לציון.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "שר הביטחון ליברמן: \"ערוכים לכל התפתחות, כרגע אין שינוי בהנחיות\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVSUZfaXRLakliTjVXRmlBUnJYTk1ma0w2ZnJxRlZmMUx0V1lSX0pTYWxTNlZUdm56aXVTU2V0TjVPazlXRDBicW1qdw?oc=5",
+      "author": "",
+      "published": "2026-12-31T11:46:00+00:00",
+      "angle": "הכתבה מתמקדת בדברי שר הביטחון על מוכנות ישראל לכל התפתחות.",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "שר הביטחון: \"ערוכים לכל התפתחות - גם באיראן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CcFJHVVdJa2UzTS1DOGd0RjZzMWs1aW9FeUc4TmxPaGlOaW9CSTV2R202YjRNdmJmdF9CM3R1bkhUeGVKSGdtc0pGWjVQWTFQYVRrN2E4RXl3eEQ1Y3pzUzQycXRLZDBx?oc=5",
+      "author": "",
+      "published": "2026-12-31T10:48:07+00:00",
+      "angle": "הכתבה מתמקדת בדברי שר הביטחון על מוכנות ישראל לכל התפתחות.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-01T06:42",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-01T06:46",
+  "auto": true
+}
