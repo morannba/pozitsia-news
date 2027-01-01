@@ -1,5 +1,139 @@
 [
  {
+  "id": "2027-01-01-idf-casualty-figures-suicide-rise-2026",
+  "date": "2027-01-01",
+  "url": "https://pozitsia.co.il/story/2027-01-01-idf-casualty-figures-suicide-rise-2026.html",
+  "title": "סיכום נתוני צה״ל לשנת 2026: עלייה במספרי החללים ומקרי האובדנות",
+  "tag": "ביטחון · צבא, בריאות הנפש",
+  "entities": [
+   "צה״ל",
+   "גזרה לבנון",
+   "רצועת עזה",
+   "יהודה ושומרון",
+   "אלון שמריז",
+   "משרד הביטחון"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 3
+  },
+  "summary": "נתוני צה״ל לשנה 2026 מציינים 113 חללים, מתוכם 50 נפלו בפעילות מבצעית. נרשמו 26 מקרי אובדנות - הנתון הגבוה ביותר מאז שנת 2010 – ו-13 חללים נוספים בתאונות דרכים, לצד ירידה במספר ניסיונות האובדנות.",
+  "frames": {
+   "left": "המקום הכי חם בגיהנום מתמקד בעלייה של מקרי אובדנות בצה״ל ובמספר החיילים שנפגעו מלחץ נפשי, ומציין כי 24 מקרים של מי שלא היו בשירות פעיל נשארו מחוץ למניין.",
+   "right": "כיכר השבת ו-בחדרי חרדים מדגישים את מספר הנופל בפעילות מבצעית (50), ומציגים יחס להקשרים נוספים כמו תאונות דרכים או מחלות. ישראל היום שמים דגש על הניסיונות למנוע אובדנות."
+  },
+  "sources": [
+   {
+    "outlet": "hamakom",
+    "lean": "left",
+    "link": "https://www.ha-makom.co.il/idf-suicides-2026/",
+    "published": "2027-01-01T07:16:52+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-deaths-2026-suicide-cases-rise",
+    "published": "2027-01-01T07:56:37+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/yokra15008564",
+    "published": "2027-01-01T04:01:16+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ORk9INDdJUk0wMU1OZldTd1BlUGZXOW1SYVNJSHc4cmRRSXVTS09hdzNfZFpxbnFXZGVOVXo3VGpPX0lSWDlYamZNWQ?oc=5",
+    "published": "2027-01-01T06:13:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/idf-2026-casualties-annual-data",
+    "published": "2027-01-01T03:59:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22187586",
+    "published": "2027-01-01T03:57:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-gaza-strikes-palestinians-killed",
+  "date": "2027-01-01",
+  "url": "https://pozitsia.co.il/story/2027-01-01-gaza-strikes-palestinians-killed.html",
+  "title": "תקיפות ברצועת עזה: לפחות 15 פלסטיניים נהרגו, ביניהם ילדים",
+  "tag": "ביטחון · עזה",
+  "entities": [
+   "רצועת עזה",
+   "צה\"ל",
+   "חמאס",
+   "גדי איזנקוט",
+   "וליד אל-חלילי",
+   "אגודת הסיוע הפלסטינית"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 4,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "לפחות 15 פלסטיניים נהרגו בתקיפות ברצועת עזה בראשית השנה החדשה, ביניהם שני ילדים. בין ההרוגים גם וליד אל-חלילי, פרמדיק שעבד עבור אגודת הסיוע הפלסטינית ושבעה מבני משפחתו.",
+  "frames": {
+   "left": "המקורות השמאליים מדגישים את היקף האסון ואת פגיעה בחפים מפשע, כולל בני משפחה ופרמדיק. חלקם מציינים כי אב המשפחה היה נהג אמבולנס שעבד בשורותיה.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+    "published": "2027-01-01T11:51:47+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVHM2ZGlMbUFTdkJtdjVrLXo4bktNU1dubXV6dEhxUmxKdzlBSU8zN0pRR1h5U3Fkd1VpRUhiVWJUZFd2VzJtOUN5M3h2YUFHMW5QZUtMOVowcGZRQ3RVUk91SVhVYXBFV3k2ZmJPWVhVMEVueDZuQlVRU3p1X1EtY3h3dXlkbjlORlRscDByS2EzUkR3dlROcWZwY2Z5TXd2WjduQXZyekRKS1VmRkRrYkNKZ2V6RjZRX0VXRzNlbzNubmhkaW5xdXJKR2lpRFFzRGFIcl9sWUpfNVdyQ1BPT3dSeWx3VnNRS2xuYkdxU09RZw?oc=5",
+    "published": "2027-01-01T09:15:00+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-d05a-d304-a5e7-f9ff8c090000",
+    "published": "2027-01-01T08:41:26+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year",
+    "published": "2027-01-01T08:16:32+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+    "published": "2027-01-01T11:43:12+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "published": "2027-01-01T11:03:29+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelBmRmJ5RFNwWmowLUF4QThhTWs0TndGcGhnaGJvY2twelYtUUw2NHdlOUtqemc5NkhxYU42SVdCQkVOaUpwN2xkWWJPZGFtbi1pSlRtRnlibGluQ3ZvRG9aZlB5WGZKcGNDYld4TzRTRWdUdmEwSDFpRXNqM25MM0EwZlpPUGxKYzRGVTRPSVB5X0c0SXhYTHRmdHBxOFRuWFptbW5TMG9kR2ZYcUhZLWt5Y19CNktWSFE?oc=5",
+    "published": "2027-01-01T10:59:50+00:00"
+   }
+  ]
+ },
+ {
   "id": "2027-01-01-two-nukhba-militants-killed-gaza",
   "date": "2027-01-01",
   "url": "https://pozitsia.co.il/story/2027-01-01-two-nukhba-militants-killed-gaza.html",
@@ -16,8 +150,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 1,
-   "right": 5
+   "center": 3,
+   "right": 6
   },
   "summary": "צה\"ל ושב\"כ חיסלו שני מחבלים מרצועת עזה, ביניהם ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר. התקיפה בוצעה במרכז הרצועה וגרמה לפגיעתם של מחבלים נוספים. משרד הבריאות הפלסטיני דיווח על תשעה הרוגים בעזה.",
   "frames": {
@@ -60,6 +194,24 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95cE9UOXlsOXFzejV1dlhPRG80U09LdzNuWlJHc3lCUG1rNkZCanVpajdIZEFETHE3enRSSlgxUmZBQUFWQW14dHdiVQ?oc=5",
     "published": "2027-01-01T07:39:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/yokra15007523",
+    "published": "2026-12-30T22:02:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
+    "published": "2027-01-01T06:29:24+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-slays-two-hamas-terrorists-in-central-gaza-including-oct-7-attacker",
+    "published": "2027-01-01T09:25:42+00:00"
    }
   ]
  },
@@ -78,7 +230,7 @@
   "disagreement": 1,
   "coverage": {
    "left": 0,
-   "center": 5,
+   "center": 6,
    "right": 3
   },
   "summary": "כוחות יוניפי\"ל (יוניפיל) החלו תהליך נסיגה מדרום לבנון, לאחר כמעט 50 שנה. הנסיגה צפויה להיות הדרגתית ומסודרת ותושלם עד סוף שנת 2027; כיום פרוסים בכ-48 מוצבים כ-7,000 חיילים ואזרחים.",
@@ -134,6 +286,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGREZ1k0cVl0OWpGMlpKM2NrYlZUMUJZVzktV1dsdXJzNDNvLUJtMkM1Y2R3YXNGNlVfei1VWFFvOUpIa2dfemRPMDRhR21NN1hVdTJMRlB4TDNQQ3J4U1UwSV9mNVk3am4tbzFTcUZYNUVWd1N4UERfWVoycWFsRFp1MF9BZjRHdHl6cXNMNUhha3JNenAyMWJTNU9FNkVMMGgxOU45VTdtZC1fVGdFWFdMTklBT2x1dXFZeHM2WGg",
     "published": "2026-12-31T10:18:45+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+    "published": "2027-01-01T09:28:48+00:00"
    }
   ]
  },
@@ -153,9 +311,9 @@
   ],
   "disagreement": 2,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 1,
-   "right": 2
+   "right": 4
   },
   "summary": "אמיר קטאר שוחח טלפונית עם הנשיא לשעבר דונלד טראמפ, בה דיברו על מאמצים להרגעת המתחים במזרח התיכון ומניעת הסלמה. השניים הדגישו את החשיבות של קידום דיאלוג ודרכים דיפלומטיות לפתרון סכסוכים.",
   "frames": {
@@ -186,6 +344,24 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1149010",
     "published": "2027-01-01T01:31:03+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZXJxUHdLR1ZQMTFVLXNQLXZzZjEwMENrejRIYlZuMVlTZXpVcHoyLVkwR1pXelZISmg4SkxsVVhqVWRidDMyT2xDYm9LYnVoWXNrUFUySUVKcXlHSm9XaVJJaFNVaFlNVmMwN2J0ZjFLTEdheXZJeXp2a0dUTm50ZjlFUzZ6NVpSRDBMNWNTUUdxNXNSVnRxMW1Od2NxUXhra19VT3pJMFkyai02STNtbVM5U2F2UTF0YWpIUWZMbGlRU0RXYTBKZ240WTdwdzg1",
+    "published": "2027-01-01T01:21:02+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kTWdhcTFVNWg1d0xYS0haRHR4VE9uRDRPdGlySUJTUl9FUnB5Y3RWT19ZdllYRmRjMDMxME9NWjdLRlpPdkNkOVpTZw",
+    "published": "2026-12-29T16:54:00+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702215",
+    "published": "2027-01-01T01:14:28+00:00"
    }
   ]
  },
@@ -207,7 +383,7 @@
   "coverage": {
    "left": 0,
    "center": 0,
-   "right": 5
+   "right": 7
   },
   "summary": "על רקע דריכות ביטחונית, ראש עיריית ראשון לציון, רז קינסטליך, ביטל טיסתו המתוכננת. דובר צבא איראן, מוחמד אכרמי ניא, הזהיר מפני תגובה מיידית ובלתי מוגבלת לתוקפנות כלשהי. שר הביטחון ליברמן הצהיר כי ישראל ערוכה לכל התפתחות.",
   "frames": {
@@ -244,6 +420,18 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2004631/",
     "published": "2026-12-31T11:46:39+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/news/defense-minister-katz-warns-attack-may-come",
+    "published": "2026-12-31T12:28:46+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/liberman-israel-ready-for-any-development-amid-iran-tensions",
+    "published": "2026-12-31T17:38:17+00:00"
    }
   ]
  },
@@ -263,9 +451,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 2
+   "right": 4
   },
   "summary": "מערכת הביטחון נערכת לאפשרות של חידוש המלחמה מול איראן בזמן הקרוב. הקבינט המדיני ביטחוני מתכנס לדון בנושא, זמן קצר לאחר התכנסות צמרת ממשל טראמפ בארצות הברית. שר החוץ האיראני עבאס עראקצ'י הזהיר מפני תגובה מהירה ונחרצת במקרה של 'תוקפנות'.",
   "frames": {
@@ -296,6 +484,24 @@
     "lean": "right",
     "link": "https://www.kikar.co.il/security-news/israel-cabinet-iran-tension-trump-strike",
     "published": "2026-12-31T16:02:05+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020566-כוננות-שיא-זה-התאריך-שבו-ישראל-וארהב",
+    "published": "2026-12-31T06:36:43+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/geopolitics/article/22180064",
+    "published": "2026-12-30T21:15:55+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.highlight/000001a2-c839-d295-a7ef-def95ea50000",
+    "published": "2026-12-30T19:30:21+00:00"
    }
   ]
  },
@@ -385,8 +591,8 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
-   "center": 3,
+   "left": 2,
+   "center": 4,
    "right": 3
   },
   "summary": "קבוצת ההאקרים 'חנדלה', המזוהה עם משרד המודיעין האיראני, טוענת כי פרצה למצלמות השב\"כ בבסיס חיל האוויר חצרים וצילמה את הבסיס. גורמים צבאיים מסרו בתגובה כי לא הייתה פריצה למצלמות הבסיס והתיעודים הגיעו מאזורים היקפיים.",
@@ -436,6 +642,18 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUxpRDZQVHpwNEw2LW9QUGo1MnlZVThwak9QNHFRZm5RaU9GSDN6R0lrdDhKYWdyQm5SbjFWN1RVckk4QV9lcE02cWZtaDNnekNpQW5CMEludXV1N2pZazNLTl9ISDVZRzRpd182TGpwU0k4b3pSemhVbUxGM2ZscTRKTmI3cU1pd2t0ekVia3cyYlMtNHRPVFd2eTJTQVRyTlF5VEtwYw",
     "published": "2026-12-29T21:29:00+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdkplTXNJT3c4Z3haR3hTTU1uaEY3cjFpcUNGTEFVQ095eF9lWUF3dUJzYWlnTFFtQjFWQ3FfajhQX1praFlZQVZ4ZG9BSjlsLXBSZkRQbVZQLXdHaG9LVDM1TTdJSmtlMVRV",
+    "published": "2027-01-01T09:54:00+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdkcwbHZMZk55bWVHWTd5d1JXYWl2NTRSaUJoSFFCRGhKQ2hGYzNQWlk3dVpYTVE0UDUyZ2ZSdk1kNWVjNHVfSVNGeW4tMl9uWXNhZnJvQ0Y5Wmh0d1diWHRTUVRCX29xQnlHdzk1MjFCZmV5R1lTd19OU0lkYUs0aDJiNHlrV0NneERpaURKSFZrRm42eVJJZkk0QnJ1UHNGcnMwcFNWYXZzZ2Z4NWZ0Q3ZWVUlVRkZtaVJ1MGNXeWNoX09ZS2N0aU1xVHdfMHhkOUZkTF91S0JsYWQ0eVV4R2V5V0x4SkdwT0VMWk5SOC1vNXdzalMwaEstZTNOeTdhYlgyY1BmbmFpVzBsOE4xYU0zd29rUQ",
+    "published": "2027-01-01T11:13:00+00:00"
    }
   ]
  },
@@ -520,7 +738,7 @@
   "coverage": {
    "left": 1,
    "center": 5,
-   "right": 7
+   "right": 8
   },
   "summary": "ראש הממשלה גדי איזנקוט מינה ועדה ציבורית מייעצת לענייני אבטחת אישים שתדון בין היתר בסדרי האבטחה של ראש הממשלה לשעבר בנימין נתניהו ומשפחתו. בליכוד תקפו את ההחלטה בטענה שהיא מסוכנת ומבוססת על שיקולים פוליטיים, תוך ציון התבטאויות קודמות של חברי הוועדה נגד נתניהו.",
   "frames": {
@@ -605,6 +823,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wc1RPZWRYcjBEdUE3V0tKVFBuai1hQlRQY042RkVvQk9CRDVNaXR0V3R4eEtYdWVuLWpNVmNyZ1k1Z3EtRE1DdTgxLVpGUUhvWEhPYVk5S1ZIZw",
     "published": "2026-12-31T04:53:24+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2798332/",
+    "published": "2026-12-31T14:48:41+00:00"
    }
   ]
  },
@@ -625,7 +849,7 @@
   "disagreement": 7,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 6
   },
   "summary": "כ-60 מפקדים בכירים במילואים חתמו על עצומה שדורשת לעצור את החקירה הפלילית נגד שלושה מג\"דים ששירתו בעזה. השלושה נחקרו בידי מצ\"ח בחשד למעורבות ב\"נוהל יתוש\", שבו לפי החשד נשלחו פלסטינים בלתי מעורבים לסרוק מבנים ומנהרות לפני כניסת הכוחות.",
@@ -681,6 +905,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hNThRbGw3WFliQnk3Uy1Fem53Z0tjcVZhdGdoVjQ1RjQ2V1JRN3VFNGxhZG1MRmwwMzVOeXc5YkhiN1ZqQlNyRmFsYw",
     "published": "2026-12-31T20:18:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zektabC1iM2xyQ3dVZ19RT3FQcm81NmE2TFoxc2tJVTJpYmo2UjNSd0RfUTZTOEMybzdKYmpmQnJ5NXlma2JBZTdYZGx1bkJIcU5xODBmNXhNcnlqS252TEVRbFp1WExIejZVQ01MWXhJcWl6bzMw",
+    "published": "2026-12-31T18:33:43+00:00"
    }
   ]
  },
@@ -702,7 +932,7 @@
   "coverage": {
    "left": 3,
    "center": 4,
-   "right": 5
+   "right": 6
   },
   "summary": "הפגנות של הימין נגד ממשלת איזנקוט נערכו ביום חמישי בערב במוקדים רבים ברחבי הארץ, בשבוע השלישי ברציפות. בירושלים נחסם גשר המיתרים ותנועת הרכבת הקלה הופסקה אחרי שמפגינים ירדו למסילה. המשטרה עצרה מפגין שבית משפט אסר עליו להשתתף בהתקהלויות.",
   "frames": {
@@ -781,6 +1011,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/israel-news/article-920002",
     "published": "2026-12-31T18:39:33+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/gedera-protester-hit-by-truck-protests",
+    "published": "2026-12-31T19:04:18+00:00"
    }
   ]
  },
@@ -870,33 +1106,51 @@
   "id": "2026-12-31-riot-grenades-supreme-court-response",
   "date": "2026-12-31",
   "url": "https://pozitsia.co.il/story/2026-12-31-riot-grenades-supreme-court-response.html",
-  "title": "בג\"ץ הורה למשטרה להשיב לעתירה נגד שימוש ברימוני הלם בהפגנות",
+  "title": "בג״ץ הורה למשטרה להשיב לעתירה נגד שימוש ברימוני הלם בהפגנות",
   "tag": "משפט · הפגנות",
   "entities": [
-   "בית המשפט העליון",
    "איתמר בן גביר",
-   "מפכ\"ל המשטרה",
-   "יועצת ממשלת ישראל הראשונה (המשפטית)",
-   "בצלמו",
-   "כוח ההתערבות"
+   "גלי בהרב-מיארה",
+   "מפק״ל המשטרה דני לוי",
+   "בית המשפט העליון",
+   "עמותת עושי משפט וצדק",
+   "ארגון בצלמו"
   ],
-  "disagreement": 6,
+  "disagreement": 3,
   "coverage": {
-   "left": 0,
-   "center": 2,
-   "right": 8
+   "left": 1,
+   "center": 3,
+   "right": 6
   },
-  "summary": "בג\"ץ הורה למשטרה להשיב עד מחר בבוקר לעתירות נגד השימוש ברימוני הלם בהפגנות. עתירה אחת הגישו ארגון \"בצלמו\" ו\"כח התערבות\", ועתירה נוספת הגישו ח\"כ איתמר בן גביר, מפלגת עוצמה יהודית ועמותת \"עושי משפט וצדק\".",
+  "summary": "בית המשפט העליון הורה למשטרה וליועמשית להשיב עד מחר לעתירה שהוגשה נגד השימוש ברימוני הלם בהפגנות. בן גביר עתר לבגץ בדרישת הפסקת שימוש ברימונים, בטענה לפגיעות קשות במחאות ימין.",
   "frames": {
-   "left": "",
-   "right": "העותרים מהימין טוענים ששוטרים השתמשו ברימוני הלם בהפגנות הימין בהיקף רחב ובלי מידתיות. לטענתם נפצעו 193 בני אדם בפחות משלושה שבועות, בהם שלושה צעירים שנפגעו בעיניהם."
+   "left": "המדינה הציגה בתגובה לעתירה כי המשטרה הצטיידה ברימוני הלם חדשים כדי לצמצם פצעים. התגובה דחתה את הטענות לשינוי מדיניות בנוגע להפעלת רימונים.",
+   "right": "בעוזמה יהודית טוענים שהשתמשו באופן נרחב, מסוכן ובלתי מידתי ברימוני הלם בהפגנת ימין. לפי העותרים בשבועות האחרונים נפצעו 193 בני אדם כתוצאה מהשימוש ברימון."
   },
   "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politi/2027-01-01/ty-article/000001a2-d072-d304-a5e7-f9f7de790000",
+    "published": "2027-01-01T09:51:26+00:00"
+   },
    {
     "outlet": "maariv",
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1404326",
     "published": "2026-12-31T12:11:23+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383968877",
+    "published": "2026-12-31T13:31:24+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hywllkrzqg",
+    "published": "2027-01-01T08:43:41+00:00"
    },
    {
     "outlet": "c14",
@@ -917,12 +1171,6 @@
     "published": "2026-12-31T11:08:31+00:00"
    },
    {
-    "outlet": "walla",
-    "lean": "center",
-    "link": "https://www.walla.co.il/news/israel/383968877",
-    "published": "2026-12-31T13:31:24+00:00"
-   },
-   {
     "outlet": "bhol",
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtU2NEbW1ua1U5bE8xYXE2WXV4M0xKTm1TZ1BlZDRYeUluZ3Uwc0UxLWRmUjhlc1pCVnNuOUdIUGt0cmxVN3ptMEw0VQ",
@@ -935,22 +1183,10 @@
     "published": "2026-12-31T10:46:41+00:00"
    },
    {
-    "outlet": "israelhayom",
-    "lean": "right",
-    "link": "https://www.israelhayom.co.il/news/local/article/22172098",
-    "published": "2026-12-30T05:14:39+00:00"
-   },
-   {
     "outlet": "srugim",
     "lean": "right",
     "link": "https://www.srugim.co.il/101020623-עתירה-דחופה-לבגץ-ברקע-הפגנות-הימין",
     "published": "2026-12-31T12:16:52+00:00"
-   },
-   {
-    "outlet": "jdn",
-    "lean": "right",
-    "link": "https://www.jdn.co.il/news/2797531/",
-    "published": "2026-12-30T11:47:26+00:00"
    }
   ]
  },
@@ -1153,7 +1389,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 6,
-   "center": 6,
+   "center": 7,
    "right": 10
   },
   "summary": "שר החוץ האיראני, עבאס אראצ'י, הצהיר על מוכנות למלחמה בעקבות דיווחים שארה\"ב בוחנת צעדים צבאיים חדשים נגד איראן. ספינות מלחמה אמריקניות שבדרך למזרח התיכון מעוררות דריכות בישראל, אך עדיין אין תגבורת משמעותית באזור.",
@@ -1293,6 +1529,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/31/inside-irans-secret-war-plans-khameneis-fatal-miscalculation/",
     "published": "2026-12-31T07:05:43+00:00"
+   },
+   {
+    "outlet": "npr",
+    "lean": "center",
+    "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+    "published": "2027-01-01T12:23:19+00:00"
    }
   ]
  },
@@ -1548,7 +1790,7 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 4,
+   "left": 5,
    "center": 6,
    "right": 8
   },
@@ -1665,6 +1907,12 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli",
     "published": "2026-12-30T15:12:25+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlZ4U25nZXQ0WWgtRXFQNUxoTFI5UzNTZWRqdWs0SEVyVTNrekN5LUU5N1VGUTZfQ3M5eVhHNE5YSmNRWVhibU54bW9tVXpvdTdBcWlfZkUtdm9jbXk2ZHFueWhCbnNhZWxGX1hnc25FaG5VOGhfNGdxRFc5Y0c3cWhIZWhQZU93YkpkU3lDMEFhT0ZiSXF2QkNQbm5UQnhTRzMw0gGoAUFVX3lxTE9rdGtkNWdwRHV3M2hTSzY1V3ZIOGVLNS0weVkxY0NaVE5fcVk3Y1dYTUJJajlRQ3p6czltX3pUUlIxalRKTWMzVkF3UVJoczA5Q2E1TGRqcnZrdUpXTkZCdjREWG1mZ2p6b0tNNEpfNW9rakJkS0tuTXltRDJFakdCRHN4Y0ZCZW1jSTd5UUF0ZDBhRUdCdUROSkt6b01jT0RIWk0weUl6NQ",
+    "published": "2026-12-31T09:16:47+00:00"
    }
   ]
  },
@@ -2011,7 +2259,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 6,
+   "center": 7,
    "right": 9
   },
   "summary": "צה\"ל תקף והשמיד פיר תת-קרקעי של חיזבאללה בדרום לבנון, שהוקם בסמוך למסגד.",
@@ -2121,6 +2369,12 @@
     "lean": "right",
     "link": "https://www.israelhayom.com/2026/12/31/hezbollahs-weakest-moment-is-lebanons-greatest-opportunity/",
     "published": "2026-12-31T06:35:55+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWDBiVEhXcUFzdWhXaVQyZUhEcFB1MTFPRXN3Nmt3akRlM3NqSzIwbFN3MVJXMmM4LU5Fb0NLNUMxTklCUm50ZGJhOEZVSkJES0hRNXpnQWhMb1NOTXg2cFN2NzNkVC1aSUc3akdzZnVHbEFnRHpZNDczNERKYWhieENXSFVUTUtUa3U4UGVMQzBwa2p3VVRzRkhLT1U2S2R6ZnlBNVNIZFVPcXFfX1NQQk9oajFueVVhSVk1MUxBYlJiUFZu",
+    "published": "2026-12-29T17:22:00+00:00"
    }
   ]
  },
@@ -2317,7 +2571,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 1,
-   "center": 3,
+   "center": 4,
    "right": 5
   },
   "summary": "ראש הממשלה גדי איזנקוט הודיע בביקור במשרד לביטחון הפנים כי יציג בתוך 140 יום תפיסת ביטחון לאומי חדשה, שבה יינתן משקל משמעותי לביטחון הפנים. הוא התחייב להשקיע תקציבים במאבק בפשיעה בחברה הערבית והדגיש את חשיבות הממלכתיות בגופי הביטחון.",
@@ -2379,6 +2633,12 @@
     "lean": "right",
     "link": "https://www.c14.co.il/article/2004705/",
     "published": "2026-12-31T16:21:01+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wU3dsSDI4NHEzTGJRWUt1YS0wU1JoRzBRM2RMRGlRdWNrLXkwWmlnOGZRNElJWWZiWWplOWNBbFo1bGx4djdjRVdQMDdzM1E0N1dFemdwd20tZjh6ck9nN05lVDJORG5X",
+    "published": "2026-12-29T05:30:00+00:00"
    }
   ]
  },

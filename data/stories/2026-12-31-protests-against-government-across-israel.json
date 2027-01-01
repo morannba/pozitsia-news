@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 33,
-    "r": 42,
+    "l": 23,
+    "c": 31,
+    "r": 46,
     "count": {
       "left": 3,
       "center": 4,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -169,6 +169,17 @@
       "published": "2026-12-31T18:39:33+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "מפגין נדרס בצומת גדרה, אלפים יצאו להפגנות הימין ב־60 מוקדים ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/gedera-protester-hit-by-truck-protests",
+      "author": "",
+      "published": "2026-12-31T19:04:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -186,8 +197,8 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2027-01-01T10:39",
-  "backfilled_at": "2027-01-01T10:39",
+  "updated_at": "2027-01-01T14:46",
+  "backfilled_at": "2027-01-01T14:46",
   "facts": {
     "agreed": [
       {

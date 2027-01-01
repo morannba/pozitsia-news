@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 8,
-    "c": 38,
-    "r": 54,
+    "l": 7,
+    "c": 36,
+    "r": 57,
     "count": {
       "left": 1,
       "center": 5,
-      "right": 7
+      "right": 8
     }
   },
   "image": {
@@ -180,6 +180,17 @@
       "published": "2026-12-31T04:53:24+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "ראש הממשלה איזנקוט סיכם את הרכב הוועדה הציבורית המייעצת לענייני אבטחת אישים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2798332/",
+      "author": "",
+      "published": "2026-12-31T14:48:41+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -189,8 +200,8 @@
   },
   "published_at": "2026-12-31T22:51",
   "auto": true,
-  "updated_at": "2027-01-01T10:39",
-  "backfilled_at": "2027-01-01T10:39",
+  "updated_at": "2027-01-01T14:46",
+  "backfilled_at": "2027-01-01T14:46",
   "facts": {
     "agreed": [
       {

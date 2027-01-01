@@ -23,12 +23,12 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 14,
-    "c": 43,
-    "r": 43,
+    "l": 22,
+    "c": 45,
+    "r": 33,
     "count": {
-      "left": 1,
-      "center": 3,
+      "left": 2,
+      "center": 4,
       "right": 3
     }
   },
@@ -114,6 +114,28 @@
       "published": "2026-12-29T21:29:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "יום שני ברציפות: האקרים איראנים פרסמו סרטונים מתוך בסיס צה\"ל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pdkplTXNJT3c4Z3haR3hTTU1uaEY3cjFpcUNGTEFVQ095eF9lWUF3dUJzYWlnTFFtQjFWQ3FfajhQX1praFlZQVZ4ZG9BSjlsLXBSZkRQbVZQLXdHaG9LVDM1TTdJSmtlMVRV",
+      "author": "",
+      "published": "2027-01-01T09:54:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "האקרים הקשורים לאיראן פרסמו סרטונים לכאורה ממכון עבודה של צה\"ל",
+      "title_orig": "Iran-Linked Hackers Publish Footage Claimed to Be From IDF Drone Workshop",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdkcwbHZMZk55bWVHWTd5d1JXYWl2NTRSaUJoSFFCRGhKQ2hGYzNQWlk3dVpYTVE0UDUyZ2ZSdk1kNWVjNHVfSVNGeW4tMl9uWXNhZnJvQ0Y5Wmh0d1diWHRTUVRCX29xQnlHdzk1MjFCZmV5R1lTd19OU0lkYUs0aDJiNHlrV0NneERpaURKSFZrRm42eVJJZkk0QnJ1UHNGcnMwcFNWYXZzZ2Z4NWZ0Q3ZWVUlVRkZtaVJ1MGNXeWNoX09ZS2N0aU1xVHdfMHhkOUZkTF91S0JsYWQ0eVV4R2V5V0x4SkdwT0VMWk5SOC1vNXdzalMwaEstZTNOeTdhYlgyY1BmbmFpVzBsOE4xYU0zd29rUQ",
+      "author": "",
+      "published": "2027-01-01T11:13:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -123,6 +145,6 @@
   },
   "published_at": "2026-12-31T22:51",
   "auto": true,
-  "updated_at": "2027-01-01T10:39",
-  "backfilled_at": "2027-01-01T10:39"
+  "updated_at": "2027-01-01T14:46",
+  "backfilled_at": "2027-01-01T14:46"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 27,
-    "c": 28,
-    "r": 45,
+    "l": 26,
+    "c": 31,
+    "r": 43,
     "count": {
       "left": 6,
-      "center": 6,
+      "center": 7,
       "right": 10
     }
   },
@@ -279,6 +279,17 @@
       "published": "2026-12-31T07:05:43+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "npr",
+      "title": "טראמפ שוקל מתקפות חדשות נגד איראן - ומה צפוי בשנה הקרובה",
+      "title_orig": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "lang": "en",
+      "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "author": "",
+      "published": "2027-01-01T12:23:19+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -288,6 +299,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T10:39",
-  "backfilled_at": "2027-01-01T10:39"
+  "updated_at": "2027-01-01T14:46",
+  "backfilled_at": "2027-01-01T14:46"
 }

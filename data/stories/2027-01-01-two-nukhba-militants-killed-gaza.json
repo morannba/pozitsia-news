@@ -24,12 +24,12 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 17,
-    "r": 83,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 1,
-      "right": 5
+      "center": 3,
+      "right": 6
     }
   },
   "image": {
@@ -103,6 +103,39 @@
       "published": "2027-01-01T07:39:00+00:00",
       "angle": "מדווח על חיסול שני מחבלים וציון מעורבותם בפעילות טרור.",
       "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "סוגיית ה-11 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/yokra15007523",
+      "author": "",
+      "published": "2026-12-30T22:02:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שני מחבלים חוסלו לפני יומיים בתקיפה ברצועה, אחד מהם פשט לישראל ב-7.10",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
+      "author": "",
+      "published": "2027-01-01T06:29:24+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "jns",
+      "title": "צה\"ל חיסל שני מחבלים של חמאס במרכז עזה, ביניהם תוקף מ-7 באוקטובר",
+      "title_orig": "IDF slays two Hamas terrorists in central Gaza, including Oct. 7 attacker",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-slays-two-hamas-terrorists-in-central-gaza-including-oct-7-attacker",
+      "author": "",
+      "published": "2027-01-01T09:25:42+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -111,5 +144,7 @@
     "open": 0
   },
   "published_at": "2027-01-01T10:43",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-01T14:45",
+  "backfilled_at": "2027-01-01T14:45"
 }

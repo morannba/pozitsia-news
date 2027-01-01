@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 0,
-    "c": 50,
-    "r": 50,
+    "l": 14,
+    "c": 29,
+    "r": 57,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 2,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -81,6 +81,39 @@
       "published": "2026-12-31T16:02:05+00:00",
       "angle": "דיווח על התכנסות הקבינט המדיני-ביטחוני והצהרת שר החוץ האיראני.",
       "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "כוננות שיא: זה התאריך שבו ישראל וארה\"ב עשויות לתקוף באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020566-כוננות-שיא-זה-התאריך-שבו-ישראל-וארהב",
+      "author": "",
+      "published": "2026-12-31T06:36:43+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "כוננות בישראל: הדדליין של ארצות הברית להחלטה על תקיפה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22180064",
+      "author": "",
+      "published": "2026-12-30T21:15:55+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "ההערכה שארה\"ב עשויה לתקוף באיראן מתחזקת, ומערכת הביטחון בכוננות גבוהה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.highlight/000001a2-c839-d295-a7ef-def95ea50000",
+      "author": "",
+      "published": "2026-12-30T19:30:21+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -90,5 +123,6 @@
   },
   "published_at": "2027-01-01T06:46",
   "auto": true,
-  "backfilled_at": "2027-01-01T10:39"
+  "backfilled_at": "2027-01-01T14:46",
+  "updated_at": "2027-01-01T14:46"
 }

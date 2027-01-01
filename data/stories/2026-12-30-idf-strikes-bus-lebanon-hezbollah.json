@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 22,
-    "c": 34,
-    "r": 44,
+    "l": 26,
+    "c": 32,
+    "r": 42,
     "count": {
-      "left": 4,
+      "left": 5,
       "center": 6,
       "right": 8
     }
@@ -235,6 +235,17 @@
       "published": "2026-12-30T15:12:25+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "aljazeera",
+      "title": "מפגינים של חיזבאללה חוסמים כבישים ליד הבנק המרכזי בלבנון",
+      "title_orig": "Hezbollah protesters block roads near Lebanon’s central bank",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdlZ4U25nZXQ0WWgtRXFQNUxoTFI5UzNTZWRqdWs0SEVyVTNrekN5LUU5N1VGUTZfQ3M5eVhHNE5YSmNRWVhibU54bW9tVXpvdTdBcWlfZkUtdm9jbXk2ZHFueWhCbnNhZWxGX1hnc25FaG5VOGhfNGdxRFc5Y0c3cWhIZWhQZU93YkpkU3lDMEFhT0ZiSXF2QkNQbm5UQnhTRzMw0gGoAUFVX3lxTE9rdGtkNWdwRHV3M2hTSzY1V3ZIOGVLNS0weVkxY0NaVE5fcVk3Y1dYTUJJajlRQ3p6czltX3pUUlIxalRKTWMzVkF3UVJoczA5Q2E1TGRqcnZrdUpXTkZCdjREWG1mZ2p6b0tNNEpfNW9rakJkS0tuTXltRDJFakdCRHN4Y0ZCZW1jSTd5UUF0ZDBhRUdCdUROSkt6b01jT0RIWk0weUl6NQ",
+      "author": "",
+      "published": "2026-12-31T09:16:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -244,6 +255,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T10:39",
-  "backfilled_at": "2027-01-01T10:39"
+  "updated_at": "2027-01-01T14:46",
+  "backfilled_at": "2027-01-01T14:46"
 }

@@ -22,11 +22,11 @@
   "disagreement": 1,
   "bias": {
     "l": 0,
-    "c": 62,
-    "r": 38,
+    "c": 67,
+    "r": 33,
     "count": {
       "left": 0,
-      "center": 5,
+      "center": 6,
       "right": 3
     }
   },
@@ -123,6 +123,17 @@
       "published": "2026-12-31T10:18:45+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "אונפי\"ל מתחילה את שנתה האחרונה בלבנון",
+      "title_orig": "Unifil begins final year in Lebanon",
+      "lang": "en",
+      "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+      "author": "",
+      "published": "2027-01-01T09:28:48+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -132,6 +143,6 @@
   },
   "published_at": "2027-01-01T06:46",
   "auto": true,
-  "updated_at": "2027-01-01T10:38",
-  "backfilled_at": "2027-01-01T10:38"
+  "updated_at": "2027-01-01T14:45",
+  "backfilled_at": "2027-01-01T14:45"
 }

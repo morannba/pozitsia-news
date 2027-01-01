@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 29,
+    "c": 14,
+    "r": 57,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 1,
-      "right": 2
+      "right": 4
     }
   },
   "image": {
@@ -81,6 +81,39 @@
       "published": "2027-01-01T01:31:03+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "דיווח חי: מתיחות באיראן - אל ג'זירה",
+      "title_orig": "Iran war live - Al Jazeera",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZXJxUHdLR1ZQMTFVLXNQLXZzZjEwMENrejRIYlZuMVlTZXpVcHoyLVkwR1pXelZISmg4SkxsVVhqVWRidDMyT2xDYm9LYnVoWXNrUFUySUVKcXlHSm9XaVJJaFNVaFlNVmMwN2J0ZjFLTEdheXZJeXp2a0dUTm50ZjlFUzZ6NVpSRDBMNWNTUUdxNXNSVnRxMW1Od2NxUXhra19VT3pJMFkyai02STNtbVM5U2F2UTF0YWpIUWZMbGlRU0RXYTBKZ240WTdwdzg1",
+      "author": "",
+      "published": "2027-01-01T01:21:02+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "המתיחות מול איראן נמשכת: טראמפ שוקל לחדש את התקיפות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kTWdhcTFVNWg1d0xYS0haRHR4VE9uRDRPdGlySUJTUl9FUnB5Y3RWT19ZdllYRmRjMDMxME9NWjdLRlpPdkNkOVpTZw",
+      "author": "",
+      "published": "2026-12-29T16:54:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "אמיר קטאר קורא לדיפלומטיה כשאמריקאיים שוקלים תקיפות מחודשות באיראן",
+      "title_orig": "Qatar's Emir urges diplomacy as Trump weighs renewed strikes on Iran",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/702215",
+      "author": "",
+      "published": "2027-01-01T01:14:28+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -90,6 +123,6 @@
   },
   "published_at": "2027-01-01T06:46",
   "auto": true,
-  "updated_at": "2027-01-01T10:39",
-  "backfilled_at": "2027-01-01T10:39"
+  "updated_at": "2027-01-01T14:46",
+  "backfilled_at": "2027-01-01T14:46"
 }

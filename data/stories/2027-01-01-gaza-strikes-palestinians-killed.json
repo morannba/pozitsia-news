@@ -1,0 +1,152 @@
+{
+  "id": "2027-01-01-gaza-strikes-palestinians-killed",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-01",
+  "created": "2027-01-01T14:48",
+  "title": "תקיפות ברצועת עזה: לפחות 15 פלסטיניים נהרגו, ביניהם ילדים",
+  "tag": "ביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "לפחות 15 פלסטיניים נהרגו בתקיפות ברצועת עזה בראשית השנה החדשה, ביניהם שני ילדים. בין ההרוגים גם וליד אל-חלילי, פרמדיק שעבד עבור אגודת הסיוע הפלסטינית ושבעה מבני משפחתו.",
+  "summary_left": "המקורות השמאליים מדגישים את היקף האסון ואת פגיעה בחפים מפשע, כולל בני משפחה ופרמדיק. חלקם מציינים כי אב המשפחה היה נהג אמבולנס שעבד בשורותיה.",
+  "summary_right": "",
+  "summary_center_frame": "המקורות שבמרכז מדווחים על התקיפות באופן עובדתי ומציינים את מספר ההרוגים ואת זהותם. חלקם מציינים כי צה\"ל טרם הגיב לבקשת תגובה.",
+  "common": "כל המקורות מדווחים על אותן העובדות הבסיסיות: לפחות 15 פלסטיניים נהרגו בתקיפות ברצועת עזה בראשית השנה החדשה, ביניהם ילדים.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "רצועת עזה",
+    "צה\"ל",
+    "חמאס",
+    "גדי איזנקוט",
+    "וליד אל-חלילי",
+    "אגודת הסיוע הפלסטינית"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 57,
+    "c": 43,
+    "r": 0,
+    "count": {
+      "left": 4,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-d05a-d304-a5e7-f9ff8c090000/72/52/8135581c4c478ca5a877b9a29d0b/630519.jpg?precrop=2400,1395,x0,y104&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-d05a-d304-a5e7-f9ff8c090000"
+  },
+  "sources": [
+    {
+      "source": "aljazeera",
+      "title": "תקיפות ישראליות בעזה קטלניות: 15 הרוגים, ביניהם שני ילדים",
+      "title_orig": "Israeli attacks in Gaza kill 15, including two children",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+      "author": "",
+      "published": "2027-01-01T11:51:47+00:00",
+      "angle": "מדווח על ההרג של לפחות 15 פלסטינים בתקיפות צה\"ל.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "תקיפות ישראליות הרגו 13 בעזה, כולל שבעה מבני משפחה אחת, טוענים פרמדיקים",
+      "title_orig": "Israeli Strikes Kill 13 in Gaza, Including Seven From One Family, Medics Say",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVHM2ZGlMbUFTdkJtdjVrLXo4bktNU1dubXV6dEhxUmxKdzlBSU8zN0pRR1h5U3Fkd1VpRUhiVWJUZFd2VzJtOUN5M3h2YUFHMW5QZUtMOVowcGZRQ3RVUk91SVhVYXBFV3k2ZmJPWVhVMEVueDZuQlVRU3p1X1EtY3h3dXlkbjlORlRscDByS2EzUkR3dlROcWZwY2Z5TXd2WjduQXZyekRKS1VmRkRrYkNKZ2V6RjZRX0VXRzNlbzNubmhkaW5xdXJKR2lpRFFzRGFIcl9sWUpfNVdyQ1BPT3dSeWx3VnNRS2xuYkdxU09RZw?oc=5",
+      "author": "",
+      "published": "2027-01-01T09:15:00+00:00",
+      "angle": "מציין את ההרג של 13 פלסטינים, ביניהם בני משפחה, ומדגיש את האסון.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "צוותי רפואה בעזה: 13 נהרגו בתקיפות צה\"ל ברצועה, שבעה מהם ממשפחה אחת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-d05a-d304-a5e7-f9ff8c090000",
+      "author": "ג'קי חורי",
+      "published": "2027-01-01T08:41:26+00:00",
+      "angle": "מפרט את זהות ההרוגים ממשפחת אל-חלילי ומציין כי אב המשפחה היה פרמדיק.",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "בעוד העולם חוגג את השנה החדשה - ישראל הרגה 15 בעזה ביניהם ילדים",
+      "title_orig": "As world welcomes New Year, Israel kills 15 in Gaza including children",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year",
+      "author": "MEE staff",
+      "published": "2027-01-01T08:16:32+00:00",
+      "angle": "מתאר את התקיפות כחלק ממסע תקיפות מתמשך ומתייחס ל'מבצעים יומיומיים'.",
+      "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "14 הרוגים בתקיפות ישראליות בעזה",
+      "title_orig": "14 killed in Israeli strikes on Gaza",
+      "lang": "en",
+      "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+      "author": "FRANCE24",
+      "published": "2027-01-01T11:43:12+00:00",
+      "angle": "מדווח על ההרג של 14 פלסטינים ומציין את מות בנו של ראש עירייה מקומי.",
+      "kind": "news"
+    },
+    {
+      "source": "bbc",
+      "title": "התקיפות הישראליות בעזה גבו את חייהם של 13 פלסטינים",
+      "title_orig": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "author": "",
+      "published": "2027-01-01T11:03:29+00:00",
+      "angle": "מדווח על ההרג של 13 פלסטינים ומציין את תחילת כהונתו של ראש הממשלה גדי איזנקוט.",
+      "kind": "news"
+    },
+    {
+      "source": "thenational",
+      "title": "תקיפות ישראליות בעזה גבו לפחות 15 הרוגים ביום השנה החדש",
+      "title_orig": "Israeli strikes kill at least 15 people in Gaza on New Year's Day",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelBmRmJ5RFNwWmowLUF4QThhTWs0TndGcGhnaGJvY2twelYtUUw2NHdlOUtqemc5NkhxYU42SVdCQkVOaUpwN2xkWWJPZGFtbi1pSlRtRnlibGluQ3ZvRG9aZlB5WGZKcGNDYld4TzRTRWdUdmEwSDFpRXNqM25MM0EwZlpPUGxKYzRGVTRPSVB5X0c0SXhYTHRmdHBxOFRuWFptbW5TMG9kR2ZYcUhZLWt5Y19CNktWSFE?oc=5",
+      "author": "",
+      "published": "2027-01-01T10:59:50+00:00",
+      "angle": "מדווח על ההרג של לפחות 15 פלסטינים ומעלה שאלות לגבי הסלמה במתיחות הביטחונית.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-01T14:48",
+    "flags": [
+      {
+        "field": "title",
+        "kind": "spelling",
+        "fixed": true,
+        "text": "פלסטינים -> פלסטיניים"
+      },
+      {
+        "field": "summary_center",
+        "kind": "spelling",
+        "fixed": true,
+        "text": "פלסטינים -> פלסטיניים"
+      },
+      {
+        "field": "common",
+        "kind": "spelling",
+        "fixed": true,
+        "text": "פלסטינים -> פלסטיניים"
+      },
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "לפחות 15 פלסטיניים נהרגו בתקיפות ברצועת עזה בראשית השנה החדשה, ביניהם שני ילדים.",
+        "detail": "המשפט מציין שהרגים התרחשו בראשית השנה החדשה. כתבה [7] מזכירה זאת אך לא כל הכתבות."
+      }
+    ],
+    "open": 1
+  },
+  "published_at": "2027-01-01T14:55",
+  "auto": true
+}

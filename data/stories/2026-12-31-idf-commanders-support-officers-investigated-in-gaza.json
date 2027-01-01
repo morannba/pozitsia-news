@@ -24,11 +24,11 @@
   "disagreement": 7,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 6
     }
   },
@@ -125,6 +125,17 @@
       "published": "2026-12-31T20:18:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "3 מג\"דים נחקרים בחשד להפעלת \"נוהל יתוש\" בעזה: \"יקבלו גיבוי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zektabC1iM2xyQ3dVZ19RT3FQcm81NmE2TFoxc2tJVTJpYmo2UjNSd0RfUTZTOEMybzdKYmpmQnJ5NXlma2JBZTdYZGx1bkJIcU5xODBmNXhNcnlqS252TEVRbFp1WExIejZVQ01MWXhJcWl6bzMw",
+      "author": "",
+      "published": "2026-12-31T18:33:43+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -134,8 +145,8 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2027-01-01T10:39",
-  "backfilled_at": "2027-01-01T10:39",
+  "updated_at": "2027-01-01T14:46",
+  "backfilled_at": "2027-01-01T14:46",
   "facts": {
     "agreed": [
       {
