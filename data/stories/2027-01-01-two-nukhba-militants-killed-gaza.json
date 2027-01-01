@@ -1,0 +1,115 @@
+{
+  "id": "2027-01-01-two-nukhba-militants-killed-gaza",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-01",
+  "created": "2027-01-01T10:41",
+  "title": "חיסול שני מחבלי נוח'בה בתקיפה בעזה: אחד מהם השתתף בטבח 7 באוקטובר",
+  "tag": "צבא וביטחון · עזה",
+  "arena": "עזה",
+  "summary_center": "צה\"ל ושב\"כ חיסלו שני מחבלים מרצועת עזה, ביניהם ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר. התקיפה בוצעה במרכז הרצועה וגרמה לפגיעתם של מחבלים נוספים. משרד הבריאות הפלסטיני דיווח על תשעה הרוגים בעזה.",
+  "summary_left": "",
+  "summary_right": "מקורות ימין מדגישים את מעורבות המחוסלים בטבח 7 באוקטובר ואת פעילותם לשיקום היכולות הצבאיות של חמאס, תוך ציון כי התקיפה נועדה להסיר איום. חלק מהמקורות מציינים דיווח פלסטיני על הרוגים בעזה.",
+  "summary_center_frame": "סיקור עובדתי המתמקד בפרטי החיסול, מעורבות המחוסלים באירועי 7 באוקטובר ודיווחים על נפגעים פלסטינים. הכתבות מציינות הודעה משותפת של צה\"ל ושב\"כ.",
+  "common": "כל המקורות מדווחים על חיסול שני מחבלים מרצועת עזה, כאשר אחד מהם היה מעורב בפעילות ב-7 באוקטובר ועל דיווח פלסטיני על הרוגים בעזה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "שב\"כ",
+    "חמאס",
+    "רצועת עזה",
+    "נוח'בה",
+    "משרד הבריאות ברצועה"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 17,
+    "r": 83,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 5
+    }
+  },
+  "image": {
+    "url": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1166922",
+    "credit": "מעריב",
+    "credit_link": "https://www.maariv.co.il/breaking-news/article-1404571"
+  },
+  "sources": [
+    {
+      "source": "maariv",
+      "title": "צה\"ל ושב\"כ חיסלו שני מחבלי נוח'בה, אחד מהם השתתף בטבח 7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404571",
+      "author": "",
+      "published": "2027-01-01T07:41:28+00:00",
+      "angle": "מתאר את האירוע כפעולה צבאית שחיסלה מחבלים שהשתתפו בטבח.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "דיווח פלסטיני: תשעה הרוגים בעזה - צה\"ל הודיע: חוסל מחבל שפשט לישראל ב-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22188786",
+      "author": "מערכת היום",
+      "published": "2027-01-01T08:03:04+00:00",
+      "angle": "מדווח על מספר ההרוגים הפלסטינים ומציין כי שבעה מהם נהרגו בהפגזה על בית משפחה.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "חיסול מהאוויר בעזה: ראש החוליה שפשט לישראל בטבח, והמחבל שהיה לצדו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/security-news/hamas-nukhba-terrorists-eliminated-gaza",
+      "author": "כיכר השבת",
+      "published": "2027-01-01T07:55:52+00:00",
+      "angle": "מתאר את האירוע כסגירת מעגל נוספת ומדגיש את מעורבות המחוסלים בטבח.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "חוסל ראש חוליית נוח'בה שפשט לישראל בטבח 7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004799/",
+      "author": "אפרת ברינר",
+      "published": "2027-01-01T07:41:17+00:00",
+      "angle": "מתאר את האירוע כפעולה להסרת איום וציון פעילות צה\"ל בהתאם להסכם הפסקת האש.",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "חוסלו שני מחבלי נוח'בה, אחד מהם השתתף בטבח",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1149047",
+      "author": "",
+      "published": "2027-01-01T07:39:00+00:00",
+      "angle": "מדווח על חיסול שני מחבלים וציון מעורבותם בפעילות טרור.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "חוסלו שני מחבלי נוח'בה, אחד מהם פלש ב-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95cE9UOXlsOXFzejV1dlhPRG80U09LdzNuWlJHc3lCUG1rNkZCanVpajdIZEFETHE3enRSSlgxUmZBQUFWQW14dHdiVQ?oc=5",
+      "author": "",
+      "published": "2027-01-01T07:39:00+00:00",
+      "angle": "מדווח על חיסול שני מחבלים וציון מעורבותם בפעילות טרור.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-01T10:42",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-01T10:43",
+  "auto": true
+}

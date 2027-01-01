@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 23,
+    "c": 31,
+    "r": 46,
     "count": {
       "left": 3,
-      "center": 3,
+      "center": 4,
       "right": 6
     }
   },
@@ -169,6 +169,17 @@
       "published": "2026-12-30T16:24:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "מלונדון ועד החצר בחיפה: מי קובע כמה שווה קילו נחושת או ברזל?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOWGdWQThCUDFaOHh3SnZZLTI3aUJ3MEFEMjczU1RXTVpHblZWQTQ1aXFrNEdTV3QybmFvNXZWWHZSTV9YcUhSMUhHUkZ6eEdEZ3hCbDg2aWw0alFwZkM3d0RhTQ",
+      "author": "",
+      "published": "2026-12-31T10:30:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -186,8 +197,8 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T06:39",
-  "backfilled_at": "2027-01-01T06:39",
+  "updated_at": "2027-01-01T10:39",
+  "backfilled_at": "2027-01-01T10:39",
   "facts": {
     "agreed": [
       {

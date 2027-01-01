@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 22,
+    "c": 22,
+    "r": 56,
     "count": {
       "left": 2,
       "center": 2,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -125,6 +125,17 @@
       "published": "2027-01-01T00:36:15+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "\"הנגב הפך לכלי מיקוח\": רשות הבדואים תהיה בידי מנסור עבאס?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43VF82YjU0LXA3N0ozV2FHdlJiNi1lZ1cwczhhdzhTRTVBU3VrcFNob0lDUlR2aEVyYW5JdFdqOFF2b1BkaWdYWkE3Q3pBNmk0NXp1T1lPQ0tzaVZYeU5ydHcxcUdPQQ",
+      "author": "",
+      "published": "2026-12-29T09:58:11+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -134,8 +145,8 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2027-01-01T06:39",
-  "backfilled_at": "2027-01-01T06:39",
+  "updated_at": "2027-01-01T10:39",
+  "backfilled_at": "2027-01-01T10:39",
   "facts": {
     "agreed": [
       {

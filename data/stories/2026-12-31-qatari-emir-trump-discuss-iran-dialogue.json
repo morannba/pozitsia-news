@@ -23,13 +23,13 @@
   ],
   "disagreement": 2,
   "bias": {
-    "l": 33,
-    "c": 34,
-    "r": 33,
+    "l": 25,
+    "c": 25,
+    "r": 50,
     "count": {
       "left": 1,
       "center": 1,
-      "right": 1
+      "right": 2
     }
   },
   "image": {
@@ -70,6 +70,17 @@
       "published": "2026-12-31T21:33:45+00:00",
       "angle": "הכתבה מתמקדת בהתייחסות של לשכת האמיר למצב באזור ומאמצי ההרגעת המתחים.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "בצל המתיחות עם איראן: אמיר קטאר שוחח עם טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1149010",
+      "author": "",
+      "published": "2027-01-01T01:31:03+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +89,7 @@
     "open": 0
   },
   "published_at": "2027-01-01T06:46",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-01T10:39",
+  "backfilled_at": "2027-01-01T10:39"
 }

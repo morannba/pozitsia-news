@@ -23,11 +23,11 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 18,
-    "c": 35,
-    "r": 47,
+    "l": 22,
+    "c": 34,
+    "r": 44,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 6,
       "right": 8
     }
@@ -224,6 +224,17 @@
       "published": "2026-12-31T08:36:04+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "לבנון נערכת לשנה סוערת: עימות חיזבאללה ועיסוק ישראלי מצטלבים",
+      "title_orig": "Lebanon braces for a turbulent new year as Hezbollah stand-off collides with Israeli escalation",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli",
+      "author": "",
+      "published": "2026-12-30T15:12:25+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -233,6 +244,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T06:40",
-  "backfilled_at": "2027-01-01T06:40"
+  "updated_at": "2027-01-01T10:39",
+  "backfilled_at": "2027-01-01T10:39"
 }
