@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 14,
-    "c": 29,
-    "r": 57,
+    "l": 12,
+    "c": 38,
+    "r": 50,
     "count": {
       "left": 1,
-      "center": 2,
+      "center": 3,
       "right": 4
     }
   },
@@ -114,6 +114,17 @@
       "published": "2026-12-30T19:30:21+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "כוננות שיא: ישראל ערוכה לפעולה משותפת עם ארה\"ב, איראן מבצרת את הר המכוש",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/israel-on-high-alert-iran-fortifies-mount-kushesh",
+      "author": "",
+      "published": "2027-01-01T19:31:58+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -123,6 +134,6 @@
   },
   "published_at": "2027-01-01T06:46",
   "auto": true,
-  "backfilled_at": "2027-01-01T18:41",
-  "updated_at": "2027-01-01T14:46"
+  "backfilled_at": "2027-01-01T22:38",
+  "updated_at": "2027-01-01T22:38"
 }

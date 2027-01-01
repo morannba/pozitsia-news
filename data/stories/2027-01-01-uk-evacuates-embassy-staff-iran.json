@@ -21,13 +21,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 50,
-    "c": 50,
-    "r": 0,
+    "l": 43,
+    "c": 28,
+    "r": 29,
     "count": {
-      "left": 1,
-      "center": 1,
-      "right": 0
+      "left": 3,
+      "center": 2,
+      "right": 2
     }
   },
   "sources": [
@@ -52,8 +52,65 @@
       "published": "2027-01-01T17:30:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "בריטניה פינתה זמנית את עובדי שגרירותה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716394/",
+      "author": "",
+      "published": "2027-01-01T17:41:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ברקע המתיחות: בריטניה פינתה זמנית דיפלומטים מאיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVNJZEJkQVZ4ZDlpRVp5Vl9fSC05b05BTnZaSW11WHhMZXRYWGszVmZVOTJJdHgwRlVQXzNQYzB6WlVlaWJsRUw2ZFZRYzhDcFVjbHFCajB0WkRQUjJfNHRWeEN5eF8tX2NPU3czSllydktNR3BiOUNzNE1mTWZxWjd3?oc=5",
+      "author": "",
+      "published": "2027-01-01T17:34:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "איזנקוט וטראמפ שוחחו בנוגע לאיראן - בריטניה פינתה את צוות השגרירות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191732",
+      "author": "",
+      "published": "2027-01-01T17:50:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "בריטניה מוציאה את אנשיה מאיראן בזמן שטראמפ בוחן תקיפות צבאיות מחודשות",
+      "title_orig": "Britain pulls staff out of Iran as Trump weighs renewed military strikes",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/702281",
+      "author": "",
+      "published": "2027-01-01T19:43:12+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "בריטניה מוציאה את אנשיה משגרירות בטהרן",
+      "title_orig": "UK withdraws staff from embassy in Tehran",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
+      "author": "",
+      "published": "2027-01-01T20:28:34+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "published_at": "2027-01-01T18:23",
-  "auto": false
+  "auto": false,
+  "updated_at": "2027-01-01T22:38",
+  "backfilled_at": "2027-01-01T22:38"
 }

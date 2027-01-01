@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 50,
-    "c": 40,
-    "r": 10,
+    "l": 33,
+    "c": 47,
+    "r": 20,
     "count": {
       "left": 5,
-      "center": 4,
-      "right": 1
+      "center": 7,
+      "right": 3
     }
   },
   "image": {
@@ -147,6 +147,61 @@
       "published": "2027-01-01T05:01:49+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "לפחות 20 הרוגים בתקיפות בעזה; צה\"ל טען: חוסלו 5 מחבלים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383969024",
+      "author": "",
+      "published": "2027-01-01T16:46:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל על התקיפות בעזה: חיסלנו לפחות חמישה מחבלים, בהם צלף שפשט לישראל ב-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjFqem03YzlGMllhQ1o5NG11Q3JWeVktS2tBRHpwZ3liLUVmMTlFZFRnamszaU1sNXN3N3BsN0pFOFV0WkFtY2luWllUclIxekd0bENLWmFhS2xEZjV0dEJOVExHT2pnWTZqSUsyY2hydGs3Zm15T0QzbUdyOEcyQ2xn",
+      "author": "",
+      "published": "2027-01-01T17:25:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "צה\"ל חיסל חמישה מחבלי חמאס וג'יהאד איסלאמי בתקיפות ראשונות בעזה השנה",
+      "title_orig": "IDF kills five Hamas, PIJ terrorists in first strikes on Gaza of 2027",
+      "lang": "en",
+      "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
+      "author": "",
+      "published": "2027-01-01T17:36:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "צה\"ל חיסל מפקדי טרור של חמאס וג'יהאד אסלאמי בעזה",
+      "title_orig": "IDF eliminates October 7 terrorist and Islamic Jihad commander in Gaza strikes",
+      "lang": "en",
+      "link": "https://www.israelnationalnews.com/flashes/702280",
+      "author": "",
+      "published": "2027-01-01T19:15:13+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "גל החיסולים בעזה: צה\"ל חיסל 5 מחבלים - בהם צלף שפשט לישראל ב-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404689",
+      "author": "",
+      "published": "2027-01-01T17:34:55+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -182,6 +237,6 @@
   },
   "published_at": "2027-01-01T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T18:41",
-  "backfilled_at": "2027-01-01T18:41"
+  "updated_at": "2027-01-01T22:38",
+  "backfilled_at": "2027-01-01T22:38"
 }

@@ -22,12 +22,12 @@
   "disagreement": 1,
   "bias": {
     "l": 0,
-    "c": 60,
-    "r": 40,
+    "c": 55,
+    "r": 45,
     "count": {
       "left": 0,
       "center": 6,
-      "right": 4
+      "right": 5
     }
   },
   "image": {
@@ -145,6 +145,17 @@
       "published": "2026-12-31T21:16:37+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "משימת שמירת השלום מסתיימת בערב ראש השנה: מחבלים עדיין חמושים לאחר למעלה מ־50 שנה",
+      "title_orig": "Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+      "author": "",
+      "published": "2026-12-31T11:00:35+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -154,6 +165,6 @@
   },
   "published_at": "2027-01-01T06:46",
   "auto": true,
-  "updated_at": "2027-01-01T18:41",
-  "backfilled_at": "2027-01-01T18:41"
+  "updated_at": "2027-01-01T22:38",
+  "backfilled_at": "2027-01-01T22:38"
 }

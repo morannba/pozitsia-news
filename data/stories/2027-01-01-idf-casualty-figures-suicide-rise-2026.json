@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 12,
-    "c": 26,
-    "r": 62,
+    "l": 33,
+    "c": 17,
+    "r": 50,
     "count": {
-      "left": 1,
+      "left": 4,
       "center": 2,
-      "right": 5
+      "right": 6
     }
   },
   "image": {
@@ -125,6 +125,50 @@
       "published": "2027-01-01T04:00:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "ירידה במניין הנופלים, עלייה באובדנות: 113 חללי צה\"ל נפלו ב-2026, לעומת 152 אשתקד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716269/",
+      "author": "",
+      "published": "2027-01-01T12:34:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jns",
+      "title": "דובר צה\"ל מדווח: 113 הרוגים בקרב חיילים בשנת 2026",
+      "title_orig": "IDF reports 113 soldier deaths in 2026",
+      "lang": "en",
+      "link": "https://www.jns.org/news/israel-news/idf-reports-113-soldier-deaths-in-2026",
+      "author": "",
+      "published": "2027-01-01T11:42:30+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "נתוני צה\"ל: 113 חיילים נהרגו ב־2026, מגמת העלייה במספר המתאבדים נמשכת",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd6e-de77-a7e7-ffff136a0000",
+      "author": "",
+      "published": "2027-01-01T04:00:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "צה\"ל מדווח על נפילת 113 חיילים בשנת 2026: שיא של התאבדויות",
+      "title_orig": "IDF Reports 113 Soldier Deaths in 2026, With Suicides Hitting 16-Year High",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdGZsNHZEOWNSUFppZjdsWWdoTkRqclFGUTJQRjBTRklMaUpfSXhuaFlRVXRJU0pMeGhCTHFOYzRMeVZLaHZMVmdQcVZtV1lZVlNkYk9HLW1xQ1VaMm5NdzZSRkZyU0tuc2pXY0VtVXR5SkdyX3BLajZhREVJQ01YZ2dCbzA2bHZRM2ZzZlBNWm5KSmdkZW5wRFpWMU4yLXExUDRhT01lbENIOVNrbHNTb3ZzakRxY0FmNEZ0TE42TUs3UUQ0OGIzVlZkYXpuekoxTTBUal80OVRrTmJuQ1hFTkNva2IxTTQ4MlllaWRlbk14S0dwXzVjSXFPUjVBeUdXdVFtUHlscnhieVdhRzVKZzFQS1BiNmRkLUlmRTh3",
+      "author": "",
+      "published": "2027-01-01T10:36:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -142,6 +186,6 @@
   },
   "published_at": "2027-01-01T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T18:40",
-  "backfilled_at": "2027-01-01T18:40"
+  "updated_at": "2027-01-01T22:38",
+  "backfilled_at": "2027-01-01T22:38"
 }

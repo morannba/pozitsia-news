@@ -15,7 +15,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 1,
    "right": 2
   },
@@ -42,6 +42,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jOG9CanJLbXlwaWFGYlZWVGwzTkVwMUdBME1sMjBoTnRHS2k0djhmYjhFbGU0SHZBbHh5T0toT2lUM1hZOWN0cEpSSQ?oc=5",
     "published": "2027-01-01T09:57:00+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdy1ObTZGdzZFX29oRDJESWd5OEJrUTZkcGotdHRCTDczRG9zcDB1dUN3U055V25HTXJSbFFWdzlERnBsUUZHVXVLakdZWllfaDFMN0dBTmgwc2RseXVGbkN5Uk9hTWpNaGVjdjR0U2d1TXF1VkNlNE1PenF3Mk5ZVkZaX1JzZ2dYWnh3NWE4MENiZERNZEstamxhZlBiZnJHWkJzYkwyVmRJRGJONlFr",
+    "published": "2027-01-01T04:36:00+00:00"
    }
   ]
  },
@@ -59,9 +65,9 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 1,
-   "center": 1,
-   "right": 0
+   "left": 3,
+   "center": 2,
+   "right": 2
   },
   "summary": "משרד החוץ הבריטי הודיע ביום שישי בערב שפינה באופן זמני את צוות השגרירות באיראן. הפינוי מגיע על רקע דיווחים שהנשיא טראמפ שוקל לחדש את התקיפות באיראן. לפי ynet, גורם ביטחוני בכיר בישראל אמר שנראה שטראמפ עדיין לא החליט, וגורם ישראלי אמר שישראל \"בכוננות שיא\".",
   "frames": {
@@ -80,6 +86,36 @@
     "lean": "left",
     "link": "https://www.haaretz.com/middle-east-news/iran/2027-01-01/ty-article/u-k-says-it-evacuated-diplomatic-staff-from-iran-over-security-situation/000001a2-d246-dc56-a5ef-d777c5540000",
     "published": "2027-01-01T17:30:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716394/",
+    "published": "2027-01-01T17:41:56+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVNJZEJkQVZ4ZDlpRVp5Vl9fSC05b05BTnZaSW11WHhMZXRYWGszVmZVOTJJdHgwRlVQXzNQYzB6WlVlaWJsRUw2ZFZRYzhDcFVjbHFCajB0WkRQUjJfNHRWeEN5eF8tX2NPU3czSllydktNR3BiOUNzNE1mTWZxWjd3?oc=5",
+    "published": "2027-01-01T17:34:38+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191732",
+    "published": "2027-01-01T17:50:21+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702281",
+    "published": "2027-01-01T19:43:12+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
+    "published": "2027-01-01T20:28:34+00:00"
    }
   ]
  },
@@ -99,9 +135,9 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 4,
    "center": 2,
-   "right": 5
+   "right": 6
   },
   "summary": "נתוני צה״ל לשנה 2026 מציינים 113 חללים, מתוכם 50 נפלו בפעילות מבצעית. נרשמו 26 מקרי אובדנות - הנתון הגבוה ביותר מאז שנת 2010 – ו-13 חללים נוספים בתאונות דרכים, לצד ירידה במספר ניסיונות האובדנות.",
   "frames": {
@@ -156,6 +192,30 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020669-113-חללים-לצהל-ב-2026-50-הרוגים-26",
     "published": "2027-01-01T04:00:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716269/",
+    "published": "2027-01-01T12:34:40+00:00"
+   },
+   {
+    "outlet": "jns",
+    "lean": "right",
+    "link": "https://www.jns.org/news/israel-news/idf-reports-113-soldier-deaths-in-2026",
+    "published": "2027-01-01T11:42:30+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd6e-de77-a7e7-ffff136a0000",
+    "published": "2027-01-01T04:00:20+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdGZsNHZEOWNSUFppZjdsWWdoTkRqclFGUTJQRjBTRklMaUpfSXhuaFlRVXRJU0pMeGhCTHFOYzRMeVZLaHZMVmdQcVZtV1lZVlNkYk9HLW1xQ1VaMm5NdzZSRkZyU0tuc2pXY0VtVXR5SkdyX3BLajZhREVJQ01YZ2dCbzA2bHZRM2ZzZlBNWm5KSmdkZW5wRFpWMU4yLXExUDRhT01lbENIOVNrbHNTb3ZzakRxY0FmNEZ0TE42TUs3UUQ0OGIzVlZkYXpuekoxTTBUal80OVRrTmJuQ1hFTkNva2IxTTQ4MlllaWRlbk14S0dwXzVjSXFPUjVBeUdXdVFtUHlscnhieVdhRzVKZzFQS1BiNmRkLUlmRTh3",
+    "published": "2027-01-01T10:36:00+00:00"
    }
   ]
  },
@@ -176,8 +236,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 5,
-   "center": 4,
-   "right": 1
+   "center": 7,
+   "right": 3
   },
   "summary": "לפחות 15 פלסטיניים נהרגו בתקיפות ברצועת עזה בראשית השנה החדשה, ביניהם שני ילדים. בין ההרוגים גם וליד אל-חלילי, פרמדיק שעבד עבור אגודת הסיוע הפלסטינית ושבעה מבני משפחתו.",
   "frames": {
@@ -244,6 +304,36 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByZzJPcXZwOTBYQ1QtcjJRMlI0bC1ld0Rkc0stV1FIOHJESzRxSU95cHJrZ201YUR4TE0wVENZb25GWlJjUy1RVW96bkpxdm93NktUWkx6bjNxYUw1SkNzSGNSZzg2ekZHcmNQZzBTcGI0LVBY",
     "published": "2027-01-01T05:01:49+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383969024",
+    "published": "2027-01-01T16:46:09+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjFqem03YzlGMllhQ1o5NG11Q3JWeVktS2tBRHpwZ3liLUVmMTlFZFRnamszaU1sNXN3N3BsN0pFOFV0WkFtY2luWllUclIxekd0bENLWmFhS2xEZjV0dEJOVExHT2pnWTZqSUsyY2hydGs3Zm15T0QzbUdyOEcyQ2xn",
+    "published": "2027-01-01T17:25:09+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
+    "published": "2027-01-01T17:36:45+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702280",
+    "published": "2027-01-01T19:15:13+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404689",
+    "published": "2027-01-01T17:34:55+00:00"
    }
   ]
  },
@@ -264,7 +354,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 4,
+   "center": 6,
    "right": 6
   },
   "summary": "צה\"ל ושב\"כ חיסלו שני מחבלים מרצועת עזה, ביניהם ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר. התקיפה בוצעה במרכז הרצועה וגרמה לפגיעתם של מחבלים נוספים. משרד הבריאות הפלסטיני דיווח על תשעה הרוגים בעזה.",
@@ -332,6 +422,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTVB2VjdfNW1uQWFyTFpWcjF2T2l2Tkk1Tm1zNHN1WXp5TXQzSlJ5c2gzRk1uaFprcEczR2ZDZWhSb0hHa3N1LTJxWXhla1hObmkzOUh0S3VxbzhlOFBZRmlTVUNJR0hkSnVCdEdiY1QtWDlf",
     "published": "2026-12-30T05:11:26+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2djS0FHamNjaFRicVd0SEs3a3ZRZC12X3RFb1I3cE8tNDdfOWdqbFFSdVl0ZGpSV3hNVnVCOS1IeEswLURmdWlxVVAzSmswNlVRVzR5Vm9NTEhsWmxmTUZLSXVsR0E2bG4yVVE1TzI3N19UNlMtRi03S0FrNjEtT1ln?oc=5",
+    "published": "2027-01-01T17:43:59+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383969026",
+    "published": "2027-01-01T17:28:29+00:00"
    }
   ]
  },
@@ -351,7 +453,7 @@
   "coverage": {
    "left": 0,
    "center": 6,
-   "right": 4
+   "right": 5
   },
   "summary": "כוחות יוניפי\"ל (יוניפיל) החלו תהליך נסיגה מדרום לבנון, לאחר כמעט 50 שנה. הנסיגה צפויה להיות הדרגתית ומסודרת ותושלם עד סוף שנת 2027; כיום פרוסים בכ-48 מוצבים כ-7,000 חיילים ואזרחים.",
   "frames": {
@@ -418,6 +520,12 @@
     "lean": "right",
     "link": "https://www.jns.org/news/world/unifil-mandate-reaches-its-end",
     "published": "2026-12-31T21:16:37+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later",
+    "published": "2026-12-31T11:00:35+00:00"
    }
   ]
  },
@@ -438,8 +546,8 @@
   "disagreement": 2,
   "coverage": {
    "left": 2,
-   "center": 2,
-   "right": 4
+   "center": 3,
+   "right": 5
   },
   "summary": "אמיר קטאר שוחח טלפונית עם נשיא ארה\"ב דונלד טראמפ, בה דיברו על מאמצים להרגעת המתחים במזרח התיכון ומניעת הסלמה. השניים הדגישו את החשיבות של קידום דיאלוג ודרכים דיפלומטיות לפתרון סכסוכים.",
   "frames": {
@@ -494,6 +602,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00cU55VkVBSnB0QWlSa2RQTEw0MGJHczd5SWdYMERLNlRlYmE0NGRka096bU9kdjQ2YmRxU25pbVpGcGl4d19QZXJKUmZ5OHc5RnJVVDVHaXo5RFdTdlc3VFVxVWI",
     "published": "2026-12-31T15:26:00+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/iran-warns-total-war-trump-strike-threat",
+    "published": "2027-01-01T09:36:23+00:00"
+   },
+   {
+    "outlet": "i24en",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3NnRHMtcFU4V2ZFb1JZb1AxR19GMU91czZDV09FWmllV2FCTUcyeEdKT0tQQUFDSmY1YlZBZGZFMmgySmE5RFJFR2I5RXV0M3dHWVZFS3BwaEE4aW5Bd0FNNU1UYXBjNnhxekVhdnNCTDBZTDNLN2tWUzZpalNKaTd2emxWbnpqUmVTQmQtRExJMlp3VFVlNS1HR3dKMk9MejFId0ZWd3RMbFVTLTFMXzRkNkZUb2F0M1BLS3ZNMDA2Z0Q4TjBLSlFmSVY3MkE",
+    "published": "2027-01-01T18:19:53+00:00"
    }
   ]
  },
@@ -590,7 +710,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 4
   },
   "summary": "מערכת הביטחון נערכת לאפשרות של חידוש המלחמה מול איראן בזמן הקרוב. הקבינט המדיני ביטחוני מתכנס לדון בנושא, זמן קצר לאחר התכנסות צמרת ממשל טראמפ בארצות הברית. שר החוץ האיראני עבאס עראקצ'י הזהיר מפני תגובה מהירה ונחרצת במקרה של 'תוקפנות'.",
@@ -640,6 +760,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.highlight/000001a2-c839-d295-a7ef-def95ea50000",
     "published": "2026-12-30T19:30:21+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/israel-on-high-alert-iran-fortifies-mount-kushesh",
+    "published": "2027-01-01T19:31:58+00:00"
    }
   ]
  },
@@ -1094,7 +1220,7 @@
   "coverage": {
    "left": 3,
    "center": 4,
-   "right": 8
+   "right": 9
   },
   "summary": "הפגנות של הימין נגד ממשלת איזנקוט נערכו ביום חמישי בערב במוקדים רבים ברחבי הארץ, בשבוע השלישי ברציפות. בירושלים נחסם גשר המיתרים ותנועת הרכבת הקלה הופסקה אחרי שמפגינים ירדו למסילה. המשטרה עצרה מפגין שבית משפט אסר עליו להשתתף בהתקהלויות.",
   "frames": {
@@ -1191,6 +1317,12 @@
     "lean": "right",
     "link": "https://www.inn.co.il/flashes/1148903",
     "published": "2026-12-31T12:05:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020445-כך-איראן-מתדלקת-את-ההפגנות-בישראל",
+    "published": "2026-12-30T06:21:57+00:00"
    }
   ]
  },
@@ -1292,8 +1424,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
-   "center": 3,
+   "left": 3,
+   "center": 4,
    "right": 9
   },
   "summary": "בית המשפט העליון הורה למשטרה וליועמשית להשיב עד מחר לעתירה שהוגשה נגד השימוש ברימוני הלם בהפגנות. בן גביר עתר לבגץ בדרישת הפסקת שימוש ברימונים, בטענה לפגיעות קשות במחאות ימין.",
@@ -1385,6 +1517,18 @@
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/mk-feiglin-urges-police-to-refuse-orders-to-use-stun-grenades-at-protests",
     "published": "2027-01-01T09:39:14+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716392/",
+    "published": "2027-01-01T17:24:51+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/criminal/police-used-old-dangerous-stun-grenades-to-save",
+    "published": "2027-01-01T08:55:23+00:00"
    }
   ]
  },
@@ -1586,8 +1730,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 6,
-   "center": 10,
+   "left": 7,
+   "center": 11,
    "right": 10
   },
   "summary": "שר החוץ האיראני, עבאס אראצ'י, הצהיר על מוכנות למלחמה בעקבות דיווחים שארה\"ב בוחנת צעדים צבאיים חדשים נגד איראן. ספינות מלחמה אמריקניות שבדרך למזרח התיכון מעוררות דריכות בישראל, אך עדיין אין תגבורת משמעותית באזור.",
@@ -1751,6 +1895,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMTNyWEV6cDB5WjRsOVlHY1paNWVld3pLcnRHclFoQzZBM3hwTnJpUjBhZ09hanc3dTlmQVdMR1FVRFZITkxiZ3JCYVlqZHh5RHV3cHpqSHl1R1NoanZadWN0X1RnNWpJdTFISWZTemk2REdid3Nld3ZuOXBvODQwc0d1bmtvRU9zVUtzSldVSEw4a0Z3eUJKVWFoQi1qTXdock1nODBmbG5udHl6bWtFYmlFN3VYc0ZmbUpwV3AxSlAtaUpwVzJ0bkxXcUVLdHRGVXdDaTZ6TjJqS0F1SjRrSkN3",
     "published": "2026-12-31T09:18:00+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRHA0Z280Qm1XakZnel9XNGVCRzRTWkN2V241MXMwejNTM1Y4Y1MwYnZ0bDFtblpWSE9rRVJBQ2Q2dkl6WTR0T3BwMFA4WG5naUN1SUk4MzdiY2hSaW8tOUVFUkg3WjdwWjRadmxFdVRPcVF6RFltYUw1VDRYdWZ0SnZVRE9oTXB4OXR3QXZaUkpXUkJEVUNqcTVkN3BFSGZpaEdLMXZ6VzVISG80RVNIcFN3RXdFM0Vzc1lIMFF0NURjQ0FLc280dTR1QkZ6eDVlTDR0QV9fbi1CeTBGSElWSFl4cmwtZUN2bHVobUhFWlJ6UjlhcmRqVVl0bXV2SHpsWjYyVTVhaWhKNWdiN1FCRGNpSUI",
+    "published": "2027-01-01T17:23:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383969030",
+    "published": "2027-01-01T17:45:08+00:00"
    }
   ]
  },
@@ -2007,7 +2163,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 5,
-   "center": 7,
+   "center": 9,
    "right": 8
   },
   "summary": "צה\"ל תקף אוטובוס באזור טריפולי, צפון לבנון. לפי דובר צה\"ל וכתבות מימין, האוטובוס היה אמור להעביר אמצעי לחימה לחיזבאללה. צבא לבנון מסר שבדיקה ראשונית לא מצא כלי נשק או תחמושת באוטובוס.",
@@ -2135,6 +2291,18 @@
     "lean": "center",
     "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366",
     "published": "2026-12-29T17:33:00+00:00"
+   },
+   {
+    "outlet": "thenational",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUEwxeF9LeFVYZW1WekpBdVZuWko5QUEtTmVtRENTcjJreDlIRFA2dnNxR3lya1REaUdZNUxaOWxBRENKZGVPY19Pc3haRm5JamlzTUYyTkRxZmdhMjk2MWFWVmFPcExTLThUT0VwVzgwZXJsa2ZvNVFrNFV6WERlanlCcUFSaGNqcnNVZnhHVjFEUWxZVDNsMUxfeTJNX1dzV0daRXh5d2VGdmhqTHhYTXZKQ2NwMWFMX2h2SkxTb3NwOU9XYkI4d2xpTWU1OTNzRXdSeDM0RUZHdFA4bHRlMnRMTE9yQ28zSlVGTW5KVkhNZDc1T0hEcERB",
+    "published": "2026-12-29T14:17:11+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/753968/",
+    "published": "2026-12-28T06:30:02+00:00"
    }
   ]
  },
@@ -2481,7 +2649,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 7,
+   "center": 8,
    "right": 9
   },
   "summary": "צה\"ל תקף והשמיד פיר תת-קרקעי של חיזבאללה בדרום לבנון, שהוקם בסמוך למסגד.",
@@ -2597,6 +2765,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWDBiVEhXcUFzdWhXaVQyZUhEcFB1MTFPRXN3Nmt3akRlM3NqSzIwbFN3MVJXMmM4LU5Fb0NLNUMxTklCUm50ZGJhOEZVSkJES0hRNXpnQWhMb1NOTXg2cFN2NzNkVC1aSUc3akdzZnVHbEFnRHpZNDczNERKYWhieENXSFVUTUtUa3U4UGVMQzBwa2p3VVRzRkhLT1U2S2R6ZnlBNVNIZFVPcXFfX1NQQk9oajFueVVhSVk1MUxBYlJiUFZu",
     "published": "2026-12-29T17:22:00+00:00"
+   },
+   {
+    "outlet": "zman",
+    "lean": "center",
+    "link": "https://www.zman.co.il/753061/",
+    "published": "2026-12-28T08:00:02+00:00"
    }
   ]
  },

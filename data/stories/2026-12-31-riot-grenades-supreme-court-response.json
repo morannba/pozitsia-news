@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 14,
-    "c": 22,
-    "r": 64,
+    "l": 19,
+    "c": 25,
+    "r": 56,
     "count": {
-      "left": 2,
-      "center": 3,
+      "left": 3,
+      "center": 4,
       "right": 9
     }
   },
@@ -191,6 +191,28 @@
       "published": "2027-01-01T09:39:14+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "המשטרה לבג\"ץ: לא שינינו את מדיניות השימוש ברימוני הלם במחאות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716392/",
+      "author": "",
+      "published": "2027-01-01T17:24:51+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "חשיפה: המשטרה השתמשה נגד מפגינים ברימוני הלם ישנים ומסוכנים - כדי לחסוך בכסף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/criminal/police-used-old-dangerous-stun-grenades-to-save",
+      "author": "",
+      "published": "2027-01-01T08:55:23+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -200,6 +222,6 @@
   },
   "published_at": "2026-12-31T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T18:41",
-  "backfilled_at": "2027-01-01T18:41"
+  "updated_at": "2027-01-01T22:38",
+  "backfilled_at": "2027-01-01T22:38"
 }

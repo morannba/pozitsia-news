@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 40,
-    "r": 60,
+    "c": 50,
+    "r": 50,
     "count": {
       "left": 0,
-      "center": 4,
+      "center": 6,
       "right": 6
     }
   },
@@ -147,6 +147,28 @@
       "published": "2026-12-30T05:11:26+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צה\"ל: חוסלו יותר מחמישה מחבלים בתקיפות היום ברצועה, כולל צלף שפשט לישראל ב-7 באוקטובר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2djS0FHamNjaFRicVd0SEs3a3ZRZC12X3RFb1I3cE8tNDdfOWdqbFFSdVl0ZGpSV3hNVnVCOS1IeEswLURmdWlxVVAzSmswNlVRVzR5Vm9NTEhsWmxmTUZLSXVsR0E2bG4yVVE1TzI3N19UNlMtRi03S0FrNjEtT1ln?oc=5",
+      "author": "",
+      "published": "2027-01-01T17:43:59+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "walla",
+      "title": "צה\"ל: חוסלו יותר מ-5 מחבלים בעזה, בהם צלף שהשתתף בטבח 7 באוקטובר | תיעוד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.walla.co.il/news/israel/383969026",
+      "author": "",
+      "published": "2027-01-01T17:28:29+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -156,6 +178,6 @@
   },
   "published_at": "2027-01-01T10:43",
   "auto": true,
-  "updated_at": "2027-01-01T18:40",
-  "backfilled_at": "2027-01-01T18:40"
+  "updated_at": "2027-01-01T22:38",
+  "backfilled_at": "2027-01-01T22:38"
 }
