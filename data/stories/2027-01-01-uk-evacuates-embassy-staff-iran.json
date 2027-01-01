@@ -1,0 +1,59 @@
+{
+  "id": "2027-01-01-uk-evacuates-embassy-staff-iran",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-01",
+  "created": "2027-01-01T18:23",
+  "title": "בריטניה פינתה זמנית את צוות השגרירות שלה באיראן",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "משרד החוץ הבריטי הודיע ביום שישי בערב שפינה באופן זמני את צוות השגרירות באיראן. הפינוי מגיע על רקע דיווחים שהנשיא טראמפ שוקל לחדש את התקיפות באיראן. לפי ynet, גורם ביטחוני בכיר בישראל אמר שנראה שטראמפ עדיין לא החליט, וגורם ישראלי אמר שישראל \"בכוננות שיא\".",
+  "summary_left": "",
+  "summary_right": "",
+  "summary_center_frame": "",
+  "common": "שני המקורות מדווחים שבריטניה פינתה את הצוות הדיפלומטי שלה מאיראן.",
+  "dispute": "",
+  "entities": [
+    "בריטניה",
+    "איראן",
+    "דונלד טראמפ",
+    "ישראל"
+  ],
+  "disagreement": 1,
+  "bias": {
+    "l": 50,
+    "c": 50,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 0
+    }
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "בכיר ביטחוני: אין לנו שום שיקול דעת לגבי יציאה למלחמה; דיפלומטים בריטים פונו מאיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/ry3gmdbzxe",
+      "author": "",
+      "published": "2027-01-01T17:36:00+00:00",
+      "angle": "ynet משלב את הפינוי הבריטי עם הערכות של גורמים ביטחוניים בישראל ונתוני הכוחות האמריקניים באזור.",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "בריטניה: פינינו את הצוות הדיפלומטי מאיראן בשל המצב הביטחוני",
+      "title_orig": "U.K. Says It Evacuated Diplomatic Staff From Iran Over 'Security Situation'",
+      "lang": "en",
+      "link": "https://www.haaretz.com/middle-east-news/iran/2027-01-01/ty-article/u-k-says-it-evacuated-diplomatic-staff-from-iran-over-security-situation/000001a2-d246-dc56-a5ef-d777c5540000",
+      "author": "",
+      "published": "2027-01-01T17:30:00+00:00",
+      "angle": "",
+      "kind": "news"
+    }
+  ],
+  "published_at": "2027-01-01T18:23",
+  "auto": false
+}
