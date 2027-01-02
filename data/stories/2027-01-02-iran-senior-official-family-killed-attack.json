@@ -1,0 +1,82 @@
+{
+  "id": "2027-01-02-iran-senior-official-family-killed-attack",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T09:56",
+  "title": "בכיר איראני ומשפחתו נהרגו בתקיפה - דיווחים באיראן",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "סעיד ג'לילי, בכיר במשטר האיראני לשעבר ויועץ של המנהיג העליון, נהרג יחד עם אשתו ובנו בתקיפה שאירעה בטהרן. האירוע סוקר על ידי כלי תקשורת באיראן ומחוצה לה.",
+  "summary_left": "Middle East Eye מדווח כי התקיפה בוצעה על ידי ארצות הברית וישראל.",
+  "summary_right": "Fox News מתאר את האירוע כ'תקיפה ניתוחית', ודיווחים מצביעים על כך שהיא אירעה במסגרת תוכנית של המנהיג העליון האיראני, עלי חמינאי.",
+  "summary_center_frame": "מעריב מדווח כי אתר החדשות האיראני רג'א ניוז, המקורב לסעיד ג'לילי, דיווח על ההרג יחד עם בני משפחתו. הדיווחים מציינים גם שהתקיפה אירעה בטהרן.",
+  "common": "כל המקורות מדווחים על מותו של סעיד ג'לילי ועל כך שאשתו ובנו נהרגו יחד עימו בתקיפה בטהרן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "סעיד ג'לילי",
+    "עלי חמינאי",
+    "טהרן",
+    "ארצות הברית",
+    "ישראל",
+    "פתמה סג'אדי"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 33,
+    "c": 34,
+    "r": 33,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2027-01/Smoke%20rises%20from%20the%20site%20of%20a%20shelling%20amid%20escalating%20hostilities%20between%20the%20Houthis%20and%20government%20forces%20in%20the%20southwestern%20city%20of%20Taiz%2C%20Yemen%20January%201%2C%202027.%20REUTERS.JPG",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-former-nuclear-negotiator-saeed-jalili-and-family-killed-us"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "סעיד ג'לאלי, ממונה לשעבר למו\"מ גרעיני באיראן, נהרג בהתקפה אמריקאית-ישראלית",
+      "title_orig": "Iran's former nuclear negotiator Saeed Jalili and family killed in US-Israeli strike",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-former-nuclear-negotiator-saeed-jalili-and-family-killed-us",
+      "author": "Hilal Saki",
+      "published": "2027-01-02T02:15:29+00:00",
+      "angle": "מייחס את התקיפה לארה\"ב וישראל.",
+      "kind": "live"
+    },
+    {
+      "source": "maariv",
+      "title": "דיווח באיראן: בכיר המשטר סעיד ג'לילי חוסל יחד עם בני משפחתו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404784",
+      "author": "",
+      "published": "2027-01-02T02:12:08+00:00",
+      "angle": "מספק דיווח עובדתי על האירוע תוך ציטוט מקורות איראניים.",
+      "kind": "news"
+    },
+    {
+      "source": "fox",
+      "title": "יועץ בכיר של ח'מאנאי, סעיד ג'לילי, נהרג בתקיפה ממוקדת",
+      "title_orig": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+      "lang": "en",
+      "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+      "author": "",
+      "published": "2027-01-02T04:16:13+00:00",
+      "angle": "מתאר את האירוע כ'תקיפה ניתוחית' ומקשר אותו לתוכנית של המנהיג העליון האיראני.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T09:56",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-02T10:00",
+  "auto": true
+}

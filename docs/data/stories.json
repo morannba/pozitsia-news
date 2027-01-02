@@ -1,5 +1,264 @@
 [
  {
+  "id": "2027-01-02-israel-iran-attack-emergency",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-israel-iran-attack-emergency.html",
+  "title": "מבצע תקיפה ישראלית באיראן: סגר אווירי, מצב חירום במדינה",
+  "tag": "ביטחון · איראן וישראל",
+  "entities": [
+   "איראן",
+   "ישראל",
+   "פיקוד העורף",
+   "משרד הבריאות",
+   "המטה לביטחון לאומי"
+  ],
+  "disagreement": 1,
+  "coverage": {
+   "left": 1,
+   "center": 4,
+   "right": 1
+  },
+  "summary": "בעקבות תקיפה אמריקאית ישראלית באיראן, מערכת הבריאות בישראל עברה למתכונת חירום. המרחב האווירי של ישראל נסגר ונסגרו מעברים יבשתיים מסוימים. פיקוד העורף הודיע על מצב חירום ארצי עד ראשון בערב בשעה 20:00, הכולל ביטול פעילויות חינוכיות וחברתיות והתקהלויות.",
+  "frames": {
+   "left": "הארץ הדגיש אזהרת מסע שהוצאה על ידי המטה לביטחון לאומי למדינות סמוכות לאיראן, עם התרעה מפני מתקפות רחפנים וכטב”מים נגד ישראלים ויהודים השוהים בהן.",
+   "right": "ישראל היום הדגיש את ההנחיות של משרד הבריאות לפנות לקופות החולים במקרים שאינם דחוף, תוך ציון כי הפעילות הרפואית הלא-דחופה בבתי חולים הופסקה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3e3-de77-a7e7-f3f37aec0000",
+    "published": "2027-01-02T01:05:55+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GX0ROQVBVRU5mQzVTSWZlajNvQldYdHpxXzR6QWNXR2daQkZ2VERRdHVvZl9VYUVDUEt0NGRBX3d5X0lPR3p0dUU2MUVDVFh1WGpqT2w0T3pGNGVfbnB5emhoNHk?oc=5",
+    "published": "2027-01-02T01:48:45+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUkpGZGdfYTFORFBNd3F3QXpNMkRCMHU4VmtMdTRyQTgwVy1jQjc2WThjSHFoS2JrQXY5M29NMms3R0NlRno0UENsR0hrY09EeXFfUDRsYUhQMnVEaGVQQVFKZ25wcE9L?oc=5",
+    "published": "2027-01-02T00:38:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/israel-airspace-closed-home-front-restrictions",
+    "published": "2027-01-01T23:40:15+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/9tpicwyfl",
+    "published": "2027-01-01T23:27:36+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/health/article/22192900",
+    "published": "2027-01-02T03:53:22+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-iran-senior-official-family-killed-attack",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-iran-senior-official-family-killed-attack.html",
+  "title": "בכיר איראני ומשפחתו נהרגו בתקיפה - דיווחים באיראן",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "סעיד ג'לילי",
+   "עלי חמינאי",
+   "טהרן",
+   "ארצות הברית",
+   "ישראל",
+   "פתמה סג'אדי"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "סעיד ג'לילי, בכיר במשטר האיראני לשעבר ויועץ של המנהיג העליון, נהרג יחד עם אשתו ובנו בתקיפה שאירעה בטהרן. האירוע סוקר על ידי כלי תקשורת באיראן ומחוצה לה.",
+  "frames": {
+   "left": "Middle East Eye מדווח כי התקיפה בוצעה על ידי ארצות הברית וישראל.",
+   "right": "Fox News מתאר את האירוע כ'תקיפה ניתוחית', ודיווחים מצביעים על כך שהיא אירעה במסגרת תוכנית של המנהיג העליון האיראני, עלי חמינאי."
+  },
+  "sources": [
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-former-nuclear-negotiator-saeed-jalili-and-family-killed-us",
+    "published": "2027-01-02T02:15:29+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404784",
+    "published": "2027-01-02T02:12:08+00:00"
+   },
+   {
+    "outlet": "fox",
+    "lean": "right",
+    "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+    "published": "2027-01-02T04:16:13+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-trump-iran-supreme-leader-killed-chance",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-trump-iran-supreme-leader-killed-chance.html",
+  "title": "טראמפ: סיכוי לחיסול חמינאי ומפקד משמרות המהפכה הוא 50%-70%",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "דונלד טראמפ",
+   "מוג'תבא חמינאי",
+   "משמרות המהפכה",
+   "איראן",
+   "ארצות הברית",
+   "ישראל"
+  ],
+  "disagreement": 4,
+  "coverage": {
+   "left": 1,
+   "center": 2,
+   "right": 0
+  },
+  "summary": "נשיא ארצות הברית דונלד טראמפ העריך בריאיון ל'ניו יורק טיימס' כי קיים סיכוי של 50%-70% שמוג'תבא חמינאי ומפקד משמרות המהפכה חוסלו. לדבריו, כוחות אמריקאים תקפו מקום שנחשב למפגש בין חמינאי למפקד משמרות המהפכה. טראמפ הדגיש שאינו מעוניין בהמשך משא ומתן עם איראן.",
+  "frames": {
+   "left": "Middle East Eye מדווח כי טראמפ ציין שארה\"ב תקפה מקום שנחשב למפגש בין חמינאי למפקד משמרות המהפכה, והביע חוסר עניין בהמשך משא ומתן עם איראן. הוא הדגיש שמעוניין ב'ניצחון', אך לא הגדיר מהיכן.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-50-50-maybe-70-30-chance-irans-supreme-leader-and-irgc-chief",
+    "published": "2027-01-02T03:19:05+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404788",
+    "published": "2027-01-02T02:32:39+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82X0ktWTZ0aWtBRThLN2xMek5VNDdKR0xPaEVyMUpweWQxTmdteUdybUFKOXp1d0dZSzFHbG9zTVRTczNlQl9JR0pNNFJoZGhfelRMVEwtRDNJZVZrVWVYNDIwTVNBOG8?oc=5",
+    "published": "2027-01-02T01:08:33+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-us-iran-mother-of-all-bombs",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-us-iran-mother-of-all-bombs.html",
+  "title": "ארה\"ב תקפה אי איראני באמצעות פצצת MOAB – אם כל הפצצות\"",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "ארה\"ב",
+   "איראן",
+   "משמרות המהפכה",
+   "מצר הורמוז",
+   "סנטקום (פיקוד המרכז של צבא ארה\"ב)",
+   "דאעש"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 2,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "כוחות צבא ארצות הברית תקפו אי באיראן באמצעות פצצת GBU־43 המכונה \"אם כל הפצצות\". לפי הודעת פיקוד המרכז של צבא ארה\"ב (סנטקום), התקיפה כוונה לאי המשמש את משמרות המהפכה, ונועדה לפגוע באיום על מדינות האזור ועל תנועת כלי שיט מסחריים במצר הורמוז. זו הפעם הראשונה שארצות הברית משתמשת בפצצה מסוג זה נגד איראן.",
+  "frames": {
+   "left": "מקורות אמריקאיים דיווחו באוקטובר כי צבא ארה\"ב גיבש תוכניות תקיפה נגד איראן הכוללות שימוש בפצצה, במטרה לפגוע בתשתיות אנרגיה ובאתרי הגרעין של איראן. דווח גם על שררו ספקות בנוגע ליעילותה בהשגת היעדים האסטרטגיים.",
+   "right": "מבצע \"ברית אמת\" כלל תקיפה באמצעות פצצה. פיקוד המרכז האמריקני (סנטקום) הודיע כי הפצצה הוטלה כבר בשעה הראשונה של התקיפות על אי שבו פועלים משמרות המהפכה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d452-de77-a7e7-f6f3b8670000",
+    "published": "2027-01-02T03:28:06+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-mother-all-bombs-used-target-irgc-iranian-island",
+    "published": "2027-01-02T03:06:22+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkmo2abfml",
+    "published": "2027-01-02T01:12:54+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+    "published": "2027-01-02T01:08:34+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-us-israel-iran-operation-attacks",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-us-israel-iran-operation-attacks.html",
+  "title": "מבצע משותף לארה\"ב וישראל באיראן: תקיפות והתראות על המשך פעולה",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "ארה\"ב",
+   "ישראל",
+   "איראן",
+   "מוג'תבא חמינאי",
+   "דונלד טראמפ",
+   "הר המכוש"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 2
+  },
+  "summary": "ארה\"ב וישראל פתחו במבצע משותף באיראן, שכלל תקיפות ושיגורים. הנשיא טראמפ הבהיר כי המבצע עתיד להימשך ככל שיידרש.",
+  "frames": {
+   "left": "הכתבות מציינות את שם המבצע 'ברית אמת'. כמו כן, מוזכר כי איזנקוט הגיע למיצוי של הציר הדיפלומטי עם טהראן.",
+   "right": "הכתבות מדגישות את עוצמת המתקפה, הכפולה מזו של מבצע 'זעם אפי', ואת השימוש בטילי שיוט מסוג טומהוק ומפציצים מדגם B-1. הנשיא טראמפ הבהיר כי יותקף אתר הר המכוש."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article-live/.premium/000001a2-d283-d295-a7ef-decb2e310000",
+    "published": "2027-01-01T21:19:38+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80MkR2S3d2SS1VWU83M1JlTW5NY2ZqeDAtY1pFNFRKeWFCZDZ1ZGNkeld4Sk9sNUpuSm5sX0pOSzkzVmxxOHpkRzlVMmNtMHJaSGt5VG5mVmJmRDRGS1Q4d0J4MlhSTERLWlFPbGFDa3Rremdl?oc=5",
+    "published": "2027-01-02T03:30:57+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
+    "published": "2027-01-02T02:10:10+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zb3VuLXhNMFhqemdFdkhlMUYwWHhEc3R0STRyU1FhZVlVZFpidHJSYzVXbEtrV0ZWM0dsVWRlQjloYkxobElPcUFDbw?oc=5",
+    "published": "2027-01-01T09:17:00+00:00"
+   }
+  ]
+ },
+ {
   "id": "2027-01-01-dreary-netanyahu-shabbat-observance",
   "date": "2027-01-01",
   "url": "https://pozitsia.co.il/story/2027-01-01-dreary-netanyahu-shabbat-observance.html",
@@ -59,8 +318,8 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 3,
-   "center": 2,
+   "left": 4,
+   "center": 4,
    "right": 2
   },
   "summary": "משרד החוץ הבריטי הודיע ביום שישי בערב שפינה באופן זמני את צוות השגרירות באיראן. הפינוי מגיע על רקע דיווחים שהנשיא טראמפ שוקל לחדש את התקיפות באיראן. לפי ynet, גורם ביטחוני בכיר בישראל אמר שנראה שטראמפ עדיין לא החליט, וגורם ישראלי אמר שישראל \"בכוננות שיא\".",
@@ -110,6 +369,24 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
     "published": "2027-01-01T20:28:34+00:00"
+   },
+   {
+    "outlet": "bbc",
+    "lean": "center",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+    "published": "2027-01-01T19:10:11+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90UlhYcFV5STNkTGhWZ3NTc3RzZW5YRGZkb0NUUHRCdVlUN3VMVUNNUHdCdDNOVnRuS3BiUkZLNHd4TFZvSU10cElfZFJfRHhRSjVLcjJjS1RGWHBGY2t3YVRLbnBlQ0RtdDZiMURGcF8",
+    "published": "2027-01-01T17:53:25+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-d243-dc56-a5ef-d7735e2c0000",
+    "published": "2027-01-01T17:19:20+00:00"
    }
   ]
  },
@@ -131,7 +408,7 @@
   "coverage": {
    "left": 4,
    "center": 2,
-   "right": 6
+   "right": 8
   },
   "summary": "לפי נתוני צה\"ל, 113 חיילים נפלו ב-2026 (לעומת 152 ב-2025): 50 בפעילות מבצעית, 19 ממחלה, 13 בתאונות דרכים ו-5 בנסיבות אחרות. לכך מתווספים 26 מקרים שנחשדים כאובדנות, הנתון הגבוה ביותר מאז 2010.",
   "frames": {
@@ -210,6 +487,18 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQdGZsNHZEOWNSUFppZjdsWWdoTkRqclFGUTJQRjBTRklMaUpfSXhuaFlRVXRJU0pMeGhCTHFOYzRMeVZLaHZMVmdQcVZtV1lZVlNkYk9HLW1xQ1VaMm5NdzZSRkZyU0tuc2pXY0VtVXR5SkdyX3BLajZhREVJQ01YZ2dCbzA2bHZRM2ZzZlBNWm5KSmdkZW5wRFpWMU4yLXExUDRhT01lbENIOVNrbHNTb3ZzakRxY0FmNEZ0TE42TUs3UUQ0OGIzVlZkYXpuekoxTTBUal80OVRrTmJuQ1hFTkNva2IxTTQ4MlllaWRlbk14S0dwXzVjSXFPUjVBeUdXdVFtUHlscnhieVdhRzVKZzFQS1BiNmRkLUlmRTh3",
     "published": "2027-01-01T10:36:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yUHh4dlJ5aWhOd2RMNEhjd25GNmgyZndudTNsak91RXptR3J6WWtPMnN5RDRKRXJhaTJjbDR2YWl5TEV0SWJnRjNvd1hhaTFsQ1Q5WXFaOUJYM0N5cU1tTmtoTHgtX1c0",
+    "published": "2027-01-01T04:51:54+00:00"
+   },
+   {
+    "outlet": "inn_en",
+    "lean": "right",
+    "link": "https://www.israelnationalnews.com/flashes/702223",
+    "published": "2027-01-01T04:15:23+00:00"
    }
   ]
  },
@@ -230,8 +519,8 @@
   "disagreement": 6,
   "coverage": {
    "left": 5,
-   "center": 7,
-   "right": 3
+   "center": 8,
+   "right": 4
   },
   "summary": "צה\"ל תקף ביום שישי במספר מוקדים ברצועת עזה, ולדבריו חיסל חמישה מחבלי חמאס והג'יהאד האסלאמי, בהם צלף שפשט לישראל ב-7 באוקטובר. לפי בכירים פלסטינים נהרגו לפחות 20 בני אדם, שבעה מהם בני משפחה אחת בשכונת א-תופאח בעיר עזה, ובהם נהג אמבולנס של אגודת הסיוע הפלסטינית, וליד אל-חלילי.",
   "frames": {
@@ -328,6 +617,18 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1404689",
     "published": "2027-01-01T17:34:55+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191536",
+    "published": "2027-01-01T16:52:48+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/byptclbmmg",
+    "published": "2027-01-01T17:09:29+00:00"
    }
   ]
  },
@@ -1189,7 +1490,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 3,
-   "center": 4,
+   "center": 5,
    "right": 9
   },
   "summary": "הפגנות של הימין נגד ממשלת איזנקוט נערכו ביום חמישי בערב במוקדים רבים ברחבי הארץ, בשבוע השלישי ברציפות. בירושלים נחסם גשר המיתרים ותנועת הרכבת הקלה הופסקה אחרי שמפגינים ירדו למסילה. המשטרה עצרה מפגין שבית משפט אסר עליו להשתתף בהתקהלויות.",
@@ -1293,6 +1594,12 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020445-כך-איראן-מתדלקת-את-ההפגנות-בישראל",
     "published": "2026-12-30T06:21:57+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1403878",
+    "published": "2026-12-30T08:33:35+00:00"
    }
   ]
  },
@@ -1702,7 +2009,7 @@
   "coverage": {
    "left": 7,
    "center": 11,
-   "right": 10
+   "right": 11
   },
   "summary": "שר החוץ האיראני, עבאס אראצ'י, הצהיר על מוכנות למלחמה בעקבות דיווחים שארה\"ב בוחנת צעדים צבאיים חדשים נגד איראן. ספינות מלחמה אמריקניות שבדרך למזרח התיכון מעוררות דריכות בישראל, אך עדיין אין תגבורת משמעותית באזור.",
   "frames": {
@@ -1877,6 +2184,12 @@
     "lean": "center",
     "link": "https://www.walla.co.il/news/israel/383969030",
     "published": "2027-01-01T17:45:08+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-920006",
+    "published": "2026-12-31T19:09:41+00:00"
    }
   ]
  },

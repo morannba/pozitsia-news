@@ -135,33 +135,5 @@
   "published_at": "2027-01-01T10:43",
   "auto": true,
   "updated_at": "2027-01-01T22:38",
-  "backfilled_at": "2027-01-01T22:38",
-  "facts": {
-    "agreed": [
-      {
-        "text": "בתקיפה ביום רביעי במרכז רצועת עזה חוסלו בראא חסן מחמד טה, ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר, ובלאל רדואן מחמד שריף.",
-        "official_link": "https://www.kikar.co.il/security-news/hamas-nukhba-terrorists-eliminated-gaza",
-        "official_name": "הודעה משותפת של צה\"ל ושב\"כ (מצוטטת בכיכר השבת)"
-      }
-    ],
-    "claims": [
-      {
-        "text": "לפי דיווחים פלסטינים, עשרה בני אדם נהרגו ברצועה במהלך הלילה והבוקר.",
-        "source": "maariv",
-        "link": "https://www.maariv.co.il/breaking-news/article-1404571",
-        "status": "דווח רק במקור אחד"
-      }
-    ],
-    "dependent": [
-      {
-        "basis": "הודעת צה\"ל ושב\"כ",
-        "sources": [
-          "maariv",
-          "kikar",
-          "jns"
-        ]
-      }
-    ],
-    "contradictions": []
-  }
+  "backfilled_at": "2027-01-02T09:29"
 }

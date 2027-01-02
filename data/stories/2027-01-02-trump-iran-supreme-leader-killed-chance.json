@@ -1,0 +1,82 @@
+{
+  "id": "2027-01-02-trump-iran-supreme-leader-killed-chance",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T09:55",
+  "title": "טראמפ: סיכוי לחיסול חמינאי ומפקד משמרות המהפכה הוא 50%-70%",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "נשיא ארצות הברית דונלד טראמפ העריך בריאיון ל'ניו יורק טיימס' כי קיים סיכוי של 50%-70% שמוג'תבא חמינאי ומפקד משמרות המהפכה חוסלו. לדבריו, כוחות אמריקאים תקפו מקום שנחשב למפגש בין חמינאי למפקד משמרות המהפכה. טראמפ הדגיש שאינו מעוניין בהמשך משא ומתן עם איראן.",
+  "summary_left": "Middle East Eye מדווח כי טראמפ ציין שארה\"ב תקפה מקום שנחשב למפגש בין חמינאי למפקד משמרות המהפכה, והביע חוסר עניין בהמשך משא ומתן עם איראן. הוא הדגיש שמעוניין ב'ניצחון', אך לא הגדיר מהיכן.",
+  "summary_right": "",
+  "summary_center_frame": "מעריב מדווח על הערכתו של טראמפ בריאיון ל'ניו יורק טיימס'. כאן חדשות מדווחות כי ישראל אישרה שניסתה לחסל את חמינאי, וכי מפקד משמרות המהפכה שהה עימו בבונקר.",
+  "common": "כל המקורות מדווחים על הערכתו של טראמפ בנוגע לסיכוי חיסולם של חמינאי ומפקד משמרות המהפכה, ועל העובדה שהוא אינו מעוניין בהמשך משא ומתן עם איראן.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "דונלד טראמפ",
+    "מוג'תבא חמינאי",
+    "משמרות המהפכה",
+    "איראן",
+    "ארצות הברית",
+    "ישראל"
+  ],
+  "disagreement": 4,
+  "bias": {
+    "l": 33,
+    "c": 67,
+    "r": 0,
+    "count": {
+      "left": 1,
+      "center": 2,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://www.middleeasteye.net/sites/default/files/2027-01/Smoke%20rises%20from%20the%20site%20of%20a%20shelling%20amid%20escalating%20hostilities%20between%20the%20Houthis%20and%20government%20forces%20in%20the%20southwestern%20city%20of%20Taiz%2C%20Yemen%20January%201%2C%202027.%20REUTERS.JPG",
+    "credit": "Middle East Eye",
+    "credit_link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-50-50-maybe-70-30-chance-irans-supreme-leader-and-irgc-chief"
+  },
+  "sources": [
+    {
+      "source": "mee",
+      "title": "טראמפ: סיכוי של 50%-70% שנהרגו המנהיג העליון וראש משמרות המהפכה באיראן",
+      "title_orig": "Trump says '50-50, maybe 70-30' chance Iran's supreme leader and IRGC chief killed",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-50-50-maybe-70-30-chance-irans-supreme-leader-and-irgc-chief",
+      "author": "Hilal Saki",
+      "published": "2027-01-02T03:19:05+00:00",
+      "angle": "מדווח על הצהרותיו של טראמפ בנוגע לסיכוי חיסול חמינאי ומפקד משמרות המהפכה.",
+      "kind": "live"
+    },
+    {
+      "source": "maariv",
+      "title": "טראמפ על הסיכוי שחמינאי ומפקד משמרות המהפכה חוסלו: \"50-50, אולי 70-30\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404788",
+      "author": "",
+      "published": "2027-01-02T02:32:39+00:00",
+      "angle": "מדווח על הערכתו של טראמפ בנוגע לסיכוי חיסול חמינאי ומפקד משמרות המהפכה.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ישראל מאשרת שניסתה לחסל את חמינאי, דיווח: מפקד משמרות המהפכה שהה עימו בבונקר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82X0ktWTZ0aWtBRThLN2xMek5VNDdKR0xPaEVyMUpweWQxTmdteUdybUFKOXp1d0dZSzFHbG9zTVRTczNlQl9JR0pNNFJoZGhfelRMVEwtRDNJZVZrVWVYNDIwTVNBOG8?oc=5",
+      "author": "",
+      "published": "2027-01-02T01:08:33+00:00",
+      "angle": "מדווח על תגובה ישראלית לדיווחים ועל הימצאותו של מפקד משמרות המהפכה עם חמינאי.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T09:55",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-02T10:00",
+  "auto": true
+}

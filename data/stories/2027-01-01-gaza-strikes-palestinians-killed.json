@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 33,
+    "l": 29,
     "c": 47,
-    "r": 20,
+    "r": 24,
     "count": {
       "left": 5,
-      "center": 7,
-      "right": 3
+      "center": 8,
+      "right": 4
     }
   },
   "image": {
@@ -202,6 +202,28 @@
       "published": "2027-01-01T17:34:55+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "הרשימה המשותפת בעקבות התקיפות בעזה: \"מגנים את הפשעים שביצע צה\"ל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191536",
+      "author": "",
+      "published": "2027-01-01T16:52:48+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הכי הרבה הרוגים בעזה מהקמת הממשלה - וגינוי מהמשותפת: \"טבח, אתם אחראים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/byptclbmmg",
+      "author": "",
+      "published": "2027-01-01T17:09:29+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -237,49 +259,6 @@
   },
   "published_at": "2027-01-01T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T22:38",
-  "backfilled_at": "2027-01-01T22:38",
-  "facts": {
-    "agreed": [
-      {
-        "text": "ביום שישי תקף צה\"ל במספר מוקדים ברצועת עזה."
-      },
-      {
-        "text": "לפי דובר צה\"ל חוסלו חמישה מחבלי חמאס והג'יהאד האסלאמי, בהם צלף שפשט לישראל ב-7 באוקטובר.",
-        "official_link": "https://www.maariv.co.il/breaking-news/article-1404689",
-        "official_name": "הודעת דובר צה\"ל (מצוטטת במעריב)"
-      }
-    ],
-    "claims": [
-      {
-        "text": "לפי בכירים פלסטינים נהרגו לפחות 20 בני אדם, שבעה מהם בני משפחה אחת, ובהם נהג האמבולנס וליד אל-חלילי. צה\"ל מסר שהוא בודק דיווחים על פגיעה בבלתי מעורבים.",
-        "source": "haaretz",
-        "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-d05a-d304-a5e7-f9ff8c090000",
-        "status": "עדיין לא ידוע"
-      },
-      {
-        "text": "לפי מנכ\"ל משרד הבריאות בעזה נהרגו 17 פלסטינים מאז הבוקר; סגן נשיא הרשות הפלסטינית האשים את ישראל בהפרת הפסקת האש.",
-        "source": "walla",
-        "link": "https://www.walla.co.il/news/israel/383969024",
-        "status": "עדיין לא ידוע"
-      },
-      {
-        "text": "אלה התקיפות הראשונות של צה\"ל ברצועה ב-2027.",
-        "source": "jpost",
-        "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
-        "status": "דווח רק במקור אחד"
-      }
-    ],
-    "dependent": [
-      {
-        "basis": "הודעת דובר צה\"ל על המחוסלים",
-        "sources": [
-          "walla",
-          "maariv",
-          "jpost"
-        ]
-      }
-    ],
-    "contradictions": []
-  }
+  "updated_at": "2027-01-02T09:29",
+  "backfilled_at": "2027-01-02T09:29"
 }

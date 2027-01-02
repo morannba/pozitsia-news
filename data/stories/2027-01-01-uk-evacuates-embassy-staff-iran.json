@@ -21,12 +21,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 43,
-    "c": 28,
-    "r": 29,
+    "l": 40,
+    "c": 40,
+    "r": 20,
     "count": {
-      "left": 3,
-      "center": 2,
+      "left": 4,
+      "center": 4,
       "right": 2
     }
   },
@@ -107,10 +107,43 @@
       "published": "2027-01-01T20:28:34+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "bbc",
+      "title": "סוכנות הביטחון הבריטית: צוות שגרירות איראן בבריטניה סולק זמנית",
+      "title_orig": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "lang": "en",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+      "author": "",
+      "published": "2027-01-01T19:10:11+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "בכיר ביטחוני: \"לישראל אין שיקול דעת ביציאה למלחמה באיראן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90UlhYcFV5STNkTGhWZ3NTc3RzZW5YRGZkb0NUUHRCdVlUN3VMVUNNUHdCdDNOVnRuS3BiUkZLNHd4TFZvSU10cElfZFJfRHhRSjVLcjJjS1RGWHBGY2t3YVRLbnBlQ0RtdDZiMURGcF8",
+      "author": "",
+      "published": "2027-01-01T17:53:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "בכיר ביטחוני: לישראל אין שיקול דעת ביציאה למלחמה, ההחלטה כולה של טראמפ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-d243-dc56-a5ef-d7735e2c0000",
+      "author": "",
+      "published": "2027-01-01T17:19:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "published_at": "2027-01-01T18:23",
   "auto": false,
-  "updated_at": "2027-01-01T22:38",
-  "backfilled_at": "2027-01-01T22:38"
+  "updated_at": "2027-01-02T09:29",
+  "backfilled_at": "2027-01-02T09:29"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 19,
-    "c": 25,
-    "r": 56,
+    "l": 18,
+    "c": 29,
+    "r": 53,
     "count": {
       "left": 3,
-      "center": 4,
+      "center": 5,
       "right": 9
     }
   },
@@ -213,6 +213,17 @@
       "published": "2026-12-30T06:21:57+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "מחאת הימין עולה שלב: \"קיר הבושה\" לתיעוד אלימות שוטרים בהפגנות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1403878",
+      "author": "",
+      "published": "2026-12-30T08:33:35+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -230,8 +241,8 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2027-01-01T22:38",
-  "backfilled_at": "2027-01-01T22:38",
+  "updated_at": "2027-01-02T09:29",
+  "backfilled_at": "2027-01-02T09:29",
   "facts": {
     "agreed": [
       {

@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 33,
-    "c": 17,
-    "r": 50,
+    "l": 29,
+    "c": 14,
+    "r": 57,
     "count": {
       "left": 4,
       "center": 2,
-      "right": 6
+      "right": 8
     }
   },
   "image": {
@@ -169,6 +169,28 @@
       "published": "2027-01-01T10:36:00+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "צה\"ל נכשל במניעת האובדנות: זינוק בהתאבדויות בקרב חיילי החובה והקבע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yUHh4dlJ5aWhOd2RMNEhjd25GNmgyZndudTNsak91RXptR3J6WWtPMnN5RDRKRXJhaTJjbDR2YWl5TEV0SWJnRjNvd1hhaTFsQ1Q5WXFaOUJYM0N5cU1tTmtoTHgtX1c0",
+      "author": "",
+      "published": "2027-01-01T04:51:54+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn_en",
+      "title": "IDF reports 113 soldiers died in 2026, including 50 during military operations",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelnationalnews.com/flashes/702223",
+      "author": "",
+      "published": "2027-01-01T04:15:23+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -186,74 +208,6 @@
   },
   "published_at": "2027-01-01T14:55",
   "auto": true,
-  "updated_at": "2027-01-01T22:38",
-  "backfilled_at": "2027-01-01T22:38",
-  "facts": {
-    "agreed": [
-      {
-        "text": "ב-2026 נוספו 113 חללים למניין חללי צה\"ל.",
-        "official_link": "https://www.i24news.tv/he/news/news/defense-news/idf-deaths-2026-suicide-cases-rise",
-        "official_name": "נתוני דובר צה\"ל (מצוטטים ב-i24NEWS)"
-      },
-      {
-        "text": "26 מקרים נחשדים כאובדנות, הנתון הגבוה ביותר מאז 2010.",
-        "official_link": "https://www.i24news.tv/he/news/news/defense-news/idf-deaths-2026-suicide-cases-rise",
-        "official_name": "נתוני דובר צה\"ל (מצוטטים ב-i24NEWS)"
-      }
-    ],
-    "claims": [
-      {
-        "text": "מתוך 50 הנופלים בפעילות מבצעית: 38 בלבנון, 4 ברצועת עזה, 2 ביהודה ושומרון ו-6 בעורף.",
-        "source": "kikar",
-        "link": "https://www.kikar.co.il/news/idf-2026-casualties-annual-data",
-        "status": "אושר רשמית"
-      },
-      {
-        "text": "מתוך מקרי האובדנות: 16 חיילי חובה, 7 משרתי מילואים ו-3 אנשי קבע.",
-        "source": "ynet",
-        "link": "https://www.ynet.co.il/news/article/yokra15008564",
-        "status": "אושר רשמית"
-      },
-      {
-        "text": "ב-2025 נהרגו 152 חיילים וב-2024 נהרגו 368; זו השנה השישית ברציפות של עלייה באובדנות.",
-        "source": "haaretz",
-        "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd6e-de77-a7e7-ffff136a0000",
-        "status": "דווח רק במקור אחד"
-      },
-      {
-        "text": "לראשונה נכללים בנתונים גם אזרחים ששמו קץ לחייהם אחרי השחרור, במסגרת ועדת אלמוז.",
-        "source": "srugim",
-        "link": "https://www.srugim.co.il/101020669-113-חללים-לצהל-ב-2026-50-הרוגים-26",
-        "status": "דווח רק במקור אחד"
-      }
-    ],
-    "dependent": [
-      {
-        "basis": "נתוני הנפגעים שפרסם צה\"ל",
-        "sources": [
-          "i24he",
-          "ynet",
-          "kikar",
-          "srugim",
-          "jns",
-          "haaretz"
-        ]
-      }
-    ],
-    "contradictions": [
-      {
-        "a": {
-          "source": "kikar",
-          "link": "https://www.kikar.co.il/news/idf-2026-casualties-annual-data",
-          "quote": "פרסם צה\"ל היום (חמישי) את סיכום נתוני החללים"
-        },
-        "b": {
-          "source": "i24he",
-          "link": "https://www.i24news.tv/he/news/news/defense-news/idf-deaths-2026-suicide-cases-rise",
-          "quote": "כך עולה מנתונים שפרסם הבוקר (שישי) דובר צה\"ל"
-        },
-        "diff": "כיכר השבת כותב שהנתונים פורסמו ביום חמישי; i24NEWS כותב שהם פורסמו ביום שישי."
-      }
-    ]
-  }
+  "updated_at": "2027-01-02T09:29",
+  "backfilled_at": "2027-01-02T09:29"
 }

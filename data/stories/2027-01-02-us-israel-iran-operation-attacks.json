@@ -1,0 +1,108 @@
+{
+  "id": "2027-01-02-us-israel-iran-operation-attacks",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T09:51",
+  "title": "מבצע משותף לארה\"ב וישראל באיראן: תקיפות והתראות על המשך פעולה",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "ארה\"ב וישראל פתחו במבצע משותף באיראן, שכלל תקיפות ושיגורים. הנשיא טראמפ הבהיר כי המבצע עתיד להימשך ככל שיידרש.",
+  "summary_left": "הכתבות מציינות את שם המבצע 'ברית אמת'. כמו כן, מוזכר כי איזנקוט הגיע למיצוי של הציר הדיפלומטי עם טהראן.",
+  "summary_right": "הכתבות מדגישות את עוצמת המתקפה, הכפולה מזו של מבצע 'זעם אפי', ואת השימוש בטילי שיוט מסוג טומהוק ומפציצים מדגם B-1. הנשיא טראמפ הבהיר כי יותקף אתר הר המכוש.",
+  "summary_center_frame": "",
+  "common": "כל המקורות מדווחים על תקיפות משותפות של ארה\"ב וישראל באיראן, ועל התחייבות להמשך פעולה.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "ארה\"ב",
+    "ישראל",
+    "איראן",
+    "מוג'תבא חמינאי",
+    "דונלד טראמפ",
+    "הר המכוש"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 25,
+    "c": 25,
+    "r": 50,
+    "count": {
+      "left": 1,
+      "center": 1,
+      "right": 2
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-d283-d295-a7ef-decb2e310000/9f/46/6c648cf34bbeb34ca16af60d96a0/634104-2.jpg?precrop=2400,1395,x0,y16&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article-live/.premium/000001a2-d283-d295-a7ef-decb2e310000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "ארה\"ב וישראל פתחו במבצע באיראן: עשרות שיגורים לעבר ישראל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article-live/.premium/000001a2-d283-d295-a7ef-decb2e310000",
+      "author": "כתבי \"הארץ\"",
+      "published": "2027-01-01T21:19:38+00:00",
+      "angle": "הכתבה מתמקדת בשמות הבכירים שהותקפו ובסוגיית הדיפלומטיה.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דיווח: ארה\"ב תקפה בהר המכוש; בכיר אמריקני: \"המבצע יימשך ימים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80MkR2S3d2SS1VWU83M1JlTW5NY2ZqeDAtY1pFNFRKeWFCZDZ1ZGNkeld4Sk9sNUpuSm5sX0pOSzkzVmxxOHpkRzlVMmNtMHJaSGt5VG5mVmJmRDRGS1Q4d0J4MlhSTERLWlFPbGFDa3Rremdl?oc=5",
+      "author": "",
+      "published": "2027-01-02T03:30:57+00:00",
+      "angle": "הכתבה מציגה את העובדות בצורה ניטרלית ומספקת מידע על המשך המבצע.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "טראמפ מאיים: \"זה רחוק מסיום, סביר מאוד שנתקוף בהר המכוש\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
+      "author": "אור שקד, שליח \"היום\" בארה\"ב",
+      "published": "2027-01-02T02:10:10+00:00",
+      "angle": "הכתבה מדגישה את עוצמת המתקפה ואת האיום בהמשכה.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "האתגר של טראמפ: האם אפשר להפציץ את \"הר המכוש\"?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zb3VuLXhNMFhqemdFdkhlMUYwWHhEc3R0STRyU1FhZVlVZFpidHJSYzVXbEtrV0ZWM0dsVWRlQjloYkxobElPcUFDbw?oc=5",
+      "author": "",
+      "published": "2027-01-01T09:17:00+00:00",
+      "angle": "הכתבה מתמקדת באיומו של טראמפ להפציץ את הר המכוש.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T09:51",
+    "flags": [
+      {
+        "field": "summary_center",
+        "kind": "wrong",
+        "fixed": false,
+        "text": "ארה\"ב וישראל פתחו במבצע משותף באיראן, שכלל תקיפות ושיגורים.",
+        "detail": "הכתבה לא מציינת שהתקיפות כללו שיגורים."
+      },
+      {
+        "field": "summary_center",
+        "kind": "missing",
+        "fixed": false,
+        "text": "הנשיא טראמפ הבהיר כי המבצע עתיד להימשך ככל שיידרש.",
+        "detail": "לא מוזכר סוג הטילים ששימשו במבצע."
+      }
+    ],
+    "open": 2
+  },
+  "published_at": "2027-01-02T10:00",
+  "auto": true
+}

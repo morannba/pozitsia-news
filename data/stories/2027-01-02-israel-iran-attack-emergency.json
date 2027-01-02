@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-02-israel-iran-attack-emergency",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T09:59",
+  "title": "מבצע תקיפה ישראלית באיראן: סגר אווירי, מצב חירום במדינה",
+  "tag": "ביטחון · איראן וישראל",
+  "arena": "ישראל",
+  "summary_center": "בעקבות תקיפה אמריקאית ישראלית באיראן, מערכת הבריאות בישראל עברה למתכונת חירום. המרחב האווירי של ישראל נסגר ונסגרו מעברים יבשתיים מסוימים. פיקוד העורף הודיע על מצב חירום ארצי עד ראשון בערב בשעה 20:00, הכולל ביטול פעילויות חינוכיות וחברתיות והתקהלויות.",
+  "summary_left": "הארץ הדגיש אזהרת מסע שהוצאה על ידי המטה לביטחון לאומי למדינות סמוכות לאיראן, עם התרעה מפני מתקפות רחפנים וכטב”מים נגד ישראלים ויהודים השוהים בהן.",
+  "summary_right": "ישראל היום הדגיש את ההנחיות של משרד הבריאות לפנות לקופות החולים במקרים שאינם דחוף, תוך ציון כי הפעילות הרפואית הלא-דחופה בבתי חולים הופסקה.",
+  "summary_center_frame": "מקורות המרכז (כאן חדשות, כלכלליסט וynet) התמקדו בעיקר בסגירת השמיים ובמעבר מערכת הבריאות למתכונת חירום. i24News הדגיש את ההנחיות לפיקוד העורף.",
+  "common": "לפי הדיווחים, כל המקורות מציינים סגר אווירי של ישראל וביטול פעילויות שונות כחלק ממצב החירום שהוכרז על ידי פיקוד העורף.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "איראן",
+    "ישראל",
+    "פיקוד העורף",
+    "משרד הבריאות",
+    "המטה לביטחון לאומי"
+  ],
+  "disagreement": 1,
+  "bias": {
+    "l": 17,
+    "c": 66,
+    "r": 17,
+    "count": {
+      "left": 1,
+      "center": 4,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://img.haarets.co.il/bs/000001a2-d3e3-de77-a7e7-f3f37aec0000/85/11/dcbeab1f46d7b842d7927b0f9499/633798.jpg?precrop=2400,1395,x0,y170&width=1200&height=630&cmsprod",
+    "credit": "הארץ",
+    "credit_link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3e3-de77-a7e7-f3f37aec0000"
+  },
+  "sources": [
+    {
+      "source": "haaretz",
+      "title": "פיקוד העורף: המשק יפעל במתכונת חירום; המרחב האווירי של ישראל נסגר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3e3-de77-a7e7-f3f37aec0000",
+      "author": "בר פלג",
+      "published": "2027-01-02T01:05:55+00:00",
+      "angle": "דיווח על הודעת פיקוד העורף ועל אזהרת המסע.",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "מערכת הבריאות עברה למתכונת חירום: בתי החולים מעבירים מטופלים לתת-הקרקע",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GX0ROQVBVRU5mQzVTSWZlajNvQldYdHpxXzR6QWNXR2daQkZ2VERRdHVvZl9VYUVDUEt0NGRBX3d5X0lPR3p0dUU2MUVDVFh1WGpqT2w0T3pGNGVfbnB5emhoNHk?oc=5",
+      "author": "",
+      "published": "2027-01-02T01:48:45+00:00",
+      "angle": "דיווח על מעבר מערכת הבריאות למצב חירום ופעולות בתי החולים.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "המרחב האווירי של ישראל נסגר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XUkpGZGdfYTFORFBNd3F3QXpNMkRCMHU4VmtMdTRyQTgwVy1jQjc2WThjSHFoS2JrQXY5M29NMms3R0NlRno0UENsR0hrY09EeXFfUDRsYUhQMnVEaGVQQVFKZ25wcE9L?oc=5",
+      "author": "",
+      "published": "2027-01-02T00:38:00+00:00",
+      "angle": "דיווח על סגירת המרחב האווירי",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "המרחב האווירי ייסגר, ובכל הארץ ללא פעילות חינוכית והתקהלויות: ההנחיות לעורף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/israel-airspace-closed-home-front-restrictions",
+      "author": "i24NEWS",
+      "published": "2027-01-01T23:40:15+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "ההסלמה מול איראן: המרחב האווירי של ישראל נסגר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/9tpicwyfl",
+      "author": "",
+      "published": "2027-01-01T23:27:36+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "מערכת הבריאות במתכונת חירום: מה בוטל, מה ממשיך לפעול ולאן פונים?",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/health/article/22192900",
+      "author": "מיטל יסעור בית-אור",
+      "published": "2027-01-02T03:53:22+00:00",
+      "angle": "הדגשת הנחיות הבטיחות והתנהלות במצב חירום",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T10:00",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-02T10:00",
+  "auto": true
+}
