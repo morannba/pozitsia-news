@@ -1,0 +1,82 @@
+{
+  "id": "2027-01-02-iran-attack-israel-us-alleged-assassination-attempt",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T11:18",
+  "title": "דיווחים על תקיפה באיראן: ניסיון חיסול של בכירים, מעורבות אפשרית של ישראל וארה\"ב",
+  "tag": "ביטחון · איראן",
+  "arena": "הזירה העיקרית: איראן",
+  "summary_center": "דיווחים סותרים מתייחסים לתקיפה באיראן, שבה לכאורה ניסו לחסל את מוג'תבא חמינאי. לפי הדיווחים, התרחשו פיצוצים במספר ערים איראניות, כולל משהד. הנשיא האמריקני טראמפ הזהיר מפני השמדת תשתיות אנרגיה ואנרגיה של איראן.",
+  "summary_left": "",
+  "summary_right": "",
+  "summary_center_frame": "כלליסט ו-ynet דיווחו על ניסיון חיסול של מוג'תבא חמינאי, כאשר לפי ynet גם יו\"ר הפרלמנט וסגן הנשיא היו על הכוונת. 'פוקס ניוז' טענה שמטוסי קרב ישראליים מעורבים.",
+  "common": "כל המקורות מדווחים על תקיפה באיראן, שבה לכאורה ניסו לחסל את מוג'תבא חמינאי.",
+  "dispute": "i24NEWS טוענת כי ארה\"ב וישראל תקפו יחד, בעוד שהדיווחים האחרים לא מציינים מעורבות ישראלית או אמריקאית ישירה (מלבד הצהרת טראמפ).",
+  "entities": [
+    "מוג'תבא חמינאי",
+    "דונלד טראמפ",
+    "משהד",
+    "איראן",
+    "יו\"ר הפרלמנט האיראני",
+    "סעיד ג'לילי"
+  ],
+  "disagreement": 5,
+  "bias": {
+    "l": 0,
+    "c": 100,
+    "r": 0,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 0
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/Bk6OgqFy7g/Bk6OgqFy7g_0_1_850_479_0_medium.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/rjblrtrfme"
+  },
+  "sources": [
+    {
+      "source": "calcalist",
+      "title": "דיווחים: ישראל ניסתה לחסל את מוג'תבא חמינאי; בתי בכירים במשטר הותקפו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mdXJfazhVUW5HVXRqeTNKNXdidVV3enl0eG11SFc5NHlrZWh2QndkV3o3a1NQX3BjNVBmay1JRDI0SzdRU0lnS20wZ3FCam13dUltTWhXT1lJcTVLcDRFbV9iSlpfb3hE?oc=5",
+      "author": "",
+      "published": "2027-01-02T00:49:00+00:00",
+      "angle": "כלכליסט מדווח על ניסיון חיסול של בכירים איראנים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "ישראל ניסתה לחסל את מוג'תבא חמינאי; בתי הבכירים שהותקפו - ואלה שאושר מותם",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/rjblrtrfme",
+      "author": "",
+      "published": "2027-01-02T00:37:28+00:00",
+      "angle": "ynet מתמקד בניסיון חיסול של מוג'תבא חמינאי ובהזכרת שמות נוספים שנמצאו על הכוונת.",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "ארה\"ב וישראל תקפו יחד באיראן; דיווח: ניסיון חיסול של מוג'תבא חמינאי במשהד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/mashhad-explosions-iran",
+      "author": "",
+      "published": "2027-01-01T22:38:24+00:00",
+      "angle": "i24NEWS מדגישה מעורבות משולבת של ארה\"ב וישראל בתקיפה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T11:24",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-02T12:14",
+  "auto": true
+}

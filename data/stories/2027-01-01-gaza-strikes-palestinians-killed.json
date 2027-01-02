@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 29,
-    "c": 47,
-    "r": 24,
+    "l": 26,
+    "c": 53,
+    "r": 21,
     "count": {
       "left": 5,
-      "center": 8,
+      "center": 10,
       "right": 4
     }
   },
@@ -224,6 +224,28 @@
       "published": "2027-01-01T17:09:29+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "News1 | דיווחים פלשתינים: 15 הרוגים בתקיפות ובירי צה\"ל בעזה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QU2hJZFlVdDJENzVkelRlcVQyM1ZaSm1BS0pEalkwTE5memJnam9iQ3lIeDVmX2p3bGF3Y0lKMWdZRkhldE9XT25lSnFwNmNqYW1MdlZ2cG4zUGtDMVVyVGN2b2pvWGh3TWV4Y0lrdTRfQQ",
+      "author": "",
+      "published": "2027-01-01T23:33:26+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "צה\"ל חיסל מחבלי חמאס וג'יהאד ברצועה, הרשימה המשותפת מגנה: \"לעצור את שפיכות הדמים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/defense-news/idf-kills-hamas-jihad-militants-gaza",
+      "author": "",
+      "published": "2027-01-01T17:22:07+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -259,6 +281,6 @@
   },
   "published_at": "2027-01-01T14:55",
   "auto": true,
-  "updated_at": "2027-01-02T09:29",
-  "backfilled_at": "2027-01-02T09:29"
+  "updated_at": "2027-01-02T10:39",
+  "backfilled_at": "2027-01-02T10:39"
 }

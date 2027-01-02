@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 29,
-    "c": 14,
-    "r": 57,
+    "l": 27,
+    "c": 13,
+    "r": 60,
     "count": {
       "left": 4,
       "center": 2,
-      "right": 8
+      "right": 9
     }
   },
   "image": {
@@ -191,6 +191,17 @@
       "published": "2027-01-01T04:15:23+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "jpost",
+      "title": "IDF records 113 military deaths in 2026, suspected suicides rise despite drop in attempts",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jpost.com/israel-news/article-919993",
+      "author": "",
+      "published": "2027-01-01T04:00:29+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -208,6 +219,6 @@
   },
   "published_at": "2027-01-01T14:55",
   "auto": true,
-  "updated_at": "2027-01-02T09:29",
-  "backfilled_at": "2027-01-02T09:29"
+  "updated_at": "2027-01-02T10:39",
+  "backfilled_at": "2027-01-02T10:39"
 }

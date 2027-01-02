@@ -23,12 +23,12 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 50,
-    "c": 25,
-    "r": 25,
+    "l": 43,
+    "c": 43,
+    "r": 14,
     "count": {
-      "left": 2,
-      "center": 1,
+      "left": 3,
+      "center": 3,
       "right": 1
     }
   },
@@ -81,6 +81,39 @@
       "published": "2027-01-02T01:08:34+00:00",
       "angle": "הכתבה מתמקדת בהיקף התקיפה ובתיאום עם ישראל.",
       "kind": "news"
+    },
+    {
+      "source": "globes",
+      "title": "עם כמות אדירה של חומר נפץ: ארה\"ב הטילה את אם כל הפצצות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.globes.co.il/news/article.aspx",
+      "author": "",
+      "published": "2027-01-02T01:41:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "תקיפות צה\"ל וארה\"ב באיראן: ארה\"ב הטילה את \"אם כל הפצצות\", דיווח על פגיעה בפורדו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716528/",
+      "author": "",
+      "published": "2027-01-02T05:07:01+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "צבא ארה\"ב מפרסם: תיעוד הטלת אם כל הפצצות על \"אי איראני ששימש לאיום על מדינות שכנות באזור\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEEzeVFDb2NKQ1hWVmp4UVlIR0wzX01oMXA1cXdqTzB3Ui1saU5YYnVvb2ZWR1RkeE1TdzFjczZQdDNrV3VQWEhac1lPNk8tdWhTbVE1RENObFdaaFVBN1I5SndtQTNYcTItcEhGQlhYaFczN09XWGZNNjNMa010RGp3",
+      "author": "",
+      "published": "2027-01-02T02:42:12+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -97,5 +130,7 @@
     "open": 1
   },
   "published_at": "2027-01-02T10:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T10:39",
+  "backfilled_at": "2027-01-02T10:39"
 }

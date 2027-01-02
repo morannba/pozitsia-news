@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 25,
-    "c": 25,
-    "r": 50,
+    "l": 12,
+    "c": 63,
+    "r": 25,
     "count": {
       "left": 1,
-      "center": 1,
+      "center": 5,
       "right": 2
     }
   },
@@ -81,6 +81,50 @@
       "published": "2027-01-01T09:17:00+00:00",
       "angle": "הכתבה מתמקדת באיומו של טראמפ להפציץ את הר המכוש.",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "פצוע ישראלי ראשון במבצע \"ברית אמת\": גבר כבן 70 נפצע בינוני",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404844",
+      "author": "",
+      "published": "2027-01-02T07:30:23+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hj2f3gez7e",
+      "author": "",
+      "published": "2026-12-31T22:57:06+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ישראל וארה\"ב תקפו באיראן - שהגיבה בעשרות שיגורים לרחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTXNIcnBDaE5vUGZHQWxyZnJTQjBJM25ObnBCWS1IOXpuUnE3cjJkOC1UeXlPSnoyS2hoUEItMkkzOEROVzdfUElmZTF1UnhlRnZDeFpEc1dtYk16OXoyZC1JNFJLNTNOMDJrM3Jn",
+      "author": "",
+      "published": "2027-01-02T03:21:24+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "איזנקוט הכריז על מבצע משותף עם ארה\"ב באיראן: \"בשלה העת\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/eisenkot-israel-us-strike-iran",
+      "author": "",
+      "published": "2027-01-02T00:28:49+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -104,5 +148,7 @@
     "open": 2
   },
   "published_at": "2027-01-02T10:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T10:39",
+  "backfilled_at": "2027-01-02T10:39"
 }

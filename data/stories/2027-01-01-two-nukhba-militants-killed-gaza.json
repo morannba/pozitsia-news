@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 25,
-    "r": 75,
+    "c": 33,
+    "r": 67,
     "count": {
       "left": 0,
-      "center": 2,
+      "center": 3,
       "right": 6
     }
   },
@@ -125,6 +125,17 @@
       "published": "2026-12-30T05:11:26+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "שני מחבלים חוסלו לפני יומיים בתקיפה ברצועה, אחד מהם פשט לישראל ב-7.10",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
+      "author": "",
+      "published": "2027-01-01T06:29:24+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -134,6 +145,6 @@
   },
   "published_at": "2027-01-01T10:43",
   "auto": true,
-  "updated_at": "2027-01-01T22:38",
-  "backfilled_at": "2027-01-02T09:29"
+  "updated_at": "2027-01-02T10:39",
+  "backfilled_at": "2027-01-02T10:39"
 }

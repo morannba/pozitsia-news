@@ -1,5 +1,161 @@
 [
  {
+  "id": "2027-01-02-iran-attack-israel-us-alleged-assassination-attempt",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-iran-attack-israel-us-alleged-assassination-attempt.html",
+  "title": "דיווחים על תקיפה באיראן: ניסיון חיסול של בכירים, מעורבות אפשרית של ישראל וארה\"ב",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "מוג'תבא חמינאי",
+   "דונלד טראמפ",
+   "משהד",
+   "איראן",
+   "יו\"ר הפרלמנט האיראני",
+   "סעיד ג'לילי"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "דיווחים סותרים מתייחסים לתקיפה באיראן, שבה לכאורה ניסו לחסל את מוג'תבא חמינאי. לפי הדיווחים, התרחשו פיצוצים במספר ערים איראניות, כולל משהד. הנשיא האמריקני טראמפ הזהיר מפני השמדת תשתיות אנרגיה ואנרגיה של איראן.",
+  "frames": {
+   "left": "",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mdXJfazhVUW5HVXRqeTNKNXdidVV3enl0eG11SFc5NHlrZWh2QndkV3o3a1NQX3BjNVBmay1JRDI0SzdRU0lnS20wZ3FCam13dUltTWhXT1lJcTVLcDRFbV9iSlpfb3hE?oc=5",
+    "published": "2027-01-02T00:49:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/rjblrtrfme",
+    "published": "2027-01-02T00:37:28+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/mashhad-explosions-iran",
+    "published": "2027-01-01T22:38:24+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-iran-nuclear-facility-attack-us-israel",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-iran-nuclear-facility-attack-us-israel.html",
+  "title": "מתקפה על מתקן הגרעין פורדו: ארה\"ב וישראל מגיבים, איראן מאשרת",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "פורדו",
+   "ארה\"ב",
+   "ישראל",
+   "איראן",
+   "מוג'תבא חמינאי",
+   "דונלד טראמפ"
+  ],
+  "disagreement": 5,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 0
+  },
+  "summary": "מתקן הגרעין בפורדו הותקף, והסוכנות הבינלאומית לאנרגיה אטומית (סבא\"א) אישרה את התקיפה. הארגון לאנרגיה אטומית של איראן מסר כי אין סכנה של זיהום קרינה לתושבים באזור, וכי המתקן הותקף במבצע ברית אמת\". נמל התעופה בן גוריון (נתב\"ג) נסגר עם תחילת המבצע.",
+  "frames": {
+   "left": "הארץ מדווח כי שם המבצע שבו פתחו ארה\"ב וישראל הוא 'ברית אמת', והתקיפה הראשונית כוונה לבכירי המשטר והצבא, כולל הערכה שאחד מהם, מוג'תבא חמינאי, נהרג. הכתבה מציינת כי ארה\"ב תקפה עם \"אם כל הפצצות\", וטראמפ טען שהמדינות רחוקות מאוד מסיום ויש סבירות שתקיף את הר המכוש.",
+   "right": ""
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article-live/000001a2-d4f9-de77-a7e7-f6f9328d0000",
+    "published": "2027-01-02T06:10:46+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404848",
+    "published": "2027-01-02T07:54:19+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383969065",
+    "published": "2027-01-02T03:52:19+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmM4bmhOd25YSjRGMklRcXh1dUFMaGJPU3VHNVBnaE05eGlWR0dReUNSZVFLR3NSdE9zdkM3dTEycUpYMm1pa2h2dGtrN2VmRWRtQmJYTDZoODhxNFg0VlhiNUVFZ2hhLTl4S1diVGhlMW5RTFFYeXp5VC1ycy1JY0tB?oc=5",
+    "published": "2027-01-02T03:15:26+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-israel-us-iran-attack-jerusalem-injuries",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-israel-us-iran-attack-jerusalem-injuries.html",
+  "title": "ישראל וארה\"ב תקפו באיראן; תג מחיר איראני ופצועים בירושלים",
+  "tag": "ביטחון · איראן, ישראל, ירושלים",
+  "entities": [
+   "עלי ח'מנאי",
+   "ישראל",
+   "איראן",
+   "ירושלים",
+   "צה\"ל",
+   "הר הבית"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "ישראל וארה\"ב תקפו באיראן. בתגובה, איראן שיגרה טילים לעבר ישראל; חלקם יורטו. שני פצועים נפצעו בירושלים - גבר כבן 64 באורח קשה וגבר כבן 30 באורח קל.",
+  "frames": {
+   "left": "התקיפה מגיעה לאחר דיווחים על ניסיון חיסול של המנהיג העליון האיראני, עלי ח'מנאי. הדיווחים מצביעים על תקיפה בהר המכוש ושימוש ב\"אם כל הפצצות\".",
+   "right": "התקיפה הייתה הכרחית לסיכול איומים בתחום הנשק הכימי ולהשלמת הפגיעה בתוכנית הגרעין האיראנית. שר הביטחון לשעבר, ח\"כ ישראל כ\"ץ, בירך על ההחלטה."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716423/",
+    "published": "2027-01-01T23:18:23+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/israel-iran-operation-live-updates-2027-01-02",
+    "published": "2027-01-02T06:17:44+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTXNIcnBDaE5vUGZHQWxyZnJTQjBJM25ObnBCWS1IOXpuUnE3cjJkOC1UeXlPSnoyS2hoUEItMkkzOEROVzdfUElmZTF1UnhlRnZDeFpEc1dtYk16OXoyZC1JNFJLNTNOMDJrM3Jn?oc=5",
+    "published": "2027-01-01T22:43:00+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383969034",
+    "published": "2027-01-01T22:40:23+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
+    "published": "2027-01-01T21:12:14+00:00"
+   }
+  ]
+ },
+ {
   "id": "2027-01-02-israel-iran-attack-emergency",
   "date": "2027-01-02",
   "url": "https://pozitsia.co.il/story/2027-01-02-israel-iran-attack-emergency.html",
@@ -14,8 +170,8 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 1,
-   "center": 4,
+   "left": 2,
+   "center": 5,
    "right": 1
   },
   "summary": "בעקבות התקיפה המשולבת של ארה\"ב וישראל באיראן, פיקוד העורף העביר את כל אזורי הארץ לפעילות הכרחית עד יום ראשון ב-20:00: ללא פעילות חינוכית, ללא התקהלויות, ומקומות העבודה סגורים למעט משק חיוני. המרחב האווירי של ישראל נסגר, והמעברים היבשתיים פרט למעברי בגין ורבין סגורים בשבת. מערכת הבריאות עברה למתכונת חירום.",
@@ -59,6 +215,18 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/health/article/22192900",
     "published": "2027-01-02T03:53:22+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zTUhYb3BsYWRXOHJfS3pmaUZoc2dGVGVSdnNfWG5NQ3licWs1TUZCVl81WGx2ZURhR2hTYkl6UlJJenZ6ZU41dmFMTTlYN2owQWFmREZBaXdjUGtQM3pZVk8zVjVseGpxRG80b0hR?oc=5",
+    "published": "2027-01-01T23:01:20+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716530/",
+    "published": "2027-01-02T04:48:14+00:00"
    }
   ]
  },
@@ -78,8 +246,8 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
-   "center": 1,
+   "left": 2,
+   "center": 2,
    "right": 1
   },
   "summary": "אתר החדשות האיראני רג'א ניוז, המקורב לסעיד ג'לילי, דיווח שג'לילי נהרג יחד עם בני משפחתו. ג'לילי, נציג המנהיג העליון במועצה העליונה לביטחון לאומי, מועמד לשעבר לנשיאות ומי שהיה ממונה על המשא ומתן הגרעיני של איראן, נחשב לאחד מבכירי הזרם הקיצוני במשטר.",
@@ -105,6 +273,18 @@
     "lean": "right",
     "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
     "published": "2027-01-02T04:16:13+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OZVdOdlRxTTI2R1JibmVnSXlrOTlXaVRpM0NZa1BuTmM3RExETm1ydmxsMndWSW84S0g2Z2pkQlAwb21CRHRDYlRoZk1OY3RzbmFYU1pMZVZfX0Rkc00zUVpQYUlXZ0NxYmRFbFdEWjJFUGlnRGc",
+    "published": "2026-12-31T18:16:40+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cad2-d304-a5e7-fbf770380000",
+    "published": "2026-12-31T08:25:17+00:00"
    }
   ]
  },
@@ -126,7 +306,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 0
+   "right": 1
   },
   "summary": "נשיא ארה\"ב דונלד טראמפ אמר בריאיון ל\"ניו יורק טיימס\" שהסיכוי שמוג'תבא חמינאי ומפקד משמרות המהפכה אחמד וחידי נהרגו בתקיפה במשהד הוא \"50-50, אולי 70-30\". לדבריו, \"נדע אולי בתוך 24 שעות, או שנגלה בתוך 48 שעות\".",
   "frames": {
@@ -151,6 +331,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82X0ktWTZ0aWtBRThLN2xMek5VNDdKR0xPaEVyMUpweWQxTmdteUdybUFKOXp1d0dZSzFHbG9zTVRTczNlQl9JR0pNNFJoZGhfelRMVEwtRDNJZVZrVWVYNDIwTVNBOG8?oc=5",
     "published": "2027-01-02T01:08:33+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
+    "published": "2027-01-02T04:02:33+00:00"
    }
   ]
  },
@@ -170,8 +356,8 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 2,
-   "center": 1,
+   "left": 3,
+   "center": 3,
    "right": 1
   },
   "summary": "כוחות צבא ארצות הברית תקפו אי באיראן באמצעות פצצת GBU־43 המכונה \"אם כל הפצצות\". לפי הודעת פיקוד המרכז של צבא ארה\"ב (סנטקום), התקיפה כוונה לאי המשמש את משמרות המהפכה, ונועדה לפגוע באיום על מדינות האזור ועל תנועת כלי שיט מסחריים במצר הורמוז. זו הפעם הראשונה שארצות הברית משתמשת בפצצה מסוג זה נגד איראן.",
@@ -203,6 +389,24 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
     "published": "2027-01-02T01:08:34+00:00"
+   },
+   {
+    "outlet": "globes",
+    "lean": "center",
+    "link": "https://www.globes.co.il/news/article.aspx",
+    "published": "2027-01-02T01:41:00+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716528/",
+    "published": "2027-01-02T05:07:01+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEEzeVFDb2NKQ1hWVmp4UVlIR0wzX01oMXA1cXdqTzB3Ui1saU5YYnVvb2ZWR1RkeE1TdzFjczZQdDNrV3VQWEhac1lPNk8tdWhTbVE1RENObFdaaFVBN1I5SndtQTNYcTItcEhGQlhYaFczN09XWGZNNjNMa010RGp3",
+    "published": "2027-01-02T02:42:12+00:00"
    }
   ]
  },
@@ -223,7 +427,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 1,
-   "center": 1,
+   "center": 5,
    "right": 2
   },
   "summary": "ארה\"ב וישראל פתחו במבצע משותף באיראן בשם \"ברית אמת\". לפי הארץ, המתקפה הראשונית כוונה לבכירי המשטר והצבא, ובהם מוג'תבא חמינאי, ואיראן שיגרה עשרות טילים לעבר ישראל. טראמפ אמר: \"אנחנו רחוקים מאוד מסיום\", ושסביר שארה\"ב תתקוף את הר המכוש.",
@@ -255,6 +459,76 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zb3VuLXhNMFhqemdFdkhlMUYwWHhEc3R0STRyU1FhZVlVZFpidHJSYzVXbEtrV0ZWM0dsVWRlQjloYkxobElPcUFDbw?oc=5",
     "published": "2027-01-01T09:17:00+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404844",
+    "published": "2027-01-02T07:30:23+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hj2f3gez7e",
+    "published": "2026-12-31T22:57:06+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTXNIcnBDaE5vUGZHQWxyZnJTQjBJM25ObnBCWS1IOXpuUnE3cjJkOC1UeXlPSnoyS2hoUEItMkkzOEROVzdfUElmZTF1UnhlRnZDeFpEc1dtYk16OXoyZC1JNFJLNTNOMDJrM3Jn",
+    "published": "2027-01-02T03:21:24+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/eisenkot-israel-us-strike-iran",
+    "published": "2027-01-02T00:28:49+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-trump-iran-attack-reports",
+  "date": "2027-01-01",
+  "url": "https://pozitsia.co.il/story/2027-01-01-trump-iran-attack-reports.html",
+  "title": "דיווחים סותרים על החלטה אפשרית של טראמפ בנוגע לתקיפה באיראן",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "דונלד טראמפ",
+   "איראן",
+   "בריטניה",
+   "רצועת עזה",
+   "צה\"ל",
+   "נוח'בה"
+  ],
+  "disagreement": 7,
+  "coverage": {
+   "left": 0,
+   "center": 2,
+   "right": 1
+  },
+  "summary": "על רקע מתיחות אזורית, דווח כי הנשיא האמריקאי לשעבר דונלד טראמפ צפוי לתת אור ירוק לתקיפה אווירית נגד איראן. עם זאת, טראמפ הכחיש קיומה של תקיפה מתוכננת והקבינט המדיני-ביטחוני התכנס לדיון בנושא.",
+  "frames": {
+   "left": "",
+   "right": "הדיווחים על החלטת טראמפ הגיעו על רקע דיווחים לא מאומתים על פיצוצים באיראן והכחשות רשמיות, ועל תקיפה ברצועת עזה בה חוסלו חמישה מחבלים, ביניהם צלף נוח'בה שפשט לישראל ב-7.10."
+  },
+  "sources": [
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUx2a2l2LS1VWTZRZjFpUXVBRnZTcHdBcWZuWHRaMXFXcmNwZG1fbkM1MEI2SmFuZkRmLVhEaFhJMFAtcTFTOE5GaGlQRXk2cEZScHZONjFyX2pVNVA5bFlFMU52SzJ6eXMtMFpENVBpR05qMDBQSUpJdXNOU3RqQXJR?oc=5",
+    "published": "2027-01-01T20:59:31+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
+    "published": "2027-01-01T13:08:36+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020682-דיווח-טראמפ-קיבל-החלטה-בנוגע-לתקיפה",
+    "published": "2027-01-01T06:21:14+00:00"
    }
   ]
  },
@@ -408,7 +682,7 @@
   "coverage": {
    "left": 4,
    "center": 2,
-   "right": 8
+   "right": 9
   },
   "summary": "לפי נתוני צה\"ל, 113 חיילים נפלו ב-2026 (לעומת 152 ב-2025): 50 בפעילות מבצעית, 19 ממחלה, 13 בתאונות דרכים ו-5 בנסיבות אחרות. לכך מתווספים 26 מקרים שנחשדים כאובדנות, הנתון הגבוה ביותר מאז 2010.",
   "frames": {
@@ -499,6 +773,12 @@
     "lean": "right",
     "link": "https://www.israelnationalnews.com/flashes/702223",
     "published": "2027-01-01T04:15:23+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/israel-news/article-919993",
+    "published": "2027-01-01T04:00:29+00:00"
    }
   ]
  },
@@ -519,7 +799,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 5,
-   "center": 8,
+   "center": 10,
    "right": 4
   },
   "summary": "צה\"ל תקף ביום שישי במספר מוקדים ברצועת עזה, ולדבריו חיסל חמישה מחבלי חמאס והג'יהאד האסלאמי, בהם צלף שפשט לישראל ב-7 באוקטובר. לפי בכירים פלסטינים נהרגו לפחות 20 בני אדם, שבעה מהם בני משפחה אחת בשכונת א-תופאח בעיר עזה, ובהם נהג אמבולנס של אגודת הסיוע הפלסטינית, וליד אל-חלילי.",
@@ -629,6 +909,18 @@
     "lean": "center",
     "link": "https://www.ynet.co.il/news/article/byptclbmmg",
     "published": "2027-01-01T17:09:29+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QU2hJZFlVdDJENzVkelRlcVQyM1ZaSm1BS0pEalkwTE5memJnam9iQ3lIeDVmX2p3bGF3Y0lKMWdZRkhldE9XT25lSnFwNmNqYW1MdlZ2cG4zUGtDMVVyVGN2b2pvWGh3TWV4Y0lrdTRfQQ",
+    "published": "2027-01-01T23:33:26+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/defense-news/idf-kills-hamas-jihad-militants-gaza",
+    "published": "2027-01-01T17:22:07+00:00"
    }
   ]
  },
@@ -649,7 +941,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 2,
+   "center": 3,
    "right": 6
   },
   "summary": "צה\"ל ושב\"כ הודיעו ביום שישי שבתקיפה ביום רביעי במרכז רצועת עזה חוסלו שני מחבלי נוח'בה: ראש החוליה בראא טה, שפשט לישראל ב-7 באוקטובר, ובלאל שריף. לפי דיווחים פלסטינים שמביא מעריב, עשרה בני אדם נהרגו ברצועה במהלך הלילה והבוקר.",
@@ -705,6 +997,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTVB2VjdfNW1uQWFyTFpWcjF2T2l2Tkk1Tm1zNHN1WXp5TXQzSlJ5c2gzRk1uaFprcEczR2ZDZWhSb0hHa3N1LTJxWXhla1hObmkzOUh0S3VxbzhlOFBZRmlTVUNJR0hkSnVCdEdiY1QtWDlf",
     "published": "2026-12-30T05:11:26+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
+    "published": "2027-01-01T06:29:24+00:00"
    }
   ]
  },
@@ -1490,7 +1788,7 @@
   "disagreement": 6,
   "coverage": {
    "left": 3,
-   "center": 5,
+   "center": 6,
    "right": 9
   },
   "summary": "הפגנות של הימין נגד ממשלת איזנקוט נערכו ביום חמישי בערב במוקדים רבים ברחבי הארץ, בשבוע השלישי ברציפות. בירושלים נחסם גשר המיתרים ותנועת הרכבת הקלה הופסקה אחרי שמפגינים ירדו למסילה. המשטרה עצרה מפגין שבית משפט אסר עליו להשתתף בהתקהלויות.",
@@ -1600,6 +1898,12 @@
     "lean": "center",
     "link": "https://www.maariv.co.il/breaking-news/article-1403878",
     "published": "2026-12-30T08:33:35+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3RXBGdGNVd0dmb3A1c25iLWUtMlhoWnBvSWxtSjZzaDRiZUtfUndleWdtdU44S00xSjNtYUp4THg5TTRVS3oxcmxsSGVTZzBkTDJwSGVNLUx0dVBoelFmWE1TOERfczFydmRzR256S21Ic00",
+    "published": "2026-12-31T18:06:01+00:00"
    }
   ]
  },

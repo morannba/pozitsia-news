@@ -23,13 +23,13 @@
   ],
   "disagreement": 4,
   "bias": {
-    "l": 33,
-    "c": 67,
-    "r": 0,
+    "l": 25,
+    "c": 50,
+    "r": 25,
     "count": {
       "left": 1,
       "center": 2,
-      "right": 0
+      "right": 1
     }
   },
   "image": {
@@ -70,6 +70,17 @@
       "published": "2027-01-02T01:08:33+00:00",
       "angle": "מדווח על תגובה ישראלית לדיווחים ועל הימצאותו של מפקד משמרות המהפכה עם חמינאי.",
       "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "טראמפ: יש סיכוי של 50-70% שח'מאנאי מת",
+      "title_orig": "Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead",
+      "lang": "en",
+      "link": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
+      "author": "",
+      "published": "2027-01-02T04:02:33+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +89,7 @@
     "open": 0
   },
   "published_at": "2027-01-02T10:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T10:39",
+  "backfilled_at": "2027-01-02T10:39"
 }

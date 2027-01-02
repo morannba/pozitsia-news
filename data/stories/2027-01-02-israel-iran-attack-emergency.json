@@ -22,12 +22,12 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 17,
-    "c": 66,
-    "r": 17,
+    "l": 25,
+    "c": 63,
+    "r": 12,
     "count": {
-      "left": 1,
-      "center": 4,
+      "left": 2,
+      "center": 5,
       "right": 1
     }
   },
@@ -102,6 +102,28 @@
       "published": "2027-01-02T03:53:22+00:00",
       "angle": "הדגשת הנחיות הבטיחות והתנהלות במצב חירום",
       "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "פיקוד העורף עדכן את ההנחיות, המרחב האווירי של ישראל נסגר",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zTUhYb3BsYWRXOHJfS3pmaUZoc2dGVGVSdnNfWG5NQ3licWs1TUZCVl81WGx2ZURhR2hTYkl6UlJJenZ6ZU41dmFMTTlYN2owQWFmREZBaXdjUGtQM3pZVk8zVjVseGpxRG80b0hR?oc=5",
+      "author": "",
+      "published": "2027-01-01T23:01:20+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "הנחיות פיקוד העורף: איסור על התקהלויות ופעילויות חינוך בכל הארץ, עבודה במקומות חיוניים בלבד",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716530/",
+      "author": "",
+      "published": "2027-01-02T04:48:14+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -110,5 +132,7 @@
     "open": 0
   },
   "published_at": "2027-01-02T10:00",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T10:39",
+  "backfilled_at": "2027-01-02T10:39"
 }
