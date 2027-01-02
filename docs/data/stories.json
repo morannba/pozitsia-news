@@ -3,7 +3,7 @@
   "id": "2027-01-01-dreary-netanyahu-shabbat-observance",
   "date": "2027-01-01",
   "url": "https://pozitsia.co.il/story/2027-01-01-dreary-netanyahu-shabbat-observance.html",
-  "title": "דרעי ביקר את נתניהו על שמירת מצוות: 'הייתי רוצה שהוא יודע מה זה שבת'",
+  "title": "דרעי על נתניהו: \"הייתי רוצה שהוא יהיה קצת יותר שומר תורה ומצוות\"",
   "tag": "פוליטי · דת",
   "entities": [
    "אריה דרעי",
@@ -15,11 +15,11 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 1,
+   "left": 0,
    "center": 1,
    "right": 2
   },
-  "summary": "יו״ר ש”ס, אריה דרעי, התייחס בריאיון לפודקאסט לראש האופוזיציה בנימין נתניהו וציין כי היה רוצה לראות אותו מקפיד יותר על שמירת מצוות. דרעי שיבח את ניסיונו ותחושת השליחות של נתניהו, אך הביע ציפייה שיהיה ראש ממשלה “שיודע מה זה שבת”.",
+  "summary": "יו״ר ש”ס, אריה דרעי, התייחס בריאיון לפודקאסט לראש האופוזיציה בנימין נתניהו וציין כי היה רוצה לראות אותו מקפיד יותר על שמירת מצוות. דרעי שיבח את ניסיונו ותחושת השליחות של נתניהו, אך הביע ציפייה שיהיה ראש ממשלה \"ראש ממשלה שיודע מה זה שבת\".",
   "frames": {
    "left": "",
    "right": "הכתבה ב'סרוגים' מתמקדת בהערותיו של דרעי כלפי נתניהו ומתארת זאת כ\"עוקץ\". הכתבה מדגישה את ההתייחסות לנתניהו בנוגע לשמירת מצוות."
@@ -42,12 +42,6 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jOG9CanJLbXlwaWFGYlZWVGwzTkVwMUdBME1sMjBoTnRHS2k0djhmYjhFbGU0SHZBbHh5T0toT2lUM1hZOWN0cEpSSQ?oc=5",
     "published": "2027-01-01T09:57:00+00:00"
-   },
-   {
-    "outlet": "themarker",
-    "lean": "left",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdy1ObTZGdzZFX29oRDJESWd5OEJrUTZkcGotdHRCTDczRG9zcDB1dUN3U055V25HTXJSbFFWdzlERnBsUUZHVXVLakdZWllfaDFMN0dBTmgwc2RseXVGbkN5Uk9hTWpNaGVjdjR0U2d1TXF1VkNlNE1PenF3Mk5ZVkZaX1JzZ2dYWnh3NWE4MENiZERNZEstamxhZlBiZnJHWkJzYkwyVmRJRGJONlFr",
-    "published": "2027-01-01T04:36:00+00:00"
    }
   ]
  },
@@ -123,7 +117,7 @@
   "id": "2027-01-01-idf-casualty-figures-suicide-rise-2026",
   "date": "2027-01-01",
   "url": "https://pozitsia.co.il/story/2027-01-01-idf-casualty-figures-suicide-rise-2026.html",
-  "title": "סיכום נתוני צה״ל לשנת 2026: עלייה במספרי החללים ומקרי האובדנות",
+  "title": "סיכום צה\"ל ל-2026: 113 חללים, 26 מקרים שנחשדים כאובדנות – הגבוה מאז 2010",
   "tag": "ביטחון · צבא, בריאות הנפש",
   "entities": [
    "צה״ל",
@@ -139,10 +133,10 @@
    "center": 2,
    "right": 6
   },
-  "summary": "נתוני צה״ל לשנה 2026 מציינים 113 חללים, מתוכם 50 נפלו בפעילות מבצעית. נרשמו 26 מקרי אובדנות - הנתון הגבוה ביותר מאז שנת 2010 – ו-13 חללים נוספים בתאונות דרכים, לצד ירידה במספר ניסיונות האובדנות.",
+  "summary": "לפי נתוני צה\"ל, 113 חיילים נפלו ב-2026 (לעומת 152 ב-2025): 50 בפעילות מבצעית, 19 ממחלה, 13 בתאונות דרכים ו-5 בנסיבות אחרות. לכך מתווספים 26 מקרים שנחשדים כאובדנות, הנתון הגבוה ביותר מאז 2010.",
   "frames": {
    "left": "המקום הכי חם בגיהנום מתמקד בעלייה של מקרי אובדנות בצה״ל ובמספר החיילים שנפגעו מלחץ נפשי, ומציין כי 24 מקרים של מי שלא היו בשירות פעיל נשארו מחוץ למניין.",
-   "right": "כיכר השבת ו-בחדרי חרדים מדגישים את מספר הנופל בפעילות מבצעית (50), ומציגים יחס להקשרים נוספים כמו תאונות דרכים או מחלות. ישראל היום שמים דגש על הניסיונות למנוע אובדנות."
+   "right": "כיכר השבת ובחדרי חרדים מדגישים את מספר הנופלים בפעילות מבצעית (50) ואת פילוח הזירות. ישראל היום שם דגש על הצעדים למניעת אובדנות."
   },
   "sources": [
    {
@@ -223,7 +217,7 @@
   "id": "2027-01-01-gaza-strikes-palestinians-killed",
   "date": "2027-01-01",
   "url": "https://pozitsia.co.il/story/2027-01-01-gaza-strikes-palestinians-killed.html",
-  "title": "תקיפות ברצועת עזה: לפחות 15 פלסטיניים נהרגו, ביניהם ילדים",
+  "title": "תקיפות צה\"ל ברצועת עזה: פלסטינים מדווחים על 17 עד 20 הרוגים, צה\"ל: חוסלו חמישה מחבלים",
   "tag": "ביטחון · עזה",
   "entities": [
    "רצועת עזה",
@@ -239,7 +233,7 @@
    "center": 7,
    "right": 3
   },
-  "summary": "לפחות 15 פלסטיניים נהרגו בתקיפות ברצועת עזה בראשית השנה החדשה, ביניהם שני ילדים. בין ההרוגים גם וליד אל-חלילי, פרמדיק שעבד עבור אגודת הסיוע הפלסטינית ושבעה מבני משפחתו.",
+  "summary": "צה\"ל תקף ביום שישי במספר מוקדים ברצועת עזה, ולדבריו חיסל חמישה מחבלי חמאס והג'יהאד האסלאמי, בהם צלף שפשט לישראל ב-7 באוקטובר. לפי בכירים פלסטינים נהרגו לפחות 20 בני אדם, שבעה מהם בני משפחה אחת בשכונת א-תופאח בעיר עזה, ובהם נהג אמבולנס של אגודת הסיוע הפלסטינית, וליד אל-חלילי.",
   "frames": {
    "left": "המקורות השמאליים מדגישים את היקף האסון ואת פגיעה בחפים מפשע, כולל בני משפחה ופרמדיק. חלקם מציינים כי אב המשפחה היה נהג אמבולנס שעבד בשורותיה.",
    "right": ""
@@ -354,10 +348,10 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 6,
+   "center": 2,
    "right": 6
   },
-  "summary": "צה\"ל ושב\"כ חיסלו שני מחבלים מרצועת עזה, ביניהם ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר. התקיפה בוצעה במרכז הרצועה וגרמה לפגיעתם של מחבלים נוספים. משרד הבריאות הפלסטיני דיווח על תשעה הרוגים בעזה.",
+  "summary": "צה\"ל ושב\"כ הודיעו ביום שישי שבתקיפה ביום רביעי במרכז רצועת עזה חוסלו שני מחבלי נוח'בה: ראש החוליה בראא טה, שפשט לישראל ב-7 באוקטובר, ובלאל שריף. לפי דיווחים פלסטינים שמביא מעריב, עשרה בני אדם נהרגו ברצועה במהלך הלילה והבוקר.",
   "frames": {
    "left": "",
    "right": "מקורות ימין מדגישים את מעורבות המחוסלים בטבח 7 באוקטובר ואת פעילותם לשיקום היכולות הצבאיות של חמאס, תוך ציון כי התקיפה נועדה להסיר איום. חלק מהמקורות מציינים דיווח פלסטיני על הרוגים בעזה."
@@ -400,18 +394,6 @@
     "published": "2027-01-01T07:39:00+00:00"
    },
    {
-    "outlet": "ynet",
-    "lean": "center",
-    "link": "https://www.ynet.co.il/news/article/yokra15007523",
-    "published": "2026-12-30T22:02:00+00:00"
-   },
-   {
-    "outlet": "i24he",
-    "lean": "center",
-    "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
-    "published": "2027-01-01T06:29:24+00:00"
-   },
-   {
     "outlet": "jns",
     "lean": "right",
     "link": "https://www.jns.org/news/israel-news/idf-slays-two-hamas-terrorists-in-central-gaza-including-oct-7-attacker",
@@ -422,18 +404,6 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTVB2VjdfNW1uQWFyTFpWcjF2T2l2Tkk1Tm1zNHN1WXp5TXQzSlJ5c2gzRk1uaFprcEczR2ZDZWhSb0hHa3N1LTJxWXhla1hObmkzOUh0S3VxbzhlOFBZRmlTVUNJR0hkSnVCdEdiY1QtWDlf",
     "published": "2026-12-30T05:11:26+00:00"
-   },
-   {
-    "outlet": "kan",
-    "lean": "center",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2djS0FHamNjaFRicVd0SEs3a3ZRZC12X3RFb1I3cE8tNDdfOWdqbFFSdVl0ZGpSV3hNVnVCOS1IeEswLURmdWlxVVAzSmswNlVRVzR5Vm9NTEhsWmxmTUZLSXVsR0E2bG4yVVE1TzI3N19UNlMtRi03S0FrNjEtT1ln?oc=5",
-    "published": "2027-01-01T17:43:59+00:00"
-   },
-   {
-    "outlet": "walla",
-    "lean": "center",
-    "link": "https://www.walla.co.il/news/israel/383969026",
-    "published": "2027-01-01T17:28:29+00:00"
    }
   ]
  },

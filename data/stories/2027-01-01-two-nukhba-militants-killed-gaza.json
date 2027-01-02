@@ -7,11 +7,11 @@
   "title": "חיסול שני מחבלי נוח'בה בתקיפה בעזה: אחד מהם השתתף בטבח 7 באוקטובר",
   "tag": "צבא וביטחון · עזה",
   "arena": "עזה",
-  "summary_center": "צה\"ל ושב\"כ חיסלו שני מחבלים מרצועת עזה, ביניהם ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר. התקיפה בוצעה במרכז הרצועה וגרמה לפגיעתם של מחבלים נוספים. משרד הבריאות הפלסטיני דיווח על תשעה הרוגים בעזה.",
+  "summary_center": "צה\"ל ושב\"כ הודיעו ביום שישי שבתקיפה ביום רביעי במרכז רצועת עזה חוסלו שני מחבלי נוח'בה: ראש החוליה בראא טה, שפשט לישראל ב-7 באוקטובר, ובלאל שריף. לפי דיווחים פלסטינים שמביא מעריב, עשרה בני אדם נהרגו ברצועה במהלך הלילה והבוקר.",
   "summary_left": "",
   "summary_right": "מקורות ימין מדגישים את מעורבות המחוסלים בטבח 7 באוקטובר ואת פעילותם לשיקום היכולות הצבאיות של חמאס, תוך ציון כי התקיפה נועדה להסיר איום. חלק מהמקורות מציינים דיווח פלסטיני על הרוגים בעזה.",
   "summary_center_frame": "סיקור עובדתי המתמקד בפרטי החיסול, מעורבות המחוסלים באירועי 7 באוקטובר ודיווחים על נפגעים פלסטינים. הכתבות מציינות הודעה משותפת של צה\"ל ושב\"כ.",
-  "common": "כל המקורות מדווחים על חיסול שני מחבלים מרצועת עזה, כאשר אחד מהם היה מעורב בפעילות ב-7 באוקטובר ועל דיווח פלסטיני על הרוגים בעזה.",
+  "common": "המקורות מדווחים על חיסול שני מחבלי נוח'בה בתקיפה במרכז הרצועה, שאחד מהם פשט לישראל ב-7 באוקטובר.",
   "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
   "entities": [
     "צה\"ל",
@@ -24,11 +24,11 @@
   "disagreement": 3,
   "bias": {
     "l": 0,
-    "c": 50,
-    "r": 50,
+    "c": 25,
+    "r": 75,
     "count": {
       "left": 0,
-      "center": 6,
+      "center": 2,
       "right": 6
     }
   },
@@ -105,28 +105,6 @@
       "kind": "news"
     },
     {
-      "source": "ynet",
-      "title": "סוגיית ה-11 באוקטובר",
-      "title_orig": "",
-      "lang": "he",
-      "link": "https://www.ynet.co.il/news/article/yokra15007523",
-      "author": "",
-      "published": "2026-12-30T22:02:00+00:00",
-      "angle": "",
-      "kind": "news"
-    },
-    {
-      "source": "i24he",
-      "title": "שני מחבלים חוסלו לפני יומיים בתקיפה ברצועה, אחד מהם פשט לישראל ב-7.10",
-      "title_orig": "",
-      "lang": "he",
-      "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
-      "author": "",
-      "published": "2027-01-01T06:29:24+00:00",
-      "angle": "",
-      "kind": "live"
-    },
-    {
       "source": "jns",
       "title": "צה\"ל חיסל שני מחבלים של חמאס במרכז עזה, ביניהם תוקף מ-7 באוקטובר",
       "title_orig": "IDF slays two Hamas terrorists in central Gaza, including Oct. 7 attacker",
@@ -147,28 +125,6 @@
       "published": "2026-12-30T05:11:26+00:00",
       "angle": "",
       "kind": "news"
-    },
-    {
-      "source": "kan",
-      "title": "צה\"ל: חוסלו יותר מחמישה מחבלים בתקיפות היום ברצועה, כולל צלף שפשט לישראל ב-7 באוקטובר",
-      "title_orig": "",
-      "lang": "he",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2djS0FHamNjaFRicVd0SEs3a3ZRZC12X3RFb1I3cE8tNDdfOWdqbFFSdVl0ZGpSV3hNVnVCOS1IeEswLURmdWlxVVAzSmswNlVRVzR5Vm9NTEhsWmxmTUZLSXVsR0E2bG4yVVE1TzI3N19UNlMtRi03S0FrNjEtT1ln?oc=5",
-      "author": "",
-      "published": "2027-01-01T17:43:59+00:00",
-      "angle": "",
-      "kind": "news"
-    },
-    {
-      "source": "walla",
-      "title": "צה\"ל: חוסלו יותר מ-5 מחבלים בעזה, בהם צלף שהשתתף בטבח 7 באוקטובר | תיעוד",
-      "title_orig": "",
-      "lang": "he",
-      "link": "https://www.walla.co.il/news/israel/383969026",
-      "author": "",
-      "published": "2027-01-01T17:28:29+00:00",
-      "angle": "",
-      "kind": "news"
     }
   ],
   "verify": {
@@ -179,5 +135,33 @@
   "published_at": "2027-01-01T10:43",
   "auto": true,
   "updated_at": "2027-01-01T22:38",
-  "backfilled_at": "2027-01-01T22:38"
+  "backfilled_at": "2027-01-01T22:38",
+  "facts": {
+    "agreed": [
+      {
+        "text": "בתקיפה ביום רביעי במרכז רצועת עזה חוסלו בראא חסן מחמד טה, ראש חוליית נוח'בה שפשט לישראל ב-7 באוקטובר, ובלאל רדואן מחמד שריף.",
+        "official_link": "https://www.kikar.co.il/security-news/hamas-nukhba-terrorists-eliminated-gaza",
+        "official_name": "הודעה משותפת של צה\"ל ושב\"כ (מצוטטת בכיכר השבת)"
+      }
+    ],
+    "claims": [
+      {
+        "text": "לפי דיווחים פלסטינים, עשרה בני אדם נהרגו ברצועה במהלך הלילה והבוקר.",
+        "source": "maariv",
+        "link": "https://www.maariv.co.il/breaking-news/article-1404571",
+        "status": "דווח רק במקור אחד"
+      }
+    ],
+    "dependent": [
+      {
+        "basis": "הודעת צה\"ל ושב\"כ",
+        "sources": [
+          "maariv",
+          "kikar",
+          "jns"
+        ]
+      }
+    ],
+    "contradictions": []
+  }
 }
