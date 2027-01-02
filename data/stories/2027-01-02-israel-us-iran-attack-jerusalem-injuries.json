@@ -24,11 +24,11 @@
   "disagreement": 6,
   "bias": {
     "l": 20,
-    "c": 60,
-    "r": 20,
+    "c": 70,
+    "r": 10,
     "count": {
-      "left": 1,
-      "center": 3,
+      "left": 2,
+      "center": 7,
       "right": 1
     }
   },
@@ -92,6 +92,61 @@
       "published": "2027-01-01T21:12:14+00:00",
       "angle": "ישראל היום מדגיש את התקיפה כפעולה נגד תוכנית גרעין איראנית ומתארת תגובות צבאיות נוספות באזור.",
       "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "אזעקות הופעלו במרכז הארץ בעקבות שיגורים מאיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404790",
+      "author": "",
+      "published": "2027-01-02T02:52:49+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nyt",
+      "title": "פיצוצים נשמעו ברחבי איראן",
+      "title_orig": "Blasts are reported across Iran.",
+      "lang": "en",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+      "author": "",
+      "published": "2027-01-02T03:22:28+00:00",
+      "angle": "",
+      "kind": "live"
+    },
+    {
+      "source": "calcalist",
+      "title": "החלה מתקפה ישראלית-אמריקאית באיראן; התראות הופעלו ברחבי הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zZVJ4QkRkODN5Q0NvdG9FODRVcTBkdFZjYUxNOUFCcjRQMTIzMGZoRWpjbHNWNzJCTm1wQ0xzbHZMSzZxX0MtMTJQNkhpd1ZBT1BvSmZOb2VmSFFoOHVURk5RbjBfd3Yt",
+      "author": "",
+      "published": "2027-01-01T22:59:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "france24",
+      "title": "ארה\"ב וישראל תקפו את איראן; טהראן השיבה בטילים",
+      "title_orig": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "lang": "en",
+      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "author": "",
+      "published": "2027-01-02T02:04:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "אזעקות הופעלו ברחבי הארץ: \"לוודא מרחב מוגן מיטבי בקרבתכם\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XRGtmTV9pVkZ3NkRseGNyU01pT01MXzlxcUJaWlVEWGc3ZTlMN1pVZDNZdDYtR1ByRUI2RFZkTVJHNUpZaG9VdTN6SFEyb1Y5anREdG0tMkRrQXRvM3BCbzh4VC00dzlvM0prdWZ2MWlTNThXdThEN3VIXzI",
+      "author": "",
+      "published": "2027-01-01T22:45:13+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -107,5 +162,7 @@
     "open": 1
   },
   "published_at": "2027-01-02T12:14",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T14:47",
+  "backfilled_at": "2027-01-02T14:47"
 }

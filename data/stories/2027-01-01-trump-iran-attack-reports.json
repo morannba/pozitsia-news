@@ -23,13 +23,13 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 0,
-    "c": 67,
-    "r": 33,
+    "l": 17,
+    "c": 33,
+    "r": 50,
     "count": {
-      "left": 0,
+      "left": 1,
       "center": 2,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -70,6 +70,39 @@
       "published": "2027-01-01T06:21:14+00:00",
       "angle": "הסרוגים מתייחסים לדיווחים על תקיפה אפשרית כחלק מהרקע של דיווחים לא מאומתים ופעילות צבאית.",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "טראמפ על האפשרות לתקיפה באיראן: לא מתוכנן שום דבר מיידי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1149011",
+      "author": "",
+      "published": "2027-01-01T02:02:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "טראמפ על אפשרות של תקיפה באיראן: \"אין שום דבר מיידי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2798562/",
+      "author": "",
+      "published": "2027-01-01T06:41:16+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "טראמפ על תקיפה באיראן: אין שום דבר מיידי, אבל הם \"לא מתנהגים יפה\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
+      "author": "",
+      "published": "2027-01-01T02:17:36+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -86,5 +119,7 @@
     "open": 1
   },
   "published_at": "2027-01-02T12:14",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T16:00",
+  "backfilled_at": "2027-01-02T16:00"
 }

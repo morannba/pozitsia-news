@@ -15,8 +15,8 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 0,
-   "center": 3,
+   "left": 1,
+   "center": 5,
    "right": 0
   },
   "summary": "דיווחים סותרים מתייחסים לתקיפה באיראן, שבה לכאורה ניסו לחסל את מוג'תבא חמינאי. לפי הדיווחים, התרחשו פיצוצים במספר ערים איראניות, כולל משהד. הנשיא האמריקני טראמפ הזהיר מפני השמדת תשתיות אנרגיה ואנרגיה של איראן.",
@@ -42,6 +42,24 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/defense-news/mashhad-explosions-iran",
     "published": "2027-01-01T22:38:24+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY3QxdzB2Rk9mSXAxVGdTTDN4aklxaDkwc3VRZWhMRjlERVhkOHFwNGtMaFBGdGNXQ0pfQ0MxRy12d2ppeEhyMlVuV2JYc2szVGdmaF9tbGU2cWxydkNvSlV5a1N1WVVFbllCSzBDSkNfU0JNRFB2QWhrb29tNHc3TGRR",
+    "published": "2027-01-02T00:44:53+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404856",
+    "published": "2027-01-02T08:23:56+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3dc-d295-a7ef-dfdd512d0000",
+    "published": "2027-01-02T01:36:23+00:00"
    }
   ]
  },
@@ -61,7 +79,7 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 1,
+   "left": 2,
    "center": 3,
    "right": 0
   },
@@ -94,6 +112,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmM4bmhOd25YSjRGMklRcXh1dUFMaGJPU3VHNVBnaE05eGlWR0dReUNSZVFLR3NSdE9zdkM3dTEycUpYMm1pa2h2dGtrN2VmRWRtQmJYTDZoODhxNFg0VlhiNUVFZ2hhLTl4S1diVGhlMW5RTFFYeXp5VC1ycy1JY0tB?oc=5",
     "published": "2027-01-02T03:15:26+00:00"
+   },
+   {
+    "outlet": "mee",
+    "lean": "left",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says",
+    "published": "2027-01-02T03:44:49+00:00"
    }
   ]
  },
@@ -113,8 +137,8 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 3,
+   "left": 2,
+   "center": 7,
    "right": 1
   },
   "summary": "ישראל וארה\"ב תקפו באיראן. בתגובה, איראן שיגרה טילים לעבר ישראל; חלקם יורטו. שני פצועים נפצעו בירושלים - גבר כבן 64 באורח קשה וגבר כבן 30 באורח קל.",
@@ -152,6 +176,36 @@
     "lean": "right",
     "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
     "published": "2027-01-01T21:12:14+00:00"
+   },
+   {
+    "outlet": "maariv",
+    "lean": "center",
+    "link": "https://www.maariv.co.il/breaking-news/article-1404790",
+    "published": "2027-01-02T02:52:49+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+    "published": "2027-01-02T03:22:28+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zZVJ4QkRkODN5Q0NvdG9FODRVcTBkdFZjYUxNOUFCcjRQMTIzMGZoRWpjbHNWNzJCTm1wQ0xzbHZMSzZxX0MtMTJQNkhpd1ZBT1BvSmZOb2VmSFFoOHVURk5RbjBfd3Yt",
+    "published": "2027-01-01T22:59:00+00:00"
+   },
+   {
+    "outlet": "france24",
+    "lean": "center",
+    "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+    "published": "2027-01-02T02:04:40+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XRGtmTV9pVkZ3NkRseGNyU01pT01MXzlxcUJaWlVEWGc3ZTlMN1pVZDNZdDYtR1ByRUI2RFZkTVJHNUpZaG9VdTN6SFEyb1Y5anREdG0tMkRrQXRvM3BCbzh4VC00dzlvM0prdWZ2MWlTNThXdThEN3VIXzI",
+    "published": "2027-01-01T22:45:13+00:00"
    }
   ]
  },
@@ -246,9 +300,9 @@
   ],
   "disagreement": 5,
   "coverage": {
-   "left": 2,
-   "center": 2,
-   "right": 1
+   "left": 4,
+   "center": 4,
+   "right": 5
   },
   "summary": "אתר החדשות האיראני רג'א ניוז, המקורב לסעיד ג'לילי, דיווח שג'לילי נהרג יחד עם בני משפחתו. ג'לילי, נציג המנהיג העליון במועצה העליונה לביטחון לאומי, מועמד לשעבר לנשיאות ומי שהיה ממונה על המשא ומתן הגרעיני של איראן, נחשב לאחד מבכירי הזרם הקיצוני במשטר.",
   "frames": {
@@ -285,6 +339,54 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cad2-d304-a5e7-fbf770380000",
     "published": "2026-12-31T08:25:17+00:00"
+   },
+   {
+    "outlet": "haaretz_en",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOX3FjSXlTM3NCWU1JZWhBcjA1ZkFhMWxPa1duX0p2UnVmYUNFelNnTnZQYXBnR1RhSWtaQ0EzUnNBT2s5bkRoOXVmVlhwaWZ3eFBWb2ZENHhOT2NpYkJ2QU9rZW9EZVlNTHhiT3FUMHZUZ0VVT2trRk0tSkxENG5nWlc2WFZ2eEl4T0x5TWR0TUNTRkhHUkZwaUVhZ3A3c3RwRUQzSTgzaGI4VUNWQ2JYRWVBRU9pLXhDSzdpRF9ZWjFXcEEtN01vbEdsVjFnV0g5RWt6dlpOQTRUM1daY2dSSEJUUG5zY1J3am9zbC1qcVZxNGFSVjhmUEsyTEVyYXhEYWNRZlpjWHlhaWpVRkFwMEVacHhDZzBSR2xKTERNYw",
+    "published": "2027-01-02T02:10:00+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JamdjaVJIYUxlelFMejdPa09yN0J4QkwxdDMwTGFrYVN1OG9vTXlFYTBSS2ItVmxqSTBJcV9YbWhFVzByYVJlOGFycw",
+    "published": "2027-01-01T05:43:00+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1149008",
+    "published": "2027-01-01T00:31:09+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020663-הסיבה-לתקיפה-האמריקאית-המשטר-האיראני",
+    "published": "2026-12-31T16:36:21+00:00"
+   },
+   {
+    "outlet": "aljazeera",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXQyaDNFb2wtd190RjBfSTByc0J3bFNZNDFZXzJGMmVRelhiWk80UHBIZ2tjSjNFbEM0emdvOHdrUnVLYVRsWEllOEVqVkVoVnVzc29hejY4QWdSOTd6UUcyOG1tUjFkbklSMGtWY0g1ZkhkMUVpc0dNNWZtUnZVV0JVaUZibF96dHMwMk9NYTgzQXpYcElMQnVYRDBEeDhfX0phSHZB0gGrAUFVX3lxTFBKNk5BOEV4c2UyUFZxaVFkRmVfY2NNanhsWVk5bnhQTldOUi14ZHUxZzByZGdwQnhxZmdrQW5NVm9CZTNYXzhNclZ5eVVjM3VBQ0RUdGpwNnF1RVpuZmxaTVI0MTU2TnkzczRKQThwclhFb2RHLS1VTEpWMG55ZW55cEtBenBaYTYwOGpMTldVLTNGRmxiWUMxZktMbzRSM0xUVmk1emRjamVlaw",
+    "published": "2027-01-02T04:27:57+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004732/",
+    "published": "2027-01-01T10:53:35+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnR21PUG1aZTl6QTFtV2hpLW1KN2ZlaVhoa0ZWbUExTmlfTmRDcURmcUk4aFFvbFZpdU42UDh5MTJKSWVqUExjeWxMZkROX042dkVkMjVUVU9HZkptb1NEalhUUUstYXdUenBITzBYRzk4eFRVeTBvNg",
+    "published": "2027-01-01T17:53:25+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/international/middle-east/reza-pahlavi-statement-israel-us-operation-iran",
+    "published": "2027-01-02T02:23:16+00:00"
    }
   ]
  },
@@ -306,7 +408,7 @@
   "coverage": {
    "left": 1,
    "center": 2,
-   "right": 1
+   "right": 2
   },
   "summary": "נשיא ארה\"ב דונלד טראמפ אמר בריאיון ל\"ניו יורק טיימס\" שהסיכוי שמוג'תבא חמינאי ומפקד משמרות המהפכה אחמד וחידי נהרגו בתקיפה במשהד הוא \"50-50, אולי 70-30\". לדבריו, \"נדע אולי בתוך 24 שעות, או שנגלה בתוך 48 שעות\".",
   "frames": {
@@ -337,6 +439,12 @@
     "lean": "right",
     "link": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
     "published": "2027-01-02T04:02:33+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-920093",
+    "published": "2027-01-02T07:46:34+00:00"
    }
   ]
  },
@@ -356,7 +464,7 @@
   ],
   "disagreement": 3,
   "coverage": {
-   "left": 3,
+   "left": 4,
    "center": 3,
    "right": 1
   },
@@ -407,6 +515,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEEzeVFDb2NKQ1hWVmp4UVlIR0wzX01oMXA1cXdqTzB3Ui1saU5YYnVvb2ZWR1RkeE1TdzFjczZQdDNrV3VQWEhac1lPNk8tdWhTbVE1RENObFdaaFVBN1I5SndtQTNYcTItcEhGQlhYaFczN09XWGZNNjNMa010RGp3",
     "published": "2027-01-02T02:42:12+00:00"
+   },
+   {
+    "outlet": "guardian",
+    "lean": "left",
+    "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+    "published": "2027-01-02T04:36:58+00:00"
    }
   ]
  },
@@ -426,8 +540,8 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 1,
-   "center": 5,
+   "left": 2,
+   "center": 6,
    "right": 2
   },
   "summary": "ארה\"ב וישראל פתחו במבצע משותף באיראן בשם \"ברית אמת\". לפי הארץ, המתקפה הראשונית כוונה לבכירי המשטר והצבא, ובהם מוג'תבא חמינאי, ואיראן שיגרה עשרות טילים לעבר ישראל. טראמפ אמר: \"אנחנו רחוקים מאוד מסיום\", ושסביר שארה\"ב תתקוף את הר המכוש.",
@@ -483,6 +597,18 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/eisenkot-israel-us-strike-iran",
     "published": "2027-01-02T00:28:49+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZEEwdHhiZzJjdDlSWlNJcDh5Ml83NkFCcUpnTS1ELUhFa2R3cWRzTTBnRnhTU0g4M0dUVzluV0FsTmlEWGVuYmp0ZHIwZXNmOEZ6T1YwUFJCV0Y0bEZCaXpDTmJGbDFW",
+    "published": "2027-01-02T00:31:00+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3NnSmR2SnZjVjZyOWU4UnJLREZVR1ZTWGlFR21NNDVuUEZaWnF3ZHFEdDk5VlZoSWNfWG1uT2VXdHhUdUNMZHhMRVVXbnZZbU5VRGxDM1NMUkJmUnM2dHFyTmRUYmNqMW1XaGFuUzZvekxlamlmdW1nUmJWN0xLRk9aN2YycnhHejNhc2czRkhRclU",
+    "published": "2027-01-01T23:46:00+00:00"
    }
   ]
  },
@@ -502,9 +628,9 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 0,
+   "left": 1,
    "center": 2,
-   "right": 1
+   "right": 3
   },
   "summary": "על רקע מתיחות אזורית, דווח כי הנשיא האמריקאי לשעבר דונלד טראמפ צפוי לתת אור ירוק לתקיפה אווירית נגד איראן. עם זאת, טראמפ הכחיש קיומה של תקיפה מתוכננת והקבינט המדיני-ביטחוני התכנס לדיון בנושא.",
   "frames": {
@@ -529,6 +655,24 @@
     "lean": "right",
     "link": "https://www.srugim.co.il/101020682-דיווח-טראמפ-קיבל-החלטה-בנוגע-לתקיפה",
     "published": "2027-01-01T06:21:14+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1149011",
+    "published": "2027-01-01T02:02:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2798562/",
+    "published": "2027-01-01T06:41:16+00:00"
+   },
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
+    "published": "2027-01-01T02:17:36+00:00"
    }
   ]
  },
@@ -941,7 +1085,7 @@
   "disagreement": 3,
   "coverage": {
    "left": 0,
-   "center": 3,
+   "center": 5,
    "right": 6
   },
   "summary": "צה\"ל ושב\"כ הודיעו ביום שישי שבתקיפה ביום רביעי במרכז רצועת עזה חוסלו שני מחבלי נוח'בה: ראש החוליה בראא טה, שפשט לישראל ב-7 באוקטובר, ובלאל שריף. לפי דיווחים פלסטינים שמביא מעריב, עשרה בני אדם נהרגו ברצועה במהלך הלילה והבוקר.",
@@ -1003,6 +1147,18 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/real-time-news/live-news-1-1-2027",
     "published": "2027-01-01T06:29:24+00:00"
+   },
+   {
+    "outlet": "walla",
+    "lean": "center",
+    "link": "https://www.walla.co.il/news/israel/383969026",
+    "published": "2027-01-01T17:28:29+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM2djS0FHamNjaFRicVd0SEs3a3ZRZC12X3RFb1I3cE8tNDdfOWdqbFFSdVl0ZGpSV3hNVnVCOS1IeEswLURmdWlxVVAzSmswNlVRVzR5Vm9NTEhsWmxmTUZLSXVsR0E2bG4yVVE1TzI3N19UNlMtRi03S0FrNjEtT1ln",
+    "published": "2027-01-01T17:43:59+00:00"
    }
   ]
  },
@@ -1280,7 +1436,7 @@
   "coverage": {
    "left": 1,
    "center": 3,
-   "right": 4
+   "right": 5
   },
   "summary": "מערכת הביטחון נערכת לאפשרות של חידוש המלחמה מול איראן בזמן הקרוב. הקבינט המדיני ביטחוני מתכנס לדון בנושא, זמן קצר לאחר התכנסות צמרת ממשל טראמפ בארצות הברית. שר החוץ האיראני עבאס עראקצ'י הזהיר מפני תגובה מהירה ונחרצת במקרה של 'תוקפנות'.",
   "frames": {
@@ -1335,6 +1491,12 @@
     "lean": "center",
     "link": "https://www.i24news.tv/he/news/news/defense-news/israel-on-high-alert-iran-fortifies-mount-kushesh",
     "published": "2027-01-01T19:31:58+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2798171/",
+    "published": "2026-12-31T11:46:28+00:00"
    }
   ]
  },
@@ -1789,7 +1951,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 9
+   "right": 10
   },
   "summary": "הפגנות של הימין נגד ממשלת איזנקוט נערכו ביום חמישי בערב במוקדים רבים ברחבי הארץ, בשבוע השלישי ברציפות. בירושלים נחסם גשר המיתרים ותנועת הרכבת הקלה הופסקה אחרי שמפגינים ירדו למסילה. המשטרה עצרה מפגין שבית משפט אסר עליו להשתתף בהתקהלויות.",
   "frames": {
@@ -1904,6 +2066,12 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3RXBGdGNVd0dmb3A1c25iLWUtMlhoWnBvSWxtSjZzaDRiZUtfUndleWdtdU44S00xSjNtYUp4THg5TTRVS3oxcmxsSGVTZzBkTDJwSGVNLUx0dVBoelFmWE1TOERfczFydmRzR256S21Ic00",
     "published": "2026-12-31T18:06:01+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCYTg5NHl0SFJ2aExyVHJBRl9wYS1iazJmRzJkT0ZuTDBvOG1pTW50c2dVdHl6aWg4WjBvWGRxQWtnOE9JdVlVQ2x0LVVSWG9PWGxSV1VmX2Vub0ljMlVZd293ZEVuWG1SSnc",
+    "published": "2026-12-30T07:56:20+00:00"
    }
   ]
  },

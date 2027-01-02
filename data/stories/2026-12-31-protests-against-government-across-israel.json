@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 16,
+    "c": 31,
+    "r": 53,
     "count": {
       "left": 3,
       "center": 6,
-      "right": 9
+      "right": 10
     }
   },
   "image": {
@@ -235,6 +235,17 @@
       "published": "2026-12-31T18:06:01+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "עתירה לבג\"ץ נגד יאיר גולן: להפסיק את התערבותו בהפגנות הימין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCYTg5NHl0SFJ2aExyVHJBRl9wYS1iazJmRzJkT0ZuTDBvOG1pTW50c2dVdHl6aWg4WjBvWGRxQWtnOE9JdVlVQ2x0LVVSWG9PWGxSV1VmX2Vub0ljMlVZd293ZEVuWG1SSnc",
+      "author": "",
+      "published": "2026-12-30T07:56:20+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -252,8 +263,8 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2027-01-02T10:40",
-  "backfilled_at": "2027-01-02T10:40",
+  "updated_at": "2027-01-02T16:01",
+  "backfilled_at": "2027-01-02T16:01",
   "facts": {
     "agreed": [
       {

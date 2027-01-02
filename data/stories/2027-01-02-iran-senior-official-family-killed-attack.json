@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 40,
-    "c": 40,
-    "r": 20,
+    "l": 31,
+    "c": 31,
+    "r": 38,
     "count": {
-      "left": 2,
-      "center": 2,
-      "right": 1
+      "left": 4,
+      "center": 4,
+      "right": 5
     }
   },
   "image": {
@@ -92,6 +92,94 @@
       "published": "2026-12-31T08:25:17+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "haaretz_en",
+      "title": "גורמים בישראל: התקיפה באיראן נועדה להחליש את המשטר ואת תוכנית הגרעין",
+      "title_orig": "IDF Officials: Iran Offensive Aims to Further Weaken Regime, Nuclear Program",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOX3FjSXlTM3NCWU1JZWhBcjA1ZkFhMWxPa1duX0p2UnVmYUNFelNnTnZQYXBnR1RhSWtaQ0EzUnNBT2s5bkRoOXVmVlhwaWZ3eFBWb2ZENHhOT2NpYkJ2QU9rZW9EZVlNTHhiT3FUMHZUZ0VVT2trRk0tSkxENG5nWlc2WFZ2eEl4T0x5TWR0TUNTRkhHUkZwaUVhZ3A3c3RwRUQzSTgzaGI4VUNWQ2JYRWVBRU9pLXhDSzdpRF9ZWjFXcEEtN01vbEdsVjFnV0g5RWt6dlpOQTRUM1daY2dSSEJUUG5zY1J3am9zbC1qcVZxNGFSVjhmUEsyTEVyYXhEYWNRZlpjWHlhaWpVRkFwMEVacHhDZzBSR2xKTERNYw",
+      "author": "",
+      "published": "2027-01-02T02:10:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ברנע נגד גופמן ונתניהו: הדרמה מאחורי הפלת המשטר באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JamdjaVJIYUxlelFMejdPa09yN0J4QkwxdDMwTGFrYVN1OG9vTXlFYTBSS2ItVmxqSTBJcV9YbWhFVzByYVJlOGFycw",
+      "author": "",
+      "published": "2027-01-01T05:43:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "בכיר בצבא ארה\"ב מכחיש: לא ביצענו תקיפות באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1149008",
+      "author": "",
+      "published": "2027-01-01T00:31:09+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "הסיבה לתקיפה האמריקאית? המשטר האיראני מציע לחמש את קובה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020663-הסיבה-לתקיפה-האמריקאית-המשטר-האיראני",
+      "author": "",
+      "published": "2026-12-31T16:36:21+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "aljazeera",
+      "title": "עד ראייה תיעד את רגע הפגיעה בתקיפה אמריקאית-ישראלית באיראן",
+      "title_orig": "Eyewitness captures moment US-Israel strike hits Iran",
+      "lang": "en",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXQyaDNFb2wtd190RjBfSTByc0J3bFNZNDFZXzJGMmVRelhiWk80UHBIZ2tjSjNFbEM0emdvOHdrUnVLYVRsWEllOEVqVkVoVnVzc29hejY4QWdSOTd6UUcyOG1tUjFkbklSMGtWY0g1ZkhkMUVpc0dNNWZtUnZVV0JVaUZibF96dHMwMk9NYTgzQXpYcElMQnVYRDBEeDhfX0phSHZB0gGrAUFVX3lxTFBKNk5BOEV4c2UyUFZxaVFkRmVfY2NNanhsWVk5bnhQTldOUi14ZHUxZzByZGdwQnhxZmdrQW5NVm9CZTNYXzhNclZ5eVVjM3VBQ0RUdGpwNnF1RVpuZmxaTVI0MTU2TnkzczRKQThwclhFb2RHLS1VTEpWMG55ZW55cEtBenBaYTYwOGpMTldVLTNGRmxiWUMxZktMbzRSM0xUVmk1emRjamVlaw",
+      "author": "",
+      "published": "2027-01-02T04:27:57+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "כוננות ספיגה באיראן: בכירי המשטר תפסו מחסה בבונקרים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004732/",
+      "author": "",
+      "published": "2027-01-01T10:53:35+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "בכיר ביטחוני: \"לישראל אין שיקול דעת ביציאה למלחמה באיראן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnR21PUG1aZTl6QTFtV2hpLW1KN2ZlaVhoa0ZWbUExTmlfTmRDcURmcUk4aFFvbFZpdU42UDh5MTJKSWVqUExjeWxMZkROX042dkVkMjVUVU9HZkptb1NEalhUUUstYXdUenBITzBYRzk4eFRVeTBvNg",
+      "author": "",
+      "published": "2027-01-01T17:53:25+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "בנו של השאה לישראל וארה\"ב: \"וודאו שאתם פוגעים רק במשטר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/international/middle-east/reza-pahlavi-statement-israel-us-operation-iran",
+      "author": "",
+      "published": "2027-01-02T02:23:16+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -101,6 +189,6 @@
   },
   "published_at": "2027-01-02T10:00",
   "auto": true,
-  "updated_at": "2027-01-02T10:39",
-  "backfilled_at": "2027-01-02T10:39"
+  "updated_at": "2027-01-02T15:19",
+  "backfilled_at": "2027-01-02T15:19"
 }

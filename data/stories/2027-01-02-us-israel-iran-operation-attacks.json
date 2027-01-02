@@ -23,12 +23,12 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 12,
-    "c": 63,
-    "r": 25,
+    "l": 20,
+    "c": 60,
+    "r": 20,
     "count": {
-      "left": 1,
-      "center": 5,
+      "left": 2,
+      "center": 6,
       "right": 2
     }
   },
@@ -125,6 +125,28 @@
       "published": "2027-01-02T00:28:49+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "איזנקוט: ישראל וארה״ב יצאו למבצע משותף נגד איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZEEwdHhiZzJjdDlSWlNJcDh5Ml83NkFCcUpnTS1ELUhFa2R3cWRzTTBnRnhTU0g4M0dUVzluV0FsTmlEWGVuYmp0ZHIwZXNmOEZ6T1YwUFJCV0Y0bEZCaXpDTmJGbDFW",
+      "author": "",
+      "published": "2027-01-02T00:31:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "מבצע \"ברית אמת\" | מצב חירום בכל הארץ: מי יכול לעבוד – והאם נצטרך להגיע למשרד ביום ראשון? - חדשות - TheMarker",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3NnSmR2SnZjVjZyOWU4UnJLREZVR1ZTWGlFR21NNDVuUEZaWnF3ZHFEdDk5VlZoSWNfWG1uT2VXdHhUdUNMZHhMRVVXbnZZbU5VRGxDM1NMUkJmUnM2dHFyTmRUYmNqMW1XaGFuUzZvekxlamlmdW1nUmJWN0xLRk9aN2YycnhHejNhc2czRkhRclU",
+      "author": "",
+      "published": "2027-01-01T23:46:00+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -149,6 +171,6 @@
   },
   "published_at": "2027-01-02T10:00",
   "auto": true,
-  "updated_at": "2027-01-02T10:39",
-  "backfilled_at": "2027-01-02T10:39"
+  "updated_at": "2027-01-02T14:36",
+  "backfilled_at": "2027-01-02T14:36"
 }

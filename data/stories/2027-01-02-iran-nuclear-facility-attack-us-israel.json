@@ -23,11 +23,11 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 25,
-    "c": 75,
+    "l": 40,
+    "c": 60,
     "r": 0,
     "count": {
-      "left": 1,
+      "left": 2,
       "center": 3,
       "right": 0
     }
@@ -81,6 +81,17 @@
       "published": "2027-01-02T03:15:26+00:00",
       "angle": "הכתבה מציגה את עמדת הארגון האיראני בנוגע לתקיפה.",
       "kind": "news"
+    },
+    {
+      "source": "mee",
+      "title": "תקיפות אמריקאיות-ישראליות כוונו למתקן הגרעין פורדאו באיראן, כך נודע",
+      "title_orig": "US-Israel strikes targeted Iran's Fordow nuclear facility, report says",
+      "lang": "en",
+      "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says",
+      "author": "",
+      "published": "2027-01-02T03:44:49+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -97,5 +108,7 @@
     "open": 1
   },
   "published_at": "2027-01-02T12:14",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T15:26",
+  "backfilled_at": "2027-01-02T15:26"
 }

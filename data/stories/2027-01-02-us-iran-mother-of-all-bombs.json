@@ -23,11 +23,11 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 43,
-    "c": 43,
-    "r": 14,
+    "l": 50,
+    "c": 38,
+    "r": 12,
     "count": {
-      "left": 3,
+      "left": 4,
       "center": 3,
       "right": 1
     }
@@ -114,6 +114,17 @@
       "published": "2027-01-02T02:42:12+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "guardian",
+      "title": "דיווחים: מנהיג איראן המרכזית מוטבּא ח'מאנאי הותקף; ארה\"ב השתמשה בפצצת 'האם של כל הפצצות'",
+      "title_orig": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+      "lang": "en",
+      "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "author": "",
+      "published": "2027-01-02T04:36:58+00:00",
+      "angle": "",
+      "kind": "live"
     }
   ],
   "verify": {
@@ -131,6 +142,6 @@
   },
   "published_at": "2027-01-02T10:00",
   "auto": true,
-  "updated_at": "2027-01-02T10:39",
-  "backfilled_at": "2027-01-02T10:39"
+  "updated_at": "2027-01-02T14:36",
+  "backfilled_at": "2027-01-02T14:36"
 }

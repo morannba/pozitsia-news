@@ -23,12 +23,12 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 0,
-    "c": 100,
+    "l": 17,
+    "c": 83,
     "r": 0,
     "count": {
-      "left": 0,
-      "center": 3,
+      "left": 1,
+      "center": 5,
       "right": 0
     }
   },
@@ -70,6 +70,39 @@
       "published": "2027-01-01T22:38:24+00:00",
       "angle": "i24NEWS מדגישה מעורבות משולבת של ארה\"ב וישראל בתקיפה.",
       "kind": "news"
+    },
+    {
+      "source": "kan",
+      "title": "ה\"ניו יורק טיימס\": לצד חמינאי, הותקפו בטהראן בתיהם של בכירים איראניים נוספים",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY3QxdzB2Rk9mSXAxVGdTTDN4aklxaDkwc3VRZWhMRjlERVhkOHFwNGtMaFBGdGNXQ0pfQ0MxRy12d2ppeEhyMlVuV2JYc2szVGdmaF9tbGU2cWxydkNvSlV5a1N1WVVFbllCSzBDSkNfU0JNRFB2QWhrb29tNHc3TGRR",
+      "author": "",
+      "published": "2027-01-02T00:44:53+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "maariv",
+      "title": "דובר צה\"ל: תקפנו את מוג'תבא חמינאי, נעדכן על התוצאות בהמשך",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.maariv.co.il/breaking-news/article-1404856",
+      "author": "",
+      "published": "2027-01-02T08:23:56+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "haaretz",
+      "title": "בכירים בצה\"ל: יעדי המבצע באיראן – העמקת הפגיעה במשטר ובתוכנית הגרעין",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3dc-d295-a7ef-dfdd512d0000",
+      "author": "",
+      "published": "2027-01-02T01:36:23+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -78,5 +111,7 @@
     "open": 0
   },
   "published_at": "2027-01-02T12:14",
-  "auto": true
+  "auto": true,
+  "updated_at": "2027-01-02T15:26",
+  "backfilled_at": "2027-01-02T15:26"
 }
