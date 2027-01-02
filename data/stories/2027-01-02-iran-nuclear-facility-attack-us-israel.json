@@ -23,12 +23,12 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 40,
-    "c": 60,
+    "l": 33,
+    "c": 67,
     "r": 0,
     "count": {
       "left": 2,
-      "center": 3,
+      "center": 4,
       "right": 0
     }
   },
@@ -92,6 +92,17 @@
       "published": "2027-01-02T03:44:49+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "news1",
+      "title": "אירן מאשרת: מתקן הגרעין בפורדו הותקף - אין סכנת קרינה",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02R3pxRVhEaVpFNU9EcV91N2hCVXRjdHNvSTVMSGFrajFCRzJpaGJ5RVlCNk5sNS1zR293RDd6S1YyUUlIZkZERGJwTmtDcXdhbTd6OGxnOVk5blY2RVZKS2VB",
+      "author": "",
+      "published": "2027-01-02T11:26:15+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -109,6 +120,6 @@
   },
   "published_at": "2027-01-02T12:14",
   "auto": true,
-  "updated_at": "2027-01-02T15:26",
-  "backfilled_at": "2027-01-02T15:26"
+  "updated_at": "2027-01-02T18:40",
+  "backfilled_at": "2027-01-02T18:40"
 }

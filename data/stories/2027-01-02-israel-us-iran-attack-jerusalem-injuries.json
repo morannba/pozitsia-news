@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 20,
-    "c": 70,
-    "r": 10,
+    "l": 17,
+    "c": 58,
+    "r": 25,
     "count": {
       "left": 2,
       "center": 7,
-      "right": 1
+      "right": 3
     }
   },
   "image": {
@@ -147,6 +147,28 @@
       "published": "2027-01-01T22:45:13+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "inn",
+      "title": "שיגור מאיראן לאזור מרכז הארץ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.inn.co.il/flashes/1149171",
+      "author": "",
+      "published": "2027-01-02T16:29:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "במהלך השבת: ישראל וארה\"ב פתחו במתקפה מחודשת על איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020712-במהלך-השבת-ישראל-וארהב-פתחו-במתקפה",
+      "author": "",
+      "published": "2027-01-02T15:30:04+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -163,6 +185,6 @@
   },
   "published_at": "2027-01-02T12:14",
   "auto": true,
-  "updated_at": "2027-01-02T14:47",
-  "backfilled_at": "2027-01-02T14:47"
+  "updated_at": "2027-01-02T18:40",
+  "backfilled_at": "2027-01-02T18:40"
 }

@@ -23,12 +23,12 @@
   ],
   "disagreement": 7,
   "bias": {
-    "l": 17,
-    "c": 33,
-    "r": 50,
+    "l": 25,
+    "c": 37,
+    "r": 38,
     "count": {
-      "left": 1,
-      "center": 2,
+      "left": 2,
+      "center": 3,
       "right": 3
     }
   },
@@ -103,6 +103,28 @@
       "published": "2027-01-01T02:17:36+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "davar",
+      "title": "טראמפ על תקיפה באיראן: \"לא מתוכנן שום דבר מיידי, כל האופציות על השולחן\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716291/",
+      "author": "",
+      "published": "2027-01-01T10:26:45+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "צה\"ל בכוננות גבוהה, אך טראמפ מבהיר: \"אין שום דבר מיידי\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5WUNRY1E3RVhCZEdqbTd1VnRxZ295eVFNRThKVW5HcVp4YXdsQ2wwTGpQa2pGWHJSaDEwT3kzWkl2eWdTV0E5Tmx5bEV3UUljdEJnNWxXRHhHNEtPc25kM01acG9jakQ0dEo1bFdrMW5nR3IwTmtN",
+      "author": "",
+      "published": "2027-01-01T08:01:18+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -120,6 +142,6 @@
   },
   "published_at": "2027-01-02T12:14",
   "auto": true,
-  "updated_at": "2027-01-02T16:00",
-  "backfilled_at": "2027-01-02T16:00"
+  "updated_at": "2027-01-02T18:41",
+  "backfilled_at": "2027-01-02T18:41"
 }

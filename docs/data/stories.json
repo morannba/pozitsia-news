@@ -1,5 +1,230 @@
 [
  {
+  "id": "2027-01-02-iran-attack-middle-east-casualties",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-iran-attack-middle-east-casualties.html",
+  "title": "מתקפה איראנית במזרח התיכון: הרוגים ופצועים במספר מדינות",
+  "tag": "ביטחון · מזה\"ת",
+  "entities": [
+   "איראן",
+   "סעודיה",
+   "כווית",
+   "איחוד האמירויות",
+   "ארצות הברית",
+   "משמרות המהפכה"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 1,
+   "center": 1,
+   "right": 1
+  },
+  "summary": "איראן שיגרה טילים וכטב\"מים לעבר מספר מדינות במזרח התיכון, ביניהן איחוד האמירויות, כווית, סעודיה וירדן. המתקפה גרמה למותם של לפחות ארבעה בני אדם ולפציעתם של רבים נוספים. שגרירויות ארצות הברית בסעודיה ובעיראק הותקפו.",
+  "frames": {
+   "left": "המתקפה היא תגובה למבצע צבאי ישראלי-אמריקאי, לפי דיווחים. סעודיה מתחה ביקורת על איראן והבהירה שהיא שומרת לעצמה את הזכות להגיב בזמן ובמקום המתאימים.",
+   "right": "המתקפה היא תגובה למבצע 'ברית אמת'. בסעודיה ובקטאר הופסקה הפעילות בשני נמלי אנרגיה מרכזיים בעקבות איומי משמרות המהפכה."
+  },
+  "sources": [
+   {
+    "outlet": "haaretz",
+    "lean": "left",
+    "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d546-d607-a7ff-ff5fc98a0000",
+    "published": "2027-01-02T12:51:00+00:00"
+   },
+   {
+    "outlet": "kan",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYTZyMW1Wd1NBbzlqb2hoTjVGWnJ4ZWZ5SW1CUXBaeEhhSjJEdWkzN2Vpc1R2R0k3ZFR1eExMSS1IdElLMmpfOFZhQWhoLUpWQ25ubXRHSmtfLUd3RE93RTg0UGszV2c?oc=5",
+    "published": "2027-01-02T12:32:03+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1149167",
+    "published": "2027-01-02T16:23:28+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-netanyahu-iran-attack-support-government",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-netanyahu-iran-attack-support-government.html",
+  "title": "נתניהו תמך בממשלה על רקע התקיפה באיראן, טען כי החלו הכנות כבר בתקופתו",
+  "tag": "ביטחון · איראן",
+  "entities": [
+   "בנימין נתניהו",
+   "ממשלת ישראל",
+   "איראן",
+   "משמרות המהפכה",
+   "דונלד טראמפ",
+   "טהרן"
+  ],
+  "disagreement": 3,
+  "coverage": {
+   "left": 0,
+   "center": 1,
+   "right": 3
+  },
+  "summary": "ראש האופוזיציה בנימין נתניהו הביע תמיכה בממשלה בעקבות התקיפה באיראן, וטען שההכנות למבצע החלו בתקופתו. הוא טען כי משמרות המהפכה פיתחו נשק כימי להשמדה המונית והדגיש שישראל חייבת להשלים את הפעולה שתביא להפלת המשטר האיראני.",
+  "frames": {
+   "left": "",
+   "right": "המקורות הימניים מדגישים את תמיכת נתניהו בממשלה ואת קריאתו להפיל את המשטר האיראני, תוך ציטוט טענותיו על פיתוח נשק כימי ושת”פים עם ממשל טראמפ."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bjnqdclmxg",
+    "published": "2027-01-02T15:34:41+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PV2hySEg2aTBXQnZsQ21RWU10azVRRXNONmtJMG04ZDFuQ2xISkVXLXJseFdLdnEwb1pwbEdlTGs0QVotUGpPSUtUYw?oc=5",
+    "published": "2027-01-02T15:42:00+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22195465",
+    "published": "2027-01-02T15:39:33+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/political-news/netanyahu-regime-change-attack-planned-months",
+    "published": "2027-01-02T15:36:03+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-gari-appointed-national-spokesperson-hagar-as-pmo",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-gari-appointed-national-spokesperson-hagar-as-pmo.html",
+  "title": "מינוי הגרי לדובר הלאומי וקובי הבר למנכ״ל משרד רה”מ",
+  "tag": "פוליטי · מינויים ממשקתיים",
+  "entities": [
+   "דניאל הגרי",
+   "קובי הבר",
+   "ראש ממשלת ישראל (גדי איזנקוט)",
+   "נשיא ארה״ב דונלד טראמפ",
+   "מאר-א-לאגו"
+  ],
+  "disagreement": 6,
+  "coverage": {
+   "left": 2,
+   "center": 3,
+   "right": 1
+  },
+  "summary": "הממשלה אישרה שורת מינויים ליליים: דניאל הגרי מונה לדובר הלאומי וקובי הבר למנכ״ל משרד ראש הממשלה. בהצהרתו הראשונה בתפקיד, הדגיש הגרי כי אין מחסור במזון ויפעל להעברת מידע מדויק לציבור.",
+  "frames": {
+   "left": "המינויים הגיעו בעיתוי שבו איראן תקפה בישראל. דבר מתייחס לכך כאל אירועים המתרחשים בו זמנית, ו-TheMarker מציין את הקשר בין המינויים למלחמה באיראן.",
+   "right": "ישראל היום מדווח כי ההחלטה על מינויו של הגרי סוכמה בפגישה בין ראש הממשלה גדי איזנקוט לנשיא ארה״ב דונלד טראמפ במאר-א-לאגו לפני כשבוע וחצי. הכתבה מתמקדת בהיערכות העורף האזרחי ובאינטרסים הביטחוניים של ישראל."
+  },
+  "sources": [
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716658/",
+    "published": "2027-01-02T15:30:23+00:00"
+   },
+   {
+    "outlet": "themarker",
+    "lean": "left",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHItVmM1a0ZCLTZLSVlJbjYxdVFJVmo4VUNJR3lyLUJDM1JXaUZBSjBPUzhVSXBicnh2RC1LMEtyRFpWVldHT0pXOWgyMlprNzRBdHVaR0Ixa3BaT0JPcGdEdTg2QWxuUXVwWkVrMnQxNkVpXzZ0NS1oRktaaklSX0R1eThoei1OS3NBZWJXN0paUnc?oc=5",
+    "published": "2027-01-02T01:34:00+00:00"
+   },
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/bk1gopizxe",
+    "published": "2027-01-02T12:31:50+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQdUkxNG9OLTkzUU4tVG5fQy1PNVhid3FiTHdsbkxfdWd6WURQTEZ3VFpGdTd2LXVtc0xNUDBSZl9YYm1MaHVfQm96bklQN0ZMczR2YkhYa2FlWG1HQnZVcndYZXVqNGlq?oc=5",
+    "published": "2027-01-02T01:21:00+00:00"
+   },
+   {
+    "outlet": "i24he",
+    "lean": "center",
+    "link": "https://www.i24news.tv/he/news/news/hagari-national-spokesperson-appointment",
+    "published": "2027-01-02T01:20:46+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22194520",
+    "published": "2027-01-02T12:18:21+00:00"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-iran-nuclear-facility-attacked",
+  "date": "2027-01-02",
+  "url": "https://pozitsia.co.il/story/2027-01-02-iran-nuclear-facility-attacked.html",
+  "title": "מטוסים תקפו מתקן העשרה גרעיני איראני – דיווחים על נזקים משמעותיים",
+  "tag": "ביטחון · אירועים בינלאומיים",
+  "entities": [
+   "צה\"ל",
+   "איראן",
+   "מתחם נתנז",
+   "דובר צה״ל",
+   "מחמוד אחמדינג'עד (בכתבות ימין)",
+   "רויטרס"
+  ],
+  "disagreement": 2,
+  "coverage": {
+   "left": 0,
+   "center": 3,
+   "right": 3
+  },
+  "summary": "עשרות מטוסים תקפו את מתקן ההעשרה בנתנז, איראן. לפי דיווחים, חלק מהמתקנים התת-קרקעיים קרסו ויש חששות לגבי גורל האורניום המועשר באתר. מבצע 'ברית אמת' החל פחות מ־10 שעות לפני תקיפה זו.",
+  "frames": {
+   "left": "",
+   "right": "על פי דובר צה\"ל, אחת ממטרות התקיפה הייתה למנוע מאיראן גישה לאורניום המועשר שעשוי להימצא במתקן."
+  },
+  "sources": [
+   {
+    "outlet": "ynet",
+    "lean": "center",
+    "link": "https://www.ynet.co.il/news/article/hkkw9ulgme",
+    "published": "2027-01-02T14:07:50+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc1V5VWo0RVJuTE9qbng0aWVmT0loeTRYRU00STExbERQYW1JREFpa1QyQjlYWWRmdUxKZGVjV1ZCVTV1QkV2b2g3M2JrYWVDbktTMEp2YUc2Y3hYUVJ5dkl3?oc=5",
+    "published": "2027-01-02T14:01:28+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NbkljTzNPMDJuaDg3dzVTY24tYnVXUm9Sak1kb1AwU3dmYXRUdXFUSXZzU1VKTjh0S1NtYkVsMTNtc3NxYzhPUmo5ZWNqSXBRLWFCLThwRkR2VkNuMEZrbTVJWnpHVnFvUjZzOUNxUko?oc=5",
+    "published": "2027-01-02T13:25:30+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004890/",
+    "published": "2027-01-02T16:29:56+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2798920/",
+    "published": "2027-01-02T16:07:17+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/defense/article/22194743",
+    "published": "2027-01-02T13:18:09+00:00"
+   }
+  ]
+ },
+ {
   "id": "2027-01-02-iran-attack-israel-us-alleged-assassination-attempt",
   "date": "2027-01-02",
   "url": "https://pozitsia.co.il/story/2027-01-02-iran-attack-israel-us-alleged-assassination-attempt.html",
@@ -16,8 +241,8 @@
   "disagreement": 5,
   "coverage": {
    "left": 1,
-   "center": 5,
-   "right": 0
+   "center": 6,
+   "right": 3
   },
   "summary": "דיווחים סותרים מתייחסים לתקיפה באיראן, שבה לכאורה ניסו לחסל את מוג'תבא חמינאי. לפי הדיווחים, התרחשו פיצוצים במספר ערים איראניות, כולל משהד. הנשיא האמריקני טראמפ הזהיר מפני השמדת תשתיות אנרגיה ואנרגיה של איראן.",
   "frames": {
@@ -60,6 +285,30 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3dc-d295-a7ef-dfdd512d0000",
     "published": "2027-01-02T01:36:23+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11dEt0U2pES2UwanlYZGl1SG1WNDc2VlZXZ1ZBYVlFdmFvQjZRMTR1VFA5NDgwV3BHcVB4OFFKaEJNZ09Rak9zUVRyTQ",
+    "published": "2027-01-02T15:33:00+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQkJMbms1eUVJNndZVzZzczB3dE9qQlVCQnlDMXVlZTJWZTdtbU56YU0zMVVpNXFJSVJKTGtUX0ljRkIwRGstZ1B5UmxNZTlPdVdweFlFRDFQaGxjVjNac2tpLXRTb2U4S1F0UElLS3lrYXFFcU9BTg",
+    "published": "2027-01-02T08:27:38+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004887/",
+    "published": "2027-01-02T16:17:40+00:00"
+   },
+   {
+    "outlet": "israelhayom",
+    "lean": "right",
+    "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192458",
+    "published": "2027-01-02T00:46:24+00:00"
    }
   ]
  },
@@ -80,7 +329,7 @@
   "disagreement": 5,
   "coverage": {
    "left": 2,
-   "center": 3,
+   "center": 4,
    "right": 0
   },
   "summary": "מתקן הגרעין בפורדו הותקף, והסוכנות הבינלאומית לאנרגיה אטומית (סבא\"א) אישרה את התקיפה. הארגון לאנרגיה אטומית של איראן מסר כי אין סכנה של זיהום קרינה לתושבים באזור, וכי המתקן הותקף במבצע ברית אמת\". נמל התעופה בן גוריון (נתב\"ג) נסגר עם תחילת המבצע.",
@@ -118,6 +367,12 @@
     "lean": "left",
     "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says",
     "published": "2027-01-02T03:44:49+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02R3pxRVhEaVpFNU9EcV91N2hCVXRjdHNvSTVMSGFrajFCRzJpaGJ5RVlCNk5sNS1zR293RDd6S1YyUUlIZkZERGJwTmtDcXdhbTd6OGxnOVk5blY2RVZKS2VB",
+    "published": "2027-01-02T11:26:15+00:00"
    }
   ]
  },
@@ -139,7 +394,7 @@
   "coverage": {
    "left": 2,
    "center": 7,
-   "right": 1
+   "right": 3
   },
   "summary": "ישראל וארה\"ב תקפו באיראן. בתגובה, איראן שיגרה טילים לעבר ישראל; חלקם יורטו. שני פצועים נפצעו בירושלים - גבר כבן 64 באורח קשה וגבר כבן 30 באורח קל.",
   "frames": {
@@ -206,6 +461,18 @@
     "lean": "center",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XRGtmTV9pVkZ3NkRseGNyU01pT01MXzlxcUJaWlVEWGc3ZTlMN1pVZDNZdDYtR1ByRUI2RFZkTVJHNUpZaG9VdTN6SFEyb1Y5anREdG0tMkRrQXRvM3BCbzh4VC00dzlvM0prdWZ2MWlTNThXdThEN3VIXzI",
     "published": "2027-01-01T22:45:13+00:00"
+   },
+   {
+    "outlet": "inn",
+    "lean": "right",
+    "link": "https://www.inn.co.il/flashes/1149171",
+    "published": "2027-01-02T16:29:38+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020712-במהלך-השבת-ישראל-וארהב-פתחו-במתקפה",
+    "published": "2027-01-02T15:30:04+00:00"
    }
   ]
  },
@@ -226,7 +493,7 @@
   "coverage": {
    "left": 2,
    "center": 5,
-   "right": 1
+   "right": 5
   },
   "summary": "בעקבות התקיפה המשולבת של ארה\"ב וישראל באיראן, פיקוד העורף העביר את כל אזורי הארץ לפעילות הכרחית עד יום ראשון ב-20:00: ללא פעילות חינוכית, ללא התקהלויות, ומקומות העבודה סגורים למעט משק חיוני. המרחב האווירי של ישראל נסגר, והמעברים היבשתיים פרט למעברי בגין ורבין סגורים בשבת. מערכת הבריאות עברה למתכונת חירום.",
   "frames": {
@@ -281,6 +548,30 @@
     "lean": "left",
     "link": "https://www.davar1.co.il/716530/",
     "published": "2027-01-02T04:48:14+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/israel-news/lockdown-rules-no-school-no-gatherings",
+    "published": "2027-01-02T16:27:42+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020715-המלחמה-באיראן-אלו-הנחיות-פיקוד-העורף",
+    "published": "2027-01-02T15:37:59+00:00"
+   },
+   {
+    "outlet": "bhol",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6OU56MVM4UkZYeHJIMEdndUN2THNyVEVTcGhEVDFQbmVBSUZsbjBHdkkzQjJtZFB2Y2tlRTFtNU5UdEZpamV1SVBpRQ",
+    "published": "2027-01-02T15:43:00+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uUF9IckktMFUxY1Awd1BjdHVDV0pVWlZJNWM0MzhIMkxHaGlNM2V2N2ppUERQcE1RZ3J2ZjlsN0FwejE4azFMWkNhdzRqdGlxYjNoNHU5U3NnTGFlNklzQ1BYUms2eURB",
+    "published": "2027-01-02T13:33:47+00:00"
    }
   ]
  },
@@ -407,7 +698,7 @@
   "disagreement": 4,
   "coverage": {
    "left": 1,
-   "center": 2,
+   "center": 3,
    "right": 2
   },
   "summary": "נשיא ארה\"ב דונלד טראמפ אמר בריאיון ל\"ניו יורק טיימס\" שהסיכוי שמוג'תבא חמינאי ומפקד משמרות המהפכה אחמד וחידי נהרגו בתקיפה במשהד הוא \"50-50, אולי 70-30\". לדבריו, \"נדע אולי בתוך 24 שעות, או שנגלה בתוך 48 שעות\".",
@@ -445,6 +736,12 @@
     "lean": "right",
     "link": "https://www.jpost.com/middle-east/iran-news/article-920093",
     "published": "2027-01-02T07:46:34+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5NW1VeThFaTF4STNJY2RXYklvbGY5N3h1UVIyY2FYX0Q1emZma2hwbUhVcUpoSjF2YXo3MFhpTHVkTFhxMjVVaDRpSHNYNUJVaWFocHUyVlZPOWo0WjJvUW5n",
+    "published": "2027-01-02T14:03:45+00:00"
    }
   ]
  },
@@ -465,8 +762,8 @@
   "disagreement": 3,
   "coverage": {
    "left": 4,
-   "center": 3,
-   "right": 1
+   "center": 4,
+   "right": 3
   },
   "summary": "כוחות צבא ארצות הברית תקפו אי באיראן באמצעות פצצת GBU־43 המכונה \"אם כל הפצצות\". לפי הודעת פיקוד המרכז של צבא ארה\"ב (סנטקום), התקיפה כוונה לאי המשמש את משמרות המהפכה, ונועדה לפגוע באיום על מדינות האזור ועל תנועת כלי שיט מסחריים במצר הורמוז. זו הפעם הראשונה שארצות הברית משתמשת בפצצה מסוג זה נגד איראן.",
   "frames": {
@@ -521,6 +818,24 @@
     "lean": "left",
     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
     "published": "2027-01-02T04:36:58+00:00"
+   },
+   {
+    "outlet": "calcalist",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IUGhUNUplcllfbDVlWlV5V1lCWG5vOW9jUFpLaHJTRmhTMS1zR1lJX3RXUUFweDNuS0NmZXJqMHNtQzJpSVJMRUF5R3dnOGEzS1NUMDZmbC1kdU9GeUc4WE9PNTc3UDNo",
+    "published": "2027-01-02T08:31:00+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020716-הכי-קרוב-לאטום-ארהב-הטילה-את-אם-כל",
+    "published": "2027-01-02T15:40:42+00:00"
+   },
+   {
+    "outlet": "nypost",
+    "lean": "right",
+    "link": "https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/",
+    "published": "2027-01-02T02:09:05+00:00"
    }
   ]
  },
@@ -540,9 +855,9 @@
   ],
   "disagreement": 6,
   "coverage": {
-   "left": 2,
-   "center": 6,
-   "right": 2
+   "left": 3,
+   "center": 7,
+   "right": 8
   },
   "summary": "ארה\"ב וישראל פתחו במבצע משותף באיראן בשם \"ברית אמת\". לפי הארץ, המתקפה הראשונית כוונה לבכירי המשטר והצבא, ובהם מוג'תבא חמינאי, ואיראן שיגרה עשרות טילים לעבר ישראל. טראמפ אמר: \"אנחנו רחוקים מאוד מסיום\", ושסביר שארה\"ב תתקוף את הר המכוש.",
   "frames": {
@@ -609,6 +924,54 @@
     "lean": "left",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR3NnSmR2SnZjVjZyOWU4UnJLREZVR1ZTWGlFR21NNDVuUEZaWnF3ZHFEdDk5VlZoSWNfWG1uT2VXdHhUdUNMZHhMRVVXbnZZbU5VRGxDM1NMUkJmUnM2dHFyTmRUYmNqMW1XaGFuUzZvekxlamlmdW1nUmJWN0xLRk9aN2YycnhHejNhc2czRkhRclU",
     "published": "2027-01-01T23:46:00+00:00"
+   },
+   {
+    "outlet": "jdn",
+    "lean": "right",
+    "link": "https://www.jdn.co.il/news/2798897/",
+    "published": "2027-01-02T15:42:07+00:00"
+   },
+   {
+    "outlet": "kikar",
+    "lean": "right",
+    "link": "https://www.kikar.co.il/security-news/israel-us-strike-iran-khamenei-targeted",
+    "published": "2027-01-02T15:29:37+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716570/",
+    "published": "2027-01-02T09:11:28+00:00"
+   },
+   {
+    "outlet": "news1",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPVWhvc2p6dlRqOE1jRlRzVzhGRXhWczdWV0JXTlFOTDE4dHhjMEE2R2Q0TERoU2FLLVlIQVNWbVE2RzMzRlJHWU1QN05qdW1vRkNRZGlScV9MbHNsaG1Gcmhn",
+    "published": "2027-01-02T16:03:28+00:00"
+   },
+   {
+    "outlet": "jpost",
+    "lean": "right",
+    "link": "https://www.jpost.com/middle-east/iran-news/article-920117",
+    "published": "2027-01-02T15:38:07+00:00"
+   },
+   {
+    "outlet": "c14",
+    "lean": "right",
+    "link": "https://www.c14.co.il/article/2004897/",
+    "published": "2027-01-02T16:28:22+00:00"
+   },
+   {
+    "outlet": "makor",
+    "lean": "right",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nUFd4Z01scWRKYnJvemUzWFVhck5DdXM5cWRkRGJSNXJVNWt4cHdoQmdHZ1dRdTAxdnZYb29rTmlkWmgyd2xvT3I4cElnSHBkWlM2NGtZejB3WF9nYng2ZVZ6NHVGN3ZS",
+    "published": "2027-01-02T14:25:45+00:00"
+   },
+   {
+    "outlet": "srugim",
+    "lean": "right",
+    "link": "https://www.srugim.co.il/101020714-צפו-הצהרת-איזנקוט-המלאה-על-פתיחת-המבצע",
+    "published": "2027-01-02T15:33:50+00:00"
    }
   ]
  },
@@ -628,8 +991,8 @@
   ],
   "disagreement": 7,
   "coverage": {
-   "left": 1,
-   "center": 2,
+   "left": 2,
+   "center": 3,
    "right": 3
   },
   "summary": "על רקע מתיחות אזורית, דווח כי הנשיא האמריקאי לשעבר דונלד טראמפ צפוי לתת אור ירוק לתקיפה אווירית נגד איראן. עם זאת, טראמפ הכחיש קיומה של תקיפה מתוכננת והקבינט המדיני-ביטחוני התכנס לדיון בנושא.",
@@ -673,6 +1036,18 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000",
     "published": "2027-01-01T02:17:36+00:00"
+   },
+   {
+    "outlet": "davar",
+    "lean": "left",
+    "link": "https://www.davar1.co.il/716291/",
+    "published": "2027-01-01T10:26:45+00:00"
+   },
+   {
+    "outlet": "n13",
+    "lean": "center",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5WUNRY1E3RVhCZEdqbTd1VnRxZ295eVFNRThKVW5HcVp4YXdsQ2wwTGpQa2pGWHJSaDEwT3kzWkl2eWdTV0E5Tmx5bEV3UUljdEJnNWxXRHhHNEtPc25kM01acG9jakQ0dEo1bFdrMW5nR3IwTmtN",
+    "published": "2027-01-01T08:01:18+00:00"
    }
   ]
  },
@@ -736,7 +1111,7 @@
   ],
   "disagreement": 1,
   "coverage": {
-   "left": 4,
+   "left": 5,
    "center": 4,
    "right": 2
   },
@@ -805,6 +1180,12 @@
     "lean": "left",
     "link": "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-d243-dc56-a5ef-d7735e2c0000",
     "published": "2027-01-01T17:19:20+00:00"
+   },
+   {
+    "outlet": "nyt",
+    "lean": "left",
+    "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+    "published": "2026-12-31T15:08:32+00:00"
    }
   ]
  },
@@ -1951,7 +2332,7 @@
   "coverage": {
    "left": 3,
    "center": 6,
-   "right": 10
+   "right": 11
   },
   "summary": "הפגנות של הימין נגד ממשלת איזנקוט נערכו ביום חמישי בערב במוקדים רבים ברחבי הארץ, בשבוע השלישי ברציפות. בירושלים נחסם גשר המיתרים ותנועת הרכבת הקלה הופסקה אחרי שמפגינים ירדו למסילה. המשטרה עצרה מפגין שבית משפט אסר עליו להשתתף בהתקהלויות.",
   "frames": {
@@ -2072,6 +2453,12 @@
     "lean": "right",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCYTg5NHl0SFJ2aExyVHJBRl9wYS1iazJmRzJkT0ZuTDBvOG1pTW50c2dVdHl6aWg4WjBvWGRxQWtnOE9JdVlVQ2x0LVVSWG9PWGxSV1VmX2Vub0ljMlVZd293ZEVuWG1SSnc",
     "published": "2026-12-30T07:56:20+00:00"
+   },
+   {
+    "outlet": "mida",
+    "lean": "right",
+    "link": "https://mida.org.il/2027/01/01/%d7%94%d7%a0%d7%99%d7%a1%d7%99%d7%95%d7%9f-%d7%9c%d7%a2%d7%a8%d7%91-%d7%90%d7%aa-%d7%a9%d7%91%d7%9b-%d7%91%d7%94%d7%a4%d7%92%d7%a0%d7%95%d7%aa-%d7%94%d7%95%d7%90-%d7%a7%d7%95-%d7%90%d7%93%d7%95/",
+    "published": "2027-01-01T09:06:31+00:00"
    }
   ]
  },

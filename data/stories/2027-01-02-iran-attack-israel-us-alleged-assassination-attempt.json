@@ -23,13 +23,13 @@
   ],
   "disagreement": 5,
   "bias": {
-    "l": 17,
-    "c": 83,
-    "r": 0,
+    "l": 10,
+    "c": 60,
+    "r": 30,
     "count": {
       "left": 1,
-      "center": 5,
-      "right": 0
+      "center": 6,
+      "right": 3
     }
   },
   "image": {
@@ -103,6 +103,50 @@
       "published": "2027-01-02T01:36:23+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "ישראל וארה\"ב חידשו את המלחמה באיראן - דיווחים כי מוג'תבא חמינאי חוסל",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11dEt0U2pES2UwanlYZGl1SG1WNDc2VlZXZ1ZBYVlFdmFvQjZRMTR1VFA5NDgwV3BHcVB4OFFKaEJNZ09Rak9zUVRyTQ",
+      "author": "",
+      "published": "2027-01-02T15:33:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "דובר צה\"ל מאשר: \"תקפנו את המנהיג העליון ושורת בכירים במשטר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtQkJMbms1eUVJNndZVzZzczB3dE9qQlVCQnlDMXVlZTJWZTdtbU56YU0zMVVpNXFJSVJKTGtUX0ljRkIwRGstZ1B5UmxNZTlPdVdweFlFRDFQaGxjVjNac2tpLXRTb2U4S1F0UElLS3lrYXFFcU9BTg",
+      "author": "",
+      "published": "2027-01-02T08:27:38+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "בכירים ישראלים לרויטרס: זה הצפי למשך המערכה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004887/",
+      "author": "",
+      "published": "2027-01-02T16:17:40+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "דיווח ב\"ניו יורק טיימס\": מטרת התקיפה במשהד - הבונקר של חמינאי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192458",
+      "author": "",
+      "published": "2027-01-02T00:46:24+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -112,6 +156,6 @@
   },
   "published_at": "2027-01-02T12:14",
   "auto": true,
-  "updated_at": "2027-01-02T15:26",
-  "backfilled_at": "2027-01-02T15:26"
+  "updated_at": "2027-01-02T18:40",
+  "backfilled_at": "2027-01-02T18:40"
 }

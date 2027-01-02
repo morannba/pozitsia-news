@@ -23,13 +23,13 @@
   ],
   "disagreement": 3,
   "bias": {
-    "l": 50,
-    "c": 38,
-    "r": 12,
+    "l": 36,
+    "c": 37,
+    "r": 27,
     "count": {
       "left": 4,
-      "center": 3,
-      "right": 1
+      "center": 4,
+      "right": 3
     }
   },
   "image": {
@@ -125,6 +125,39 @@
       "published": "2027-01-02T04:36:58+00:00",
       "angle": "",
       "kind": "live"
+    },
+    {
+      "source": "calcalist",
+      "title": "ארה\"ב השתמשה ב\"אם כל הפצצות\"; צפו במפת התקיפות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IUGhUNUplcllfbDVlWlV5V1lCWG5vOW9jUFpLaHJTRmhTMS1zR1lJX3RXUUFweDNuS0NmZXJqMHNtQzJpSVJMRUF5R3dnOGEzS1NUMDZmbC1kdU9GeUc4WE9PNTc3UDNo",
+      "author": "",
+      "published": "2027-01-02T08:31:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "הכי קרוב לאטום: ארה\"ב הטילה את אם כל הפצצות על איראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020716-הכי-קרוב-לאטום-ארהב-הטילה-את-אם-כל",
+      "author": "",
+      "published": "2027-01-02T15:40:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "nypost",
+      "title": "ארה\"ב השתמשה בפעם הראשונה ב'הפצצה האם של כולן' נגד איראן",
+      "title_orig": "US drops ‘Mother of All Bombs’ on Iran for first time during fresh airstrikes: report",
+      "lang": "en",
+      "link": "https://nypost.com/2027/01/01/us-news/us-drops-mother-of-all-bombs-on-iran-for-first-time/",
+      "author": "",
+      "published": "2027-01-02T02:09:05+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -142,6 +175,6 @@
   },
   "published_at": "2027-01-02T10:00",
   "auto": true,
-  "updated_at": "2027-01-02T14:36",
-  "backfilled_at": "2027-01-02T14:36"
+  "updated_at": "2027-01-02T18:40",
+  "backfilled_at": "2027-01-02T18:40"
 }

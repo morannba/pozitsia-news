@@ -1,0 +1,115 @@
+{
+  "id": "2027-01-02-iran-nuclear-facility-attacked",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T19:16",
+  "title": "מטוסים תקפו מתקן העשרה גרעיני איראני – דיווחים על נזקים משמעותיים",
+  "tag": "ביטחון · אירועים בינלאומיים",
+  "arena": "איראן",
+  "summary_center": "עשרות מטוסים תקפו את מתקן ההעשרה בנתנז, איראן. לפי דיווחים, חלק מהמתקנים התת-קרקעיים קרסו ויש חששות לגבי גורל האורניום המועשר באתר. מבצע 'ברית אמת' החל פחות מ־10 שעות לפני תקיפה זו.",
+  "summary_left": "",
+  "summary_right": "על פי דובר צה\"ל, אחת ממטרות התקיפה הייתה למנוע מאיראן גישה לאורניום המועשר שעשוי להימצא במתקן.",
+  "summary_center_frame": "מקורות במרכז מציינים כי התקיפה נועדה לקבור חלקים מהמתקן, ולמשך הנזקים קשה להערכה. המטרה הייתה לפגוע בחלקים מהמתקן התת-קרקעי.",
+  "common": "כל הכתבות מתמקדות בתקיפת המתקן בנתנז ובהשתתפות של עשרות מטוסים, והדגשת הקשר לפגיעה אפשרית באורניום המוקצה באתר",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "צה\"ל",
+    "איראן",
+    "מתחם נתנז",
+    "דובר צה״ל",
+    "מחמוד אחמדינג'עד (בכתבות ימין)",
+    "רויטרס"
+  ],
+  "disagreement": 2,
+  "bias": {
+    "l": 0,
+    "c": 50,
+    "r": 50,
+    "count": {
+      "left": 0,
+      "center": 3,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2027/01/02/rkEDMMYIM7x/rkEDMMYIM7x_0_106_1024_577_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/hkkw9ulgme"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "עשרות מטוסים הפציצו בנתנז: \"האתר קרס, מאמינים שחלק מהאורניום נמצא בו\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/hkkw9ulgme",
+      "author": "",
+      "published": "2027-01-02T14:07:50+00:00",
+      "angle": "ynet מתאר את התקיפה כאירוע עם השפעות לא ידועות על החומרים באתר.",
+      "kind": "news"
+    },
+    {
+      "source": "news1",
+      "title": "צה\"ל הפציץ בנתנז במטרה להקריס ולקבור את המתקן התת-קרקעי עם האורניום המצוי בו",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Pc1V5VWo0RVJuTE9qbng0aWVmT0loeTRYRU00STExbERQYW1JREFpa1QyQjlYWWRmdUxKZGVjV1ZCVTV1QkV2b2g3M2JrYWVDbktTMEp2YUc2Y3hYUVJ5dkl3?oc=5",
+      "author": "",
+      "published": "2027-01-02T14:01:28+00:00",
+      "angle": "News1 מחלקה ראשונה מציג את התקיפה כפעולה צבאית מכוונת להריסת המתקן עם האורניום.",
+      "kind": "news"
+    },
+    {
+      "source": "n13",
+      "title": "עשרות מטוסים תקפו בנתנז: \"אפשר לקבור את האורניום מהאוויר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NbkljTzNPMDJuaDg3dzVTY24tYnVXUm9Sak1kb1AwU3dmYXRUdXFUSXZzU1VKTjh0S1NtYkVsMTNtc3NxYzhPUmo5ZWNqSXBRLWFCLThwRkR2VkNuMEZrbTVJWnpHVnFvUjZzOUNxUko?oc=5",
+      "author": "",
+      "published": "2027-01-02T13:25:30+00:00",
+      "angle": "חדשות 13 מתמקד באפשרות של תקיפה מהאוויר שתוכל לקבור את האורניום.",
+      "kind": "news"
+    },
+    {
+      "source": "c14",
+      "title": "כ-60 מטוסי קרב תקפו את מתקן העשרת האורניום בנתנז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.c14.co.il/article/2004890/",
+      "author": "רפאל לוי",
+      "published": "2027-01-02T16:29:56+00:00",
+      "angle": "ערוץ 14 מציג את התקיפה כפעולה נרחבת של חיל האוויר למנוע מאיראן גישה לאורניום.",
+      "kind": "news"
+    },
+    {
+      "source": "jdn",
+      "title": "צה\"ל תקף את אתר העשרת האורניום הגדול ביותר באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.jdn.co.il/news/2798920/",
+      "author": "מערכת JDN",
+      "published": "2027-01-02T16:07:17+00:00",
+      "angle": "JDN מתאר את התקיפה כחלק ממערכה משותפת בין ישראל ובין ארה\"ב נגד תוכנית גרעין האירואנית.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "בצה\"ל מעריכים: איראן תידרש לבנות מחדש את אתר נתנז",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22194743",
+      "author": "לילך שובל",
+      "published": "2027-01-02T13:18:09+00:00",
+      "angle": "ישראל היום מדגיש את הנזק המשמעותי שנגרם למתקן ואפשרות לבנייה מחדשת.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T20:36",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-02T20:45",
+  "auto": true
+}

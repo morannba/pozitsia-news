@@ -23,13 +23,13 @@
   ],
   "disagreement": 6,
   "bias": {
-    "l": 16,
-    "c": 31,
-    "r": 53,
+    "l": 15,
+    "c": 30,
+    "r": 55,
     "count": {
       "left": 3,
       "center": 6,
-      "right": 10
+      "right": 11
     }
   },
   "image": {
@@ -246,6 +246,17 @@
       "published": "2026-12-30T07:56:20+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "mida",
+      "title": "הניסיון לערב את שב\"כ בהפגנות הוא קו אדום",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://mida.org.il/2027/01/01/%d7%94%d7%a0%d7%99%d7%a1%d7%99%d7%95%d7%9f-%d7%9c%d7%a2%d7%a8%d7%91-%d7%90%d7%aa-%d7%a9%d7%91%d7%9b-%d7%91%d7%94%d7%a4%d7%92%d7%a0%d7%95%d7%aa-%d7%94%d7%95%d7%90-%d7%a7%d7%95-%d7%90%d7%93%d7%95/",
+      "author": "",
+      "published": "2027-01-01T09:06:31+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -263,8 +274,8 @@
   },
   "published_at": "2026-12-31T18:56",
   "auto": true,
-  "updated_at": "2027-01-02T16:01",
-  "backfilled_at": "2027-01-02T16:01",
+  "updated_at": "2027-01-02T18:41",
+  "backfilled_at": "2027-01-02T18:41",
   "facts": {
     "agreed": [
       {

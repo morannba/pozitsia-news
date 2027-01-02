@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-02-gari-appointed-national-spokesperson-hagar-as-pmo",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T20:39",
+  "title": "מינוי הגרי לדובר הלאומי וקובי הבר למנכ״ל משרד רה”מ",
+  "tag": "פוליטי · מינויים ממשקתיים",
+  "arena": "ישראל",
+  "summary_center": "הממשלה אישרה שורת מינויים ליליים: דניאל הגרי מונה לדובר הלאומי וקובי הבר למנכ״ל משרד ראש הממשלה. בהצהרתו הראשונה בתפקיד, הדגיש הגרי כי אין מחסור במזון ויפעל להעברת מידע מדויק לציבור.",
+  "summary_left": "המינויים הגיעו בעיתוי שבו איראן תקפה בישראל. דבר מתייחס לכך כאל אירועים המתרחשים בו זמנית, ו-TheMarker מציין את הקשר בין המינויים למלחמה באיראן.",
+  "summary_right": "ישראל היום מדווח כי ההחלטה על מינויו של הגרי סוכמה בפגישה בין ראש הממשלה גדי איזנקוט לנשיא ארה״ב דונלד טראמפ במאר-א-לאגו לפני כשבוע וחצי. הכתבה מתמקדת בהיערכות העורף האזרחי ובאינטרסים הביטחוניים של ישראל.",
+  "summary_center_frame": "ynet מדווח על הצהרת הגרי הראשונה, שכללה התייחסות למצב המזון בישראל וצפי לעדכונים בסיום מבצע צבאי. כלכליסט מתאר את האירוע כמינויים ליליים.",
+  "common": "לכולם ברור שהממשלה אישרה מינוי של הגרי לדובר הלאומי, והגרי מסר הצהרה ראשונה לתפקיד",
+  "dispute": "ישראל היום מתייחס לפגישה בין איזנקוט וטראמפ כסיבה ישירה להחלטת הממשלה על מינוי ההגרי. מקורות אחרים לא מזכירים את הפגישה.",
+  "entities": [
+    "דניאל הגרי",
+    "קובי הבר",
+    "ראש ממשלת ישראל (גדי איזנקוט)",
+    "נשיא ארה״ב דונלד טראמפ",
+    "מאר-א-לאגו"
+  ],
+  "disagreement": 6,
+  "bias": {
+    "l": 33,
+    "c": 50,
+    "r": 17,
+    "count": {
+      "left": 2,
+      "center": 3,
+      "right": 1
+    }
+  },
+  "image": {
+    "url": "https://static.davar1.co.il/www/uploads/2027/01/montage-2up-20270102-ea3b47-688x387.jpg",
+    "credit": "דבר",
+    "credit_link": "https://www.davar1.co.il/716658/"
+  },
+  "sources": [
+    {
+      "source": "davar",
+      "title": "אושר מינויים של קובי הבר למנכ\"ל משרד ראש הממשלה ושל דניאל הגרי לדובר הלאומי",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.davar1.co.il/716658/",
+      "author": "",
+      "published": "2027-01-02T15:30:23+00:00",
+      "angle": "הכתבה מתייחסת למינוי כחלק מהאירועים המתרחשים בעיתוי קרוב.",
+      "kind": "news"
+    },
+    {
+      "source": "themarker",
+      "title": "דניאל הגרי חוזר: מינויים ליליים בעקבות המלחמה באיראן",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVHItVmM1a0ZCLTZLSVlJbjYxdVFJVmo4VUNJR3lyLUJDM1JXaUZBSjBPUzhVSXBicnh2RC1LMEtyRFpWVldHT0pXOWgyMlprNzRBdHVaR0Ixa3BaT0JPcGdEdTg2QWxuUXVwWkVrMnQxNkVpXzZ0NS1oRktaaklSX0R1eThoei1OS3NBZWJXN0paUnc?oc=5",
+      "author": "",
+      "published": "2027-01-02T01:34:00+00:00",
+      "angle": "הכתבה מציינת את הקשר בין התקפה איראנית ואת המינויים.",
+      "kind": "news"
+    },
+    {
+      "source": "ynet",
+      "title": "הדובר הלאומי הגרי, בהצהרה ראשונה: \"אין איום כימי מיידי. המרוץ לגרעין הואץ, זו סכנה לישראל\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bk1gopizxe",
+      "author": "",
+      "published": "2027-01-02T12:31:50+00:00",
+      "angle": "מדווח על הצהרת דובר לאומי ראשונה ועל התייחסות למצב האוכלוסייה.",
+      "kind": "news"
+    },
+    {
+      "source": "calcalist",
+      "title": "הממשלה בשורת מינויים ליליים: דניאל הגרי מונה לדובר הלאומי, קובי הבר למנכ\"ל משרד רה\"מ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQdUkxNG9OLTkzUU4tVG5fQy1PNVhid3FiTHdsbkxfdWd6WURQTEZ3VFpGdTd2LXVtc0xNUDBSZl9YYm1MaHVfQm96bklQN0ZMczR2YkhYa2FlWG1HQnZVcndYZXVqNGlq?oc=5",
+      "author": "",
+      "published": "2027-01-02T01:21:00+00:00",
+      "angle": "מציג את המינויים כחלק משורת החלטות ממשלתיות",
+      "kind": "news"
+    },
+    {
+      "source": "i24he",
+      "title": "הממשלה אישרה במשאל טלפוני: הגרי דובר לאומי וקובי הר מנכ\"ל רה\"מ",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.i24news.tv/he/news/news/hagari-national-spokesperson-appointment",
+      "author": "i24NEWS",
+      "published": "2027-01-02T01:20:46+00:00",
+      "angle": "מתאר אישור במשאל טלפוני.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "הגרי בהצהרה ראשונה: כך התקבלה ההחלטה לתקוף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22194520",
+      "author": "דני זקן",
+      "published": "2027-01-02T12:18:21+00:00",
+      "angle": "מדגיש את הקשר לפעולה משותפת עם ארהב, ומציג מידע על ההיערכות העורף",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T20:40",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-02T20:45",
+  "auto": true
+}

@@ -22,13 +22,13 @@
   ],
   "disagreement": 1,
   "bias": {
-    "l": 25,
-    "c": 63,
-    "r": 12,
+    "l": 17,
+    "c": 41,
+    "r": 42,
     "count": {
       "left": 2,
       "center": 5,
-      "right": 1
+      "right": 5
     }
   },
   "image": {
@@ -124,6 +124,50 @@
       "published": "2027-01-02T04:48:14+00:00",
       "angle": "",
       "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "ללא לימודים, ללא התקהלויות - ורק משק חיוני: כל ההגבלות של פיקוד העורף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/israel-news/lockdown-rules-no-school-no-gatherings",
+      "author": "",
+      "published": "2027-01-02T16:27:42+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "srugim",
+      "title": "המלחמה באיראן: אלו הנחיות פיקוד העורף לציבור",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.srugim.co.il/101020715-המלחמה-באיראן-אלו-הנחיות-פיקוד-העורף",
+      "author": "",
+      "published": "2027-01-02T15:37:59+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "אין לימודים והמשק מושבת: אלו הנחיות פיקוד העורף",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6OU56MVM4UkZYeHJIMEdndUN2THNyVEVTcGhEVDFQbmVBSUZsbjBHdkkzQjJtZFB2Y2tlRTFtNU5UdEZpamV1SVBpRQ",
+      "author": "",
+      "published": "2027-01-02T15:43:00+00:00",
+      "angle": "",
+      "kind": "news"
+    },
+    {
+      "source": "makor",
+      "title": "אין לימודים, ומה לגבי מקומות העבודה? הנחיות פיקוד העורף החדשות",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uUF9IckktMFUxY1Awd1BjdHVDV0pVWlZJNWM0MzhIMkxHaGlNM2V2N2ppUERQcE1RZ3J2ZjlsN0FwejE4azFMWkNhdzRqdGlxYjNoNHU5U3NnTGFlNklzQ1BYUms2eURB",
+      "author": "",
+      "published": "2027-01-02T13:33:47+00:00",
+      "angle": "",
+      "kind": "news"
     }
   ],
   "verify": {
@@ -133,6 +177,6 @@
   },
   "published_at": "2027-01-02T10:00",
   "auto": true,
-  "updated_at": "2027-01-02T10:39",
-  "backfilled_at": "2027-01-02T15:03"
+  "updated_at": "2027-01-02T18:40",
+  "backfilled_at": "2027-01-02T18:40"
 }

@@ -1,0 +1,93 @@
+{
+  "id": "2027-01-02-netanyahu-iran-attack-support-government",
+  "type": "story",
+  "status": "published",
+  "date": "2027-01-02",
+  "created": "2027-01-02T20:41",
+  "title": "נתניהו תמך בממשלה על רקע התקיפה באיראן, טען כי החלו הכנות כבר בתקופתו",
+  "tag": "ביטחון · איראן",
+  "arena": "איראן",
+  "summary_center": "ראש האופוזיציה בנימין נתניהו הביע תמיכה בממשלה בעקבות התקיפה באיראן, וטען שההכנות למבצע החלו בתקופתו. הוא טען כי משמרות המהפכה פיתחו נשק כימי להשמדה המונית והדגיש שישראל חייבת להשלים את הפעולה שתביא להפלת המשטר האיראני.",
+  "summary_left": "",
+  "summary_right": "המקורות הימניים מדגישים את תמיכת נתניהו בממשלה ואת קריאתו להפיל את המשטר האיראני, תוך ציטוט טענותיו על פיתוח נשק כימי ושת”פים עם ממשל טראמפ.",
+  "summary_center_frame": "הכתבות מציגות את תמיכתו של נתניהו בממשלה כגיבוי לפעולה צבאית, תוך ציטוט הצהרתו על המשך המאבק להפלת המשטר האיראני.",
+  "common": "כל המקורות מדווחים כי ראש האופוזיציה בנימין נתניהו הביע תמיכה בממשלה בעקבות התקיפה באיראן וטען שההכנות למבצע החלו בתקופתו.",
+  "dispute": "אין מחלוקת של ממש: כל המקורות מדווחים את אותן עובדות.",
+  "entities": [
+    "בנימין נתניהו",
+    "ממשלת ישראל",
+    "איראן",
+    "משמרות המהפכה",
+    "דונלד טראמפ",
+    "טהרן"
+  ],
+  "disagreement": 3,
+  "bias": {
+    "l": 0,
+    "c": 25,
+    "r": 75,
+    "count": {
+      "left": 0,
+      "center": 1,
+      "right": 3
+    }
+  },
+  "image": {
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/25/ByWeIl5VyXl/ByWeIl5VyXl_0_134_1280_720_0_large.jpg",
+    "credit": "ynet",
+    "credit_link": "https://www.ynet.co.il/news/article/bjnqdclmxg"
+  },
+  "sources": [
+    {
+      "source": "ynet",
+      "title": "נתניהו וסמוטריץ' מבטיחים רשת גיבוי לממשלה: \"להשלים גם את הפעולה שתביא להפלת המשטר\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.ynet.co.il/news/article/bjnqdclmxg",
+      "author": "",
+      "published": "2027-01-02T15:34:41+00:00",
+      "angle": "ynet מדווח על תמיכת נתניהו בממשלה ועל הטענה שהמתקפה תוכננה בתקופתו.",
+      "kind": "news"
+    },
+    {
+      "source": "bhol",
+      "title": "נתניהו מציב יעד למלחמה: “אסור לסגת מהפלת המשטר האיראני”",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PV2hySEg2aTBXQnZsQ21RWU10azVRRXNONmtJMG04ZDFuQ2xISkVXLXJseFdLdnEwb1pwbEdlTGs0QVotUGpPSUtUYw?oc=5",
+      "author": "",
+      "published": "2027-01-02T15:42:00+00:00",
+      "angle": "בחדרי חרדים מתמקד בהצהרה של נתניהו על יעד המלחמה – הפלת המשטר האיראני.",
+      "kind": "news"
+    },
+    {
+      "source": "israelhayom",
+      "title": "נתניהו מגבה את הממשלה: \"אסור לסגת מהפלת המשטר האיראני\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22195465",
+      "author": "שירית אביטן כהן",
+      "published": "2027-01-02T15:39:33+00:00",
+      "angle": "ישראל היום מדגיש את תמיכת נתניהו בממשלה וטוען כי פיתוח הנשק הכימי החל לפני חודשים.",
+      "kind": "news"
+    },
+    {
+      "source": "kikar",
+      "title": "נתניהו: \"אסור לממשלה לסגת מהפלת המשטר; המתקפה תוכננה חודשים ארוכים\"",
+      "title_orig": "",
+      "lang": "he",
+      "link": "https://www.kikar.co.il/political-news/netanyahu-regime-change-attack-planned-months",
+      "author": "כיכר השבת",
+      "published": "2027-01-02T15:36:03+00:00",
+      "angle": "כיכר השבת מדווח על הצהרת נתניהו ועל תמיכת האופוזיציה בממשלה.",
+      "kind": "news"
+    }
+  ],
+  "verify": {
+    "at": "2027-01-02T20:42",
+    "flags": [],
+    "open": 0
+  },
+  "published_at": "2027-01-02T20:45",
+  "auto": true
+}
